@@ -1,5 +1,6 @@
 using System.Security.Cryptography;
 using System.Text.Json;
+using Asura.Application;
 
 namespace Asura.Infrastructure;
 
@@ -59,9 +60,9 @@ public sealed partial class StartupProtectionRuntime
             {
                 return "The vault is locked.";
             }
-            if (enroll && passphrase.Trim().Length < 12)
+            if (enroll && passphrase.Trim().Length < IStartupProtection.MinimumLocalVaultPassphraseLength)
             {
-                return "Use a passphrase of at least 12 characters.";
+                return $"Use a passphrase of at least {IStartupProtection.MinimumLocalVaultPassphraseLength} characters.";
             }
 
             var error = await Task.Run(() => VerifyLocalPassphrase(passphrase), cancellationToken).ConfigureAwait(false);

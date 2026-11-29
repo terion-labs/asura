@@ -81,7 +81,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
     public string LockHeading => NeedsVaultEnrollment ? "Protect your local vault" : "Asura is locked";
     public string LockAction => NeedsVaultEnrollment ? "Create encrypted vault" : "Unlock";
     public string LockPrompt => NeedsVaultEnrollment
-        ? $"Asura couldn’t reach {PlatformTerms.SecretStoreFor(HostPlatform.Current)}. Choose a passphrase of at least 12 characters to encrypt this workspace’s credentials. If you lose it, they cannot be recovered."
+        ? $"Asura couldn’t reach {PlatformTerms.SecretStoreFor(HostPlatform.Current)}. Choose a passphrase of at least {IStartupProtection.MinimumLocalVaultPassphraseLength} characters to encrypt this workspace’s credentials. If you lose it, they cannot be recovered."
         : UsesLocalVault ? "Enter your passphrase to unlock the local vault." : "Enter your PIN to continue.";
     public string CredentialLabel => UsesLocalVault ? "Vault passphrase" : "Unlock PIN";
 

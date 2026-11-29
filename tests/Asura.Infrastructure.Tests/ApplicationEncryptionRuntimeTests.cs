@@ -124,7 +124,7 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
     [Fact]
     public async Task Local_vault_requires_enrollment_and_reopens_the_same_credentials_and_database()
     {
-        const string passphrase = "paper maple twelve owls";
+        const string passphrase = "two owls";
         var local = Path.Combine(_root, LocalVaultKey.DirectoryName);
         var reference = new SecretRef("test.local-vault.token");
         var resolve = new ResolveSecretRequest(reference, SecretScope.Global, Purpose);
@@ -138,7 +138,7 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
             Assert.True(runtime.AwaitingUnlock);
             Assert.True(protection.NeedsEnrollment);
             Assert.True(protection.IsLocked);
-            Assert.NotNull(await protection.EnableAsync("1234", default));
+            Assert.Equal("Use a passphrase of at least 8 characters.", await protection.EnableAsync("two owl", default));
             protection.UnlockAuthenticated();
             Assert.True(protection.IsLocked);
             Assert.False(File.Exists(DatabasePath));

@@ -8,6 +8,8 @@ namespace Asura.Application;
 /// </summary>
 public interface IStartupProtection
 {
+    const int MinimumLocalVaultPassphraseLength = 8;
+
     bool IsEnabled { get; }
 
     bool RequiresPassphrase => false;
