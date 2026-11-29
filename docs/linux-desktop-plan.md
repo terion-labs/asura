@@ -66,7 +66,7 @@ decision; three add Linux work items, recorded in the phases below.
 | File operations | `FileTypeIcons` has a macOS implementation only; reveal-in-file-manager opens the parent folder with `xdg-open` and cannot select the item |
 | GUI environment | macOS enriches `PATH` for GUI launches (Homebrew, Docker, Podman); Linux adds nothing, so a `.desktop` launch under GDM or SDDM misses tools installed through `~/.profile` |
 | VPN trust | OpenConnect is started with `--cafile=/etc/ssl/cert.pem` on macOS and with no CA bundle on Linux |
-| Vault | Depends on an installed `secret-tool`; no native D-Bus client; no fallback when there is no session bus |
+| Vault | Uses the bundled `secret-tool` in the AppImage and the installed client in other packages. Requires a desktop Secret Service session. |
 | Display server | Avalonia 12.0.5 ships `Avalonia.X11` and `Avalonia.FreeDesktop` only; there is no Wayland backend package. Wayland sessions run the app through XWayland |
 | Global hotkey on Wayland | Unavailable; no portal `GlobalShortcuts` client |
 | CEF on Linux | Nothing sets up `chrome-sandbox`, user-namespace detection, or GPU/OSR flags; no `--password-store` switch is chosen; nothing validates the runtime shared-library dependencies |
@@ -389,7 +389,7 @@ is stripped (`libcef.so` ships with 1 to 2 GB of debug symbols) and the
 publish drops `.pdb` files. Everything is unsigned; the README's "Linux"
 section is the install recipe.
 
-Since 2026-11-07 the same script also builds `Asura-linux-<rid>.AppImage`
+The same script builds `Asura-x86_64.AppImage` and `Asura-aarch64.AppImage`
 through the pinned Velopack tool (`vpk pack`, channel `<rid>-stable`), with
 a `distribution.json` beside the executable so the app updates in-app from
 the `sh.asura-<version>-<rid>-stable-full.nupkg` and

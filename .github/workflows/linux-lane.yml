@@ -111,6 +111,8 @@ jobs:
           key: >-
             desktop-automation-${{ matrix.rid }}-${{ hashFiles(
               'scripts/build-agent-desktop.sh',
+              'scripts/build-linux-baseline.sh',
+              'scripts/linux-payloads.Dockerfile*',
               'native/agent-desktop/**',
               'licenses/native-desktop-automation-components.json') }}
       # No toolchain action is involved: the script installs Rust 1.89.0
@@ -119,7 +121,7 @@ jobs:
       - name: Build verified desktop automation payload
         if: steps.desktop-automation-cache.outputs.cache-hit != 'true'
         shell: bash
-        run: ./scripts/build-agent-desktop.sh --rid "${{ matrix.rid }}"
+        run: ./scripts/build-linux-baseline.sh "${{ matrix.rid }}" agent-desktop "native/artifacts/${{ matrix.rid }}/agent-desktop"
       - name: Verify the staged release payload
         shell: bash
         run: ./scripts/build-agent-desktop.sh --verify-staged --rid "${{ matrix.rid }}"
@@ -227,8 +229,10 @@ jobs:
       matrix:
         include:
           - rid: linux-x64
+            arch: x86_64
             runner: ubuntu-24.04
           - rid: linux-arm64
+            arch: aarch64
             runner: ubuntu-24.04-arm
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
@@ -333,7 +337,10 @@ jobs:
           # shows the same tree a mount would.
           unpack="${RUNNER_TEMP}/asura-appimage-unpack"
           mkdir -p "${unpack}"
-          (cd "${unpack}" && "${GITHUB_WORKSPACE}/artifacts/linux-package/Asura-${{ matrix.rid }}.AppImage" --appimage-extract >/dev/null)
+          image="${GITHUB_WORKSPACE}/artifacts/linux-package/Asura-${{ matrix.arch }}.AppImage"
+          (cd "${unpack}" && "${image}" --appimage-extract >/dev/null)
+          python3 scripts/check-appimage-runtime.py "${image}" "${unpack}/squashfs-root"
+          ./scripts/check-appimage-keyring.sh "${unpack}/squashfs-root/usr/bin/secret-service/secret-tool"
           app="${unpack}/squashfs-root/usr/bin"
           test -x "${app}/Asura"
           test -f "${app}/libcef.so"

@@ -6,13 +6,10 @@ namespace Asura.Agent.Runtime;
 
 public sealed partial class GovernedAgentRuntime
 {
-    // Manual compaction retains the latest turn verbatim. The session keeps its
-    // complete display transcript separately from the provider's compacted context.
     private bool CanCompactConversationUnsafe() =>
         !_disposed && !_clearing && !_policyChangeInFlight
-        && _turnCancellation is null && _snapshot.CanSend
-        && (_session ?? _restoredSession)?.Snapshot().Conversation
-            .Count(message => message.Role == AgentMessageRole.User) > 1;
+        && _turnCancellation is null && (_snapshot.CanSend || _snapshot.State == GovernedAgentState.Cancelled)
+        && (_session ?? _restoredSession)?.CanCompactManually() == true;
 
     public async ValueTask<GovernedAgentCompactionResult> CompactAsync(CancellationToken cancellationToken)
     {
@@ -24,10 +21,10 @@ public sealed partial class GovernedAgentRuntime
         lock (_gate)
         {
             ObjectDisposedException.ThrowIf(_disposed, this);
-            if (!CanCompactConversationUnsafe())
+            if (!CanCompactConversationUnsafe() || !TryResumeStoppedConversationUnsafe())
             {
                 return new(false, "agent_compaction_unavailable",
-                    "Wait for the current work to finish. Compaction needs an older completed turn.");
+                    "Compaction needs an idle conversation with history to summarize.");
             }
 
             session = (_session ?? _restoredSession)!;
@@ -50,7 +47,7 @@ public sealed partial class GovernedAgentRuntime
             false, "agent_compaction_failed", "The conversation could not be compacted. Try again.");
         try
         {
-            var result = await session.CompactAsync(1, compactor, operation.Token).ConfigureAwait(false);
+            var result = await session.CompactManuallyAsync(compactor, operation.Token).ConfigureAwait(false);
             if (result.ErrorCode == AgentCompactionErrorCode.InputTooLarge)
             {
                 // Everything before the latest turn is too long for the

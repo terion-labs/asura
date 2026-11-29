@@ -355,6 +355,11 @@ public sealed partial class AgentChatViewModelTests
         Assert.Equal(141_000, viewModel.ContextUsedTokens);
         Assert.Equal(55.16, viewModel.ContextWindowPercent, precision: 2);
         Assert.Equal("141k / 256k tokens used. Older context compacts automatically.", viewModel.ContextWindowUsageLabel);
+
+        runtime.Snapshot = runtime.Snapshot with { ContextTokensUsed = 275_000, CanCompact = true };
+        runtime.RaiseChanged();
+        Assert.True(viewModel.CompactCommand.CanExecute(null));
+        Assert.Equal("275k tokens used. The working budget is 256k.", viewModel.ContextWindowUsageLabel);
     }
 
     [Fact]

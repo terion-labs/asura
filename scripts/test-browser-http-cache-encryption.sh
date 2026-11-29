@@ -72,11 +72,20 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers(); self.wfile.write(payload)
     def log_message(self, *args): pass
 server = HTTPServer(('127.0.0.1', 0), Handler)
-(root / 'port').write_text(str(server.server_port))
+# Renamed into place, so the port is never read half written.
+(root / 'port.tmp').write_text(str(server.server_port))
+(root / 'port.tmp').rename(root / 'port')
 server.serve_forever()
 PY_SERVER
 server_pid=$!
-for attempt in {1..100}; do [[ -f "${test_dir}/port" ]] && break; sleep 0.05; done
+# A busy runner can take many seconds to start Python (the v0.1.112 release
+# run), so wait as long as the server lives, up to a minute.
+for attempt in {1..1200}; do
+    [[ -f "${test_dir}/port" ]] && break
+    kill -0 "${server_pid}" 2>/dev/null || { echo "The fixture HTTP server exited before it listened." >&2; exit 1; }
+    sleep 0.05
+done
+[[ -f "${test_dir}/port" ]] || { echo "The fixture HTTP server did not listen within a minute." >&2; exit 1; }
 url="http://127.0.0.1:$(cat "${test_dir}/port")/cache-fixture"
 "${app}/Contents/MacOS/SessionCookies" "${test_dir}/state" "${helper}" "${url}"
 python3 - "${test_dir}" <<'PY_VERIFY'

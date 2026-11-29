@@ -30,8 +30,8 @@ export interface Build {
   checksumUrl: string
 }
 
-function build(id: BuildId, os: BuildOs, arch: string, file: Build['file'], fits: string, asset: string): Build {
-  const url = `${releasesUrl}/download/${asset}`
+function build(id: BuildId, os: BuildOs, arch: string, file: Build['file'], fits: string, asset: string, publishedUrl?: string): Build {
+  const url = publishedUrl || `${releasesUrl}/download/${asset}`
   return { id, os, arch, file, fits, url, checksumUrl: `${url}.sha256` }
 }
 
@@ -39,7 +39,9 @@ function linux(cpu: LinuxCpu): Build[] {
   return [
     build(`linux-${cpu}-deb`, 'Linux', cpu, '.deb', 'Debian, Ubuntu', `Asura-linux-${cpu}.deb`),
     build(`linux-${cpu}-rpm`, 'Linux', cpu, '.rpm', 'Fedora, RHEL', `Asura-linux-${cpu}.rpm`),
-    build(`linux-${cpu}-appimage`, 'Linux', cpu, '.AppImage', 'any distribution, updates in-app', `Asura-linux-${cpu}.AppImage`),
+    build(`linux-${cpu}-appimage`, 'Linux', cpu, '.AppImage', 'glibc 2.38+, updates in-app',
+      `Asura-${cpu === 'x64' ? 'x86_64' : 'aarch64'}.AppImage`,
+      cpu === 'x64' ? import.meta.env.VITE_APPIMAGE_X64_URL : import.meta.env.VITE_APPIMAGE_ARM64_URL),
     build(`linux-${cpu}-tar`, 'Linux', cpu, '.tar.gz', 'any distribution', `Asura-linux-${cpu}.tar.gz`),
   ]
 }

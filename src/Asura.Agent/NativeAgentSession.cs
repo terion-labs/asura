@@ -513,6 +513,22 @@ public sealed partial class NativeAgentSession
             cancellationToken);
     }
 
+    internal bool CanCompactManually()
+    {
+        lock (_gate)
+        {
+            return SelectManualCut(_conversation) is not null;
+        }
+    }
+
+    internal ValueTask<AgentCompactionResult> CompactManuallyAsync(
+        IAgentConversationCompactor compactor,
+        CancellationToken cancellationToken) =>
+        CompactSelectedAsync(
+            new CompactionSelection(CompactionSelectionKind.Manual, 0, null),
+            compactor,
+            cancellationToken);
+
     public AgentContextUsage EstimateContextUsage()
     {
         lock (_gate)
@@ -609,6 +625,7 @@ public sealed partial class NativeAgentSession
 
             var cut = selection.Kind switch
             {
+                CompactionSelectionKind.Manual => SelectManualCut(_conversation),
                 CompactionSelectionKind.RetainedTurns => SelectRetainedTurnCut(
                     _conversation,
                     selection.Value),
@@ -778,6 +795,49 @@ public sealed partial class NativeAgentSession
         }
     }
 
+    private static CompactionCut? SelectManualCut(ImmutableArray<AgentMessage> conversation)
+    {
+        var bodyStart = ConversationBodyStart(conversation);
+        for (var index = conversation.Length - 1; index > bodyStart; index--)
+        {
+            if (conversation[index].Role == AgentMessageRole.User)
+            {
+                return new CompactionCut(index, TurnStartIndex: null);
+            }
+        }
+
+        // Within one long turn, keep the last reply (or the tool call and its
+        // results) intact. A previous split may already have summarized its user.
+        var lastAssistant = conversation.Length - 1;
+        while (lastAssistant >= bodyStart && conversation[lastAssistant].Role != AgentMessageRole.Assistant)
+        {
+            lastAssistant--;
+        }
+
+        if (lastAssistant < bodyStart)
+        {
+            return null;
+        }
+
+        var reply = conversation[lastAssistant];
+        const int keep = AgentContextWindowPolicy.DefaultKeepRecentTokens;
+        if (lastAssistant == conversation.Length - 1 && reply.ToolCalls.IsEmpty && EstimateMessageTokens(reply) >= keep)
+        {
+            return new CompactionCut(conversation.Length, TurnStartIndex: null);
+        }
+
+        if (lastAssistant == bodyStart
+            || (!conversation.Any(message => message.Role == AgentMessageRole.Tool)
+                && (reply.Usage?.TotalTokens ?? 0) < keep
+                && conversation.Sum(EstimateMessageTokens) < keep))
+        {
+            return null;
+        }
+
+        return new CompactionCut(lastAssistant,
+            conversation[bodyStart].Role == AgentMessageRole.User ? bodyStart : null);
+    }
+
     private static CompactionCut? SelectRetainedTurnCut(
         ImmutableArray<AgentMessage> conversation,
         int minimumRetainedTurns)
@@ -944,20 +1004,20 @@ public sealed partial class NativeAgentSession
             }
         }
 
+        if (cutIndex == bodyStart)
+        {
+            return null;
+        }
+
+        // A previous split may have folded this turn's user prompt into the
+        // leading summary. Fold the completed exchanges before the cut with it.
         if (conversation[cutIndex].Role == AgentMessageRole.User)
         {
-            if (cutIndex == CountLeadingSystemMessages(conversation))
-            {
-                return null;
-            }
-
             return new CompactionCut(cutIndex, TurnStartIndex: null);
         }
 
         var turnStartIndex = FindTurnStartIndex(conversation, cutIndex, bodyStart);
-        return turnStartIndex < 0
-            ? null
-            : new CompactionCut(cutIndex, turnStartIndex);
+        return new CompactionCut(cutIndex, turnStartIndex < 0 ? null : turnStartIndex);
     }
 
     private static int ConversationBodyStart(
@@ -2076,6 +2136,7 @@ public sealed partial class NativeAgentSession
 
     private enum CompactionSelectionKind
     {
+        Manual,
         RetainedTurns,
         TokenBudget,
         Overflow,

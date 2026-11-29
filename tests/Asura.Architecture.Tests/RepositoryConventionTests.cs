@@ -512,14 +512,18 @@ public sealed partial class RepositoryConventionTests
         Assert.Contains("--transform \"s,^asura,Asura-${version}-${rid},\"", linuxPackaging, StringComparison.Ordinal);
         Assert.Contains("deb=\"${output_dir}/Asura-${rid}.deb\"", linuxPackaging, StringComparison.Ordinal);
         Assert.Contains("rpm=\"${output_dir}/Asura-${rid}.rpm\"", linuxPackaging, StringComparison.Ordinal);
-        Assert.Contains("appimage=\"${output_dir}/Asura-${rid}.AppImage\"", linuxPackaging, StringComparison.Ordinal);
+        Assert.Contains("appimage=\"${output_dir}/Asura-${rpm_arch}.AppImage\"", linuxPackaging, StringComparison.Ordinal);
         foreach (var rid in new[] { "linux-x64", "linux-arm64" })
         {
-            foreach (var extension in new[] { ".tar.gz", ".deb", ".rpm", ".AppImage" })
+            foreach (var extension in new[] { ".tar.gz", ".deb", ".rpm" })
             {
                 Assert.Contains($"linux/Asura-{rid}{extension}\"", workflow, StringComparison.Ordinal);
                 Assert.Contains($"linux/Asura-{rid}{extension}.sha256\"", workflow, StringComparison.Ordinal);
             }
+
+            var arch = rid == "linux-x64" ? "x86_64" : "aarch64";
+            Assert.Contains($"linux/Asura-{arch}.AppImage\"", workflow, StringComparison.Ordinal);
+            Assert.Contains($"linux/Asura-{arch}.AppImage.sha256\"", workflow, StringComparison.Ordinal);
 
             // The AppImage updates itself from the Velopack full package and
             // channel feed, published under the names the updater asks for.

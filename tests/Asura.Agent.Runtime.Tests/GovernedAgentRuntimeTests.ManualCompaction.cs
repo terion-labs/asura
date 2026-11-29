@@ -6,6 +6,32 @@ namespace Asura.Agent.Runtime.Tests;
 public sealed partial class GovernedAgentRuntimeTests
 {
     [Fact]
+    public async Task OversizedSingleTurnCanBeCompactedAfterStopAndTheNextSendUsesItsSummary()
+    {
+        var provider = new ProviderRound((call, _) => call == 1
+            ? [
+                new AgentProviderEvent.ResponseStarted(),
+                new AgentProviderEvent.TextDelta("Work finished."),
+                new AgentProviderEvent.Usage(new AgentTokenUsage(274_000, 1_000)),
+                new AgentProviderEvent.ResponseCompleted(AgentProviderStopReason.EndTurn),
+            ]
+            : ProviderRound.Answer(call == 2 ? "Summary of the earlier request." : "Continued."));
+        await using var fixture = new RuntimeFixture(provider);
+        fixture.ProviderResolver.Binding.ContextWindowTokenLimit = 1_000_000;
+        Assert.True((await fixture.Runtime.SendAsync(fixture.Prompt("Do the work"), CancellationToken.None)).IsSuccess);
+        Assert.True((await fixture.Runtime.StopAsync(CancellationToken.None)).WasRunning);
+        Assert.True(fixture.Runtime.Snapshot.CanCompact);
+
+        var compacted = await fixture.Runtime.CompactAsync(CancellationToken.None);
+
+        Assert.True(compacted.IsSuccess, compacted.Message);
+        Assert.True(fixture.Runtime.Snapshot.ContextTokensUsed < 275_000);
+        Assert.Equal(2, fixture.Runtime.Snapshot.Messages.Count);
+        Assert.True((await fixture.Runtime.SendAsync(fixture.Prompt("Continue"), CancellationToken.None)).IsSuccess);
+        Assert.Contains(provider.Requests.Last().Messages, message => message.Role == AgentMessageRole.Summary);
+    }
+
+    [Fact]
     public async Task ManualCompactionExcludesOtherMutationsAndCancellationReleasesTheConversation()
     {
         using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(15));

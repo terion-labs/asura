@@ -671,42 +671,11 @@ public sealed partial class GovernedAgentRuntime :
                     "Wait for the current provider, panel action, or policy change to finish.");
             }
 
-            if (_snapshot.State == GovernedAgentState.Cancelled)
+            if (!TryResumeStoppedConversationUnsafe())
             {
-                if (_session is not { } stoppedSession
-                    || stoppedSession.Snapshot().Conversation.Length == 0)
-                {
-                    return Failure(
-                        "agent_run_stopped",
-                        "The stopped conversation could not be resumed safely.");
-                }
-
-                try
-                {
-                    _restoredSession = stoppedSession.CreateReadyContinuation(
-                        AgentRunId.New());
-                }
-                catch (ArgumentException)
-                {
-                    // Thrown out of the send, it lost the message unseen.
-                    return Failure(
-                        "agent_run_stopped",
-                        "The stopped conversation could not be resumed safely.");
-                }
-                _session = null;
-                _externalRun = false;
-                _agent = null;
-                _runRegistered = false;
-                _pinnedScopeBindings = [];
-                _pinnedGraphStructure = [];
-                _pinnedAgentTools = [];
-                _snapshot = _snapshot with
-                {
-                    State = GovernedAgentState.Ready,
-                    RunId = null,
-                    SelectedConversationRunId = _restoredSession.RunId,
-                    Status = "Resuming the conversation…",
-                };
+                return Failure(
+                    "agent_run_stopped",
+                    "The stopped conversation could not be resumed safely.");
             }
 
             if (_snapshot.State == GovernedAgentState.Failed)
@@ -5282,6 +5251,48 @@ public sealed partial class GovernedAgentRuntime :
             // Retention may reclaim it only after both revocation and this drain.
             await ReleaseHistoryRetentionAsync().ConfigureAwait(false);
         }
+    }
+
+    private bool TryResumeStoppedConversationUnsafe()
+    {
+        if (_snapshot.State != GovernedAgentState.Cancelled)
+        {
+            return true;
+        }
+
+        var stoppedSession = _session ?? _restoredSession;
+        if (stoppedSession is null || stoppedSession.Snapshot().Conversation.Length == 0)
+        {
+            return false;
+        }
+
+        try
+        {
+            _restoredSession = stoppedSession.CreateReadyContinuation(
+                AgentRunId.New());
+        }
+        catch (ArgumentException)
+        {
+            return false;
+        }
+
+        _restoredSession.ChatTextProtection = _chatSecrets;
+        _session = null;
+        _externalRun = false;
+        _agent = null;
+        _runRegistered = false;
+        _pinnedScopeBindings = [];
+        _pinnedGraphStructure = [];
+        _pinnedAgentTools = [];
+        _snapshot = _snapshot with
+        {
+            State = GovernedAgentState.Ready,
+            RunId = null,
+            SelectedConversationRunId = _restoredSession.RunId,
+            Status = "Resuming the conversation…",
+        };
+
+        return true;
     }
 
     private ActorDescriptor GetOrCreateAgent()

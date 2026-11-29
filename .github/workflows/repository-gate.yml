@@ -344,8 +344,10 @@ jobs:
       matrix:
         include:
           - rid: linux-x64
+            arch: x86_64
             runner: ubuntu-24.04
           - rid: linux-arm64
+            arch: aarch64
             runner: ubuntu-24.04-arm
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 120
@@ -380,17 +382,19 @@ jobs:
           key: >-
             desktop-automation-${{ matrix.rid }}-${{ hashFiles(
               'scripts/build-agent-desktop.sh',
+              'scripts/build-linux-baseline.sh',
+              'scripts/linux-payloads.Dockerfile*',
               'native/agent-desktop/**',
               'licenses/native-desktop-automation-components.json') }}
       - name: Build verified desktop automation payload
         if: steps.desktop-automation-cache.outputs.cache-hit != 'true'
         shell: bash
-        run: ./scripts/build-agent-desktop.sh --rid "${{ matrix.rid }}"
+        run: ./scripts/build-linux-baseline.sh "${{ matrix.rid }}" agent-desktop "native/artifacts/${{ matrix.rid }}/agent-desktop"
       - name: Install the package builders
         run: |
           sudo apt-get update
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-            rpm desktop-file-utils appstream squashfs-tools
+            rpm desktop-file-utils appstream squashfs-tools dbus-daemon gnome-keyring
       - name: Restore the pinned Velopack tool that builds the AppImage
         run: dotnet tool restore
       - name: Restore the locked dependency graph for ${{ matrix.rid }}
@@ -446,7 +450,7 @@ jobs:
             Asura-${{ matrix.rid }}.tar.gz \
             Asura-${{ matrix.rid }}.deb \
             Asura-${{ matrix.rid }}.rpm \
-            Asura-${{ matrix.rid }}.AppImage \
+            Asura-${{ matrix.arch }}.AppImage \
             "sh.asura-${version}-${{ matrix.rid }}-stable-full.nupkg" \
             releases.${{ matrix.rid }}-stable.json; do
             test -f "${distribution}/${name}"
@@ -462,7 +466,10 @@ jobs:
           # shows the same tree a mount would.
           unpack="${RUNNER_TEMP}/asura-appimage-unpack"
           mkdir -p "${unpack}"
-          (cd "${unpack}" && "${ASURA_LINUX_DISTRIBUTION}/Asura-${{ matrix.rid }}.AppImage" --appimage-extract >/dev/null)
+          image="${ASURA_LINUX_DISTRIBUTION}/Asura-${{ matrix.arch }}.AppImage"
+          (cd "${unpack}" && "${image}" --appimage-extract >/dev/null)
+          python3 scripts/check-appimage-runtime.py "${image}" "${unpack}/squashfs-root"
+          ./scripts/check-appimage-keyring.sh "${unpack}/squashfs-root/usr/bin/secret-service/secret-tool"
           app="${unpack}/squashfs-root/usr/bin"
           test -x "${app}/Asura"
           test -f "${app}/libcef.so"
@@ -702,11 +709,12 @@ jobs:
           cd "${RUNNER_TEMP}/asura-release-artifacts/linux"
           version="${ASURA_RELEASE_TAG#v}"
           for rid in linux-x64 linux-arm64; do
+            case "${rid}" in linux-x64) arch=x86_64 ;; linux-arm64) arch=aarch64 ;; esac
             for name in \
               "Asura-${rid}.tar.gz" \
               "Asura-${rid}.deb" \
               "Asura-${rid}.rpm" \
-              "Asura-${rid}.AppImage" \
+              "Asura-${arch}.AppImage" \
               "sh.asura-${version}-${rid}-stable-full.nupkg" \
               "releases.${rid}-stable.json"; do
               test -f "${name}"
@@ -911,10 +919,10 @@ jobs:
             "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-x64.rpm.sha256" \
             "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-arm64.rpm" \
             "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-arm64.rpm.sha256" \
-            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-x64.AppImage" \
-            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-x64.AppImage.sha256" \
-            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-arm64.AppImage" \
-            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-arm64.AppImage.sha256" \
+            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-x86_64.AppImage" \
+            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-x86_64.AppImage.sha256" \
+            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-aarch64.AppImage" \
+            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-aarch64.AppImage.sha256" \
             "${ASURA_RELEASE_ARTIFACTS}/linux/sh.asura-${RELEASE_VERSION}-linux-x64-stable-full.nupkg" \
             "${ASURA_RELEASE_ARTIFACTS}/linux/sh.asura-${RELEASE_VERSION}-linux-x64-stable-full.nupkg.sha256" \
             "${ASURA_RELEASE_ARTIFACTS}/linux/sh.asura-${RELEASE_VERSION}-linux-arm64-stable-full.nupkg" \

@@ -1161,11 +1161,13 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public bool HasCompactUnavailableReason => CompactUnavailableReason.Length > 0;
 
-    public string ContextWindowUsageLabel => HasContextWindow
-        ? $"{FormatTokenCount(ContextUsedTokens)} / {FormatTokenCount(ContextEffectiveLimit)} tokens used"
-            + (SelectedModel?.ContextWindowTokens is null ? " · Local working budget; model limit unavailable" : string.Empty)
-            + ". Older context compacts automatically."
-        : string.Empty;
+    public string ContextWindowUsageLabel => !HasContextWindow
+        ? string.Empty
+        : ContextUsedTokens > ContextEffectiveLimit
+            ? $"{FormatTokenCount(ContextUsedTokens)} tokens used. The working budget is {FormatTokenCount(ContextEffectiveLimit)}."
+            : $"{FormatTokenCount(ContextUsedTokens)} / {FormatTokenCount(ContextEffectiveLimit)} tokens used"
+                + (SelectedModel?.ContextWindowTokens is null ? " · Local working budget; model limit unavailable" : string.Empty)
+                + ". Older context compacts automatically.";
 
     public string ModelSearch
     {

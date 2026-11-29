@@ -82,15 +82,17 @@ sudo dnf install ./Asura-linux-x64.rpm
 
 Both packages install the app under `/opt/asura`, put `asura` on the `PATH`, add Asura to the application menu, pull in the libraries it needs, and install Chromium's sandbox helper setuid root, which the browser panel requires on kernels that restrict unprivileged user namespaces (Ubuntu 24.04 and later do by default). Start Asura from the menu or with `asura`; `asura open PATH` opens a folder straight into a workspace. Remove it with `sudo apt remove asura` or `sudo dnf remove asura`.
 
-**AppImage, for any distribution:**
+**AppImage for glibc 2.38 or newer**
 
 ```bash
-curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-linux-x64.AppImage
-chmod +x Asura-linux-x64.AppImage
-./Asura-linux-x64.AppImage
+curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-x86_64.AppImage
+chmod +x Asura-x86_64.AppImage
+./Asura-x86_64.AppImage
 ```
 
-The AppImage needs FUSE (the `fuse3` package most desktops already have) and the same libraries the packages pull in, listed under the portable archive below. It updates itself: Settings, About, Check for Updates downloads the next release and replaces the file in place, so keep it somewhere you can write to. It adds nothing to the application menu or the `PATH`; AppImageLauncher or Gear Lever can integrate it, and `ln -s "$PWD/Asura-linux-x64.AppImage" ~/.local/bin/asura` gives you the `asura` command.
+Use `Asura-aarch64.AppImage` on 64-bit Arm. The AppImage bundles the Secret Service client and its libraries. First launch needs an unlocked keyring on your desktop D-Bus session. Earlier releases such as v0.1.109 use the names `Asura-linux-x64.AppImage` and `Asura-linux-arm64.AppImage` and require an installed `secret-tool`.
+
+The AppImage needs FUSE (the `fuse3` package most desktops already have) and the same libraries the packages pull in, listed under the portable archive below. It updates itself: Settings, About, Check for Updates downloads the next release and replaces the file in place, so keep it somewhere you can write to. It adds nothing to the application menu or the `PATH`; AppImageLauncher or Gear Lever can integrate it, and `ln -s "$PWD/Asura-x86_64.AppImage" ~/.local/bin/asura` gives you the `asura` command.
 
 A mounted AppImage cannot carry the setuid sandbox helper, so its browser panel needs unprivileged user namespaces. Ubuntu 24.04 and later restrict those by default, and the browser panel says so instead of starting. Either use the `.deb`, or allow user namespaces for Asura's executable with an AppArmor profile:
 

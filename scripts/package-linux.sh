@@ -37,13 +37,14 @@ Packages a self-contained `dotnet publish` output of src/Asura.Desktop into
   Asura-<rid>.tar.gz    the portable archive, unpacking to Asura-<version>-<rid>/
   Asura-<rid>.deb       for Debian 13, Ubuntu 24.04 and newer
   Asura-<rid>.rpm       for Fedora 39, RHEL 10 and newer
-  Asura-<rid>.AppImage  for any distribution, with in-app updates, plus the
+  Asura-<arch>.AppImage for glibc 2.38+ desktops, with in-app updates, plus the
                         Velopack full package and channel feed it updates from
 each with a .sha256 file beside it, in the output directory.
 
 The AppImage is built with the repository's pinned Velopack tool through the
 repository SDK (./.dotnet/dotnet, or ASURA_DOTNET); Velopack needs a version
-of 0.0.1 or higher and mksquashfs on the PATH.
+of 0.0.1 or higher and mksquashfs on the PATH. Docker builds the bundled
+Secret Service client for the target architecture.
 
 The publish must have been made with -p:DebugType=None -p:DebugSymbols=false
 and a stripped CEF payload (scripts/build-cef-runtime.sh does that), which
@@ -398,6 +399,8 @@ cp -a "${stage}${install_root}/." "${appimage_pack}/"
 # make the app and Chromium trust a helper that cannot gain root; the
 # AppImage's browser runs in the namespace sandbox or not at all.
 chmod 0755 "${appimage_pack}/chrome-sandbox"
+mkdir -m 0755 "${appimage_pack}/secret-service"
+"${script_dir}/build-linux-baseline.sh" "${rid}" secret-tool "${appimage_pack}/secret-service"
 cat > "${appimage_pack}/distribution.json" <<EOF
 {
   "schemaVersion": 1,
@@ -428,7 +431,7 @@ chmod 0644 "${appimage_pack}/distribution.json"
 )
 # The AppImage name carries no version either; the full package and feed
 # keep Velopack's names, which the updater in a running copy asks for.
-appimage="${output_dir}/Asura-${rid}.AppImage"
+appimage="${output_dir}/Asura-${rpm_arch}.AppImage"
 full_package="${package_id}-${version}-${channel}-full.nupkg"
 feed="releases.${channel}.json"
 for expected in "${package_id}-${channel}.AppImage" "${full_package}" "${feed}"; do

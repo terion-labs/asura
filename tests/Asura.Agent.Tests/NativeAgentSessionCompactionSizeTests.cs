@@ -34,6 +34,23 @@ public sealed partial class NativeAgentSessionTests
         Assert.True((await session.RunTurnAsync("Continue", [], TextProvider("Continued"), CancellationToken.None)).Succeeded);
     }
 
+    [Fact]
+    public async Task ManualCompactionCanFoldAnOversizedReplyLeftAfterAnEarlierSplit()
+    {
+        var session = CreateSession([
+            new AgentMessage(AgentMessageRole.Summary, "Earlier work"),
+            new AgentMessage(AgentMessageRole.Assistant, new string('a', 96_000)),
+        ]);
+        var transcript = session.Snapshot().Transcript;
+        var compactor = new ImmediateCompactor(new AgentMessage(AgentMessageRole.Summary, "Completed work"));
+
+        Assert.True(session.CanCompactManually());
+        Assert.True((await session.CompactManuallyAsync(compactor, CancellationToken.None)).Succeeded);
+        Assert.False(session.CanCompactManually());
+        Assert.Equal(transcript.ToArray(), session.Snapshot().Transcript.ToArray());
+        Assert.True((await session.RunTurnAsync("Continue", [], TextProvider("Done"), CancellationToken.None)).Succeeded);
+    }
+
     [Theory]
     [InlineData(false)]
     [InlineData(true)]

@@ -203,6 +203,12 @@ public sealed class LinuxSecretServiceSecretVault : ISecretVault
             return File.Exists(fullPath) ? fullPath : null;
         }
 
+        var bundled = Path.Combine(AppContext.BaseDirectory, "secret-service", "secret-tool");
+        if (File.Exists(bundled))
+        {
+            return bundled;
+        }
+
         var path = Environment.GetEnvironmentVariable("PATH");
         if (string.IsNullOrWhiteSpace(path))
         {

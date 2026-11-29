@@ -7,6 +7,10 @@ on:
       - "website/**"
       - ".github/workflows/website.yml"
   workflow_dispatch:
+  workflow_run:
+    workflows: [Repository gate]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
@@ -17,7 +21,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:
@@ -37,6 +41,17 @@ jobs:
           cache-dependency-path: website/pnpm-lock.yaml
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
+      - name: Resolve the published AppImage filenames
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          release="$(gh release view --repo "$GITHUB_REPOSITORY" --json assets)"
+          for arch in x86_64 aarch64; do
+            case "$arch" in x86_64) cpu=x64 ;; aarch64) cpu=arm64 ;; esac
+            url="$(jq -er --arg current "Asura-$arch.AppImage" --arg legacy "Asura-linux-$cpu.AppImage" '
+              [.assets[] | select(.name == $current or .name == $legacy)] | first.url' <<< "$release")"
+            echo "VITE_APPIMAGE_${cpu^^}_URL=$url" >> "$GITHUB_ENV"
+          done
       - name: Generate static site
         run: pnpm generate
         env:
