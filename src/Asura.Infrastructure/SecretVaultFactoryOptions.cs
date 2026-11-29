@@ -8,6 +8,8 @@ public sealed record SecretVaultFactoryOptions
 
     public string? DataDirectory { get; init; }
 
+    public LocalVaultKey? LocalKey { get; init; }
+
     public string? LinuxSecretToolPath { get; init; }
 
     public SecretVaultPlatform Platform { get; init; } = SecretVaultPlatform.Automatic;

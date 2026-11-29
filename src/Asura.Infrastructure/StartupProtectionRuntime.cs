@@ -41,6 +41,9 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
     private readonly object _gate = new();
     private readonly ISecretVault _vault;
     private readonly string _path;
+    private readonly LocalVaultKey? _localKey;
+    private volatile bool _localReady;
+    private int _openingLocalVault;
     private readonly TimeProvider _timeProvider;
     private ProtectionFile? _state;
     private bool _locked;
@@ -55,11 +58,13 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
     {
         _vault = vault ?? throw new ArgumentNullException(nameof(vault));
         ArgumentException.ThrowIfNullOrWhiteSpace(dataDirectory);
-        _path = Path.Combine(Path.GetFullPath(dataDirectory), FileName);
+        _localKey = (vault as PassphraseSecretVault)?.Key;
+        _path = Path.Combine(Path.GetFullPath(dataDirectory),
+            _localKey is null ? string.Empty : LocalVaultKey.DirectoryName, FileName);
         _timeProvider = timeProvider ?? TimeProvider.System;
         _encryption = encryption;
-        _state = Read();
-        _locked = _state is not null;
+        _state = _localKey is null ? Read() : ReadLocal();
+        _locked = _localKey is not null || _state is not null;
         _encryption?.Changed += OnEncryptionChanged;
     }
 
@@ -84,7 +89,10 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         }
     }
 
-    public bool IsEnabled => _state is not null;
+    public bool RequiresPassphrase => _localKey is not null;
+    public string? UnlockError { get; private set; }
+    public bool NeedsEnrollment => RequiresPassphrase && _state is null;
+    public bool IsEnabled => RequiresPassphrase || _state is not null;
 
     public bool IsLocked
     {
@@ -124,6 +132,11 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         string pin,
         CancellationToken cancellationToken)
     {
+        if (RequiresPassphrase)
+        {
+            return await OpenLocalAsync(pin, enroll: true, cancellationToken).ConfigureAwait(false);
+        }
+
         if (Requirement(pin) is { } refused)
         {
             return refused;
@@ -189,6 +202,11 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         string pin,
         CancellationToken cancellationToken)
     {
+        if (RequiresPassphrase)
+        {
+            return null;
+        }
+
         var state = _state;
         if (state is null || _encryption?.ExportKeys() is null)
         {
@@ -279,6 +297,11 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         string pin,
         CancellationToken cancellationToken)
     {
+        if (RequiresPassphrase)
+        {
+            return "Startup protection is required for a local vault.";
+        }
+
         if (_state is null)
         {
             return null;
@@ -333,6 +356,12 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         string pin,
         CancellationToken cancellationToken)
     {
+        if (RequiresPassphrase)
+        {
+            UnlockError = await OpenLocalAsync(pin, enroll: false, cancellationToken).ConfigureAwait(false);
+            return UnlockError is null;
+        }
+
         var state = _state;
         if (state is null)
         {
@@ -385,28 +414,33 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
             }
             else
             {
-                var attempts = state.FailedAttempts + 1;
-                // 30s after the free allowance, doubling per miss, capped at
-                // an hour: enough to make guessing hopeless, never enough to
-                // lock the owner out for good.
-                var delay = attempts <= FreeAttempts
-                    ? (TimeSpan?)null
-                    : TimeSpan.FromSeconds(Math.Min(
-                        3600,
-                        30 * Math.Pow(2, Math.Min(attempts - FreeAttempts - 1, 7))));
-                _state = state with
-                {
-                    FailedAttempts = attempts,
-                    RetryAfterUtc = delay is null
-                        ? null
-                        : _timeProvider.GetUtcNow() + delay,
-                };
-                Write(_state);
+                RecordMiss(state);
             }
         }
 
         Changed?.Invoke(this, EventArgs.Empty);
         return matches;
+    }
+
+    private void RecordMiss(ProtectionFile state)
+    {
+        var attempts = state.FailedAttempts + 1;
+        // 30s after the free allowance, doubling per miss, capped at
+        // an hour: enough to make guessing hopeless, never enough to
+        // lock the owner out for good.
+        var delay = attempts <= FreeAttempts
+            ? (TimeSpan?)null
+            : TimeSpan.FromSeconds(Math.Min(
+                3600,
+                30 * Math.Pow(2, Math.Min(attempts - FreeAttempts - 1, 7))));
+        _state = state with
+        {
+            FailedAttempts = attempts,
+            RetryAfterUtc = delay is null
+                ? null
+                : _timeProvider.GetUtcNow() + delay,
+        };
+        Write(_state);
     }
 
     public void UnlockAuthenticated()
@@ -415,7 +449,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         // encryption keys wait sealed, only the PIN opens anything, and
         // lifting the curtain without them would start a profile that
         // cannot read its own database.
-        if (_encryption is { AwaitingUnlock: true })
+        if (_encryption is { AwaitingUnlock: true } || (RequiresPassphrase && !_localReady))
         {
             return;
         }
@@ -560,6 +594,12 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
 
     private void Write(ProtectionFile file)
     {
+        if (RequiresPassphrase)
+        {
+            WriteLocal(file, overwrite: true);
+            return;
+        }
+
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(_path)!);
@@ -590,7 +630,8 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         long? LockTimeoutSeconds,
         int FailedAttempts,
         DateTimeOffset? RetryAfterUtc,
-        string? WrappedKeys = null);
+        string? WrappedKeys = null,
+        string? WrappedVaultKey = null);
 
     [JsonSerializable(typeof(ProtectionFile))]
     private sealed partial class StartupProtectionJsonContext : JsonSerializerContext;

@@ -16,14 +16,19 @@ namespace Asura.Core;
 /// </summary>
 public static class PlatformTerms
 {
-    /// <summary>The secret store's name on this host, such as "Keychain".</summary>
-    public static string SecretStore { get; } = SecretStoreFor(HostPlatform.Current);
+    // A desktop process owns one profile. Select its store before constructing
+    // any views, including XAML controls that read these labels once.
+    public static void UseLocalVaultForThisProcess() => _usesLocalVault = true;
+
+    private static bool _usesLocalVault;
+
+    public static string SecretStore => _usesLocalVault ? "the local vault" : SecretStoreFor(HostPlatform.Current);
 
     /// <summary>A checkbox or button label, such as "Save in Keychain".</summary>
-    public static string SaveInSecretStore { get; } = SaveInSecretStoreFor(HostPlatform.Current);
+    public static string SaveInSecretStore => $"Save in {SecretStore}";
 
     /// <summary>A status line, such as "Stored in Keychain".</summary>
-    public static string StoredInSecretStore { get; } = StoredInSecretStoreFor(HostPlatform.Current);
+    public static string StoredInSecretStore => $"Stored in {SecretStore}";
 
     public static string SecretStoreFor(HostOperatingSystem host) => host switch
     {

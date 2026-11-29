@@ -29,6 +29,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
     private readonly DispatcherTimer? _idleTimer;
     private DateTimeOffset _lastActivity = DateTimeOffset.UtcNow;
     private bool _busy;
+    private bool _unlocking;
     private string? _statusDetail;
     private string _newPin = string.Empty;
     private string _newPinConfirmation = string.Empty;
@@ -73,8 +74,20 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
 
     public bool IsEncryptionSupported => _encryption?.IsSupported ?? false;
 
+    public bool CanChangeEncryption => IsEncryptionSupported && !UsesLocalVault;
+    public bool UsesLocalVault => _protection?.RequiresPassphrase == true;
+    public bool CanDisableProtection => IsProtectionEnabled && !UsesLocalVault;
+    public bool NeedsVaultEnrollment => _protection?.NeedsEnrollment == true;
+    public string LockHeading => NeedsVaultEnrollment ? "Protect your local vault" : "Asura is locked";
+    public string LockAction => NeedsVaultEnrollment ? "Create encrypted vault" : "Unlock";
+    public string LockPrompt => NeedsVaultEnrollment
+        ? $"Asura couldn’t reach {PlatformTerms.SecretStoreFor(HostPlatform.Current)}. Choose a passphrase of at least 12 characters to encrypt this workspace’s credentials. If you lose it, they cannot be recovered."
+        : UsesLocalVault ? "Enter your passphrase to unlock the local vault." : "Enter your PIN to continue.";
+    public string CredentialLabel => UsesLocalVault ? "Vault passphrase" : "Unlock PIN";
+
     public string EncryptionAvailability => _encryption switch
     {
+        _ when UsesLocalVault => "Your vault passphrase protects the encryption keys. Startup protection and encryption are required for this workspace.",
         null => "Application encryption isn’t available in this version of Asura.",
         { IsSupported: false } unsupported => unsupported.UnsupportedReason
             ?? "Application encryption isn’t available in this version of Asura.",
@@ -287,16 +300,48 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
             return;
         }
 
-        var unlocked = await _protection.TryUnlockAsync(UnlockPin, CancellationToken.None);
-        UnlockPin = string.Empty;
-        UnlockStatus = unlocked
-            ? null
-            : _protection.RetryDelaySeconds > 0
-                ? $"That PIN was refused. Wait {_protection.RetryDelaySeconds}s before the next attempt."
-                : "That PIN was refused.";
-        if (unlocked)
+        if (_unlocking)
         {
-            NoteActivity();
+            return;
+        }
+
+        _unlocking = true;
+        try
+        {
+            if (NeedsVaultEnrollment)
+            {
+                if (!string.Equals(UnlockPin, NewPinConfirmation, StringComparison.Ordinal))
+                {
+                    UnlockStatus = "The passphrases don’t match.";
+                    return;
+                }
+                UnlockStatus = await _protection.EnableAsync(UnlockPin, CancellationToken.None);
+                if (UnlockStatus is null)
+                {
+                    UnlockPin = NewPinConfirmation = string.Empty;
+                    NoteActivity();
+                }
+                return;
+            }
+            var unlocked = await _protection.TryUnlockAsync(UnlockPin, CancellationToken.None);
+            UnlockPin = string.Empty;
+            UnlockStatus = unlocked
+                ? null
+                : _protection.RetryDelaySeconds > 0
+                    ? $"Wait {_protection.RetryDelaySeconds}s before the next attempt."
+                    : _protection.UnlockError ?? "That PIN was refused.";
+            if (unlocked)
+            {
+                NoteActivity();
+            }
+        }
+        catch (Exception error) when (error is IOException or UnauthorizedAccessException or System.Security.Cryptography.CryptographicException or FormatException)
+        {
+            UnlockStatus = "Asura couldn’t open or save the vault. Check the profile files and try again.";
+        }
+        finally
+        {
+            _unlocking = false;
         }
     }
 
@@ -350,6 +395,12 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
         OnPropertyChanged(nameof(ShowProtectionControls));
         OnPropertyChanged(nameof(SelectedLockTimeout));
         OnPropertyChanged(nameof(IsLocked));
+        OnPropertyChanged(nameof(NeedsVaultEnrollment));
+        OnPropertyChanged(nameof(CanDisableProtection));
+        OnPropertyChanged(nameof(CanUseBiometrics));
+        OnPropertyChanged(nameof(LockHeading));
+        OnPropertyChanged(nameof(LockAction));
+        OnPropertyChanged(nameof(LockPrompt));
     }
 
     public sealed record LockTimeoutOption(string Label, long Minutes)

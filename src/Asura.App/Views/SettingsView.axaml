@@ -1367,10 +1367,10 @@
               <controls:SettingsGroup Heading="Application security">
                 <controls:SettingRow
                     Label="Enable app encryption"
-                    Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Encrypts everything Asura writes: the configuration database, the preview cache, and saved browser sessions. The keys are random and kept only in {0}. Turning this off deletes saved browser sessions instead of storing them unencrypted; browser profiles still work until you quit but are not restored. This protects data on disk; it does not lock the running app.'}">
+                    Description="Encrypts the configuration database, preview cache, and saved browser sessions. Turning encryption off removes saved browser sessions.">
                   <ToggleSwitch VerticalAlignment="Center"
                       IsChecked="{Binding ApplicationSecurityEditor.IsEncryptionEnabled}"
-                      IsEnabled="{Binding ApplicationSecurityEditor.IsEncryptionSupported}"
+                      IsEnabled="{Binding ApplicationSecurityEditor.CanChangeEncryption}"
                       AutomationProperties.Name="Enable app encryption" />
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
@@ -1385,7 +1385,7 @@
               </controls:SettingsGroup>
               <controls:SettingsGroup
                   Heading="Startup protection"
-                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Asks for a PIN when Asura opens and whenever the lock timeout passes. The PIN itself is never stored: Asura keeps only a check value made with a random key kept in {0}, and each wrong guess doubles the wait, even across restarts. This locks the window; app encryption above protects the data.'}"
+                  Description="Locks Asura on startup and after the selected idle timeout."
                   ControlWidth="300">
                 <controls:SettingRow
                     Label="Choose a PIN"
@@ -1413,11 +1413,15 @@
                       SelectedItem="{Binding ApplicationSecurityEditor.SelectedLockTimeout}"
                       AutomationProperties.Name="Lock timeout" />
                 </controls:SettingRow>
+                <controls:SettingRow Label="Local vault" IsVisible="{Binding ApplicationSecurityEditor.UsesLocalVault}">
+                  <Button Classes="SecondaryButton" Content="Lock Now" Click="OnLockNowClick"
+                      AutomationProperties.Name="Lock local vault" />
+                </controls:SettingRow>
                 <controls:SettingRow
                     Label="Current PIN"
                     Description="Confirm it to lock the app now or to turn protection off."
                     IsStacked="True"
-                    IsVisible="{Binding ApplicationSecurityEditor.ShowProtectionControls}">
+                    IsVisible="{Binding ApplicationSecurityEditor.CanDisableProtection}">
                   <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <TextBox PasswordChar="●" PlaceholderText="Current PIN"
                         Text="{Binding ApplicationSecurityEditor.CurrentPin}"

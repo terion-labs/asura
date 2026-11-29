@@ -5,4 +5,5 @@ public enum SecretVaultPersistenceKind
     None,
     MemoryOnly,
     OsProtectedPersistent,
+    PassphraseProtectedPersistent,
 }

@@ -97,6 +97,7 @@ public sealed record NetworkCredentialOption(
 
     private string PersistenceLabel => Persistence switch
     {
+        SecretVaultPersistenceKind.PassphraseProtectedPersistent => "Passphrase-protected vault",
         SecretVaultPersistenceKind.OsProtectedPersistent => PlatformTerms.SecretStore,
         SecretVaultPersistenceKind.MemoryOnly => "This session",
         _ => "Storage unavailable",

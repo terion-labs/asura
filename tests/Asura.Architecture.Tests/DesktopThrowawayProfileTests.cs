@@ -1,5 +1,6 @@
 using System.Reflection;
 using Asura.App;
+using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.ConnectionBackend;
 using Asura.Core;
@@ -11,6 +12,47 @@ namespace Asura.Architecture.Tests;
 
 public sealed class DesktopThrowawayProfileTests
 {
+    [Fact]
+    public async Task Desktop_enrolls_through_the_lock_screen_only_for_a_fresh_profile()
+    {
+        using var root = PrivateRoot.Create();
+        var profile = DesktopProfileConfiguration.FromCommandLine([DesktopProfileConfiguration.ThrowawaySwitch, root.Path], false);
+        var data = profile.Data;
+        Assert.True(DesktopVaultSelection.CanOpenLocalVault(data.DataDirectory, data.DatabasePath));
+        Directory.CreateDirectory(data.DataDirectory);
+        var oldMetadata = Path.Combine(data.DataDirectory, "old.gsmeta");
+        await File.WriteAllTextAsync(oldMetadata, "existing credential");
+        Assert.False(DesktopVaultSelection.CanOpenLocalVault(data.DataDirectory, data.DatabasePath));
+        File.Delete(oldMetadata);
+
+        await using var services = DesktopComposition.CreateServiceProvider(profile, localVault: true);
+        var protection = services.GetRequiredService<IStartupProtection>();
+        var encryption = services.GetRequiredService<ApplicationEncryptionRuntime>();
+        await encryption.InitializeAsync(false, default);
+        var editor = new ApplicationSecurityEditorViewModel(encryption, protection);
+        Assert.True(editor.IsLocked);
+        Assert.False(editor.CanChangeEncryption);
+        Assert.True(editor.NeedsVaultEnrollment);
+        Assert.Contains("cannot be recovered", editor.LockPrompt, StringComparison.Ordinal);
+        Assert.Throws<InvalidOperationException>(() => services.GetRequiredService<SqliteStorageOptions>().PasswordProvider!());
+        editor.UnlockPin = "morning light through glass";
+        editor.NewPinConfirmation = "different passphrase";
+        await editor.TryUnlockAsync();
+        Assert.True(editor.IsLocked);
+        Assert.False(File.Exists(data.DatabasePath));
+        editor.NewPinConfirmation = editor.UnlockPin;
+        await editor.TryUnlockAsync();
+        Assert.False(editor.IsLocked);
+        Assert.False(editor.CanDisableProtection);
+        Assert.Empty(editor.UnlockPin);
+        Assert.Empty(editor.NewPinConfirmation);
+        Assert.True(await DesktopVaultSelection.RequiresLocalVaultAsync(profile));
+        Assert.Equal(SecretVaultPersistenceKind.PassphraseProtectedPersistent,
+            services.GetRequiredService<ISecretVault>().Availability.Persistence);
+        editor.LockNow();
+        Assert.True(editor.IsLocked);
+    }
+
     [Theory]
     [InlineData(false)]
     [InlineData(true)]

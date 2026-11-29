@@ -11,16 +11,19 @@ public static class PlatformSecretVaultFactory
         ArgumentException.ThrowIfNullOrWhiteSpace(options.ServiceName);
 
         var platform = ResolvePlatform(options.Platform);
-        ISecretVault vault = platform switch
-        {
-            SecretVaultPlatform.MacOS => CreateMacOs(options.ServiceName, options.AccessPolicy),
-            SecretVaultPlatform.Windows => CreateWindows(options),
-            SecretVaultPlatform.Linux => CreateLinux(options),
-            _ => new UnavailableSecretVault(
-                "platform_not_supported",
-                "Asura can't store passwords and keys on this operating system.",
-                accessPolicy: options.AccessPolicy),
-        };
+        ISecretVault vault = options.LocalKey is { } key
+            ? new PassphraseSecretVault(Path.Combine(GetDataDirectory(options.DataDirectory, "vault"),
+                LocalVaultKey.DirectoryName, "credentials"), key, options.AccessPolicy)
+            : platform switch
+            {
+                SecretVaultPlatform.MacOS => CreateMacOs(options.ServiceName, options.AccessPolicy),
+                SecretVaultPlatform.Windows => CreateWindows(options),
+                SecretVaultPlatform.Linux => CreateLinux(options),
+                _ => new UnavailableSecretVault(
+                    "platform_not_supported",
+                    "Asura can't store passwords and keys on this operating system.",
+                    accessPolicy: options.AccessPolicy),
+            };
 
         if (options.AuditSink is not null)
         {
