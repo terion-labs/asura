@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.App.Views.Components;
@@ -142,16 +143,47 @@ public sealed class CellMotionHeadlessTests
             .Where(view => view.Classes.Contains("RuntimePanelFocusTarget")
                 && ReferenceEquals(view.DataContext, panel))];
 
+    /// <summary>
+    /// The widths a cell is laid out at until its motion ends. Each layout
+    /// pass is recorded, not only those a timer happens to catch: a busy
+    /// runner can starve the timer through the whole motion and see only its
+    /// end (the v0.1.111 release run). The watch lasts until the canvas stops
+    /// holding its content still, which it does for exactly as long as cells
+    /// move, so a slow machine is watched to the end of the motion.
+    /// </summary>
     private static async Task<List<double>> WatchAsync(Window window, Func<double> width)
     {
         var widths = new List<double>();
-        var watched = Stopwatch.StartNew();
-        while (watched.Elapsed < TimeSpan.FromMilliseconds(600))
+        var canvas = (Control)window.Content!;
+        var moved = false;
+        void Record(object? sender, EventArgs e)
         {
-            await Task.Delay(8);
-            Dispatcher.UIThread.RunJobs();
-            window.UpdateLayout();
+            _ = sender;
+            _ = e;
             widths.Add(width());
+        }
+
+        window.LayoutUpdated += Record;
+        try
+        {
+            var watched = Stopwatch.StartNew();
+            while (watched.Elapsed < TimeSpan.FromSeconds(10))
+            {
+                await Task.Delay(8);
+                Dispatcher.UIThread.RunJobs();
+                window.UpdateLayout();
+                widths.Add(width());
+                var moving = IdleContent.GetHoldStill(canvas);
+                moved |= moving;
+                if (!moving && (moved || watched.Elapsed >= TimeSpan.FromMilliseconds(600)))
+                {
+                    break;
+                }
+            }
+        }
+        finally
+        {
+            window.LayoutUpdated -= Record;
         }
 
         return widths;
