@@ -168,6 +168,10 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
         using var restartedCredentials = new PassphraseSecretVault(Path.Combine(local, "credentials"), restartedKey);
         var (restarted, reopened) = Compose(vault: restartedVault);
         var gate = new StartupProtectionRuntime(restartedVault, _root, encryption: restarted);
+        var encryptionChanges = new List<(bool Enabled, bool AwaitingUnlock, bool KeysLoaded)>();
+        restarted.Changed += (_, _) => encryptionChanges.Add((
+            restarted.IsEnabled, restarted.AwaitingUnlock,
+            restarted.ConfigDatabasePassword is not null && restarted.PersistentCachePassword is not null));
         await restarted.InitializeAsync(false, default);
         Assert.False(gate.NeedsEnrollment);
         Assert.NotNull(await gate.EnableAsync("another long passphrase", default));
@@ -176,7 +180,9 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
         Assert.True(gate.IsLocked);
         Assert.True(restarted.AwaitingUnlock);
         Assert.IsType<SecretVaultResult<SecretMaterial>.Failure>(await restartedCredentials.ResolveAsync(resolve, default));
+        Assert.Empty(encryptionChanges);
         Assert.True(await gate.TryUnlockAsync(passphrase, default));
+        Assert.Equal((true, false, true), Assert.Single(encryptionChanges));
         Assert.Equal("sentinel-value", await ReadSentinelAsync(reopened));
         var found = Assert.IsType<SecretVaultResult<SecretMaterial>.Success>(await restartedCredentials.ResolveAsync(resolve, default));
         using var material = found.Value;

@@ -133,7 +133,11 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
             {
                 StartupError = null;
                 await InitializeDatabaseAsync(false, cancellationToken).ConfigureAwait(false);
-                AwaitingUnlock = StartupError is not null;
+                if (StartupError is null)
+                {
+                    AwaitingUnlock = false;
+                    Changed?.Invoke(this, EventArgs.Empty);
+                }
             }
             return;
         }
