@@ -42,6 +42,10 @@ internal sealed class FakePortablePtyConnection : IPortablePtyConnection
 
     public bool DelayExit { get; set; }
 
+    public string? Foreground { get; set; }
+
+    public string? ForegroundProgram() => Foreground;
+
     public Task WaitForExitAsync(CancellationToken cancellationToken) => _exitCompletion.Task.WaitAsync(cancellationToken);
 
     public FakePortablePtyConnection()

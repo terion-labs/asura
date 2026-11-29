@@ -875,6 +875,42 @@ public sealed class GhosttyVtTerminalSessionTests
             await session.CloseAsync(PanelCloseMode.Graceful, default));
     }
 
+    /// <summary>
+    /// An <c>ssh</c> typed at a local prompt keeps the local shell's command
+    /// running for as long as it is connected. When the operating system
+    /// names it as the foreground program, the remote prompt it shows is read
+    /// as it is for an SSH connection Asura opened.
+    /// </summary>
+    [Theory]
+    [InlineData("ssh", "root@dokploy:~# ", false)]
+    [InlineData("ssh", "Reading package lists... 42%", true)]
+    [InlineData("python3", "root@dokploy:~# ", true)]
+    [InlineData(null, "root@dokploy:~# ", true)]
+    public async Task An_ssh_typed_at_a_local_prompt_closes_quietly_at_its_remote_prompt(
+        string? foreground,
+        string remoteScreen,
+        bool confirms)
+    {
+        var harness = await CreateAsync();
+        await using var session = harness.Session;
+        harness.Pty.Foreground = foreground;
+        await harness.Pty.WriteOutputAsync(
+            "\u001b]133;A\u0007host% \u001b]133;B\u0007"
+            + "ssh root@77.42.31.100\u001b]133;C\u0007"
+            + "\r\nWelcome to Ubuntu 24.04.3 LTS\r\n" + remoteScreen);
+        _ = await WaitForScreenAsync(
+            session,
+            current => current.ShellIntegrationEvents.Count == 3
+                && current.PlainText.Contains(remoteScreen.TrimEnd(), StringComparison.Ordinal));
+
+        var snapshot = await session.SnapshotAsync(default);
+
+        Assert.Equal(confirms, snapshot.HasActiveWork);
+        Assert.Equal(
+            confirms ? PanelCloseOutcome.ConfirmationRequired : PanelCloseOutcome.GracefullyClosed,
+            await session.CloseAsync(PanelCloseMode.Graceful, default));
+    }
+
     [Fact]
     public async Task OrdinaryRunningCommandThatPrintsPromptShapeStillRequiresConfirmation()
     {

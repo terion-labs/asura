@@ -878,13 +878,16 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
             return false;
         }
 
-        if (!RemoteTerminalIdleClassifier.AppliesTo(_launch))
+        if (!RemoteTerminalIdleClassifier.AppliesTo(_launch)
+            && !RemoteTerminalIdleClassifier.IsRemoteShellClient(_pty.ForegroundProgram()))
         {
             return true;
         }
 
         // Wrapped interactive sessions such as SSH and `docker exec` keep the
         // outer host command running while the inner shell is idle at its prompt.
+        // That holds too for an `ssh` typed at a local prompt, which the
+        // operating system names as the terminal's foreground program.
         // For launches explicitly allowed to use prompt-shape fallback, classify
         // the visible inner shell instead of trusting the outer command state.
         // Anything ambiguous still requires confirmation.
