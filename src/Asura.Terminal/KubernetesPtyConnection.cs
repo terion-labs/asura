@@ -57,6 +57,9 @@ internal sealed class KubernetesPtyConnection : IPortablePtyConnection
 
     public void Kill() => Dispose();
 
+    // A pod's processes are not on this machine; there is no foreground to read.
+    public string? ForegroundProgram() => null;
+
     public void Dispose()
     {
         lock (_gate)

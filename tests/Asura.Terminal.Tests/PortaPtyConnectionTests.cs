@@ -30,6 +30,64 @@ public sealed class PortaPtyConnectionTests
     }
 
     [Fact]
+    public async Task The_foreground_program_is_the_job_an_interactive_shell_runs()
+    {
+        if (!OperatingSystem.IsMacOS() && !OperatingSystem.IsLinux())
+        {
+            return;
+        }
+
+        using var deadline = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+        using var connection = await new PortaPtyFactory().SpawnAsync(
+            new TerminalLaunchRequest(Environment.CurrentDirectory, "/bin/sh", ["-i"]),
+            80, 24, deadline.Token);
+        _ = DrainAsync(connection.Reader, deadline.Token);
+        var shell = await WaitForForegroundAsync(connection, name => name is not null, deadline.Token);
+        Assert.False(string.Equals("sleep", shell, StringComparison.Ordinal));
+
+        await connection.Writer.WriteAsync("sleep 30\n"u8.ToArray(), deadline.Token);
+        await connection.Writer.FlushAsync(deadline.Token);
+
+        Assert.Equal(
+            "sleep",
+            await WaitForForegroundAsync(
+                connection,
+                name => string.Equals(name, "sleep", StringComparison.Ordinal),
+                deadline.Token));
+    }
+
+    private static async Task<string?> WaitForForegroundAsync(
+        IPortablePtyConnection connection,
+        Func<string?, bool> found,
+        CancellationToken cancellationToken)
+    {
+        while (true)
+        {
+            var name = connection.ForegroundProgram();
+            if (found(name))
+            {
+                return name;
+            }
+
+            await Task.Delay(20, cancellationToken);
+        }
+    }
+
+    private static async Task DrainAsync(Stream reader, CancellationToken cancellationToken)
+    {
+        var buffer = new byte[4096];
+        try
+        {
+            while (await reader.ReadAsync(buffer, cancellationToken) > 0)
+            {
+            }
+        }
+        catch (Exception exception) when (exception is OperationCanceledException or IOException or ObjectDisposedException)
+        {
+        }
+    }
+
+    [Fact]
     public async Task Exit_before_subscription_is_observed_without_waiting_for_another_event()
     {
         using var connection = new PortaPtyConnection(new AlreadyExitedPty());

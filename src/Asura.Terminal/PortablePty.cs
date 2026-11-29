@@ -21,6 +21,12 @@ internal interface IPortablePtyConnection : IDisposable
     void Resize(int columns, int rows);
 
     void Kill();
+
+    /// <summary>
+    /// The file name of the program in the terminal's foreground, as the
+    /// operating system reports it; null when it cannot be read.
+    /// </summary>
+    string? ForegroundProgram();
 }
 
 internal interface IPortablePtyFactory
@@ -153,6 +159,8 @@ internal sealed class PortaPtyConnection : IPortablePtyConnection
     public void Resize(int columns, int rows) => _connection.Resize(columns, rows);
 
     public void Kill() => _connection.Kill();
+
+    public string? ForegroundProgram() => TerminalForegroundProgram.Read(_master);
 
     public Task WaitForExitAsync(CancellationToken cancellationToken) => _exited.Task.WaitAsync(cancellationToken);
 

@@ -29,6 +29,16 @@ internal static class RemoteTerminalIdleClassifier
                || launch.ShellActivityFallback == TerminalShellActivityFallback.PromptShape;
     }
 
+    /// <summary>
+    /// Whether <paramref name="foregroundProgram"/>, the program the operating system reports in
+    /// a terminal's foreground, is a client for a remote shell, such as an <c>ssh</c> the person
+    /// typed at a local prompt. Such a client wraps another shell exactly as an SSH connection
+    /// Asura opened does, so its screen is classified the same way. Any other running program
+    /// keeps the confirmation, whatever it prints.
+    /// </summary>
+    public static bool IsRemoteShellClient(string? foregroundProgram) =>
+        foregroundProgram is "ssh" or "mosh-client";
+
     public static bool IsAtShellPrompt(TerminalScreenSnapshot snapshot)
     {
         ArgumentNullException.ThrowIfNull(snapshot);
