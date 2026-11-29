@@ -165,6 +165,7 @@ public sealed class KeycapSymbolsHeadlessTests
         });
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public Task A_new_shortcut_redraws_its_symbols_and_plain_text_drops_them() =>
         RunHeadlessAsync(() =>
         {

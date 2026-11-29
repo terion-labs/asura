@@ -15,6 +15,7 @@ namespace Asura.App.Tests;
 public sealed partial class AgentChatViewModelTests
 {
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public Task SourceLocksRenderForUserAndReasoningOnlyAssistantAndExplainTheirStateOnHover() =>
         RunAgentComposerHeadlessAsync(async () =>
         {

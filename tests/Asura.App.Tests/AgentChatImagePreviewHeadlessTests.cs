@@ -18,6 +18,7 @@ namespace Asura.App.Tests;
 public sealed partial class AgentChatViewModelTests
 {
     [Theory]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     [InlineData(false)]
     [InlineData(true)]
     public Task Streaming_updates_keep_committed_message_controls_and_scroll_position(bool withImage) =>
@@ -141,6 +142,7 @@ public sealed partial class AgentChatViewModelTests
     }
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public Task Chat_images_preserve_aspect_ratio_and_open_a_zoomable_preview() =>
         RunAgentComposerHeadlessAsync(async () =>
         {
@@ -209,6 +211,7 @@ public sealed partial class AgentChatViewModelTests
         }, typeof(AgentAttachmentHeadlessApplication));
 
     [Theory]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     [InlineData(false)]
     [InlineData(true)]
     public Task Unavailable_or_invalid_chat_images_have_a_readable_fallback(bool invalid) =>

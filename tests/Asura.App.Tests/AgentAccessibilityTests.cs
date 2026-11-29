@@ -996,6 +996,7 @@ public sealed partial class AgentChatViewModelTests
         });
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public Task A_desktop_call_waiting_for_the_system_grant_shows_its_card_and_answers_both_buttons() =>
         RunAgentComposerHeadlessAsync(
             async () =>

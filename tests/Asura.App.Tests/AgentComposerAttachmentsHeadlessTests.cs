@@ -154,6 +154,7 @@ public sealed partial class AgentChatViewModelTests
         });
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public Task Composer_pastes_a_bitmap_as_a_png_attachment() =>
         RunAgentComposerHeadlessAsync(async () =>
         {
@@ -275,10 +276,32 @@ public sealed partial class AgentChatViewModelTests
 
 }
 
+/// <summary>
+/// The headless application that draws with Skia, for tests that need real
+/// bitmaps: the headless renderer decodes every image to a 1×1 stub.
+///
+/// It cannot share a test process with the headless-drawing applications.
+/// Avalonia's <c>GlyphRun</c> keeps, in a static field, the render interface of
+/// the first session in the process that shapes text, so a Skia session after a
+/// headless one shapes headless glyph runs that its Skia frames cannot draw:
+/// every frame throws, the compositor's readback never moves, and pointer input
+/// is hit-tested against a scene from before the images loaded (v0.1.97 and
+/// v0.1.110 release runs). The other way round, a headless session after a
+/// Skia one fails to lay out text. Every test that starts this application
+/// carries <c>[Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]</c>, and the
+/// repository's runners give those tests a process of their own.
+/// </summary>
 public static class AgentAttachmentHeadlessApplication
 {
     public static AppBuilder BuildAvaloniaApp() =>
         AppBuilder.Configure<Asura.App.App>()
             .UseSkia()
             .UseHeadless(new AvaloniaHeadlessPlatformOptions { UseHeadlessDrawing = false });
+}
+
+/// <summary>The trait that sends a test to the Skia test process.</summary>
+public static class SkiaHeadless
+{
+    public const string Trait = "Rendering";
+    public const string Skia = "Skia";
 }

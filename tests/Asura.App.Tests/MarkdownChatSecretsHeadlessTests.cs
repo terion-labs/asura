@@ -16,6 +16,7 @@ namespace Asura.App.Tests;
 public sealed class MarkdownChatSecretsHeadlessTests
 {
     [Theory]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     [InlineData("prose")]
     [InlineData("code")]
     [InlineData("link")]
@@ -98,6 +99,7 @@ public sealed class MarkdownChatSecretsHeadlessTests
     }
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task DelayedRevealCannotPopulateDetachedWorkspace()
     {
         using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));

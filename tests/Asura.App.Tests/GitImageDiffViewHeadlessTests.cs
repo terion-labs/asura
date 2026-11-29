@@ -13,6 +13,7 @@ namespace Asura.App.Tests;
 public sealed class GitImageDiffViewHeadlessTests
 {
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task ReplacingImagePairRecalculatesPixelsWhileDifferenceModeRemainsSelected()
     {
         using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));

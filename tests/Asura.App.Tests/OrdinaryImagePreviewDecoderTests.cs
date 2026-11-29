@@ -12,6 +12,7 @@ namespace Asura.App.Tests;
 public sealed class OrdinaryImagePreviewDecoderTests
 {
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task A_large_jpeg_uses_a_bounded_native_decode_then_fits_the_preview()
     {
         var path = Path.Combine(
@@ -61,6 +62,7 @@ public sealed class OrdinaryImagePreviewDecoderTests
             OrdinaryImagePreviewDecoder.IsSupportedSourceSize(width, height));
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task A_portrait_bitmap_is_not_upscaled_past_the_pixel_budget()
     {
         var path = Path.Combine(
@@ -102,6 +104,7 @@ public sealed class OrdinaryImagePreviewDecoderTests
     }
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task Ordinary_png_jpeg_gif_bmp_and_webp_keep_bounded_source_dimensions()
     {
         var root = Directory.CreateTempSubdirectory("asura-ordinary-formats");
@@ -152,6 +155,7 @@ public sealed class OrdinaryImagePreviewDecoderTests
     }
 
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task Exif_orientation_is_applied_without_upscaling()
     {
         var path = Path.Combine(
@@ -197,6 +201,7 @@ public sealed class OrdinaryImagePreviewDecoderTests
     /// the black first frame, and is not zeroed on Linux.
     /// </summary>
     [Fact]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     public async Task Animated_gif_uses_the_first_frame_policy()
     {
         var path = Path.Combine(

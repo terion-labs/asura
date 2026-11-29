@@ -27,6 +27,7 @@ public sealed class CellPictureHeadlessTests
     /// not enlarged by the display's scale.
     /// </summary>
     [Theory]
+    [Trait(SkiaHeadless.Trait, SkiaHeadless.Skia)]
     [InlineData(1d)]
     [InlineData(2d)]
     public Task A_picture_shows_the_cell_from_its_top_left_corner_cut_to_where_it_is_shown(double scaling) =>

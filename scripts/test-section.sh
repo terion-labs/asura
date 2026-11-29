@@ -143,18 +143,23 @@ cd "${repository_dir}"
 for project in "${projects[@]}"; do
     project_name="$(basename "${project}" .csproj)"
     results_directory="${repository_dir}/.test-results/${section}/${project_name}"
-    test_command=("${dotnet}" test "${project}"
-        --configuration Release
-        --results-directory "${results_directory}"
-        --logger "trx;LogFileName=${project_name}.trx")
+    while IFS='|' read -r run filter; do
+        test_command=("${dotnet}" test "${project}"
+            --configuration Release
+            --results-directory "${results_directory}"
+            --logger "trx;LogFileName=${project_name}${run}.trx")
+        if [[ -n "${filter}" ]]; then
+            test_command+=(--filter "${filter}")
+        fi
 
-    if [[ "${restore_mode}" == "--no-restore" ]]; then
-        test_command+=(--no-restore)
-    fi
-    if [[ "${ASURA_COLLECT_COVERAGE:-0}" == "1" ]] &&
-       grep -q '<PackageReference Include="coverlet.collector"' "${project}"; then
-        test_command+=(--collect "XPlat Code Coverage")
-    fi
+        if [[ "${restore_mode}" == "--no-restore" ]]; then
+            test_command+=(--no-restore)
+        fi
+        if [[ "${ASURA_COLLECT_COVERAGE:-0}" == "1" ]] &&
+           grep -q '<PackageReference Include="coverlet.collector"' "${project}"; then
+            test_command+=(--collect "XPlat Code Coverage")
+        fi
 
-    "${test_command[@]}"
+        "${test_command[@]}"
+    done < <("${script_dir}/test-processes.sh" "${project}")
 done
