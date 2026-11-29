@@ -191,8 +191,11 @@
 
   <!-- An update waiting to be installed: the one round, accent-filled glyph
        in the shell, so it reads as an offer rather than another tool. It
-       keeps its fill under the pointer, as the default button does, and
-       dims while the update downloads. -->
+       keeps its fill under the pointer, as the default button does. Once
+       clicked it turns a spinner, at full strength rather than dimmed like a
+       disabled button, until Asura restarts into the update: a download can
+       take a while, and a button that only dimmed read as one that had done
+       nothing. -->
   <Style Selector="Button.IconButton.UpdateButton">
     <Setter Property="Width" Value="28" />
     <Setter Property="Height" Value="28" />
@@ -200,8 +203,39 @@
     <Setter Property="Background" Value="{DynamicResource ShellAccentFillBrush}" />
     <Setter Property="Foreground" Value="{DynamicResource ShellAccentForegroundBrush}" />
   </Style>
-  <Style Selector="Button.IconButton.UpdateButton > icons|SymbolIcon">
+  <Style Selector="Button.IconButton.UpdateButton icons|SymbolIcon">
+    <Setter Property="HorizontalAlignment" Value="Center" />
+    <Setter Property="VerticalAlignment" Value="Center" />
     <Setter Property="Foreground" Value="{DynamicResource ShellAccentForegroundBrush}" />
+  </Style>
+  <Style Selector="Button.IconButton.UpdateButton.updating:disabled">
+    <Setter Property="Opacity" Value="1" />
+  </Style>
+  <Style Selector="Arc.UpdateSpinner">
+    <Setter Property="Width" Value="12" />
+    <Setter Property="Height" Value="12" />
+    <Setter Property="HorizontalAlignment" Value="Center" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="StartAngle" Value="-90" />
+    <Setter Property="SweepAngle" Value="270" />
+    <Setter Property="Stroke" Value="{DynamicResource ShellAccentForegroundBrush}" />
+    <Setter Property="StrokeThickness" Value="1.5" />
+    <Setter Property="StrokeLineCap" Value="Round" />
+  </Style>
+  <!-- Each ring carries its own RotateTransform, which this turns. Under
+       Reduce Motion the ring stands still: still plainly not the download
+       arrow, so the click still shows. -->
+  <Style Selector="Window:not(.motion-disabled) Arc.UpdateSpinner">
+    <Style.Animations>
+      <Animation Duration="0:0:0.9" IterationCount="INFINITE">
+        <KeyFrame Cue="0%">
+          <Setter Property="RotateTransform.Angle" Value="0" />
+        </KeyFrame>
+        <KeyFrame Cue="100%">
+          <Setter Property="RotateTransform.Angle" Value="360" />
+        </KeyFrame>
+      </Animation>
+    </Style.Animations>
   </Style>
   <Style Selector="Button.IconButton.UpdateButton:pointerover /template/ ContentPresenter, Button.IconButton.UpdateButton:pressed /template/ ContentPresenter, Button.IconButton.UpdateButton:disabled /template/ ContentPresenter">
     <Setter Property="Background" Value="{DynamicResource ShellAccentFillBrush}" />

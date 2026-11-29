@@ -78,6 +78,15 @@ public sealed class ApplicationUpdateViewModel : ObservableObject, IDisposable
         or ApplicationUpdateStage.ReadyToRestart
         or ApplicationUpdateStage.PreparingToRestart;
 
+    /// <summary>
+    /// Whether the update button's one click is under way: the update is
+    /// downloading, or Asura is getting ready to restart into it. The button
+    /// turns a spinner meanwhile, so a click that starts a long download is
+    /// seen to have done something.
+    /// </summary>
+    public bool IsUpdating => _snapshot.Stage is ApplicationUpdateStage.Downloading
+        or ApplicationUpdateStage.PreparingToRestart;
+
     /// <summary>Whether the rail's update button can start the update now.</summary>
     public bool CanUpdateNow => _snapshot.CanDownload || _snapshot.CanRestartToApply;
 
@@ -165,6 +174,7 @@ public sealed class ApplicationUpdateViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(IsPreparingToRestart));
         OnPropertyChanged(nameof(DownloadProgress));
         OnPropertyChanged(nameof(IsUpdateOffered));
+        OnPropertyChanged(nameof(IsUpdating));
         OnPropertyChanged(nameof(CanUpdateNow));
         OnPropertyChanged(nameof(UpdateNowTip));
     }

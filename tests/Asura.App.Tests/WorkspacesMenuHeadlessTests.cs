@@ -6,10 +6,13 @@ using Asura.Application.ApplicationUpdates;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
+using Avalonia.Controls.Shapes;
 using Avalonia.Headless;
 using Avalonia.Input;
+using Avalonia.Media;
 using Avalonia.Threading;
 using Avalonia.VisualTree;
+using FluentIcons.Avalonia;
 
 namespace Asura.App.Tests;
 
@@ -200,6 +203,29 @@ public sealed class WorkspacesMenuHeadlessTests
             await Settle(window);
             Assert.Equal(1, clicks);
 
+            // While the update downloads the arrow gives way to a spinner, and
+            // the button stays at full strength rather than dimming as a
+            // disabled button does, so the click is seen to have done
+            // something.
+            var arrow = update.GetVisualDescendants().OfType<SymbolIcon>().Single();
+            var spinner = update.GetVisualDescendants().OfType<Arc>().Single();
+            Assert.True(arrow.IsEffectivelyVisible);
+            Assert.False(spinner.IsEffectivelyVisible);
+            updates.Download("0.2.0", 42);
+            await Settle(window);
+            Assert.False(update.IsEnabled);
+            Assert.Equal(1, update.Opacity);
+            Assert.False(arrow.IsEffectivelyVisible);
+            Assert.True(spinner.IsEffectivelyVisible);
+            Assert.InRange(spinner.Bounds.Width, 1, update.Bounds.Width / 2);
+            Assert.Equal("Downloading version 0.2.0 · 42%", AutomationProperties.GetName(update));
+            var turn = Assert.IsType<RotateTransform>(spinner.RenderTransform);
+            var angle = turn.Angle;
+            await Task.Delay(120);
+            AvaloniaHeadlessPlatform.ForceRenderTimerTick(8);
+            await Settle(window);
+            Assert.NotEqual(angle, turn.Angle);
+
             // While the rail is hidden it stands beside the title bar's gear.
             var titleBarUpdate = view.FindControl<Button>("TitleBarUpdateButton")!;
             Assert.False(titleBarUpdate.IsEffectivelyVisible);
@@ -316,6 +342,12 @@ public sealed class WorkspacesMenuHeadlessTests
         public void Find(string version)
         {
             Snapshot = new(Direct, ApplicationUpdateStage.Available, version);
+            Changed?.Invoke(this, Snapshot);
+        }
+
+        public void Download(string version, int progress)
+        {
+            Snapshot = new(Direct, ApplicationUpdateStage.Downloading, version, DownloadProgress: progress);
             Changed?.Invoke(this, Snapshot);
         }
 

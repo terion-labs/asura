@@ -53,6 +53,7 @@ public sealed class ApplicationUpdateViewModelTests
         Assert.True(viewModel.IsUpdateOffered);
         Assert.True(viewModel.CanUpdateNow);
         Assert.Equal("Update to version 1.4.0 and restart", viewModel.UpdateNowTip);
+        Assert.False(viewModel.IsUpdating);
 
         await viewModel.UpdateNowAsync(CancellationToken.None);
 
@@ -88,6 +89,10 @@ public sealed class ApplicationUpdateViewModelTests
         Assert.True(viewModel.IsUpdateOffered);
         Assert.False(viewModel.CanUpdateNow);
         Assert.Equal("Downloading version 1.4.0 · 42%", viewModel.UpdateNowTip);
+        Assert.True(viewModel.IsUpdating);
+
+        service.Set(ApplicationUpdateStage.PreparingToRestart, "1.4.0");
+        Assert.True(viewModel.IsUpdating);
     }
 
     [Theory]
