@@ -186,7 +186,12 @@ public sealed partial class InMemorySessionHostClient
             return DesktopEngineFailure(runId, refusal, revision);
         }
 
-        if (dispatchCancellation.IsCancellationRequested)
+        // Read the sources, not the linked token: the broker cancels a run
+        // with CancelAsync, which marks the permit's token at once but runs
+        // its callbacks, the link among them, later on the thread pool. A run
+        // stopped during the guard must never reach the engine.
+        if (permit.CancellationToken.IsCancellationRequested
+            || callerCancellation.IsCancellationRequested)
         {
             return CancelledDesktopAction(revision);
         }
