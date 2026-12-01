@@ -6,7 +6,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-floor = (2, 38)
+floor = (2, 35)
 image, root = map(Path, sys.argv[1:])
 for path in (image, *root.rglob("*")):
     if path.is_symlink() or not path.is_file():
@@ -19,4 +19,4 @@ for path in (image, *root.rglob("*")):
     )
     for version in re.findall(r"Name: GLIBC_(\d+(?:\.\d+)+)", versions):
         if tuple(map(int, version.split("."))) > floor:
-            sys.exit(f"{path.name} requires glibc {version}, above the supported 2.38 floor.")
+            sys.exit(f"{path.name} requires glibc {version}, above the supported {'.'.join(map(str, floor))} floor.")

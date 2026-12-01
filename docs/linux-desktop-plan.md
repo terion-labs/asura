@@ -343,7 +343,7 @@ macOS jobs in `repository-gate.yml`, which stays a release workflow:
 
 | Job | Runner | What it proves |
 |---|---|---|
-| Native payloads (`linux-x64`, `linux-arm64`) | `ubuntu-24.04`, `ubuntu-24.04-arm` | the terminal payload (`build-libghostty-vt.sh`), the CEF runtime (`build-cef-runtime.sh` with clang and `-Wno-unknown-warning-option`), and the SQL language worker (`build-sql-language-worker.sh --docker`) build from the reviewed inputs; cached on a hash of those inputs |
+| Native payloads (`linux-x64`, `linux-arm64`) | `ubuntu-22.04`, `ubuntu-22.04-arm` | the terminal payload (`build-libghostty-vt.sh`), the CEF runtime (`build-cef-runtime.sh` with clang and `-Wno-unknown-warning-option`), and the SQL language worker (`build-sql-language-worker.sh --docker`) build from the reviewed inputs; cached on a hash of those inputs |
 | Tests (Linux, six sections) | `ubuntu-24.04` | locked restore and every test section through `test-section.sh`, with the native payloads present |
 | Fast repository gate (Linux) | `ubuntu-24.04` | `check.sh --quick`: product naming, UI copy, locked restore, dependency audit, formatting, the warning-free Release build, architecture tests |
 | Package and smoke run (both RIDs) | as above | a self-contained `dotnet publish`, checked for the terminal, CEF and SQL worker files and for unresolved shared libraries, uploaded as `asura-<rid>-package` (a tarball, since zip drops the modes); then `run_linux_x11_xvfb.sh` drives that package under Xvfb and Openbox and uploads its receipt |

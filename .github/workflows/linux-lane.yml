@@ -31,9 +31,9 @@ jobs:
       matrix:
         include:
           - rid: linux-x64
-            runner: ubuntu-24.04
+            runner: ubuntu-22.04
           - rid: linux-arm64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-22.04-arm
     runs-on: ${{ matrix.runner }}
     # A cold run downloads Zig, the CEF distribution and the GraalVM builder
     # images and compiles the terminal, the browser shim and the SQL worker.
@@ -74,9 +74,9 @@ jobs:
       matrix:
         include:
           - rid: linux-x64
-            runner: ubuntu-24.04
+            runner: ubuntu-22.04
           - rid: linux-arm64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-22.04-arm
     runs-on: ${{ matrix.runner }}
     # A cold run installs the Rust toolchain and compiles the pinned
     # agent-desktop dependency graph.
@@ -230,10 +230,10 @@ jobs:
         include:
           - rid: linux-x64
             arch: x86_64
-            runner: ubuntu-24.04
+            runner: ubuntu-22.04
           - rid: linux-arm64
             arch: aarch64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-22.04-arm
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     steps:
@@ -258,7 +258,7 @@ jobs:
             libxinerama1 libxrandr2 libxrender1 ncurses-bin openbox procps python3 \
             util-linux x11-utils x11-xserver-utils xclip xdotool xterm xvfb \
             libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libatspi2.0-0 libcups2 \
-            libxkbcommon0 libxdamage1 libpango-1.0-0 libcairo2 libasound2t64 \
+            libxkbcommon0 libxdamage1 libpango-1.0-0 libcairo2 libasound2 \
             libxtst6 libexpat1 libglib2.0-0 dbus-daemon gnome-keyring libsecret-tools \
             x11-apps rpm desktop-file-utils appstream squashfs-tools
       - name: Restore the pinned Velopack tool that builds the AppImage

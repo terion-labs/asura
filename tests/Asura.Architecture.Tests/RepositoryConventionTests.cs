@@ -66,8 +66,8 @@ public sealed partial class RepositoryConventionTests
         };
         var expectedMatrixRunners = new Dictionary<string, string[]>(StringComparer.Ordinal)
         {
-            ["linux-lane.yml"] = ["runner: ubuntu-24.04", "runner: ubuntu-24.04-arm"],
-            ["repository-gate.yml"] = ["runner: ubuntu-24.04", "runner: ubuntu-24.04-arm"],
+            ["linux-lane.yml"] = ["runner: ubuntu-22.04", "runner: ubuntu-22.04-arm"],
+            ["repository-gate.yml"] = ["runner: ubuntu-22.04", "runner: ubuntu-22.04-arm"],
         };
         var workflows = Directory
             .GetFiles(workflowDirectory, "*.yml")
@@ -611,8 +611,8 @@ public sealed partial class RepositoryConventionTests
         Assert.Contains("ln -s \"../..${install_root}/Asura\" \"${stage}/usr/bin/asura\"", packaging, StringComparison.Ordinal);
         Assert.Contains("dpkg-deb --root-owner-group", packaging, StringComparison.Ordinal);
         Assert.Contains("AutoReqProv: no", packaging, StringComparison.Ordinal);
-        Assert.Contains("Depends: libc6 (>= 2.38)", packaging, StringComparison.Ordinal);
-        Assert.Contains("Requires: libc.so.6(GLIBC_2.38)(64bit)", packaging, StringComparison.Ordinal);
+        Assert.Contains("Depends: libc6 (>= 2.35)", packaging, StringComparison.Ordinal);
+        Assert.Contains("Requires: libc.so.6(GLIBC_2.35)(64bit)", packaging, StringComparison.Ordinal);
 
         var desktopEntry = File.ReadAllText(Path.Combine(assets, "sh.asura.Asura.desktop"));
         Assert.Contains("Exec=asura\n", desktopEntry, StringComparison.Ordinal);

@@ -62,7 +62,7 @@ Asura is in early alpha.
 
 ### Linux
 
-The Linux build is an early one. It runs on an X11 session, or on Wayland through XWayland, and needs a session D-Bus. Today it has the terminal, browser, files, database, Docker (read-only) and Kubernetes panels and the agent; the Git panel and isolated workspaces are still macOS-only, and in-app updates exist only in the AppImage. The global Quick Terminal hotkey works on X11 only. It needs glibc 2.38 or newer: Ubuntu 24.04, Debian 13, Fedora 39, RHEL 10 or later. It is built and smoke-tested on Ubuntu 24.04.
+The Linux build is an early one. It runs on an X11 session, or on Wayland through XWayland, and needs a session D-Bus. Today it has the terminal, browser, files, database, Docker (read-only) and Kubernetes panels and the agent; the Git panel and isolated workspaces are still macOS-only, and in-app updates exist only in the AppImage. The global Quick Terminal hotkey works on X11 only. The next release targets glibc 2.35 and later, including Ubuntu 22.04 and Debian 12. Release 0.1.114 requires glibc 2.38.
 
 Every download below has a `.sha256` file beside it on the release. Replace `linux-x64` with `linux-arm64` on 64-bit Arm.
 
@@ -82,7 +82,7 @@ sudo dnf install ./Asura-linux-x64.rpm
 
 Both packages install the app under `/opt/asura`, put `asura` on the `PATH`, add Asura to the application menu, pull in the libraries it needs, and install Chromium's sandbox helper setuid root, which the browser panel requires on kernels that restrict unprivileged user namespaces (Ubuntu 24.04 and later do by default). Start Asura from the menu or with `asura`; `asura open PATH` opens a folder straight into a workspace. Remove it with `sudo apt remove asura` or `sudo dnf remove asura`.
 
-**AppImage for glibc 2.38 or newer**
+**AppImage**
 
 ```bash
 curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-x86_64.AppImage
@@ -119,7 +119,7 @@ Then open the browser panel again, or press Try Again under its notice.
    sudo apt-get install --no-install-recommends fontconfig libasound2t64 libatk1.0-0 libatk-bridge2.0-0 libatspi2.0-0 libcairo2 libcups2 libdbus-1-3 libdrm2 libexpat1 libfontconfig1 libfreetype6 libgbm1 libgl1 libglib2.0-0 libice6 libnspr4 libnss3 libpango-1.0-0 libsecret-tools libsm6 libx11-6 libxcomposite1 libxcursor1 libxdamage1 libxext6 libxfixes3 libxi6 libxkbcommon0 libxrandr2 libxrender1 libxtst6
    ```
 
-   Security keys over FIDO2 additionally need `libfido2-1`.
+   On Ubuntu 22.04 and Debian 12, use `libasound2` in place of `libasound2t64`. Security keys over FIDO2 additionally need `libfido2-1`.
 
 2. Download the archive for your CPU and check it against its checksum:
 

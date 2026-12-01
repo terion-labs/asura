@@ -345,10 +345,10 @@ jobs:
         include:
           - rid: linux-x64
             arch: x86_64
-            runner: ubuntu-24.04
+            runner: ubuntu-22.04
           - rid: linux-arm64
             arch: aarch64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-22.04-arm
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 120
     steps:
