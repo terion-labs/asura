@@ -27,7 +27,7 @@ namespace Asura.Desktop;
 
 public static class DesktopComposition
 {
-    public static ServiceProvider CreateServiceProvider(DesktopProfileConfiguration? profile = null)
+    public static ServiceProvider CreateServiceProvider(DesktopProfileConfiguration? profile = null, bool localVault = false)
     {
         profile ??= DesktopProfileConfiguration.CreateDefault();
         var storage = new SqliteStorageOptions(profile.Data.DatabasePath);
@@ -63,12 +63,18 @@ public static class DesktopComposition
         // deliberately: the audit sink writes into the very database these
         // keys unlock, so auditing the key fetch would need the key it is
         // fetching. Nothing of the user's credentials goes through it.
-        services.AddSingleton(_ => new ApplicationSecurityVault(
-            PlatformSecretVaultFactory.Create(new SecretVaultFactoryOptions
-            {
-                DataDirectory = profile.Data.DataDirectory,
-                ServiceName = profile.SecretServiceName,
-            }).Vault));
+        if (localVault)
+        {
+            services.AddSingleton<LocalVaultKey>();
+        }
+        services.AddSingleton(provider => new ApplicationSecurityVault(
+            localVault ? new PassphraseSecretVault(
+                Path.Combine(profile.Data.DataDirectory, LocalVaultKey.DirectoryName, "security"),
+                provider.GetRequiredService<LocalVaultKey>()) : PlatformSecretVaultFactory.Create(new SecretVaultFactoryOptions
+                {
+                    DataDirectory = profile.Data.DataDirectory,
+                    ServiceName = profile.SecretServiceName,
+                }).Vault));
         services.AddSingleton(provider => new ApplicationEncryptionRuntime(
             provider.GetRequiredService<ApplicationSecurityVault>().Vault,
             storage.DatabasePath,
@@ -95,7 +101,9 @@ public static class DesktopComposition
             var encryption = provider.GetRequiredService<ApplicationEncryptionRuntime>();
             return storage with
             {
-                PasswordProvider = () => encryption.ConfigDatabasePassword,
+                PasswordProvider = () => localVault && encryption.AwaitingUnlock
+                    ? throw new InvalidOperationException("Unlock the local vault before opening the database.")
+                    : encryption.ConfigDatabasePassword,
             };
         });
         services.AddSingleton(profile.Artifacts);
@@ -134,6 +142,7 @@ public static class DesktopComposition
             {
                 DataDirectory = Path.GetDirectoryName(
                     provider.GetRequiredService<SqliteStorageOptions>().DatabasePath),
+                LocalKey = provider.GetService<LocalVaultKey>(),
                 AuditSink = provider.GetRequiredService<ISecretAccessAuditSink>(),
                 ServiceName = profile.SecretServiceName,
             }));

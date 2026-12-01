@@ -1,20 +1,22 @@
 namespace Asura.Application;
 
 /// <summary>
-/// A PIN on the application window: asked for at startup and whenever the
-/// lock timeout elapses. The PIN is never stored — a verifier derived from it
-/// together with a random pepper held in the OS keystore is, so the file on
-/// disk alone is not enough to test guesses against, and wrong guesses are
-/// throttled with a persisted, doubling delay.
-///
-/// This gates the window, not the data: encryption at rest is
-/// <see cref="IApplicationEncryption"/>'s job, and the explainer in settings
-/// says so in as many words. Releasing the encryption keys themselves only
-/// after this unlock is the planned next step, together with biometrics.
+/// Gates the application window at startup, on demand, and after the idle timeout.
+/// OS-backed profiles can opt into PIN protection. A local vault requires a
+/// passphrase to release its encryption key at startup. Once the profile is
+/// open, a supported biometric authenticator can unlock the window again.
 /// </summary>
 public interface IStartupProtection
 {
+    const int MinimumLocalVaultPassphraseLength = 8;
+
     bool IsEnabled { get; }
+
+    bool RequiresPassphrase => false;
+
+    bool NeedsEnrollment => false;
+
+    string? UnlockError => null;
 
     /// <summary>Whether the window is locked right now.</summary>
     bool IsLocked { get; }

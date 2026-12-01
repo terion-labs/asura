@@ -250,7 +250,7 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
                 result = await vault.GetMetadataAsync(new(new SecretRef(entry.Reference.Id), _scope,
                     Purpose(SecretUseKind.ChatHistoryPersistence)), cancellationToken).ConfigureAwait(false);
             }
-            if (result is SecretVaultResult<SecretMetadata>.Success { Value.Persistence: SecretVaultPersistenceKind.OsProtectedPersistent })
+            if (result is SecretVaultResult<SecretMetadata>.Success { Value.Persistence: SecretVaultPersistenceKind.OsProtectedPersistent or SecretVaultPersistenceKind.PassphraseProtectedPersistent })
             {
                 lock (_gate)
                 {

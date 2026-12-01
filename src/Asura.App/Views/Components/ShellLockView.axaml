@@ -28,12 +28,13 @@
           <TextBlock
               HorizontalAlignment="Center"
               Classes="Title2"
-              Text="Asura is locked" />
+              Text="{CompiledBinding LockHeading}" />
           <TextBlock
               HorizontalAlignment="Center"
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
-              Text="Enter your PIN to continue." />
+              TextWrapping="Wrap"
+              Text="{CompiledBinding LockPrompt}" />
         </StackPanel>
         <TextBox
             x:Name="PinInput"
@@ -41,7 +42,14 @@
             PasswordChar="●"
             KeyDown="OnPinKeyDown"
             Text="{CompiledBinding UnlockPin}"
-            AutomationProperties.Name="Unlock PIN" />
+            AutomationProperties.Name="{CompiledBinding CredentialLabel}" />
+        <TextBox
+            IsVisible="{CompiledBinding NeedsVaultEnrollment}"
+            PasswordChar="●"
+            KeyDown="OnPinKeyDown"
+            Text="{CompiledBinding NewPinConfirmation}"
+            PlaceholderText="Repeat passphrase"
+            AutomationProperties.Name="Repeat vault passphrase" />
         <TextBlock
             HorizontalAlignment="Center"
             Foreground="{DynamicResource ShellDangerBrush}"
@@ -54,7 +62,7 @@
             HorizontalContentAlignment="Center"
             Classes="PrimaryButton"
             Click="OnUnlockClick"
-            Content="Unlock"
+            Content="{CompiledBinding LockAction}"
             AutomationProperties.Name="Unlock Asura" />
         <Button
             HorizontalAlignment="Stretch"

@@ -172,7 +172,7 @@ internal static class Program
         var profileFailure = !profile.IsRecovery && prepared is StartupPreparation.Failed opening
             ? opening.Message
             : null;
-        while (prepared is StartupPreparation.Failed)
+        while (prepared is StartupPreparation.Failed { AllowRecovery: true })
         {
             // A damaged profile is preserved in place. Open another persistent
             // workspace automatically, with independent storage and keys.
@@ -204,6 +204,10 @@ internal static class Program
         }
 
         var (services, instanceCoordinator) = ready;
+        if (services.GetRequiredService<IStartupProtection>().RequiresPassphrase)
+        {
+            Asura.Core.PlatformTerms.UseLocalVaultForThisProcess();
+        }
         var browserStartup = services.GetRequiredService<DesktopBrowserStartup>();
         string[]? restartArguments = null;
         MainWindowViewModel? mainWindowViewModel = null;
@@ -502,11 +506,20 @@ internal static class Program
         }
 
         ServiceProvider? services = null;
+        var localVault = false;
         try
         {
             DesktopStorageMigration.Migrate(profile);
             MacOsAppGroupStorage.ConfigureTemporaryStorage(profile.IsThrowaway ? profile.Data.DataDirectory : null);
-            services = DesktopComposition.CreateServiceProvider(profile);
+            localVault = await DesktopVaultSelection.RequiresLocalVaultAsync(profile);
+            if (localVault && !DesktopVaultSelection.CanOpenLocalVault(profile.Data.DataDirectory, profile.Data.DatabasePath))
+            {
+                Abandon();
+                return new StartupPreparation.Failed(
+                    "This workspace already has saved data. Restore its original secret store or local vault header, then reopen Asura.",
+                    AllowRecovery: false);
+            }
+            services = DesktopComposition.CreateServiceProvider(profile, localVault);
             // Before anything opens the configuration database: an encrypted
             // database needs its key in hand for the very first connection —
             // from the OS keystore, or, when protection sealed the keys under
@@ -541,7 +554,9 @@ internal static class Program
         {
             SecretSafeDiagnosticProjection.WriteStandardError("desktop.profile-prepare.failed", error);
             Abandon();
-            return new StartupPreparation.Failed("Saved data could not be opened. Your profile is kept. Try again or use a separate recovery workspace.");
+            return localVault
+                ? new StartupPreparation.Failed("Asura couldn’t read this local vault. Check the profile files or restore them from a backup, then reopen Asura.", AllowRecovery: false)
+                : new StartupPreparation.Failed("Saved data could not be opened. Your profile is kept. Try again or use a separate recovery workspace.");
         }
 
         void Abandon()
@@ -575,7 +590,7 @@ internal static class Program
             ServiceProvider Services,
             SingleInstanceCoordinator Coordinator) : StartupPreparation;
 
-        public sealed record Failed(string Message) : StartupPreparation;
+        public sealed record Failed(string Message, bool AllowRecovery = true) : StartupPreparation;
     }
 
     private static async Task<string?> InitializeProfileCoreAsync(IServiceProvider services)

@@ -422,7 +422,9 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
         {
             return new(
                 "Ready",
-                "Passwords can be stored securely by your operating system.",
+                _vaultAvailability.Persistence == SecretVaultPersistenceKind.PassphraseProtectedPersistent
+                    ? "Your passphrase protects passwords saved in this workspace."
+                    : "Passwords can be stored securely by your operating system.",
                 HasFailure: false);
         }
 

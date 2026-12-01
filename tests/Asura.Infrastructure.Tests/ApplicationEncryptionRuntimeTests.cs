@@ -122,6 +122,85 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
     }
 
     [Fact]
+    public async Task Local_vault_requires_enrollment_and_reopens_the_same_credentials_and_database()
+    {
+        const string passphrase = "two owls";
+        var local = Path.Combine(_root, LocalVaultKey.DirectoryName);
+        var reference = new SecretRef("test.local-vault.token");
+        var resolve = new ResolveSecretRequest(reference, SecretScope.Global, Purpose);
+        using (var key = new LocalVaultKey())
+        using (var vault = new PassphraseSecretVault(Path.Combine(local, "security"), key))
+        using (var credentials = new PassphraseSecretVault(Path.Combine(local, "credentials"), key))
+        {
+            var (runtime, database) = Compose(vault: vault);
+            var protection = new StartupProtectionRuntime(vault, _root, encryption: runtime);
+            await runtime.InitializeAsync(false, default);
+            Assert.True(runtime.AwaitingUnlock);
+            Assert.True(protection.NeedsEnrollment);
+            Assert.True(protection.IsLocked);
+            Assert.Equal("Use a passphrase of at least 8 characters.", await protection.EnableAsync("two owl", default));
+            protection.UnlockAuthenticated();
+            Assert.True(protection.IsLocked);
+            Assert.False(File.Exists(DatabasePath));
+
+            Assert.Null(await protection.EnableAsync(passphrase, default));
+            Assert.False(protection.IsLocked);
+            Assert.False(runtime.AwaitingUnlock);
+            Assert.True(runtime.IsEnabled);
+            Assert.NotNull(await runtime.SetEnabledAsync(false, default));
+            Assert.NotNull(await protection.DisableAsync(passphrase, default));
+            using var secret = SecretMaterial.CopyFrom("sample-credential-value"u8);
+            var create = new CreateSecretRequest(reference, "test secret label", SecretKind.Token, SecretScope.Global, Purpose);
+            Assert.IsType<SecretVaultResult<SecretMetadata>.Success>(await credentials.CreateAsync(create, secret, default));
+            await WriteSentinelAsync(database);
+            Assert.False(LooksLikePlainSqlite());
+            foreach (var path in Directory.EnumerateFiles(local, "*", SearchOption.AllDirectories))
+            {
+                var contents = await File.ReadAllTextAsync(path);
+                Assert.DoesNotContain(passphrase, contents, StringComparison.Ordinal);
+                Assert.DoesNotContain("sample-credential-value", contents, StringComparison.Ordinal);
+                Assert.DoesNotContain("test secret label", contents, StringComparison.Ordinal);
+            }
+        }
+
+        using var restartedKey = new LocalVaultKey();
+        using var restartedVault = new PassphraseSecretVault(Path.Combine(local, "security"), restartedKey);
+        using var restartedCredentials = new PassphraseSecretVault(Path.Combine(local, "credentials"), restartedKey);
+        var (restarted, reopened) = Compose(vault: restartedVault);
+        var gate = new StartupProtectionRuntime(restartedVault, _root, encryption: restarted);
+        var encryptionChanges = new List<(bool Enabled, bool AwaitingUnlock, bool KeysLoaded)>();
+        restarted.Changed += (_, _) => encryptionChanges.Add((
+            restarted.IsEnabled, restarted.AwaitingUnlock,
+            restarted.ConfigDatabasePassword is not null && restarted.PersistentCachePassword is not null));
+        await restarted.InitializeAsync(false, default);
+        Assert.False(gate.NeedsEnrollment);
+        Assert.NotNull(await gate.EnableAsync("another long passphrase", default));
+        Assert.False(await gate.TryUnlockAsync("incorrect passphrase", default));
+        gate.UnlockAuthenticated();
+        Assert.True(gate.IsLocked);
+        Assert.True(restarted.AwaitingUnlock);
+        Assert.IsType<SecretVaultResult<SecretMaterial>.Failure>(await restartedCredentials.ResolveAsync(resolve, default));
+        Assert.Empty(encryptionChanges);
+        Assert.True(await gate.TryUnlockAsync(passphrase, default));
+        Assert.Equal((true, false, true), Assert.Single(encryptionChanges));
+        Assert.Equal("sentinel-value", await ReadSentinelAsync(reopened));
+        var found = Assert.IsType<SecretVaultResult<SecretMaterial>.Success>(await restartedCredentials.ResolveAsync(resolve, default));
+        using var material = found.Value;
+        var buffer = new byte[material.Length];
+        material.CopyTo(buffer);
+        Assert.Equal("sample-credential-value", Encoding.UTF8.GetString(buffer));
+
+        var record = Assert.Single(Directory.GetFiles(Path.Combine(local, "credentials"), "*.gsvault"));
+        var bytes = await File.ReadAllBytesAsync(record);
+        bytes[^1] ^= 1;
+        await File.WriteAllBytesAsync(record, bytes);
+        var failure = Assert.IsType<SecretVaultResult<SecretMaterial>.Failure>(await restartedCredentials.ResolveAsync(resolve, default));
+        Assert.Equal(SecretVaultErrorCode.CorruptEntry, failure.Error.Code);
+        File.Delete(Path.Combine(local, "startup-protection.json"));
+        Assert.Throws<InvalidDataException>(() => new StartupProtectionRuntime(restartedVault, _root, encryption: restarted));
+    }
+
+    [Fact]
     public async Task A_fresh_profile_is_encrypted_before_its_first_database_open()
     {
         var (runtime, database) = Compose();
@@ -441,7 +520,7 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
     }
 
     private (ApplicationEncryptionRuntime Runtime, AsuraDatabase Database) Compose(
-        Action<ApplicationEncryptionRuntime.RekeyCheckpoint>? rekeyCheckpoint = null)
+        Action<ApplicationEncryptionRuntime.RekeyCheckpoint>? rekeyCheckpoint = null, ISecretVault? vault = null)
     {
         ApplicationEncryptionRuntime? runtime = null;
         var options = new SqliteStorageOptions(
@@ -453,7 +532,7 @@ public sealed class ApplicationEncryptionRuntimeTests : IAsyncDisposable
         var database = new AsuraDatabase(options, TimeProvider.System);
         _databases.Add(database);
         runtime = rekeyCheckpoint is null
-            ? new ApplicationEncryptionRuntime(_vault, DatabasePath, () => database)
+            ? new ApplicationEncryptionRuntime(vault ?? _vault, DatabasePath, () => database)
             : new ApplicationEncryptionRuntime(
                 _vault,
                 DatabasePath,

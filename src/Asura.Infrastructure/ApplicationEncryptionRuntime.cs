@@ -126,6 +126,28 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
         bool wrappedKeysPending,
         CancellationToken cancellationToken)
     {
+        if (_vault is PassphraseSecretVault local)
+        {
+            AwaitingUnlock = true;
+            if (local.Key.IsUnlocked)
+            {
+                StartupError = null;
+                await InitializeDatabaseAsync(false, cancellationToken).ConfigureAwait(false);
+                if (StartupError is null)
+                {
+                    AwaitingUnlock = false;
+                    Changed?.Invoke(this, EventArgs.Empty);
+                }
+            }
+            return;
+        }
+
+        await InitializeDatabaseAsync(wrappedKeysPending, cancellationToken).ConfigureAwait(false);
+    }
+
+    private async ValueTask InitializeDatabaseAsync(bool wrappedKeysPending, CancellationToken cancellationToken)
+    {
+
         var databaseState = ReadDatabaseState();
         if (databaseState is DatabaseState.Uninitialized)
         {
@@ -144,6 +166,10 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
 
         if (databaseState is DatabaseState.Plaintext)
         {
+            if (_vault is PassphraseSecretVault)
+            {
+                StartupError = "The local vault configuration database is unexpectedly unencrypted. Restore the encrypted profile to continue.";
+            }
             return;
         }
 
@@ -158,8 +184,9 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
 
         if (_configPassword is null)
         {
-            StartupError =
-                $"The configuration database is encrypted, but its key isn't in {PlatformTerms.SecretStore}. "
+            StartupError = _vault is PassphraseSecretVault
+                ? "The local vault couldn’t read the configuration key. Restore the profile files from a backup."
+                : $"The configuration database is encrypted, but its key isn't in {PlatformTerms.SecretStore}. "
                 + "Your data is kept. Try again, or open a separate recovery workspace.";
             return;
         }
@@ -168,6 +195,12 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
             .ConfigureAwait(false);
         if (_cachePassword is null)
         {
+            if (_vault is PassphraseSecretVault)
+            {
+                StartupError = "The local vault couldn’t read the cache key. Restore the profile files from a backup.";
+                return;
+            }
+
             // The cache is disposable, so a lost cache key costs a re-download,
             // not data. A fresh key means a fresh container.
             _cachePassword = NewKey();
@@ -184,6 +217,11 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
         bool enabled,
         CancellationToken cancellationToken)
     {
+        if (!enabled && _vault is PassphraseSecretVault)
+        {
+            return "Application encryption is required for a local vault.";
+        }
+
         if (_rekeyOutcomeUncertain)
         {
             return "The previous encryption change could not be verified. Restart Asura "
@@ -243,6 +281,10 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
                         : [CacheKeyReference],
                     CancellationToken.None)
                 .ConfigureAwait(false);
+            if (_vault is PassphraseSecretVault)
+            {
+                return "Asura couldn’t save the encryption keys. Check that the profile directory is writable and try again.";
+            }
             return $"{PlatformTerms.SecretStore} didn't accept the encryption keys. Check that it is unlocked, then try again.";
         }
 

@@ -10,5 +10,5 @@ public sealed record SecretVaultAvailability(
 {
     public bool CanPersist =>
         State is not SecretVaultAvailabilityState.Unavailable
-        && Persistence == SecretVaultPersistenceKind.OsProtectedPersistent;
+        && Persistence is SecretVaultPersistenceKind.OsProtectedPersistent or SecretVaultPersistenceKind.PassphraseProtectedPersistent;
 }
