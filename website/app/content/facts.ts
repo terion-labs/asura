@@ -39,7 +39,7 @@ function linux(cpu: LinuxCpu): Build[] {
   return [
     build(`linux-${cpu}-deb`, 'Linux', cpu, '.deb', 'Debian, Ubuntu', `Asura-linux-${cpu}.deb`),
     build(`linux-${cpu}-rpm`, 'Linux', cpu, '.rpm', 'Fedora, RHEL', `Asura-linux-${cpu}.rpm`),
-    build(`linux-${cpu}-appimage`, 'Linux', cpu, '.AppImage', 'glibc 2.38+, updates in-app',
+    build(`linux-${cpu}-appimage`, 'Linux', cpu, '.AppImage', 'Updates in-app',
       `Asura-${cpu === 'x64' ? 'x86_64' : 'aarch64'}.AppImage`,
       cpu === 'x64' ? import.meta.env.VITE_APPIMAGE_X64_URL : import.meta.env.VITE_APPIMAGE_ARM64_URL),
     build(`linux-${cpu}-tar`, 'Linux', cpu, '.tar.gz', 'any distribution', `Asura-linux-${cpu}.tar.gz`),
@@ -100,7 +100,7 @@ export const networkRoutes = [
 
 export const platforms = {
   shipped: 'macOS 13 or later on Apple silicon',
-  linux: 'Linux on x64 and arm64 (Ubuntu 24.04, Debian 13, Fedora 39 or newer), on X11 or through XWayland',
+  linux: 'Linux on x64 and arm64, on X11 or through XWayland',
   isolation: 'macOS 26 on Apple silicon',
   upcoming: 'A Windows build is on the way',
 }

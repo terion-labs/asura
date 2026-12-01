@@ -62,7 +62,7 @@ Asura is in early alpha.
 
 ### Linux
 
-The Linux build is an early one. It runs on an X11 session, or on Wayland through XWayland, and needs a session D-Bus. Today it has the terminal, browser, files, database, Docker (read-only) and Kubernetes panels and the agent; the Git panel and isolated workspaces are still macOS-only, and in-app updates exist only in the AppImage. The global Quick Terminal hotkey works on X11 only. The next release targets glibc 2.35 and later, including Ubuntu 22.04 and Debian 12. Release 0.1.114 requires glibc 2.38.
+The Linux build is an early one. It runs on an X11 session, or on Wayland through XWayland, and needs a session D-Bus. Today it has the terminal, browser, files, database, Docker (read-only) and Kubernetes panels and the agent; the Git panel and isolated workspaces are still macOS-only, and in-app updates exist only in the AppImage. The global Quick Terminal hotkey works on X11 only. For builds after 0.1.114, the minimum is glibc 2.35, as shipped with Ubuntu 22.04. Release 0.1.114 requires glibc 2.38.
 
 Every download below has a `.sha256` file beside it on the release. Replace `linux-x64` with `linux-arm64` on 64-bit Arm.
 
