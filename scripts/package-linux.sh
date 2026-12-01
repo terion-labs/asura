@@ -222,6 +222,10 @@ mkdir -p \
 cp -a "${publish_dir}/." "${stage}${install_root}/"
 find "${stage}" -type d -exec chmod 0755 {} +
 find "${stage}" -type f -perm /022 -exec chmod go-w {} +
+# CI artifact downloads discard executable modes. Restore the two programs
+# launched by the desktop before creating any of the four package formats.
+chmod 0755 "${stage}${install_root}/asura-cef-helper" \
+    "${stage}${install_root}/runtimes/${rid}/native/asura-sql-language"
 chmod 4755 "${stage}${install_root}/chrome-sandbox"
 # The license of the desktop automation library and the notices of the crates
 # and standard library linked into it travel beside it.
