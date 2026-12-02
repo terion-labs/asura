@@ -588,6 +588,8 @@ public sealed partial class RepositoryConventionTests
             Assert.Contains("--appimage-extract", workflow, StringComparison.Ordinal);
             Assert.Contains("test -x \"${app}/UpdateNix\"", workflow, StringComparison.Ordinal);
             Assert.Contains("test -f \"${app}/distribution.json\"", workflow, StringComparison.Ordinal);
+            Assert.Contains("desktop-file-validate \"${unpack}/squashfs-root/sh.asura.desktop\"", workflow, StringComparison.Ordinal);
+            Assert.Contains("appstreamcli validate-tree --no-net \"${unpack}/squashfs-root\"", workflow, StringComparison.Ordinal);
         }
 
         // A mounted AppImage cannot carry a setuid helper, so the app checks
@@ -621,6 +623,12 @@ public sealed partial class RepositoryConventionTests
         var metainfo = File.ReadAllText(Path.Combine(assets, "sh.asura.Asura.metainfo.xml"));
         Assert.Contains("<id>sh.asura.Asura</id>", metainfo, StringComparison.Ordinal);
         Assert.Contains("<release version=\"@VERSION@\" date=\"@DATE@\">", metainfo, StringComparison.Ordinal);
+        Assert.Contains("<screenshot type=\"default\">", metainfo, StringComparison.Ordinal);
+        Assert.Contains("assets/linux/screenshots/workspace-agent.png", metainfo, StringComparison.Ordinal);
+        Assert.Contains("assets/linux/screenshots/workspace-terminals.png", metainfo, StringComparison.Ordinal);
+        Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-agent.png")), "default AppStream screenshot");
+        Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-terminals.png")), "secondary AppStream screenshot");
+        Assert.Contains("${appimage_pack}/usr/share/metainfo/${app_id}.appdata.xml", packaging, StringComparison.Ordinal);
         foreach (var size in new[] { 16, 24, 32, 48, 64, 128, 256, 512 })
         {
             Assert.True(File.Exists(Path.Combine(assets, "icons", "hicolor", $"{size}x{size}", "apps", "sh.asura.Asura.png")), $"{size}px icon");

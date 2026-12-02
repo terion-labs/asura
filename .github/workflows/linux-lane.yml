@@ -355,6 +355,10 @@ jobs:
           test -f "${app}/distribution.json"
           grep -q '"channel": "${{ matrix.rid }}-stable"' "${app}/distribution.json"
           test -f "${unpack}/squashfs-root/sh.asura.desktop"
+          test -f "${unpack}/squashfs-root/usr/share/applications/sh.asura.desktop"
+          test -f "${unpack}/squashfs-root/usr/share/metainfo/sh.asura.Asura.appdata.xml"
+          desktop-file-validate "${unpack}/squashfs-root/sh.asura.desktop"
+          appstreamcli validate-tree --no-net "${unpack}/squashfs-root"
       - name: Run JavaScript in the packaged Chromium renderer
         shell: bash
         run: |
