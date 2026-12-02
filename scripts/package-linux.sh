@@ -15,8 +15,7 @@ umask 022
 #
 # The package dependency lists are reviewed by hand. They are the libraries
 # the launcher, CEF and the .NET runtime link or dlopen on the supported
-# baseline (glibc 2.38: Ubuntu 24.04, Debian 13, Fedora 39 and newer, which
-# the CEF shim's __isoc23_strtol binding sets). The .deb names Debian
+# baseline (Ubuntu 22.04, glibc 2.35). The .deb names Debian
 # packages; the .rpm names sonames, which every RPM distribution provides.
 
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
@@ -35,9 +34,9 @@ Usage: ./scripts/package-linux.sh --rid <linux-x64|linux-arm64> --version <x.y.z
 
 Packages a self-contained `dotnet publish` output of src/Asura.Desktop into
   Asura-<rid>.tar.gz    the portable archive, unpacking to Asura-<version>-<rid>/
-  Asura-<rid>.deb       for Debian 13, Ubuntu 24.04 and newer
+  Asura-<rid>.deb       for Debian 12, Ubuntu 22.04 and newer
   Asura-<rid>.rpm       for Fedora 39, RHEL 10 and newer
-  Asura-<arch>.AppImage for glibc 2.38+ desktops, with in-app updates, plus the
+  Asura-<arch>.AppImage for glibc 2.35+ desktops, with in-app updates, plus the
                         Velopack full package and channel feed it updates from
 each with a .sha256 file beside it, in the output directory.
 
@@ -223,6 +222,10 @@ mkdir -p \
 cp -a "${publish_dir}/." "${stage}${install_root}/"
 find "${stage}" -type d -exec chmod 0755 {} +
 find "${stage}" -type f -perm /022 -exec chmod go-w {} +
+# CI artifact downloads discard executable modes. Restore the two programs
+# launched by the desktop before creating any of the four package formats.
+chmod 0755 "${stage}${install_root}/asura-cef-helper" \
+    "${stage}${install_root}/runtimes/${rid}/native/asura-sql-language"
 chmod 4755 "${stage}${install_root}/chrome-sandbox"
 # The license of the desktop automation library and the notices of the crates
 # and standard library linked into it travel beside it.
@@ -284,7 +287,7 @@ Architecture: ${deb_arch}
 Installed-Size: ${installed_size}
 Maintainer: Terion Labs <terion-labs@users.noreply.github.com>
 Homepage: https://asura.sh
-Depends: libc6 (>= 2.38), libgcc-s1, libstdc++6, libssl3t64 | libssl3, libicu78 | libicu76 | libicu74, libudev1, libxcb1, libx11-6, libxext6, libxi6, libxcursor1, libxrandr2, libxfixes3, libxinerama1, libxrender1, libxcomposite1, libxdamage1, libxtst6, libxkbcommon0, libice6, libsm6, libgl1, libgbm1, libdrm2, libdbus-1-3, libglib2.0-0t64 | libglib2.0-0, libnss3, libnspr4, libatk1.0-0t64 | libatk1.0-0, libatk-bridge2.0-0t64 | libatk-bridge2.0-0, libatspi2.0-0t64 | libatspi2.0-0, libcups2t64 | libcups2, libpango-1.0-0, libcairo2, libasound2t64 | libasound2, libexpat1, fontconfig, libfontconfig1, libfreetype6, libsecret-tools
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, libssl3t64 | libssl3, libicu78 | libicu76 | libicu74 | libicu72 | libicu70, libudev1, libxcb1, libx11-6, libxext6, libxi6, libxcursor1, libxrandr2, libxfixes3, libxinerama1, libxrender1, libxcomposite1, libxdamage1, libxtst6, libxkbcommon0, libice6, libsm6, libgl1, libgbm1, libdrm2, libdbus-1-3, libglib2.0-0t64 | libglib2.0-0, libnss3, libnspr4, libatk1.0-0t64 | libatk1.0-0, libatk-bridge2.0-0t64 | libatk-bridge2.0-0, libatspi2.0-0t64 | libatspi2.0-0, libcups2t64 | libcups2, libpango-1.0-0, libcairo2, libasound2t64 | libasound2, libexpat1, fontconfig, libfontconfig1, libfreetype6, libsecret-tools
 Recommends: libfido2-1, libgssapi-krb5-2
 Description: ${summary}
 EOF
@@ -324,7 +327,7 @@ EOF
     # The launcher, CEF and the .NET runtime link these by soname, or dlopen
     # them (ICU, OpenSSL, OpenGL, the X11 input and session libraries,
     # freetype and the fido2/Kerberos extras).
-    echo "Requires: libc.so.6(GLIBC_2.38)(64bit)"
+    echo "Requires: libc.so.6(GLIBC_2.35)(64bit)"
     for soname in \
         libc.so.6 libm.so.6 libpthread.so.0 libgcc_s.so.1 libdl.so.2 \
         libstdc++.so.6 librt.so.1 libutil.so.1 libresolv.so.2 libudev.so.1 \

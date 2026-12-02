@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import argparse
 from dataclasses import asdict, dataclass
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -208,7 +208,7 @@ class AcceptanceRun:
         self.runtime_dir = runtime_dir
         self.system_name = system_name
         self.environment_description = environment_description
-        self.started_at = datetime.now(UTC)
+        self.started_at = datetime.now(timezone.utc)
         self.checks: list[CheckResult] = []
         self.app_process: subprocess.Popen[bytes] | None = None
         self.main_window: str | None = None
@@ -1003,7 +1003,7 @@ class AcceptanceRun:
                 f"Evidence collection raised {type(error).__name__}.",
             )
         self.checks = validate_evidence_references(self.output, self.checks)
-        completed_at = datetime.now(UTC)
+        completed_at = datetime.now(timezone.utc)
         try:
             package_hash = sha256(self.executable)
         except OSError as error:
@@ -1271,7 +1271,7 @@ def write_infrastructure_failure_receipt(
         *unproven_boundary_checks(),
     ]
     checks = validate_evidence_references(output, checks)
-    now = datetime.now(UTC)
+    now = datetime.now(timezone.utc)
     normalized_digest = (
         source_digest.lower()
         if re.fullmatch(r"[0-9a-fA-F]{64}", source_digest)

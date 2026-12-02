@@ -345,10 +345,10 @@ jobs:
         include:
           - rid: linux-x64
             arch: x86_64
-            runner: ubuntu-24.04
+            runner: ubuntu-22.04
           - rid: linux-arm64
             arch: aarch64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-22.04-arm
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 120
     steps:
@@ -477,6 +477,8 @@ jobs:
           test -x "${app}/agent-desktop-linux-clipboard-owner"
           test -f "${app}/AGENT-DESKTOP-LICENSE"
           test ! -e "${app}/agent-desktop-evidence"
+          test -x "${app}/asura-cef-helper"
+          test -x "${app}/runtimes/${{ matrix.rid }}/native/asura-sql-language"
           test -x "${app}/UpdateNix"
           test -f "${app}/sq.version"
           test -f "${app}/distribution.json"

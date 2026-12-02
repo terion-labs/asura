@@ -1,4 +1,4 @@
-# Debian 12 links the native helpers against glibc 2.36, below Asura's 2.38 floor.
+# The AppImage gate checks the resulting helpers against the glibc 2.35 baseline.
 FROM mirror.gcr.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS desktop-build
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential ca-certificates curl file git python3 && rm -rf /var/lib/apt/lists/*
 WORKDIR /build/asura-linux-payloads
