@@ -626,8 +626,12 @@ public sealed partial class RepositoryConventionTests
         Assert.Contains("<screenshot type=\"default\">", metainfo, StringComparison.Ordinal);
         Assert.Contains("assets/linux/screenshots/workspace-agent.png", metainfo, StringComparison.Ordinal);
         Assert.Contains("assets/linux/screenshots/workspace-terminals.png", metainfo, StringComparison.Ordinal);
+        Assert.Contains("assets/linux/screenshots/workspace-kubernetes.png", metainfo, StringComparison.Ordinal);
+        Assert.Contains("assets/linux/screenshots/workspace-database.png", metainfo, StringComparison.Ordinal);
         Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-agent.png")), "default AppStream screenshot");
-        Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-terminals.png")), "secondary AppStream screenshot");
+        Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-terminals.png")), "terminals AppStream screenshot");
+        Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-kubernetes.png")), "kubernetes AppStream screenshot");
+        Assert.True(File.Exists(Path.Combine(assets, "screenshots", "workspace-database.png")), "database AppStream screenshot");
         Assert.Contains("${appimage_pack}/usr/share/metainfo/${app_id}.appdata.xml", packaging, StringComparison.Ordinal);
         foreach (var size in new[] { 16, 24, 32, 48, 64, 128, 256, 512 })
         {
