@@ -386,25 +386,31 @@ rpm="${output_dir}/Asura-${rid}.rpm"
 cp "${built_rpm}" "${rpm}"
 checksum "${rpm}"
 
-# The AppImage is the same staged application directory with a distribution
-# manifest that tells the app it updates through Velopack from the release's
-# channel feed. Velopack lays the directory out as usr/bin inside the AppDir
-# and adds its UpdateNix helper and package metadata beside the app, so the
-# manifest sits beside the executable, where the app reads it. The packages
-# above carry no manifest: they have no update channel.
+# The AppImage is built from an explicit .AppDir passed to Velopack so it can
+# carry our full desktop entry, hicolor icons, and AppStream metadata alongside
+# Velopack's UpdateNix helper, sq.version, and distribution.json (which live in
+# usr/bin beside the executable). The AppStream file uses the *.appdata.xml
+# name under usr/share/metainfo so both appstreamcli validate-tree and the
+# AppImageHub catalog parser read its description, category, and screenshots.
+# The packages above carry no manifest: they have no update channel.
 channel="${rid}-stable"
 package_id="sh.asura"
-appimage_pack="${work_dir}/appimage/pack"
+appimage_pack="${work_dir}/appimage/${package_id}.AppDir"
+appimage_bin="${appimage_pack}/usr/bin"
 appimage_release="${work_dir}/appimage/release"
-mkdir -p "${appimage_pack}" "${appimage_release}"
-cp -a "${stage}${install_root}/." "${appimage_pack}/"
+mkdir -p \
+    "${appimage_bin}" \
+    "${appimage_pack}/usr/share/applications" \
+    "${appimage_pack}/usr/share/metainfo" \
+    "${appimage_release}"
+cp -a "${stage}${install_root}/." "${appimage_bin}/"
 # A mounted AppImage is nosuid, so a setuid bit on the helper would only
 # make the app and Chromium trust a helper that cannot gain root; the
 # AppImage's browser runs in the namespace sandbox or not at all.
-chmod 0755 "${appimage_pack}/chrome-sandbox"
-mkdir -m 0755 "${appimage_pack}/secret-service"
-"${script_dir}/build-linux-baseline.sh" "${rid}" secret-tool "${appimage_pack}/secret-service"
-cat > "${appimage_pack}/distribution.json" <<EOF
+chmod 0755 "${appimage_bin}/chrome-sandbox"
+mkdir -m 0755 "${appimage_bin}/secret-service"
+"${script_dir}/build-linux-baseline.sh" "${rid}" secret-tool "${appimage_bin}/secret-service"
+cat > "${appimage_bin}/distribution.json" <<EOF
 {
   "schemaVersion": 1,
   "source": "github-release",
@@ -414,7 +420,54 @@ cat > "${appimage_pack}/distribution.json" <<EOF
   "runtimeIdentifier": "${rid}"
 }
 EOF
-chmod 0644 "${appimage_pack}/distribution.json"
+chmod 0644 "${appimage_bin}/distribution.json"
+sed "s/@PACKAGE_ID@/${package_id}/g" > "${appimage_pack}/AppRun" <<'EOF'
+#!/bin/sh
+if [ ! -z "$APPIMAGE" ] && [ ! -z "$APPDIR" ]; then
+    MD5=$(echo -n "file://$APPIMAGE" | md5sum | cut -d' ' -f1)
+    cp "$APPDIR/@PACKAGE_ID@.png" "$HOME/.cache/thumbnails/normal/$MD5.png" >/dev/null 2>&1
+    cp "$APPDIR/@PACKAGE_ID@.png" "$HOME/.cache/thumbnails/large/$MD5.png" >/dev/null 2>&1
+    xdg-icon-resource forceupdate >/dev/null 2>&1
+fi
+HERE="$(dirname "$(readlink -f "${0}")")"
+export PATH="${HERE}"/usr/bin/:"${PATH}"
+EXEC=$(grep -e '^Exec=.*' "${HERE}"/*.desktop | head -n 1 | cut -d "=" -f 2 | cut -d " " -f 1 | sed 's/\\s/ /g')
+exec "${EXEC}" "$@"
+EOF
+chmod 0755 "${appimage_pack}/AppRun"
+cp "${assets_dir}/icons/hicolor/512x512/apps/${app_id}.png" "${appimage_pack}/${package_id}.png"
+cp "${assets_dir}/icons/hicolor/512x512/apps/${app_id}.png" "${appimage_pack}/.DirIcon"
+chmod 0644 "${appimage_pack}/${package_id}.png" "${appimage_pack}/.DirIcon"
+for icon in "${assets_dir}"/icons/hicolor/*/apps/"${app_id}.png"; do
+    size="$(basename "$(dirname "$(dirname "${icon}")")")"
+    mkdir -p "${appimage_pack}/usr/share/icons/hicolor/${size}/apps"
+    cp "${icon}" "${appimage_pack}/usr/share/icons/hicolor/${size}/apps/${package_id}.png"
+    chmod 0644 "${appimage_pack}/usr/share/icons/hicolor/${size}/apps/${package_id}.png"
+done
+cat > "${appimage_pack}/${package_id}.desktop" <<EOF
+[Desktop Entry]
+Type=Application
+Name=Asura
+GenericName=Terminal workspace
+X-AppImage-Version=${version}
+Comment=${summary}
+Icon=${package_id}
+Exec=Asura
+Terminal=false
+Categories=Development;TerminalEmulator;
+Keywords=terminal;ssh;docker;kubernetes;database;git;files;agent;
+StartupNotify=true
+StartupWMClass=Asura
+EOF
+cp "${appimage_pack}/${package_id}.desktop" "${appimage_pack}/usr/share/applications/${package_id}.desktop"
+chmod 0644 \
+    "${appimage_pack}/${package_id}.desktop" \
+    "${appimage_pack}/usr/share/applications/${package_id}.desktop"
+sed \
+    -e "s|<launchable type=\"desktop-id\">${app_id}.desktop</launchable>|<launchable type=\"desktop-id\">${package_id}.desktop</launchable>|g" \
+    -e "s|<binary>asura</binary>|<binary>Asura</binary>|g" \
+    "${stage}/usr/share/metainfo/${app_id}.metainfo.xml" > "${appimage_pack}/usr/share/metainfo/${app_id}.appdata.xml"
+chmod 0644 "${appimage_pack}/usr/share/metainfo/${app_id}.appdata.xml"
 (
     cd "${repository_dir}"
     "${dotnet}" tool restore >/dev/null
