@@ -5,12 +5,36 @@ using Asura.Core;
 using Avalonia.Controls;
 using Avalonia.Headless;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
 
 namespace Asura.App.Tests;
 
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class WorkspaceEditorStateHeadlessTests
 {
+    [Fact]
+    public Task The_custom_color_well_is_round_and_its_button_fits_inside_it() => RunAsync(() =>
+    {
+        using var editor = CreateEditor(multipleModels: false);
+        var view = new WorkspaceEditorView(editor);
+        var window = new Window { Content = view, Width = 1100, Height = 800 };
+        try
+        {
+            window.Show();
+            window.UpdateLayout();
+            var picker = Assert.Single(view.GetVisualDescendants().OfType<ColorPicker>());
+            var preset = view.GetVisualDescendants().OfType<Button>()
+                .First(button => button.Classes.Contains("AccentSwatch"));
+            var opener = Assert.Single(picker.GetVisualDescendants().OfType<DropDownButton>());
+
+            Assert.Equal(preset.Bounds.Size, picker.Bounds.Size);
+            Assert.Equal(picker.Bounds.Width, picker.Bounds.Height);
+            Assert.Equal(picker.Bounds.Size, opener.Bounds.Size);
+            return Task.CompletedTask;
+        }
+        finally { window.Close(); }
+    });
+
     [Theory]
     [InlineData(false)]
     [InlineData(true)]

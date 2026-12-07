@@ -805,12 +805,10 @@
     <Setter Property="VerticalContentAlignment" Value="Center" />
   </Style>
 
-  <!-- A field's focus ring is drawn outside it. A text box and its
-       validation frame clip to their bounds, which cut the ring down to the
-       four slivers between the rounded field and its box: a rough outline
-       with chopped corners. They let it through; the text is still clipped
-       by the field's own scroller. -->
-  <Style Selector="TextBox, TextBox /template/ DataValidationErrors, NumericUpDown /template/ DataValidationErrors, NumericUpDown /template/ ButtonSpinner, NumericUpDown /template/ ButtonSpinner /template/ DataValidationErrors">
+  <!-- Field rings extend beyond the input. Let them through the validation
+       template and the wrappers that sit flush with the field edges. The
+       text scroller and form viewport still clip their own content. -->
+  <Style Selector="controls|LabeledField, controls|PathField, TextBox, TextBox /template/ DataValidationErrors, ComboBox, ComboBox /template/ DataValidationErrors, NumericUpDown /template/ DataValidationErrors, NumericUpDown /template/ ButtonSpinner, NumericUpDown /template/ ButtonSpinner /template/ DataValidationErrors">
     <Setter Property="ClipToBounds" Value="False" />
   </Style>
 
@@ -1929,6 +1927,8 @@
   </Style>
 
   <Style Selector="ColorPicker.Swatch /template/ DropDownButton">
+    <!-- The stock button's minimum is taller than compact swatches. -->
+    <Setter Property="MinHeight" Value="0" />
     <Setter Property="Padding" Value="0" />
     <Setter Property="Background" Value="{DynamicResource ShellControlSurfaceBrush}" />
     <Setter Property="BorderBrush" Value="{DynamicResource ShellControlBorderBrush}" />

@@ -364,9 +364,8 @@
     <Setter Property="Padding" Value="{DynamicResource ShellSettingsPushButtonPadding}" />
   </Style>
 
-  <!-- A colour well in a row is the row's size, and the accent's own swatch
-       a dot. -->
-  <Style Selector="controls|SettingRow ColorPicker.Swatch">
+  <!-- Rectangular wells fit the form row. Round wells keep the preset size. -->
+  <Style Selector="controls|SettingRow ColorPicker.Swatch:not(.Round)">
     <Setter Property="Width" Value="40" />
     <Setter Property="Height" Value="{DynamicResource ShellSettingsPushButtonHeight}" />
   </Style>
