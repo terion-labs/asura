@@ -52,12 +52,13 @@
   <Grid RowDefinitions="Auto,*,Auto">
     <!-- The tabs stay put above the page they choose, as a tab view's do:
          each holds one kind of setting, so none of them is a long scroll.
-         A tab whose settings replace the app's carries a dot, and one that
-         stops the save a warning. -->
-    <Border Padding="{controls:Inset Horizontal=Xl, Top=Md, Bottom=Sm}">
+         They start on the page's gutter, over the left edge of the groups
+         they choose between. A tab whose settings replace the app's carries
+         a dot, and one that stops the save a warning. -->
+    <Border Padding="{DynamicResource ShellSettingsTabBandInset}">
       <controls:SegmentedControl
           x:Name="SectionTabs"
-          HorizontalAlignment="Center"
+          HorizontalAlignment="Left"
           SelectedIndex="{Binding SelectedSectionIndex, Mode=TwoWay}"
           AutomationProperties.Name="Workspace settings">
         <RadioButton AutomationProperties.Name="General">
@@ -91,7 +92,7 @@
     <Grid Grid.Row="1">
       <Grid>
         <ScrollViewer x:Name="DetailScroll" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
-          <StackPanel Margin="{controls:Inset Xl}" Spacing="{DynamicResource ShellSpaceXl}">
+          <StackPanel Margin="{DynamicResource ShellSettingsTabPagePadding}" Spacing="{DynamicResource ShellSpaceXl}">
             <!-- General: what the workspace is and where it runs. -->
             <StackPanel
                 x:Name="GeneralSection"
@@ -1020,7 +1021,7 @@
       </Grid>
     </Grid>
     <Border Grid.Row="2" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
-      <Grid Margin="{controls:Inset Horizontal=Lg, Vertical=Md}" ColumnDefinitions="Auto,*,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+      <Grid Margin="{DynamicResource ShellSettingsActionBandInset}" ColumnDefinitions="Auto,*,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <controls:StatusChip VerticalAlignment="Center" Classes.Warning="{CompiledBinding IsDirty}" Content="{CompiledBinding DirtyStatus}" />
         <TextBlock
             Grid.Column="1"

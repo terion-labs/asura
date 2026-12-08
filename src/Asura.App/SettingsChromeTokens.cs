@@ -128,6 +128,13 @@ internal static class SettingsChromeTokens
         // title band, where the first section's heading starts.
         var gutter = HalfPoint(spacing.Small * 2.5);
         publish("ShellSettingsPagePadding", new Thickness(gutter, spacing.Medium, gutter, gutter));
+        // An item with tabs of its own, such as a workspace: the tabs stand
+        // on the page's gutter where its first heading would, the tab's page
+        // a section's gap under them, and the bar of buttons along the
+        // bottom on the same gutter.
+        publish("ShellSettingsTabBandInset", new Thickness(gutter, spacing.Medium, gutter, 0));
+        publish("ShellSettingsTabPagePadding", new Thickness(gutter));
+        publish("ShellSettingsActionBandInset", new Thickness(gutter, spacing.Medium));
         var groupGap = HalfPoint(spacing.Small * 1.25);
         publish("ShellSettingsGroupGap", groupGap);
         publish("ShellSettingsSectionInset", new Thickness(0, gutter, 0, 0));
