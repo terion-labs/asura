@@ -56,10 +56,6 @@ internal sealed class LabeledField : ContentControl
 
     static LabeledField()
     {
-        // A field's focus ring is drawn just outside it, and the field ends
-        // where this does on three sides. A content control clips by
-        // default, which cut the ring down to the field's own border there.
-        ClipToBoundsProperty.OverrideDefaultValue<LabeledField>(false);
         HintProperty.Changed.AddClassHandler<LabeledField>((field, _) => field.UpdateAutomation());
         HintProperty.Changed.AddClassHandler<LabeledField>((field, _) => field.UpdateNoted());
         ErrorProperty.Changed.AddClassHandler<LabeledField>((field, _) => field.UpdateError());

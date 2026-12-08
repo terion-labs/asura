@@ -254,8 +254,7 @@ public sealed class SettingsSystemLayoutHeadlessTests
             SettingsGroup Group(string heading) => groups.Single(group => group.Heading == heading);
 
             // The title band is 52 tall, its title bold 15 on the window
-            // buttons' line. Its capsule starts on the page's gutter, over
-            // the left edge of the groups under it.
+            // buttons' line.
             var band = view.FindControl<Border>("SettingsTitleBand")!;
             Assert.Equal(52, band.Bounds.Height);
             var title = view.FindControl<TextBlock>("SettingsPageTitle")!;
@@ -264,7 +263,7 @@ public sealed class SettingsSystemLayoutHeadlessTests
             var history = view.FindControl<Border>("SettingsHistoryCapsule")!;
             Assert.Equal(26, history.TranslatePoint(new Point(0, history.Bounds.Height / 2), band)!.Value.Y, precision: 0);
             Assert.Equal(36, history.Bounds.Height);
-            Assert.Equal(20, history.TranslatePoint(default, band)!.Value.X, precision: 0);
+            Assert.Equal(8, history.TranslatePoint(default, band)!.Value.X, precision: 0);
 
             // The page stands 20 from the window's sides and 12 under the band.
             var header = page.Children.OfType<SettingsPageHeader>().Single();
@@ -470,9 +469,10 @@ public sealed class SettingsSystemLayoutHeadlessTests
     }
 
     /// <summary>
-    /// The search field is a capsule and so is its focus ring: its corners
-    /// are half its height on the part that wears the ring, and nothing
-    /// between that part and the sidebar clips the ring to the field's box.
+    /// The search field is a capsule and so is its focus band: its corners
+    /// are half its height on the part that wears the band, and the band is
+    /// drawn inside that part's edge, where nothing between it and the
+    /// sidebar can cut it to the field's box.
     /// </summary>
     [Fact]
     public async Task The_search_fields_focus_ring_is_a_whole_capsule()
@@ -488,12 +488,9 @@ public sealed class SettingsSystemLayoutHeadlessTests
             Assert.Equal(28, frame.Bounds.Height);
             Assert.Equal(new CornerRadius(14), frame.CornerRadius);
             Assert.Equal(new CornerRadius(14), search.CornerRadius);
-            Assert.NotEqual(default, frame.BoxShadow);
-            var sidebar = view.FindControl<Border>("SettingsSidebar")!;
-            foreach (var clip in frame.GetVisualAncestors().OfType<Control>().TakeWhile(ancestor => !ReferenceEquals(ancestor, sidebar)))
-            {
-                Assert.False(clip.ClipToBounds, $"{clip.GetType().Name} {clip.Name} cuts the ring to the field's box.");
-            }
+            Assert.Equal(1, frame.BoxShadow.Count);
+            Assert.True(frame.BoxShadow[0].IsInset);
+            Assert.Equal(App.FieldFocusRingWidth, frame.BoxShadow[0].Spread);
 
             return Task.CompletedTask;
         });

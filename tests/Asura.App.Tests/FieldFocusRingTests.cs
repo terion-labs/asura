@@ -8,11 +8,11 @@ using Avalonia.VisualTree;
 namespace Asura.App.Tests;
 
 /// <summary>
-/// A focused field's ring is drawn just outside its edge. A text box and its
-/// validation frame clipped to their bounds, which cut the ring down to the
-/// four slivers between the rounded field and its box, and Fluent's
-/// two-point focus border drew a second band inside it: a rough, notched
-/// outline around every text input.
+/// A focused field's band is drawn inside its own edge, two points in all
+/// counting the border. It was drawn outside, and whatever clipped at the
+/// field's edge cut it: the text box itself at first, then the labeled field
+/// around it, which left a workspace's Name with a band along the top only.
+/// Inside the field there is nothing for a parent to cut.
 /// </summary>
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class FieldFocusRingTests
@@ -21,14 +21,18 @@ public sealed class FieldFocusRingTests
     [InlineData("TextBox")]
     [InlineData("SearchField")]
     [InlineData("NumericUpDown")]
-    public Task Nothing_in_a_focused_field_cuts_its_ring_to_the_fields_box(string kind) =>
+    [InlineData("LabeledField")]
+    [InlineData("PathField")]
+    public Task A_focused_field_draws_its_band_inside_its_own_edge(string kind) =>
         RunAsync(() =>
         {
             Control field = kind switch
             {
                 "TextBox" => new TextBox { Text = "Value", Width = 200 },
                 "SearchField" => new SearchField { PlaceholderText = "Filter models", Width = 200 },
-                _ => new NumericUpDown { Value = 3, Width = 200 },
+                "NumericUpDown" => new NumericUpDown { Value = 3, Width = 200 },
+                "LabeledField" => new LabeledField { Label = "Name", Content = new TextBox { Text = "Data" }, Width = 200 },
+                _ => new PathField { Path = "/srv/data", Width = 280 },
             };
             var window = Show(field);
             try
@@ -37,55 +41,23 @@ public sealed class FieldFocusRingTests
                 Assert.True(input.Focus(NavigationMethod.Pointer));
                 window.UpdateLayout();
 
-                var ring = Assert.IsType<BoxShadows>(window.FindResource("ShellFocusRingShadow"));
-                var shape = field.GetVisualDescendants().OfType<Border>().First(part => part.BoxShadow == ring);
-                foreach (var clip in shape.GetVisualAncestors().OfType<Control>().TakeWhile(ancestor => !ReferenceEquals(ancestor, window)))
+                var band = Assert.IsType<BoxShadows>(window.FindResource("ShellFieldFocusRingShadow"));
+                Assert.Equal(1, band.Count);
+                Assert.True(band[0].IsInset);
+                Assert.Equal(App.FieldFocusRingWidth, band[0].Spread);
+                Assert.Equal(0, band[0].Blur);
+                Assert.Contains(field.GetVisualDescendants().OfType<Border>(), part => part.BoxShadow == band);
+
+                // Nothing in the field stands outside its edge.
+                foreach (var part in field.GetVisualDescendants().OfType<Border>())
                 {
-                    if (ReferenceEquals(clip, field.Parent))
+                    for (var index = 0; index < part.BoxShadow.Count; index++)
                     {
-                        break;
+                        var shadow = part.BoxShadow[index];
+                        Assert.True(
+                            shadow.IsInset || (shadow.Spread == 0 && shadow.Blur == 0),
+                            $"{part.Name} draws a shadow outside the {kind}.");
                     }
-
-                    Assert.False(clip.ClipToBounds, $"{clip.GetType().Name} {clip.Name} cuts the {kind} ring to the field's box.");
-                }
-            }
-            finally
-            {
-                window.Close();
-            }
-        });
-
-    /// <summary>
-    /// A labeled field and a path field end where their text box does, so
-    /// clipping to their own bounds cut the ring on every side the box
-    /// reaches: a workspace's Name showed its ring along the top only.
-    /// </summary>
-    [Theory]
-    [InlineData("LabeledField")]
-    [InlineData("PathField")]
-    public Task A_wrapper_that_ends_at_its_field_lets_the_ring_through(string kind) =>
-        RunAsync(() =>
-        {
-            Control wrapper = string.Equals(kind, "LabeledField", StringComparison.Ordinal)
-                ? new LabeledField { Label = "Name", Content = new TextBox { Text = "Data" }, Width = 200 }
-                : new PathField { Path = "/srv/data", Width = 280 };
-            var window = Show(wrapper);
-            try
-            {
-                var input = wrapper.GetVisualDescendants().OfType<TextBox>().First();
-                Assert.True(input.Focus(NavigationMethod.Pointer));
-                window.UpdateLayout();
-
-                var ring = Assert.IsType<BoxShadows>(window.FindResource("ShellFocusRingShadow"));
-                var shape = input.GetVisualDescendants().OfType<Border>().First(part => part.BoxShadow == ring);
-                foreach (var clip in shape.GetVisualAncestors().OfType<Control>())
-                {
-                    if (ReferenceEquals(clip, wrapper.Parent))
-                    {
-                        break;
-                    }
-
-                    Assert.False(clip.ClipToBounds, $"{clip.GetType().Name} {clip.Name} cuts the ring of the field in a {kind}.");
                 }
             }
             finally

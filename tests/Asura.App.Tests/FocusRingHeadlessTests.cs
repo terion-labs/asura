@@ -69,7 +69,13 @@ public sealed class FocusRingHeadlessTests
             {
                 window.Show();
                 window.UpdateLayout();
-                var ring = Assert.IsType<BoxShadows>(window.FindResource("ShellFocusRingShadow"));
+                // A field wears its band inside its edge; everything else
+                // wears the ring outside.
+                BoxShadows[] ring =
+                [
+                    Assert.IsType<BoxShadows>(window.FindResource("ShellFocusRingShadow")),
+                    Assert.IsType<BoxShadows>(window.FindResource("ShellFieldFocusRingShadow")),
+                ];
                 var resting = Drawing(root);
                 Assert.False(ShowsFocus(root, ring), $"{kind} shows a focus ring before it has focus.");
 
@@ -300,14 +306,14 @@ public sealed class FocusRingHeadlessTests
     /// shared halo on the part that owns its shape, or — on a rail tile, which
     /// clips anything drawn outside it — the frame inside the focused action.
     /// </summary>
-    private static bool ShowsFocus(Visual root, BoxShadows ring) =>
+    private static bool ShowsFocus(Visual root, BoxShadows[] ring) =>
         Rings(root).Any() || root.GetSelfAndVisualDescendants().Any(visual => visual switch
         {
             Border { Name: "PART_Surface", BorderThickness.Left: 2 } border
                 when border.TemplatedParent is Button { Classes: var classes }
                      && classes.Contains("WorkspaceRailTileAction") => true,
-            Border border => border.BoxShadow.Count > 0 && border.BoxShadow.Equals(ring),
-            ContentPresenter presenter => presenter.BoxShadow.Count > 0 && presenter.BoxShadow.Equals(ring),
+            Border border => border.BoxShadow.Count > 0 && ring.Contains(border.BoxShadow),
+            ContentPresenter presenter => presenter.BoxShadow.Count > 0 && ring.Contains(presenter.BoxShadow),
             _ => false,
         });
 

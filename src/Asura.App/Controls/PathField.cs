@@ -71,9 +71,6 @@ internal sealed class PathField : UserControl
         };
         row.Bind(Grid.ColumnSpacingProperty, row.GetResourceObservable("ShellSpaceSm"));
         Content = row;
-        // The text box ends where this does, and its focus ring is drawn
-        // just outside it.
-        ClipToBounds = false;
         Name_Changed();
     }
 

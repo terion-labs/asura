@@ -296,6 +296,7 @@
       <x:Double x:Key="ShellSettingsHistoryButtonHeight">36</x:Double>
       <CornerRadius x:Key="ShellSettingsHistoryCornerRadius">18</CornerRadius>
       <x:Double x:Key="ShellSettingsHistoryGlyphSize">14</x:Double>
+      <Thickness x:Key="ShellSettingsHistoryHighlightInset">4</Thickness>
       <CornerRadius x:Key="ShellSettingsSearchFieldCornerRadius">14</CornerRadius>
       <Thickness x:Key="ShellSettingsChromeEdgeThickness">0</Thickness>
       <x:Double x:Key="ShellSettingsSliderTrackHeight">6</x:Double>
@@ -319,7 +320,7 @@
       <Thickness x:Key="ShellSettingsSidebarGroupHeaderInset">9,14,9,4</Thickness>
       <Thickness x:Key="ShellSettingsSidebarFirstGroupHeaderInset">9,2,9,4</Thickness>
       <CornerRadius x:Key="ShellSettingsSidebarSelectionCornerRadius">8</CornerRadius>
-      <Thickness x:Key="ShellSettingsTitleBandInset">20,0</Thickness>
+      <Thickness x:Key="ShellSettingsTitleBandInset">8,0,20,0</Thickness>
       <Thickness x:Key="ShellSettingsPagePadding">20,12,20,20</Thickness>
       <Thickness x:Key="ShellSettingsTabBandInset">20,12,20,0</Thickness>
       <Thickness x:Key="ShellSettingsTabPagePadding">20</Thickness>
@@ -348,6 +349,9 @@
       <x:Double x:Key="ShellSettingsHistoryDividerHeight">18</x:Double>
       <SolidColorBrush x:Key="ShellSettingsSearchFieldBrush" Color="#535353" />
       <SolidColorBrush x:Key="ShellSettingsHistoryCapsuleBrush" Color="#353535" />
+      <SolidColorBrush x:Key="ShellSettingsHistoryCapsuleHoverBrush" Color="#404040" />
+      <SolidColorBrush x:Key="ShellSettingsHistoryHighlightBrush" Color="#585858" />
+      <SolidColorBrush x:Key="ShellSettingsHistoryPressedBrush" Color="#696969" />
       <SolidColorBrush x:Key="ShellSettingsSidebarBrush" Color="#252525" />
       <SolidColorBrush x:Key="ShellSettingsGroupBrush" Color="#232323" />
       <SolidColorBrush x:Key="ShellSettingsSeparatorBrush" Color="#2C2C2C" />
@@ -404,6 +408,7 @@
            the before-first-publish fallback. -->
       <BoxShadows x:Key="ShellFlyoutShadow">0 8 48 0 #8C000000, 0 2 14 0 #59000000, inset 0 0 40 0 #38FF8400</BoxShadows>
       <BoxShadows x:Key="ShellFocusRingShadow">0 0 0 2.5 #FF8400</BoxShadows>
+      <BoxShadows x:Key="ShellFieldFocusRingShadow">inset 0 0 0 2 #FF8400</BoxShadows>
       <SolidColorBrush x:Key="ShellFocusRingBrush" Color="#FF8400" />
       <SolidColorBrush x:Key="ShellAgentPanelGlowBrush" Color="#10FF8400" />
       <BoxShadows x:Key="ShellAgentPanelGlowShadow">inset 0 0 224 0 #46FF8400, inset 0 0 112 0 #5CFF8400, inset 0 0 51.2 0 #7AFF8400, inset 0 0 17.6 0 #C0FF8400</BoxShadows>

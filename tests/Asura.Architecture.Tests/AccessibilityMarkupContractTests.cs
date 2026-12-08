@@ -144,6 +144,19 @@ public sealed class AccessibilityMarkupContractTests
                 continue;
             }
 
+            // The other is a field's band, drawn inside its edge where no
+            // parent can cut it: the number field and the pop-up button.
+            if (string.Equals(value, "{DynamicResource ShellFieldFocusRingShadow}", StringComparison.Ordinal))
+            {
+                Assert.All(
+                    (Attribute(style, "Selector") ?? string.Empty).Split(','),
+                    selector => Assert.True(
+                        selector.TrimStart().StartsWith("NumericUpDown:focus-within", StringComparison.Ordinal)
+                        || selector.TrimStart().StartsWith("ComboBox:focus-visible", StringComparison.Ordinal),
+                        $"{selector} is not a field, and wears the ring outside its edge."));
+                continue;
+            }
+
             Assert.Equal("{DynamicResource ShellFocusRingShadow}", value);
         }
 
