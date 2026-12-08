@@ -267,10 +267,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _connections,
-            incoming => incoming with
-            {
-                OwnerWorkspaceId = KeptOwner(Snapshot.Connections, incoming),
-            },
+            incoming => KeptOwner(Snapshot.Connections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateConnection,
             cancellationToken);
 
@@ -588,10 +588,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _fileProviderProfiles,
-            incoming => incoming with
-            {
-                OwnerWorkspaceId = KeptOwner(Snapshot.FileProviderProfiles, incoming),
-            },
+            incoming => KeptOwner(Snapshot.FileProviderProfiles, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateFileProviderProfile,
             cancellationToken);
 
@@ -648,10 +648,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _kubernetesConnections,
-            incoming => incoming with
-            {
-                OwnerWorkspaceId = KeptOwner(Snapshot.KubernetesConnections, incoming),
-            },
+            incoming => KeptOwner(Snapshot.KubernetesConnections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateKubernetesConnection,
             cancellationToken);
 
@@ -664,10 +664,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _databaseConnections,
-            incoming => incoming with
-            {
-                OwnerWorkspaceId = KeptOwner(Snapshot.DatabaseConnections, incoming),
-            },
+            incoming => KeptOwner(Snapshot.DatabaseConnections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateDatabaseConnection,
             cancellationToken);
 
