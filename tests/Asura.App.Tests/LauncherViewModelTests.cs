@@ -31,6 +31,37 @@ public sealed class LauncherViewModelTests
     }
 
     [Fact]
+    public void A_workspaces_own_connections_show_only_while_it_is_in_front()
+    {
+        using var launcher = new LauncherViewModel(() => []);
+        var client = new WorkspaceId("client");
+        var shared = Connection("Shared shell", SavedConnectionFamily.Terminal);
+        var owned = Connection("Client shell", SavedConnectionFamily.Terminal) with { Owner = client };
+        var ownedFiles = Connection("Client files", SavedConnectionFamily.Files) with { Owner = client };
+        launcher.ApplyCatalog([], [shared, owned], [ownedFiles], [], []);
+
+        // No workspace in front, or another one: the shared connection only.
+        Assert.Same(shared, Assert.Single(launcher.Connections));
+        Assert.Empty(launcher.FileConnections);
+        Assert.Same(shared, Assert.Single(launcher.ConnectionsPreview));
+        launcher.Scope = new WorkspaceId("other");
+        Assert.Same(shared, Assert.Single(launcher.Connections));
+
+        launcher.Scope = client;
+        Assert.Equal([shared, owned], launcher.Connections);
+        Assert.Same(ownedFiles, Assert.Single(launcher.FileConnections));
+        Assert.Equal(3, launcher.TotalConnectionCount);
+
+        // Settings lists the shared connections whichever workspace is in
+        // front; a workspace's settings list its own.
+        Assert.Same(shared, Assert.Single(launcher.FilteredConnections));
+        Assert.Equal(1, launcher.SharedConnectionCount);
+        Assert.Equal([ownedFiles, owned], launcher.OwnedBy(client));
+        Assert.Equal([shared], launcher.TerminalConnectionsIn(workspace: null));
+        Assert.Same(ownedFiles, launcher.Find(SavedConnectionFamily.Files, ownedFiles.TargetId));
+    }
+
+    [Fact]
     public void Catalog_projection_owns_sorted_bounded_previews_and_derived_state()
     {
         using var launcher = new LauncherViewModel(() => []);

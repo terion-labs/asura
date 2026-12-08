@@ -23,7 +23,8 @@ internal sealed class WorkspaceFileProviderFactory(ISecretVault vault, ISshHostK
         // adapter's static capability description; the real path is opened in the guest.
         var description = localInWorkspace && profile.Configuration is FileProviderConfiguration.Local
             ? new FileProviderProfile(profile.Id, profile.SchemaVersion, profile.Name,
-                new FileProviderConfiguration.Local(Path.GetPathRoot(AppContext.BaseDirectory)!)) : profile;
+                new FileProviderConfiguration.Local(Path.GetPathRoot(AppContext.BaseDirectory)!))
+            { OwnerWorkspaceId = profile.OwnerWorkspaceId } : profile;
         var template = await new FileProviderAdapterFactory(vault, knownHosts, connectionRuntime)
             .CreateAsync(description, connections, token).ConfigureAwait(false);
         if (profile.Configuration is FileProviderConfiguration.Local && !localInWorkspace) { return template; }

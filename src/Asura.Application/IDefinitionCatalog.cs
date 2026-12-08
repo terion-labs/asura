@@ -162,6 +162,19 @@ public interface IDefinitionCatalog
                 DefinitionStoreErrorCode.UnsupportedKind,
                 "This catalog cannot store application network settings.")));
 
+    /// <summary>
+    /// Moves a saved connection into one workspace, or back to every
+    /// workspace when <paramref name="owner"/> is null. Saving a connection
+    /// never changes who owns it; this does. Returns null on success.
+    /// </summary>
+    ValueTask<DefinitionStoreError?> SetConnectionOwnerAsync(
+        DefinitionKey key,
+        WorkspaceId? owner,
+        CancellationToken cancellationToken) =>
+        ValueTask.FromResult<DefinitionStoreError?>(new(
+            DefinitionStoreErrorCode.UnsupportedKind,
+            "This catalog cannot give a connection to a workspace."));
+
     ValueTask<DefinitionStoreResult<Unit>> DeleteAsync(
         DefinitionKey key,
         long expectedRevision,

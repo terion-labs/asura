@@ -9,6 +9,7 @@ using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Media;
 using Avalonia.Platform.Storage;
+using Avalonia.VisualTree;
 
 namespace Asura.App.Views;
 
@@ -26,6 +27,9 @@ public sealed partial class WorkspaceEditorView : UserControl
     {
         InitializeComponent();
         DataContextChanged += (_, _) => ObserveEditor();
+        SettingsView.FollowListSelection(
+            this.FindControl<ListBox>("OwnConnectionList")!,
+            this.FindControl<Button>("DeleteOwnConnectionButton")!);
     }
 
     public WorkspaceEditorView(WorkspaceEditorViewModel editor)
@@ -68,6 +72,26 @@ public sealed partial class WorkspaceEditorView : UserControl
     /// </summary>
     public event EventHandler<RoutedEventArgs>? AiSettingsRequested;
 
+    /// <summary>Asks for a new connection that belongs to this workspace.</summary>
+    public event EventHandler<WorkspaceId>? AddConnectionRequested;
+
+    /// <summary>
+    /// Edit and delete act on the row the sender carries as its data, as the
+    /// same requests from Settings › Connections do.
+    /// </summary>
+    public event EventHandler<RoutedEventArgs>? EditConnectionRequested;
+
+    public event EventHandler<RoutedEventArgs>? DeleteConnectionRequested;
+
+    /// <summary>Asks to hand one of this workspace's connections to every workspace.</summary>
+    public event EventHandler<ConnectionMoveRequest>? MoveConnectionRequested;
+
+    /// <summary>
+    /// Asks for Settings › Connections, where the shared connections are
+    /// kept. Leaving the editor asks about unsaved edits first.
+    /// </summary>
+    public event EventHandler<RoutedEventArgs>? SharedConnectionsRequested;
+
     public WorkspaceEditorViewModel? Editor => DataContext as WorkspaceEditorViewModel;
 
     public bool FocusInitialControl() =>
@@ -86,6 +110,44 @@ public sealed partial class WorkspaceEditorView : UserControl
 
     private void OnAiSettingsClick(object? sender, RoutedEventArgs e) =>
         AiSettingsRequested?.Invoke(sender, e);
+
+    private void OnAddOwnConnectionClick(object? sender, RoutedEventArgs e)
+    {
+        _ = e;
+        if (Editor is { CanHaveOwnConnections: true } editor)
+        {
+            AddConnectionRequested?.Invoke(sender, editor.Id);
+        }
+    }
+
+    private void OnEditOwnConnectionClick(object? sender, RoutedEventArgs e) =>
+        EditConnectionRequested?.Invoke(sender, e);
+
+    private void OnDeleteOwnConnectionClick(object? sender, RoutedEventArgs e) =>
+        DeleteConnectionRequested?.Invoke(sender, e);
+
+    private void OnShareOwnConnectionClick(object? sender, RoutedEventArgs e)
+    {
+        _ = e;
+        if (sender is Control { DataContext: LauncherConnectionViewModel connection })
+        {
+            MoveConnectionRequested?.Invoke(sender, new(connection, Owner: null));
+        }
+    }
+
+    private void OnManageSharedConnectionsClick(object? sender, RoutedEventArgs e) =>
+        SharedConnectionsRequested?.Invoke(sender, e);
+
+    /// <summary>A double-click on a row edits it, as Edit… on the row does.</summary>
+    private void OnOwnConnectionListDoubleTapped(object? sender, TappedEventArgs e)
+    {
+        _ = sender;
+        if (e.Source is Visual source
+            && source.FindAncestorOfType<ListBoxItem>(includeSelf: true) is { DataContext: LauncherConnectionViewModel } row)
+        {
+            EditConnectionRequested?.Invoke(row, new RoutedEventArgs());
+        }
+    }
 
     private void OnRecreateWorkspaceIsolationClick(object? sender, RoutedEventArgs e)
     {

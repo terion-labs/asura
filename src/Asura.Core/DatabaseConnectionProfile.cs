@@ -21,7 +21,7 @@ public readonly record struct DatabaseConnectionProfileId
 /// optional SSH tunnel. A profile whose password is neither in the vault nor
 /// in the string is asked for it at connect time.
 /// </summary>
-public sealed record DatabaseConnectionProfile : IDurableDefinition
+public sealed record DatabaseConnectionProfile : IDurableDefinition, IWorkspaceOwned
 {
     public const int CurrentSchemaVersion = 1;
 
@@ -57,6 +57,15 @@ public sealed record DatabaseConnectionProfile : IDurableDefinition
     public static DefinitionKind Kind => DefinitionKind.DatabaseConnection;
 
     public DatabaseConnectionProfileId Id { get; }
+
+    /// <summary>
+    /// The workspace this connection belongs to; null when every workspace
+    /// shares it. Left out of the stored form while null, so a shared
+    /// connection is written exactly as it was before connections could have
+    /// an owner.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public WorkspaceId? OwnerWorkspaceId { get; init; }
 
     [JsonIgnore]
     public DefinitionKey Key => new(Kind, Id.Value);

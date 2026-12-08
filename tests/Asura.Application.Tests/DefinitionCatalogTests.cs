@@ -1280,6 +1280,230 @@ public sealed class DefinitionCatalogTests
         Assert.Equal(0, fixture.TotalDeleteAttempts);
     }
 
+    [Fact]
+    public async Task A_workspaces_own_connection_is_listed_only_in_that_workspace()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var shared = Assert.Single(fixture.Catalog.Snapshot.Connections).Value;
+
+        var saved = await fixture.Catalog.SaveConnectionAsync(
+            CreateConnection("client-shell", "Client shell") with { OwnerWorkspaceId = client },
+            expectedRevision: null,
+            CancellationToken.None);
+
+        Assert.True(saved.IsSuccess, saved.Error?.Message);
+        var snapshot = fixture.Catalog.Snapshot;
+        Assert.Equal(
+            new[] { shared.Id.Value, "client-shell" }.Order(StringComparer.Ordinal),
+            snapshot.VisibleIn(client).Connections
+                .Select(item => item.Value.Id.Value)
+                .Order(StringComparer.Ordinal));
+        Assert.Equal(shared.Id, Assert.Single(snapshot.VisibleIn(other).Connections).Value.Id);
+        Assert.Equal(shared.Id, Assert.Single(snapshot.VisibleIn(null).Connections).Value.Id);
+        // Looking a connection up by id still reads the whole catalog.
+        Assert.Equal(2, snapshot.Connections.Count);
+    }
+
+    [Fact]
+    public async Task Saving_a_connection_again_keeps_the_workspace_it_belongs_to()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var created = await fixture.Catalog.SaveConnectionAsync(
+            CreateConnection("client-shell", "Client shell") with { OwnerWorkspaceId = client },
+            expectedRevision: null,
+            CancellationToken.None);
+
+        // An editor rebuilds the connection from its fields and knows nothing
+        // about owners; neither that nor a wrong owner may move it.
+        var renamed = await fixture.Catalog.SaveConnectionAsync(
+            CreateConnection("client-shell", "Client shell 2"),
+            created.Value!.Revision,
+            CancellationToken.None);
+        var misdirected = await fixture.Catalog.SaveConnectionAsync(
+            CreateConnection("client-shell", "Client shell 3") with { OwnerWorkspaceId = other },
+            renamed.Value!.Revision,
+            CancellationToken.None);
+
+        Assert.True(misdirected.IsSuccess, misdirected.Error?.Message);
+        Assert.Equal(client, misdirected.Value!.Value.OwnerWorkspaceId);
+        Assert.Equal("Client shell 3", misdirected.Value.Value.Name);
+    }
+
+    [Fact]
+    public async Task A_new_connection_cannot_join_a_workspace_that_is_gone()
+    {
+        var fixture = new CatalogFixture();
+        await AddWorkspacesAsync(fixture);
+
+        var rejected = await fixture.Catalog.SaveConnectionAsync(
+            CreateConnection("lost", "Lost") with { OwnerWorkspaceId = new WorkspaceId("gone") },
+            expectedRevision: null,
+            CancellationToken.None);
+
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, rejected.Error!.Code);
+    }
+
+    [Fact]
+    public async Task Deleting_a_workspace_shares_its_connections_until_the_delete_is_undone()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        Assert.True((await fixture.Catalog.SaveConnectionAsync(
+            CreateConnection("client-shell", "Client shell") with { OwnerWorkspaceId = client },
+            expectedRevision: null,
+            CancellationToken.None)).IsSuccess);
+        var workspace = fixture.Catalog.Snapshot.Workspaces.Single(item => item.Value.Id == client);
+
+        Assert.True((await fixture.Catalog.DeleteAsync(
+            workspace.Value.Key,
+            workspace.Revision,
+            CancellationToken.None)).IsSuccess);
+
+        Assert.Contains(
+            fixture.Catalog.Snapshot.VisibleIn(other).Connections,
+            item => item.Value.Id == new ConnectionId("client-shell"));
+
+        Assert.True((await fixture.Catalog.SaveWorkspaceAsync(
+            workspace.Value,
+            expectedRevision: null,
+            CancellationToken.None)).IsSuccess);
+
+        Assert.DoesNotContain(
+            fixture.Catalog.Snapshot.VisibleIn(other).Connections,
+            item => item.Value.Id == new ConnectionId("client-shell"));
+        Assert.Contains(
+            fixture.Catalog.Snapshot.VisibleIn(client).Connections,
+            item => item.Value.Id == new ConnectionId("client-shell"));
+    }
+
+    [Fact]
+    public async Task A_connection_moves_into_a_workspace_and_back()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var ssh = CreateSshConnection("bastion", "Bastion");
+        Assert.True((await fixture.Catalog.SaveConnectionAsync(
+            ssh,
+            expectedRevision: null,
+            CancellationToken.None)).IsSuccess);
+
+        Assert.Null(await fixture.Catalog.SetConnectionOwnerAsync(
+            ssh.Key,
+            client,
+            CancellationToken.None));
+        Assert.DoesNotContain(
+            fixture.Catalog.Snapshot.VisibleIn(other).Connections,
+            item => item.Value.Id == ssh.Id);
+
+        Assert.Null(await fixture.Catalog.SetConnectionOwnerAsync(
+            ssh.Key,
+            owner: null,
+            CancellationToken.None));
+        Assert.Contains(
+            fixture.Catalog.Snapshot.VisibleIn(other).Connections,
+            item => item.Value.Id == ssh.Id);
+
+        var missing = await fixture.Catalog.SetConnectionOwnerAsync(
+            ssh.Key,
+            new WorkspaceId("gone"),
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.NotFound, missing!.Code);
+    }
+
+    [Fact]
+    public async Task A_connection_stays_where_everything_that_goes_through_it_can_use_it()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var ssh = CreateSshConnection("bastion", "Bastion");
+        Assert.True((await fixture.Catalog.SaveConnectionAsync(
+            ssh,
+            expectedRevision: null,
+            CancellationToken.None)).IsSuccess);
+        var files = new FileProviderProfile(
+            new FileProviderProfileId("files.sftp"),
+            FileProviderProfile.CurrentSchemaVersion,
+            "Bastion files",
+            new FileProviderConfiguration.Sftp(ssh.Id));
+        Assert.True((await fixture.Catalog.SaveFileProviderProfileAsync(
+            files,
+            expectedRevision: null,
+            CancellationToken.None)).IsSuccess);
+
+        // The shared file connection would lose its SSH connection.
+        var stranded = await fixture.Catalog.SetConnectionOwnerAsync(
+            ssh.Key,
+            client,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, stranded!.Code);
+        Assert.Contains("Bastion files", stranded.Message, StringComparison.Ordinal);
+
+        // Moved together, files first, both end up in the workspace.
+        Assert.Null(await fixture.Catalog.SetConnectionOwnerAsync(
+            files.Key,
+            client,
+            CancellationToken.None));
+        Assert.Null(await fixture.Catalog.SetConnectionOwnerAsync(
+            ssh.Key,
+            client,
+            CancellationToken.None));
+
+        // And the files can't leave without the SSH connection they use.
+        var leaving = await fixture.Catalog.SetConnectionOwnerAsync(
+            files.Key,
+            other,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, leaving!.Code);
+        Assert.Contains("Bastion", leaving.Message, StringComparison.Ordinal);
+
+        var sharedThroughOwned = await fixture.Catalog.SaveFileProviderProfileAsync(
+            new FileProviderProfile(
+                new FileProviderProfileId("files.shared"),
+                FileProviderProfile.CurrentSchemaVersion,
+                "Shared files",
+                new FileProviderConfiguration.Sftp(ssh.Id)),
+            expectedRevision: null,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, sharedThroughOwned.Error!.Code);
+    }
+
+    private static async Task<(WorkspaceId Client, WorkspaceId Other)> AddWorkspacesAsync(
+        CatalogFixture fixture)
+    {
+        Assert.True((await fixture.Catalog.InitializeAsync(CancellationToken.None)).IsSuccess);
+        var client = new WorkspaceId("workspace.client");
+        var other = new WorkspaceId("workspace.other");
+        foreach (var (id, name) in new[] { (client, "Client"), (other, "Other") })
+        {
+            var saved = await fixture.Catalog.SaveWorkspaceAsync(
+                new WorkspaceDefinition(
+                    id,
+                    WorkspaceDefinition.CurrentSchemaVersion,
+                    name,
+                    description: null,
+                    accent: null,
+                    []),
+                expectedRevision: null,
+                CancellationToken.None);
+            Assert.True(saved.IsSuccess, saved.Error?.Message);
+        }
+
+        return (client, other);
+    }
+
+    private static ConnectionProfile CreateSshConnection(string id, string name) =>
+        new(
+            new ConnectionId(id),
+            ConnectionProfile.CurrentSchemaVersion,
+            name,
+            new ConnectionEndpoint.Ssh($"{id}.example.test", username: "operator"),
+            new ConnectionAuthentication.SshAgent(),
+            ConnectionStartup.Default,
+            ConnectionKeepAlive.EnabledEvery(TimeSpan.FromSeconds(30)),
+            SshHostKeyPolicy.Strict);
+
     private static ConnectionProfile CreateConnection(string id, string name) =>
         new(
             new ConnectionId(id),

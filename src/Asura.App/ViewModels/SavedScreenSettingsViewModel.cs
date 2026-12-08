@@ -33,27 +33,31 @@ public sealed class SavedScreenSettingsViewModel : IDisposable
             .SingleOrDefault(item => item.Value.Id == screenId)
             ?? throw FailureReason.Readable(new InvalidOperationException(
                 "That saved screen no longer exists."));
+        // A saved screen opens in any workspace, so it is offered the shared
+        // connections, and keeps whatever its panels already use.
+        var offered = snapshot.OfferedIn(workspace: null, stored.Value.Panels);
         return new SavedScreenEditorViewModel(
             stored.Value,
             stored.Revision,
-            [.. snapshot.Connections.Select(item => item.Value)],
-            [.. snapshot.FileProviderProfiles.Select(item => item.Value)],
+            [.. offered.Connections.Select(item => item.Value)],
+            [.. offered.FileProviderProfiles.Select(item => item.Value)],
             SelectableLayouts(snapshot),
             _aiProviders(),
-            [.. snapshot.KubernetesConnections.Select(item => item.Value)]);
+            [.. offered.KubernetesConnections.Select(item => item.Value)]);
     }
 
     public SavedScreenEditorViewModel CreateNewEditor(string name)
     {
         ThrowIfDisposed();
         var snapshot = _catalog.Snapshot;
+        var shared = snapshot.VisibleIn(workspace: null);
         return SavedScreenEditorViewModel.CreateNew(
             RequireName(name, "Saved screen"),
             SelectableLayouts(snapshot),
-            [.. snapshot.Connections.Select(item => item.Value)],
-            [.. snapshot.FileProviderProfiles.Select(item => item.Value)],
+            [.. shared.Connections.Select(item => item.Value)],
+            [.. shared.FileProviderProfiles.Select(item => item.Value)],
             _aiProviders(),
-            [.. snapshot.KubernetesConnections.Select(item => item.Value)]);
+            [.. shared.KubernetesConnections.Select(item => item.Value)]);
     }
 
     public ValueTask<DefinitionStoreResult<StoredDefinition<ScreenDefinition>>> SaveAsync(

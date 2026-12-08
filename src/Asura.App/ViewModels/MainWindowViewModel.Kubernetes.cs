@@ -113,7 +113,11 @@ public sealed partial class MainWindowViewModel
     }
 
     public IEnumerable<PanelConnectionOptionViewModel> KubernetesPanelConnectionOptions =>
-        _catalog.Snapshot.KubernetesConnections.Select(item => new PanelConnectionOptionViewModel(
+        KubernetesPanelConnectionOptionsIn(VisibleCatalog);
+
+    private static IEnumerable<PanelConnectionOptionViewModel> KubernetesPanelConnectionOptionsIn(
+        DefinitionCatalogSnapshot visible) =>
+        visible.KubernetesConnections.Select(item => new PanelConnectionOptionViewModel(
             new PanelConnectionOptionViewModel.Target.Kubernetes(item.Value.Id), item.Value.Name,
             "Kubernetes", item.Value.ContextName, item.Value.IsEnabled));
 

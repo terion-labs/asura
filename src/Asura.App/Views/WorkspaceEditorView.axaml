@@ -73,6 +73,12 @@
             <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding TabsHaveProblem}" />
           </StackPanel>
         </RadioButton>
+        <RadioButton AutomationProperties.Name="Connections">
+          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+            <TextBlock VerticalAlignment="Center" Text="Connections" />
+            <Ellipse Classes="CustomMark" IsVisible="{Binding HasOwnConnections}" ToolTip.Tip="This workspace has connections of its own" />
+          </StackPanel>
+        </RadioButton>
         <RadioButton AutomationProperties.Name="Network">
           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
             <TextBlock VerticalAlignment="Center" Text="Network" />
@@ -691,6 +697,103 @@
             </StackPanel>
 
             <!-- Network: the route its traffic takes. -->
+            <!-- The connections only this workspace lists. They are not part
+                 of the draft below: each is its own saved thing, so adding,
+                 changing or deleting one takes effect at once and Save has
+                 nothing to do with it. The list is the Mac list of Settings ›
+                 Connections, with the one extra verb that hands a connection
+                 back to every workspace. -->
+            <StackPanel
+                x:Name="ConnectionsSection"
+                Spacing="{DynamicResource ShellSpaceXl}"
+                IsVisible="{Binding IsConnectionsSection}">
+              <controls:SettingsGroup
+                  Heading="This workspace only"
+                  Description="Connections only this workspace lists. Each one is saved as you add or change it, separately from the other tabs.">
+                <StackPanel>
+                  <Panel>
+                    <controls:StateOverlay
+                        Margin="{controls:Inset Xl}"
+                        Kind="Empty"
+                        Heading="Save the workspace first"
+                        Body="Once it's saved, the workspace can have connections of its own."
+                        IsVisible="{Binding IsNew}" />
+                    <controls:StateOverlay
+                        Margin="{controls:Inset Xl}"
+                        Kind="Empty"
+                        Heading="No connections of its own"
+                        Body="Add one here, or right-click a shared connection in Settings › Connections and choose Move to Workspace."
+                        IsVisible="{Binding ShowNoOwnConnections}" />
+                    <ListBox
+                        x:Name="OwnConnectionList"
+                        Classes="Rows Separated"
+                        ItemsSource="{Binding OwnConnections}"
+                        IsVisible="{Binding HasOwnConnections}"
+                        DoubleTapped="OnOwnConnectionListDoubleTapped"
+                        AutomationProperties.Name="This workspace's connections">
+                      <ListBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
+                          <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Classes="MiddleTruncatedDetail" Title="{Binding Name}" Detail="{Binding AvailabilityDetail}">
+                            <controls:ListItem.ContextMenu>
+                              <ContextMenu>
+                                <MenuItem Header="Edit…" Click="OnEditOwnConnectionClick" />
+                                <MenuItem Header="Share with All Workspaces" Click="OnShareOwnConnectionClick" />
+                                <Separator />
+                                <MenuItem Header="Delete" Click="OnDeleteOwnConnectionClick" />
+                              </ContextMenu>
+                            </controls:ListItem.ContextMenu>
+                            <controls:ListItem.Leading>
+                              <controls:IdentityTile TileSize="Small" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="{Binding IconSymbol}" />
+                            </controls:ListItem.Leading>
+                            <controls:ListItem.Trailing>
+                              <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
+                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
+                                <Button Classes="SecondaryButton" Click="OnEditOwnConnectionClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit connection {0}}" />
+                              </StackPanel>
+                            </controls:ListItem.Trailing>
+                          </controls:ListItem>
+                        </DataTemplate>
+                      </ListBox.ItemTemplate>
+                    </ListBox>
+                  </Panel>
+                  <Border Classes="ListActionBar" IsVisible="{Binding CanHaveOwnConnections}">
+                    <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                      <Button
+                          x:Name="AddOwnConnectionButton"
+                          Classes="IconButton"
+                          Click="OnAddOwnConnectionClick"
+                          ToolTip.Tip="Add connection…"
+                          AutomationProperties.Name="Add Connection to This Workspace…">
+                        <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
+                      </Button>
+                      <!-- Deletes at once and leaves Undo, so no "…". -->
+                      <Button
+                          x:Name="DeleteOwnConnectionButton"
+                          Classes="IconButton"
+                          Click="OnDeleteOwnConnectionClick"
+                          IsEnabled="False"
+                          ToolTip.Tip="Delete connection"
+                          AutomationProperties.Name="Delete selected connection">
+                        <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
+                      </Button>
+                    </StackPanel>
+                  </Border>
+                </StackPanel>
+              </controls:SettingsGroup>
+              <controls:SettingsGroup Heading="Shared by all workspaces">
+                <controls:SettingRow
+                    Label="Shared connections"
+                    Description="{Binding SharedConnectionsSummary}">
+                  <Button
+                      x:Name="ManageSharedConnectionsButton"
+                      HorizontalAlignment="Right"
+                      Classes="SecondaryButton"
+                      Click="OnManageSharedConnectionsClick"
+                      Content="Manage…"
+                      AutomationProperties.Name="Manage shared connections in Settings" />
+                </controls:SettingRow>
+              </controls:SettingsGroup>
+            </StackPanel>
             <StackPanel
                 x:Name="NetworkSection"
                 Spacing="{DynamicResource ShellSpaceXl}"

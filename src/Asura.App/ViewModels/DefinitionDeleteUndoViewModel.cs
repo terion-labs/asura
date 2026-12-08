@@ -95,8 +95,10 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
 
     /// <summary>
     /// Deletes a saved workspace and holds it, and its place in the rail, for
-    /// Undo. Running tabs of an open workspace and an isolated workspace's
-    /// isolate are not touched; the notice says so.
+    /// Undo. Running tabs of an open workspace, an isolated workspace's
+    /// isolate and the workspace's own connections are not touched; the
+    /// notice says so. The connections are listed as shared until Undo gives
+    /// them their workspace back.
     /// </summary>
     public async ValueTask<DefinitionStoreResult<Unit>> DeleteWorkspaceAsync(
         WorkspaceId id,
@@ -115,11 +117,18 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
             .OrderBy(item => item.Value.SortOrder)
             .Select(item => item.Value.Id)
             .ToArray();
+        var owned = OwnedConnectionCount(snapshot, id);
         var detail = string.Join(
             " ",
             new[]
             {
                 isOpen ? "Its open tabs keep running until they close." : null,
+                owned switch
+                {
+                    0 => null,
+                    1 => "Its connection is now shared by all workspaces.",
+                    _ => $"Its {owned} connections are now shared by all workspaces.",
+                },
                 stored.Value.IsIsolated
                     ? "Its isolate and installed packages are kept; remove them with the platform runtime."
                     : null,
@@ -410,6 +419,12 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         OnPropertyChanged(nameof(HasPending));
         OnPropertyChanged(nameof(CanUndo));
     }
+
+    private static int OwnedConnectionCount(DefinitionCatalogSnapshot snapshot, WorkspaceId workspace) =>
+        snapshot.Connections.Count(item => item.Value.OwnerWorkspaceId == workspace)
+        + snapshot.FileProviderProfiles.Count(item => item.Value.OwnerWorkspaceId == workspace)
+        + snapshot.DatabaseConnections.Count(item => item.Value.OwnerWorkspaceId == workspace)
+        + snapshot.KubernetesConnections.Count(item => item.Value.OwnerWorkspaceId == workspace);
 
     private static DefinitionStoreResult<Unit> Failure(DefinitionStoreErrorCode code, string message) =>
         DefinitionStoreResult<Unit>.Failure(new DefinitionStoreError(code, message));

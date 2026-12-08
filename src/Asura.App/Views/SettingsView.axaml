@@ -659,7 +659,7 @@
                       Margin="{DynamicResource ShellSettingsRowPadding}"
                       Text="{Binding Launcher.ConnectionSearchQuery}"
                       PlaceholderText="Filter connections"
-                      IsVisible="{Binding Launcher.HasConnections}"
+                      IsVisible="{Binding Launcher.HasSharedConnections}"
                       AutomationProperties.Name="Filter saved connections" />
                   <Panel>
                     <controls:StateOverlay
@@ -667,7 +667,7 @@
                         Kind="Empty"
                         Heading="No saved connections"
                         Body="Add a connection to reach a server, a cluster, a database, or remote files."
-                        IsVisible="{Binding Launcher.HasNoConnections}" />
+                        IsVisible="{Binding Launcher.HasNoSharedConnections}" />
                     <controls:StateOverlay
                         Margin="{controls:Inset Xl}"
                         Kind="Empty"
@@ -685,8 +685,11 @@
                         <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
                           <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Classes="MiddleTruncatedDetail" Title="{Binding Name}" Detail="{Binding AvailabilityDetail}">
                             <controls:ListItem.ContextMenu>
-                              <ContextMenu>
+                              <!-- Move to Workspace lists the workspaces as
+                                   they are when the menu opens. -->
+                              <ContextMenu Opening="OnConnectionMenuOpening">
                                 <MenuItem Header="Edit…" Click="OnEditConnectionClick" />
+                                <MenuItem Header="Move to Workspace" Tag="MoveToWorkspace" />
                                 <Separator />
                                 <MenuItem Header="Delete" Click="OnDeleteConnectionClick" />
                               </ContextMenu>
@@ -708,6 +711,7 @@
                   <Border Classes="ListActionBar">
                     <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                       <Button
+                          x:Name="AddConnectionButton"
                           Classes="IconButton"
                           Click="OnAddConnectionClick"
                           ToolTip.Tip="Add connection…"
@@ -734,6 +738,29 @@
                       TextWrapping="Wrap"
                       Text="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Credentials for saved connections stay in {0}.'}" />
                 </controls:SettingsGroup.Footer>
+              </controls:SettingsGroup>
+              <!-- Where the connections this list leaves out are: each name
+                   leads to that workspace's Connections tab. -->
+              <controls:SettingsGroup IsVisible="{Binding HasWorkspacesWithOwnConnections}">
+                <controls:SettingRow
+                    Label="Workspaces with their own connections"
+                    Description="These keep connections only they list. Open a workspace’s settings to see them.">
+                  <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnConnections}">
+                    <ItemsControl.ItemsPanel>
+                      <ItemsPanelTemplate>
+                        <WrapPanel HorizontalAlignment="Right" />
+                      </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+                        <Button
+                            Classes="TextButton Accent"
+                            Content="{Binding Name}"
+                            AutomationProperties.Name="{Binding AccessibleName}" />
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                </controls:SettingRow>
               </controls:SettingsGroup>
             </StackPanel>
             <StackPanel x:Name="KeybindingsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsKeybindingSettingsVisible}">

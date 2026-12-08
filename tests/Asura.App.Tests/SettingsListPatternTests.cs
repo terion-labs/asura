@@ -67,19 +67,47 @@ public sealed class SettingsListPatternTests
         static string? Header(XElement item) => item.Attribute("Header")?.Value;
     }
 
+    /// <summary>
+    /// Adds saved connections the way the catalog delivers them. The list in
+    /// Settings is drawn from every connection the launcher was given, not
+    /// from the rows the workspace in front shows.
+    /// </summary>
+    private static void AddConnections(
+        LauncherViewModel launcher,
+        IReadOnlyList<LauncherConnectionViewModel>? terminal = null,
+        IReadOnlyList<LauncherConnectionViewModel>? files = null,
+        IReadOnlyList<LauncherConnectionViewModel>? databases = null,
+        IReadOnlyList<LauncherConnectionViewModel>? clusters = null) =>
+        launcher.ApplyCatalog(
+            [.. launcher.Workspaces],
+            [.. launcher.Connections, .. terminal ?? []],
+            [.. launcher.FileConnections, .. files ?? []],
+            [.. launcher.DatabaseConnections, .. databases ?? []],
+            [.. launcher.Screens],
+            [.. launcher.KubernetesConnections, .. clusters ?? []]);
+
     [Fact]
     public Task Saved_connections_are_removed_by_selection_the_minus_button_and_the_delete_key()
     {
         var archive = new LauncherConnectionViewModel(
             new ConnectionId("archive"), 1, "Archive", "SSH", "ops@archive", "Validated on open", true, []);
-        return RunSettingsAsync(SettingsPage.Connections, viewModel => viewModel.Launcher.Connections.Add(archive), async (view, viewModel) =>
+        return RunSettingsAsync(SettingsPage.Connections, viewModel => AddConnections(viewModel.Launcher, terminal: [archive]), async (view, viewModel) =>
         {
             _ = viewModel;
             var deletes = new List<object?>();
             view.DeleteConnectionRequested += (sender, _) => deletes.Add((sender as Control)?.DataContext);
 
             // A connection is deleted at once with Undo; no question follows.
-            await AssertListPatternAsync(view, "ConnectionList", "DeleteConnectionButton", archive, deletes, "Delete");
+            // Between Edit… and Delete, a connection has one verb of its
+            // own: it can be moved into a workspace.
+            await AssertListPatternAsync(
+                view,
+                "ConnectionList",
+                "DeleteConnectionButton",
+                archive,
+                deletes,
+                "Delete",
+                ownVerbs: ["Move to Workspace"]);
         });
     }
 
@@ -99,13 +127,12 @@ public sealed class SettingsListPatternTests
             SavedConnectionFamily.Kubernetes, "prod");
         return RunSettingsAsync(
             SettingsPage.Connections,
-            viewModel =>
-            {
-                viewModel.Launcher.Connections.Add(server);
-                viewModel.Launcher.FileConnections.Add(files);
-                viewModel.Launcher.DatabaseConnections.Add(database);
-                viewModel.Launcher.KubernetesConnections.Add(cluster);
-            },
+            viewModel => AddConnections(
+                viewModel.Launcher,
+                terminal: [server],
+                files: [files],
+                databases: [database],
+                clusters: [cluster]),
             async (view, viewModel) =>
             {
                 var list = view.FindControl<ListBox>("ConnectionList")!;
@@ -155,7 +182,8 @@ public sealed class SettingsListPatternTests
         string removeName,
         object item,
         List<object?> deletes,
-        string deleteHeader)
+        string deleteHeader,
+        IReadOnlyList<string>? ownVerbs = null)
     {
         var list = view.FindControl<ListBox>(listName)!;
         var minus = view.FindControl<Button>(removeName)!;
@@ -176,8 +204,9 @@ public sealed class SettingsListPatternTests
         list.RaiseEvent(new KeyEventArgs { RoutedEvent = InputElement.KeyDownEvent, Key = Key.Back });
         Assert.Equal(2, deletes.Count);
 
-        // The row's context menu offers Edit… and Delete…, and Edit… stays on
-        // the row as its one visible action.
+        // The row's context menu opens with Edit… and closes with Delete…
+        // after a separator, with the list's own verbs between them, and
+        // Edit… stays on the row as its one visible action.
         list.SelectedItem = item;
         await Task.Yield();
         list.UpdateLayout();
@@ -187,7 +216,7 @@ public sealed class SettingsListPatternTests
             .Select(control => control.ContextMenu)
             .First(found => found is not null)!;
         Assert.Equal(
-            ["Edit…", "-", deleteHeader],
+            ["Edit…", .. ownVerbs ?? [], "-", deleteHeader],
             menu.Items.OfType<Control>().Select(entry => entry is Separator ? "-" : (entry as MenuItem)?.Header as string ?? string.Empty),
             StringComparer.Ordinal);
         var rowButtons = container.GetVisualDescendants().OfType<Button>().ToArray();

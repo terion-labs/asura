@@ -28,4 +28,84 @@ public sealed record DefinitionCatalogSnapshot(
     public IReadOnlyList<StoredDefinition<NetworkConnectionProfile>> NetworkConnections { get; init; } = [];
 
     public IReadOnlyList<StoredDefinition<ApplicationNetworkSettings>> ApplicationNetworkSettings { get; init; } = [];
+
+    /// <summary>
+    /// The workspace a connection belongs to, or null when every workspace
+    /// shares it. A connection whose workspace is gone reads as shared, so
+    /// deleting a workspace never strands what it owned, and undoing the
+    /// delete hands the connections back.
+    /// </summary>
+    public WorkspaceId? OwnerOf(IWorkspaceOwned connection)
+    {
+        ArgumentNullException.ThrowIfNull(connection);
+        return connection.OwnerWorkspaceId is { } owner
+            && Workspaces.Any(workspace => workspace.Value.Id == owner)
+            ? owner
+            : null;
+    }
+
+    /// <summary>
+    /// This catalog as one workspace lists it: the shared connections plus
+    /// the ones that workspace owns. Null lists the shared connections only.
+    /// Listing code reads this; looking a connection up by id reads the whole
+    /// catalog, so a tab that already uses another workspace's connection
+    /// keeps working.
+    /// </summary>
+    public DefinitionCatalogSnapshot VisibleIn(WorkspaceId? workspace) => this with
+    {
+        Connections = Visible(Connections, workspace),
+        FileProviderProfiles = Visible(FileProviderProfiles, workspace),
+        DatabaseConnections = Visible(DatabaseConnections, workspace),
+        KubernetesConnections = Visible(KubernetesConnections, workspace),
+    };
+
+    /// <summary>
+    /// What an editor offers for a set of panels: what <see cref="VisibleIn"/>
+    /// lists, plus the connections those panels already use. A tab moved in
+    /// from another workspace keeps its connection, so its editor has to be
+    /// able to name it.
+    /// </summary>
+    public DefinitionCatalogSnapshot OfferedIn(
+        WorkspaceId? workspace,
+        IEnumerable<ScreenPanelDefinition> panels,
+        IEnumerable<ConnectionId>? connections = null)
+    {
+        ArgumentNullException.ThrowIfNull(panels);
+        var used = panels.ToArray();
+        var usedConnections = used
+            .Select(panel => panel.ConnectionId)
+            .OfType<ConnectionId>()
+            .Concat(connections ?? [])
+            .ToHashSet();
+        var usedFiles = used
+            .Select(panel => panel.FileProviderProfileId)
+            .OfType<FileProviderProfileId>()
+            .ToHashSet();
+        var usedClusters = used
+            .Select(panel => panel.KubernetesTarget?.ProfileId)
+            .OfType<KubernetesConnectionProfileId>()
+            .ToHashSet();
+        return this with
+        {
+            Connections = [.. Connections.Where(item =>
+                IsVisibleIn(item.Value, workspace) || usedConnections.Contains(item.Value.Id))],
+            FileProviderProfiles = [.. FileProviderProfiles.Where(item =>
+                IsVisibleIn(item.Value, workspace) || usedFiles.Contains(item.Value.Id))],
+            DatabaseConnections = Visible(DatabaseConnections, workspace),
+            KubernetesConnections = [.. KubernetesConnections.Where(item =>
+                IsVisibleIn(item.Value, workspace) || usedClusters.Contains(item.Value.Id))],
+        };
+    }
+
+    /// <summary>Whether <see cref="VisibleIn"/> for that workspace lists this connection.</summary>
+    public bool IsVisibleIn(IWorkspaceOwned connection, WorkspaceId? workspace) =>
+        OwnerOf(connection) is not { } owner || owner == workspace;
+
+    private IReadOnlyList<StoredDefinition<TDefinition>> Visible<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        WorkspaceId? workspace)
+        where TDefinition : IDurableDefinition, IWorkspaceOwned =>
+        definitions.All(item => item.Value.OwnerWorkspaceId is null)
+            ? definitions
+            : [.. definitions.Where(item => IsVisibleIn(item.Value, workspace))];
 }

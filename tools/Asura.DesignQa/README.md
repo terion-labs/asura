@@ -26,6 +26,8 @@ to survive; the high-contrast route marks the Settings window with the
 The workspace editor's routes each open one of its tabs:
 `settings-workspace-editor` and `settings-workspace-editor-isolated` show
 General, `settings-workspace-editor-tabs` the tab list,
+`settings-workspace-editor-connections` a workspace with connections of its
+own and `-connections-empty` one with none,
 `settings-workspace-editor-networking` and `settings-workspace-editor-ai` a
 workspace with settings of its own, and their `-default` variants one that
 follows the app default. `settings-appearance-density-spacious` chooses Spacious density

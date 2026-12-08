@@ -330,6 +330,33 @@ public sealed class DeleteUndoDefinitionTests
         Assert.Contains("isolate", undo.Detail, StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// A deleted workspace's own connections are not deleted with it: every
+    /// workspace lists them until Undo, and the notice says so.
+    /// </summary>
+    [Fact]
+    public async Task A_workspace_delete_says_its_connections_are_now_shared()
+    {
+        var field = Workspace("field", "Field", 0);
+        var gateway = Connection("gateway", "field-gateway");
+        var relay = Connection("relay", "field-relay");
+        var catalog = new Catalog(
+            connections:
+            [
+                gateway with { Value = gateway.Value with { OwnerWorkspaceId = field.Value.Id } },
+                relay with { Value = relay.Value with { OwnerWorkspaceId = field.Value.Id } },
+                Connection("shared", "production-api"),
+            ],
+            workspaces: [field]);
+        using var vault = new Vault();
+        var undo = new DefinitionDeleteUndoViewModel(catalog, vault);
+
+        Assert.True((await undo.DeleteWorkspaceAsync(field.Value.Id, 3, isOpen: false, CancellationToken.None)).IsSuccess);
+
+        Assert.Equal("Its 2 connections are now shared by all workspaces.", undo.Detail);
+        Assert.Equal(3, catalog.Snapshot.Connections.Count);
+    }
+
     private static StoredDefinition<ConnectionProfile> Connection(string id, string name) =>
         new(
             new ConnectionProfile(

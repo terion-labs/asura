@@ -16,7 +16,7 @@ public readonly record struct KubernetesConnectionProfileId
 /// A named, explicit kubeconfig context. Managed configuration lives in the vault;
 /// a linked file is read and reviewed at connection time, never during deserialization.
 /// </summary>
-public sealed record KubernetesConnectionProfile : IDurableDefinition, IPanelLaunchCapabilitySource
+public sealed record KubernetesConnectionProfile : IDurableDefinition, IWorkspaceOwned, IPanelLaunchCapabilitySource
 {
     public const int CurrentSchemaVersion = 1;
     private static readonly PanelLaunchCapabilities LaunchCapabilities = new(PanelKind.Kubernetes, PanelKind.Kubernetes);
@@ -54,6 +54,14 @@ public sealed record KubernetesConnectionProfile : IDurableDefinition, IPanelLau
     public DefinitionKey Key => new(Kind, Id.Value);
     public int SchemaVersion { get; }
     public string Name { get; }
+    /// <summary>
+    /// The workspace this connection belongs to; null when every workspace
+    /// shares it. Left out of the stored form while null, so a shared
+    /// connection is written exactly as it was before connections could have
+    /// an owner.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public WorkspaceId? OwnerWorkspaceId { get; init; }
     public string? KubeconfigPath { get; }
     public string ContextName { get; }
     public string DefaultNamespace { get; }

@@ -172,6 +172,12 @@ public sealed record LauncherConnectionViewModel(
     public bool HasTags => Tags.Count > 0;
 
     /// <summary>
+    /// The workspace this connection belongs to; null when every workspace
+    /// shares it.
+    /// </summary>
+    public WorkspaceId? Owner { get; init; }
+
+    /// <summary>
     /// The glyph for what the connection reaches, as the panel it opens
     /// wears: a folder for files, a database, the cloud for a cluster, and
     /// for a terminal the kind of machine it lands on.
@@ -215,6 +221,7 @@ public sealed record LauncherConnectionViewModel(
         && Id == other.Id
         && Revision == other.Revision
         && Family == other.Family
+        && Owner == other.Owner
         && CanOpen == other.CanOpen
         && string.Equals(Name, other.Name, StringComparison.Ordinal)
         && string.Equals(Kind, other.Kind, StringComparison.Ordinal)

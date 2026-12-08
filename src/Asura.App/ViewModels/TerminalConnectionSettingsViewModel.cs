@@ -33,10 +33,24 @@ public sealed class TerminalConnectionSettingsViewModel : IDisposable
         _secretMetadata = secretMetadata ?? (() => []);
     }
 
-    public ConnectionEditorViewModel CreateEditor(ConnectionId? connectionId = null)
+    /// <param name="connectionId">The connection to edit, or null for a new one.</param>
+    /// <param name="newOwner">
+    /// The workspace a new connection is being added to. An existing one
+    /// keeps its own. Either way the editor offers only the connections this
+    /// one can go through: the shared ones and its workspace's.
+    /// </param>
+    public ConnectionEditorViewModel CreateEditor(
+        ConnectionId? connectionId = null,
+        WorkspaceId? newOwner = null)
     {
         ThrowIfDisposed();
-        var savedConnections = _catalog.Snapshot.Connections
+        var catalog = _catalog.Snapshot;
+        var existing = connectionId is { } id
+            ? catalog.Connections.SingleOrDefault(item => item.Value.Id == id)
+            : null;
+        var savedConnections = catalog
+            .VisibleIn(existing is null ? newOwner : catalog.OwnerOf(existing.Value))
+            .Connections
             .Select(item => item.Value)
             .ToArray();
         if (connectionId is null)
@@ -49,8 +63,7 @@ public sealed class TerminalConnectionSettingsViewModel : IDisposable
                 secrets: _secretMetadata());
         }
 
-        var stored = _catalog.Snapshot.Connections
-            .SingleOrDefault(item => item.Value.Id == connectionId.Value)
+        var stored = existing
             ?? throw FailureReason.Readable(new InvalidOperationException(
                 "That connection no longer exists."));
         return new ConnectionEditorViewModel(

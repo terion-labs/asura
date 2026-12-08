@@ -6,7 +6,7 @@ namespace Asura.Core;
 /// Durable connection configuration. Runtime health and connection state belong to session projections,
 /// and credential material is represented only by opaque <see cref="SecretRef"/> values.
 /// </summary>
-public sealed record ConnectionProfile : IDurableDefinition, IPanelLaunchCapabilitySource
+public sealed record ConnectionProfile : IDurableDefinition, IWorkspaceOwned, IPanelLaunchCapabilitySource
 {
     public const int CurrentSchemaVersion = 1;
 
@@ -74,6 +74,15 @@ public sealed record ConnectionProfile : IDurableDefinition, IPanelLaunchCapabil
     public int SchemaVersion { get; }
 
     public string Name { get; }
+
+    /// <summary>
+    /// The workspace this connection belongs to; null when every workspace
+    /// shares it. Left out of the stored form while null, so a shared
+    /// connection is written exactly as it was before connections could have
+    /// an owner.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public WorkspaceId? OwnerWorkspaceId { get; init; }
 
     [JsonIgnore]
     public ConnectionKind ConnectionKind => Endpoint.Kind;
@@ -167,7 +176,10 @@ public sealed record ConnectionProfile : IDurableDefinition, IPanelLaunchCapabil
             host.KeepAlive,
             host.HostKeyPolicy,
             Tags,
-            PreferredPanel);
+            PreferredPanel)
+        {
+            OwnerWorkspaceId = OwnerWorkspaceId,
+        };
     }
 
     /// <summary>

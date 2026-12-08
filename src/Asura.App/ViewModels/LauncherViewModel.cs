@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using Asura.Core;
 
 namespace Asura.App.ViewModels;
 
@@ -12,6 +13,11 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
     private const int HomePreviewConnectionCount = 8;
     private const int HomePreviewScreenCount = 4;
     private Func<IReadOnlyList<LauncherSearchResultViewModel>>? _candidateSource;
+    private IReadOnlyList<LauncherConnectionViewModel> _terminalConnections = [];
+    private IReadOnlyList<LauncherConnectionViewModel> _fileConnections = [];
+    private IReadOnlyList<LauncherConnectionViewModel> _databaseConnections = [];
+    private IReadOnlyList<LauncherConnectionViewModel> _kubernetesConnections = [];
+    private WorkspaceId? _scope;
     private string _connectionSearchQuery = string.Empty;
     private string _searchQuery = string.Empty;
     private LauncherSearchResultViewModel? _selectedSearchResult;
@@ -25,6 +31,28 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
     }
 
     public ObservableCollection<LauncherWorkspaceViewModel> Workspaces { get; } = [];
+
+    /// <summary>
+    /// The workspace in front. The connection lists below hold the shared
+    /// connections plus the ones this workspace owns; with no workspace they
+    /// hold the shared ones only.
+    /// </summary>
+    public WorkspaceId? Scope
+    {
+        get => _scope;
+        set
+        {
+            ThrowIfDisposed();
+            if (_scope == value)
+            {
+                return;
+            }
+
+            _scope = value;
+            ProjectConnections();
+            NotifyCatalogStateChanged();
+        }
+    }
 
     public ObservableCollection<LauncherConnectionViewModel> Connections { get; } = [];
 
@@ -57,16 +85,55 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
 
     public bool HasNoFilteredConnections => FilteredConnections.Count == 0;
 
-    /// <summary>There are saved connections, and the filter hides them all.</summary>
-    public bool HasNoMatchingConnections => HasConnections && HasNoFilteredConnections;
+    /// <summary>There are shared connections, and the filter hides them all.</summary>
+    public bool HasNoMatchingConnections => HasSharedConnections && HasNoFilteredConnections;
 
+    public bool HasSharedConnections => AllConnections.Any(item => item.Owner is null);
+
+    public bool HasNoSharedConnections => !HasSharedConnections;
+
+    public int SharedConnectionCount => AllConnections.Count(item => item.Owner is null);
+
+    /// <summary>
+    /// What Settings lists under Connections: the connections every workspace
+    /// shares, whichever workspace is in front, narrowed by the filter.
+    /// </summary>
     public IReadOnlyList<LauncherConnectionViewModel> FilteredConnections =>
-        [.. Connections.Concat(FileConnections).Concat(DatabaseConnections).Concat(KubernetesConnections)
+        [.. AllConnections
+            .Where(item => item.Owner is null)
             .Where(item => string.IsNullOrWhiteSpace(ConnectionSearchQuery)
                 || item.Name.Contains(ConnectionSearchQuery.Trim(), StringComparison.OrdinalIgnoreCase)
                 || item.Kind.Contains(ConnectionSearchQuery.Trim(), StringComparison.OrdinalIgnoreCase)
                 || item.Detail.Contains(ConnectionSearchQuery.Trim(), StringComparison.OrdinalIgnoreCase))
             .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)];
+
+    /// <summary>
+    /// The terminal connections one workspace lists, whether or not it is the
+    /// workspace in front.
+    /// </summary>
+    public IReadOnlyList<LauncherConnectionViewModel> TerminalConnectionsIn(WorkspaceId? workspace) =>
+        [.. _terminalConnections.Where(item => item.Owner is not { } owner || owner == workspace)];
+
+    /// <summary>The connections one workspace keeps to itself, by name.</summary>
+    public IReadOnlyList<LauncherConnectionViewModel> OwnedBy(WorkspaceId workspace) =>
+        [.. AllConnections
+            .Where(item => item.Owner == workspace)
+            .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)];
+
+    /// <summary>
+    /// A saved connection by family and id, whether or not the workspace in
+    /// front lists it.
+    /// </summary>
+    public LauncherConnectionViewModel? Find(SavedConnectionFamily family, string targetId) =>
+        AllConnections.FirstOrDefault(item =>
+            item.Family == family
+            && string.Equals(item.TargetId, targetId, StringComparison.Ordinal));
+
+    private IEnumerable<LauncherConnectionViewModel> AllConnections =>
+        _terminalConnections
+            .Concat(_fileConnections)
+            .Concat(_databaseConnections)
+            .Concat(_kubernetesConnections);
 
     public bool HasWorkspaces => Workspaces.Count > 0;
 
@@ -141,23 +208,12 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(screens);
 
         ReplaceIfChanged(Workspaces, workspaces, static (a, b) => a.PresentsSameAs(b));
-        ReplaceIfChanged(Connections, connections, static (a, b) => a.PresentsSameAs(b));
-        ReplaceIfChanged(FileConnections, fileConnections, static (a, b) => a.PresentsSameAs(b));
-        ReplaceIfChanged(
-            DatabaseConnections,
-            databaseConnections,
-            static (a, b) => a.PresentsSameAs(b));
-        ReplaceIfChanged(KubernetesConnections, kubernetesConnections ?? [], static (a, b) => a.PresentsSameAs(b));
+        _terminalConnections = connections;
+        _fileConnections = fileConnections;
+        _databaseConnections = databaseConnections;
+        _kubernetesConnections = kubernetesConnections ?? [];
+        ProjectConnections();
         ReplaceIfChanged(Screens, screens, static (a, b) => a.PresentsSameAs(b));
-        ReplaceIfChanged(
-            ConnectionsPreview,
-            [.. Connections
-                .Concat(FileConnections)
-                .Concat(DatabaseConnections)
-                .Concat(KubernetesConnections)
-                .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)
-                .Take(HomePreviewConnectionCount)],
-            static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(
             ScreensPreview,
             [.. Screens.Take(HomePreviewScreenCount)],
@@ -228,11 +284,46 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
         _candidateSource = null;
     }
 
+    /// <summary>
+    /// Fills the lists the workspace in front sees from every saved
+    /// connection: a connection another workspace owns is left out.
+    /// </summary>
+    private void ProjectConnections()
+    {
+        ReplaceIfChanged(Connections, Visible(_terminalConnections), static (a, b) => a.PresentsSameAs(b));
+        ReplaceIfChanged(FileConnections, Visible(_fileConnections), static (a, b) => a.PresentsSameAs(b));
+        ReplaceIfChanged(
+            DatabaseConnections,
+            Visible(_databaseConnections),
+            static (a, b) => a.PresentsSameAs(b));
+        ReplaceIfChanged(
+            KubernetesConnections,
+            Visible(_kubernetesConnections),
+            static (a, b) => a.PresentsSameAs(b));
+        ReplaceIfChanged(
+            ConnectionsPreview,
+            [.. Connections
+                .Concat(FileConnections)
+                .Concat(DatabaseConnections)
+                .Concat(KubernetesConnections)
+                .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)
+                .Take(HomePreviewConnectionCount)],
+            static (a, b) => a.PresentsSameAs(b));
+    }
+
+    private IReadOnlyList<LauncherConnectionViewModel> Visible(
+        IReadOnlyList<LauncherConnectionViewModel> connections) =>
+        connections.All(item => item.Owner is null)
+            ? connections
+            : [.. connections.Where(item => item.Owner is not { } owner || owner == _scope)];
+
     private void NotifyCatalogStateChanged()
     {
         OnPropertyChanged(nameof(FilteredConnections));
         OnPropertyChanged(nameof(HasNoFilteredConnections));
         OnPropertyChanged(nameof(HasNoMatchingConnections));
+        OnPropertyChanged(nameof(HasSharedConnections));
+        OnPropertyChanged(nameof(HasNoSharedConnections));
         OnPropertyChanged(nameof(HasWorkspaces));
         OnPropertyChanged(nameof(HasNoWorkspaces));
         OnPropertyChanged(nameof(HasConnections));

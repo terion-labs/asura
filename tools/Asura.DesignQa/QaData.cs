@@ -89,6 +89,17 @@ internal static class QaData
             SshHostKeyPolicy.NotApplicable,
             "edge",
             "production")),
+        // Two connections the Field workspace keeps to itself: no other
+        // workspace lists them, and Settings › Connections leaves them out.
+        Stored(Connection(
+            "field-gateway",
+            "field-gateway",
+            new ConnectionEndpoint.Ssh("gateway.field.example", 22, "survey"),
+            SshHostKeyPolicy.AcceptNew,
+            "field") with
+        {
+            OwnerWorkspaceId = new WorkspaceId("field"),
+        }),
     ];
 
     private static readonly LayoutSlotId SlotA = new("slot-a");
@@ -426,6 +437,15 @@ internal static class QaData
             "local-metrics",
             "sqlite",
             "/Users/terion/metrics.db")),
+        Stored(new DatabaseConnectionProfile(
+            new DatabaseConnectionProfileId("field-inventory"),
+            DatabaseConnectionProfile.CurrentSchemaVersion,
+            "field-inventory",
+            "sqlite",
+            "/Users/terion/field/inventory.db")
+        {
+            OwnerWorkspaceId = new WorkspaceId("field"),
+        }),
     ];
 
 

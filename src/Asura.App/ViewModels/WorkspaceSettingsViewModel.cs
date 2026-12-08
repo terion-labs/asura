@@ -24,6 +24,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
     private readonly string _defaultIsolationImageReference;
     private readonly Func<WorkspaceId, string?> _activeIsolationImageReference;
     private readonly Func<WorkspaceAppDefaults> _appDefaults;
+    private readonly Func<WorkspaceId, WorkspaceOwnConnections> _ownConnections;
     private WorkspaceEditorViewModel? _editor;
     private bool _disposed;
 
@@ -36,10 +37,12 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         string? isolationRuntimeDisplayName = null,
         string defaultIsolationImageReference = WorkspaceIsolationImages.Default,
         Func<WorkspaceId, string?>? activeIsolationImageReference = null,
-        Func<WorkspaceAppDefaults>? appDefaults = null)
+        Func<WorkspaceAppDefaults>? appDefaults = null,
+        Func<WorkspaceId, WorkspaceOwnConnections>? ownConnections = null)
     {
         _catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));
         _appDefaults = appDefaults ?? (() => WorkspaceAppDefaults.Unknown);
+        _ownConnections = ownConnections ?? (_ => WorkspaceOwnConnections.None);
         _aiProviders = aiProviders ?? (() => []);
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy;
         _isIsolationAvailable = isIsolationAvailable;
@@ -150,6 +153,10 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
                 .SingleOrDefault(item =>
                     item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value
                 ?? ApplicationNetworkSettings.Default);
+        if (Editor is { } editor)
+        {
+            editor.ApplyConnections(_ownConnections(editor.Id));
+        }
     }
 
     public async ValueTask<DefinitionStoreResult<StoredDefinition<WorkspaceDefinition>>>
@@ -369,13 +376,25 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         long? expectedRevision)
     {
         var snapshot = _catalog.Snapshot;
+        // The workspace's tabs choose from the shared connections and its
+        // own. What its tabs, and the saved screens it can open, already use
+        // stays on offer, so nothing an editor shows reads as missing.
+        var offered = snapshot.OfferedIn(
+            definition.Id,
+            definition.Entries
+                .OfType<WorkspaceEntry.Tab>()
+                .SelectMany(tab => tab.Panels)
+                .Concat(snapshot.Screens.SelectMany(screen => screen.Value.Panels)),
+            definition.Entries
+                .OfType<WorkspaceEntry.ConnectionReference>()
+                .Select(entry => entry.ConnectionId));
         var editor = new WorkspaceEditorViewModel(
             definition,
             expectedRevision,
-            [.. snapshot.Connections.Select(item => item.Value)],
+            [.. offered.Connections.Select(item => item.Value)],
             [.. snapshot.Screens.Select(item => item.Value)],
             [.. snapshot.Layouts.Select(item => item.Value)],
-            [.. snapshot.FileProviderProfiles.Select(item => item.Value)],
+            [.. offered.FileProviderProfiles.Select(item => item.Value)],
             _aiProviders(),
             isIsolationAvailable: _isIsolationAvailable,
             isolationRuntimeDisplayName: _isolationRuntimeDisplayName,
@@ -390,9 +409,10 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
                 .SingleOrDefault(item =>
                     item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value
                 ?? ApplicationNetworkSettings.Default,
-            kubernetesConnections: [.. snapshot.KubernetesConnections.Select(item => item.Value)],
+            kubernetesConnections: [.. offered.KubernetesConnections.Select(item => item.Value)],
             appDefaults: _appDefaults());
         editor.SetPeers([.. snapshot.Workspaces.Select(item => item.Value)]);
+        editor.ApplyConnections(_ownConnections(definition.Id));
         return editor;
     }
 

@@ -1049,6 +1049,53 @@ public sealed partial class MainWindow : Window
         await ShowConnectionEditorAsync(null, DialogOwnerFor(sender));
     }
 
+    /// <summary>
+    /// Add Connection… on a workspace's Connections tab: the same editor, and
+    /// what it saves belongs to that workspace.
+    /// </summary>
+    private async void OnAddWorkspaceConnectionRequested(object? sender, WorkspaceId workspace) =>
+        await ShowConnectionEditorAsync(null, DialogOwnerFor(sender), newOwner: workspace);
+
+    private async void OnMoveConnectionRequested(object? sender, ConnectionMoveRequest request)
+    {
+        _ = sender;
+        _ = await ViewModel.MoveConnectionAsync(request.Connection, request.Owner, _lifetime.Token);
+    }
+
+    /// <summary>
+    /// Fills a shared connection's Move to Workspace with the workspaces as
+    /// they are now. With no workspace to move to, the item is left out
+    /// instead of opening empty.
+    /// </summary>
+    private void OnConnectionMenuOpening(object? sender, System.ComponentModel.CancelEventArgs e)
+    {
+        _ = e;
+        if (sender is not ContextMenu menu
+            || menu.Items.OfType<MenuItem>().FirstOrDefault(item => item.Tag is "MoveToWorkspace")
+                is not { } move)
+        {
+            return;
+        }
+
+        var connection = (menu.DataContext ?? menu.PlacementTarget?.DataContext)
+            as LauncherConnectionViewModel;
+        var workspaces = ViewModel.Workspaces;
+        move.Items.Clear();
+        move.IsVisible = connection is not null && workspaces.Count > 0;
+        if (connection is null)
+        {
+            return;
+        }
+
+        foreach (var workspace in workspaces)
+        {
+            var target = new MenuItem { Header = GitMenuText.Literal(workspace.Name) };
+            var request = new ConnectionMoveRequest(connection, workspace.Id);
+            target.Click += (_, _) => OnMoveConnectionRequested(target, request);
+            move.Items.Add(target);
+        }
+    }
+
     /// <summary>Saved connections are managed on their Settings page.</summary>
     private void OnManageConnectionsClick(object? sender, RoutedEventArgs e)
     {
@@ -1142,7 +1189,16 @@ public sealed partial class MainWindow : Window
         }
     }
 
-    private async Task ShowConnectionEditorAsync(LauncherConnectionViewModel? existing, Window? owner = null)
+    /// <param name="existing">The connection to edit, or null to add one.</param>
+    /// <param name="owner">The window the dialog belongs to.</param>
+    /// <param name="newOwner">
+    /// The workspace a new connection is added to; null adds one every
+    /// workspace shares.
+    /// </param>
+    private async Task ShowConnectionEditorAsync(
+        LauncherConnectionViewModel? existing,
+        Window? owner = null,
+        WorkspaceId? newOwner = null)
     {
         try
         {
@@ -1164,13 +1220,13 @@ public sealed partial class MainWindow : Window
                     SavedConnectionFamily.Database,
                     databaseProfileId: new DatabaseConnectionProfileId(existing.TargetId),
                     initialFamily: SavedConnectionFamily.Database),
-                _ => ViewModel.CreateUnifiedConnectionEditor(),
+                _ => ViewModel.CreateUnifiedConnectionEditor(newOwner: newOwner),
             };
             var result = await new ConnectionEditorDialog(editor)
                 .ShowDialog<UnifiedConnectionEditorResult?>(owner ?? this);
             if (result is not null)
             {
-                await ApplyConnectionEditorResultAsync(result);
+                await ApplyConnectionEditorResultAsync(result, newOwner);
             }
         }
         catch (InvalidOperationException exception)
@@ -1206,18 +1262,38 @@ public sealed partial class MainWindow : Window
         }
     }
 
-    private async Task ApplyConnectionEditorResultAsync(UnifiedConnectionEditorResult result)
+    /// <summary>
+    /// Saves what the connection editor returned. The owner matters only for
+    /// a connection being created: the catalog keeps the owner of one that
+    /// already exists, whatever arrives here.
+    /// </summary>
+    private async Task ApplyConnectionEditorResultAsync(
+        UnifiedConnectionEditorResult result,
+        WorkspaceId? newOwner = null)
     {
         switch (result)
         {
             case UnifiedConnectionEditorResult.Terminal terminal:
-                _ = await ViewModel.SaveConnectionAsync(terminal.Request, _lifetime.Token);
+                _ = await ViewModel.SaveConnectionAsync(
+                    terminal.Request with
+                    {
+                        Profile = terminal.Request.Profile with { OwnerWorkspaceId = newOwner },
+                    },
+                    _lifetime.Token);
                 break;
             case UnifiedConnectionEditorResult.Files files:
-                _ = await ViewModel.SaveFileProviderProfileAsync(files.Request, _lifetime.Token);
+                _ = await ViewModel.SaveFileProviderProfileAsync(
+                    files.Request with
+                    {
+                        Profile = files.Request.Profile with { OwnerWorkspaceId = newOwner },
+                    },
+                    _lifetime.Token);
                 break;
             case UnifiedConnectionEditorResult.Kubernetes kubernetes:
-                _ = await ViewModel.SaveKubernetesConnectionAsync(kubernetes.Profile, kubernetes.ExistingId, _lifetime.Token);
+                _ = await ViewModel.SaveKubernetesConnectionAsync(
+                    kubernetes.Profile with { OwnerWorkspaceId = newOwner },
+                    kubernetes.ExistingId,
+                    _lifetime.Token);
                 break;
             case UnifiedConnectionEditorResult.Database database:
                 _ = await ViewModel.SaveDatabaseConnectionAsync(
@@ -1229,7 +1305,8 @@ public sealed partial class MainWindow : Window
                     database.Request.TunnelConnectionId,
                     database.Request.InlineTunnel,
                     _lifetime.Token,
-                    database.Request.DraftId);
+                    database.Request.DraftId,
+                    newOwner);
                 break;
             default:
                 throw new ArgumentOutOfRangeException(nameof(result), result, null);

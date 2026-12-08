@@ -896,6 +896,26 @@ internal sealed class QaApplication : Avalonia.Application
             vm.BeginEditWorkspace(new WorkspaceId("operations"));
             vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Tabs;
         }, Height: 1200),
+        // The Connections tab of a workspace with connections of its own,
+        // and of one with none.
+        new(
+            "settings-workspace-editor-connections",
+            vm =>
+            {
+                vm.ShowSettings(SettingsPage.Workspaces);
+                vm.BeginEditWorkspace(new WorkspaceId("field"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Connections;
+            },
+            Height: 1200),
+        new(
+            "settings-workspace-editor-connections-empty",
+            vm =>
+            {
+                vm.ShowSettings(SettingsPage.Workspaces);
+                vm.BeginEditWorkspace(new WorkspaceId("operations"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Connections;
+            },
+            Height: 1200),
         // The Network tab of a workspace with network settings of its own:
         // its route, kill switch, and the routes it offers.
         new(

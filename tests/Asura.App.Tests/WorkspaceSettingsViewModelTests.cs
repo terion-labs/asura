@@ -347,6 +347,95 @@ public sealed class WorkspaceSettingsViewModelTests
         Assert.True(IsDisposed(editor));
     }
 
+    /// <summary>
+    /// A workspace's tabs choose from the shared connections and its own. A
+    /// connection another workspace keeps is not on offer.
+    /// </summary>
+    [Fact]
+    public void The_editor_offers_the_shared_connections_and_the_workspaces_own()
+    {
+        var other = new WorkspaceId("workspace.other");
+        var mine = new ConnectionId("connection.mine");
+        var theirs = new ConnectionId("connection.theirs");
+        var snapshot = Snapshot();
+        snapshot = snapshot with
+        {
+            Connections =
+            [
+                .. snapshot.Connections,
+                Store(Owned(mine, "Mine", WorkspaceId), 1),
+                Store(Owned(theirs, "Theirs", other), 1),
+            ],
+            Workspaces =
+            [
+                .. snapshot.Workspaces,
+                Store(
+                    new WorkspaceDefinition(
+                        other,
+                        WorkspaceDefinition.CurrentSchemaVersion,
+                        "Other",
+                        null,
+                        null,
+                        []),
+                    1),
+            ],
+        };
+        var row = new LauncherConnectionViewModel(mine, 1, "Mine", "Local", "/bin/sh", "Ready", true, [])
+        {
+            Owner = WorkspaceId,
+        };
+        var fixture = CreateCatalog(snapshot);
+        using var viewModel = new WorkspaceSettingsViewModel(
+            fixture.Catalog,
+            ownConnections: workspace => workspace == WorkspaceId
+                ? new([row], SharedCount: 1)
+                : WorkspaceOwnConnections.None);
+
+        Assert.True(viewModel.TryBeginEdit(WorkspaceId, out _, out _));
+
+        var editor = Assert.IsType<WorkspaceEditorViewModel>(viewModel.Editor);
+        Assert.Contains(editor.ConnectionOptions, option => option.Id == ConnectionId);
+        Assert.Contains(editor.ConnectionOptions, option => option.Id == mine);
+        Assert.DoesNotContain(editor.ConnectionOptions, option => option.Id == theirs);
+        Assert.Same(row, Assert.Single(editor.OwnConnections));
+        Assert.True(editor.HasOwnConnections);
+        Assert.Equal(
+            "1 connection is shared by all workspaces, this one included.",
+            editor.SharedConnectionsSummary);
+
+        // The list follows the catalog and is no part of the draft.
+        viewModel.ApplyCatalog(snapshot);
+        Assert.False(editor.IsDirty);
+    }
+
+    [Fact]
+    public void A_workspace_that_is_not_saved_yet_has_no_connections_of_its_own()
+    {
+        var fixture = CreateCatalog(Snapshot());
+        using var viewModel = new WorkspaceSettingsViewModel(fixture.Catalog);
+
+        Assert.True(viewModel.TryBeginCreate(out _, out _));
+
+        var editor = Assert.IsType<WorkspaceEditorViewModel>(viewModel.Editor);
+        Assert.False(editor.CanHaveOwnConnections);
+        Assert.False(editor.ShowNoOwnConnections);
+        Assert.Empty(editor.OwnConnections);
+    }
+
+    private static ConnectionProfile Owned(ConnectionId id, string name, WorkspaceId owner) =>
+        new(
+            id,
+            ConnectionProfile.CurrentSchemaVersion,
+            name,
+            new ConnectionEndpoint.Local("/bin/sh"),
+            new ConnectionAuthentication.None(),
+            ConnectionStartup.Default,
+            ConnectionKeepAlive.Disabled,
+            SshHostKeyPolicy.NotApplicable)
+        {
+            OwnerWorkspaceId = owner,
+        };
+
     private const long WorkspaceRevision = 17;
     private static readonly WorkspaceId WorkspaceId = new("workspace.settings-owner");
     private static readonly ConnectionId ConnectionId = new("connection.settings-owner");

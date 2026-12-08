@@ -940,6 +940,37 @@ public sealed class WorkspaceEditorViewModelTests
     }
 
     /// <summary>
+    /// Connections sits between Tabs and Network, and what it lists is saved
+    /// on its own: receiving the list is not an edit to the workspace.
+    /// </summary>
+    [Fact]
+    public void The_connections_tab_lists_what_only_this_workspace_has_without_dirtying_it()
+    {
+        using var editor = new WorkspaceEditorViewModel(Workspace([]), 4, [], [], []);
+        var changed = new List<string?>();
+        editor.PropertyChanged += (_, e) => changed.Add(e.PropertyName);
+
+        editor.SelectedSectionIndex = 2;
+        Assert.True(editor.IsConnectionsSection);
+        Assert.Equal("Connections", WorkspaceEditorViewModel.SectionTitle(editor.SelectedSection));
+        Assert.True(editor.CanHaveOwnConnections);
+        Assert.True(editor.ShowNoOwnConnections);
+        Assert.Equal("No connection is shared yet.", editor.SharedConnectionsSummary);
+
+        var row = new LauncherConnectionViewModel(
+            new ConnectionId("client-shell"), 1, "Client shell", "SSH", "ops@client", "Ready", true, []);
+        editor.ApplyConnections(new([row], SharedCount: 3));
+
+        Assert.Same(row, Assert.Single(editor.OwnConnections));
+        Assert.False(editor.ShowNoOwnConnections);
+        Assert.Equal(
+            "3 connections are shared by all workspaces, this one included.",
+            editor.SharedConnectionsSummary);
+        Assert.Contains(nameof(WorkspaceEditorViewModel.OwnConnections), changed, StringComparer.Ordinal);
+        Assert.False(editor.IsDirty);
+    }
+
+    /// <summary>
     /// The footer names what stops a save from any tab, so it also has to
     /// lead to the tab that holds it.
     /// </summary>

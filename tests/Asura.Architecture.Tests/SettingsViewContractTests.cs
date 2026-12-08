@@ -22,6 +22,7 @@ public sealed class SettingsViewContractTests
             ["DeleteBrowserProfileRequested"] = "OnDeleteBrowserProfileClick",
             ["ClearKeybindingPrefixRequested"] = "OnClearKeybindingPrefixClick",
             ["CloneKeybindingPresetRequested"] = "OnCloneKeybindingPresetClick",
+            ["ConnectionMenuOpening"] = "OnConnectionMenuOpening",
             ["CreateAiProviderSecretRequested"] = "OnCreateAiProviderSecretClick",
             ["CreateConnectionSecretRequested"] = "OnCreateConnectionSecretClick",
             ["CreateFileProviderSecretRequested"] = "OnCreateFileProviderSecretClick",

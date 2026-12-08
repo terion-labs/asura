@@ -143,6 +143,7 @@
           UndoDeletedSavedScreenRequested="OnUndoDeletedSavedScreenClick"
           WorkspaceSettingsRequested="OnWorkspaceSettingsClick"
           WorkspaceSettingsLinkRequested="OnWorkspaceSettingsLinkRequested"
+          ConnectionMenuOpening="OnConnectionMenuOpening"
           NetworkingSettingsRequested="OnNetworkingSettingsClick"
           NotificationSettingsRequested="OnNotificationSettingsClick"
           OpenNotificationSystemSettingsRequested="OnOpenNotificationSystemSettingsClick"
@@ -182,6 +183,11 @@
           RecreateWorkspaceIsolationRequested="OnRecreateWorkspaceIsolationRequested"
           NetworkingSettingsRequested="OnNetworkingSettingsClick"
           AiSettingsRequested="OnAiSettingsClick"
+          AddConnectionRequested="OnAddWorkspaceConnectionRequested"
+          EditConnectionRequested="OnEditConnectionClick"
+          DeleteConnectionRequested="OnDeleteConnectionClick"
+          MoveConnectionRequested="OnMoveConnectionRequested"
+          SharedConnectionsRequested="OnManageConnectionsClick"
           SaveRequested="OnWorkspaceEditorSaveRequested"
           CancelRequested="OnWorkspaceEditorCancelRequested" />
     </DataTemplate>

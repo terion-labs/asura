@@ -141,6 +141,9 @@ public sealed partial class SettingsView : UserControl
 
     public event EventHandler<RoutedEventArgs>? AddConnectionRequested;
 
+    /// <summary>Asks to move a shared connection into one workspace.</summary>
+    public event EventHandler<System.ComponentModel.CancelEventArgs>? ConnectionMenuOpening;
+
     public event EventHandler<RoutedEventArgs>? AddMcpServerRequested;
 
     public event EventHandler<RoutedEventArgs>? AgentSettingsRequested;
@@ -567,6 +570,13 @@ public sealed partial class SettingsView : UserControl
 
     private void OnEditConnectionClick(object? sender, RoutedEventArgs e) =>
         EditConnectionRequested?.Invoke(sender, e);
+
+    /// <summary>
+    /// A connection row's menu is about to open. The window fills Move to
+    /// Workspace, since it knows the workspaces and this view doesn't.
+    /// </summary>
+    private void OnConnectionMenuOpening(object? sender, System.ComponentModel.CancelEventArgs e) =>
+        ConnectionMenuOpening?.Invoke(sender, e);
 
     /// <summary>A double-click on a row edits it, as Edit… on the row does.</summary>
     private void OnConnectionListDoubleTapped(object? sender, TappedEventArgs e)

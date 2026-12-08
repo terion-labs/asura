@@ -267,7 +267,11 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _connections,
-            ValidateConnectionName,
+            incoming => incoming with
+            {
+                OwnerWorkspaceId = KeptOwner(Snapshot.Connections, incoming),
+            },
+            ValidateConnection,
             cancellationToken);
 
     public async ValueTask<DefinitionStoreResult<StoredDefinition<LayoutDefinition>>> SaveLayoutAsync(
@@ -584,6 +588,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _fileProviderProfiles,
+            incoming => incoming with
+            {
+                OwnerWorkspaceId = KeptOwner(Snapshot.FileProviderProfiles, incoming),
+            },
             ValidateFileProviderProfile,
             cancellationToken);
 
@@ -636,8 +644,16 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             KubernetesConnectionProfile definition,
             long? expectedRevision,
             CancellationToken cancellationToken) =>
-        SaveValidatedAsync(definition, expectedRevision, _kubernetesConnections,
-            ValidateKubernetesConnection, cancellationToken);
+        SaveValidatedAsync(
+            definition,
+            expectedRevision,
+            _kubernetesConnections,
+            incoming => incoming with
+            {
+                OwnerWorkspaceId = KeptOwner(Snapshot.KubernetesConnections, incoming),
+            },
+            ValidateKubernetesConnection,
+            cancellationToken);
 
     public ValueTask<DefinitionStoreResult<StoredDefinition<DatabaseConnectionProfile>>>
         SaveDatabaseConnectionAsync(
@@ -648,6 +664,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _databaseConnections,
+            incoming => incoming with
+            {
+                OwnerWorkspaceId = KeptOwner(Snapshot.DatabaseConnections, incoming),
+            },
             ValidateDatabaseConnection,
             cancellationToken);
 
@@ -802,10 +822,30 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
     }
 
+    private ValueTask<DefinitionStoreResult<StoredDefinition<TDefinition>>> SaveValidatedAsync<TDefinition>(
+        TDefinition definition,
+        long? expectedRevision,
+        IDefinitionRepository<TDefinition> repository,
+        Func<TDefinition, DefinitionStoreError?> validate,
+        CancellationToken cancellationToken)
+        where TDefinition : IDurableDefinition =>
+        SaveValidatedAsync(
+            definition,
+            expectedRevision,
+            repository,
+            static incoming => incoming,
+            validate,
+            cancellationToken);
+
+    /// <param name="prepare">
+    /// Runs under the mutation gate, before validation, so it can settle what
+    /// the stored copy decides rather than the caller.
+    /// </param>
     private async ValueTask<DefinitionStoreResult<StoredDefinition<TDefinition>>> SaveValidatedAsync<TDefinition>(
         TDefinition definition,
         long? expectedRevision,
         IDefinitionRepository<TDefinition> repository,
+        Func<TDefinition, TDefinition> prepare,
         Func<TDefinition, DefinitionStoreError?> validate,
         CancellationToken cancellationToken)
         where TDefinition : IDurableDefinition
@@ -814,6 +854,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         await _mutationGate.WaitAsync(cancellationToken).ConfigureAwait(false);
         try
         {
+            definition = prepare(definition);
             var error = validate(definition);
             if (error is not null)
             {
@@ -845,8 +886,9 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
     }
 
-    private DefinitionStoreError? ValidateConnectionName(ConnectionProfile definition) =>
-        ValidateName(Snapshot.Connections, definition);
+    private DefinitionStoreError? ValidateConnection(ConnectionProfile definition) =>
+        ValidateName(Snapshot.Connections, definition)
+        ?? ValidateOwnership(Snapshot.Connections, definition);
 
     private DefinitionStoreError? ValidateThemeName(ThemePreference definition) =>
         ValidateName(Snapshot.Themes, definition);
@@ -1098,7 +1140,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
 
     private DefinitionStoreError? ValidateFileProviderProfile(FileProviderProfile definition)
     {
-        var duplicate = ValidateName(Snapshot.FileProviderProfiles, definition);
+        var duplicate = ValidateName(Snapshot.FileProviderProfiles, definition)
+            ?? ValidateOwnership(Snapshot.FileProviderProfiles, definition);
         if (duplicate is not null)
         {
             return duplicate;
@@ -1167,7 +1210,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
 
     private DefinitionStoreError? ValidateKubernetesConnection(KubernetesConnectionProfile definition)
     {
-        var duplicate = ValidateName(Snapshot.KubernetesConnections, definition);
+        var duplicate = ValidateName(Snapshot.KubernetesConnections, definition)
+            ?? ValidateOwnership(Snapshot.KubernetesConnections, definition);
         if (duplicate is not null)
         {
             return duplicate;
@@ -1193,7 +1237,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     private DefinitionStoreError? ValidateDatabaseConnection(
         DatabaseConnectionProfile definition)
     {
-        var duplicate = ValidateName(Snapshot.DatabaseConnections, definition);
+        var duplicate = ValidateName(Snapshot.DatabaseConnections, definition)
+            ?? ValidateOwnership(Snapshot.DatabaseConnections, definition);
         if (duplicate is not null)
         {
             return duplicate;
@@ -1796,6 +1841,201 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             browserProfileOverride: WorkspaceBrowserProfileMode.Isolated);
         return new FirstRunDefinitions(connection, layout, screen, workspace);
     }
+
+    /// <summary>
+    /// Moves a saved connection into one workspace, or back to all of them.
+    /// This is the only way an existing connection changes owner: saving one
+    /// keeps the owner it is stored with.
+    /// </summary>
+    public async ValueTask<DefinitionStoreError?> SetConnectionOwnerAsync(
+        DefinitionKey key,
+        WorkspaceId? owner,
+        CancellationToken cancellationToken)
+    {
+        await _mutationGate.WaitAsync(cancellationToken).ConfigureAwait(false);
+        try
+        {
+            if (owner is { } target && Snapshot.Workspaces.All(item => item.Value.Id != target))
+            {
+                return new(
+                    DefinitionStoreErrorCode.NotFound,
+                    "That workspace no longer exists.");
+            }
+
+            return key.Kind switch
+            {
+                var kind when kind == ConnectionProfile.Kind => await MoveAsync(
+                        Snapshot.Connections,
+                        _connections,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == FileProviderProfile.Kind => await MoveAsync(
+                        Snapshot.FileProviderProfiles,
+                        _fileProviderProfiles,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == DatabaseConnectionProfile.Kind => await MoveAsync(
+                        Snapshot.DatabaseConnections,
+                        _databaseConnections,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == KubernetesConnectionProfile.Kind => await MoveAsync(
+                        Snapshot.KubernetesConnections,
+                        _kubernetesConnections,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                _ => new(
+                    DefinitionStoreErrorCode.UnsupportedKind,
+                    "Only connections can belong to a workspace."),
+            };
+        }
+        finally
+        {
+            _mutationGate.Release();
+        }
+    }
+
+    private async ValueTask<DefinitionStoreError?> MoveAsync<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        IDefinitionRepository<TDefinition> repository,
+        DefinitionKey key,
+        WorkspaceId? owner,
+        Func<TDefinition, WorkspaceId?, TDefinition> withOwner,
+        CancellationToken cancellationToken)
+        where TDefinition : IDurableDefinition, IWorkspaceOwned
+    {
+        var stored = definitions.FirstOrDefault(item => item.Value.Key == key);
+        if (stored is null)
+        {
+            return new(
+                DefinitionStoreErrorCode.NotFound,
+                "That connection no longer exists.");
+        }
+
+        if (stored.Value.OwnerWorkspaceId == owner)
+        {
+            return null;
+        }
+
+        var moved = withOwner(stored.Value, owner);
+        if (ValidateRoute(moved) is { } unreachable)
+        {
+            return unreachable;
+        }
+
+        // A connection that others go through has to stay where each of them
+        // can still reach it.
+        if (owner is { } target
+            && moved is ConnectionProfile connection
+            && SavedConnections()
+                .FirstOrDefault(other =>
+                    Through(other.Connection) == connection.Id
+                    && Snapshot.OwnerOf(other.Connection) != target)
+                is { Name: { } dependent })
+        {
+            return new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                $"“{dependent}” connects through this one, so it has to stay where “{dependent}” can use it. Move “{dependent}” first.");
+        }
+
+        var saved = await repository.SaveAsync(moved, stored.Revision, cancellationToken)
+            .ConfigureAwait(false);
+        if (!saved.IsSuccess)
+        {
+            return saved.Error;
+        }
+
+        var refreshed = await RefreshCoreAsync(cancellationToken).ConfigureAwait(false);
+        if (!refreshed.IsSuccess)
+        {
+            return refreshed.Error;
+        }
+
+        Changed?.Invoke(this, EventArgs.Empty);
+        return null;
+    }
+
+    /// <summary>
+    /// The owner a save writes. Ownership has one writer, the move above, so
+    /// an editor that rebuilds a connection from its fields can't drop or
+    /// change it; only a connection being created takes the owner it arrives
+    /// with.
+    /// </summary>
+    private static WorkspaceId? KeptOwner<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        TDefinition incoming)
+        where TDefinition : IDurableDefinition, IWorkspaceOwned =>
+        definitions.FirstOrDefault(item => item.Value.Key == incoming.Key) is { } stored
+            ? stored.Value.OwnerWorkspaceId
+            : incoming.OwnerWorkspaceId;
+
+    private DefinitionStoreError? ValidateOwnership<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        TDefinition definition)
+        where TDefinition : IDurableDefinition, IWorkspaceOwned
+    {
+        // A stored connection may outlive its workspace and read as shared; a
+        // new one must not be created for a workspace that isn't there.
+        if (definition.OwnerWorkspaceId is not null
+            && Snapshot.OwnerOf(definition) is null
+            && definitions.All(item => item.Value.Key != definition.Key))
+        {
+            return new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                "That workspace no longer exists, so nothing can be added to it.");
+        }
+
+        return ValidateRoute(definition);
+    }
+
+    /// <summary>
+    /// A connection that goes through another one must be able to reach it:
+    /// the other is shared, or belongs to the same workspace.
+    /// </summary>
+    private DefinitionStoreError? ValidateRoute(IWorkspaceOwned definition)
+    {
+        if (Through(definition) is not { } throughId
+            || Snapshot.Connections.FirstOrDefault(item => item.Value.Id == throughId)
+                is not { } through
+            || Snapshot.IsVisibleIn(through.Value, Snapshot.OwnerOf(definition)))
+        {
+            return null;
+        }
+
+        var owner = Snapshot.OwnerOf(through.Value);
+        var workspace = Snapshot.Workspaces.First(item => item.Value.Id == owner).Value.Name;
+        return new(
+            DefinitionStoreErrorCode.DependencyConflict,
+            $"This connects through “{through.Value.Name}”, which only the “{workspace}” workspace can use. Move “{through.Value.Name}” first, or choose another connection.");
+    }
+
+    private IEnumerable<(string Name, IWorkspaceOwned Connection)> SavedConnections() =>
+        Snapshot.Connections.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value))
+            .Concat(Snapshot.FileProviderProfiles.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value)))
+            .Concat(Snapshot.DatabaseConnections.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value)))
+            .Concat(Snapshot.KubernetesConnections.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value)));
+
+    /// <summary>The saved connection this one connects through, if it has one.</summary>
+    private static ConnectionId? Through(IWorkspaceOwned connection) => connection switch
+    {
+        ConnectionProfile profile => profile.HostConnectionId,
+        FileProviderProfile { Configuration: FileProviderConfiguration.Sftp sftp } => sftp.ConnectionId,
+        DatabaseConnectionProfile database => database.TunnelConnectionId,
+        KubernetesConnectionProfile kubernetes => kubernetes.TunnelConnectionId,
+        _ => null,
+    };
 
     private static DefinitionStoreError MissingWorkspaceDependency(string kind) =>
         new(

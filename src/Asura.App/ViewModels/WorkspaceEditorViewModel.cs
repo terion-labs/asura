@@ -42,6 +42,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     private bool _isDirty;
     private IReadOnlyList<DefinitionValidationIssue> _validationIssues = [];
     private WorkspaceSettingsSection _selectedSection;
+    private WorkspaceOwnConnections _connections = WorkspaceOwnConnections.None;
     private string? _lastOperationError;
     private bool _disposed;
     private readonly bool _isIsolationAvailable;
@@ -709,6 +710,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             OnPropertyChanged(nameof(HasProblemElsewhere));
             OnPropertyChanged(nameof(IsGeneralSection));
             OnPropertyChanged(nameof(IsTabsSection));
+            OnPropertyChanged(nameof(IsConnectionsSection));
             OnPropertyChanged(nameof(IsNetworkSection));
             OnPropertyChanged(nameof(IsAiSection));
         }
@@ -725,7 +727,43 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public bool IsTabsSection => _selectedSection == WorkspaceSettingsSection.Tabs;
 
+    public bool IsConnectionsSection => _selectedSection == WorkspaceSettingsSection.Connections;
+
     public bool IsNetworkSection => _selectedSection == WorkspaceSettingsSection.Network;
+
+    /// <summary>
+    /// The connections only this workspace lists. They are not part of the
+    /// draft: each is saved, changed and deleted on its own, at once, so the
+    /// list follows the catalog and never makes the editor dirty.
+    /// </summary>
+    public IReadOnlyList<LauncherConnectionViewModel> OwnConnections => _connections.Own;
+
+    public bool HasOwnConnections => OwnConnections.Count > 0;
+
+    /// <summary>
+    /// A workspace that hasn't been saved has nothing a connection could
+    /// belong to yet.
+    /// </summary>
+    public bool CanHaveOwnConnections => !IsNew;
+
+    public bool ShowNoOwnConnections => CanHaveOwnConnections && !HasOwnConnections;
+
+    public string SharedConnectionsSummary => _connections.SharedCount switch
+    {
+        0 => "No connection is shared yet.",
+        1 => "1 connection is shared by all workspaces, this one included.",
+        var count => $"{count} connections are shared by all workspaces, this one included.",
+    };
+
+    public void ApplyConnections(WorkspaceOwnConnections connections)
+    {
+        ArgumentNullException.ThrowIfNull(connections);
+        _connections = connections;
+        OnPropertyChanged(nameof(OwnConnections));
+        OnPropertyChanged(nameof(HasOwnConnections));
+        OnPropertyChanged(nameof(ShowNoOwnConnections));
+        OnPropertyChanged(nameof(SharedConnectionsSummary));
+    }
 
     public bool IsAiSection => _selectedSection == WorkspaceSettingsSection.Ai;
 
@@ -766,6 +804,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         WorkspaceSettingsSection.General => "General",
         WorkspaceSettingsSection.Tabs => "Tabs",
+        WorkspaceSettingsSection.Connections => "Connections",
         WorkspaceSettingsSection.Network => "Network",
         WorkspaceSettingsSection.Ai => "AI",
         _ => throw new ArgumentOutOfRangeException(nameof(section), section, null),
