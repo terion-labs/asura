@@ -11,18 +11,18 @@ public static class SettingsPanes
     [
         SettingsPage.Appearance,
         SettingsPage.Workspaces,
+        SettingsPage.Keybindings,
+        SettingsPage.Notifications,
         SettingsPage.Connections,
         SettingsPage.Networking,
-        SettingsPage.Keybindings,
+        SettingsPage.Agent,
         SettingsPage.Files,
         SettingsPage.Browser,
         SettingsPage.Terminal,
         SettingsPage.QuickTerminal,
         SettingsPage.Git,
-        SettingsPage.Notifications,
         SettingsPage.Secrets,
         SettingsPage.Diagnostics,
-        SettingsPage.Agent,
         SettingsPage.About,
     ];
 
@@ -76,7 +76,7 @@ public sealed class SettingsSearchIndex
                 "workspace screen saved screen layout restore sessions start isolation container import export definition",
             [SettingsPage.Connections] =
                 "connection connections saved host server ssh local docker wsl kubernetes cluster database sql file provider sftp s3 credential",
-            [SettingsPage.Networking] = "network proxy vpn socks tunnel route kill switch connection",
+            [SettingsPage.Networking] = "network proxy vpn socks tunnel route routes kill switch connection wireguard openvpn tailscale anyconnect direct",
             [SettingsPage.Keybindings] =
                 "keybinding keybindings keyboard shortcut shortcuts hotkey key binding prefix tmux record",
             [SettingsPage.Files] = "file files transfer preview cache download remote",

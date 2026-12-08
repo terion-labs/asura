@@ -142,7 +142,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         TerminalMultiplexingOptions =
         [
-            new(null, "Use App Setting"),
+            new(null, "Use App Default"),
             new(TerminalMultiplexingMode.Disabled, "Off for This Workspace"),
             new(TerminalMultiplexingMode.Automatic, "tmux with Screen Fallback"),
         ];
@@ -150,7 +150,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             option.Mode == workspace.TerminalMultiplexingOverride);
         BrowserProfileOptions =
         [
-            new(null, "Use App Setting"),
+            new(null, "Use App Default"),
             new(WorkspaceBrowserProfileMode.Shared, "Share the Global Profile"),
             new(WorkspaceBrowserProfileMode.Isolated, "Isolate This Workspace"),
         ];
@@ -229,8 +229,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     /// chooses it also says what was chosen.
     /// </summary>
     public string NetworkModeSummary => OverridesNetworkSettings
-        ? "This workspace keeps its own connection list, active route, and kill switch."
-        : InheritedNetworkSummary;
+        ? "This workspace keeps its own route, kill switch, and list of offered routes."
+        : "This workspace follows the default for all workspaces.";
 
     public string DefaultIsolationImageReference { get; }
 
@@ -1105,7 +1105,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             [
                 new(
                     DefinitionValidationCode.InvalidEntry,
-                    "Remove missing network connections and choose an available route.",
+                    "Remove the missing routes, then choose one that is available.",
                     Id.Value),
             ];
         }
@@ -1334,13 +1334,15 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         if (!policy.IsEnabled || policy.SelectedConnectionId is not { } selectedId)
         {
-            return "The application default connects directly.";
+            return "Direct. Workspace traffic uses this computer's own network.";
         }
 
         var profile = _networkConnections.SingleOrDefault(item => item.Id == selectedId);
         return profile is null
-            ? "The application default points to an unavailable connection."
-            : $"The application default uses {profile.Name}.";
+            ? "The default route is no longer available."
+            : policy.KillSwitchEnabled
+                ? $"{profile.Name}, with the kill switch on."
+                : $"{profile.Name}.";
     }
 
     private static IReadOnlyList<ScreenConnectionOption> BuildConnectionOptions(

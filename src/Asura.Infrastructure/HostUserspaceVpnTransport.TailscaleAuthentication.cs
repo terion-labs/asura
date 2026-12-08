@@ -55,7 +55,7 @@ internal sealed partial class HostUserspaceVpnTransport
                             || address.Port != controlServer.Port)
                         {
                             return LoginFailure("tailscale_login_url_invalid",
-                                "Tailscale returned an invalid sign-in link. Check the control server in connection settings.");
+                                "Tailscale returned an invalid sign-in link. Check the control server in the route’s settings.");
                         }
 
                         if (_openAuthenticationBrowser is null

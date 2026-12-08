@@ -70,7 +70,7 @@ internal sealed partial class HostUserspaceVpnTransport
 
         return string.IsNullOrEmpty(previous) || string.Equals(previous, tailnet, StringComparison.Ordinal)
             ? $"Signed in to tailnet “{tailnet}”."
-            : $"Signed in to tailnet “{tailnet}”, not “{previous}”, which this connection used before.";
+            : $"Signed in to tailnet “{tailnet}”, not “{previous}”, which this route used before.";
     }
 
     private string TailnetRecordPath(NetworkConnectionId connectionId)

@@ -882,11 +882,11 @@ public sealed class WorkspaceEditorViewModelTests
         using var editor = new WorkspaceEditorViewModel(Workspace([]), 4, [], [], []);
 
         Assert.Equal(
-            ["Use App Setting", "Off for This Workspace", "tmux with Screen Fallback"],
+            ["Use App Default", "Off for This Workspace", "tmux with Screen Fallback"],
             editor.TerminalMultiplexingOptions.Select(option => option.DisplayName),
             StringComparer.Ordinal);
         Assert.Equal(
-            ["Use App Setting", "Share the Global Profile", "Isolate This Workspace"],
+            ["Use App Default", "Share the Global Profile", "Isolate This Workspace"],
             editor.BrowserProfileOptions.Select(option => option.DisplayName),
             StringComparer.Ordinal);
     }

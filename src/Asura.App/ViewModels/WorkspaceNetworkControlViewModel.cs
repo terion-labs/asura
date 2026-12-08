@@ -151,7 +151,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
                 WorkspaceNetworkState.Direct when _session is null && HasConnections =>
                     "Workspace networking is unavailable in this build.",
                 WorkspaceNetworkState.Direct =>
-                    "Networking is off. Workspace traffic uses its direct connection.",
+                    "No route is in use. Workspace traffic connects directly.",
                 WorkspaceNetworkState.Connecting => $"Connecting to {SelectedName}.",
                 WorkspaceNetworkState.Connected when _snapshot.RouteCapabilities is { } capabilities
                     && !capabilities.Protocols.HasFlag(WorkspaceIpProtocolCapabilities.Udp)
@@ -161,7 +161,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
                     => WithRouteNote($"Workspace TCP and UDP traffic use {SelectedName}. This route doesn't support ping or other IP protocols."),
                 WorkspaceNetworkState.Connected => WithRouteNote($"Workspace traffic uses {SelectedName}."),
                 WorkspaceNetworkState.Failed =>
-                    _snapshot.Error?.Message ?? "The network connection failed.",
+                    _snapshot.Error?.Message ?? "The route failed.",
                 WorkspaceNetworkState.Blocked when _snapshot.Error is { } error =>
                     $"Workspace traffic is blocked. {error.Message}",
                 WorkspaceNetworkState.Blocked =>
@@ -234,7 +234,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
                     update,
                     update.Policy.IsEnabled
                         ? $"Applying {NameOf(update.Policy.SelectedConnectionId!.Value)}."
-                        : "Turning networking off.",
+                        : "Switching to a direct connection.",
                     cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -251,7 +251,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
         if (_policy.Policy.Connections.All(id => id != connectionId))
         {
             throw new ArgumentException(
-                "The network connection isn't available to this workspace.",
+                "That route isn't offered in this workspace.",
                 nameof(connectionId));
         }
 
@@ -342,7 +342,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
         RefreshSelection();
         await ApplyUpdateAsync(
                 update,
-                enabled ? $"Connecting to {NameOf(selected)}." : "Turning networking off.",
+                enabled ? $"Connecting to {NameOf(selected)}." : "Switching to a direct connection.",
                 cancellationToken)
             .ConfigureAwait(false);
     }
@@ -468,7 +468,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
                     WorkspaceNetworkEgress.Blocked, _snapshot.SelectedConnectionId,
                     new NetworkConnectionError(NetworkConnectionErrorCode.RouteUnavailable,
                         "browser_auth_route_reset_failed",
-                        "Traffic stays blocked because Asura couldn't clear the browser's saved sign-in for the new route. Select the connection again to retry.",
+                        "Traffic stays blocked because Asura couldn't clear the browser's saved sign-in for the new route. Select the route again to retry.",
                         retryable: true));
                 NotifyStatusChanged();
             }, _lifetime.Token);
@@ -564,7 +564,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
 
     private string NameOf(NetworkConnectionId id) =>
         Connections.FirstOrDefault(connection => connection.Id == id)?.Name
-        ?? "network connection";
+        ?? "route";
 
     private static WorkspaceNetworkSnapshot UnavailableSnapshot(NetworkPolicy policy)
     {

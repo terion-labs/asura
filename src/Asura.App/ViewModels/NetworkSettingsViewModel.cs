@@ -40,7 +40,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     private bool _isTestingProfile;
     private string _profileTestStatus = "Not tested";
     private string _profileTestDetail =
-        "Tests the current draft through an app-scoped connection without saving it.";
+        "Tests the current draft without saving it.";
     private bool _profileTestHasError;
     private bool _profileTestHasResult;
     private CancellationTokenSource? _profileTestCancellation;
@@ -104,7 +104,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     }
 
     public string ProfileTestActionLabel =>
-        IsTestingProfile ? "Cancel Test" : "Test Connection";
+        IsTestingProfile ? "Cancel Test" : "Test Route";
 
     /// <summary>Whether a test has said anything yet; before it has, the dialog says nothing.</summary>
     public bool HasProfileTestResult => IsTestingProfile || _profileTestHasResult;
@@ -167,8 +167,8 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     public string? PolicyValidationMessage => Policy.IsValid
         ? null
         : Policy.HasMissingConnections
-            ? "A connection this route used was deleted. Choose another connection, or turn the route off."
-            : "Choose a connection to use, or turn the route off.";
+            ? "The default route was deleted. Choose another route, or choose Direct."
+            : "Choose a route, or choose Direct.";
 
     public bool HasPolicyValidationMessage => PolicyValidationMessage is not null;
 
@@ -252,13 +252,13 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         if (IsTestingProfile)
         {
-            Fail("Cancel the connection test before creating another connection.");
+            Fail("Cancel the test before adding another route.");
             return;
         }
 
         if (ProfileEditor is not null)
         {
-            Fail("Save or cancel the open network connection before creating another one.");
+            Fail("Save or cancel the open route before adding another one.");
             return;
         }
 
@@ -274,13 +274,13 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(item);
         if (IsTestingProfile)
         {
-            Fail("Cancel the connection test before editing another connection.");
+            Fail("Cancel the test before editing another route.");
             return;
         }
 
         if (ProfileEditor is not null)
         {
-            Fail("Save or cancel the open network connection before editing another one.");
+            Fail("Save or cancel the open route before editing another one.");
             return;
         }
 
@@ -288,7 +288,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             .SingleOrDefault(candidate => candidate.Value.Id == item.Id);
         if (stored is null)
         {
-            Fail("That network connection no longer exists.");
+            Fail("That route no longer exists.");
             return;
         }
 
@@ -318,7 +318,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         catch (Exception)
         {
             editor.MarkCredentialMetadataUnavailable();
-            Warn($"{PlatformTerms.SecretStore} couldn't provide the credential details for this connection.");
+            Warn($"{PlatformTerms.SecretStore} couldn't provide the credential details for this route.");
             return;
         }
 
@@ -355,7 +355,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         }
         else
         {
-            Warn($"The connection draft was discarded, but an unused credential couldn't be removed from {PlatformTerms.SecretStore}. Delete it in Settings › Security & Secrets.");
+            Warn($"The route draft was discarded, but an unused credential couldn't be removed from {PlatformTerms.SecretStore}. Delete it in Settings › Security & Secrets.");
         }
     }
 
@@ -364,12 +364,12 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         if (IsTestingProfile)
         {
-            return Fail("Cancel the connection test before saving the connection.");
+            return Fail("Cancel the test before saving the route.");
         }
 
         if (ProfileEditor is null)
         {
-            return Fail("Open a network connection before saving it.");
+            return Fail("Open a route before saving it.");
         }
 
         NetworkConnectionProfileSaveRequest request;
@@ -382,7 +382,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             return Fail(FailureReason.Refusal(
                 "network.connection.save.refused",
                 exception,
-                "Asura can’t save the connection with these settings. Check each value, then save again."));
+                "Asura can’t save the route with these settings. Check each value, then save again."));
         }
 
         var original = _catalog.Snapshot.NetworkConnections
@@ -413,7 +413,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         {
             var cleanupFailures = await ResetStoredPendingCredentialsAsync(
                 CancellationToken.None);
-            var message = result.Error?.Message ?? "Asura couldn't save the network connection. Try again.";
+            var message = result.Error?.Message ?? "Asura couldn't save the route. Try again.";
             return Fail(cleanupFailures == 0
                 ? message
                 : message + $" An unused credential couldn't be removed from {PlatformTerms.SecretStore}.");
@@ -452,7 +452,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         if (IsTestingProfile)
         {
-            return Fail("Cancel the connection test before changing credentials.");
+            return Fail("Cancel the test before changing credentials.");
         }
 
         if (ProfileEditor is not { Credential.SelectedTarget: { } target } editor
@@ -498,7 +498,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             target.Kind);
         editor.Credential.ClearValue();
         editor.CloseCredentialDraft();
-        Succeed($"{target.DisplayName} is ready. Save the connection to store it in {PlatformTerms.SecretStore}.");
+        Succeed($"{target.DisplayName} is ready. Save the route to store it in {PlatformTerms.SecretStore}.");
         return true;
     }
 
@@ -516,7 +516,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         {
             SetProfileTestFailure(
                 "Test unavailable",
-                "Testing a connection isn’t available in this version of Asura.");
+                "Testing a route isn’t available in this version of Asura.");
             return false;
         }
 
@@ -524,7 +524,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         {
             SetProfileTestFailure(
                 "Test unavailable",
-                "Open a network connection before testing it.");
+                "Open a route before testing it.");
             return false;
         }
 
@@ -540,7 +540,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                 FailureReason.Refusal(
                     "network.connection.test.refused",
                     exception,
-                    "Asura can’t test the connection with these settings. Check each value, then test again."));
+                    "Asura can’t test the route with these settings. Check each value, then test again."));
             return false;
         }
 
@@ -548,7 +548,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         {
             SetProfileTestFailure(
                 "Credential not added",
-                "Add the entered credential to the connection draft before testing.");
+                "Add the entered credential to the route draft before testing.");
             return false;
         }
 
@@ -556,7 +556,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         _profileTestCancellation = operation;
         IsTestingProfile = true;
         ProfileTestHasError = false;
-        ProfileTestStatus = "Testing connection";
+        ProfileTestStatus = "Testing route";
         ProfileTestDetail = "Preparing credentials…";
         var task = RunProfileTestAsync(editor, profile, operation.Token);
         _profileTestTask = task;
@@ -585,14 +585,14 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(item);
         if (IsTestingProfile)
         {
-            return Fail("Cancel the connection test before deleting a connection.");
+            return Fail("Cancel the test before deleting a route.");
         }
 
         var stored = _catalog.Snapshot.NetworkConnections
             .SingleOrDefault(candidate => candidate.Value.Id == item.Id);
         if (stored is null)
         {
-            return Fail("That network connection no longer exists.");
+            return Fail("That route no longer exists.");
         }
 
         var result = await _catalog.DeleteAsync(
@@ -601,7 +601,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             cancellationToken);
         if (!result.IsSuccess)
         {
-            return Fail(result.Error?.Message ?? "Asura couldn't delete the network connection. Try again.");
+            return Fail(result.Error?.Message ?? "Asura couldn't delete the route. Try again.");
         }
 
         var cleanupFailures = await DeleteCredentialsAsync(
@@ -632,7 +632,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         var saved = await SavePolicyCoreAsync(cancellationToken);
         if (saved)
         {
-            Succeed("Saved application networking.");
+            Succeed("Saved the default route.");
         }
 
         return saved;
@@ -653,7 +653,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             return Fail(FailureReason.Refusal(
                 "network.policy.save.refused",
                 exception,
-                "Asura can’t save the network settings yet. Choose an available connection, then try again."));
+                "Asura can’t save the network settings yet. Choose an available route, then try again."));
         }
 
         var settings = new ApplicationNetworkSettings(
@@ -785,7 +785,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             {
                 SetProfileTestFailure(
                     "Connect in a workspace first",
-                    "No active workspace connection matches these settings. Save the connection and connect from a workspace to sign in, then test here. Testing won't create another Tailscale device.");
+                    "No workspace is connected through a route with these settings. Save the route and connect from a workspace to sign in, then test here. Testing won't create another Tailscale device.");
                 return false;
             }
 
@@ -812,7 +812,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                         && ReferenceEquals(ProfileEditor, editor)
                         && IsTestingProfile)
                     {
-                        ProfileTestStatus = "Testing connection";
+                        ProfileTestStatus = "Testing route";
                         ProfileTestDetail = item.Status;
                     }
                 }
@@ -833,13 +833,13 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                     ProfileTestHasError = false;
                     _profileTestHasResult = true;
                     ProfileTestStatus = activeSnapshot is not null
-                        ? "Connection already active"
+                        ? "Route already connected"
                         : "Host provider ready";
                     ProfileTestDetail = activeSnapshot is not null
                         ? "A workspace is connected with these Tailscale settings. Its authenticated session is active; no additional sign-in is needed."
                         : profile.ConnectionKind == NetworkConnectionKind.Proxy
-                        ? "The host proxy route passed its provider check. Isolated workspace attachment is verified when the connection is selected in a workspace."
-                        : "The host VPN session and local route are ready. Isolated workspace attachment is verified when the connection is selected in a workspace.";
+                        ? "The proxy passed its check on this computer. Isolated workspace attachment is verified when the route is selected in a workspace."
+                        : "The host VPN session is ready. Isolated workspace attachment is verified when the route is selected in a workspace.";
                     succeeded = true;
                 }
                 else
@@ -847,7 +847,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                     SetProfileTestFailure(
                         "Test failed",
                         snapshot.Error?.Message
-                        ?? "Asura couldn't connect. Check the connection's settings, then try again.");
+                        ?? "Asura couldn't connect. Check the route's settings, then try again.");
                 }
             }
         }
@@ -858,7 +858,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                 acceptsProgress = false;
                 SetProfileTestFailure(
                     "Test canceled",
-                    "The connection test was canceled and its temporary route was removed.");
+                    "The test was canceled and its temporary connection was closed.");
             }
         }
         catch (Exception)
@@ -868,7 +868,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                 acceptsProgress = false;
                 SetProfileTestFailure(
                     "Test failed",
-                    "Asura couldn't finish testing the connection. Try again.");
+                    "Asura couldn't finish testing the route. Try again.");
             }
         }
         finally
@@ -888,7 +888,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                     succeeded = false;
                     SetProfileTestFailure(
                         "Cleanup failed",
-                        "Asura couldn't fully close the test connection. Restart Asura before using this connection.");
+                        "Asura couldn't fully close the test connection. Restart Asura before using this route.");
                 }
             }
 
@@ -930,7 +930,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ProfileTestHasError = false;
         ProfileTestStatus = "Not tested";
         ProfileTestDetail =
-            "Tests the current draft through an app-scoped connection without saving it.";
+            "Tests the current draft without saving it.";
         _profileTestHasResult = false;
         PublishProfileTestResult();
     }

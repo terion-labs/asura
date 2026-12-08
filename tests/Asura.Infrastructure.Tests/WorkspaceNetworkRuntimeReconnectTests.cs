@@ -53,7 +53,7 @@ public sealed partial class WorkspaceNetworkRuntimeTests
 
         provider.Session.Publish(NetworkConnectionState.Failed, "VPN stopped.");
 
-        Assert.Contains("Select the connection again", session.Snapshot.Error?.Message, StringComparison.Ordinal);
+        Assert.Contains("Select the route again", session.Snapshot.Error?.Message, StringComparison.Ordinal);
         Assert.DoesNotContain("automatically", session.Snapshot.Error?.Message, StringComparison.Ordinal);
         Assert.Single(prompt.Requests);
         Assert.False(delay.HasPending);
@@ -191,7 +191,7 @@ public sealed partial class WorkspaceNetworkRuntimeTests
         await blocked.WaitAsync(TimeSpan.FromSeconds(5));
 
         Assert.False(session.Snapshot.Error?.Retryable);
-        Assert.Contains("Select the connection again", session.Snapshot.Error?.Message, StringComparison.Ordinal);
+        Assert.Contains("Select the route again", session.Snapshot.Error?.Message, StringComparison.Ordinal);
         Assert.Equal(WorkspaceNetworkEgress.Blocked, session.Snapshot.Egress);
         Assert.Equal(2, provider.ConnectCount);
     }

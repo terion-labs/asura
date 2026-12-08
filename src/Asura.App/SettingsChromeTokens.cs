@@ -114,7 +114,12 @@ internal static class SettingsChromeTokens
         publish("ShellSettingsSidebarInset", new Thickness(sidebarInset, 0));
         publish("ShellSettingsSidebarSearchInset", new Thickness(sidebarInset, HalfPoint(spacing.Small * 1.125), sidebarInset, spacing.Small));
         publish("ShellSettingsSidebarItemPadding", new Thickness(HalfPoint(spacing.Small * 1.125), 0));
-        publish("ShellSettingsSidebarGroupInset", new Thickness(0, HalfPoint(spacing.Small * 1.5), 0, 0));
+        // A group's name stands on the tiles' edge, 14 under the group above
+        // it and 4 over its own first row; the first has only the search
+        // field above it.
+        var sidebarItemInset = HalfPoint(spacing.Small * 1.125);
+        publish("ShellSettingsSidebarGroupHeaderInset", new Thickness(sidebarItemInset, HalfPoint(spacing.Small * 1.75), sidebarItemInset, HalfPoint(spacing.Small * 0.5)));
+        publish("ShellSettingsSidebarFirstGroupHeaderInset", new Thickness(sidebarItemInset, HalfPoint(spacing.Small * 0.25), sidebarItemInset, HalfPoint(spacing.Small * 0.5)));
         publish("ShellSettingsSidebarSelectionCornerRadius", new CornerRadius(Math.Round(8 * cornerStep)));
         // The title band: the back and forward capsule 8 in from the page's
         // edge and the page's title 12 after it.

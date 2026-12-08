@@ -109,7 +109,7 @@ public sealed class DatabaseErrorTextTests
             DatabaseOperation.Connect,
             new InvalidOperationException("outer", new WorkspaceNetworkBlockedException()));
 
-        Assert.StartsWith("Asura couldn’t connect to the database. The workspace’s network connection is down", text, StringComparison.Ordinal);
+        Assert.StartsWith("Asura couldn’t connect to the database. The workspace’s route is down", text, StringComparison.Ordinal);
         Assert.Contains("turn off its kill switch in Edit Workspace", text, StringComparison.Ordinal);
         Assert.DoesNotContain("connection’s settings", text, StringComparison.Ordinal);
     }

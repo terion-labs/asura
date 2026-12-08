@@ -1062,18 +1062,18 @@ public sealed partial class SettingsView : UserControl
     {
         yield return (SettingsPage.Appearance, AppearanceNavigationItem, AppearanceSettingsPage);
         yield return (SettingsPage.Workspaces, WorkspacesNavigationItem, WorkspacesSettingsPage);
+        yield return (SettingsPage.Keybindings, KeybindingsNavigationItem, KeybindingsSettingsPage);
+        yield return (SettingsPage.Notifications, NotificationsNavigationItem, NotificationsSettingsPage);
         yield return (SettingsPage.Connections, ConnectionsNavigationItem, ConnectionsSettingsPage);
         yield return (SettingsPage.Networking, NetworkingNavigationItem, NetworkingSettingsPage);
-        yield return (SettingsPage.Keybindings, KeybindingsNavigationItem, KeybindingsSettingsPage);
+        yield return (SettingsPage.Agent, AgentNavigationItem, AiSettingsPage);
         yield return (SettingsPage.Files, FilesNavigationItem, FilesSettingsPage);
         yield return (SettingsPage.Browser, BrowserNavigationItem, BrowserSettingsPage);
         yield return (SettingsPage.Terminal, TerminalNavigationItem, TerminalSettingsPage);
         yield return (SettingsPage.QuickTerminal, QuickTerminalNavigationItem, QuickTerminalSettingsPage);
         yield return (SettingsPage.Git, GitNavigationItem, GitSettingsPage);
-        yield return (SettingsPage.Notifications, NotificationsNavigationItem, NotificationsSettingsPage);
         yield return (SettingsPage.Secrets, SecretsNavigationItem, SecretsSettingsPage);
         yield return (SettingsPage.Diagnostics, DiagnosticsNavigationItem, DiagnosticsSettingsPage);
-        yield return (SettingsPage.Agent, AgentNavigationItem, AiSettingsPage);
         yield return (SettingsPage.About, AboutNavigationItem, AboutSettingsPage);
     }
 
@@ -1196,6 +1196,17 @@ public sealed partial class SettingsView : UserControl
         }
 
         SettingsSearchNoResults.IsVisible = matches.Count == 0;
+        if (!string.IsNullOrWhiteSpace(query))
+        {
+            // Search results are one list of pages; a group's name over the
+            // one or two of its pages that matched would say nothing.
+            foreach (var header in SettingsNavigation.Children.OfType<TextBlock>()
+                .Where(header => header.Classes.Contains("SidebarGroupHeader")))
+            {
+                Hide(header);
+            }
+        }
+
         if (string.IsNullOrWhiteSpace(query)
             || CurrentPage is not { } current)
         {

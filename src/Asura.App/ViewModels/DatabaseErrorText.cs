@@ -105,7 +105,7 @@ internal static class DatabaseErrorText
 
     /// <summary>Why the workspace's network refused the connection, and how to lift it.</summary>
     internal const string KillSwitchBlocking =
-        "The workspace’s network connection is down, and its kill switch is blocking traffic until it’s back. "
+        "The workspace’s route is down, and its kill switch is blocking traffic until it’s back. "
         + "Reconnect the workspace’s network, or turn off its kill switch in Edit Workspace, then try again.";
 
     /// <summary>Names the URL parameters the driver can't use, and what to do instead.</summary>

@@ -565,7 +565,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                         new NetworkConnectionError(
                             NetworkConnectionErrorCode.Cancelled,
                             "network_connection_cancelled",
-                            "The network connection was canceled.",
+                            "Connecting the route was canceled.",
                             retryable: false));
                 }
             }
@@ -758,7 +758,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                         new NetworkConnectionError(
                             NetworkConnectionErrorCode.AuthenticationRequired,
                             "network_password_prompt_unavailable",
-                            $"{connection.Name} needs a password for this connection.",
+                            $"{connection.Name} needs a password to connect.",
                             retryable: true)),
                     null);
             }
@@ -1010,7 +1010,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 NetworkConnectionErrorCode.RouteUnavailable,
                 "network_connection_cleanup_failed",
                 connection.Snapshot.Status
-                    ?? "The previous network connection could not be removed safely.",
+                    ?? "The previous route could not be closed safely.",
                 retryable: true));
 
         private sealed record ConnectionCleanupFailure(
@@ -1224,7 +1224,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                         new NetworkConnectionError(
                             NetworkConnectionErrorCode.ConnectionFailed,
                             "workspace_network_reconnect_failed",
-                            "Automatic network reconnection stopped unexpectedly. Select the connection again to retry.",
+                            "Automatic network reconnection stopped unexpectedly. Select the route again to retry.",
                             retryable: false));
                 }
             }
@@ -1308,7 +1308,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 ? new NetworkConnectionError(
                     error.Code,
                     error.StableCode,
-                    $"{error.Message} Select the connection again to reconnect.",
+                    $"{error.Message} Select the route again to reconnect.",
                     error.Retryable)
                 : error;
 
@@ -1340,7 +1340,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
             NetworkConnectionSnapshot providerSnapshot) => new(
             NetworkConnectionErrorCode.ConnectionFailed,
             "network_connection_lost",
-            providerSnapshot.Status ?? "The network connection was lost.",
+            providerSnapshot.Status ?? "The route lost its connection.",
             retryable: true);
 
         private sealed class GuardAttachedConnectionSession(

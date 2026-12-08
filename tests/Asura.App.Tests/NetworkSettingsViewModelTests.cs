@@ -146,6 +146,62 @@ public sealed class NetworkSettingsViewModelTests
         Assert.True(editor.CreatePolicy().IsEnabled);
     }
 
+    /// <summary>
+    /// The Route picker is the whole choice: Direct first, then each offered
+    /// route. Choosing a route turns the policy on, and choosing Direct
+    /// turns it off without forgetting the route it used.
+    /// </summary>
+    [Fact]
+    public void Route_picker_lists_direct_first_and_remembers_the_route_it_left()
+    {
+        var office = Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080));
+        using var editor = new NetworkPolicyEditorViewModel(
+            [office],
+            new NetworkPolicy([office.Id], null, false, false));
+
+        Assert.Equal(["Direct", office.Name], editor.RouteChoices.Select(choice => choice.Name), StringComparer.Ordinal);
+        Assert.True(editor.SelectedRoute!.IsDirect);
+
+        editor.SelectedRoute = editor.RouteChoices[1];
+        Assert.True(editor.IsEnabled);
+        Assert.Equal(office.Id, editor.SelectedConnection?.Id);
+        Assert.Equal(office.Name, editor.SelectedRoute!.Name);
+
+        editor.SelectedRoute = editor.RouteChoices[0];
+        var policy = editor.CreatePolicy();
+        Assert.False(policy.IsEnabled);
+        Assert.Equal(office.Id, policy.SelectedConnectionId);
+        Assert.True(editor.SelectedRoute!.IsDirect);
+
+        // A list being rebuilt clears the picker for a moment.
+        editor.SelectedRoute = null;
+        Assert.True(editor.SelectedRoute!.IsDirect);
+        Assert.False(editor.IsEnabled);
+    }
+
+    /// <summary>A route no longer offered leaves the picker, and the policy goes direct.</summary>
+    [Fact]
+    public void Route_picker_drops_a_route_that_is_no_longer_offered()
+    {
+        var office = Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080));
+        using var editor = new NetworkPolicyEditorViewModel(
+            [office],
+            new NetworkPolicy([office.Id], office.Id, true, false));
+        Assert.Equal(office.Name, editor.SelectedRoute!.Name);
+
+        editor.Connections.Single().IsAvailable = false;
+
+        Assert.Equal(["Direct"], editor.RouteChoices.Select(choice => choice.Name), StringComparer.Ordinal);
+        Assert.True(editor.SelectedRoute!.IsDirect);
+        Assert.False(editor.IsEnabled);
+    }
+
     [Fact]
     public async Task Application_editor_saves_profile_and_policy_with_catalog_revisions()
     {
@@ -292,7 +348,7 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Equal(NetworkCredentialOptionState.Pending, pending.State);
         Assert.Equal("Office WireGuard · Ready to store", pending.DisplayName);
         Assert.Contains(
-            "Stored when the connection is saved",
+            "Stored when the route is saved",
             pending.Detail,
             StringComparison.Ordinal);
         Assert.True(await viewModel.SaveProfileAsync(CancellationToken.None));
@@ -516,7 +572,7 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Empty(runtime.Requests);
         Assert.Null(runtime.LastSession);
         Assert.Empty(vault.Proxy.CreateRequests);
-        Assert.Equal(expectedSuccess ? "Connection already active" : "Connect in a workspace first",
+        Assert.Equal(expectedSuccess ? "Route already connected" : "Connect in a workspace first",
             viewModel.ProfileTestStatus);
     }
 
@@ -582,7 +638,7 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Null(fixture.Proxy.LastProfile);
         Assert.Equal("Host provider ready", viewModel.ProfileTestStatus);
         Assert.Equal(
-            "The host VPN session and local route are ready. Isolated workspace attachment is verified when the connection is selected in a workspace.",
+            "The host VPN session is ready. Isolated workspace attachment is verified when the route is selected in a workspace.",
             viewModel.ProfileTestDetail);
         Assert.False(viewModel.ProfileTestHasError);
 
@@ -686,7 +742,7 @@ public sealed class NetworkSettingsViewModelTests
         };
 
         Assert.Equal(nameof(editor.Name), editor.InvalidFieldName);
-        Assert.Equal("Enter a name for this connection.", editor.ValidationMessage);
+        Assert.Equal("Enter a name for this route.", editor.ValidationMessage);
     }
 
     [Fact]

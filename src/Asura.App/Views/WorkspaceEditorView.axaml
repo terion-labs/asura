@@ -255,48 +255,41 @@
             </controls:SettingsGroup>
 
             <controls:SettingsGroup
-                Heading="Networking"
-                Description="Which proxy or VPN route this workspace's panels, connections, and terminals use."
+                Heading="Network"
+                Description="The proxy or VPN route this workspace's panels, connections, and terminals use."
                 ControlWidth="360">
               <controls:SettingRow
-                  Label="Network policy"
+                  Label="Network settings"
                   Description="{Binding NetworkModeSummary}">
                 <controls:SegmentedControl
                     HorizontalAlignment="Right"
                     SelectedIndex="{Binding OverridesNetworkSettings, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
-                    AutomationProperties.Name="Network policy">
-                  <RadioButton Content="Use App Setting" />
-                  <RadioButton Content="Custom for This Workspace" />
+                    AutomationProperties.Name="Network settings">
+                  <RadioButton Content="Use App Default" />
+                  <RadioButton Content="Custom" />
                 </controls:SegmentedControl>
               </controls:SettingRow>
+              <!-- One choice, not a switch and a picker: Direct is the first
+                   route in the list, and choosing it keeps the route used
+                   before it for the title bar's Connect. -->
               <controls:SettingRow
-                  Label="Use a network connection"
-                  Description="Off connects this workspace directly and keeps the chosen connection for later."
-                  IsVisible="{Binding OverridesNetworkSettings}">
-                <ToggleSwitch
-                    IsChecked="{Binding NetworkPolicy.IsEnabled, Mode=TwoWay}"
-                    IsEnabled="{Binding NetworkPolicy.CanEnable}"
-                    AutomationProperties.Name="Use a workspace network connection" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Active connection"
-                  Description="The route every panel and connection in this workspace opens through. The workspace's title bar switches between offered connections without editing it here."
+                  Label="Route"
+                  Description="Direct, or one of the routes offered below. The workspace's title bar switches between them without opening settings."
                   IsVisible="{Binding OverridesNetworkSettings}">
                 <ComboBox
                     HorizontalAlignment="Stretch"
-                    ItemsSource="{Binding NetworkPolicy.AvailableConnections}"
-                    SelectedItem="{Binding NetworkPolicy.SelectedConnection, Mode=TwoWay}"
-                    IsEnabled="{Binding NetworkPolicy.HasAvailableConnections}"
-                    AutomationProperties.Name="Workspace network connection">
-                  <!-- The button shows the connection's name alone, as a
-                       pop-up button does; the menu says what kind each is. -->
+                    ItemsSource="{Binding NetworkPolicy.RouteChoices}"
+                    SelectedItem="{Binding NetworkPolicy.SelectedRoute, Mode=TwoWay}"
+                    AutomationProperties.Name="Workspace route">
+                  <!-- The button shows the route's name alone, as a pop-up
+                       button does; the menu says what kind each is. -->
                   <ComboBox.SelectionBoxItemTemplate>
-                    <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
+                    <DataTemplate x:DataType="vm:NetworkRouteChoiceViewModel">
                       <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
                     </DataTemplate>
                   </ComboBox.SelectionBoxItemTemplate>
                   <ComboBox.ItemTemplate>
-                    <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
+                    <DataTemplate x:DataType="vm:NetworkRouteChoiceViewModel">
                       <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                         <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
                         <TextBlock Grid.Column="1" Classes="Eyebrow" Text="{Binding KindLabel}" />
@@ -307,19 +300,19 @@
               </controls:SettingRow>
               <controls:SettingRow
                   Label="Kill switch"
-                  Description="Block routed traffic if the connection fails instead of falling back to a direct route. An isolated workspace holds every program to it; other programs can ignore proxy settings."
+                  Description="Block routed traffic if the route fails instead of connecting directly. An isolated workspace holds every program to it; other programs can ignore proxy settings."
                   IsVisible="{Binding OverridesNetworkSettings}">
                 <ToggleSwitch
                     IsChecked="{Binding NetworkPolicy.KillSwitchEnabled, Mode=TwoWay}"
-                    AutomationProperties.Name="Workspace network kill switch" />
+                    AutomationProperties.Name="Workspace kill switch" />
               </controls:SettingRow>
               <controls:SettingRow
-                  Label="Offered connections"
-                  Description="The connections this workspace can switch between. Create and edit them in Settings › Networking."
+                  Label="Routes offered in this workspace"
+                  Description="The routes this workspace can switch between. Routes are saved once and shared by all workspaces."
                   IsStacked="True"
                   IsVisible="{Binding OverridesNetworkSettings}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                  <!-- The connections are the row's own lines, an inset
+                  <!-- The routes are the row's own lines, an inset
                        hairline between each two, as a list in a plate is
                        drawn; a card inside the plate read as a second plate. -->
                   <ItemsControl
@@ -348,13 +341,36 @@
                   <controls:Callout
                       Tone="Notice"
                       ShowsGlyph="False"
-                      Text="No network connections are saved. Create one in Settings › Networking."
+                      Text="No routes are saved yet."
                       IsVisible="{Binding NetworkPolicy.HasNoConnections}" />
                   <controls:Callout
                       Classes="Warning"
-                      Text="Deselect the missing connections before saving this workspace."
+                      Text="Deselect the missing routes before saving this workspace."
                       IsVisible="{Binding NetworkPolicy.HasMissingConnections}" />
+                  <!-- The way to where routes are added and edited, in
+                       place of a sentence naming the page. -->
+                  <Button
+                      x:Name="ManageRoutesButton"
+                      HorizontalAlignment="Left"
+                      Classes="TextButton Accent"
+                      Click="OnManageRoutesClick"
+                      Content="Manage Routes…"
+                      AutomationProperties.Name="Manage routes in Networking settings" />
                 </StackPanel>
+              </controls:SettingRow>
+              <!-- Following the default, the way to change it is one click
+                   away rather than a page to go and find. -->
+              <controls:SettingRow
+                  Label="Default route"
+                  Description="{Binding InheritedNetworkSummary}"
+                  IsVisible="{Binding !OverridesNetworkSettings}">
+                <Button
+                    x:Name="ChangeDefaultRouteButton"
+                    HorizontalAlignment="Right"
+                    Classes="SecondaryButton"
+                    Click="OnManageRoutesClick"
+                    Content="Change Default…"
+                    AutomationProperties.Name="Change the default route in Networking settings" />
               </controls:SettingRow>
             </controls:SettingsGroup>
 

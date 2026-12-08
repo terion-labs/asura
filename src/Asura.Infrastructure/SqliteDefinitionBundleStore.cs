@@ -524,7 +524,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                     parsed.Issues.Add(new(
                         DefinitionImportIssueCode.ImportedNetworkCredentialsDetached,
                         detached.Key,
-                        "The imported network connection's machine-local credential bindings were detached. Add its credentials in Settings before using it.",
+                        "The imported route's machine-local credential bindings were detached. Add its credentials in Settings before using it.",
                         false));
                 }
             }
@@ -644,7 +644,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
             _ => throw new ArgumentOutOfRangeException(
                 nameof(profile),
                 profile.Configuration,
-                "The imported network connection type is not supported."),
+                "The imported route type is not supported."),
         };
         return detached == profile.Configuration
             ? profile

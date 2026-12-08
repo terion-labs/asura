@@ -21,7 +21,7 @@ public sealed class WorkspaceNetworkControlViewModelTests
         connector.Fail();
 
         Assert.True(viewModel.IsBlocked);
-        Assert.Contains("Select the connection again", viewModel.StatusText, StringComparison.Ordinal);
+        Assert.Contains("Select the route again", viewModel.StatusText, StringComparison.Ordinal);
         Assert.True(viewModel.CanToggle);
         Assert.Equal(1, applied);
     }

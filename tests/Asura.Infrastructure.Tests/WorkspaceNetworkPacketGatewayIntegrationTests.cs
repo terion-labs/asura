@@ -168,7 +168,7 @@ public sealed class WorkspaceNetworkPacketGatewayIntegrationTests
 
         Assert.Equal(WorkspaceNetworkState.Blocked, session.Snapshot.State);
         Assert.Contains(
-            "Select the connection again to reconnect.",
+            "Select the route again to reconnect.",
             session.Snapshot.Error?.Message,
             StringComparison.Ordinal);
         Assert.False(delay.Requested.Task.IsCompleted);
@@ -345,7 +345,7 @@ public sealed class WorkspaceNetworkPacketGatewayIntegrationTests
         Assert.Equal(WorkspaceNetworkEgress.Blocked, snapshot.Egress);
         Assert.Equal(ConnectionId, snapshot.SelectedConnectionId);
         Assert.False(snapshot.Error!.Retryable);
-        Assert.Contains("Select the connection again", snapshot.Error.Message, StringComparison.Ordinal);
+        Assert.Contains("Select the route again", snapshot.Error.Message, StringComparison.Ordinal);
         Assert.DoesNotContain("secret-canary", snapshot.Error.Message, StringComparison.Ordinal);
         Assert.Equal(2, gateway.RequestCount);
 

@@ -62,9 +62,17 @@
     <Style Selector=":is(Window).settings-translucent Border#SettingsSidebar">
       <Setter Property="Background" Value="Transparent" />
     </Style>
-    <!-- Logical groups of pages stand a little apart, as the host's do. -->
-    <Style Selector="StackPanel#SettingsNavigation > components|ShellNavigationItem.GroupStart">
-      <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarGroupInset}" />
+    <!-- Logical groups of pages stand a little apart, as the host's do,
+         each under its name. -->
+    <Style Selector="StackPanel#SettingsNavigation > TextBlock.SidebarGroupHeader">
+      <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarGroupHeaderInset}" />
+      <Setter Property="FontSize" Value="{DynamicResource ShellFontSize11}" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+      <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+    <Style Selector="StackPanel#SettingsNavigation > TextBlock.SidebarGroupHeader.First">
+      <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarFirstGroupHeaderInset}" />
     </Style>
 
   </UserControl.Styles>
@@ -106,6 +114,15 @@
               Margin="{DynamicResource ShellSettingsSidebarInset}"
               KeyDown="OnSettingsNavigationKeyDown"
               AutomationProperties.Name="Settings pages">
+            <!-- The pages stand in named groups. The second is what every
+                 workspace draws on: saved connections, routes and AI
+                 providers are kept once, and a workspace's own settings
+                 choose among them. A search lists pages without the groups. -->
+            <TextBlock
+                x:Name="GeneralNavigationHeader"
+                Classes="SidebarGroupHeader First"
+                Text="General"
+                AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="AppearanceNavigationItem"
                 AutomationName="Appearance"
@@ -123,6 +140,27 @@
                 IsActive="{Binding IsWorkspaceSettingsVisible}"
                 Label="Workspaces &amp; Screens" />
             <components:ShellNavigationItem
+                x:Name="KeybindingsNavigationItem"
+                AutomationName="Keyboard Shortcuts"
+                Click="OnKeybindingSettingsClick"
+                Icon="Keyboard"
+                TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
+                IsActive="{Binding IsKeybindingSettingsVisible}"
+                Label="Keyboard Shortcuts" />
+            <components:ShellNavigationItem
+                x:Name="NotificationsNavigationItem"
+                AutomationName="Notifications"
+                Click="OnNotificationSettingsClick"
+                Icon="Alert"
+                TileBrush="{DynamicResource ShellSettingsTileRedBrush}"
+                IsActive="{Binding IsNotificationSettingsVisible}"
+                Label="Notifications" />
+            <TextBlock
+                x:Name="SharedNavigationHeader"
+                Classes="SidebarGroupHeader"
+                Text="Shared by All Workspaces"
+                AutomationProperties.HeadingLevel="2" />
+            <components:ShellNavigationItem
                 x:Name="ConnectionsNavigationItem"
                 AutomationName="Connections"
                 Click="OnConnectionSettingsClick"
@@ -139,16 +177,20 @@
                 IsActive="{Binding IsNetworkingSettingsVisible}"
                 Label="Networking" />
             <components:ShellNavigationItem
-                x:Name="KeybindingsNavigationItem"
-                AutomationName="Keyboard Shortcuts"
-                Click="OnKeybindingSettingsClick"
-                Icon="Keyboard"
-                TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
-                IsActive="{Binding IsKeybindingSettingsVisible}"
-                Label="Keyboard Shortcuts" />
+                x:Name="AgentNavigationItem"
+                AutomationName="AI"
+                Click="OnAgentSettingsClick"
+                Icon="Bot"
+                TileBrush="{DynamicResource ShellSettingsTilePurpleBrush}"
+                IsActive="{Binding IsAgentSettingsVisible}"
+                Label="AI" />
+            <TextBlock
+                x:Name="PanelsNavigationHeader"
+                Classes="SidebarGroupHeader"
+                Text="Panels"
+                AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="FilesNavigationItem"
-                Classes="GroupStart"
                 AutomationName="Files &amp; Transfers"
                 Click="OnFilesSettingsClick"
                 Icon="Folder"
@@ -187,15 +229,11 @@
                 TileBrush="{DynamicResource ShellSettingsTileOrangeBrush}"
                 IsActive="{Binding IsGitSettingsVisible}"
                 Label="Git" />
-            <components:ShellNavigationItem
-                x:Name="NotificationsNavigationItem"
-                Classes="GroupStart"
-                AutomationName="Notifications"
-                Click="OnNotificationSettingsClick"
-                Icon="Alert"
-                TileBrush="{DynamicResource ShellSettingsTileRedBrush}"
-                IsActive="{Binding IsNotificationSettingsVisible}"
-                Label="Notifications" />
+            <TextBlock
+                x:Name="AsuraNavigationHeader"
+                Classes="SidebarGroupHeader"
+                Text="Asura"
+                AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="SecretsNavigationItem"
                 AutomationName="Security &amp; Secrets"
@@ -212,15 +250,6 @@
                 TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
                 IsActive="{Binding IsDiagnosticsSettingsVisible}"
                 Label="Data &amp; Diagnostics" />
-            <components:ShellNavigationItem
-                x:Name="AgentNavigationItem"
-                Classes="GroupStart"
-                AutomationName="AI"
-                Click="OnAgentSettingsClick"
-                Icon="Bot"
-                TileBrush="{DynamicResource ShellSettingsTilePurpleBrush}"
-                IsActive="{Binding IsAgentSettingsVisible}"
-                Label="AI" />
             <components:ShellNavigationItem
                 x:Name="AboutNavigationItem"
                 AutomationName="About"
@@ -579,7 +608,9 @@
                    below the list, its context menu, or Delete removes it,
                    with Undo. Edit… stays on the row, and a double-click
                    edits too. The filter narrows the list in place. -->
-              <controls:SettingsGroup Heading="Saved connections">
+              <controls:SettingsGroup
+                  Heading="Saved connections"
+                  Description="Shared by all workspaces: any workspace can open one in a tab or a panel.">
                 <StackPanel>
                   <controls:SearchField
                       x:Name="ConnectionFilter"
@@ -1647,7 +1678,7 @@
                    row's value rather than offering a menu of one. -->
               <controls:SettingsGroup
                   Heading="Default agent configuration"
-                  Description="Used by the floating agent unless the current workspace or saved screen supplies an override.">
+                  Description="The default for every workspace. The agent uses it unless the current workspace or saved screen has its own AI settings.">
                 <controls:Callout
                     Glyph="Bot"
                     Text="Add a provider below, then choose the default provider and model here."
@@ -1843,7 +1874,7 @@
                    list, its context menu, or Delete removes it. -->
               <controls:SettingsGroup
                   Heading="Providers"
-                  Description="Connect and manage model providers.">
+                  Description="Model providers, shared by all workspaces.">
                 <Panel>
                   <StackPanel IsVisible="{Binding HasAiProviders}">
                     <ListBox

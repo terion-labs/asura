@@ -56,6 +56,12 @@ public sealed partial class WorkspaceEditorView : UserControl
 
     public event EventHandler<WorkspaceId>? RecreateWorkspaceIsolationRequested;
 
+    /// <summary>
+    /// Asks for the Networking page, where routes and the default route are
+    /// kept. Leaving the editor asks about unsaved edits first.
+    /// </summary>
+    public event EventHandler<RoutedEventArgs>? NetworkingSettingsRequested;
+
     public WorkspaceEditorViewModel? Editor => DataContext as WorkspaceEditorViewModel;
 
     public bool FocusInitialControl() =>
@@ -68,6 +74,9 @@ public sealed partial class WorkspaceEditorView : UserControl
 
     private void OnInstallWorkspaceIsolationRuntimeClick(object? sender, RoutedEventArgs e) =>
         InstallWorkspaceIsolationRuntimeRequested?.Invoke(sender, e);
+
+    private void OnManageRoutesClick(object? sender, RoutedEventArgs e) =>
+        NetworkingSettingsRequested?.Invoke(sender, e);
 
     private void OnRecreateWorkspaceIsolationClick(object? sender, RoutedEventArgs e)
     {

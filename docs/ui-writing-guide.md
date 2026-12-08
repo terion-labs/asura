@@ -94,7 +94,8 @@ Use one word for each concept everywhere.
 | screen | A saved arrangement of panels that a tab can open; "saved screen" when the distinction matters | definition, template |
 | layout | The grid of slots a screen places its panels in, edited in the Layout Designer | grid, arrangement |
 | panel | One tool inside a tab, such as a terminal or a browser | pane (except in Settings), widget, adapter |
-| connection | A saved way to reach a host, database, cluster, or network | target, profile, endpoint |
+| connection | A saved way to reach a host, database, cluster, or file store: something a tab or panel opens | target, profile, endpoint |
+| route | A saved proxy or VPN that workspace traffic goes through; "Direct" is going without one | network connection, tunnel, profile |
 | definition | Never in UI text. Name the thing instead: workspace, screen, layout, connection | definition(s) |
 | Sign In, Sign Out | Account and credential flows | Log In, Login |
 | Show, Hide | Commands that change visibility; the title names the current action ("Show Sidebar" or "Hide Sidebar") | Toggle |
@@ -185,7 +186,7 @@ Settings follow the Mac settings window: there is no Save, Apply, or OK.
 - Leaving a page that holds one of these drafts, or closing the window, asks first. Nothing else asks, because nothing else is unsaved.
 - A change that applies as it is made can still fail to save. It stays on show with Try Again and Discard Changes beside it, and until one of them is chosen it counts as a draft: leaving the page asks first.
 - An on/off option is a checkbox whose label is its own text, with the box leading and the description under the words. A switch is used only for the setting that turns a whole section on or off, such as Use a network connection.
-- Pop-up menu items are menu items, so they are title case ("Confirm Before Open", "Use App Setting").
+- Pop-up menu items are menu items, so they are title case ("Confirm Before Open", "Use App Default").
 - A delete that leaves Undo (workspaces, saved screens, file providers) happens at once, so its Delete has no "…". Where a question follows, as for a stored credential, the item keeps "Delete…".
 
 ## Error messages
