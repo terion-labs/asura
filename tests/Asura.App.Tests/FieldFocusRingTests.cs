@@ -55,6 +55,45 @@ public sealed class FieldFocusRingTests
             }
         });
 
+    /// <summary>
+    /// A labeled field and a path field end where their text box does, so
+    /// clipping to their own bounds cut the ring on every side the box
+    /// reaches: a workspace's Name showed its ring along the top only.
+    /// </summary>
+    [Theory]
+    [InlineData("LabeledField")]
+    [InlineData("PathField")]
+    public Task A_wrapper_that_ends_at_its_field_lets_the_ring_through(string kind) =>
+        RunAsync(() =>
+        {
+            Control wrapper = string.Equals(kind, "LabeledField", StringComparison.Ordinal)
+                ? new LabeledField { Label = "Name", Content = new TextBox { Text = "Data" }, Width = 200 }
+                : new PathField { Path = "/srv/data", Width = 280 };
+            var window = Show(wrapper);
+            try
+            {
+                var input = wrapper.GetVisualDescendants().OfType<TextBox>().First();
+                Assert.True(input.Focus(NavigationMethod.Pointer));
+                window.UpdateLayout();
+
+                var ring = Assert.IsType<BoxShadows>(window.FindResource("ShellFocusRingShadow"));
+                var shape = input.GetVisualDescendants().OfType<Border>().First(part => part.BoxShadow == ring);
+                foreach (var clip in shape.GetVisualAncestors().OfType<Control>())
+                {
+                    if (ReferenceEquals(clip, wrapper.Parent))
+                    {
+                        break;
+                    }
+
+                    Assert.False(clip.ClipToBounds, $"{clip.GetType().Name} {clip.Name} cuts the ring of the field in a {kind}.");
+                }
+            }
+            finally
+            {
+                window.Close();
+            }
+        });
+
     [Fact]
     public Task A_focused_text_box_keeps_its_own_border_width_under_the_ring() =>
         RunAsync(() =>
