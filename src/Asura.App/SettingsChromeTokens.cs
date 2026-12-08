@@ -121,12 +121,13 @@ internal static class SettingsChromeTokens
         publish("ShellSettingsSidebarGroupHeaderInset", new Thickness(sidebarItemInset, HalfPoint(spacing.Small * 1.75), sidebarItemInset, HalfPoint(spacing.Small * 0.5)));
         publish("ShellSettingsSidebarFirstGroupHeaderInset", new Thickness(sidebarItemInset, HalfPoint(spacing.Small * 0.25), sidebarItemInset, HalfPoint(spacing.Small * 0.5)));
         publish("ShellSettingsSidebarSelectionCornerRadius", new CornerRadius(Math.Round(8 * cornerStep)));
-        // The title band: the back and forward capsule 8 in from the page's
-        // edge and the page's title 12 after it.
-        publish("ShellSettingsTitleBandInset", new Thickness(spacing.Small, 0, HalfPoint(spacing.Small * 2.5), 0));
         // The page: 20 from the window's sides and bottom, and 12 under the
         // title band, where the first section's heading starts.
         var gutter = HalfPoint(spacing.Small * 2.5);
+        // The title band stands on the same gutter, so the back and forward
+        // capsule starts over the left edge of the groups, and of an item's
+        // tabs, under it. Eight in, it missed both by twelve points.
+        publish("ShellSettingsTitleBandInset", new Thickness(gutter, 0));
         publish("ShellSettingsPagePadding", new Thickness(gutter, spacing.Medium, gutter, gutter));
         // An item with tabs of its own, such as a workspace: the tabs stand
         // on the page's gutter where its first heading would, the tab's page

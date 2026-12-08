@@ -28,6 +28,7 @@ public sealed class SettingsChromeTokensTests
         Assert.Equal(new Thickness(9, 14, 9, 4), tokens["ShellSettingsSidebarGroupHeaderInset"]);
         Assert.Equal(new Thickness(9, 2, 9, 4), tokens["ShellSettingsSidebarFirstGroupHeaderInset"]);
         Assert.Equal(new CornerRadius(8), tokens["ShellSettingsSidebarSelectionCornerRadius"]);
+        Assert.Equal(new Thickness(20, 0), tokens["ShellSettingsTitleBandInset"]);
         Assert.Equal(new Thickness(20, 12, 20, 20), tokens["ShellSettingsPagePadding"]);
         Assert.Equal(new Thickness(20, 12, 20, 0), tokens["ShellSettingsTabBandInset"]);
         Assert.Equal(new Thickness(20), tokens["ShellSettingsTabPagePadding"]);

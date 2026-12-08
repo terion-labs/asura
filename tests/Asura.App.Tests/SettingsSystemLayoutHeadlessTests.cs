@@ -254,7 +254,8 @@ public sealed class SettingsSystemLayoutHeadlessTests
             SettingsGroup Group(string heading) => groups.Single(group => group.Heading == heading);
 
             // The title band is 52 tall, its title bold 15 on the window
-            // buttons' line.
+            // buttons' line. Its capsule starts on the page's gutter, over
+            // the left edge of the groups under it.
             var band = view.FindControl<Border>("SettingsTitleBand")!;
             Assert.Equal(52, band.Bounds.Height);
             var title = view.FindControl<TextBlock>("SettingsPageTitle")!;
@@ -263,7 +264,7 @@ public sealed class SettingsSystemLayoutHeadlessTests
             var history = view.FindControl<Border>("SettingsHistoryCapsule")!;
             Assert.Equal(26, history.TranslatePoint(new Point(0, history.Bounds.Height / 2), band)!.Value.Y, precision: 0);
             Assert.Equal(36, history.Bounds.Height);
-            Assert.Equal(8, history.TranslatePoint(default, band)!.Value.X, precision: 0);
+            Assert.Equal(20, history.TranslatePoint(default, band)!.Value.X, precision: 0);
 
             // The page stands 20 from the window's sides and 12 under the band.
             var header = page.Children.OfType<SettingsPageHeader>().Single();
