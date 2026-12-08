@@ -929,6 +929,71 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Null(settings.Editor.CreateSaveRequest().Definition.NetworkOverride);
     }
 
+    /// <summary>
+    /// The page that owns the shared routes and the default has to answer
+    /// "who is affected if I change this?": each route says who sends traffic
+    /// through it, and the default names the workspaces it does not reach.
+    /// </summary>
+    [Fact]
+    public void Routes_say_who_uses_them_and_the_default_names_the_workspaces_it_does_not_reach()
+    {
+        var first = Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080));
+        var second = Profile(
+            new NetworkConnectionConfiguration.Proxy(
+                NetworkProxyProtocol.Http,
+                "second.example.test",
+                8080),
+            new NetworkConnectionId("second-proxy"),
+            "Second proxy");
+        static WorkspaceDefinition Named(string id, string name, NetworkPolicy? networkOverride) => new(
+            new WorkspaceId(id),
+            WorkspaceDefinition.CurrentSchemaVersion,
+            name,
+            null,
+            null,
+            [],
+            networkOverride: networkOverride);
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [Store(first, 2), Store(second, 3)],
+            ApplicationNetworkSettings =
+            [
+                Store(new ApplicationNetworkSettings(
+                    ApplicationNetworkSettings.DefaultId,
+                    ApplicationNetworkSettings.CurrentSchemaVersion,
+                    "Application networking",
+                    new NetworkPolicy([first.Id, second.Id], first.Id, true, false)), 4),
+            ],
+            Workspaces =
+            [
+                Store(Named("plain", "Plain", null), 1),
+                // Chosen but switched to Direct: it carries no traffic.
+                Store(Named("lab", "Lab", new NetworkPolicy([second.Id], second.Id, false, false)), 1),
+                Store(Named("field", "Field", new NetworkPolicy([second.Id], second.Id, true, true)), 1),
+            ],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+
+        var routes = viewModel.Profiles.ToDictionary(profile => profile.Id);
+        Assert.Equal("Default route", routes[first.Id].Usage);
+        Assert.EndsWith(" · Default route", routes[first.Id].Detail, StringComparison.Ordinal);
+        Assert.Equal("Used by Field", routes[second.Id].Usage);
+        Assert.True(viewModel.HasWorkspacesWithOwnSettings);
+        Assert.Equal(
+            ["Field", "Lab"],
+            viewModel.WorkspacesWithOwnSettings.Select(link => link.Name),
+            StringComparer.Ordinal);
+        Assert.All(
+            viewModel.WorkspacesWithOwnSettings,
+            link => Assert.Equal(WorkspaceSettingsSection.Network, link.Section));
+        Assert.Equal(
+            "Open Field's Network settings",
+            viewModel.WorkspacesWithOwnSettings[0].AccessibleName);
+    }
+
     private static NetworkConnectionProfile Profile(
         NetworkConnectionConfiguration configuration,
         NetworkConnectionId? id = null,

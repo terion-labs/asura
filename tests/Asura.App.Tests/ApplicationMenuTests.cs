@@ -203,7 +203,7 @@ public sealed class ApplicationMenuLayoutTests
         [
             "Settings…", "Check for Updates…", "New Tab…", "Find…", "Command Palette…",
             "Add Panel…", "Layout Designer…", "Rename Tab…", "Change Tab Icon…", "Report an Issue…",
-            "Edit Workspace…", "Terminate Workspace…", "Delete Conversation…",
+            "Workspace Settings…", "Terminate Workspace…", "Delete Conversation…",
         ];
         var titles = ApplicationMenuLayout.AllCommands().Select(item => item.Title).ToHashSet(StringComparer.Ordinal);
 
@@ -282,7 +282,7 @@ public sealed class ApplicationMenuLayoutTests
     {
         var workspace = ApplicationMenuLayout.MenuBar.Single(menu => menu.Title == "Workspace");
         Assert.Equal(
-            ["-", "Edit Workspace…", "Save Workspace Layout", "-", "Terminate Workspace…"],
+            ["-", "Workspace Settings…", "Save Workspace Layout", "-", "Terminate Workspace…"],
             workspace.Items.Select(Title).TakeLast(5),
             StringComparer.Ordinal);
         Assert.Equal(

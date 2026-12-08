@@ -23,9 +23,12 @@ only its first group. `settings-terminal-light`,
 `settings-appearance-scale-250` show the grouped form in the appearances it has
 to survive; the high-contrast route marks the Settings window with the
 `high-contrast` class as the product's App does every window it reaches.
-`settings-workspace-editor-ai` turns the workspace's AI override on and scrolls
-the editor to its AI configuration, whose rows are otherwise below every
-capture's fold. `settings-appearance-density-spacious` chooses Spacious density
+The workspace editor's routes each open one of its tabs:
+`settings-workspace-editor` and `settings-workspace-editor-isolated` show
+General, `settings-workspace-editor-tabs` the tab list,
+`settings-workspace-editor-networking` and `settings-workspace-editor-ai` a
+workspace with settings of its own, and their `-default` variants one that
+follows the app default. `settings-appearance-density-spacious` chooses Spacious density
 on the Appearance page and must visibly loosen against `settings-appearance`; a
 route that clicks a segment or a radio button checks it, since a raised click
 event alone toggles nothing. `settings-appearance-override` opens the

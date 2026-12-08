@@ -46,7 +46,7 @@ public sealed class ShellWindowMenusHeadlessTests
             var menu = Assert.IsType<ContextMenu>(tile.ContextMenu);
             var items = menu.Items.OfType<Control>().ToArray();
             Assert.Equal(
-                ["Open", "Edit Workspace…", "Save Workspace Layout", "-", "Terminate Workspace…"],
+                ["Open", "Workspace Settings…", "Save Workspace Layout", "-", "Terminate Workspace…"],
                 items.Select(item => item is Separator ? "-" : (string)((MenuItem)item).Header!),
                 StringComparer.Ordinal);
 

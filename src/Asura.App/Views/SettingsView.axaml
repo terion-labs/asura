@@ -283,7 +283,7 @@
         <Grid
             Margin="{DynamicResource ShellSettingsTitleBandInset}"
             VerticalAlignment="Center"
-            ColumnDefinitions="Auto,*"
+            ColumnDefinitions="Auto,Auto,*"
             ColumnSpacing="{DynamicResource ShellSpaceMd}">
           <Border
               x:Name="SettingsHistoryCapsule"
@@ -313,9 +313,34 @@
               </Button>
             </StackPanel>
           </Border>
+          <!-- While an item is shown in a page's place — a workspace's
+               settings, the Layout Designer, a connection being edited — the
+               page it belongs to leads the title, and goes back to it. -->
+          <StackPanel
+              x:Name="SettingsBreadcrumb"
+              Grid.Column="1"
+              Margin="{DynamicResource ShellSettingsTitleInset}"
+              VerticalAlignment="Center"
+              Orientation="Horizontal"
+              Spacing="{DynamicResource ShellSpaceSm}"
+              IsVisible="False"
+              WindowDecorationProperties.ElementRole="User">
+            <Button
+                x:Name="SettingsParentPageButton"
+                Classes="TextButton"
+                Padding="0"
+                VerticalAlignment="Center"
+                FontSize="{DynamicResource ShellFontSize15}"
+                Click="OnSettingsBackClick" />
+            <icons:SymbolIcon
+                VerticalAlignment="Center"
+                Symbol="ChevronRight"
+                FontSize="{DynamicResource ShellIconSizeXs}"
+                Foreground="{DynamicResource ShellMutedBrush}" />
+          </StackPanel>
           <TextBlock
               x:Name="SettingsPageTitle"
-              Grid.Column="1"
+              Grid.Column="2"
               Margin="{DynamicResource ShellSettingsTitleInset}"
               VerticalAlignment="Center"
               FontSize="{DynamicResource ShellFontSize15}"
@@ -459,6 +484,23 @@
                                   <TextBlock VerticalAlignment="Center" Text="Isolated" />
                                 </StackPanel>
                               </controls:StatusChip>
+                              <!-- What it does not take from the app's
+                                   settings, so the list answers "which
+                                   workspaces are different?" at a glance. -->
+                              <controls:StatusChip
+                                  Shape="Rounded"
+                                  Tone="Default"
+                                  Content="Custom network"
+                                  ToolTip.Tip="Has network settings of its own instead of the app default"
+                                  IsVisible="{Binding HasOwnNetworkSettings}"
+                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} has its own network settings}" />
+                              <controls:StatusChip
+                                  Shape="Rounded"
+                                  Tone="Default"
+                                  Content="Custom AI"
+                                  ToolTip.Tip="Has AI settings of its own instead of the app default"
+                                  IsVisible="{Binding HasOwnAiSettings}"
+                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} has its own AI settings}" />
                               <Button Classes="SecondaryButton" Click="OnEditWorkspaceClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit workspace {0}}" />
                             </StackPanel>
                           </controls:ListItem.Trailing>
@@ -1802,6 +1844,29 @@
                     </MultiBinding>
                   </TextBlock.IsVisible>
                 </TextBlock>
+                <!-- Who the default does not reach, by name: each leads to that
+                     workspace's own settings. The plate's last row, so the links are
+                     reached in the rows' order. -->
+                <controls:SettingRow
+                    Label="Workspaces with their own settings"
+                    Description="These keep AI settings of their own, so changes here don’t reach them."
+                    IsVisible="{Binding HasWorkspacesWithOwnAiSettings}">
+                  <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnAiSettings}">
+                    <ItemsControl.ItemsPanel>
+                      <ItemsPanelTemplate>
+                        <WrapPanel HorizontalAlignment="Right" />
+                      </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+                        <Button
+                            Classes="TextButton Accent"
+                            Content="{Binding Name}"
+                            AutomationProperties.Name="{Binding AccessibleName}" />
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                </controls:SettingRow>
               </controls:SettingsGroup>
 
               <!-- The grant is the system's to give: this row reads it and

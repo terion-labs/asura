@@ -116,7 +116,7 @@ public sealed class WorkspaceNetworkControlViewModelTests
             new ImmediateDispatcher());
 
         Assert.Equal("Direct", viewModel.CompactStatus);
-        Assert.Contains("direct connection", viewModel.StatusText, StringComparison.Ordinal);
+        Assert.Contains("connects directly", viewModel.StatusText, StringComparison.Ordinal);
         Assert.False(viewModel.IsNetworkingEnabled);
         Assert.False(viewModel.IsBlocked);
         Assert.True(viewModel.Connections[0].IsSelected);

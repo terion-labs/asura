@@ -44,7 +44,7 @@ public sealed partial class MainWindow
     /// its edits as they are; another workspace takes the editor over once
     /// the edits in it are saved.
     /// </summary>
-    internal async Task EditWorkspaceAsync(WorkspaceId id)
+    internal async Task EditWorkspaceAsync(WorkspaceId id, WorkspaceSettingsSection? section = null)
     {
         if (!await LeaveOtherSettingsItemAsync(_workspaceDefinitionEditor))
         {
@@ -55,6 +55,7 @@ public sealed partial class MainWindow
         {
             if (editing.Id == id && !editing.IsNew)
             {
+                ShowWorkspaceSettingsSection(section);
                 await PresentWorkspaceEditorAsync();
                 return;
             }
@@ -66,7 +67,20 @@ public sealed partial class MainWindow
         }
 
         ViewModel.BeginEditWorkspace(id);
+        ShowWorkspaceSettingsSection(section);
         await PresentWorkspaceEditorAsync();
+    }
+
+    /// <summary>
+    /// Opens the editor on the tab a command asked for: Network Settings…
+    /// in a workspace's title bar goes to its Network tab, not to General.
+    /// </summary>
+    private void ShowWorkspaceSettingsSection(WorkspaceSettingsSection? section)
+    {
+        if (section is { } wanted && ViewModel.WorkspaceEditor is { } editor)
+        {
+            editor.SelectedSection = wanted;
+        }
     }
 
     /// <summary>Opens the editor over a new, unsaved workspace.</summary>

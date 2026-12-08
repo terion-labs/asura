@@ -142,6 +142,7 @@
           UnbindKeybindingRequested="OnUnbindKeybindingClick"
           UndoDeletedSavedScreenRequested="OnUndoDeletedSavedScreenClick"
           WorkspaceSettingsRequested="OnWorkspaceSettingsClick"
+          WorkspaceSettingsLinkRequested="OnWorkspaceSettingsLinkRequested"
           NetworkingSettingsRequested="OnNetworkingSettingsClick"
           NotificationSettingsRequested="OnNotificationSettingsClick"
           OpenNotificationSystemSettingsRequested="OnOpenNotificationSystemSettingsClick"
@@ -180,6 +181,7 @@
           InstallWorkspaceIsolationRuntimeRequested="OnInstallWorkspaceIsolationRuntimeClick"
           RecreateWorkspaceIsolationRequested="OnRecreateWorkspaceIsolationRequested"
           NetworkingSettingsRequested="OnNetworkingSettingsClick"
+          AiSettingsRequested="OnAiSettingsClick"
           SaveRequested="OnWorkspaceEditorSaveRequested"
           CancelRequested="OnWorkspaceEditorCancelRequested" />
     </DataTemplate>
@@ -487,7 +489,7 @@
         WorkspaceNetworkConnectionSelected="OnWorkspaceNetworkConnectionSelected"
         WorkspaceNetworkToggleRequested="OnWorkspaceNetworkToggleRequested"
         WorkspaceNetworkSignInReopenRequested="OnWorkspaceNetworkSignInReopenRequested"
-        NetworkingSettingsRequested="OnNetworkingSettingsClick" />
+        NetworkingSettingsRequested="OnWorkspaceNetworkSettingsClick" />
 
     <!-- The command palette, the one overlay left. Runtime native views are
          hidden while it is open, and a click on the scrim around it closes

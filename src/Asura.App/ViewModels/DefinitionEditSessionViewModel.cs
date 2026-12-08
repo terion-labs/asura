@@ -23,7 +23,7 @@ public sealed class DefinitionEditSessionViewModel : ObservableObject
     public bool HasSession => _definition is not null;
 
     public string EditorTitle => _definition?.Kind == WorkspaceDefinition.Kind
-        ? "Edit Workspace"
+        ? "Workspace Settings"
         : "Edit Saved Screen";
 
     public string EditorName

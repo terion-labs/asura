@@ -317,7 +317,7 @@ internal static class ApplicationMenuLayout
 
             // The rail tile's menu, for the workspace in front: ending it
             // comes last, behind a separator, as it does there.
-            Item("Edit Workspace…", BuiltInCommands.EditWorkspace),
+            Item("Workspace Settings…", BuiltInCommands.EditWorkspace),
             Item("Save Workspace Layout", BuiltInCommands.SaveWorkspaceLayout),
             MenuSeparatorNode.Instance,
             Item("Terminate Workspace…", BuiltInCommands.TerminateWorkspace),

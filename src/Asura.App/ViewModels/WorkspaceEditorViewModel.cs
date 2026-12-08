@@ -17,6 +17,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     private readonly WorkspaceDefinition _original;
     private readonly IReadOnlyDictionary<ScreenId, ScreenDefinition> _screens;
     private readonly IReadOnlyList<AiProviderProfileDescriptor>? _aiProviders;
+    private readonly WorkspaceAppDefaults _appDefaults;
     private IReadOnlyList<NetworkConnectionProfile> _networkConnections;
     private ApplicationNetworkSettings _applicationNetworkSettings;
     private readonly ObservableCollection<WorkspaceEntryEditorViewModel> _entries = [];
@@ -40,6 +41,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     private bool _showAllIcons;
     private bool _isDirty;
     private IReadOnlyList<DefinitionValidationIssue> _validationIssues = [];
+    private WorkspaceSettingsSection _selectedSection;
     private string? _lastOperationError;
     private bool _disposed;
     private readonly bool _isIsolationAvailable;
@@ -95,9 +97,11 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         string defaultIsolationImageReference = WorkspaceIsolationImages.Default,
         IReadOnlyList<NetworkConnectionProfile>? networkConnections = null,
         ApplicationNetworkSettings? applicationNetworkSettings = null,
-        IReadOnlyList<KubernetesConnectionProfile>? kubernetesConnections = null)
+        IReadOnlyList<KubernetesConnectionProfile>? kubernetesConnections = null,
+        WorkspaceAppDefaults? appDefaults = null)
     {
         _original = workspace ?? throw new ArgumentNullException(nameof(workspace));
+        _appDefaults = appDefaults ?? WorkspaceAppDefaults.Unknown;
         _isIsolationAvailable = isIsolationAvailable;
         _isolationRuntimeDisplayName = string.IsNullOrWhiteSpace(isolationRuntimeDisplayName)
             ? null
@@ -131,7 +135,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         _aiProviders = aiProviders;
         AgentPolicy = new SavedScreenAgentPolicyEditorViewModel(
             workspace.AgentPolicyOverride,
-            AgentProvidersFor(workspace.RunAgentInIsolation));
+            AgentProvidersFor(workspace.RunAgentInIsolation),
+            _appDefaults.AgentPolicy);
         AgentPolicy.Changed += OnAgentPolicyChanged;
         NetworkPolicy = new NetworkPolicyEditorViewModel(
             _networkConnections,
@@ -231,6 +236,48 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     public string NetworkModeSummary => OverridesNetworkSettings
         ? "This workspace keeps its own route, kill switch, and list of offered routes."
         : "This workspace follows the default for all workspaces.";
+
+    /// <summary>
+    /// What the AI mode currently means for this workspace, as
+    /// <see cref="NetworkModeSummary"/> says it for the network.
+    /// </summary>
+    public string AiModeSummary => AgentPolicy.IsEnabled
+        ? "This workspace has its own provider, model, instructions, and tool permissions."
+        : "This workspace follows the default for all workspaces.";
+
+    /// <summary>The provider and model a workspace gets from the app default.</summary>
+    public string InheritedAiSummary
+    {
+        get
+        {
+            if (_appDefaults.AgentPolicy is not { } policy)
+            {
+                return "No default is set up yet. Choose a provider and model in AI settings.";
+            }
+
+            var provider = _aiProviders?.FirstOrDefault(profile =>
+                string.Equals(profile.Id.Value, policy.Provider.Trim(), StringComparison.Ordinal));
+            return $"{provider?.Name ?? policy.Provider.Trim()}, {policy.Model.Trim()}.";
+        }
+    }
+
+    public string TerminalContinuityDescription =>
+        "Choose whether SSH terminals in this workspace use app-managed tmux with GNU Screen as a fallback."
+        + _appDefaults.TerminalMultiplexing switch
+        {
+            TerminalMultiplexingMode.Disabled => " The app default is off.",
+            TerminalMultiplexingMode.Automatic => " The app default is tmux with Screen fallback.",
+            _ => string.Empty,
+        };
+
+    public string BrowserProfileDescription =>
+        "Share cookies and site storage with other workspaces for this app session, or keep this workspace isolated."
+        + _appDefaults.IsolatesBrowserProfile switch
+        {
+            true => " The app default isolates each workspace.",
+            false => " The app default shares one profile.",
+            null => string.Empty,
+        };
 
     public string DefaultIsolationImageReference { get; }
 
@@ -644,6 +691,102 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public IReadOnlyList<DefinitionValidationIssue> ValidationIssues => _validationIssues;
 
+    /// <summary>
+    /// The tab on show. It is where the person is looking, not part of the
+    /// workspace, so choosing one is not an edit.
+    /// </summary>
+    public WorkspaceSettingsSection SelectedSection
+    {
+        get => _selectedSection;
+        set
+        {
+            if (!Enum.IsDefined(value) || !SetProperty(ref _selectedSection, value))
+            {
+                return;
+            }
+
+            OnPropertyChanged(nameof(SelectedSectionIndex));
+            OnPropertyChanged(nameof(HasProblemElsewhere));
+            OnPropertyChanged(nameof(IsGeneralSection));
+            OnPropertyChanged(nameof(IsTabsSection));
+            OnPropertyChanged(nameof(IsNetworkSection));
+            OnPropertyChanged(nameof(IsAiSection));
+        }
+    }
+
+    /// <summary>The tab on show, as the tab strip's selected segment.</summary>
+    public int SelectedSectionIndex
+    {
+        get => (int)_selectedSection;
+        set => SelectedSection = (WorkspaceSettingsSection)value;
+    }
+
+    public bool IsGeneralSection => _selectedSection == WorkspaceSettingsSection.General;
+
+    public bool IsTabsSection => _selectedSection == WorkspaceSettingsSection.Tabs;
+
+    public bool IsNetworkSection => _selectedSection == WorkspaceSettingsSection.Network;
+
+    public bool IsAiSection => _selectedSection == WorkspaceSettingsSection.Ai;
+
+    /// <summary>
+    /// The tab holding the first thing that stops a save, so the line that
+    /// says what is wrong can also lead to it. Null while the workspace is
+    /// valid.
+    /// </summary>
+    public WorkspaceSettingsSection? ProblemSection => _validationIssues.Count == 0
+        ? null
+        : SectionOf(_validationIssues[0]);
+
+    public bool HasProblemElsewhere => ProblemSection is { } section && section != _selectedSection;
+
+    /// <summary>"Show in Tabs": the way to the tab that holds the problem.</summary>
+    public string ShowProblemLabel => ProblemSection is { } section
+        ? $"Show in {SectionTitle(section)}"
+        : string.Empty;
+
+    public bool GeneralHasProblem => HasProblemIn(WorkspaceSettingsSection.General);
+
+    public bool TabsHaveProblem => HasProblemIn(WorkspaceSettingsSection.Tabs);
+
+    public bool NetworkHasProblem => HasProblemIn(WorkspaceSettingsSection.Network);
+
+    public bool AiHasProblem => HasProblemIn(WorkspaceSettingsSection.Ai);
+
+    /// <summary>Goes to the tab that holds what stops the save.</summary>
+    public void ShowProblem()
+    {
+        if (ProblemSection is { } section)
+        {
+            SelectedSection = section;
+        }
+    }
+
+    public static string SectionTitle(WorkspaceSettingsSection section) => section switch
+    {
+        WorkspaceSettingsSection.General => "General",
+        WorkspaceSettingsSection.Tabs => "Tabs",
+        WorkspaceSettingsSection.Network => "Network",
+        WorkspaceSettingsSection.Ai => "AI",
+        _ => throw new ArgumentOutOfRangeException(nameof(section), section, null),
+    };
+
+    private bool HasProblemIn(WorkspaceSettingsSection section) =>
+        _validationIssues.Any(issue => SectionOf(issue) == section);
+
+    /// <summary>
+    /// An issue aimed at anything but the workspace itself is aimed at one
+    /// of its tabs or that tab's panels.
+    /// </summary>
+    private WorkspaceSettingsSection SectionOf(DefinitionValidationIssue issue) =>
+        issue.Code == DefinitionValidationCode.InvalidAgentPolicy
+            ? WorkspaceSettingsSection.Ai
+            : string.Equals(issue.Message, MissingRoutesMessage, StringComparison.Ordinal)
+                ? WorkspaceSettingsSection.Network
+                : issue.Target is { } target && !string.Equals(target, Id.Value, StringComparison.Ordinal)
+                    ? WorkspaceSettingsSection.Tabs
+                    : WorkspaceSettingsSection.General;
+
     public bool IsValid => ValidationIssues.Count == 0;
 
     public bool CanSave => (IsNew || IsDirty) && IsValid;
@@ -913,9 +1056,11 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         AgentPolicy.Dispose();
         AgentPolicy = new SavedScreenAgentPolicyEditorViewModel(
             _original.AgentPolicyOverride,
-            AgentProvidersFor(_original.RunAgentInIsolation));
+            AgentProvidersFor(_original.RunAgentInIsolation),
+            _appDefaults.AgentPolicy);
         AgentPolicy.Changed += OnAgentPolicyChanged;
         OnPropertyChanged(nameof(AgentPolicy));
+        OnPropertyChanged(nameof(AiModeSummary));
 
         NetworkPolicy.Changed -= OnNetworkPolicyChanged;
         NetworkPolicy.Dispose();
@@ -1086,6 +1231,9 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         OverridesNetworkSettings ? NetworkPolicy.CreatePolicy() : null,
         _original.SortOrder);
 
+    private const string MissingRoutesMessage =
+        "Remove the missing routes, then choose one that is available.";
+
     private IReadOnlyList<DefinitionValidationIssue> Validate()
     {
         if (!AgentPolicy.IsValid)
@@ -1105,7 +1253,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             [
                 new(
                     DefinitionValidationCode.InvalidEntry,
-                    "Remove the missing routes, then choose one that is available.",
+                    MissingRoutesMessage,
                     Id.Value),
             ];
         }
@@ -1178,6 +1326,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         _ = sender;
         _ = e;
+        OnPropertyChanged(nameof(AiModeSummary));
         Changed();
     }
 
@@ -1205,9 +1354,11 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         AgentPolicy.Dispose();
         AgentPolicy = new SavedScreenAgentPolicyEditorViewModel(
             policy,
-            AgentProvidersFor(RunAgentInIsolation));
+            AgentProvidersFor(RunAgentInIsolation),
+            _appDefaults.AgentPolicy);
         AgentPolicy.Changed += OnAgentPolicyChanged;
         OnPropertyChanged(nameof(AgentPolicy));
+        OnPropertyChanged(nameof(AiModeSummary));
     }
 
     private void Changed(bool entriesChanged = false)
@@ -1247,6 +1398,13 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(IsValid));
         OnPropertyChanged(nameof(CanSave));
         OnPropertyChanged(nameof(ValidationSummary));
+        OnPropertyChanged(nameof(ProblemSection));
+        OnPropertyChanged(nameof(HasProblemElsewhere));
+        OnPropertyChanged(nameof(ShowProblemLabel));
+        OnPropertyChanged(nameof(GeneralHasProblem));
+        OnPropertyChanged(nameof(TabsHaveProblem));
+        OnPropertyChanged(nameof(NetworkHasProblem));
+        OnPropertyChanged(nameof(AiHasProblem));
         OnPropertyChanged(nameof(MissingReferenceCount));
         OnPropertyChanged(nameof(HasMissingReferences));
     }

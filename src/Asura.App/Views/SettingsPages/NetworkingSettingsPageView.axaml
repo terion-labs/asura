@@ -57,6 +57,29 @@
             IsChecked="{Binding Policy.KillSwitchEnabled, Mode=TwoWay}"
             AutomationProperties.Name="Default kill switch" />
       </controls:SettingRow>
+      <!-- Who the default does not reach, by name: each leads to that
+           workspace's own settings. The plate's last row, so the links are
+           reached in the rows' order. -->
+      <controls:SettingRow
+          Label="Workspaces with their own settings"
+          Description="These keep network settings of their own, so changes here don’t reach them."
+          IsVisible="{Binding HasWorkspacesWithOwnSettings}">
+        <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnSettings}">
+          <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+              <WrapPanel HorizontalAlignment="Right" />
+            </ItemsPanelTemplate>
+          </ItemsControl.ItemsPanel>
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+              <Button
+                  Classes="TextButton Accent"
+                  Content="{Binding Name}"
+                  AutomationProperties.Name="{Binding AccessibleName}" />
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </controls:SettingRow>
       <!-- Every choice here applies as it is made. A route that can't apply
            yet says why under it rather than waiting behind a Save button. -->
       <controls:SettingsGroup.Footer>
@@ -126,7 +149,7 @@
               AutomationProperties.Name="Routes">
             <ListBox.ItemTemplate>
               <DataTemplate x:DataType="vm:NetworkConnectionProfileItemViewModel">
-                <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Summary}">
+                <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Detail}">
                   <controls:ListItem.ContextMenu>
                     <ContextMenu>
                       <MenuItem Header="Edit…" Click="OnEditProfileClick" />

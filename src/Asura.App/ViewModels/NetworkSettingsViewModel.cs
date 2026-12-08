@@ -12,8 +12,15 @@ public sealed record NetworkConnectionProfileItemViewModel(
     long Revision,
     string Name,
     NetworkConnectionKind Kind,
-    string Summary)
+    string Summary,
+    string Usage = "")
 {
+    /// <summary>
+    /// What the route is and who sends traffic through it: the line under its
+    /// name in the list.
+    /// </summary>
+    public string Detail => Usage.Length == 0 ? Summary : $"{Summary} · {Usage}";
+
     public string KindLabel => NetworkConnectionPresentation.KindLabel(Kind);
 
     public FluentIcons.Common.Symbol KindSymbol => NetworkConnectionPresentation.KindSymbol(Kind);
@@ -64,6 +71,26 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     }
 
     public ObservableCollection<NetworkConnectionProfileItemViewModel> Profiles { get; } = [];
+
+    /// <summary>
+    /// The workspaces that keep network settings of their own, so the
+    /// default's group can say which ones it does not reach.
+    /// </summary>
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnSettings
+    {
+        get;
+        private set
+        {
+            if (!field.SequenceEqual(value))
+            {
+                field = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(HasWorkspacesWithOwnSettings));
+            }
+        }
+    } = [];
+
+    public bool HasWorkspacesWithOwnSettings => WorkspacesWithOwnSettings.Count > 0;
 
     public bool HasProfiles => Profiles.Count > 0;
 
@@ -720,7 +747,12 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             profileIdentity,
             StringComparison.Ordinal);
 
-        ReplaceProfiles(snapshot.NetworkConnections);
+        var workspaces = snapshot.Workspaces.Select(item => item.Value).ToArray();
+        ReplaceProfiles(snapshot.NetworkConnections, settings.Policy, workspaces);
+        WorkspacesWithOwnSettings = WorkspaceSettingsLink.For(
+            workspaces,
+            WorkspaceSettingsSection.Network,
+            workspace => workspace.NetworkOverride is not null);
         if (policyRevisionChanged || profilesChanged)
         {
             // A route being saved as it changes keeps whatever was chosen
@@ -952,7 +984,9 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     }
 
     private void ReplaceProfiles(
-        IReadOnlyList<StoredDefinition<NetworkConnectionProfile>> profiles)
+        IReadOnlyList<StoredDefinition<NetworkConnectionProfile>> profiles,
+        NetworkPolicy defaultPolicy,
+        IReadOnlyList<WorkspaceDefinition> workspaces)
     {
         var projected = profiles
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
@@ -961,7 +995,8 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                 item.Revision,
                 item.Value.Name,
                 item.Value.ConnectionKind,
-                NetworkConnectionPresentation.Summary(item.Value.Configuration)))
+                NetworkConnectionPresentation.Summary(item.Value.Configuration),
+                RouteUsage(item.Value.Id, defaultPolicy, workspaces)))
             .ToArray();
         if (Profiles.SequenceEqual(projected))
         {
@@ -976,6 +1011,33 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
 
         OnPropertyChanged(nameof(HasProfiles));
         OnPropertyChanged(nameof(HasNoProfiles));
+    }
+
+    /// <summary>
+    /// Who sends traffic through a route: the default every workspace follows,
+    /// and each workspace whose own settings choose it. A route that is only
+    /// offered, or chosen but switched to Direct, carries no traffic and is
+    /// not listed.
+    /// </summary>
+    private static string RouteUsage(
+        NetworkConnectionId id,
+        NetworkPolicy defaultPolicy,
+        IReadOnlyList<WorkspaceDefinition> workspaces)
+    {
+        static bool Uses(NetworkPolicy policy, NetworkConnectionId id) =>
+            policy.IsEnabled && policy.SelectedConnectionId == id;
+
+        var users = workspaces
+            .Where(workspace => workspace.NetworkOverride is { } policy && Uses(policy, id))
+            .Select(workspace => workspace.Name)
+            .Order(StringComparer.OrdinalIgnoreCase)
+            .ToArray();
+        string?[] parts =
+        [
+            Uses(defaultPolicy, id) ? "Default route" : null,
+            users.Length == 0 ? null : $"Used by {string.Join(", ", users)}",
+        ];
+        return string.Join(" · ", parts.Where(part => part is not null));
     }
 
     private bool Fail(string message)

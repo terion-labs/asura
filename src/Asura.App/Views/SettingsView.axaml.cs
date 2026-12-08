@@ -5,6 +5,7 @@ using Asura.App.Views.SettingsPages;
 using Asura.Application;
 using Asura.Core;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -82,6 +83,9 @@ public sealed partial class SettingsView : UserControl
         InitializeComponent();
         _history.PropertyChanged += (_, _) => RefreshHistoryButtons();
         AddHandler(KeyDownEvent, OnSettingsKeyDown, RoutingStrategies.Tunnel);
+        // One handler for every page: a workspace named under a default is a
+        // button whose data is the link, whichever page draws it.
+        AddHandler(Button.ClickEvent, OnWorkspaceSettingsLinkClick);
         foreach (var (_, _, content) in Pages())
         {
             content.PropertyChanged += OnPageContentPropertyChanged;
@@ -295,6 +299,12 @@ public sealed partial class SettingsView : UserControl
     public event EventHandler<RoutedEventArgs>? UndoDeletedSavedScreenRequested;
 
     public event EventHandler<RoutedEventArgs>? WorkspaceSettingsRequested;
+
+    /// <summary>
+    /// Asks the host to open one workspace's settings on one tab: a workspace
+    /// named where the app's settings say who has settings of its own.
+    /// </summary>
+    public event EventHandler<WorkspaceSettingsLink>? WorkspaceSettingsLinkRequested;
 
     public event EventHandler<RoutedEventArgs>? NotificationSettingsRequested;
 
@@ -741,6 +751,16 @@ public sealed partial class SettingsView : UserControl
     private void OnWorkspaceSettingsClick(object? sender, RoutedEventArgs e) =>
         WorkspaceSettingsRequested?.Invoke(sender, e);
 
+    private void OnWorkspaceSettingsLinkClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        if (e.Source is Button { DataContext: WorkspaceSettingsLink link })
+        {
+            e.Handled = true;
+            WorkspaceSettingsLinkRequested?.Invoke(this, link);
+        }
+    }
+
     private void OnNetworkingSettingsClick(object? sender, RoutedEventArgs e) =>
         NetworkingSettingsRequested?.Invoke(sender, e);
 
@@ -882,6 +902,14 @@ public sealed partial class SettingsView : UserControl
         SettingsDetailHost.IsVisible = true;
         SettingsPageScroll.IsVisible = false;
         SettingsPageTitle.Text = title;
+        if (CurrentSettingsPage is { } current)
+        {
+            var parent = SettingsPanes.Title(SettingsPanes.SidebarPage(current));
+            SettingsParentPageButton.Content = parent;
+            AutomationProperties.SetName(SettingsParentPageButton, $"Back to {parent}");
+            SettingsBreadcrumb.IsVisible = true;
+        }
+
         RefreshHistoryButtons();
     }
 
@@ -905,6 +933,7 @@ public sealed partial class SettingsView : UserControl
         _detail = null;
         SettingsDetailHost.Content = null;
         SettingsDetailHost.IsVisible = false;
+        SettingsBreadcrumb.IsVisible = false;
         SettingsPageScroll.IsVisible = true;
         if (CurrentSettingsPage is { } current)
         {

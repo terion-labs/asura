@@ -3,6 +3,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.App.Views.Components;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Headless;
 using Avalonia.Input;
@@ -33,6 +34,11 @@ public sealed class ShellWindowEditorWindowsHeadlessTests
         Assert.True(window.IsWorkspaceEditorShown);
         Assert.Equal(SettingsPage.Workspaces, viewModel.SettingsPage);
         Assert.Equal(viewModel.WorkspaceEditor!.Name.Trim(), view.FindControl<TextBlock>("SettingsPageTitle")!.Text);
+        // The page the workspace belongs to leads its name, and goes back.
+        Assert.True(view.FindControl<StackPanel>("SettingsBreadcrumb")!.IsVisible);
+        var parent = view.FindControl<Button>("SettingsParentPageButton")!;
+        Assert.Equal("Workspaces & Screens", parent.Content);
+        Assert.Equal("Back to Workspaces & Screens", AutomationProperties.GetName(parent));
         Assert.False(view.FindControl<ScrollViewer>("SettingsPageScroll")!.IsVisible);
         Assert.True(view.FindControl<Button>("SettingsBackButton")!.IsEnabled);
         Assert.Empty(window.OwnedWindows);
@@ -50,6 +56,39 @@ public sealed class ShellWindowEditorWindowsHeadlessTests
         Settle(settings);
         Assert.False(view.HasDetail);
         Assert.True(view.FindControl<ScrollViewer>("SettingsPageScroll")!.IsVisible);
+        Assert.Equal("Workspaces & Screens", view.FindControl<TextBlock>("SettingsPageTitle")!.Text);
+        Assert.False(view.FindControl<StackPanel>("SettingsBreadcrumb")!.IsVisible);
+    });
+
+    /// <summary>
+    /// Network Settings… in a title bar, or a workspace named under a default
+    /// in Settings, opens that workspace's settings on the tab it is about.
+    /// The page it belongs to, in the title, goes back to the list.
+    /// </summary>
+    [Fact]
+    public Task Workspace_settings_open_on_the_tab_asked_for() => RunAsync(async (window, viewModel) =>
+    {
+        var id = viewModel.Workspaces[0].Id;
+        await window.EditWorkspaceAsync(id, WorkspaceSettingsSection.Network);
+        Settle(window);
+        var settings = Assert.IsType<SettingsWindow>(SettingsWindow.Current);
+        Settle(settings);
+        var view = settings.GetVisualDescendants().OfType<SettingsView>().Single();
+        var editor = viewModel.WorkspaceEditor!;
+        Assert.Equal(WorkspaceSettingsSection.Network, editor.SelectedSection);
+        var editorView = Assert.IsType<WorkspaceEditorView>(view.DetailContent);
+        Assert.True(editorView.FindControl<StackPanel>("NetworkSection")!.IsVisible);
+        Assert.False(editorView.FindControl<StackPanel>("GeneralSection")!.IsVisible);
+
+        // The same workspace asked for again changes tab and keeps the edit.
+        await window.EditWorkspaceAsync(id, WorkspaceSettingsSection.Ai);
+        Settle(settings);
+        Assert.Same(editor, viewModel.WorkspaceEditor);
+        Assert.Equal(WorkspaceSettingsSection.Ai, editor.SelectedSection);
+        Assert.True(editorView.FindControl<StackPanel>("AiSection")!.IsVisible);
+
+        view.FindControl<Button>("SettingsParentPageButton")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        await UntilAsync(() => !view.HasDetail);
         Assert.Equal("Workspaces & Screens", view.FindControl<TextBlock>("SettingsPageTitle")!.Text);
     });
 

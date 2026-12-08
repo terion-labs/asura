@@ -10,6 +10,25 @@ public enum WorkspaceEditorEntryKind
     WorkspaceTab,
 }
 
+/// <summary>
+/// The tabs of a workspace's settings, in the order the tab strip shows
+/// them. The values are the strip's segment indexes.
+/// </summary>
+public enum WorkspaceSettingsSection
+{
+    /// <summary>What the workspace is: its name, mark, and environment.</summary>
+    General,
+
+    /// <summary>What it opens.</summary>
+    Tabs,
+
+    /// <summary>The route its traffic takes.</summary>
+    Network,
+
+    /// <summary>Its AI agent.</summary>
+    Ai,
+}
+
 public enum WorkspaceEditorCancelDisposition
 {
     Close,
@@ -84,6 +103,46 @@ public sealed record WorkspaceLayoutSlotOption(
     bool IsAvailable)
 {
     public string DisplayName => IsAvailable ? Name : $"Missing · {Name}";
+}
+
+/// <summary>
+/// A workspace named where the app's settings say who doesn't follow them,
+/// and the tab of its settings the name leads to.
+/// </summary>
+public sealed record WorkspaceSettingsLink(
+    WorkspaceId Id,
+    string Name,
+    WorkspaceSettingsSection Section)
+{
+    public string AccessibleName =>
+        $"Open {Name}'s {WorkspaceEditorViewModel.SectionTitle(Section)} settings";
+
+    /// <summary>
+    /// The workspaces <paramref name="hasOwn"/> picks, in name order, each
+    /// leading to <paramref name="section"/>.
+    /// </summary>
+    public static IReadOnlyList<WorkspaceSettingsLink> For(
+        IEnumerable<WorkspaceDefinition> workspaces,
+        WorkspaceSettingsSection section,
+        Func<WorkspaceDefinition, bool> hasOwn) =>
+        [.. workspaces
+            .Where(hasOwn)
+            .OrderBy(workspace => workspace.Name, StringComparer.OrdinalIgnoreCase)
+            .ThenBy(workspace => workspace.Id.Value, StringComparer.Ordinal)
+            .Select(workspace => new WorkspaceSettingsLink(workspace.Id, workspace.Name, section))];
+}
+
+/// <summary>
+/// What a workspace gets where it follows the app default, so the editor can
+/// say what "Use App Default" means today. A null member is one the editor
+/// was not told.
+/// </summary>
+public sealed record WorkspaceAppDefaults(
+    AgentPolicy? AgentPolicy = null,
+    TerminalMultiplexingMode? TerminalMultiplexing = null,
+    bool? IsolatesBrowserProfile = null)
+{
+    public static WorkspaceAppDefaults Unknown { get; } = new();
 }
 
 public sealed record WorkspaceTerminalMultiplexingOption(
