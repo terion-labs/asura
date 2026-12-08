@@ -280,6 +280,45 @@ public sealed class NetworkSettingsViewModelTests
         Assert.True(reloaded.Policy.KillSwitchEnabled);
     }
 
+    /// <summary>
+    /// Choosing a route while the default is Direct is one change. Saved as
+    /// two, the first save could replace the editor before the route was
+    /// switched on, and the default stayed Direct.
+    /// </summary>
+    [Fact]
+    public async Task Choosing_another_route_from_direct_saves_it_switched_on()
+    {
+        var homeId = new NetworkConnectionId("home-proxy");
+        var office = Store(Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080)), 11);
+        var home = Store(Profile(
+            new NetworkConnectionConfiguration.Proxy(NetworkProxyProtocol.Socks5, "home.example.test", 1080),
+            homeId,
+            "Home proxy"), 11);
+        var storedSettings = Store(new ApplicationNetworkSettings(
+            ApplicationNetworkSettings.DefaultId,
+            ApplicationNetworkSettings.CurrentSchemaVersion,
+            "Application networking",
+            new NetworkPolicy([ProxyId, homeId], ProxyId, false, false)), 12);
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [office, home],
+            ApplicationNetworkSettings = [storedSettings],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+        Assert.True(viewModel.Policy.SelectedRoute!.IsDirect);
+
+        viewModel.Policy.SelectedRoute = viewModel.Policy.RouteChoices.Single(choice =>
+            string.Equals(choice.Name, "Home proxy", StringComparison.Ordinal));
+        await WaitUntilAsync(() => !viewModel.Policy.IsDirty);
+
+        Assert.True(fixture.Proxy.LastSettings!.Policy.IsEnabled);
+        Assert.Equal(homeId, fixture.Proxy.LastSettings.Policy.SelectedConnectionId);
+        Assert.Equal("Home proxy", viewModel.Policy.SelectedRoute!.Name);
+    }
+
     private static async Task WaitUntilAsync(Func<bool> condition)
     {
         var deadline = DateTime.UtcNow.AddSeconds(5);

@@ -167,8 +167,7 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
 
             if (value.Connection is { } connection)
             {
-                SelectedConnection = connection;
-                IsEnabled = true;
+                ChooseRoute(connection);
             }
             else
             {
@@ -177,6 +176,41 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
 
             OnPropertyChanged();
         }
+    }
+
+    /// <summary>
+    /// Takes a route and turns the policy on as one change. The app default
+    /// saves on every change and may replace this editor when it has, so a
+    /// route set first and switched on second could be saved as Direct.
+    /// </summary>
+    private void ChooseRoute(NetworkPolicyConnectionOptionViewModel connection)
+    {
+        if (!_availableConnections.Contains(connection))
+        {
+            return;
+        }
+
+        var routeChanged = !ReferenceEquals(_selectedConnection, connection);
+        var enabled = CanEnable;
+        var enabledChanged = _isEnabled != enabled;
+        if (!routeChanged && !enabledChanged)
+        {
+            return;
+        }
+
+        _selectedConnection = connection;
+        _isEnabled = enabled;
+        if (routeChanged)
+        {
+            OnPropertyChanged(nameof(SelectedConnection));
+        }
+
+        if (enabledChanged)
+        {
+            OnPropertyChanged(nameof(IsEnabled));
+        }
+
+        MarkChanged();
     }
 
     public bool HasConnections => Connections.Count > 0;
