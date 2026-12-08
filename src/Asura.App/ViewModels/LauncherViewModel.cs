@@ -56,6 +56,14 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
 
     public ObservableCollection<LauncherConnectionViewModel> Connections { get; } = [];
 
+    /// <summary>
+    /// Every saved terminal connection, whichever workspace is in front. For
+    /// finding the card of a connection something already uses, and for
+    /// Settings pages that cover every workspace; a list people pick a
+    /// connection to open from reads <see cref="Connections"/>.
+    /// </summary>
+    public ObservableCollection<LauncherConnectionViewModel> EveryTerminalConnection { get; } = [];
+
     public ObservableCollection<LauncherConnectionViewModel> FileConnections { get; } = [];
 
     public ObservableCollection<LauncherConnectionViewModel> DatabaseConnections { get; } = [];
@@ -290,6 +298,7 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
     /// </summary>
     private void ProjectConnections()
     {
+        ReplaceIfChanged(EveryTerminalConnection, _terminalConnections, static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(Connections, Visible(_terminalConnections), static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(FileConnections, Visible(_fileConnections), static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(

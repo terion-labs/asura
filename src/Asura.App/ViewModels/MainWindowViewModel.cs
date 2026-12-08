@@ -705,6 +705,16 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public ObservableCollection<LauncherConnectionViewModel> Connections => Launcher.Connections;
 
     /// <summary>
+    /// Every saved terminal connection, for finding one by id. A tab, a recent
+    /// session or a workspace that already uses a connection keeps it
+    /// whichever workspace is in front, so nothing that starts from an id
+    /// reads <see cref="Connections"/>, which holds only what the workspace
+    /// in front lists.
+    /// </summary>
+    public ObservableCollection<LauncherConnectionViewModel> EveryTerminalConnection =>
+        Launcher.EveryTerminalConnection;
+
+    /// <summary>
     /// Saved file-transfer providers, presented as connection cards so the
     /// launcher manages every connection family in one place.
     /// </summary>
@@ -3480,7 +3490,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return false;
         }
 
-        var launchItem = Connections.SingleOrDefault(item => item.Id == connectionId);
+        var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (launchItem is not { CanOpen: true })
         {
             SetError(launchItem?.Status ?? "That connection is unavailable on this platform.");
@@ -3491,7 +3501,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             WorkspaceInstanceId.New(),
             connection.Name,
             ThemePreference.BrandAccent.ToString(),
-            [.. Connections.Where(item => item.Id == connection.Id)],
+            [.. EveryTerminalConnection.Where(item => item.Id == connection.Id)],
             CurrentAgentPolicyProvenance());
         try
         {
@@ -6491,7 +6501,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         Notifications.Watch(workspace);
-        workspace.AddConnections(Connections.Where(item => item.Id == connection.Id));
+        workspace.AddConnections(EveryTerminalConnection.Where(item => item.Id == connection.Id));
         StartTrackingRecovery(replacement);
         TrackRecentSession(replacement);
         AgentWorkspaceScope.ResetTerminalOptions();
@@ -6637,7 +6647,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         Notifications.Watch(workspace);
-        workspace.AddConnections(Connections.Where(item => item.Id == connection.Id));
+        workspace.AddConnections(EveryTerminalConnection.Where(item => item.Id == connection.Id));
         StartTrackingRecovery(replacement);
         StartAcceptedRuntimePanel(replacement);
         QueueRuntimeRecoverySnapshot();
@@ -7037,7 +7047,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var workspace = RuntimeWorkspace;
         var connection = FindConnection(connectionId);
-        var launchItem = Connections.SingleOrDefault(item => item.Id == connectionId);
+        var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (workspace is null)
         {
             SetError("Open a workspace before adding a saved connection as a tab.");
@@ -7133,7 +7143,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var workspace = RuntimeWorkspace;
         var connection = FindConnection(connectionId);
-        var launchItem = Connections.SingleOrDefault(item => item.Id == connectionId);
+        var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (workspace is null)
         {
             SetError("Open a workspace before adding a saved connection as a tab.");
@@ -7783,7 +7793,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .OfType<TerminalRuntimePanelViewModel>()
             .Select(panel => panel.ConnectionId)
             .ToHashSet();
-        workspace.AddConnections(Connections.Where(connection =>
+        workspace.AddConnections(EveryTerminalConnection.Where(connection =>
             connectionIds.Contains(connection.Id)));
         TrackRecentSessions(tab.Panels);
         workspace.ActiveTab = tab;
@@ -9033,7 +9043,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         // the row truthful after the connection is edited, and leaves it null for
         // a definition that no longer exists.
         var connection = record.SourceDefinition.Kind == ConnectionProfile.Kind
-            ? Connections.FirstOrDefault(item => string.Equals(item.Id.Value, record.SourceDefinition.Value, StringComparison.Ordinal))
+            ? EveryTerminalConnection.FirstOrDefault(item => string.Equals(item.Id.Value, record.SourceDefinition.Value, StringComparison.Ordinal))
             : null;
 
         return new RecentSessionHistoryItemViewModel(
@@ -9129,7 +9139,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     private bool CanOpenDefinition(DefinitionKey key) => key.Kind switch
     {
-        var kind when kind == ConnectionProfile.Kind => Connections
+        var kind when kind == ConnectionProfile.Kind => EveryTerminalConnection
             .Any(item => string.Equals(item.Id.Value, key.Value, StringComparison.Ordinal) && item.CanOpen),
         var kind when kind == ScreenDefinition.Kind => _catalog.Snapshot.Screens
             .Any(item => item.Value.Key == key),
@@ -9466,15 +9476,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         // The running providers cover every workspace. The rest of the list
         // is what is running and not saved: Home, and the files of each SSH
         // connection — but not of one another workspace keeps to itself.
-        var visibleConnections = visible.Connections.Select(item => item.Value.Id).ToHashSet();
-        var elsewhere = catalog.FileProviderProfiles
+        var saved = catalog.FileProviderProfiles
             .Select(item => item.Value.Id.Value)
-            .Concat(catalog.Connections
-                .Where(item => !visibleConnections.Contains(item.Value.Id))
-                .Select(item => ConnectionFileProviderProfiles.Id(item.Value.Id).Value))
             .ToHashSet(StringComparer.Ordinal);
+        var elsewhere = FileProvidersListedElsewhere(catalog, visible);
         options.AddRange(liveProfiles.Values
-            .Where(profile => !elsewhere.Contains(profile.Id))
+            .Where(profile => !saved.Contains(profile.Id) && !elsewhere.Contains(profile.Id))
             .Select(profile => new PanelConnectionOptionViewModel(
                 new PanelConnectionOptionViewModel.Target.FileProvider(
                     new FileProviderProfileId(profile.Id)),
@@ -9485,6 +9492,27 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         return [.. options
             .OrderBy(option => option.Name, StringComparer.OrdinalIgnoreCase)
             .ThenBy(option => option.Kind, StringComparer.OrdinalIgnoreCase)];
+    }
+
+    /// <summary>
+    /// The running file providers a workspace does not list, given the
+    /// catalog as that workspace sees it: a provider saved for another
+    /// workspace, and the files of an SSH connection another workspace keeps
+    /// to itself.
+    /// </summary>
+    internal static IReadOnlySet<string> FileProvidersListedElsewhere(
+        DefinitionCatalogSnapshot catalog,
+        DefinitionCatalogSnapshot visible)
+    {
+        var listedProviders = visible.FileProviderProfiles.Select(item => item.Value.Id).ToHashSet();
+        var listedConnections = visible.Connections.Select(item => item.Value.Id).ToHashSet();
+        return catalog.FileProviderProfiles
+            .Where(item => !listedProviders.Contains(item.Value.Id))
+            .Select(item => item.Value.Id.Value)
+            .Concat(catalog.Connections
+                .Where(item => !listedConnections.Contains(item.Value.Id))
+                .Select(item => ConnectionFileProviderProfiles.Id(item.Value.Id).Value))
+            .ToHashSet(StringComparer.Ordinal);
     }
 
     private void RefreshMcpServerDefinitions(DefinitionCatalogSnapshot snapshot)
@@ -10530,7 +10558,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             runtimeId,
             recovered.Name,
             recovered.Accent,
-            [.. Connections.Where(item => connectionIds.Contains(item.Id))],
+            [.. EveryTerminalConnection.Where(item => connectionIds.Contains(item.Id))],
             recovered.AgentPolicy?.ToProvenance()
                 ?? RuntimeAgentPolicyProvenance.Unconfigured,
             isolationBinding is null
@@ -11341,7 +11369,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             _inMemoryDatabaseRegistry,
             _filePreviewPreferences,
             FileTransferClipboard,
-            trash: FileTrash.ForThisMachine);
+            trash: FileTrash.ForThisMachine,
+            profilesListedElsewhere: () => FileProvidersListedElsewhere(
+                _catalog.Snapshot,
+                CatalogVisibleIn(workspaceId)));
     }
 
     private FileProviderProfileDescriptor? ResolveFileProfile(
@@ -12855,7 +12886,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var ids = ResolveWorkspaceConnectionDefinitions(workspace)
             .Select(item => item.Id)
             .ToHashSet();
-        return [.. Connections.Where(item => ids.Contains(item.Id))];
+        return [.. EveryTerminalConnection.Where(item => ids.Contains(item.Id))];
     }
 
     private IEnumerable<ConnectionProfile> ResolveWorkspaceConnectionDefinitions(

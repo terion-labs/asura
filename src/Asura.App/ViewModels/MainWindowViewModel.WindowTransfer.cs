@@ -33,7 +33,7 @@ public sealed partial class MainWindowViewModel
             WorkspaceInstanceId.New(),
             source.Name,
             source.Accent,
-            [.. Connections.Where(connection => connectionIds.Contains(connection.Id))],
+            [.. EveryTerminalConnection.Where(connection => connectionIds.Contains(connection.Id))],
             source.AgentPolicy,
             source.TerminalMultiplexingMode);
         try

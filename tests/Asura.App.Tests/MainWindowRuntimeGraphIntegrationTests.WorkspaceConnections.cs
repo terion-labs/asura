@@ -57,7 +57,87 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             ["Runtime graph", "Runtime graph second"],
             viewModel.WorkspacesWithOwnConnections.Select(link => link.Name),
             StringComparer.Ordinal);
+        // Finding a connection by id reads every connection, whichever
+        // workspace is in front; so does the credential picker in Settings,
+        // because the vault covers them all.
+        Assert.Equal(
+            ["First only", "Local", "Second only"],
+            viewModel.EveryTerminalConnection.Select(item => item.Name),
+            StringComparer.Ordinal);
         Assert.Null(viewModel.OperationError);
+    }
+
+    /// <summary>
+    /// Ownership decides where a connection is listed, not whether its id
+    /// resolves: a recent session, a saved workspace or a moved tab that
+    /// names a connection opens it whichever workspace is in front.
+    /// </summary>
+    [Fact]
+    public async Task A_connection_opens_by_id_while_another_workspace_is_in_front()
+    {
+        var (client, _) = CreateSessionClient();
+        using var viewModel = CreateViewModel(client, CatalogWithOwnedConnections());
+        Assert.True(await viewModel.OpenWorkspaceAsync(SecondWorkspaceId));
+        Assert.DoesNotContain(
+            viewModel.Connections,
+            item => string.Equals(item.Name, "First only", StringComparison.Ordinal));
+
+        Assert.True(await viewModel.OpenConnectionAsync(new ConnectionId("first-only")));
+
+        Assert.Null(viewModel.OperationError);
+        var opened = Assert.IsType<RuntimeWorkspaceViewModel>(viewModel.RuntimeWorkspace);
+        Assert.Equal("First only", Assert.Single(opened.Connections).Name);
+    }
+
+    /// <summary>
+    /// The file providers that run cover every workspace. One workspace does
+    /// not list a provider saved for another, nor the files of an SSH
+    /// connection another keeps to itself.
+    /// </summary>
+    [Fact]
+    public void A_workspace_does_not_list_anothers_file_providers()
+    {
+        var ssh = new ConnectionProfile(
+            new ConnectionId("second-ssh"),
+            ConnectionProfile.CurrentSchemaVersion,
+            "Second SSH",
+            new ConnectionEndpoint.Ssh("host.example", username: "deploy"),
+            new ConnectionAuthentication.SshAgent(),
+            ConnectionStartup.Default,
+            ConnectionKeepAlive.Disabled,
+            SshHostKeyPolicy.Strict)
+        {
+            OwnerWorkspaceId = SecondWorkspaceId,
+        };
+        var bucket = new FileProviderProfile(
+            new FileProviderProfileId("files.second-bucket"),
+            FileProviderProfile.CurrentSchemaVersion,
+            "Second bucket",
+            new FileProviderConfiguration.S3("bucket"))
+        {
+            OwnerWorkspaceId = SecondWorkspaceId,
+        };
+        var shared = new FileProviderProfile(
+            new FileProviderProfileId("files.shared-bucket"),
+            FileProviderProfile.CurrentSchemaVersion,
+            "Shared bucket",
+            new FileProviderConfiguration.S3("shared"));
+        var snapshot = CreateCatalogSnapshot();
+        var catalog = snapshot with
+        {
+            Connections = [.. snapshot.Connections, Store(ssh)],
+            FileProviderProfiles = [.. snapshot.FileProviderProfiles, Store(bucket), Store(shared)],
+        };
+
+        Assert.Equal(
+            [ConnectionFileProviderProfiles.Id(ssh.Id).Value, bucket.Id.Value],
+            MainWindowViewModel
+                .FileProvidersListedElsewhere(catalog, catalog.VisibleIn(WorkspaceId))
+                .Order(StringComparer.Ordinal),
+            StringComparer.Ordinal);
+        Assert.Empty(MainWindowViewModel.FileProvidersListedElsewhere(
+            catalog,
+            catalog.VisibleIn(SecondWorkspaceId)));
     }
 
     /// <summary>

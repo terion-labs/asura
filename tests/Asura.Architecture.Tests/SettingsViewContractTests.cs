@@ -994,6 +994,13 @@ public sealed class SettingsViewContractTests
                 AttributeValue(FindNamedElement(root, picker), "PlaceholderText")));
         }
 
+        // The vault covers every workspace, so the connection picker lists
+        // every connection. Bound to the list the workspace in front sees, it
+        // would change with whichever workspace happened to be open.
+        Assert.Equal(
+            "{Binding EveryTerminalConnection}",
+            AttributeValue(FindNamedElement(root, "SecretConnectionPicker"), "ItemsSource"));
+
         var handlers = File.ReadAllText(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",

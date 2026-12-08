@@ -1610,7 +1610,7 @@
               <controls:Callout Glyph="Shield" Text="{Binding SecretVaultStatus}" />
               <controls:SettingsGroup Heading="New connection credential">
                 <controls:LabeledField x:Name="SecretConnectionField" Classes="FormRow" Label="Connection">
-                  <ComboBox x:Name="SecretConnectionPicker" ItemsSource="{Binding Connections}" PlaceholderText="Choose a connection">
+                  <ComboBox x:Name="SecretConnectionPicker" ItemsSource="{Binding EveryTerminalConnection}" PlaceholderText="Choose a connection">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
