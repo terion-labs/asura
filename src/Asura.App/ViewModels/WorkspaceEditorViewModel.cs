@@ -403,43 +403,6 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         }
     }
 
-    /// <summary>
-    /// The other workspaces, for the editor's rail. Supplied by the host rather
-    /// than read here, because the editor owns one isolated snapshot and the
-    /// catalog is the host's to know.
-    /// </summary>
-    public ObservableCollection<WorkspaceRailItemViewModel> Peers { get; } = [];
-
-    public int PeerCount => Peers.Count;
-
-    public void SetPeers(IReadOnlyList<WorkspaceDefinition> workspaces)
-    {
-        ArgumentNullException.ThrowIfNull(workspaces);
-        Peers.Clear();
-        foreach (var workspace in workspaces.OrderBy(
-            item => item.Name,
-            StringComparer.OrdinalIgnoreCase))
-        {
-            Peers.Add(WorkspaceRailItemViewModel.From(workspace, workspace.Id == Id));
-        }
-
-        // A workspace being created is not in the catalog yet, so the rail would
-        // show every workspace except the one on screen.
-        if (Peers.All(peer => peer.Id != Id))
-        {
-            Peers.Add(new WorkspaceRailItemViewModel(
-                Id,
-                Name,
-                "New",
-                EffectiveColor,
-                TileSymbol,
-                IsCurrent: true));
-        }
-
-        OnPropertyChanged(nameof(Peers));
-        OnPropertyChanged(nameof(PeerCount));
-    }
-
     public IReadOnlyList<ScreenConnectionOption> ConnectionOptions { get; }
 
     public IReadOnlyList<WorkspaceScreenOption> ScreenOptions { get; }

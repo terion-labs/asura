@@ -37,7 +37,9 @@ event alone toggles nothing. `settings-appearance-override` opens the
 appearance override the way its header does; a route that names a disclosure
 opens it. Workspace-editor routes and
 `overlay-layout-designer` render the Settings window showing the editor,
-opened the way the product opens it. `overlay-new-panel`
+opened the way the product opens it. `settings-workspace-editor-switch` asks
+for another workspace's settings while one is being edited, and fails unless
+the edit was saved and the editor moved. `overlay-new-panel`
 is the Add Panel menu on the title band's "+".
 
 A route that throws is logged as `FAILED <route>: <error>` and the run carries

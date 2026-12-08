@@ -4,62 +4,6 @@ using FluentIcons.Common;
 namespace Asura.App.ViewModels;
 
 /// <summary>
-/// One workspace in the editor's rail — the list you switch between, not the
-/// one you are editing.
-///
-/// The rail carries the same colour and icon the shell shows elsewhere, because
-/// its job is recognition: you find a workspace here by the mark you already
-/// know it by, before you read its name.
-/// </summary>
-public sealed record WorkspaceRailItemViewModel(
-    WorkspaceId Id,
-    string Name,
-    string Summary,
-    string Color,
-    Symbol IconSymbol,
-    bool IsCurrent)
-{
-    /// <summary>
-    /// The rail's summary counts what a workspace opens, split by kind, because
-    /// "5 items" says nothing about whether opening it costs five connections.
-    /// A workspace with nothing in it says so rather than showing "0 tabs".
-    /// </summary>
-    internal static WorkspaceRailItemViewModel From(WorkspaceDefinition workspace, bool isCurrent)
-    {
-        ArgumentNullException.ThrowIfNull(workspace);
-        var tabs = workspace.Entries.Count(entry => entry is WorkspaceEntry.Tab);
-        var screens = workspace.Entries.Count(entry => entry is WorkspaceEntry.ScreenReference);
-        var connections = workspace.Entries.Count(entry => entry is WorkspaceEntry.ConnectionReference);
-        List<string> parts = [];
-        if (tabs > 0)
-        {
-            parts.Add(Plural(tabs, "tab"));
-        }
-
-        if (screens > 0)
-        {
-            parts.Add(Plural(screens, "screen"));
-        }
-
-        if (connections > 0)
-        {
-            parts.Add(Plural(connections, "connection"));
-        }
-
-        return new(
-            workspace.Id,
-            workspace.Name,
-            parts.Count == 0 ? "Empty" : string.Join(" · ", parts),
-            WorkspaceTints.Of(workspace),
-            WorkspaceIcons.SymbolFor(workspace.Icon),
-            isCurrent);
-    }
-
-    private static string Plural(int count, string noun) =>
-        count == 1 ? $"1 {noun}" : $"{count} {noun}s";
-}
-
-/// <summary>
 /// Resolves the colour a workspace is drawn with.
 ///
 /// A workspace saved before colours existed has neither a colour nor

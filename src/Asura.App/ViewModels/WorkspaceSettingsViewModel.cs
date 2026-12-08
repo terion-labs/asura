@@ -411,7 +411,6 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
                 ?? ApplicationNetworkSettings.Default,
             kubernetesConnections: [.. offered.KubernetesConnections.Select(item => item.Value)],
             appDefaults: _appDefaults());
-        editor.SetPeers([.. snapshot.Workspaces.Select(item => item.Value)]);
         editor.ApplyConnections(_ownConnections(definition.Id));
         return editor;
     }

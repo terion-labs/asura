@@ -425,36 +425,6 @@ public sealed class WorkspaceEditorViewModelTests
     }
 
     /// <summary>
-    /// The rail is how you move between workspaces, so the one you are editing
-    /// has to be in it — including the one that does not exist yet.
-    /// </summary>
-    [Fact]
-    public void The_rail_marks_the_open_workspace_and_includes_an_unsaved_one()
-    {
-        var other = new WorkspaceDefinition(
-            new WorkspaceId("other"),
-            WorkspaceDefinition.CurrentSchemaVersion,
-            "Other",
-            null,
-            null,
-            [new WorkspaceEntry.ScreenReference(new WorkspaceEntryId("e"), new ScreenId("s"))]);
-        using var saved = new WorkspaceEditorViewModel(Workspace([]), 3, [], [], []);
-        using var unsaved = WorkspaceEditorViewModel.CreateNew([], [], []);
-
-        saved.SetPeers([Workspace([]), other]);
-        unsaved.SetPeers([Workspace([]), other]);
-
-        Assert.Equal(2, saved.PeerCount);
-        Assert.Single(saved.Peers, peer => peer.IsCurrent);
-        Assert.Equal(saved.Id, saved.Peers.Single(peer => peer.IsCurrent).Id);
-        Assert.Equal("1 screen", saved.Peers.Single(peer => peer.Id == other.Id).Summary);
-        Assert.Equal("Empty", saved.Peers.Single(peer => peer.Id == saved.Id).Summary);
-
-        Assert.Equal(3, unsaved.PeerCount);
-        Assert.Equal(unsaved.Id, unsaved.Peers.Single(peer => peer.IsCurrent).Id);
-    }
-
-    /// <summary>
     /// A tab row has to say two things the name does not: what it opens, and
     /// whether editing it elsewhere changes this workspace.
     /// </summary>

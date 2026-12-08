@@ -1005,12 +1005,12 @@ internal sealed class QaApplication : Avalonia.Application
             {
                 vm.ShowSettings(SettingsPage.Workspaces);
                 vm.BeginEditWorkspace(new WorkspaceId("operations"));
-                // Dirty on purpose: the rail has to carry an edit in progress
-                // with it, or it is a list you cannot use.
+                // Dirty on purpose: asking for another workspace's settings
+                // has to save the edit in progress before the editor moves.
                 vm.WorkspaceEditor!.Name = "Operations (renamed)";
             },
             Height: 1200,
-            PrepareCapture: SelectDataInTheRail),
+            PrepareCapture: SwitchTheEditorToData),
         // Keyboard focus has its own visuals; capturing it keeps the focus ring
         // reviewable instead of only reachable by hand.
         new("settings-appearance-focused", vm => vm.ShowSettings(SettingsPage.Appearance), FocusFirst: "Search settings"),
@@ -1346,20 +1346,29 @@ internal sealed class QaApplication : Avalonia.Application
     }
 
     /// <summary>
-    /// Switches the editor to another workspace through the rail's own selection
-    /// path, so the capture shows what happens to the edit that was in progress.
+    /// Asks for another workspace's settings while one is being edited, the
+    /// way Workspace Settings… on that workspace does. The editor may move
+    /// only once the edit in progress is saved, so the route fails when the
+    /// editor did not move or the rename it left behind is gone.
     /// </summary>
-    private static void SelectDataInTheRail(MainWindow window)
+    private static void SwitchTheEditorToData(MainWindow window)
     {
-        var rail = WorkspaceEditorWindowOf(window).GetVisualDescendants()
-            .OfType<ListBox>()
-            .FirstOrDefault(list => string.Equals(list.Name, "PeerList", StringComparison.Ordinal))
-            ?? throw new InvalidOperationException("The workspace editor has no rail.");
-        rail.SelectedItem = rail.Items
-            .OfType<WorkspaceRailItemViewModel>()
-            .FirstOrDefault(peer => peer.Id == new WorkspaceId("data"))
-            ?? throw new InvalidOperationException("The rail does not list the Data workspace.");
+        var viewModel = (MainWindowViewModel)window.DataContext!;
+        var data = new WorkspaceId("data");
+        _ = window.EditWorkspaceAsync(data);
         Dispatcher.UIThread.RunJobs();
+        if (!window.IsWorkspaceEditorShown || viewModel.WorkspaceEditor?.Id != data)
+        {
+            throw new InvalidOperationException(
+                "The workspace editor did not move to the Data workspace.");
+        }
+
+        if (!viewModel.Workspaces.Any(workspace =>
+                string.Equals(workspace.Name, "Operations (renamed)", StringComparison.Ordinal)))
+        {
+            throw new InvalidOperationException(
+                "Moving the editor to another workspace lost the edit that was in progress.");
+        }
     }
 
     private static Point CenterInWindow(Control control, Window window) =>
