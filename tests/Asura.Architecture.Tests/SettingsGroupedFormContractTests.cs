@@ -273,10 +273,15 @@ public sealed class SettingsGroupedFormContractTests
             Assert.False(string.IsNullOrWhiteSpace(Attribute(item, "Icon")));
         }
 
+        // Each group stands under its name, and the second says what its
+        // pages have in common: every workspace draws on them.
         Assert.Equal(
-            ["FilesNavigationItem", "NotificationsNavigationItem", "AgentNavigationItem"],
-            items.Where(item => string.Equals(Attribute(item, "Classes"), "GroupStart", StringComparison.Ordinal))
-                .Select(item => Attribute(item, "Name")),
+            ["General", "Shared by All Workspaces", "Panels", "Asura"],
+            root.Descendants()
+                .Where(element => Is(element, "TextBlock")
+                    && (Attribute(element, "Classes") ?? string.Empty)
+                        .Contains("SidebarGroupHeader", StringComparison.Ordinal))
+                .Select(element => Attribute(element, "Text")),
             StringComparer.Ordinal);
 
         var component = XDocument.Load(Path.Combine(

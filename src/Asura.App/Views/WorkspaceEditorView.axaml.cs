@@ -56,6 +56,18 @@ public sealed partial class WorkspaceEditorView : UserControl
 
     public event EventHandler<WorkspaceId>? RecreateWorkspaceIsolationRequested;
 
+    /// <summary>
+    /// Asks for the Networking page, where routes and the default route are
+    /// kept. Leaving the editor asks about unsaved edits first.
+    /// </summary>
+    public event EventHandler<RoutedEventArgs>? NetworkingSettingsRequested;
+
+    /// <summary>
+    /// Asks the host to show AI settings, where the default a workspace
+    /// follows is changed. Leaving the editor asks about unsaved edits first.
+    /// </summary>
+    public event EventHandler<RoutedEventArgs>? AiSettingsRequested;
+
     public WorkspaceEditorViewModel? Editor => DataContext as WorkspaceEditorViewModel;
 
     public bool FocusInitialControl() =>
@@ -68,6 +80,12 @@ public sealed partial class WorkspaceEditorView : UserControl
 
     private void OnInstallWorkspaceIsolationRuntimeClick(object? sender, RoutedEventArgs e) =>
         InstallWorkspaceIsolationRuntimeRequested?.Invoke(sender, e);
+
+    private void OnManageRoutesClick(object? sender, RoutedEventArgs e) =>
+        NetworkingSettingsRequested?.Invoke(sender, e);
+
+    private void OnAiSettingsClick(object? sender, RoutedEventArgs e) =>
+        AiSettingsRequested?.Invoke(sender, e);
 
     private void OnRecreateWorkspaceIsolationClick(object? sender, RoutedEventArgs e)
     {
@@ -236,6 +254,18 @@ public sealed partial class WorkspaceEditorView : UserControl
         {
             EnsureEntrySelection();
         }
+        else if (string.Equals(e.PropertyName, nameof(WorkspaceEditorViewModel.SelectedSection), StringComparison.Ordinal))
+        {
+            // Each tab opens at its top, wherever the one before it was left.
+            this.FindControl<ScrollViewer>("DetailScroll")!.Offset = default;
+        }
+    }
+
+    private void OnShowProblemClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        e.Handled = true;
+        Editor?.ShowProblem();
     }
 
     private void OnEntrySelectionChanged(object? sender, SelectionChangedEventArgs e)

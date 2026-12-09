@@ -35,14 +35,26 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
     private string _systemPrompt;
     private bool _disposed;
 
+    /// <param name="policy">The override being edited, or null while there is none.</param>
+    /// <param name="providerProfiles">The provider profiles the override may choose from.</param>
+    /// <param name="inherited">
+    /// What applies while there is no override. An override that is turned on
+    /// starts as a copy of it, so "custom" begins from what the agent already
+    /// does rather than from the first provider and the built-in permissions,
+    /// and each permission can say whether it differs from it.
+    /// </param>
     public SavedScreenAgentPolicyEditorViewModel(
         AgentPolicy? policy,
-        IReadOnlyList<AiProviderProfileDescriptor>? providerProfiles = null)
+        IReadOnlyList<AiProviderProfileDescriptor>? providerProfiles = null,
+        AgentPolicy? inherited = null)
     {
         _isEnabled = policy is not null;
-        var normalized = policy is null
+        var resolvedInherited = inherited is null
             ? null
-            : AgentPolicyResolver.Resolve(policy);
+            : AgentPolicyResolver.Resolve(inherited);
+        var normalized = policy is not null
+            ? AgentPolicyResolver.Resolve(policy)
+            : SeedFrom(resolvedInherited, providerProfiles);
         _provider = normalized?.Provider ?? string.Empty;
         _model = normalized?.Model ?? string.Empty;
         _requiresAvailableProvider = providerProfiles is not null;
@@ -110,7 +122,11 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
             compactionSelection);
         _selectedTitleModel = ResolveTitleModelOption(
             titleSelection);
-        _systemPrompt = normalized?.SystemPrompt ?? string.Empty;
+        // An empty prompt already inherits the instructions above it, so a
+        // copy of them would only stop following later changes.
+        _systemPrompt = policy is null
+            ? string.Empty
+            : normalized?.SystemPrompt ?? string.Empty;
         RefreshModelOptions(_model);
         _capabilities = Array.AsReadOnly(
             AgentPolicy.Capabilities
@@ -120,7 +136,8 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
                         ?? AgentPolicy.InitialPermissions[capability],
                     AgentPolicyPresentation.OffersAuto(capability)
                         ? DurablePermissionOptions
-                        : ApprovalPermissionOptions))
+                        : ApprovalPermissionOptions,
+                    resolvedInherited?.GetPermission(capability)))
                 .ToArray());
         foreach (var capability in _capabilities)
         {
@@ -334,6 +351,30 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
     }
 
     public IReadOnlyList<CapabilityEditorViewModel> Capabilities => _capabilities;
+
+    /// <summary>
+    /// How far the permissions have moved from what applies without the
+    /// override, so a long list of them reads at a glance. Empty when nothing
+    /// is known to compare against.
+    /// </summary>
+    public string PermissionDifferenceSummary
+    {
+        get
+        {
+            if (_capabilities.All(capability => capability.DiffersFromDefault is null))
+            {
+                return string.Empty;
+            }
+
+            var count = _capabilities.Count(capability => capability.DiffersFromDefault == true);
+            return count switch
+            {
+                0 => "Every permission matches the app default.",
+                1 => "1 permission differs from the app default, marked with a dot.",
+                _ => $"{count} permissions differ from the app default, marked with a dot.",
+            };
+        }
+    }
 
     public bool IsValid =>
         !IsEnabled
@@ -552,8 +593,25 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
     {
         _ = sender;
         _ = e;
+        OnPropertyChanged(nameof(PermissionDifferenceSummary));
         Changed?.Invoke(this, EventArgs.Empty);
     }
+
+    /// <summary>
+    /// The inherited policy as the starting point of a new override, when the
+    /// override could keep it: a provider this editor doesn't offer would
+    /// start the override broken.
+    /// </summary>
+    private static AgentPolicy? SeedFrom(
+        AgentPolicy? inherited,
+        IReadOnlyList<AiProviderProfileDescriptor>? providerProfiles) =>
+        inherited is not null
+        && (providerProfiles is null
+            || providerProfiles.Any(profile =>
+                profile.IsEnabled
+                && string.Equals(profile.Id.Value, inherited.Provider, StringComparison.Ordinal)))
+            ? inherited
+            : null;
 
     public sealed record PermissionOption(AgentPermission Permission)
     {
@@ -597,23 +655,44 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
     {
         private PermissionOption _selectedOption;
 
+        private readonly AgentPermission? _inherited;
+
         internal CapabilityEditorViewModel(
             AgentCapability capability,
             AgentPermission permission,
-            IReadOnlyList<PermissionOption> options)
+            IReadOnlyList<PermissionOption> options,
+            AgentPermission? inherited = null)
         {
             Capability = capability;
             Options = options;
-            // A stored Auto where Auto isn't offered authorizes exactly what
-            // Ask does, so it reads, and is saved again, as Ask.
-            var offered = permission == AgentPermission.Auto
-                && options.All(option => option.Permission != AgentPermission.Auto)
-                ? AgentPermission.Ask
-                : permission;
-            _selectedOption = options.Single(option => option.Permission == offered);
+            _selectedOption = options.Single(option => option.Permission == Offered(permission));
+            _inherited = inherited is { } value ? Offered(value) : null;
         }
 
         public AgentCapability Capability { get; }
+
+        /// <summary>
+        /// Whether the choice differs from what applies without the override.
+        /// Null when there is nothing to compare against.
+        /// </summary>
+        public bool? DiffersFromDefault => _inherited is { } inherited
+            ? SelectedPermission != inherited
+            : null;
+
+        public bool ShowsDifference => DiffersFromDefault == true;
+
+        /// <summary>"App default: Ask", for the mark that says a row differs.</summary>
+        public string DefaultDescription => _inherited is { } inherited
+            ? $"App default: {AgentPolicyPresentation.PermissionName(inherited)}"
+            : string.Empty;
+
+        // A stored Auto where Auto isn't offered authorizes exactly what Ask
+        // does, so it reads, and is saved again, as Ask.
+        private AgentPermission Offered(AgentPermission permission) =>
+            permission == AgentPermission.Auto
+            && Options.All(option => option.Permission != AgentPermission.Auto)
+                ? AgentPermission.Ask
+                : permission;
 
         /// <summary>
         /// Whether Auto is one of this capability's choices. The permission
@@ -643,6 +722,8 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
                 {
                     OnPropertyChanged(nameof(SelectedOptionIndex));
                     OnPropertyChanged(nameof(SelectedPermission));
+                    OnPropertyChanged(nameof(DiffersFromDefault));
+                    OnPropertyChanged(nameof(ShowsDifference));
                     OnPropertyChanged(nameof(IsOff));
                     OnPropertyChanged(nameof(IsAsk));
                     OnPropertyChanged(nameof(IsAuto));

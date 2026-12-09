@@ -550,6 +550,14 @@ public sealed partial class App : Avalonia.Application
     internal const double FocusRingWidth = 2.5;
 
     /// <summary>
+    /// How wide a text field's focus band is, inward from the field's edge
+    /// and counting its border. A field's band is drawn inside it: nothing
+    /// stands outside the field for a parent to clip, or to draw over a
+    /// pinned header when the focused field scrolls under it.
+    /// </summary>
+    internal const double FieldFocusRingWidth = 2;
+
+    /// <summary>
     /// The clear gap between an accent-filled control and its focus ring. The
     /// ring is the accent too, so without the gap it read as the fill growing.
     /// </summary>
@@ -980,8 +988,9 @@ public sealed partial class App : Avalonia.Application
             resources.Accent.G,
             resources.Accent.B));
         // The focus ring — macOS's — in the measured focus colour at full
-        // strength: drawn as a shadow on fields and templated shapes, and as
-        // the focus adorner of a push button, which no parent's clip can cut.
+        // strength: drawn as a shadow on templated shapes, as the focus
+        // adorner of a push button, which no parent's clip can cut, and
+        // inside a field's own edge, where there is nothing to cut.
         // It was the accent at about a third of its strength, which read at
         // roughly 1.6:1 on a raised control.
         Publish("ShellFocusRingBrush", Brush(resources.FocusRing));
@@ -990,6 +999,13 @@ public sealed partial class App : Avalonia.Application
             Blur = 0,
             Spread = FocusRingWidth,
             Color = resources.FocusRing,
+        }));
+        Publish("ShellFieldFocusRingShadow", new BoxShadows(new BoxShadow
+        {
+            Blur = 0,
+            Spread = FieldFocusRingWidth,
+            Color = resources.FocusRing,
+            IsInset = true,
         }));
         Publish("ShellFocusRingOnAccentShadow", FocusRingOnAccentShadow(resources));
         Publish(

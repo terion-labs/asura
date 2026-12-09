@@ -57,8 +57,27 @@ public sealed class NetworkPolicyConnectionOptionViewModel : ObservableObject
 }
 
 /// <summary>
+/// One entry of the Route picker: connecting directly, or one of the routes
+/// the policy offers.
+/// </summary>
+public sealed class NetworkRouteChoiceViewModel
+{
+    public NetworkRouteChoiceViewModel(NetworkPolicyConnectionOptionViewModel? connection) =>
+        Connection = connection;
+
+    /// <summary>Null for the direct choice.</summary>
+    public NetworkPolicyConnectionOptionViewModel? Connection { get; }
+
+    public bool IsDirect => Connection is null;
+
+    public string Name => Connection?.Name ?? "Direct";
+
+    public string KindLabel => Connection?.KindLabel ?? string.Empty;
+}
+
+/// <summary>
 /// Edits one complete network policy. Availability and selection stay together so an
-/// enabled policy cannot point outside its allowed connection set.
+/// enabled policy cannot point outside its allowed route set.
 /// </summary>
 public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
 {
@@ -67,6 +86,8 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
         _availableConnections = [];
     private readonly ReadOnlyObservableCollection<NetworkPolicyConnectionOptionViewModel>
         _readOnlyAvailableConnections;
+    private readonly ObservableCollection<NetworkRouteChoiceViewModel> _routeChoices = [];
+    private readonly NetworkRouteChoiceViewModel _direct = new(null);
     private NetworkPolicyConnectionOptionViewModel? _selectedConnection;
     private bool _isEnabled;
     private bool _killSwitchEnabled;
@@ -94,15 +115,16 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
         {
             options.Add(new(
                 missingId,
-                $"Missing connection ({missingId.Value})",
+                $"Missing route ({missingId.Value})",
                 null,
-                "Remove this unavailable connection before saving.",
+                "Remove this unavailable route before saving.",
                 isAvailable: true));
         }
 
         _connections = new(options);
         Connections = new(_connections);
         _readOnlyAvailableConnections = new(_availableConnections);
+        RouteChoices = new(_routeChoices);
         foreach (var option in _connections)
         {
             option.Changed += OnConnectionAvailabilityChanged;
@@ -120,6 +142,76 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
 
     public ReadOnlyObservableCollection<NetworkPolicyConnectionOptionViewModel>
         AvailableConnections => _readOnlyAvailableConnections;
+
+    /// <summary>
+    /// What the Route picker lists: Direct, then each offered route. Choosing
+    /// Direct turns the policy off and keeps the route it last used, so the
+    /// title bar's Connect goes back to it.
+    /// </summary>
+    public ReadOnlyObservableCollection<NetworkRouteChoiceViewModel> RouteChoices { get; }
+
+    public NetworkRouteChoiceViewModel? SelectedRoute
+    {
+        get => IsEnabled && SelectedConnection is { } selected
+            ? _routeChoices.FirstOrDefault(choice => ReferenceEquals(choice.Connection, selected))
+                ?? _direct
+            : _direct;
+        set
+        {
+            // A list being rebuilt clears the picker's selection for a
+            // moment; that is not a choice.
+            if (value is null)
+            {
+                return;
+            }
+
+            if (value.Connection is { } connection)
+            {
+                ChooseRoute(connection);
+            }
+            else
+            {
+                IsEnabled = false;
+            }
+
+            OnPropertyChanged();
+        }
+    }
+
+    /// <summary>
+    /// Takes a route and turns the policy on as one change. The app default
+    /// saves on every change and may replace this editor when it has, so a
+    /// route set first and switched on second could be saved as Direct.
+    /// </summary>
+    private void ChooseRoute(NetworkPolicyConnectionOptionViewModel connection)
+    {
+        if (!_availableConnections.Contains(connection))
+        {
+            return;
+        }
+
+        var routeChanged = !ReferenceEquals(_selectedConnection, connection);
+        var enabled = CanEnable;
+        var enabledChanged = _isEnabled != enabled;
+        if (!routeChanged && !enabledChanged)
+        {
+            return;
+        }
+
+        _selectedConnection = connection;
+        _isEnabled = enabled;
+        if (routeChanged)
+        {
+            OnPropertyChanged(nameof(SelectedConnection));
+        }
+
+        if (enabledChanged)
+        {
+            OnPropertyChanged(nameof(IsEnabled));
+        }
+
+        MarkChanged();
+    }
 
     public bool HasConnections => Connections.Count > 0;
 
@@ -201,7 +293,7 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
         if (!IsValid)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "Remove missing connections and choose an available route before saving."));
+                "Remove the missing routes, then choose one that is available before saving."));
         }
 
         return new(
@@ -263,6 +355,13 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
             OnPropertyChanged(nameof(SelectedConnection));
         }
 
+        _routeChoices.Clear();
+        _routeChoices.Add(_direct);
+        foreach (var option in _availableConnections)
+        {
+            _routeChoices.Add(new(option));
+        }
+
         OnPropertyChanged(nameof(AvailableConnections));
         PublishState();
     }
@@ -289,13 +388,14 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(IsValid));
         OnPropertyChanged(nameof(CanSave));
         OnPropertyChanged(nameof(Summary));
+        OnPropertyChanged(nameof(SelectedRoute));
     }
 }
 
 public static class NetworkConnectionPresentation
 {
     /// <summary>
-    /// The mark a connection carries in a list: a proxy relays, a VPN shields,
+    /// The mark a route carries in a list: a proxy relays, a VPN shields,
     /// and a tailnet is a globe of peers.
     /// </summary>
     public static Symbol KindSymbol(NetworkConnectionKind kind) => kind switch

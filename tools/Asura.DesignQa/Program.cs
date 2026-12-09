@@ -882,27 +882,43 @@ internal sealed class QaApplication : Avalonia.Application
             vm.ShowSettings(SettingsPage.Workspaces);
             vm.BeginEditWorkspace(new WorkspaceId("operations"));
         }, Height: 1200),
-        // The isolated workspace: host mounts, the runtime image, and a
-        // network policy of its own, which the plain editor never shows.
+        // The isolated workspace's General tab: host mounts and the runtime
+        // image, which the plain editor never shows.
         new("settings-workspace-editor-isolated", vm =>
         {
             vm.ShowSettings(SettingsPage.Workspaces);
             vm.BeginEditWorkspace(new WorkspaceId("field"));
         }, Height: 1500),
-        // The same editor scrolled to its end: the workspace's own network
-        // policy and the connections it offers sit below the fold.
+        // The Tabs tab: the workspace's tabs and the selected tab's settings.
+        new("settings-workspace-editor-tabs", vm =>
+        {
+            vm.ShowSettings(SettingsPage.Workspaces);
+            vm.BeginEditWorkspace(new WorkspaceId("operations"));
+            vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Tabs;
+        }, Height: 1200),
+        // The Network tab of a workspace with network settings of its own:
+        // its route, kill switch, and the routes it offers.
         new(
             "settings-workspace-editor-networking",
             vm =>
             {
                 vm.ShowSettings(SettingsPage.Workspaces);
                 vm.BeginEditWorkspace(new WorkspaceId("field"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Network;
             },
-            Height: 1500,
-            PrepareCapture: ScrollWorkspaceEditorToEnd),
-        // The workspace's own AI configuration with its override on, scrolled
-        // to the section: the rows the override shows, with the capabilities'
-        // Off, Ask, and Auto, are otherwise below every other capture's fold.
+            Height: 1200),
+        // The same tab of a workspace that follows the app default.
+        new(
+            "settings-workspace-editor-networking-default",
+            vm =>
+            {
+                vm.ShowSettings(SettingsPage.Workspaces);
+                vm.BeginEditWorkspace(new WorkspaceId("operations"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Network;
+            },
+            Height: 1200),
+        // The AI tab with the workspace's own configuration on: the rows it
+        // shows, with the capabilities' Off, Ask, and Auto.
         new(
             "settings-workspace-editor-ai",
             vm =>
@@ -910,9 +926,19 @@ internal sealed class QaApplication : Avalonia.Application
                 vm.ShowSettings(SettingsPage.Workspaces);
                 vm.BeginEditWorkspace(new WorkspaceId("operations"));
                 vm.WorkspaceEditor!.AgentPolicy.IsEnabled = true;
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Ai;
             },
-            Height: 1500,
-            PrepareCapture: ScrollWorkspaceEditorToAi),
+            Height: 1500),
+        // The same tab of a workspace that follows the app default.
+        new(
+            "settings-workspace-editor-ai-default",
+            vm =>
+            {
+                vm.ShowSettings(SettingsPage.Workspaces);
+                vm.BeginEditWorkspace(new WorkspaceId("operations"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Ai;
+            },
+            Height: 1200),
         // The two interactions a still capture cannot otherwise reach. Both
         // drive the real controls — the flyout is opened as a click opens it,
         // and the reorder is a genuine press-move-release on the drag handle —
@@ -949,6 +975,7 @@ internal sealed class QaApplication : Avalonia.Application
             {
                 vm.ShowSettings(SettingsPage.Workspaces);
                 vm.BeginEditWorkspace(new WorkspaceId("operations"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Tabs;
             },
             Height: 1200,
             PrepareCapture: DragLastTabToTop),
@@ -1222,32 +1249,6 @@ internal sealed class QaApplication : Avalonia.Application
         window.IsWorkspaceEditorShown && SettingsWindow.Current is { } settings
             ? settings
             : throw new InvalidOperationException("The route wanted the workspace editor, which is not shown in Settings.");
-
-    private static void ScrollWorkspaceEditorToEnd(MainWindow window)
-    {
-        var editor = WorkspaceEditorWindowOf(window).GetVisualDescendants()
-            .OfType<WorkspaceEditorView>()
-            .First();
-        // The detail column's own scroller, by name: the rail's list scrolls
-        // too, and it comes first in the tree.
-        editor.FindControl<ScrollViewer>("DetailScroll")!.ScrollToEnd();
-    }
-
-    private static void ScrollWorkspaceEditorToAi(MainWindow window)
-    {
-        var editor = WorkspaceEditorWindowOf(window).GetVisualDescendants()
-            .OfType<WorkspaceEditorView>()
-            .First();
-        var scroll = editor.FindControl<ScrollViewer>("DetailScroll")!;
-        var section = editor.GetVisualDescendants()
-            .OfType<SettingsGroup>()
-            .First(group => string.Equals(group.Heading, "AI configuration", StringComparison.Ordinal));
-        scroll.UpdateLayout();
-        if (section.TranslatePoint(default, scroll) is { } top)
-        {
-            scroll.Offset = new Vector(0, Math.Max(0, scroll.Offset.Y + top.Y - 24));
-        }
-    }
 
     private static Window OpenNetworkConnectionEditor(MainWindowViewModel viewModel)
     {

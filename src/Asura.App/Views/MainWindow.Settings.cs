@@ -434,8 +434,17 @@ public sealed partial class MainWindow
     private void OnWorkspaceSettingsClick(object? sender, RoutedEventArgs e) =>
         _ = RequestSettingsPageAsync(SettingsPage.Workspaces);
 
+    private async void OnWorkspaceSettingsLinkRequested(object? sender, WorkspaceSettingsLink link)
+    {
+        _ = sender;
+        await EditWorkspaceAsync(link.Id, link.Section);
+    }
+
     private void OnNetworkingSettingsClick(object? sender, RoutedEventArgs e) =>
         _ = RequestSettingsPageAsync(SettingsPage.Networking);
+
+    private void OnAiSettingsClick(object? sender, RoutedEventArgs e) =>
+        _ = RequestSettingsPageAsync(SettingsPage.Agent);
 
     private void OnInstallWorkspaceIsolationRuntimeClick(
         object? sender,

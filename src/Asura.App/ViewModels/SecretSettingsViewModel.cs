@@ -471,7 +471,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         SecretScopeKind.BrowserProfile => "For a browser profile",
         SecretScopeKind.FileProvider => "For a file connection",
         SecretScopeKind.DatabaseConnection => "For a database connection",
-        SecretScopeKind.NetworkConnection => "For a network connection",
+        SecretScopeKind.NetworkConnection => "For a route",
         SecretScopeKind.DatabaseRecovery => "For database recovery",
         SecretScopeKind.KubernetesConnection => "For a Kubernetes connection",
         SecretScopeKind.WorkspaceChat => "For a workspace chat",

@@ -555,7 +555,10 @@
   </Style>
 
   <!-- Back and forward: one capsule, two halves, as the host's toolbar
-       draws a segmented pair. -->
+       draws a segmented pair. Under the pointer the whole capsule lifts a
+       shade and loses its divider, and the half the pointer is on shows a
+       round highlight that stands inside the capsule's edge instead of
+       filling the half. -->
   <!-- Increase Contrast gives the capsule an edge, as it does the search
        field and every plate: on a black window their fill is the window's.
        The capsule is a toolbar item, one size at every text size. -->
@@ -566,7 +569,31 @@
     <Setter Property="CornerRadius" Value="{DynamicResource ShellSettingsHistoryCornerRadius}" />
     <Setter Property="ClipToBounds" Value="True" />
   </Style>
+  <Style Selector="Border.SettingsHistoryCapsule:pointerover">
+    <Setter Property="Background" Value="{DynamicResource ShellSettingsHistoryCapsuleHoverBrush}" />
+  </Style>
+  <Style Selector="Border.SettingsHistoryCapsule:pointerover Border.SettingsHistoryDivider">
+    <Setter Property="Opacity" Value="0" />
+  </Style>
   <Style Selector="Button.SettingsHistoryButton">
+    <!-- The whole half takes the click; only the highlight is inset. -->
+    <Setter Property="Template">
+      <ControlTemplate>
+        <Panel Background="Transparent">
+          <Border
+              Name="PART_Highlight"
+              Margin="{DynamicResource ShellSettingsHistoryHighlightInset}"
+              CornerRadius="{TemplateBinding CornerRadius}" />
+          <ContentPresenter
+              Name="PART_ContentPresenter"
+              Content="{TemplateBinding Content}"
+              ContentTemplate="{TemplateBinding ContentTemplate}"
+              Foreground="{TemplateBinding Foreground}"
+              HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+              VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+        </Panel>
+      </ControlTemplate>
+    </Setter>
     <Setter Property="Width" Value="{DynamicResource ShellSettingsHistoryButtonHeight}" />
     <Setter Property="MinHeight" Value="0" />
     <Setter Property="VerticalAlignment" Value="Stretch" />
@@ -582,10 +609,16 @@
     <Setter Property="FontSize" Value="{DynamicResource ShellSettingsHistoryGlyphSize}" />
     <Setter Property="Foreground" Value="{DynamicResource ShellTextBrush}" />
   </Style>
-  <Style Selector="Button.SettingsHistoryButton:pointerover /template/ ContentPresenter">
-    <Setter Property="Background" Value="{DynamicResource ShellSurfaceHoverBrush}" />
+  <Style Selector="Button.SettingsHistoryButton /template/ ContentPresenter, Button.SettingsHistoryButton:pointerover /template/ ContentPresenter, Button.SettingsHistoryButton:pressed /template/ ContentPresenter, Button.SettingsHistoryButton:disabled /template/ ContentPresenter">
+    <Setter Property="Background" Value="Transparent" />
   </Style>
-  <Style Selector="Button.SettingsHistoryButton:disabled /template/ ContentPresenter">
+  <Style Selector="Button.SettingsHistoryButton:pointerover /template/ Border#PART_Highlight">
+    <Setter Property="Background" Value="{DynamicResource ShellSettingsHistoryHighlightBrush}" />
+  </Style>
+  <Style Selector="Button.SettingsHistoryButton:pressed /template/ Border#PART_Highlight">
+    <Setter Property="Background" Value="{DynamicResource ShellSettingsHistoryPressedBrush}" />
+  </Style>
+  <Style Selector="Button.SettingsHistoryButton:disabled /template/ Border#PART_Highlight">
     <Setter Property="Background" Value="Transparent" />
   </Style>
   <Style Selector="Button.SettingsHistoryButton:disabled icons|SymbolIcon">

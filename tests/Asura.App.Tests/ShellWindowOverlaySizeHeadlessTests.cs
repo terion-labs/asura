@@ -197,7 +197,7 @@ public sealed class ShellWindowOverlaySizeHeadlessTests
             AssertInside(Named<Button>(settings, "SaveButton"), settings);
             AssertInside(Named<Button>(settings, "CancelButton"), settings);
 
-            // Edit Workspace… for the same workspace shows the same edit.
+            // Workspace Settings… for the same workspace shows the same edit.
             await window.EditWorkspaceAsync(id);
             Settle(window);
             Assert.True(window.IsWorkspaceEditorShown);

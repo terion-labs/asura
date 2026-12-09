@@ -56,6 +56,16 @@ public sealed class LauncherWorkspaceViewModel(
     public int ItemCount { get; } = itemCount;
 
     /// <summary>
+    /// Whether the workspace keeps network settings of its own instead of
+    /// following the app default. Part of the saved definition, so a change
+    /// arrives as a new item with a new revision.
+    /// </summary>
+    public bool HasOwnNetworkSettings { get; init; }
+
+    /// <summary>Whether the workspace keeps AI settings of its own.</summary>
+    public bool HasOwnAiSettings { get; init; }
+
+    /// <summary>
     /// The active execution scope while the workspace is open; otherwise the
     /// isolation intent saved on its durable definition.
     /// </summary>

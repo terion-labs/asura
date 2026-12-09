@@ -193,7 +193,7 @@
                   FontWeight="Medium"
                   Text="{Binding WorkspaceNetwork.RouteLabel}" />
             </StackPanel>
-            <!-- A menu, not a popover of buttons: the offered connections are
+            <!-- A menu, not a popover of buttons: the offered routes are
                  radio items with the route in use checked, so arrow keys and
                  type-select walk them and VoiceOver hears which is chosen.
                  The items are built as the menu opens; see

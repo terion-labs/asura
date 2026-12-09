@@ -23,6 +23,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
     private readonly string? _isolationRuntimeDisplayName;
     private readonly string _defaultIsolationImageReference;
     private readonly Func<WorkspaceId, string?> _activeIsolationImageReference;
+    private readonly Func<WorkspaceAppDefaults> _appDefaults;
     private WorkspaceEditorViewModel? _editor;
     private bool _disposed;
 
@@ -34,9 +35,11 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         bool isIsolationAvailable = true,
         string? isolationRuntimeDisplayName = null,
         string defaultIsolationImageReference = WorkspaceIsolationImages.Default,
-        Func<WorkspaceId, string?>? activeIsolationImageReference = null)
+        Func<WorkspaceId, string?>? activeIsolationImageReference = null,
+        Func<WorkspaceAppDefaults>? appDefaults = null)
     {
         _catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));
+        _appDefaults = appDefaults ?? (() => WorkspaceAppDefaults.Unknown);
         _aiProviders = aiProviders ?? (() => []);
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy;
         _isIsolationAvailable = isIsolationAvailable;
@@ -387,7 +390,8 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
                 .SingleOrDefault(item =>
                     item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value
                 ?? ApplicationNetworkSettings.Default,
-            kubernetesConnections: [.. snapshot.KubernetesConnections.Select(item => item.Value)]);
+            kubernetesConnections: [.. snapshot.KubernetesConnections.Select(item => item.Value)],
+            appDefaults: _appDefaults());
         editor.SetPeers([.. snapshot.Workspaces.Select(item => item.Value)]);
         return editor;
     }

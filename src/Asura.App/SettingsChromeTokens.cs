@@ -104,6 +104,9 @@ internal static class SettingsChromeTokens
         publish("ShellSettingsHistoryButtonHeight", HistoryButtonHeight);
         publish("ShellSettingsHistoryCornerRadius", new CornerRadius(HistoryButtonHeight / 2));
         publish("ShellSettingsHistoryGlyphSize", HistoryGlyphSize);
+        // The highlight under the pointer stands 4 inside the capsule's
+        // edge, a circle in each half.
+        publish("ShellSettingsHistoryHighlightInset", new Thickness(Math.Round(HistoryButtonHeight / 9)));
         var tile = Math.Round(TileSize * scale);
         publish("ShellSettingsTileSize", tile);
         publish("ShellSettingsTileGlyphSize", Math.Round(tile * 0.65));
@@ -114,7 +117,12 @@ internal static class SettingsChromeTokens
         publish("ShellSettingsSidebarInset", new Thickness(sidebarInset, 0));
         publish("ShellSettingsSidebarSearchInset", new Thickness(sidebarInset, HalfPoint(spacing.Small * 1.125), sidebarInset, spacing.Small));
         publish("ShellSettingsSidebarItemPadding", new Thickness(HalfPoint(spacing.Small * 1.125), 0));
-        publish("ShellSettingsSidebarGroupInset", new Thickness(0, HalfPoint(spacing.Small * 1.5), 0, 0));
+        // A group's name stands on the tiles' edge, 14 under the group above
+        // it and 4 over its own first row; the first has only the search
+        // field above it.
+        var sidebarItemInset = HalfPoint(spacing.Small * 1.125);
+        publish("ShellSettingsSidebarGroupHeaderInset", new Thickness(sidebarItemInset, HalfPoint(spacing.Small * 1.75), sidebarItemInset, HalfPoint(spacing.Small * 0.5)));
+        publish("ShellSettingsSidebarFirstGroupHeaderInset", new Thickness(sidebarItemInset, HalfPoint(spacing.Small * 0.25), sidebarItemInset, HalfPoint(spacing.Small * 0.5)));
         publish("ShellSettingsSidebarSelectionCornerRadius", new CornerRadius(Math.Round(8 * cornerStep)));
         // The title band: the back and forward capsule 8 in from the page's
         // edge and the page's title 12 after it.
@@ -123,6 +131,13 @@ internal static class SettingsChromeTokens
         // title band, where the first section's heading starts.
         var gutter = HalfPoint(spacing.Small * 2.5);
         publish("ShellSettingsPagePadding", new Thickness(gutter, spacing.Medium, gutter, gutter));
+        // An item with tabs of its own, such as a workspace: the tabs stand
+        // on the page's gutter where its first heading would, the tab's page
+        // a section's gap under them, and the bar of buttons along the
+        // bottom on the same gutter.
+        publish("ShellSettingsTabBandInset", new Thickness(gutter, spacing.Medium, gutter, 0));
+        publish("ShellSettingsTabPagePadding", new Thickness(gutter));
+        publish("ShellSettingsActionBandInset", new Thickness(gutter, spacing.Medium));
         var groupGap = HalfPoint(spacing.Small * 1.25);
         publish("ShellSettingsGroupGap", groupGap);
         publish("ShellSettingsSectionInset", new Thickness(0, gutter, 0, 0));
@@ -195,6 +210,13 @@ internal static class SettingsChromeTokens
         var isLight = resources.ThemeVariant == ThemeVariant.Light;
         publish("ShellSettingsSearchFieldBrush", new SolidColorBrush(resources.HighContrast ? background : Tint(sidebar, text, isLight ? 0.07 : 0.22)));
         publish("ShellSettingsHistoryCapsuleBrush", new SolidColorBrush(resources.HighContrast ? background : Tint(background, text, isLight ? 0.07 : 0.12)));
+        // Under the pointer the capsule lifts a shade, the half the pointer
+        // is on a shade more, and more again while it is pressed. Increase
+        // Contrast keeps the capsule the window's colour inside its edge, so
+        // there the highlight alone says where the pointer is.
+        publish("ShellSettingsHistoryCapsuleHoverBrush", new SolidColorBrush(resources.HighContrast ? background : Tint(background, text, isLight ? 0.1 : 0.17)));
+        publish("ShellSettingsHistoryHighlightBrush", new SolidColorBrush(Tint(background, text, isLight ? 0.17 : 0.28)));
+        publish("ShellSettingsHistoryPressedBrush", new SolidColorBrush(Tint(background, text, isLight ? 0.24 : 0.36)));
         // A slider's unfilled track is a tint of the plate, its knob the
         // host's white capsule — a shade softer on a dark window — lifted by
         // a soft shadow. Increase Contrast draws the track in the edge colour.

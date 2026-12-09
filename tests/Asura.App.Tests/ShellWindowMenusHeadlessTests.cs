@@ -46,7 +46,7 @@ public sealed class ShellWindowMenusHeadlessTests
             var menu = Assert.IsType<ContextMenu>(tile.ContextMenu);
             var items = menu.Items.OfType<Control>().ToArray();
             Assert.Equal(
-                ["Open", "Edit Workspace…", "Save Workspace Layout", "-", "Terminate Workspace…"],
+                ["Open", "Workspace Settings…", "Save Workspace Layout", "-", "Terminate Workspace…"],
                 items.Select(item => item is Separator ? "-" : (string)((MenuItem)item).Header!),
                 StringComparer.Ordinal);
 
@@ -192,7 +192,7 @@ public sealed class ShellWindowMenusHeadlessTests
 
         // No buttons and no checkmark drawn by hand.
         Assert.All(items, item => Assert.True(item is MenuItem or Separator));
-        Assert.Equal(WorkspaceView.ManageNetworkConnectionsHeader, ((MenuItem)items[^1]).Header);
+        Assert.Equal(WorkspaceView.NetworkSettingsHeader, ((MenuItem)items[^1]).Header);
         Assert.False(((MenuItem)items[0]).IsEnabled);
 
         routes[0].RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));

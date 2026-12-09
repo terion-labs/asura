@@ -559,7 +559,7 @@ public static class BuiltInCommands
 
             // The workspace in front, as its rail tile's menu acts on that
             // tile's workspace. The window reports which of them it can run.
-            DefineSelectionCommand(EditWorkspace, "Edit Workspace…", "Workspaces", CommandContext.Window),
+            DefineSelectionCommand(EditWorkspace, "Workspace Settings…", "Workspaces", CommandContext.Window),
             DefineSelectionCommand(SaveWorkspaceLayout, "Save Workspace Layout", "Workspaces", CommandContext.Window),
             DefineSelectionCommand(TerminateWorkspace, "Terminate Workspace…", "Workspaces", CommandContext.Window),
 

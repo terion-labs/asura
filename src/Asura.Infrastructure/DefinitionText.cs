@@ -60,7 +60,7 @@ internal static class DefinitionText
         "kubernetes-connection" => ("a", "Kubernetes connection"),
         "database-connection" => ("a", "database connection"),
         "quick-terminal-settings" => ("a", "Quick Terminal setting"),
-        "network-connection" => ("a", "network connection"),
+        "network-connection" => ("a", "route"),
         "application-network-settings" => ("a", "network setting"),
         _ => ("an", "item"),
     };

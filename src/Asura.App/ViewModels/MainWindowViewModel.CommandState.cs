@@ -60,7 +60,7 @@ public sealed partial class MainWindowViewModel
 
     /// <summary>
     /// The workspace in front, as the rail lists it: what the Workspace
-    /// menu's Edit Workspace…, Save Workspace Layout and Terminate
+    /// menu's Workspace Settings…, Save Workspace Layout and Terminate
     /// Workspace… act on. A rail tile's menu acts on its own tile instead.
     /// </summary>
     internal LauncherWorkspaceViewModel? FrontWorkspace =>

@@ -59,11 +59,11 @@ public sealed record NetworkCredentialOption(
         NetworkCredentialOptionState.Available =>
             $"{KindLabel} · {PersistenceLabel} · Updated {UpdatedLabel}",
         NetworkCredentialOptionState.Pending =>
-            $"{KindLabel} · Stored when the connection is saved",
+            $"{KindLabel} · Stored when the route is saved",
         NetworkCredentialOptionState.Unavailable => "Missing",
         NetworkCredentialOptionState.MetadataUnavailable => "Details unavailable",
         NetworkCredentialOptionState.Loading =>
-            $"Reading this connection's credentials from {PlatformTerms.SecretStore}…",
+            $"Reading this route's credentials from {PlatformTerms.SecretStore}…",
         _ => throw new ArgumentOutOfRangeException(nameof(State), State, null),
     };
 
@@ -165,7 +165,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
         _id = profile?.Id ?? NetworkConnectionId.New();
         _expectedRevision = expectedRevision;
-        _name = profile?.Name ?? "New network connection";
+        _name = profile?.Name ?? "New route";
         _selectedKind = KindOptions.Single(option =>
             option.Kind == (profile?.ConnectionKind ?? NetworkConnectionKind.Proxy));
         _selectedProxyProtocol = ProxyProtocolOptions[0];
@@ -191,7 +191,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
     public bool IsNew => ExpectedRevision is null;
 
-    public string EditorTitle => IsNew ? "New Network Connection" : "Edit Network Connection";
+    public string EditorTitle => IsNew ? "New Route" : "Edit Route";
 
     /// <summary>
     /// Whether the draft for one credential slot is open. It opens from the
@@ -431,7 +431,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
     public bool HasValidationError => !IsValid;
 
     public string ValidationMessage => TryBuild(out _, out var error)
-        ? "Connection configuration is valid."
+        ? "The route’s settings are valid."
         : error;
 
     /// <summary>
@@ -608,7 +608,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
         return (exception as ArgumentException)?.ParamName switch
         {
-            "name" => (nameof(Name), "Enter a name for this connection."),
+            "name" => (nameof(Name), "Enter a name for this route."),
             "port" => (nameof(Port), "Enter a proxy port between 1 and 65535."),
             "gateway" => (nameof(Gateway), GatewayMessage),
             "controlServer" => (nameof(ControlServer), ControlServerMessage),
@@ -616,8 +616,8 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
             "passwordSecret" => (nameof(Username), "A password needs a username. Enter the username, or remove the password."),
             "value" when SelectedKind.Kind == NetworkConnectionKind.Proxy && !IsUsableHost(Host) =>
                 (nameof(Host), "Enter the proxy’s host name or IP address, without spaces, slashes, or a scheme such as http://."),
-            "value" => (null, "Remove line breaks and other control characters from the connection’s settings."),
-            _ => (null, "Asura can’t use these connection settings. Check each field, then try again."),
+            "value" => (null, "Remove line breaks and other control characters from the route’s settings."),
+            _ => (null, "Asura can’t use these route settings. Check each field, then try again."),
         };
     }
 
@@ -660,7 +660,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
             ExitNode,
             OptionalUri(ControlServer),
             OptionalSecret(AuthKeySecretReference)),
-        _ => throw new InvalidOperationException("Choose a supported network connection type."),
+        _ => throw new InvalidOperationException("Choose a supported route type."),
     };
 
     private int RequirePort()

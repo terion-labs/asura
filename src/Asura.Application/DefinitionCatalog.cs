@@ -710,7 +710,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                 return DefinitionStoreResult<Unit>.Failure(
                     new DefinitionStoreError(
                         DefinitionStoreErrorCode.DependencyConflict,
-                        "Asura's or a workspace's network settings use this connection, so it can't be deleted."));
+                        "The default route or a workspace's network settings use this route, so it can't be deleted."));
             }
 
             var result = key.Kind switch
@@ -1240,7 +1240,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         return policy.Connections.Any(id => !knownIds.Contains(id))
             ? new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "The network settings use a connection that no longer exists. Choose another connection.")
+                "The network settings use a route that no longer exists. Choose another route.")
             : null;
     }
 

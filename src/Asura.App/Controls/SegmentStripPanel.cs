@@ -9,7 +9,7 @@ namespace Asura.App.Controls;
 /// Segments share the width equally whenever the strip has room for that, so
 /// the strip is as stable as the views it switches between. A uniform grid
 /// kept splitting the width equally when it had less room than that, and two
-/// labels of unequal length — "Use App Setting" beside "Custom for This
+/// labels of unequal length — "Use App Default" beside "Custom for This
 /// Workspace" in a 300-point settings column — clipped the longer one while
 /// the shorter one sat in empty space. Short of room, the strip gives every
 /// segment its own width first and shares only what is left over, evening the

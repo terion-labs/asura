@@ -22,7 +22,7 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
         {
             Heading = $"Update the stored password for “{request.ConnectionName}”?",
             Detail = "The replacement password worked.",
-            Notice = "The stored password otherwise stays as it is, and this connection uses the replacement until it disconnects.",
+            Notice = "The stored password otherwise stays as it is, and this route uses the replacement until it disconnects.",
             ConfirmLabel = "Update Password",
             Intent = ConfirmationIntent.Confirm,
         }, cancellationToken);
@@ -33,8 +33,8 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
         _ = await ShowConfirmationAsync(new ConfirmationDialogOptions
         {
             Heading = "Stored Password Not Updated",
-            Detail = $"Asura couldn't update the password for “{request.ConnectionName}”. The connection may have changed while this window was open, or {PlatformTerms.SecretStore} may be locked.",
-            Notice = "The connection stays connected. You can replace the stored password in Settings › Networking.",
+            Detail = $"Asura couldn't update the password for “{request.ConnectionName}”. The route may have changed while this window was open, or {PlatformTerms.SecretStore} may be locked.",
+            Notice = "The route stays connected. You can replace the stored password in Settings › Networking.",
             ConfirmLabel = "OK",
             ShowsCancel = false,
             Intent = ConfirmationIntent.Acknowledge,

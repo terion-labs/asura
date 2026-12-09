@@ -62,7 +62,7 @@ public interface IBrowserRendererViewFactory
         BrowserProfileBinding profile,
         CancellationToken cancellationToken) =>
         ValueTask.FromException<BrowserRendererView>(new NotSupportedException(
-            "This browser can't use a SOCKS proxy. Choose another network connection."));
+            "This browser can't use a SOCKS proxy. Choose another route."));
 }
 
 /// <summary>

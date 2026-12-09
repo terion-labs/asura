@@ -146,6 +146,62 @@ public sealed class NetworkSettingsViewModelTests
         Assert.True(editor.CreatePolicy().IsEnabled);
     }
 
+    /// <summary>
+    /// The Route picker is the whole choice: Direct first, then each offered
+    /// route. Choosing a route turns the policy on, and choosing Direct
+    /// turns it off without forgetting the route it used.
+    /// </summary>
+    [Fact]
+    public void Route_picker_lists_direct_first_and_remembers_the_route_it_left()
+    {
+        var office = Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080));
+        using var editor = new NetworkPolicyEditorViewModel(
+            [office],
+            new NetworkPolicy([office.Id], null, false, false));
+
+        Assert.Equal(["Direct", office.Name], editor.RouteChoices.Select(choice => choice.Name), StringComparer.Ordinal);
+        Assert.True(editor.SelectedRoute!.IsDirect);
+
+        editor.SelectedRoute = editor.RouteChoices[1];
+        Assert.True(editor.IsEnabled);
+        Assert.Equal(office.Id, editor.SelectedConnection?.Id);
+        Assert.Equal(office.Name, editor.SelectedRoute!.Name);
+
+        editor.SelectedRoute = editor.RouteChoices[0];
+        var policy = editor.CreatePolicy();
+        Assert.False(policy.IsEnabled);
+        Assert.Equal(office.Id, policy.SelectedConnectionId);
+        Assert.True(editor.SelectedRoute!.IsDirect);
+
+        // A list being rebuilt clears the picker for a moment.
+        editor.SelectedRoute = null;
+        Assert.True(editor.SelectedRoute!.IsDirect);
+        Assert.False(editor.IsEnabled);
+    }
+
+    /// <summary>A route no longer offered leaves the picker, and the policy goes direct.</summary>
+    [Fact]
+    public void Route_picker_drops_a_route_that_is_no_longer_offered()
+    {
+        var office = Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080));
+        using var editor = new NetworkPolicyEditorViewModel(
+            [office],
+            new NetworkPolicy([office.Id], office.Id, true, false));
+        Assert.Equal(office.Name, editor.SelectedRoute!.Name);
+
+        editor.Connections.Single().IsAvailable = false;
+
+        Assert.Equal(["Direct"], editor.RouteChoices.Select(choice => choice.Name), StringComparer.Ordinal);
+        Assert.True(editor.SelectedRoute!.IsDirect);
+        Assert.False(editor.IsEnabled);
+    }
+
     [Fact]
     public async Task Application_editor_saves_profile_and_policy_with_catalog_revisions()
     {
@@ -224,6 +280,45 @@ public sealed class NetworkSettingsViewModelTests
         Assert.True(reloaded.Policy.KillSwitchEnabled);
     }
 
+    /// <summary>
+    /// Choosing a route while the default is Direct is one change. Saved as
+    /// two, the first save could replace the editor before the route was
+    /// switched on, and the default stayed Direct.
+    /// </summary>
+    [Fact]
+    public async Task Choosing_another_route_from_direct_saves_it_switched_on()
+    {
+        var homeId = new NetworkConnectionId("home-proxy");
+        var office = Store(Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080)), 11);
+        var home = Store(Profile(
+            new NetworkConnectionConfiguration.Proxy(NetworkProxyProtocol.Socks5, "home.example.test", 1080),
+            homeId,
+            "Home proxy"), 11);
+        var storedSettings = Store(new ApplicationNetworkSettings(
+            ApplicationNetworkSettings.DefaultId,
+            ApplicationNetworkSettings.CurrentSchemaVersion,
+            "Application networking",
+            new NetworkPolicy([ProxyId, homeId], ProxyId, false, false)), 12);
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [office, home],
+            ApplicationNetworkSettings = [storedSettings],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+        Assert.True(viewModel.Policy.SelectedRoute!.IsDirect);
+
+        viewModel.Policy.SelectedRoute = viewModel.Policy.RouteChoices.Single(choice =>
+            string.Equals(choice.Name, "Home proxy", StringComparison.Ordinal));
+        await WaitUntilAsync(() => !viewModel.Policy.IsDirty);
+
+        Assert.True(fixture.Proxy.LastSettings!.Policy.IsEnabled);
+        Assert.Equal(homeId, fixture.Proxy.LastSettings.Policy.SelectedConnectionId);
+        Assert.Equal("Home proxy", viewModel.Policy.SelectedRoute!.Name);
+    }
+
     private static async Task WaitUntilAsync(Func<bool> condition)
     {
         var deadline = DateTime.UtcNow.AddSeconds(5);
@@ -292,7 +387,7 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Equal(NetworkCredentialOptionState.Pending, pending.State);
         Assert.Equal("Office WireGuard · Ready to store", pending.DisplayName);
         Assert.Contains(
-            "Stored when the connection is saved",
+            "Stored when the route is saved",
             pending.Detail,
             StringComparison.Ordinal);
         Assert.True(await viewModel.SaveProfileAsync(CancellationToken.None));
@@ -516,7 +611,7 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Empty(runtime.Requests);
         Assert.Null(runtime.LastSession);
         Assert.Empty(vault.Proxy.CreateRequests);
-        Assert.Equal(expectedSuccess ? "Connection already active" : "Connect in a workspace first",
+        Assert.Equal(expectedSuccess ? "Route already connected" : "Connect in a workspace first",
             viewModel.ProfileTestStatus);
     }
 
@@ -582,7 +677,7 @@ public sealed class NetworkSettingsViewModelTests
         Assert.Null(fixture.Proxy.LastProfile);
         Assert.Equal("Host provider ready", viewModel.ProfileTestStatus);
         Assert.Equal(
-            "The host VPN session and local route are ready. Isolated workspace attachment is verified when the connection is selected in a workspace.",
+            "The host VPN session is ready. Isolated workspace attachment is verified when the route is selected in a workspace.",
             viewModel.ProfileTestDetail);
         Assert.False(viewModel.ProfileTestHasError);
 
@@ -686,7 +781,7 @@ public sealed class NetworkSettingsViewModelTests
         };
 
         Assert.Equal(nameof(editor.Name), editor.InvalidFieldName);
-        Assert.Equal("Enter a name for this connection.", editor.ValidationMessage);
+        Assert.Equal("Enter a name for this route.", editor.ValidationMessage);
     }
 
     [Fact]
@@ -871,6 +966,71 @@ public sealed class NetworkSettingsViewModelTests
         Assert.True(settings.TryBeginEdit(workspace.Id, out _, out _));
         Assert.False(settings.Editor!.OverridesNetworkSettings);
         Assert.Null(settings.Editor.CreateSaveRequest().Definition.NetworkOverride);
+    }
+
+    /// <summary>
+    /// The page that owns the shared routes and the default has to answer
+    /// "who is affected if I change this?": each route says who sends traffic
+    /// through it, and the default names the workspaces it does not reach.
+    /// </summary>
+    [Fact]
+    public void Routes_say_who_uses_them_and_the_default_names_the_workspaces_it_does_not_reach()
+    {
+        var first = Profile(new NetworkConnectionConfiguration.Proxy(
+            NetworkProxyProtocol.Socks5,
+            "proxy.example.test",
+            1080));
+        var second = Profile(
+            new NetworkConnectionConfiguration.Proxy(
+                NetworkProxyProtocol.Http,
+                "second.example.test",
+                8080),
+            new NetworkConnectionId("second-proxy"),
+            "Second proxy");
+        static WorkspaceDefinition Named(string id, string name, NetworkPolicy? networkOverride) => new(
+            new WorkspaceId(id),
+            WorkspaceDefinition.CurrentSchemaVersion,
+            name,
+            null,
+            null,
+            [],
+            networkOverride: networkOverride);
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [Store(first, 2), Store(second, 3)],
+            ApplicationNetworkSettings =
+            [
+                Store(new ApplicationNetworkSettings(
+                    ApplicationNetworkSettings.DefaultId,
+                    ApplicationNetworkSettings.CurrentSchemaVersion,
+                    "Application networking",
+                    new NetworkPolicy([first.Id, second.Id], first.Id, true, false)), 4),
+            ],
+            Workspaces =
+            [
+                Store(Named("plain", "Plain", null), 1),
+                // Chosen but switched to Direct: it carries no traffic.
+                Store(Named("lab", "Lab", new NetworkPolicy([second.Id], second.Id, false, false)), 1),
+                Store(Named("field", "Field", new NetworkPolicy([second.Id], second.Id, true, true)), 1),
+            ],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+
+        var routes = viewModel.Profiles.ToDictionary(profile => profile.Id);
+        Assert.Equal("Default route", routes[first.Id].Usage);
+        Assert.EndsWith(" · Default route", routes[first.Id].Detail, StringComparison.Ordinal);
+        Assert.Equal("Used by Field", routes[second.Id].Usage);
+        Assert.True(viewModel.HasWorkspacesWithOwnSettings);
+        Assert.Equal(
+            ["Field", "Lab"],
+            viewModel.WorkspacesWithOwnSettings.Select(link => link.Name),
+            StringComparer.Ordinal);
+        Assert.All(
+            viewModel.WorkspacesWithOwnSettings,
+            link => Assert.Equal(WorkspaceSettingsSection.Network, link.Section));
+        Assert.Equal(
+            "Open Field's Network settings",
+            viewModel.WorkspacesWithOwnSettings[0].AccessibleName);
     }
 
     private static NetworkConnectionProfile Profile(

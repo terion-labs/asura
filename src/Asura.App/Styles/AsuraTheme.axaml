@@ -805,15 +805,6 @@
     <Setter Property="VerticalContentAlignment" Value="Center" />
   </Style>
 
-  <!-- A field's focus ring is drawn outside it. A text box and its
-       validation frame clip to their bounds, which cut the ring down to the
-       four slivers between the rounded field and its box: a rough outline
-       with chopped corners. They let it through; the text is still clipped
-       by the field's own scroller. -->
-  <Style Selector="TextBox, TextBox /template/ DataValidationErrors, NumericUpDown /template/ DataValidationErrors, NumericUpDown /template/ ButtonSpinner, NumericUpDown /template/ ButtonSpinner /template/ DataValidationErrors">
-    <Setter Property="ClipToBounds" Value="False" />
-  </Style>
-
   <Style Selector="TextBox[AcceptsReturn=True]">
     <Setter Property="VerticalContentAlignment" Value="Top" />
   </Style>
@@ -912,15 +903,20 @@
     <Setter Property="BorderBrush" Value="{DynamicResource ShellAccentBrush}" />
   </Style>
 
-  <!-- The focused field carries the platform's accent halo, as macOS draws its
-       focus ring. The shadow sits on the template border that owns the field's
-       shape, so the halo follows the corner radius. -->
+  <!-- The focused field carries its focus band inside its own edge: the
+       border turns the focus colour and a point more of it stands inside,
+       two points in all. Drawn outside, as macOS draws its ring, the band
+       was cut wherever a parent clipped at the field's edge, which a labeled
+       field, a list and a toolbar all do, and it would have drawn over a
+       pinned header once the focused field scrolled under it. The shadow
+       sits on the template border that owns the field's shape, so the band
+       follows the corner radius. -->
   <Style Selector="TextBox:focus /template/ Border#PART_BorderElement">
-    <Setter Property="BoxShadow" Value="{DynamicResource ShellFocusRingShadow}" />
+    <Setter Property="BoxShadow" Value="{DynamicResource ShellFieldFocusRingShadow}" />
     <Setter Property="Background" Value="{Binding $parent[TextBox].Background}" />
-    <!-- Fluent thickens a focused field's border to two points. Under the
-         halo that drew a second band with its own corners, and the halo's
-         poked past them: a rough double outline notched at every corner. -->
+    <!-- Fluent thickens a focused field's border to two points, which
+         moves the text a point. The band is the shadow's; the border keeps
+         its width. -->
     <Setter Property="BorderThickness" Value="{Binding $parent[TextBox].BorderThickness}" />
   </Style>
 
@@ -2425,14 +2421,16 @@
     <Setter Property="BoxShadow" Value="{DynamicResource ShellFocusRingOnAccentShadow}" />
   </Style>
 
-  <Style Selector="CheckBox:focus-visible /template/ Border#NormalRectangle, RadioButton:focus-visible /template/ Border#RootBorder, TabItem:focus-visible /template/ Border#PART_LayoutRoot, ComboBox:focus-visible /template/ Border#Background, Expander /template/ ToggleButton:focus-visible /template/ Border#DisclosureHighlight, Slider:focus-visible /template/ Thumb /template/ Border">
+  <Style Selector="CheckBox:focus-visible /template/ Border#NormalRectangle, RadioButton:focus-visible /template/ Border#RootBorder, TabItem:focus-visible /template/ Border#PART_LayoutRoot, Expander /template/ ToggleButton:focus-visible /template/ Border#DisclosureHighlight, Slider:focus-visible /template/ Thumb /template/ Border">
     <Setter Property="BoxShadow" Value="{DynamicResource ShellFocusRingShadow}" />
   </Style>
 
-  <!-- A number field is one rounded surface around an inner text box, and it
-       is the surface that wears the ring — on any focus, as a text field does. -->
-  <Style Selector="NumericUpDown:focus-within /template/ ButtonSpinner#PART_Spinner /template/ Border">
-    <Setter Property="BoxShadow" Value="{DynamicResource ShellFocusRingShadow}" />
+  <!-- A field wears the band inside its edge, as a text box does. A number
+       field is one rounded surface around an inner text box, and it is the
+       surface that wears it, on any focus. A pop-up button wears it when
+       focus came from the keyboard. -->
+  <Style Selector="NumericUpDown:focus-within /template/ ButtonSpinner#PART_Spinner /template/ Border, ComboBox:focus-visible /template/ Border#Background">
+    <Setter Property="BoxShadow" Value="{DynamicResource ShellFieldFocusRingShadow}" />
   </Style>
 
   <!-- The shell's own templates name their shape part differently; the ring is

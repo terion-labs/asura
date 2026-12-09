@@ -21,7 +21,7 @@ public sealed class DefinitionEditSessionViewModelTests
             "Production workspace");
 
         Assert.True(editor.HasSession);
-        Assert.Equal("Edit Workspace", editor.EditorTitle);
+        Assert.Equal("Workspace Settings", editor.EditorTitle);
         Assert.Equal("Operations", editor.EditorName);
         Assert.Equal("Production workspace", editor.EditorDescription);
 

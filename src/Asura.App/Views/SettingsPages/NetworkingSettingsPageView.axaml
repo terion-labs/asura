@@ -9,46 +9,39 @@
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia">
   <!--
-    Two things live here: the route the application uses unless a workspace
-    says otherwise, and the connections any route can be built from. Editing a
-    connection is a dialog, like every other definition editor, so the page
-    stays a page.
+    Two things live here: the route every workspace uses unless it says
+    otherwise, and the saved routes any workspace can be offered. Editing a
+    route is a dialog, like every other definition editor, so the page stays a
+    page.
   -->
   <StackPanel Classes="SettingsPage">
       <components:ErrorNoticesView DataContext="{Binding ErrorNotices}" />
     <components:SettingsPageHeader
         Heading="Networking"
-        Description="Route application and workspace traffic through reusable proxy or VPN connections." />
+        Description="Send workspace traffic through a saved proxy or VPN. Routes are shared by all workspaces; each workspace follows the default below or chooses its own." />
 
     <controls:SettingsGroup
-        Heading="Application default"
-        Description="Workspaces follow this route unless their own settings replace it."
+        Heading="Default for workspaces"
+        Description="Every workspace uses this unless its own settings replace it."
         ControlWidth="320">
+      <!-- One choice, not a switch and a picker: Direct is the first route
+           in the list, and choosing it keeps the route used before it. -->
       <controls:SettingRow
-          Label="Use a network connection"
-          Description="Off connects directly and keeps the chosen connection for later.">
-        <ToggleSwitch
-            IsChecked="{Binding Policy.IsEnabled, Mode=TwoWay}"
-            IsEnabled="{Binding Policy.CanEnable}"
-            AutomationProperties.Name="Use an application network connection" />
-      </controls:SettingRow>
-      <controls:SettingRow
-          Label="Active connection"
-          Description="Used by application traffic and by every workspace that follows the default.">
+          Label="Route"
+          Description="Direct uses this computer's own network.">
         <ComboBox
-            ItemsSource="{Binding Policy.AvailableConnections}"
-            SelectedItem="{Binding Policy.SelectedConnection, Mode=TwoWay}"
-            IsEnabled="{Binding Policy.HasAvailableConnections}"
-            AutomationProperties.Name="Application network connection">
-          <!-- The button shows the connection's name alone, as a pop-up
-               button does; the menu says what kind each one is. -->
+            ItemsSource="{Binding Policy.RouteChoices}"
+            SelectedItem="{Binding Policy.SelectedRoute, Mode=TwoWay}"
+            AutomationProperties.Name="Default route">
+          <!-- The button shows the route's name alone, as a pop-up button
+               does; the menu says what kind each one is. -->
           <ComboBox.SelectionBoxItemTemplate>
-            <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
+            <DataTemplate x:DataType="vm:NetworkRouteChoiceViewModel">
               <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
             </DataTemplate>
           </ComboBox.SelectionBoxItemTemplate>
           <ComboBox.ItemTemplate>
-            <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
+            <DataTemplate x:DataType="vm:NetworkRouteChoiceViewModel">
               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                 <TextBlock VerticalAlignment="Center" Classes="MiddleTruncated" Text="{Binding Name}" />
                 <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding KindLabel}" />
@@ -59,10 +52,33 @@
       </controls:SettingRow>
       <controls:SettingRow
           Label="Kill switch"
-          Description="Block Asura-routed traffic when the connection fails instead of falling back to a direct route. Programs that ignore proxy settings aren’t held back; isolate a workspace when every process must be.">
+          Description="Block routed traffic when the route fails instead of connecting directly. Programs that ignore proxy settings aren’t held back; isolate a workspace when every process must be.">
         <ToggleSwitch
             IsChecked="{Binding Policy.KillSwitchEnabled, Mode=TwoWay}"
-            AutomationProperties.Name="Application network kill switch" />
+            AutomationProperties.Name="Default kill switch" />
+      </controls:SettingRow>
+      <!-- Who the default does not reach, by name: each leads to that
+           workspace's own settings. The plate's last row, so the links are
+           reached in the rows' order. -->
+      <controls:SettingRow
+          Label="Workspaces with their own settings"
+          Description="These keep network settings of their own, so changes here don’t reach them."
+          IsVisible="{Binding HasWorkspacesWithOwnSettings}">
+        <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnSettings}">
+          <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+              <WrapPanel HorizontalAlignment="Right" />
+            </ItemsPanelTemplate>
+          </ItemsControl.ItemsPanel>
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+              <Button
+                  Classes="TextButton Accent"
+                  Content="{Binding Name}"
+                  AutomationProperties.Name="{Binding AccessibleName}" />
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
       </controls:SettingRow>
       <!-- Every choice here applies as it is made. A route that can't apply
            yet says why under it rather than waiting behind a Save button. -->
@@ -74,7 +90,7 @@
               Text="{Binding Policy.Summary}"
               TextWrapping="Wrap"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Application network route" />
+              AutomationProperties.Name="Default route" />
           <Grid
               ColumnDefinitions="Auto,*"
               ColumnSpacing="{DynamicResource ShellSpaceXs}"
@@ -91,15 +107,15 @@
                 Text="{Binding PolicyValidationMessage}"
                 TextWrapping="Wrap"
                 AutomationProperties.LiveSetting="Polite"
-                AutomationProperties.Name="Application network route problem" />
+                AutomationProperties.Name="Default route problem" />
           </Grid>
         </StackPanel>
       </controls:SettingsGroup.Footer>
     </controls:SettingsGroup>
 
     <controls:SettingsGroup
-        Heading="Network connections"
-        Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}Saved proxy and VPN connections. Credentials stay in {0}.}">
+        Heading="Routes"
+        Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Saved proxies and VPNs, shared by all workspaces. Credentials stay in {0}.'}">
 
       <!-- The status line shows only while there is one and no error
            notice stands in for it. An empty wrapper would still take a
@@ -119,21 +135,21 @@
       <controls:Callout
           Tone="Notice"
           Glyph="ArrowRouting"
-          Title="No network connections yet"
-          Text="Create a proxy or VPN connection, then choose it as the application default or offer it to a workspace."
+          Title="No routes yet"
+          Text="Add a proxy or VPN, then choose it as the default or offer it to a workspace."
           IsVisible="{Binding HasNoProfiles}" />
 
-      <!-- The Mac list pattern: select a connection, then – below the
+      <!-- The Mac list pattern: select a route, then – below the
            list, its context menu, or Delete removes it; + adds one. -->
       <StackPanel>
           <ListBox
               x:Name="ProfileList"
               Classes="Rows Separated"
               ItemsSource="{Binding Profiles}"
-              AutomationProperties.Name="Network connections">
+              AutomationProperties.Name="Routes">
             <ListBox.ItemTemplate>
               <DataTemplate x:DataType="vm:NetworkConnectionProfileItemViewModel">
-                <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Summary}">
+                <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Detail}">
                   <controls:ListItem.ContextMenu>
                     <ContextMenu>
                       <MenuItem Header="Edit…" Click="OnEditProfileClick" />
@@ -168,8 +184,8 @@
                   x:Name="AddProfileButton"
                   Classes="IconButton"
                   Click="OnAddProfileClick"
-                  ToolTip.Tip="New connection…"
-                  AutomationProperties.Name="Create a network connection">
+                  ToolTip.Tip="New route…"
+                  AutomationProperties.Name="Add a route">
                 <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Button>
               <Button
@@ -177,8 +193,8 @@
                   Classes="IconButton"
                   Click="OnDeleteProfileClick"
                   IsEnabled="False"
-                  ToolTip.Tip="Delete connection…"
-                  AutomationProperties.Name="Delete selected network connection">
+                  ToolTip.Tip="Delete route…"
+                  AutomationProperties.Name="Delete selected route">
                 <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Button>
             </StackPanel>

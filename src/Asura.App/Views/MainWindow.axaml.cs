@@ -621,11 +621,30 @@ public sealed partial class MainWindow : Window
         if (ViewModel.RuntimeWorkspace is { } runtime
             && ViewModel.TryGetWorkspaceDefinitionId(runtime.Id, out var workspaceId))
         {
-            await EditWorkspaceAsync(workspaceId);
+            await EditWorkspaceAsync(workspaceId, WorkspaceSettingsSection.Ai);
             return;
         }
 
         NavigateToSettings(SettingsPage.Agent);
+    }
+
+    /// <summary>
+    /// Network Settings… in a workspace's title bar: that workspace's own
+    /// Network tab, which says whether it follows the app default and leads
+    /// to it. A workspace that was never saved has only the app's settings.
+    /// </summary>
+    private async void OnWorkspaceNetworkSettingsClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        _ = e;
+        if (ViewModel.RuntimeWorkspace is { } runtime
+            && ViewModel.TryGetWorkspaceDefinitionId(runtime.Id, out var workspaceId))
+        {
+            await EditWorkspaceAsync(workspaceId, WorkspaceSettingsSection.Network);
+            return;
+        }
+
+        await RequestSettingsPageAsync(SettingsPage.Networking);
     }
 
     private async void OnExportDefinitionsClick(object? sender, RoutedEventArgs e)
@@ -1492,7 +1511,7 @@ public sealed partial class MainWindow : Window
     }
 
     /// <summary>
-    /// Edit Workspace… from Settings, the launcher or a rail tile's menu:
+    /// Workspace Settings… from Settings, the launcher or a rail tile's menu:
     /// the editor window for that workspace.
     /// </summary>
     private async void OnEditWorkspaceClick(object? sender, RoutedEventArgs e)

@@ -514,7 +514,7 @@ public sealed class HostUserspaceVpnTransportTests
         Assert.Equal("Signed in to tailnet “personal@example.com”.", await ConnectToAsync("personal@example.com"));
         Assert.Equal("Signed in to tailnet “personal@example.com”.", await ConnectToAsync("personal@example.com"));
         Assert.Equal(
-            "Signed in to tailnet “example-org”, not “personal@example.com”, which this connection used before.",
+            "Signed in to tailnet “example-org”, not “personal@example.com”, which this route used before.",
             await ConnectToAsync("example-org"));
     }
 

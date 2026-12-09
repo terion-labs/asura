@@ -15,7 +15,7 @@
   <!--
     The editor for one proxy or VPN definition. It is a dialog like every other
     definition editor, rather than a card appended to the bottom of the
-    Networking page: the page is where connections are listed and chosen, and
+    Networking page: the page is where routes are listed and chosen, and
     a form that appears below the list is a form nobody is looking at.
   -->
   <controls:DialogShell
@@ -30,12 +30,12 @@
             Click="OnTestProfileClick"
             Content="{Binding ProfileTestActionLabel}"
             IsEnabled="{Binding CanTestProfile}"
-            AutomationProperties.Name="Test the network connection" />
+            AutomationProperties.Name="Test the route" />
         <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
         <Button
             Classes="PrimaryButton"
             Click="OnSaveProfileClick"
-            Content="Save Connection"
+            Content="Save Route"
             IsDefault="True"
             IsEnabled="{Binding ProfileEditor.IsDirty}" />
       </StackPanel>
@@ -69,14 +69,14 @@
               <TextBox
                   Text="{Binding Name, Mode=TwoWay}"
                   PlaceholderText="Office VPN"
-                  AutomationProperties.Name="Network connection name" />
+                  AutomationProperties.Name="Route name" />
             </controls:LabeledField>
             <controls:LabeledField Grid.Column="1" Label="Type" Hint="{Binding KindDescription}">
               <ComboBox
                   HorizontalAlignment="Stretch"
                   ItemsSource="{Binding KindOptions}"
                   SelectedItem="{Binding SelectedKind, Mode=TwoWay}"
-                  AutomationProperties.Name="Network connection type">
+                  AutomationProperties.Name="Route type">
                 <ComboBox.ItemTemplate>
                   <DataTemplate x:DataType="vm:NetworkConnectionKindOption">
                     <TextBlock Text="{Binding DisplayName}" />
@@ -124,7 +124,7 @@
               <components:NetworkCredentialPicker
                   Grid.Column="1"
                   Label="Password"
-                  Hint="A stored password, or a prompt each time the connection starts."
+                  Hint="A stored password, or a prompt each time the route connects."
                   ItemsSource="{Binding PasswordCredentialOptions}"
                   SelectedItem="{Binding SelectedPasswordCredential, Mode=TwoWay}"
                   Error="{Binding SelectedPasswordCredential.Problem, FallbackValue={x:Null}}"
@@ -156,7 +156,7 @@
               <components:NetworkCredentialPicker
                   Grid.Column="1"
                   Label="Password"
-                  Hint="Optional. Without a stored password you are prompted on each connection."
+                  Hint="Optional. Without a stored password you are prompted each time the route connects."
                   ItemsSource="{Binding PasswordCredentialOptions}"
                   SelectedItem="{Binding SelectedPasswordCredential, Mode=TwoWay}"
                   Error="{Binding SelectedPasswordCredential.Problem, FallbackValue={x:Null}}"
@@ -187,7 +187,7 @@
               <components:NetworkCredentialPicker
                   Grid.Column="1"
                   Label="Password"
-                  Hint="A stored password, or a prompt each time the connection starts."
+                  Hint="A stored password, or a prompt each time the route connects."
                   ItemsSource="{Binding PasswordCredentialOptions}"
                   SelectedItem="{Binding SelectedPasswordCredential, Mode=TwoWay}"
                   Error="{Binding SelectedPasswordCredential.Problem, FallbackValue={x:Null}}"
@@ -273,9 +273,9 @@
               <Button
                   Classes="PrimaryButton"
                   Click="OnStoreCredentialClick"
-                  Content="Add to Connection"
+                  Content="Add to Route"
                   IsEnabled="{Binding CanStore}"
-                  AutomationProperties.Name="Add the credential to the connection" />
+                  AutomationProperties.Name="Add the credential to the route" />
               <Button
                   Classes="TextButton"
                   Click="OnCancelCredentialDraftClick"
@@ -293,7 +293,7 @@
           Title="{Binding ProfileTestStatus}"
           Text="{Binding ProfileTestDetail}"
           IsVisible="{Binding HasProfileTestResult}"
-          AutomationProperties.Name="Network connection test result" />
+          AutomationProperties.Name="Route test result" />
       </Border>
     </StackPanel>
   </controls:DialogShell>

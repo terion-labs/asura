@@ -223,7 +223,7 @@ public sealed partial class WorkspaceView : UserControl
     public event EventHandler<RoutedEventArgs>? TerminateWorkspaceRequested;
     public event EventHandler<RoutedEventArgs>? SaveWorkspaceLayoutRequested;
 
-    /// <summary>Edit Workspace… from a rail tile's menu; the sender carries the workspace.</summary>
+    /// <summary>Workspace Settings… from a rail tile's menu; the sender carries the workspace.</summary>
     public event EventHandler<RoutedEventArgs>? EditWorkspaceRequested;
 
     private void OnEditWorkspaceClick(object? sender, RoutedEventArgs e) =>

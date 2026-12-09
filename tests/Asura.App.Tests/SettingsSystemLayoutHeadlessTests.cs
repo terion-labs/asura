@@ -130,10 +130,10 @@ public sealed class SettingsSystemLayoutHeadlessTests
             // same family of colour for pages of the same kind.
             string[] tiles =
             [
-                "Graphite", "Green", "Sky", "Blue", "Gray",
+                "Graphite", "Green", "Gray", "Red",
+                "Sky", "Blue", "Purple",
                 "Sky", "Blue", "DarkGray", "DarkGray", "Orange",
-                "Red", "Gray", "Gray",
-                "Purple", "Gray",
+                "Gray", "Gray", "Gray",
             ];
             var white = Brush(settings, "ShellSettingsTileGlyphBrush");
             for (var index = 0; index < items.Length; index++)
@@ -155,14 +155,29 @@ public sealed class SettingsSystemLayoutHeadlessTests
                 Assert.Equal(9, tile.TranslatePoint(default, row)!.Value.X, precision: 0);
             }
 
-            // Logical groups of pages stand 12 further apart.
-            foreach (var start in new[] { "FilesNavigationItem", "NotificationsNavigationItem", "AgentNavigationItem" })
+            // Each group stands under its name: 14 below the group before
+            // it, 4 above its own first page, on the tiles' edge.
+            foreach (var (name, start) in new[]
             {
+                ("SharedNavigationHeader", "ConnectionsNavigationItem"),
+                ("PanelsNavigationHeader", "FilesNavigationItem"),
+                ("AsuraNavigationHeader", "SecretsNavigationItem"),
+            })
+            {
+                var header = view.FindControl<TextBlock>(name)!;
                 var item = view.FindControl<ShellNavigationItem>(start)!;
-                Assert.Contains("GroupStart", item.Classes, StringComparer.Ordinal);
                 var index = Array.IndexOf(items, item);
-                Assert.Equal(12, item.Bounds.Top - items[index - 1].Bounds.Bottom, precision: 0);
+                Assert.Equal(14, header.Bounds.Top - items[index - 1].Bounds.Bottom, precision: 0);
+                Assert.Equal(4, item.Bounds.Top - header.Bounds.Bottom, precision: 0);
+                Assert.Equal(
+                    Part<Border>(item, "NavigationTile").TranslatePoint(default, sidebar)!.Value.X,
+                    header.TranslatePoint(default, sidebar)!.Value.X,
+                    precision: 0);
             }
+
+            Assert.Equal(
+                "Shared by All Workspaces",
+                view.FindControl<TextBlock>("SharedNavigationHeader")!.Text);
 
             Assert.Equal(0, items[1].Bounds.Top - items[0].Bounds.Bottom, precision: 0);
 
@@ -454,9 +469,10 @@ public sealed class SettingsSystemLayoutHeadlessTests
     }
 
     /// <summary>
-    /// The search field is a capsule and so is its focus ring: its corners
-    /// are half its height on the part that wears the ring, and nothing
-    /// between that part and the sidebar clips the ring to the field's box.
+    /// The search field is a capsule and so is its focus band: its corners
+    /// are half its height on the part that wears the band, and the band is
+    /// drawn inside that part's edge, where nothing between it and the
+    /// sidebar can cut it to the field's box.
     /// </summary>
     [Fact]
     public async Task The_search_fields_focus_ring_is_a_whole_capsule()
@@ -472,12 +488,9 @@ public sealed class SettingsSystemLayoutHeadlessTests
             Assert.Equal(28, frame.Bounds.Height);
             Assert.Equal(new CornerRadius(14), frame.CornerRadius);
             Assert.Equal(new CornerRadius(14), search.CornerRadius);
-            Assert.NotEqual(default, frame.BoxShadow);
-            var sidebar = view.FindControl<Border>("SettingsSidebar")!;
-            foreach (var clip in frame.GetVisualAncestors().OfType<Control>().TakeWhile(ancestor => !ReferenceEquals(ancestor, sidebar)))
-            {
-                Assert.False(clip.ClipToBounds, $"{clip.GetType().Name} {clip.Name} cuts the ring to the field's box.");
-            }
+            Assert.Equal(1, frame.BoxShadow.Count);
+            Assert.True(frame.BoxShadow[0].IsInset);
+            Assert.Equal(App.FieldFocusRingWidth, frame.BoxShadow[0].Spread);
 
             return Task.CompletedTask;
         });

@@ -62,9 +62,17 @@
     <Style Selector=":is(Window).settings-translucent Border#SettingsSidebar">
       <Setter Property="Background" Value="Transparent" />
     </Style>
-    <!-- Logical groups of pages stand a little apart, as the host's do. -->
-    <Style Selector="StackPanel#SettingsNavigation > components|ShellNavigationItem.GroupStart">
-      <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarGroupInset}" />
+    <!-- Logical groups of pages stand a little apart, as the host's do,
+         each under its name. -->
+    <Style Selector="StackPanel#SettingsNavigation > TextBlock.SidebarGroupHeader">
+      <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarGroupHeaderInset}" />
+      <Setter Property="FontSize" Value="{DynamicResource ShellFontSize11}" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+      <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+    <Style Selector="StackPanel#SettingsNavigation > TextBlock.SidebarGroupHeader.First">
+      <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarFirstGroupHeaderInset}" />
     </Style>
 
   </UserControl.Styles>
@@ -106,6 +114,15 @@
               Margin="{DynamicResource ShellSettingsSidebarInset}"
               KeyDown="OnSettingsNavigationKeyDown"
               AutomationProperties.Name="Settings pages">
+            <!-- The pages stand in named groups. The second is what every
+                 workspace draws on: saved connections, routes and AI
+                 providers are kept once, and a workspace's own settings
+                 choose among them. A search lists pages without the groups. -->
+            <TextBlock
+                x:Name="GeneralNavigationHeader"
+                Classes="SidebarGroupHeader First"
+                Text="General"
+                AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="AppearanceNavigationItem"
                 AutomationName="Appearance"
@@ -123,6 +140,27 @@
                 IsActive="{Binding IsWorkspaceSettingsVisible}"
                 Label="Workspaces &amp; Screens" />
             <components:ShellNavigationItem
+                x:Name="KeybindingsNavigationItem"
+                AutomationName="Keyboard Shortcuts"
+                Click="OnKeybindingSettingsClick"
+                Icon="Keyboard"
+                TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
+                IsActive="{Binding IsKeybindingSettingsVisible}"
+                Label="Keyboard Shortcuts" />
+            <components:ShellNavigationItem
+                x:Name="NotificationsNavigationItem"
+                AutomationName="Notifications"
+                Click="OnNotificationSettingsClick"
+                Icon="Alert"
+                TileBrush="{DynamicResource ShellSettingsTileRedBrush}"
+                IsActive="{Binding IsNotificationSettingsVisible}"
+                Label="Notifications" />
+            <TextBlock
+                x:Name="SharedNavigationHeader"
+                Classes="SidebarGroupHeader"
+                Text="Shared by All Workspaces"
+                AutomationProperties.HeadingLevel="2" />
+            <components:ShellNavigationItem
                 x:Name="ConnectionsNavigationItem"
                 AutomationName="Connections"
                 Click="OnConnectionSettingsClick"
@@ -139,16 +177,20 @@
                 IsActive="{Binding IsNetworkingSettingsVisible}"
                 Label="Networking" />
             <components:ShellNavigationItem
-                x:Name="KeybindingsNavigationItem"
-                AutomationName="Keyboard Shortcuts"
-                Click="OnKeybindingSettingsClick"
-                Icon="Keyboard"
-                TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
-                IsActive="{Binding IsKeybindingSettingsVisible}"
-                Label="Keyboard Shortcuts" />
+                x:Name="AgentNavigationItem"
+                AutomationName="AI"
+                Click="OnAgentSettingsClick"
+                Icon="Bot"
+                TileBrush="{DynamicResource ShellSettingsTilePurpleBrush}"
+                IsActive="{Binding IsAgentSettingsVisible}"
+                Label="AI" />
+            <TextBlock
+                x:Name="PanelsNavigationHeader"
+                Classes="SidebarGroupHeader"
+                Text="Panels"
+                AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="FilesNavigationItem"
-                Classes="GroupStart"
                 AutomationName="Files &amp; Transfers"
                 Click="OnFilesSettingsClick"
                 Icon="Folder"
@@ -187,15 +229,11 @@
                 TileBrush="{DynamicResource ShellSettingsTileOrangeBrush}"
                 IsActive="{Binding IsGitSettingsVisible}"
                 Label="Git" />
-            <components:ShellNavigationItem
-                x:Name="NotificationsNavigationItem"
-                Classes="GroupStart"
-                AutomationName="Notifications"
-                Click="OnNotificationSettingsClick"
-                Icon="Alert"
-                TileBrush="{DynamicResource ShellSettingsTileRedBrush}"
-                IsActive="{Binding IsNotificationSettingsVisible}"
-                Label="Notifications" />
+            <TextBlock
+                x:Name="AsuraNavigationHeader"
+                Classes="SidebarGroupHeader"
+                Text="Asura"
+                AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="SecretsNavigationItem"
                 AutomationName="Security &amp; Secrets"
@@ -212,15 +250,6 @@
                 TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
                 IsActive="{Binding IsDiagnosticsSettingsVisible}"
                 Label="Data &amp; Diagnostics" />
-            <components:ShellNavigationItem
-                x:Name="AgentNavigationItem"
-                Classes="GroupStart"
-                AutomationName="AI"
-                Click="OnAgentSettingsClick"
-                Icon="Bot"
-                TileBrush="{DynamicResource ShellSettingsTilePurpleBrush}"
-                IsActive="{Binding IsAgentSettingsVisible}"
-                Label="AI" />
             <components:ShellNavigationItem
                 x:Name="AboutNavigationItem"
                 AutomationName="About"
@@ -254,7 +283,7 @@
         <Grid
             Margin="{DynamicResource ShellSettingsTitleBandInset}"
             VerticalAlignment="Center"
-            ColumnDefinitions="Auto,*"
+            ColumnDefinitions="Auto,Auto,*"
             ColumnSpacing="{DynamicResource ShellSpaceMd}">
           <Border
               x:Name="SettingsHistoryCapsule"
@@ -284,9 +313,34 @@
               </Button>
             </StackPanel>
           </Border>
+          <!-- While an item is shown in a page's place — a workspace's
+               settings, the Layout Designer, a connection being edited — the
+               page it belongs to leads the title, and goes back to it. -->
+          <StackPanel
+              x:Name="SettingsBreadcrumb"
+              Grid.Column="1"
+              Margin="{DynamicResource ShellSettingsTitleInset}"
+              VerticalAlignment="Center"
+              Orientation="Horizontal"
+              Spacing="{DynamicResource ShellSpaceSm}"
+              IsVisible="False"
+              WindowDecorationProperties.ElementRole="User">
+            <Button
+                x:Name="SettingsParentPageButton"
+                Classes="TextButton"
+                Padding="0"
+                VerticalAlignment="Center"
+                FontSize="{DynamicResource ShellFontSize15}"
+                Click="OnSettingsBackClick" />
+            <icons:SymbolIcon
+                VerticalAlignment="Center"
+                Symbol="ChevronRight"
+                FontSize="{DynamicResource ShellIconSizeXs}"
+                Foreground="{DynamicResource ShellMutedBrush}" />
+          </StackPanel>
           <TextBlock
               x:Name="SettingsPageTitle"
-              Grid.Column="1"
+              Grid.Column="2"
               Margin="{DynamicResource ShellSettingsTitleInset}"
               VerticalAlignment="Center"
               FontSize="{DynamicResource ShellFontSize15}"
@@ -430,6 +484,23 @@
                                   <TextBlock VerticalAlignment="Center" Text="Isolated" />
                                 </StackPanel>
                               </controls:StatusChip>
+                              <!-- What it does not take from the app's
+                                   settings, so the list answers "which
+                                   workspaces are different?" at a glance. -->
+                              <controls:StatusChip
+                                  Shape="Rounded"
+                                  Tone="Default"
+                                  Content="Custom network"
+                                  ToolTip.Tip="Has network settings of its own instead of the app default"
+                                  IsVisible="{Binding HasOwnNetworkSettings}"
+                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} has its own network settings}" />
+                              <controls:StatusChip
+                                  Shape="Rounded"
+                                  Tone="Default"
+                                  Content="Custom AI"
+                                  ToolTip.Tip="Has AI settings of its own instead of the app default"
+                                  IsVisible="{Binding HasOwnAiSettings}"
+                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} has its own AI settings}" />
                               <Button Classes="SecondaryButton" Click="OnEditWorkspaceClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit workspace {0}}" />
                             </StackPanel>
                           </controls:ListItem.Trailing>
@@ -579,7 +650,9 @@
                    below the list, its context menu, or Delete removes it,
                    with Undo. Edit… stays on the row, and a double-click
                    edits too. The filter narrows the list in place. -->
-              <controls:SettingsGroup Heading="Saved connections">
+              <controls:SettingsGroup
+                  Heading="Saved connections"
+                  Description="Shared by all workspaces: any workspace can open one in a tab or a panel.">
                 <StackPanel>
                   <controls:SearchField
                       x:Name="ConnectionFilter"
@@ -1647,7 +1720,7 @@
                    row's value rather than offering a menu of one. -->
               <controls:SettingsGroup
                   Heading="Default agent configuration"
-                  Description="Used by the floating agent unless the current workspace or saved screen supplies an override.">
+                  Description="The default for every workspace. The agent uses it unless the current workspace or saved screen has its own AI settings.">
                 <controls:Callout
                     Glyph="Bot"
                     Text="Add a provider below, then choose the default provider and model here."
@@ -1771,6 +1844,29 @@
                     </MultiBinding>
                   </TextBlock.IsVisible>
                 </TextBlock>
+                <!-- Who the default does not reach, by name: each leads to that
+                     workspace's own settings. The plate's last row, so the links are
+                     reached in the rows' order. -->
+                <controls:SettingRow
+                    Label="Workspaces with their own settings"
+                    Description="These keep AI settings of their own, so changes here don’t reach them."
+                    IsVisible="{Binding HasWorkspacesWithOwnAiSettings}">
+                  <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnAiSettings}">
+                    <ItemsControl.ItemsPanel>
+                      <ItemsPanelTemplate>
+                        <WrapPanel HorizontalAlignment="Right" />
+                      </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+                        <Button
+                            Classes="TextButton Accent"
+                            Content="{Binding Name}"
+                            AutomationProperties.Name="{Binding AccessibleName}" />
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                </controls:SettingRow>
               </controls:SettingsGroup>
 
               <!-- The grant is the system's to give: this row reads it and
@@ -1843,7 +1939,7 @@
                    list, its context menu, or Delete removes it. -->
               <controls:SettingsGroup
                   Heading="Providers"
-                  Description="Connect and manage model providers.">
+                  Description="Model providers, shared by all workspaces.">
                 <Panel>
                   <StackPanel IsVisible="{Binding HasAiProviders}">
                     <ListBox

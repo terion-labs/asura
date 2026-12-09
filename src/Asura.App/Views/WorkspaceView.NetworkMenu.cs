@@ -8,16 +8,16 @@ namespace Asura.App.Views;
 
 /// <summary>
 /// The workspace's network route menu in the title bar: what the route is
-/// doing, the connections this workspace offers with the one in use checked,
+/// doing, the routes this workspace offers with the one in use checked,
 /// then turning the route on or off and the way to Settings.
 ///
 /// It used to be a popover of button rows with a checkmark drawn beside the
 /// chosen one. Arrow keys did not walk it, type-select did not find a
-/// connection, and VoiceOver heard buttons rather than a choice.
+/// route, and VoiceOver heard buttons rather than a choice.
 /// </summary>
 public sealed partial class WorkspaceView
 {
-    internal const string ManageNetworkConnectionsHeader = "Manage Connections…";
+    internal const string NetworkSettingsHeader = "Network Settings…";
     internal const string ReopenSignInHeader = "Open Sign-In Page Again";
 
     private void OnWorkspaceNetworkMenuOpening(object? sender, EventArgs e)
@@ -68,9 +68,9 @@ public sealed partial class WorkspaceView
             };
             // The line is disabled because it states a fact rather than
             // offering a choice; its explanation must still show on hover.
-            ToolTip.SetTip(killSwitch, "Traffic stays blocked if the connection fails.");
+            ToolTip.SetTip(killSwitch, "Traffic stays blocked if the route fails.");
             ToolTip.SetShowOnDisabled(killSwitch, true);
-            AutomationProperties.SetHelpText(killSwitch, "Traffic stays blocked if the connection fails.");
+            AutomationProperties.SetHelpText(killSwitch, "Traffic stays blocked if the route fails.");
             items.Add(killSwitch);
         }
 
@@ -90,7 +90,7 @@ public sealed partial class WorkspaceView
             ToolTip.SetTip(item, connection.Kind);
             AutomationProperties.SetName(
                 item,
-                string.Create(CultureInfo.CurrentCulture, $"Use network connection {connection.Name}"));
+                string.Create(CultureInfo.CurrentCulture, $"Use route {connection.Name}"));
             item.Click += OnWorkspaceNetworkConnectionClick;
             items.Add(item);
         }
@@ -99,7 +99,7 @@ public sealed partial class WorkspaceView
         {
             items.Add(new MenuItem
             {
-                Header = "No Network Connections Offered",
+                Header = "No Routes Offered",
                 IsEnabled = false,
             });
         }
@@ -112,11 +112,11 @@ public sealed partial class WorkspaceView
         };
         AutomationProperties.SetName(
             toggle,
-            string.Create(CultureInfo.CurrentCulture, $"{network.ToggleAction} workspace networking"));
+            string.Create(CultureInfo.CurrentCulture, $"{network.ToggleAction} the workspace route"));
         toggle.Click += OnWorkspaceNetworkToggleClick;
         items.Add(toggle);
 
-        var manage = new MenuItem { Header = ManageNetworkConnectionsHeader };
+        var manage = new MenuItem { Header = NetworkSettingsHeader };
         AutomationProperties.SetName(manage, "Open networking settings");
         manage.Click += OnNetworkingSettingsClick;
         items.Add(manage);

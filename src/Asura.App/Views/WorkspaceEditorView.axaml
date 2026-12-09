@@ -11,6 +11,21 @@
     xmlns:views="using:Asura.App.Views"
     x:DataType="vm:WorkspaceEditorViewModel">
   <UserControl.Styles>
+    <!-- The dot that says "this is the workspace's own, not the app
+         default": on a tab that has settings of its own, and on each tool
+         permission that differs from the default. -->
+    <Style Selector="Ellipse.CustomMark">
+      <Setter Property="Width" Value="6" />
+      <Setter Property="Height" Value="6" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+      <Setter Property="Fill" Value="{DynamicResource ShellAccentBrush}" />
+    </Style>
+    <!-- The warning a tab carries while it holds something that stops a save. -->
+    <Style Selector="controls|SegmentedControl#SectionTabs icons|SymbolIcon.SectionProblem">
+      <Setter Property="VerticalAlignment" Value="Center" />
+      <Setter Property="FontSize" Value="{DynamicResource ShellIconSizeXs}" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellWarningBrush}" />
+    </Style>
     <!-- A host folder is shown with its middle elided while the field isn't
          being edited, so both the volume and the folder name stay in view.
          The field's own text is hidden under the elided copy until it takes
@@ -34,842 +49,969 @@
     how you get between workspaces, and Back returns to it. The detail
     scrolls, and the buttons stay pinned along the bottom outside it.
   -->
-  <Grid RowDefinitions="*,Auto">
-    <Grid>
+  <Grid RowDefinitions="Auto,*,Auto">
+    <!-- The tabs stay put above the page they choose, as a tab view's do:
+         each holds one kind of setting, so none of them is a long scroll.
+         They start on the page's gutter, over the left edge of the groups
+         they choose between. A tab whose settings replace the app's carries
+         a dot, and one that stops the save a warning. -->
+    <Border Padding="{DynamicResource ShellSettingsTabBandInset}">
+      <controls:SegmentedControl
+          x:Name="SectionTabs"
+          HorizontalAlignment="Left"
+          SelectedIndex="{Binding SelectedSectionIndex, Mode=TwoWay}"
+          AutomationProperties.Name="Workspace settings">
+        <RadioButton AutomationProperties.Name="General">
+          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+            <TextBlock VerticalAlignment="Center" Text="General" />
+            <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding GeneralHasProblem}" />
+          </StackPanel>
+        </RadioButton>
+        <RadioButton AutomationProperties.Name="Tabs">
+          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+            <TextBlock VerticalAlignment="Center" Text="Tabs" />
+            <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding TabsHaveProblem}" />
+          </StackPanel>
+        </RadioButton>
+        <RadioButton AutomationProperties.Name="Network">
+          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+            <TextBlock VerticalAlignment="Center" Text="Network" />
+            <Ellipse Classes="CustomMark" IsVisible="{Binding OverridesNetworkSettings}" ToolTip.Tip="This workspace has its own network settings" />
+            <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding NetworkHasProblem}" />
+          </StackPanel>
+        </RadioButton>
+        <RadioButton AutomationProperties.Name="AI">
+          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+            <TextBlock VerticalAlignment="Center" Text="AI" />
+            <Ellipse Classes="CustomMark" IsVisible="{Binding AgentPolicy.IsEnabled}" ToolTip.Tip="This workspace has its own AI settings" />
+            <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding AiHasProblem}" />
+          </StackPanel>
+        </RadioButton>
+      </controls:SegmentedControl>
+    </Border>
+    <Grid Grid.Row="1">
       <Grid>
         <ScrollViewer x:Name="DetailScroll" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
-          <StackPanel Margin="{controls:Inset Xl}" Spacing="{DynamicResource ShellSpaceXl}">
-            <!-- The header is the workspace: its mark at full size, and its name
-                 as the one thing you can type into without opening anything. -->
-            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceLg}">
-              <controls:IdentityTile
-                  VerticalAlignment="Top"
-                  TileSize="Large"
-                  Tint="{Binding EffectiveColor}"
-                  Symbol="{Binding TileSymbol}" />
-              <!-- The name is a field like any other: labeled, and edited by
-                   typing in it, with no pencil to press first. -->
-              <controls:LabeledField Grid.Column="1" VerticalAlignment="Center" Label="Name">
-                <TextBox
-                    x:Name="WorkspaceNameInput"
-                    FontSize="{DynamicResource ShellFontSize22}"
-                    Text="{Binding Name, Mode=TwoWay}"
-                    PlaceholderText="Operations"
-                    AutomationProperties.Name="Workspace name" />
-              </controls:LabeledField>
-            </Grid>
+          <StackPanel Margin="{DynamicResource ShellSettingsTabPagePadding}" Spacing="{DynamicResource ShellSpaceXl}">
+            <!-- General: what the workspace is and where it runs. -->
+            <StackPanel
+                x:Name="GeneralSection"
+                Spacing="{DynamicResource ShellSpaceXl}"
+                IsVisible="{Binding IsGeneralSection}">
+              <!-- The header is the workspace: its mark at full size, and its name
+                   as the one thing you can type into without opening anything. -->
+              <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceLg}">
+                <controls:IdentityTile
+                    VerticalAlignment="Top"
+                    TileSize="Large"
+                    Tint="{Binding EffectiveColor}"
+                    Symbol="{Binding TileSymbol}" />
+                <!-- The name is a field like any other: labeled, and edited by
+                     typing in it, with no pencil to press first. -->
+                <controls:LabeledField Grid.Column="1" VerticalAlignment="Center" Label="Name">
+                  <TextBox
+                      x:Name="WorkspaceNameInput"
+                      FontSize="{DynamicResource ShellFontSize22}"
+                      Text="{Binding Name, Mode=TwoWay}"
+                      PlaceholderText="Operations"
+                      AutomationProperties.Name="Workspace name" />
+                </controls:LabeledField>
+              </Grid>
 
-            <controls:SettingsGroup
-                Heading="Appearance"
-                Description="How this workspace is recognized — on its tab, in the rail, and in the launcher."
-                ControlWidth="320">
-              <controls:SettingRow
-                  Label="Color"
-                  Description="The mark this workspace carries wherever it appears.">
-                <components:SwatchPicker
-                    x:Name="ColorPicker"
-                    ItemsSource="{Binding ColorChoices}"
-                    Value="{Binding Color, Mode=TwoWay}"
-                    FallbackValue="{Binding EffectiveColor}"
-                    Purpose="workspace color"
-                    CanSample="True"
-                    SampleRequested="OnSampleColorRequested" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Icon"
-                  Description="Searchable across the whole set; the shortlist covers what workspaces are usually named after."
-                  IsLast="True">
-                <components:IconPicker
-                    x:Name="IconPicker"
-                    ItemsSource="{Binding IconChoices}"
-                    SearchText="{Binding IconSearch, Mode=TwoWay}"
-                    ShowAll="{Binding ShowAllIcons, Mode=TwoWay}"
-                    TotalCount="{Binding IconCount}"
-                    Hint="{Binding IconHint}"
-                    IconChosen="OnIconChosen" />
-              </controls:SettingRow>
-            </controls:SettingsGroup>
+              <controls:SettingsGroup Heading="Details" ControlWidth="300">
+                <controls:SettingRow
+                    Label="Description"
+                    Description="What this workspace is for. It shows in the launcher and in settings.">
+                  <TextBox
+                      MinHeight="58"
+                      AcceptsReturn="True"
+                      Text="{Binding Description, Mode=TwoWay}"
+                      TextWrapping="Wrap"
+                      PlaceholderText="Release watch for the production API"
+                      AutomationProperties.Name="Workspace description" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Autosave"
+                    Description="Save tab and panel changes back to this workspace while you work."
+                    IsLast="True">
+                  <ToggleSwitch
+                      IsChecked="{Binding AutoSave, Mode=TwoWay}"
+                      AutomationProperties.Name="Autosave workspace changes" />
+                </controls:SettingRow>
+              </controls:SettingsGroup>
 
-            <controls:SettingsGroup
-                Heading="Isolation"
-                Description="Isolation runs this workspace inside its own persistent environment, separate from the host and other workspaces."
-                ControlWidth="300">
-              <controls:SettingRow
-                  Label="Isolate workspace"
-                  Description="This workspace runs in its own Linux environment that keeps what you install. Its panels, connections, and terminals run there and reach the network from there.">
-                <ToggleSwitch
-                    IsChecked="{Binding IsIsolated, Mode=TwoWay}"
-                    IsEnabled="{Binding CanToggleIsolation}"
-                    AutomationProperties.Name="Isolate workspace" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="{Binding IsolationRuntimeRequirementLabel}"
-                  Description="{Binding IsolationRuntimeRequirementDescription}"
-                  IsVisible="{Binding IsIsolationUnavailable}">
-                <Button
-                    HorizontalAlignment="Right"
-                    Classes="SecondaryButton"
-                    Click="OnInstallWorkspaceIsolationRuntimeClick"
-                    Content="{Binding InstallIsolationRuntimeLabel}"
-                    IsVisible="{Binding CanInstallIsolationRuntime}"
-                    AutomationProperties.Name="{Binding InstallIsolationRuntimeAccessibleName}" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Runtime image"
-                  Description="{Binding IsolationImageDescription}"
-                  IsVisible="{Binding IsIsolated}">
-                <TextBox
-                    HorizontalAlignment="Stretch"
-                    FontFamily="{DynamicResource ShellDataFontFamily}"
-                    Text="{Binding IsolationImageReference, Mode=TwoWay}"
-                    AutomationProperties.Name="Workspace environment image" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Recreate environment"
-                  Description="Start again from the image above. Everything installed or saved only inside the environment is removed; your folders on this computer are not."
-                  IsVisible="{Binding IsIsolated}">
-                <Button
-                    HorizontalAlignment="Right"
-                    Classes="SecondaryButton"
-                    Click="OnRecreateWorkspaceIsolationClick"
-                    Content="Recreate Environment…"
-                    IsEnabled="{Binding CanRecreateIsolationEnvironment}"
-                    AutomationProperties.Name="Recreate workspace environment" />
-              </controls:SettingRow>
-              <!-- A list of editable rows is not a control that fits beside its
-                   label. Stacked, each mount gets one line: where it comes from,
-                   where it lands, and what the environment may do to it. -->
-              <controls:SettingRow
-                  Label="Shared folders"
-                  Description="Only these folders on this computer are visible inside the environment, each at the path you give it. Saving changes here restarts an open workspace after asking."
-                  IsStacked="True"
-                  IsVisible="{Binding IsIsolated}">
-                <!-- The folders are the row's own lines, not a box inside the
-                     plate: a plate in a plate read as a second card. -->
-                <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                    <ItemsControl ItemsSource="{Binding IsolationMounts}" Grid.IsSharedSizeScope="True">
-                      <ItemsControl.ItemsPanel>
-                        <ItemsPanelTemplate>
-                          <StackPanel Spacing="{DynamicResource ShellSpaceSm}" />
-                        </ItemsPanelTemplate>
-                      </ItemsControl.ItemsPanel>
-                      <ItemsControl.ItemTemplate>
-                        <DataTemplate x:DataType="vm:WorkspaceIsolationMountEditorViewModel">
-                          <!-- The folder on this computer is usually the long path,
-                               so it gets the wider field. The access control is
-                               one width down the list: each row's chosen segment
-                               is set in a different weight, and a column sized
-                               row by row left the fields of one row out of line
-                               with the next. The host field's floor is the
-                               column's, not the field's: a field wider than its
-                               column was centred over it and lost its leading
-                               edge, path and border both. -->
-                          <Grid ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                            <Grid.ColumnDefinitions>
-                              <ColumnDefinition Width="2*" MinWidth="160" />
-                              <ColumnDefinition Width="Auto" />
-                              <ColumnDefinition Width="Auto" />
-                              <ColumnDefinition Width="*" />
-                              <ColumnDefinition Width="Auto" SharedSizeGroup="MountAccess" />
-                              <ColumnDefinition Width="Auto" />
-                            </Grid.ColumnDefinitions>
-                            <Panel>
-                              <TextBox
-                                  x:Name="HostPathField"
-                                  Classes="ElidedPath"
-                                  Text="{Binding HostPath, Mode=TwoWay}"
-                                  PlaceholderText="Folder on this computer, such as /Users/me/projects"
-                                  ToolTip.Tip="{Binding HostPath}"
-                                  AutomationProperties.Name="Host folder" />
-                              <TextBlock
-                                  Classes="Path"
-                                  Margin="{Binding #HostPathField.Padding}"
+              <controls:SettingsGroup
+                  Heading="Appearance"
+                  Description="How this workspace is recognized — on its tab, in the rail, and in the launcher."
+                  ControlWidth="320">
+                <controls:SettingRow
+                    Label="Color"
+                    Description="The mark this workspace carries wherever it appears.">
+                  <components:SwatchPicker
+                      x:Name="ColorPicker"
+                      ItemsSource="{Binding ColorChoices}"
+                      Value="{Binding Color, Mode=TwoWay}"
+                      FallbackValue="{Binding EffectiveColor}"
+                      Purpose="workspace color"
+                      CanSample="True"
+                      SampleRequested="OnSampleColorRequested" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Icon"
+                    Description="Searchable across the whole set; the shortlist covers what workspaces are usually named after."
+                    IsLast="True">
+                  <components:IconPicker
+                      x:Name="IconPicker"
+                      ItemsSource="{Binding IconChoices}"
+                      SearchText="{Binding IconSearch, Mode=TwoWay}"
+                      ShowAll="{Binding ShowAllIcons, Mode=TwoWay}"
+                      TotalCount="{Binding IconCount}"
+                      Hint="{Binding IconHint}"
+                      IconChosen="OnIconChosen" />
+                </controls:SettingRow>
+              </controls:SettingsGroup>
+
+              <!-- Where this workspace departs from an app-wide setting. Each
+                   pop-up's first choice follows the app, and says what the app
+                   is set to. -->
+              <controls:SettingsGroup
+                  Heading="Terminals and browser"
+                  Description="Use App Default follows the setting in Settings for every workspace."
+                  ControlWidth="300">
+                <controls:SettingRow
+                    Label="Terminal continuity"
+                    Description="{Binding TerminalContinuityDescription}">
+                  <ComboBox
+                      HorizontalAlignment="Stretch"
+                      ItemsSource="{Binding TerminalMultiplexingOptions}"
+                      SelectedItem="{Binding SelectedTerminalMultiplexing, Mode=TwoWay}"
+                      AutomationProperties.Name="Workspace terminal continuity">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate>
+                        <TextBlock Text="{Binding DisplayName}" />
+                      </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                  </ComboBox>
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Browser profile"
+                    Description="{Binding BrowserProfileDescription}"
+                    IsLast="True">
+                  <ComboBox
+                      HorizontalAlignment="Stretch"
+                      ItemsSource="{Binding BrowserProfileOptions}"
+                      SelectedItem="{Binding SelectedBrowserProfile, Mode=TwoWay}"
+                      AutomationProperties.Name="Workspace browser profile">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate>
+                        <TextBlock Text="{Binding DisplayName}" />
+                      </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                  </ComboBox>
+                </controls:SettingRow>
+              </controls:SettingsGroup>
+
+              <controls:SettingsGroup
+                  Heading="Isolation"
+                  Description="Isolation runs this workspace inside its own persistent environment, separate from the host and other workspaces."
+                  ControlWidth="300">
+                <controls:SettingRow
+                    Label="Isolate workspace"
+                    Description="This workspace runs in its own Linux environment that keeps what you install. Its panels, connections, and terminals run there and reach the network from there.">
+                  <ToggleSwitch
+                      IsChecked="{Binding IsIsolated, Mode=TwoWay}"
+                      IsEnabled="{Binding CanToggleIsolation}"
+                      AutomationProperties.Name="Isolate workspace" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="{Binding IsolationRuntimeRequirementLabel}"
+                    Description="{Binding IsolationRuntimeRequirementDescription}"
+                    IsVisible="{Binding IsIsolationUnavailable}">
+                  <Button
+                      HorizontalAlignment="Right"
+                      Classes="SecondaryButton"
+                      Click="OnInstallWorkspaceIsolationRuntimeClick"
+                      Content="{Binding InstallIsolationRuntimeLabel}"
+                      IsVisible="{Binding CanInstallIsolationRuntime}"
+                      AutomationProperties.Name="{Binding InstallIsolationRuntimeAccessibleName}" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Runtime image"
+                    Description="{Binding IsolationImageDescription}"
+                    IsVisible="{Binding IsIsolated}">
+                  <TextBox
+                      HorizontalAlignment="Stretch"
+                      FontFamily="{DynamicResource ShellDataFontFamily}"
+                      Text="{Binding IsolationImageReference, Mode=TwoWay}"
+                      AutomationProperties.Name="Workspace environment image" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Recreate environment"
+                    Description="Start again from the image above. Everything installed or saved only inside the environment is removed; your folders on this computer are not."
+                    IsVisible="{Binding IsIsolated}">
+                  <Button
+                      HorizontalAlignment="Right"
+                      Classes="SecondaryButton"
+                      Click="OnRecreateWorkspaceIsolationClick"
+                      Content="Recreate Environment…"
+                      IsEnabled="{Binding CanRecreateIsolationEnvironment}"
+                      AutomationProperties.Name="Recreate workspace environment" />
+                </controls:SettingRow>
+                <!-- A list of editable rows is not a control that fits beside its
+                     label. Stacked, each mount gets one line: where it comes from,
+                     where it lands, and what the environment may do to it. -->
+                <controls:SettingRow
+                    Label="Shared folders"
+                    Description="Only these folders on this computer are visible inside the environment, each at the path you give it. Saving changes here restarts an open workspace after asking."
+                    IsStacked="True"
+                    IsVisible="{Binding IsIsolated}">
+                  <!-- The folders are the row's own lines, not a box inside the
+                       plate: a plate in a plate read as a second card. -->
+                  <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
+                      <ItemsControl ItemsSource="{Binding IsolationMounts}" Grid.IsSharedSizeScope="True">
+                        <ItemsControl.ItemsPanel>
+                          <ItemsPanelTemplate>
+                            <StackPanel Spacing="{DynamicResource ShellSpaceSm}" />
+                          </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                          <DataTemplate x:DataType="vm:WorkspaceIsolationMountEditorViewModel">
+                            <!-- The folder on this computer is usually the long path,
+                                 so it gets the wider field. The access control is
+                                 one width down the list: each row's chosen segment
+                                 is set in a different weight, and a column sized
+                                 row by row left the fields of one row out of line
+                                 with the next. The host field's floor is the
+                                 column's, not the field's: a field wider than its
+                                 column was centred over it and lost its leading
+                                 edge, path and border both. -->
+                            <Grid ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                              <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2*" MinWidth="160" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" SharedSizeGroup="MountAccess" />
+                                <ColumnDefinition Width="Auto" />
+                              </Grid.ColumnDefinitions>
+                              <Panel>
+                                <TextBox
+                                    x:Name="HostPathField"
+                                    Classes="ElidedPath"
+                                    Text="{Binding HostPath, Mode=TwoWay}"
+                                    PlaceholderText="Folder on this computer, such as /Users/me/projects"
+                                    ToolTip.Tip="{Binding HostPath}"
+                                    AutomationProperties.Name="Host folder" />
+                                <TextBlock
+                                    Classes="Path"
+                                    Margin="{Binding #HostPathField.Padding}"
+                                    VerticalAlignment="Center"
+                                    IsHitTestVisible="False"
+                                    Text="{Binding HostPath}"
+                                    IsVisible="{Binding !#HostPathField.IsKeyboardFocusWithin}"
+                                    AutomationProperties.AccessibilityView="Raw" />
+                              </Panel>
+                              <Button
+                                  Grid.Column="1"
+                                  Classes="IconButton"
+                                  Click="OnBrowseIsolationMountHostPathClick"
+                                  ToolTip.Tip="Choose a host folder"
+                                  AutomationProperties.Name="Choose a host folder">
+                                <icons:SymbolIcon Symbol="FolderOpen" FontSize="{DynamicResource ShellIconSizeSm}" />
+                              </Button>
+                              <icons:SymbolIcon
+                                  Grid.Column="2"
                                   VerticalAlignment="Center"
-                                  IsHitTestVisible="False"
-                                  Text="{Binding HostPath}"
-                                  IsVisible="{Binding !#HostPathField.IsKeyboardFocusWithin}"
-                                  AutomationProperties.AccessibilityView="Raw" />
-                            </Panel>
-                            <Button
-                                Grid.Column="1"
-                                Classes="IconButton"
-                                Click="OnBrowseIsolationMountHostPathClick"
-                                ToolTip.Tip="Choose a host folder"
-                                AutomationProperties.Name="Choose a host folder">
-                              <icons:SymbolIcon Symbol="FolderOpen" FontSize="{DynamicResource ShellIconSizeSm}" />
-                            </Button>
-                            <icons:SymbolIcon
-                                Grid.Column="2"
-                                VerticalAlignment="Center"
-                                Symbol="ArrowRight"
-                                FontSize="{DynamicResource ShellIconSizeSm}"
-                                Foreground="{DynamicResource ShellMutedBrush}" />
-                            <TextBox
-                                Grid.Column="3"
-                                Text="{Binding GuestPath, Mode=TwoWay}"
-                                PlaceholderText="Path inside, such as /workspace"
-                                AutomationProperties.Name="Path inside the environment" />
-                            <controls:SegmentedControl
-                                Grid.Column="4"
-                                HorizontalAlignment="Stretch"
-                                SelectedIndex="{Binding IsReadWrite, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
-                                AutomationProperties.Name="Access to the host folder">
-                              <RadioButton Content="Read-Only" AutomationProperties.Name="Mount host path read only" />
-                              <RadioButton Content="Read &amp; Write" AutomationProperties.Name="Mount host path read and write" />
-                            </controls:SegmentedControl>
-                            <Button
-                                Grid.Column="5"
-                                Classes="SecondaryButton"
-                                Click="OnRemoveIsolationMountClick"
-                                ToolTip.Tip="Remove this shared folder"
-                                AutomationProperties.Name="{Binding RemoveAccessibleName}">
-                              <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
-                            </Button>
-                          </Grid>
-                        </DataTemplate>
-                      </ItemsControl.ItemTemplate>
-                    </ItemsControl>
-                    <TextBlock
-                        Classes="Muted"
-                        FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="No folders are shared. The environment keeps its files to itself until you add one."
-                        TextWrapping="Wrap"
-                        IsVisible="{Binding HasNoIsolationMounts}" />
-                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                      <Button
-                          Classes="SecondaryButton"
-                          Click="OnAddIsolationMountClick"
-                          Content="Add Folder"
-                          IsEnabled="{Binding CanAddIsolationMount}"
-                          AutomationProperties.Name="Add a shared folder" />
+                                  Symbol="ArrowRight"
+                                  FontSize="{DynamicResource ShellIconSizeSm}"
+                                  Foreground="{DynamicResource ShellMutedBrush}" />
+                              <TextBox
+                                  Grid.Column="3"
+                                  Text="{Binding GuestPath, Mode=TwoWay}"
+                                  PlaceholderText="Path inside, such as /workspace"
+                                  AutomationProperties.Name="Path inside the environment" />
+                              <controls:SegmentedControl
+                                  Grid.Column="4"
+                                  HorizontalAlignment="Stretch"
+                                  SelectedIndex="{Binding IsReadWrite, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
+                                  AutomationProperties.Name="Access to the host folder">
+                                <RadioButton Content="Read-Only" AutomationProperties.Name="Mount host path read only" />
+                                <RadioButton Content="Read &amp; Write" AutomationProperties.Name="Mount host path read and write" />
+                              </controls:SegmentedControl>
+                              <Button
+                                  Grid.Column="5"
+                                  Classes="SecondaryButton"
+                                  Click="OnRemoveIsolationMountClick"
+                                  ToolTip.Tip="Remove this shared folder"
+                                  AutomationProperties.Name="{Binding RemoveAccessibleName}">
+                                <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
+                              </Button>
+                            </Grid>
+                          </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                      </ItemsControl>
                       <TextBlock
-                          Grid.Column="1"
-                          VerticalAlignment="Center"
                           Classes="Muted"
                           FontSize="{DynamicResource ShellSecondaryFontSize}"
-                          Text="Read &amp; Write lets programs in the environment change those files."
-                          TextWrapping="Wrap" />
-                    </Grid>
-                </StackPanel>
-              </controls:SettingRow>
-            </controls:SettingsGroup>
-
-            <controls:SettingsGroup
-                Heading="Networking"
-                Description="Which proxy or VPN route this workspace's panels, connections, and terminals use."
-                ControlWidth="360">
-              <controls:SettingRow
-                  Label="Network policy"
-                  Description="{Binding NetworkModeSummary}">
-                <controls:SegmentedControl
-                    HorizontalAlignment="Right"
-                    SelectedIndex="{Binding OverridesNetworkSettings, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
-                    AutomationProperties.Name="Network policy">
-                  <RadioButton Content="Use App Setting" />
-                  <RadioButton Content="Custom for This Workspace" />
-                </controls:SegmentedControl>
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Use a network connection"
-                  Description="Off connects this workspace directly and keeps the chosen connection for later."
-                  IsVisible="{Binding OverridesNetworkSettings}">
-                <ToggleSwitch
-                    IsChecked="{Binding NetworkPolicy.IsEnabled, Mode=TwoWay}"
-                    IsEnabled="{Binding NetworkPolicy.CanEnable}"
-                    AutomationProperties.Name="Use a workspace network connection" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Active connection"
-                  Description="The route every panel and connection in this workspace opens through. The workspace's title bar switches between offered connections without editing it here."
-                  IsVisible="{Binding OverridesNetworkSettings}">
-                <ComboBox
-                    HorizontalAlignment="Stretch"
-                    ItemsSource="{Binding NetworkPolicy.AvailableConnections}"
-                    SelectedItem="{Binding NetworkPolicy.SelectedConnection, Mode=TwoWay}"
-                    IsEnabled="{Binding NetworkPolicy.HasAvailableConnections}"
-                    AutomationProperties.Name="Workspace network connection">
-                  <!-- The button shows the connection's name alone, as a
-                       pop-up button does; the menu says what kind each is. -->
-                  <ComboBox.SelectionBoxItemTemplate>
-                    <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
-                      <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
-                    </DataTemplate>
-                  </ComboBox.SelectionBoxItemTemplate>
-                  <ComboBox.ItemTemplate>
-                    <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
-                      <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                        <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
-                        <TextBlock Grid.Column="1" Classes="Eyebrow" Text="{Binding KindLabel}" />
+                          Text="No folders are shared. The environment keeps its files to itself until you add one."
+                          TextWrapping="Wrap"
+                          IsVisible="{Binding HasNoIsolationMounts}" />
+                      <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+                        <Button
+                            Classes="SecondaryButton"
+                            Click="OnAddIsolationMountClick"
+                            Content="Add Folder"
+                            IsEnabled="{Binding CanAddIsolationMount}"
+                            AutomationProperties.Name="Add a shared folder" />
+                        <TextBlock
+                            Grid.Column="1"
+                            VerticalAlignment="Center"
+                            Classes="Muted"
+                            FontSize="{DynamicResource ShellSecondaryFontSize}"
+                            Text="Read &amp; Write lets programs in the environment change those files."
+                            TextWrapping="Wrap" />
                       </Grid>
-                    </DataTemplate>
-                  </ComboBox.ItemTemplate>
-                </ComboBox>
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Kill switch"
-                  Description="Block routed traffic if the connection fails instead of falling back to a direct route. An isolated workspace holds every program to it; other programs can ignore proxy settings."
-                  IsVisible="{Binding OverridesNetworkSettings}">
-                <ToggleSwitch
-                    IsChecked="{Binding NetworkPolicy.KillSwitchEnabled, Mode=TwoWay}"
-                    AutomationProperties.Name="Workspace network kill switch" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Offered connections"
-                  Description="The connections this workspace can switch between. Create and edit them in Settings › Networking."
-                  IsStacked="True"
-                  IsVisible="{Binding OverridesNetworkSettings}">
-                <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                  <!-- The connections are the row's own lines, an inset
-                       hairline between each two, as a list in a plate is
-                       drawn; a card inside the plate read as a second plate. -->
-                  <ItemsControl
-                      Classes="Separated StretchItems"
-                      ItemsSource="{Binding NetworkPolicy.Connections}"
-                      IsVisible="{Binding NetworkPolicy.HasConnections}">
-                      <ItemsControl.ItemTemplate>
-                        <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
-                          <controls:ListItem
-                              Margin="{DynamicResource ShellInsetXs}"
-                              ContentPadding="{DynamicResource ShellListRowPadding}"
-                              Title="{Binding Name}"
-                              Detail="{Binding Summary}">
-                            <controls:ListItem.Leading>
-                              <CheckBox
-                                  IsChecked="{Binding IsAvailable, Mode=TwoWay}"
-                                  AutomationProperties.Name="{Binding Name, StringFormat=Offer {0} in this workspace}" />
-                            </controls:ListItem.Leading>
-                            <controls:ListItem.Trailing>
-                              <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding KindLabel}" />
-                            </controls:ListItem.Trailing>
-                          </controls:ListItem>
-                        </DataTemplate>
-                      </ItemsControl.ItemTemplate>
-                  </ItemsControl>
-                  <controls:Callout
-                      Tone="Notice"
-                      ShowsGlyph="False"
-                      Text="No network connections are saved. Create one in Settings › Networking."
-                      IsVisible="{Binding NetworkPolicy.HasNoConnections}" />
-                  <controls:Callout
-                      Classes="Warning"
-                      Text="Deselect the missing connections before saving this workspace."
-                      IsVisible="{Binding NetworkPolicy.HasMissingConnections}" />
-                </StackPanel>
-              </controls:SettingRow>
-            </controls:SettingsGroup>
-
-            <!-- The tabs are a grouped list like the sections around them: the
-                 rows in the plate, and adding one the plate's last row. -->
-            <controls:SettingsGroup
-                x:Name="TabsGroup"
-                Heading="Tabs"
-                Description="Each tab opens a saved connection or screen, or one created just for this workspace. They open in this order.">
-              <TextBlock
-                  Margin="{DynamicResource ShellSettingsRowPadding}"
-                  Classes="Muted"
-                  FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="This workspace opens empty. Add a connection or a screen below."
-                  IsVisible="{Binding HasNoEntries}" />
-
-              <ListBox
-                  x:Name="EntryList"
-                  Classes="NeutralSelection"
-                  Background="Transparent"
-                  BorderThickness="0"
-                  ItemsSource="{Binding Entries}"
-                  SelectionChanged="OnEntrySelectionChanged"
-                  AutomationProperties.Name="Workspace tabs">
-                <ListBox.ItemTemplate>
-                  <DataTemplate x:DataType="vm:WorkspaceEntryEditorViewModel">
-                    <controls:ListItem
-                        Margin="{controls:Inset Vertical=Xs}"
-                        Title="{Binding DisplayName}"
-                        Detail="{Binding Detail}">
-                      <controls:ListItem.Leading>
-                        <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                          <Border
-                              Background="Transparent"
-                              Cursor="SizeAll"
-                              PointerPressed="OnEntryDragHandlePressed"
-                              PointerMoved="OnEntryDragHandleMoved"
-                              PointerReleased="OnEntryDragHandleReleased"
-                              ToolTip.Tip="Drag to reorder"
-                              AutomationProperties.Name="Reorder this tab">
-                            <icons:SymbolIcon VerticalAlignment="Center" Symbol="ReOrderDotsVertical" FontSize="{DynamicResource ShellIconSizeSm}" Foreground="{DynamicResource ShellMutedBrush}" />
-                          </Border>
-                          <controls:IdentityTile
-                              TileSize="Small"
-                              Tint="{DynamicResource ShellSurfaceHoverBrush}"
-                              Foreground="{DynamicResource ShellTextBrush}"
-                              Symbol="{Binding RowSymbol}" />
-                        </StackPanel>
-                      </controls:ListItem.Leading>
-                      <controls:ListItem.Trailing>
-                        <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                          <!-- Two chips rather than one with a bound tone: the
-                               difference between a shared definition and a
-                               copy is what this row exists to make obvious,
-                               and a tone is an enum a binding cannot reach.
-                               A rounded label is never toned, so a broken
-                               reference gets a warning chip of its own. -->
-                          <controls:StatusChip
-                              Tone="Warning"
-                              Content="{Binding ReferenceStatus}"
-                              IsVisible="{Binding HasMissingReference}" />
-                          <controls:StatusChip
-                              Shape="Rounded"
-                              Tone="Default"
-                              Content="{Binding BadgeLabel}"
-                              IsVisible="{Binding !IsWorkspaceOnly}" />
-                          <controls:StatusChip
-                              Shape="Rounded"
-                              Tone="Notice"
-                              Content="{Binding BadgeLabel}"
-                              IsVisible="{Binding IsWorkspaceOnly}" />
-                          <Button
-                              Classes="IconButton"
-                              Click="OnRemoveEntryClick"
-                              ToolTip.Tip="Remove from this workspace"
-                              AutomationProperties.Name="Remove this tab from the workspace">
-                            <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
-                          </Button>
-                        </StackPanel>
-                      </controls:ListItem.Trailing>
-                    </controls:ListItem>
-                  </DataTemplate>
-                </ListBox.ItemTemplate>
-              </ListBox>
-
-              <Grid Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                <!-- Only Save is primary; adding is one of several things
-                     to do here. -->
-                <Button
-                    x:Name="AddTabButton"
-                    Classes="SecondaryButton"
-                    Click="OnAddTabClick"
-                    AutomationProperties.Name="Add a tab to this workspace">
-                  <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-                    <icons:SymbolIcon VerticalAlignment="Center" Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
-                    <TextBlock VerticalAlignment="Center" Text="Add Tab…" />
                   </StackPanel>
-                </Button>
+                </controls:SettingRow>
+              </controls:SettingsGroup>
+            </StackPanel>
+
+            <!-- Tabs: what the workspace opens. -->
+            <StackPanel
+                x:Name="TabsSection"
+                Spacing="{DynamicResource ShellSpaceXl}"
+                IsVisible="{Binding IsTabsSection}">
+              <!-- The tabs are a grouped list like the sections around them: the
+                   rows in the plate, and adding one the plate's last row. -->
+              <controls:SettingsGroup
+                  x:Name="TabsGroup"
+                  Heading="Tabs"
+                  Description="Each tab opens a saved connection or screen, or one created just for this workspace. They open in this order.">
                 <TextBlock
-                    Grid.Column="1"
-                    VerticalAlignment="Center"
+                    Margin="{DynamicResource ShellSettingsRowPadding}"
                     Classes="Muted"
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
-                    Text="A saved connection or screen, or a screen that belongs only to this workspace."
-                    TextWrapping="Wrap" />
-              </Grid>
-            </controls:SettingsGroup>
+                    Text="This workspace opens empty. Add a connection or a screen below."
+                    IsVisible="{Binding HasNoEntries}" />
 
-            <controls:Callout
-                Tone="Notice"
-                Glyph="Warning"
-                Text="{Binding MissingReferenceCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=tab, StringFormat='Choose a replacement for what’s missing in {0}. Select each tab marked with a warning to fix it.'}"
-                IsVisible="{Binding HasMissingReferences}" />
+                <ListBox
+                    x:Name="EntryList"
+                    Classes="NeutralSelection"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    ItemsSource="{Binding Entries}"
+                    SelectionChanged="OnEntrySelectionChanged"
+                    AutomationProperties.Name="Workspace tabs">
+                  <ListBox.ItemTemplate>
+                    <DataTemplate x:DataType="vm:WorkspaceEntryEditorViewModel">
+                      <controls:ListItem
+                          Margin="{controls:Inset Vertical=Xs}"
+                          Title="{Binding DisplayName}"
+                          Detail="{Binding Detail}">
+                        <controls:ListItem.Leading>
+                          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                            <Border
+                                Background="Transparent"
+                                Cursor="SizeAll"
+                                PointerPressed="OnEntryDragHandlePressed"
+                                PointerMoved="OnEntryDragHandleMoved"
+                                PointerReleased="OnEntryDragHandleReleased"
+                                ToolTip.Tip="Drag to reorder"
+                                AutomationProperties.Name="Reorder this tab">
+                              <icons:SymbolIcon VerticalAlignment="Center" Symbol="ReOrderDotsVertical" FontSize="{DynamicResource ShellIconSizeSm}" Foreground="{DynamicResource ShellMutedBrush}" />
+                            </Border>
+                            <controls:IdentityTile
+                                TileSize="Small"
+                                Tint="{DynamicResource ShellSurfaceHoverBrush}"
+                                Foreground="{DynamicResource ShellTextBrush}"
+                                Symbol="{Binding RowSymbol}" />
+                          </StackPanel>
+                        </controls:ListItem.Leading>
+                        <controls:ListItem.Trailing>
+                          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                            <!-- Two chips rather than one with a bound tone: the
+                                 difference between a shared definition and a
+                                 copy is what this row exists to make obvious,
+                                 and a tone is an enum a binding cannot reach.
+                                 A rounded label is never toned, so a broken
+                                 reference gets a warning chip of its own. -->
+                            <controls:StatusChip
+                                Tone="Warning"
+                                Content="{Binding ReferenceStatus}"
+                                IsVisible="{Binding HasMissingReference}" />
+                            <controls:StatusChip
+                                Shape="Rounded"
+                                Tone="Default"
+                                Content="{Binding BadgeLabel}"
+                                IsVisible="{Binding !IsWorkspaceOnly}" />
+                            <controls:StatusChip
+                                Shape="Rounded"
+                                Tone="Notice"
+                                Content="{Binding BadgeLabel}"
+                                IsVisible="{Binding IsWorkspaceOnly}" />
+                            <Button
+                                Classes="IconButton"
+                                Click="OnRemoveEntryClick"
+                                ToolTip.Tip="Remove from this workspace"
+                                AutomationProperties.Name="Remove this tab from the workspace">
+                              <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
+                            </Button>
+                          </StackPanel>
+                        </controls:ListItem.Trailing>
+                      </controls:ListItem>
+                    </DataTemplate>
+                  </ListBox.ItemTemplate>
+                </ListBox>
 
-            <TextBlock
-                x:Name="SelectTabPrompt"
-                Margin="{DynamicResource ShellSettingsHeadingTextInset}"
-                Classes="Muted"
-                FontSize="{DynamicResource ShellSecondaryFontSize}"
-                Text="Select a tab above to set its name, what it opens, and its panels."
-                IsVisible="False" />
-
-            <!-- The selected tab's own settings. Below the list rather than
-                 beside it: a tab's panels are a second level of detail, and
-                 putting them in a column of their own left both columns half
-                 empty. -->
-            <StackPanel x:Name="SelectedEntryEditor" x:DataType="vm:WorkspaceEntryEditorViewModel" Spacing="{DynamicResource ShellSpaceMd}" IsVisible="False">
-              <controls:SurfaceCard>
-                <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
-                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                      <TextBlock Classes="Eyebrow Accent" Text="{Binding KindLabel}" />
-                      <TextBlock Classes="Title2" Text="{Binding DisplayName}" TextWrapping="Wrap" />
-                      <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Detail}" TextWrapping="Wrap" />
+                <Grid Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+                  <!-- Only Save is primary; adding is one of several things
+                       to do here. -->
+                  <Button
+                      x:Name="AddTabButton"
+                      Classes="SecondaryButton"
+                      Click="OnAddTabClick"
+                      AutomationProperties.Name="Add a tab to this workspace">
+                    <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                      <icons:SymbolIcon VerticalAlignment="Center" Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
+                      <TextBlock VerticalAlignment="Center" Text="Add Tab…" />
                     </StackPanel>
-                    <controls:StatusChip Grid.Column="1" VerticalAlignment="Top" Classes.Warning="{Binding HasMissingReference}" Content="{Binding ReferenceStatus}" />
-                  </Grid>
+                  </Button>
+                  <TextBlock
+                      Grid.Column="1"
+                      VerticalAlignment="Center"
+                      Classes="Muted"
+                      FontSize="{DynamicResource ShellSecondaryFontSize}"
+                      Text="A saved connection or screen, or a screen that belongs only to this workspace."
+                      TextWrapping="Wrap" />
+                </Grid>
+              </controls:SettingsGroup>
 
-                  <controls:LabeledField
-                      Label="Tab name in this workspace"
-                      IsVisible="{Binding CanEditAlias}">
-                    <TextBox Text="{Binding Alias, Mode=TwoWay}" PlaceholderText="Optional label used only in this workspace" />
-                  </controls:LabeledField>
+              <controls:Callout
+                  Tone="Notice"
+                  Glyph="Warning"
+                  Text="{Binding MissingReferenceCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=tab, StringFormat='Choose a replacement for what’s missing in {0}. Select each tab marked with a warning to fix it.'}"
+                  IsVisible="{Binding HasMissingReferences}" />
 
-                  <controls:LabeledField
-                      Label="Connection"
-                      Hint="Choose any available connection to repair a missing reference."
-                      IsVisible="{Binding IsConnection}">
-                    <ComboBox
-                        x:Name="EntryConnectionPicker"
-                        SelectedItem="{Binding SelectedConnection, Mode=TwoWay}"
-                        AutomationProperties.Name="Workspace entry connection">
-                      <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:ScreenConnectionOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
-                    </ComboBox>
-                  </controls:LabeledField>
+              <TextBlock
+                  x:Name="SelectTabPrompt"
+                  Margin="{DynamicResource ShellSettingsHeadingTextInset}"
+                  Classes="Muted"
+                  FontSize="{DynamicResource ShellSecondaryFontSize}"
+                  Text="Select a tab above to set its name, what it opens, and its panels."
+                  IsVisible="False" />
 
-                  <controls:LabeledField
-                      Label="Saved screen"
-                      Hint="The linked screen stays reusable; future screen edits apply when this workspace opens."
-                      IsVisible="{Binding IsSavedScreen}">
-                    <ComboBox
-                        x:Name="EntryScreenPicker"
-                        SelectedItem="{Binding SelectedScreen, Mode=TwoWay}"
-                        AutomationProperties.Name="Workspace entry saved screen">
-                      <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:WorkspaceScreenOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
-                    </ComboBox>
-                  </controls:LabeledField>
-                </StackPanel>
-              </controls:SurfaceCard>
+              <!-- The selected tab's own settings. Below the list rather than
+                   beside it: a tab's panels are a second level of detail, and
+                   putting them in a column of their own left both columns half
+                   empty. -->
+              <StackPanel x:Name="SelectedEntryEditor" x:DataType="vm:WorkspaceEntryEditorViewModel" Spacing="{DynamicResource ShellSpaceMd}" IsVisible="False">
+                <controls:SurfaceCard>
+                  <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                      <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
+                        <TextBlock Classes="Eyebrow Accent" Text="{Binding KindLabel}" />
+                        <TextBlock Classes="Title2" Text="{Binding DisplayName}" TextWrapping="Wrap" />
+                        <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Detail}" TextWrapping="Wrap" />
+                      </StackPanel>
+                      <controls:StatusChip Grid.Column="1" VerticalAlignment="Top" Classes.Warning="{Binding HasMissingReference}" Content="{Binding ReferenceStatus}" />
+                    </Grid>
 
-              <controls:SurfaceCard IsVisible="{Binding IsWorkspaceTab}">
-                <StackPanel x:DataType="vm:WorkspaceTabEditorViewModel" DataContext="{Binding Tab}" Spacing="{DynamicResource ShellSpaceMd}">
-                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <components:SectionHeader
-                        Heading="Workspace-only screen"
-                        Description="This screen belongs to the workspace. Nothing else opens it." />
-                    <TextBlock Grid.Column="1" Foreground="{DynamicResource ShellDangerBrush}" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasMissingDefinition}" Text="Repair required" />
-                  </Grid>
-                  <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <controls:LabeledField Label="Screen name">
-                      <TextBox Text="{Binding Name, Mode=TwoWay}" />
+                    <controls:LabeledField
+                        Label="Tab name in this workspace"
+                        IsVisible="{Binding CanEditAlias}">
+                      <TextBox Text="{Binding Alias, Mode=TwoWay}" PlaceholderText="Optional label used only in this workspace" />
                     </controls:LabeledField>
-                    <controls:LabeledField Grid.Column="1" Label="Layout">
-                      <ComboBox ItemsSource="{Binding LayoutOptions}" SelectedItem="{Binding SelectedLayout, Mode=TwoWay}">
-                        <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:WorkspaceLayoutOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
+
+                    <controls:LabeledField
+                        Label="Connection"
+                        Hint="Choose any available connection to repair a missing reference."
+                        IsVisible="{Binding IsConnection}">
+                      <ComboBox
+                          x:Name="EntryConnectionPicker"
+                          SelectedItem="{Binding SelectedConnection, Mode=TwoWay}"
+                          AutomationProperties.Name="Workspace entry connection">
+                        <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:ScreenConnectionOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                       </ComboBox>
                     </controls:LabeledField>
-                  </Grid>
 
-                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <components:SectionHeader VerticalAlignment="Center" Heading="Panels" />
-                    <WrapPanel Grid.Column="1" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}">
-                      <Button Classes="SecondaryButton" Click="OnAddTerminalPanelClick" Content="Add Terminal" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddFilePanelClick" Content="Add Files" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddBrowserPanelClick" Content="Add Browser" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddStatisticsPanelClick" Content="Add Statistics" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddProcessMonitorPanelClick" Content="Add Processes" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddDatabasePanelClick" Content="Add Database" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddDockerPanelClick" Content="Add Docker" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddKubernetesPanelClick" Content="Add Kubernetes" IsEnabled="{Binding CanAddPanel}" />
-                      <Button Classes="SecondaryButton" Click="OnAddGitPanelClick" Content="Add Git" IsEnabled="{Binding CanAddPanel}" />
-                    </WrapPanel>
-                  </Grid>
+                    <controls:LabeledField
+                        Label="Saved screen"
+                        Hint="The linked screen stays reusable; future screen edits apply when this workspace opens."
+                        IsVisible="{Binding IsSavedScreen}">
+                      <ComboBox
+                          x:Name="EntryScreenPicker"
+                          SelectedItem="{Binding SelectedScreen, Mode=TwoWay}"
+                          AutomationProperties.Name="Workspace entry saved screen">
+                        <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:WorkspaceScreenOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
+                      </ComboBox>
+                    </controls:LabeledField>
+                  </StackPanel>
+                </controls:SurfaceCard>
 
-                  <ItemsControl ItemsSource="{Binding Panels}">
-                    <ItemsControl.ItemTemplate>
-                      <DataTemplate x:DataType="vm:WorkspaceTabPanelEditorViewModel">
-                        <controls:SurfaceCard Tone="Sunken" ClipsContent="True" Padding="{DynamicResource ShellCardPaddingCompact}" Margin="{controls:Inset Bottom=Sm}">
-                          <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                              <controls:IdentityTile TileSize="Small" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="NumberSymbol" />
-                              <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSpaceXs}">
-                                <TextBlock Classes="Eyebrow Accent" Text="{Binding KindLabel}" />
-                                <TextBlock Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Id.Value}" />
-                              </StackPanel>
-                              <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-                                <Button Classes="IconButton" Click="OnMovePanelEarlierClick" ToolTip.Tip="Move panel earlier" AutomationProperties.Name="Move panel earlier"><icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
-                                <Button Classes="IconButton" Click="OnMovePanelLaterClick" ToolTip.Tip="Move panel later" AutomationProperties.Name="Move panel later"><icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
-                                <Button Classes="IconButton" Click="OnRemovePanelClick" ToolTip.Tip="Remove panel" AutomationProperties.Name="Remove panel"><icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
-                              </StackPanel>
-                            </Grid>
+                <controls:SurfaceCard IsVisible="{Binding IsWorkspaceTab}">
+                  <StackPanel x:DataType="vm:WorkspaceTabEditorViewModel" DataContext="{Binding Tab}" Spacing="{DynamicResource ShellSpaceMd}">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                      <components:SectionHeader
+                          Heading="Workspace-only screen"
+                          Description="This screen belongs to the workspace. Nothing else opens it." />
+                      <TextBlock Grid.Column="1" Foreground="{DynamicResource ShellDangerBrush}" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasMissingDefinition}" Text="Repair required" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                      <controls:LabeledField Label="Screen name">
+                        <TextBox Text="{Binding Name, Mode=TwoWay}" />
+                      </controls:LabeledField>
+                      <controls:LabeledField Grid.Column="1" Label="Layout">
+                        <ComboBox ItemsSource="{Binding LayoutOptions}" SelectedItem="{Binding SelectedLayout, Mode=TwoWay}">
+                          <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:WorkspaceLayoutOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
+                        </ComboBox>
+                      </controls:LabeledField>
+                    </Grid>
 
-                            <controls:Callout
-                                Tone="Notice"
-                                ShowsGlyph="False"
-                                Text="Choose an available slot and what the panel opens before saving."
-                                IsVisible="{Binding HasMissingDefinition}" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                      <components:SectionHeader VerticalAlignment="Center" Heading="Panels" />
+                      <WrapPanel Grid.Column="1" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}">
+                        <Button Classes="SecondaryButton" Click="OnAddTerminalPanelClick" Content="Add Terminal" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddFilePanelClick" Content="Add Files" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddBrowserPanelClick" Content="Add Browser" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddStatisticsPanelClick" Content="Add Statistics" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddProcessMonitorPanelClick" Content="Add Processes" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddDatabasePanelClick" Content="Add Database" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddDockerPanelClick" Content="Add Docker" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddKubernetesPanelClick" Content="Add Kubernetes" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddGitPanelClick" Content="Add Git" IsEnabled="{Binding CanAddPanel}" />
+                      </WrapPanel>
+                    </Grid>
 
-                            <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                              <controls:LabeledField Label="Title">
-                                <TextBox Text="{Binding Title, Mode=TwoWay}" />
-                              </controls:LabeledField>
-                              <controls:LabeledField Grid.Column="1" Label="Layout slot">
-                                <ComboBox ItemsSource="{Binding SlotOptions}" SelectedItem="{Binding SelectedSlot, Mode=TwoWay}">
+                    <ItemsControl ItemsSource="{Binding Panels}">
+                      <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:WorkspaceTabPanelEditorViewModel">
+                          <controls:SurfaceCard Tone="Sunken" ClipsContent="True" Padding="{DynamicResource ShellCardPaddingCompact}" Margin="{controls:Inset Bottom=Sm}">
+                            <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
+                              <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                                <controls:IdentityTile TileSize="Small" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="NumberSymbol" />
+                                <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSpaceXs}">
+                                  <TextBlock Classes="Eyebrow Accent" Text="{Binding KindLabel}" />
+                                  <TextBlock Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Id.Value}" />
+                                </StackPanel>
+                                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                                  <Button Classes="IconButton" Click="OnMovePanelEarlierClick" ToolTip.Tip="Move panel earlier" AutomationProperties.Name="Move panel earlier"><icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                                  <Button Classes="IconButton" Click="OnMovePanelLaterClick" ToolTip.Tip="Move panel later" AutomationProperties.Name="Move panel later"><icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                                  <Button Classes="IconButton" Click="OnRemovePanelClick" ToolTip.Tip="Remove panel" AutomationProperties.Name="Remove panel"><icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                                </StackPanel>
+                              </Grid>
+
+                              <controls:Callout
+                                  Tone="Notice"
+                                  ShowsGlyph="False"
+                                  Text="Choose an available slot and what the panel opens before saving."
+                                  IsVisible="{Binding HasMissingDefinition}" />
+
+                              <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                                <controls:LabeledField Label="Title">
+                                  <TextBox Text="{Binding Title, Mode=TwoWay}" />
+                                </controls:LabeledField>
+                                <controls:LabeledField Grid.Column="1" Label="Layout slot">
+                                  <ComboBox ItemsSource="{Binding SlotOptions}" SelectedItem="{Binding SelectedSlot, Mode=TwoWay}">
+                                    <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
+                                  </ComboBox>
+                                </controls:LabeledField>
+                              </Grid>
+
+                              <controls:LabeledField Label="Connection" IsVisible="{Binding SupportsConnection}">
+                                <ComboBox ItemsSource="{Binding ApplicableConnectionOptions}" SelectedItem="{Binding SelectedConnection, Mode=TwoWay}">
                                   <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                                 </ComboBox>
                               </controls:LabeledField>
-                            </Grid>
 
-                            <controls:LabeledField Label="Connection" IsVisible="{Binding SupportsConnection}">
-                              <ComboBox ItemsSource="{Binding ApplicableConnectionOptions}" SelectedItem="{Binding SelectedConnection, Mode=TwoWay}">
-                                <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
-                              </ComboBox>
-                            </controls:LabeledField>
-
-                            <controls:LabeledField Label="File provider" IsVisible="{Binding IsFileViewer}">
-                              <ComboBox ItemsSource="{Binding FileProviderOptions}" SelectedItem="{Binding SelectedFileProvider, Mode=TwoWay}">
-                                <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
-                              </ComboBox>
-                            </controls:LabeledField>
-
-                            <controls:LabeledField Label="Kubernetes connection" IsVisible="{Binding IsKubernetes}">
-                              <ComboBox ItemsSource="{Binding KubernetesOptions}" SelectedItem="{Binding SelectedKubernetes, Mode=TwoWay}" AutomationProperties.Name="Kubernetes connection">
-                                <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
-                              </ComboBox>
-                            </controls:LabeledField>
-                            <controls:LabeledField Label="Namespace" IsVisible="{Binding IsKubernetes}">
-                              <TextBox Text="{Binding KubernetesNamespace, Mode=TwoWay}" PlaceholderText="All permitted namespaces" AutomationProperties.Name="Kubernetes namespace" />
-                            </controls:LabeledField>
-
-                            <controls:LabeledField Label="Startup location" IsVisible="{Binding SupportsLocation}">
-                              <TextBox Text="{Binding StartupLocation, Mode=TwoWay}" PlaceholderText="Optional working directory or URL" />
-                            </controls:LabeledField>
-
-                            <Grid
-                                ColumnDefinitions="*,Auto"
-                                ColumnSpacing="{DynamicResource ShellSpaceMd}"
-                                IsVisible="{Binding IsTerminal}">
-                              <controls:LabeledField Label="Startup commands">
-                                <TextBox
-                                    MinHeight="76"
-                                    AcceptsReturn="True"
-                                    Text="{Binding StartupCommands, Mode=TwoWay}"
-                                    TextWrapping="NoWrap"
-                                    PlaceholderText="One command per line"
-                                    AutomationProperties.Name="{Binding KindLabel, StringFormat=Startup commands for the {0} panel}" />
-                              </controls:LabeledField>
-                              <controls:LabeledField
-                                  Grid.Column="1"
-                                  MinWidth="260"
-                                  Label="On delivery failure"
-                                  Hint="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
-                                <ComboBox
-                                    MinWidth="260"
-                                    ItemsSource="{Binding DeliveryFailurePolicyOptions}"
-                                    SelectedItem="{Binding SelectedDeliveryFailurePolicy, Mode=TwoWay}"
-                                    AutomationProperties.Name="{Binding KindLabel, StringFormat=On delivery failure for the {0} panel}"
-                                    AutomationProperties.HelpText="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
-                                  <ComboBox.ItemTemplate>
-                                    <DataTemplate>
-                                      <TextBlock Text="{Binding DisplayName}" />
-                                    </DataTemplate>
-                                  </ComboBox.ItemTemplate>
+                              <controls:LabeledField Label="File provider" IsVisible="{Binding IsFileViewer}">
+                                <ComboBox ItemsSource="{Binding FileProviderOptions}" SelectedItem="{Binding SelectedFileProvider, Mode=TwoWay}">
+                                  <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                                 </ComboBox>
                               </controls:LabeledField>
-                            </Grid>
-                          </StackPanel>
-                        </controls:SurfaceCard>
-                      </DataTemplate>
-                    </ItemsControl.ItemTemplate>
-                  </ItemsControl>
 
-                  <controls:Callout
-                      Tone="Notice"
-                      ShowsGlyph="False"
-                      Text="The saved layout or one of its panels is missing."
-                      IsVisible="{Binding HasMissingDefinition}" />
-                </StackPanel>
-              </controls:SurfaceCard>
+                              <controls:LabeledField Label="Kubernetes connection" IsVisible="{Binding IsKubernetes}">
+                                <ComboBox ItemsSource="{Binding KubernetesOptions}" SelectedItem="{Binding SelectedKubernetes, Mode=TwoWay}" AutomationProperties.Name="Kubernetes connection">
+                                  <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
+                                </ComboBox>
+                              </controls:LabeledField>
+                              <controls:LabeledField Label="Namespace" IsVisible="{Binding IsKubernetes}">
+                                <TextBox Text="{Binding KubernetesNamespace, Mode=TwoWay}" PlaceholderText="All permitted namespaces" AutomationProperties.Name="Kubernetes namespace" />
+                              </controls:LabeledField>
+
+                              <controls:LabeledField Label="Startup location" IsVisible="{Binding SupportsLocation}">
+                                <TextBox Text="{Binding StartupLocation, Mode=TwoWay}" PlaceholderText="Optional working directory or URL" />
+                              </controls:LabeledField>
+
+                              <Grid
+                                  ColumnDefinitions="*,Auto"
+                                  ColumnSpacing="{DynamicResource ShellSpaceMd}"
+                                  IsVisible="{Binding IsTerminal}">
+                                <controls:LabeledField Label="Startup commands">
+                                  <TextBox
+                                      MinHeight="76"
+                                      AcceptsReturn="True"
+                                      Text="{Binding StartupCommands, Mode=TwoWay}"
+                                      TextWrapping="NoWrap"
+                                      PlaceholderText="One command per line"
+                                      AutomationProperties.Name="{Binding KindLabel, StringFormat=Startup commands for the {0} panel}" />
+                                </controls:LabeledField>
+                                <controls:LabeledField
+                                    Grid.Column="1"
+                                    MinWidth="260"
+                                    Label="On delivery failure"
+                                    Hint="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
+                                  <ComboBox
+                                      MinWidth="260"
+                                      ItemsSource="{Binding DeliveryFailurePolicyOptions}"
+                                      SelectedItem="{Binding SelectedDeliveryFailurePolicy, Mode=TwoWay}"
+                                      AutomationProperties.Name="{Binding KindLabel, StringFormat=On delivery failure for the {0} panel}"
+                                      AutomationProperties.HelpText="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
+                                    <ComboBox.ItemTemplate>
+                                      <DataTemplate>
+                                        <TextBlock Text="{Binding DisplayName}" />
+                                      </DataTemplate>
+                                    </ComboBox.ItemTemplate>
+                                  </ComboBox>
+                                </controls:LabeledField>
+                              </Grid>
+                            </StackPanel>
+                          </controls:SurfaceCard>
+                        </DataTemplate>
+                      </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+
+                    <controls:Callout
+                        Tone="Notice"
+                        ShowsGlyph="False"
+                        Text="The saved layout or one of its panels is missing."
+                        IsVisible="{Binding HasMissingDefinition}" />
+                  </StackPanel>
+                </controls:SurfaceCard>
+              </StackPanel>
             </StackPanel>
 
-            <!-- The workspace's AI choices as a grouped form, the same rows
-                 as the AI settings they override: each choice a row with its
-                 control at the trailing edge, and the override's own rows
-                 shown only while the override is on. -->
-            <controls:SettingsGroup
-                Heading="AI configuration"
-                Description="Use app defaults or choose a provider, model, and tool permissions for this workspace.">
-              <!-- An option, not the section's master: a switch at the
-                   row's trailing edge with its label on the left, as every
-                   on/off setting in the editor and in Settings is drawn. -->
-              <controls:SettingRow
-                  Label="Run the AI agent in the workspace environment"
-                  Description="When this is on, the provider is reached through this workspace’s route, and providers available only on this computer can’t be chosen. When it’s off, the provider is reached over this computer’s network."
-                  IsVisible="{Binding IsIsolated}">
-                <ToggleSwitch
-                    IsChecked="{CompiledBinding RunAgentInIsolation, Mode=TwoWay}"
-                    AutomationProperties.Name="Run the AI agent in the workspace environment" />
-              </controls:SettingRow>
-              <controls:SettingRow Label="Override AI configuration for this workspace">
-                <ToggleSwitch
-                    IsChecked="{CompiledBinding AgentPolicy.IsEnabled, Mode=TwoWay}"
-                    AutomationProperties.Name="Override AI configuration for this workspace" />
-              </controls:SettingRow>
-              <controls:SettingRow Label="Provider profile" IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
-                <Panel HorizontalAlignment="Right">
+            <!-- Network: the route its traffic takes. -->
+            <StackPanel
+                x:Name="NetworkSection"
+                Spacing="{DynamicResource ShellSpaceXl}"
+                IsVisible="{Binding IsNetworkSection}">
+              <controls:SettingsGroup
+                  Heading="Network"
+                  Description="The proxy or VPN route this workspace's panels, connections, and terminals use."
+                  ControlWidth="360">
+                <controls:SettingRow
+                    Label="Network settings"
+                    Description="{Binding NetworkModeSummary}">
+                  <controls:SegmentedControl
+                      HorizontalAlignment="Right"
+                      SelectedIndex="{Binding OverridesNetworkSettings, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
+                      AutomationProperties.Name="Network settings">
+                    <RadioButton Content="Use App Default" />
+                    <RadioButton Content="Custom" />
+                  </controls:SegmentedControl>
+                </controls:SettingRow>
+                <!-- One choice, not a switch and a picker: Direct is the first
+                     route in the list, and choosing it keeps the route used
+                     before it for the title bar's Connect. -->
+                <controls:SettingRow
+                    Label="Route"
+                    Description="Direct, or one of the routes offered below. The workspace's title bar switches between them without opening settings."
+                    IsVisible="{Binding OverridesNetworkSettings}">
                   <ComboBox
-                      IsVisible="{Binding AgentPolicy.HasMultipleProviderOptions}"
-                      ItemsSource="{Binding AgentPolicy.ProviderOptions}"
-                      SelectedItem="{Binding AgentPolicy.SelectedProvider, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace AI provider profile">
+                      HorizontalAlignment="Stretch"
+                      ItemsSource="{Binding NetworkPolicy.RouteChoices}"
+                      SelectedItem="{Binding NetworkPolicy.SelectedRoute, Mode=TwoWay}"
+                      AutomationProperties.Name="Workspace route">
+                    <!-- The button shows the route's name alone, as a pop-up
+                         button does; the menu says what kind each is. -->
+                    <ComboBox.SelectionBoxItemTemplate>
+                      <DataTemplate x:DataType="vm:NetworkRouteChoiceViewModel">
+                        <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
+                      </DataTemplate>
+                    </ComboBox.SelectionBoxItemTemplate>
                     <ComboBox.ItemTemplate>
-                      <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
+                      <DataTemplate x:DataType="vm:NetworkRouteChoiceViewModel">
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                          <TextBlock Classes="MiddleTruncated" Text="{Binding Name}" />
+                          <TextBlock Grid.Column="1" Classes="Eyebrow" Text="{Binding KindLabel}" />
+                        </Grid>
+                      </DataTemplate>
                     </ComboBox.ItemTemplate>
                   </ComboBox>
-                  <TextBlock
-                      VerticalAlignment="Center"
-                      Classes="Muted"
-                      IsVisible="{Binding AgentPolicy.HasSingleProviderOption}"
-                      Text="{Binding AgentPolicy.SelectedProvider.DisplayName}" />
-                  <TextBlock
-                      VerticalAlignment="Center"
-                      Classes="Muted"
-                      IsVisible="{Binding !AgentPolicy.HasProviderOptions}"
-                      Text="None set up in AI settings" />
-                </Panel>
-              </controls:SettingRow>
-              <controls:SettingRow Label="Model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
-                <Panel HorizontalAlignment="Right">
-                  <ComboBox
-                      IsVisible="{Binding AgentPolicy.HasMultipleModelOptions}"
-                      ItemsSource="{Binding AgentPolicy.ModelOptions}"
-                      SelectedItem="{Binding AgentPolicy.SelectedModel, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace AI model">
-                    <ComboBox.ItemTemplate>
-                      <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
-                    </ComboBox.ItemTemplate>
-                  </ComboBox>
-                  <TextBlock
-                      VerticalAlignment="Center"
-                      Classes="Muted"
-                      IsVisible="{Binding AgentPolicy.HasSingleModelOption}"
-                      Text="{Binding AgentPolicy.SelectedModel.DisplayName}" />
-                </Panel>
-              </controls:SettingRow>
-              <controls:SettingRow Label="Compaction model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
-                <ComboBox
-                    ItemsSource="{Binding AgentPolicy.AgentTaskModelOptions}"
-                    SelectedItem="{Binding AgentPolicy.SelectedCompactionModel, Mode=TwoWay}"
-                    AutomationProperties.Name="Workspace conversation compaction model">
-                  <ComboBox.ItemTemplate>
-                    <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
-                  </ComboBox.ItemTemplate>
-                </ComboBox>
-              </controls:SettingRow>
-              <controls:SettingRow Label="Title model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
-                <Panel HorizontalAlignment="Right">
-                  <ComboBox
-                      IsVisible="{Binding AgentPolicy.HasMultipleTitleModelOptions}"
-                      ItemsSource="{Binding AgentPolicy.TitleModelOptions}"
-                      SelectedItem="{Binding AgentPolicy.SelectedTitleModel, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace conversation title model">
-                    <ComboBox.ItemTemplate>
-                      <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
-                    </ComboBox.ItemTemplate>
-                  </ComboBox>
-                  <TextBlock
-                      VerticalAlignment="Center"
-                      Classes="Muted"
-                      IsVisible="{Binding AgentPolicy.HasSingleTitleModelOption}"
-                      Text="{Binding AgentPolicy.SelectedTitleModel.DisplayName}" />
-                </Panel>
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="System prompt override"
-                  Description="These values apply to every tab in this workspace unless a saved screen has a more specific override."
-                  IsStacked="True"
-                  IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
-                <TextBox
-                    MinHeight="140"
-                    MaxLength="8000"
-                    AcceptsReturn="True"
-                    TextWrapping="Wrap"
-                    VerticalContentAlignment="Top"
-                    Text="{Binding AgentPolicy.SystemPrompt, Mode=TwoWay}"
-                    PlaceholderText="Leave empty to inherit the global instructions."
-                    AutomationProperties.Name="Workspace agent system prompt" />
-              </controls:SettingRow>
-              <!-- Each capability's Off, Ask, and Auto, a row apiece, with
-                   the plate's inset hairline between each two. -->
-              <ItemsControl
-                  Classes="Separated"
-                  ItemsSource="{Binding AgentPolicy.Capabilities}"
-                  IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
-                  <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                      <Grid MinHeight="{DynamicResource ShellSettingsRowMinHeight}" Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceLg}">
-                        <StackPanel VerticalAlignment="Center" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
-                          <TextBlock Text="{Binding DisplayName}" TextWrapping="Wrap" />
-                          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Description}" TextWrapping="Wrap" />
-                        </StackPanel>
-                        <controls:SegmentedControl
-                            Grid.Column="1"
-                            VerticalAlignment="Center"
-                            MinWidth="{controls:TextScaled 180}"
-                            SelectedIndex="{Binding SelectedOptionIndex, Mode=TwoWay}"
-                            AutomationProperties.Name="{Binding DisplayName, StringFormat={}{0} permission}">
-                          <RadioButton Content="Off" />
-                          <RadioButton Content="Ask" />
-                          <!-- Disabled, not removed, for a capability that always needs
-                               approval, so the segments of every row line up. -->
-                          <RadioButton Content="Auto" IsEnabled="{Binding OffersAuto}" />
-                        </controls:SegmentedControl>
-                      </Grid>
-                    </DataTemplate>
-                  </ItemsControl.ItemTemplate>
-              </ItemsControl>
-              <TextBlock
-                  Margin="{DynamicResource ShellSettingsRowPadding}"
-                  Foreground="{DynamicResource ShellDangerBrush}"
-                  FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="Choose an AI provider that’s available and turned on, and enter a model name."
-                  TextWrapping="Wrap"
-                  AutomationProperties.LiveSetting="Polite">
-                <!-- Shown only while the override is on and incomplete. -->
-                <TextBlock.IsVisible>
-                  <MultiBinding Converter="{x:Static BoolConverters.And}">
-                    <Binding Path="AgentPolicy.IsEnabled" />
-                    <Binding Path="!AgentPolicy.IsValid" />
-                  </MultiBinding>
-                </TextBlock.IsVisible>
-              </TextBlock>
-            </controls:SettingsGroup>
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Kill switch"
+                    Description="Block routed traffic if the route fails instead of connecting directly. An isolated workspace holds every program to it; other programs can ignore proxy settings."
+                    IsVisible="{Binding OverridesNetworkSettings}">
+                  <ToggleSwitch
+                      IsChecked="{Binding NetworkPolicy.KillSwitchEnabled, Mode=TwoWay}"
+                      AutomationProperties.Name="Workspace kill switch" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Routes offered in this workspace"
+                    Description="The routes this workspace can switch between. Routes are saved once and shared by all workspaces."
+                    IsStacked="True"
+                    IsVisible="{Binding OverridesNetworkSettings}">
+                  <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
+                    <!-- The routes are the row's own lines, an inset
+                         hairline between each two, as a list in a plate is
+                         drawn; a card inside the plate read as a second plate. -->
+                    <ItemsControl
+                        Classes="Separated StretchItems"
+                        ItemsSource="{Binding NetworkPolicy.Connections}"
+                        IsVisible="{Binding NetworkPolicy.HasConnections}">
+                        <ItemsControl.ItemTemplate>
+                          <DataTemplate x:DataType="vm:NetworkPolicyConnectionOptionViewModel">
+                            <controls:ListItem
+                                Margin="{DynamicResource ShellInsetXs}"
+                                ContentPadding="{DynamicResource ShellListRowPadding}"
+                                Title="{Binding Name}"
+                                Detail="{Binding Summary}">
+                              <controls:ListItem.Leading>
+                                <CheckBox
+                                    IsChecked="{Binding IsAvailable, Mode=TwoWay}"
+                                    AutomationProperties.Name="{Binding Name, StringFormat=Offer {0} in this workspace}" />
+                              </controls:ListItem.Leading>
+                              <controls:ListItem.Trailing>
+                                <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding KindLabel}" />
+                              </controls:ListItem.Trailing>
+                            </controls:ListItem>
+                          </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <controls:Callout
+                        Tone="Notice"
+                        ShowsGlyph="False"
+                        Text="No routes are saved yet."
+                        IsVisible="{Binding NetworkPolicy.HasNoConnections}" />
+                    <controls:Callout
+                        Classes="Warning"
+                        Text="Deselect the missing routes before saving this workspace."
+                        IsVisible="{Binding NetworkPolicy.HasMissingConnections}" />
+                    <!-- The way to where routes are added and edited, in
+                         place of a sentence naming the page. -->
+                    <Button
+                        x:Name="ManageRoutesButton"
+                        HorizontalAlignment="Left"
+                        Classes="TextButton Accent"
+                        Click="OnManageRoutesClick"
+                        Content="Manage Routes…"
+                        AutomationProperties.Name="Manage routes in Networking settings" />
+                  </StackPanel>
+                </controls:SettingRow>
+                <!-- Following the default, the way to change it is one click
+                     away rather than a page to go and find. -->
+                <controls:SettingRow
+                    Label="Default route"
+                    Description="{Binding InheritedNetworkSummary}"
+                    IsVisible="{Binding !OverridesNetworkSettings}">
+                  <Button
+                      x:Name="ChangeDefaultRouteButton"
+                      HorizontalAlignment="Right"
+                      Classes="SecondaryButton"
+                      Click="OnManageRoutesClick"
+                      Content="Change Default…"
+                      AutomationProperties.Name="Change the default route in Networking settings" />
+                </controls:SettingRow>
+              </controls:SettingsGroup>
+            </StackPanel>
 
-            <controls:SettingsGroup Heading="Details" ControlWidth="300">
-              <controls:SettingRow
-                  Label="Description"
-                  Description="What this workspace is for. It shows in the launcher and in settings.">
-                <TextBox
-                    MinHeight="58"
-                    AcceptsReturn="True"
-                    Text="{Binding Description, Mode=TwoWay}"
+            <!-- AI: its agent. -->
+            <StackPanel
+                x:Name="AiSection"
+                Spacing="{DynamicResource ShellSpaceXl}"
+                IsVisible="{Binding IsAiSection}">
+              <!-- The workspace's AI choices as a grouped form, the same rows
+                   as the AI settings they replace: each choice a row with its
+                   control at the trailing edge, and the workspace's own rows
+                   shown only while it has settings of its own. -->
+              <controls:SettingsGroup
+                  Heading="AI"
+                  Description="The provider, model, instructions, and tool permissions the agent uses in this workspace.">
+                <!-- An option, not the section's master: a switch at the
+                     row's trailing edge with its label on the left, as every
+                     on/off setting in the editor and in Settings is drawn. -->
+                <controls:SettingRow
+                    Label="Run the AI agent in the workspace environment"
+                    Description="When this is on, the provider is reached through this workspace’s route, and providers available only on this computer can’t be chosen. When it’s off, the provider is reached over this computer’s network."
+                    IsVisible="{Binding IsIsolated}">
+                  <ToggleSwitch
+                      IsChecked="{CompiledBinding RunAgentInIsolation, Mode=TwoWay}"
+                      AutomationProperties.Name="Run the AI agent in the workspace environment" />
+                </controls:SettingRow>
+                <!-- The same choice, in the same words, as the Network tab:
+                     follow the app default, or keep settings of its own. -->
+                <controls:SettingRow
+                    Label="AI settings"
+                    Description="{Binding AiModeSummary}">
+                  <controls:SegmentedControl
+                      HorizontalAlignment="Right"
+                      SelectedIndex="{Binding AgentPolicy.IsEnabled, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
+                      AutomationProperties.Name="AI settings">
+                    <RadioButton Content="Use App Default" />
+                    <RadioButton Content="Custom" />
+                  </controls:SegmentedControl>
+                </controls:SettingRow>
+                <!-- Following the default, the row says what it is and leads
+                     to where it is changed. -->
+                <controls:SettingRow
+                    Label="Default provider and model"
+                    Description="{Binding InheritedAiSummary}"
+                    IsVisible="{Binding !AgentPolicy.IsEnabled}">
+                  <Button
+                      x:Name="ChangeDefaultAiButton"
+                      HorizontalAlignment="Right"
+                      Classes="SecondaryButton"
+                      Click="OnAiSettingsClick"
+                      Content="Change Default…"
+                      AutomationProperties.Name="Change the default in AI settings" />
+                </controls:SettingRow>
+                <controls:SettingRow Label="Provider profile" IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
+                  <Panel HorizontalAlignment="Right">
+                    <ComboBox
+                        IsVisible="{Binding AgentPolicy.HasMultipleProviderOptions}"
+                        ItemsSource="{Binding AgentPolicy.ProviderOptions}"
+                        SelectedItem="{Binding AgentPolicy.SelectedProvider, Mode=TwoWay}"
+                        AutomationProperties.Name="Workspace AI provider profile">
+                      <ComboBox.ItemTemplate>
+                        <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
+                      </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        Classes="Muted"
+                        IsVisible="{Binding AgentPolicy.HasSingleProviderOption}"
+                        Text="{Binding AgentPolicy.SelectedProvider.DisplayName}" />
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        Classes="Muted"
+                        IsVisible="{Binding !AgentPolicy.HasProviderOptions}"
+                        Text="None set up in AI settings" />
+                  </Panel>
+                </controls:SettingRow>
+                <controls:SettingRow Label="Model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
+                  <Panel HorizontalAlignment="Right">
+                    <ComboBox
+                        IsVisible="{Binding AgentPolicy.HasMultipleModelOptions}"
+                        ItemsSource="{Binding AgentPolicy.ModelOptions}"
+                        SelectedItem="{Binding AgentPolicy.SelectedModel, Mode=TwoWay}"
+                        AutomationProperties.Name="Workspace AI model">
+                      <ComboBox.ItemTemplate>
+                        <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
+                      </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        Classes="Muted"
+                        IsVisible="{Binding AgentPolicy.HasSingleModelOption}"
+                        Text="{Binding AgentPolicy.SelectedModel.DisplayName}" />
+                  </Panel>
+                </controls:SettingRow>
+                <controls:SettingRow Label="Compaction model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
+                  <ComboBox
+                      ItemsSource="{Binding AgentPolicy.AgentTaskModelOptions}"
+                      SelectedItem="{Binding AgentPolicy.SelectedCompactionModel, Mode=TwoWay}"
+                      AutomationProperties.Name="Workspace conversation compaction model">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
+                    </ComboBox.ItemTemplate>
+                  </ComboBox>
+                </controls:SettingRow>
+                <controls:SettingRow Label="Title model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
+                  <Panel HorizontalAlignment="Right">
+                    <ComboBox
+                        IsVisible="{Binding AgentPolicy.HasMultipleTitleModelOptions}"
+                        ItemsSource="{Binding AgentPolicy.TitleModelOptions}"
+                        SelectedItem="{Binding AgentPolicy.SelectedTitleModel, Mode=TwoWay}"
+                        AutomationProperties.Name="Workspace conversation title model">
+                      <ComboBox.ItemTemplate>
+                        <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
+                      </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        Classes="Muted"
+                        IsVisible="{Binding AgentPolicy.HasSingleTitleModelOption}"
+                        Text="{Binding AgentPolicy.SelectedTitleModel.DisplayName}" />
+                  </Panel>
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="Instructions"
+                    Description="Added for every tab in this workspace, unless a saved screen has instructions of its own."
+                    IsStacked="True"
+                    IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
+                  <TextBox
+                      MinHeight="140"
+                      MaxLength="8000"
+                      AcceptsReturn="True"
+                      TextWrapping="Wrap"
+                      VerticalContentAlignment="Top"
+                      Text="{Binding AgentPolicy.SystemPrompt, Mode=TwoWay}"
+                      PlaceholderText="Leave empty to use the app's instructions."
+                      AutomationProperties.Name="Workspace agent system prompt" />
+                </controls:SettingRow>
+                <TextBlock
+                    Margin="{DynamicResource ShellSettingsRowPadding}"
+                    Foreground="{DynamicResource ShellDangerBrush}"
+                    FontSize="{DynamicResource ShellSecondaryFontSize}"
+                    Text="Choose an AI provider that’s available and turned on, and enter a model name."
                     TextWrapping="Wrap"
-                    PlaceholderText="Release watch for the production API"
-                    AutomationProperties.Name="Workspace description" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Autosave"
-                  Description="Save tab and panel changes back to this workspace while you work.">
-                <ToggleSwitch
-                    IsChecked="{Binding AutoSave, Mode=TwoWay}"
-                    AutomationProperties.Name="Autosave workspace changes" />
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Terminal continuity"
-                  Description="Choose whether SSH terminals in this workspace use app-managed tmux with GNU Screen as a fallback.">
-                <ComboBox
-                    HorizontalAlignment="Stretch"
-                    ItemsSource="{Binding TerminalMultiplexingOptions}"
-                    SelectedItem="{Binding SelectedTerminalMultiplexing, Mode=TwoWay}"
-                    AutomationProperties.Name="Workspace terminal continuity">
-                  <ComboBox.ItemTemplate>
-                    <DataTemplate>
-                      <TextBlock Text="{Binding DisplayName}" />
-                    </DataTemplate>
-                  </ComboBox.ItemTemplate>
-                </ComboBox>
-              </controls:SettingRow>
-              <controls:SettingRow
-                  Label="Browser profile"
-                  Description="Share cookies and site storage with other workspaces for this app session, or keep this workspace isolated."
-                  IsLast="True">
-                <ComboBox
-                    HorizontalAlignment="Stretch"
-                    ItemsSource="{Binding BrowserProfileOptions}"
-                    SelectedItem="{Binding SelectedBrowserProfile, Mode=TwoWay}"
-                    AutomationProperties.Name="Workspace browser profile">
-                  <ComboBox.ItemTemplate>
-                    <DataTemplate>
-                      <TextBlock Text="{Binding DisplayName}" />
-                    </DataTemplate>
-                  </ComboBox.ItemTemplate>
-                </ComboBox>
-              </controls:SettingRow>
-            </controls:SettingsGroup>
+                    AutomationProperties.LiveSetting="Polite">
+                  <!-- Shown only while the workspace's own settings are on
+                       and incomplete. -->
+                  <TextBlock.IsVisible>
+                    <MultiBinding Converter="{x:Static BoolConverters.And}">
+                      <Binding Path="AgentPolicy.IsEnabled" />
+                      <Binding Path="!AgentPolicy.IsValid" />
+                    </MultiBinding>
+                  </TextBlock.IsVisible>
+                </TextBlock>
+              </controls:SettingsGroup>
+
+              <!-- A group of their own: there are many, and they start as a
+                   copy of the app default, so the heading says how far they
+                   have moved from it and each row that has is marked. -->
+              <controls:SettingsGroup
+                  Heading="Tool permissions"
+                  Description="{Binding AgentPolicy.PermissionDifferenceSummary}"
+                  IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
+                <!-- Each capability's Off, Ask, and Auto, a row apiece, with
+                     the plate's inset hairline between each two. -->
+                <ItemsControl
+                    Classes="Separated"
+                    ItemsSource="{Binding AgentPolicy.Capabilities}">
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate>
+                        <Grid MinHeight="{DynamicResource ShellSettingsRowMinHeight}" Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceLg}">
+                          <StackPanel VerticalAlignment="Center" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
+                            <TextBlock Text="{Binding DisplayName}" TextWrapping="Wrap" />
+                            <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Description}" TextWrapping="Wrap" />
+                          </StackPanel>
+                          <Ellipse
+                              Grid.Column="1"
+                              Classes="CustomMark"
+                              VerticalAlignment="Center"
+                              IsVisible="{Binding ShowsDifference}"
+                              ToolTip.Tip="{Binding DefaultDescription}"
+                              AutomationProperties.Name="{Binding DefaultDescription}" />
+                          <controls:SegmentedControl
+                              Grid.Column="2"
+                              VerticalAlignment="Center"
+                              MinWidth="{controls:TextScaled 180}"
+                              SelectedIndex="{Binding SelectedOptionIndex, Mode=TwoWay}"
+                              AutomationProperties.Name="{Binding DisplayName, StringFormat={}{0} permission}">
+                            <RadioButton Content="Off" />
+                            <RadioButton Content="Ask" />
+                            <!-- Disabled, not removed, for a capability that always needs
+                                 approval, so the segments of every row line up. -->
+                            <RadioButton Content="Auto" IsEnabled="{Binding OffersAuto}" />
+                          </controls:SegmentedControl>
+                        </Grid>
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+              </controls:SettingsGroup>
+            </StackPanel>
 
             <components:ErrorNoticesView DataContext="{Binding ErrorNotices}" />
 
@@ -878,8 +1020,8 @@
 
       </Grid>
     </Grid>
-    <Border Grid.Row="1" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
-      <Grid Margin="{controls:Inset Horizontal=Lg, Vertical=Md}" ColumnDefinitions="Auto,*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+    <Border Grid.Row="2" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
+      <Grid Margin="{DynamicResource ShellSettingsActionBandInset}" ColumnDefinitions="Auto,*,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <controls:StatusChip VerticalAlignment="Center" Classes.Warning="{CompiledBinding IsDirty}" Content="{CompiledBinding DirtyStatus}" />
         <TextBlock
             Grid.Column="1"
@@ -890,9 +1032,18 @@
             Text="{CompiledBinding ValidationSummary}"
             TextTrimming="CharacterEllipsis"
             ToolTip.Tip="{CompiledBinding ValidationSummary}" />
-        <Button Grid.Column="2" VerticalAlignment="Center" Classes="TextButton" Click="OnResetClick" Content="Reset" IsEnabled="{CompiledBinding IsDirty}" />
-        <Button Grid.Column="3" x:Name="CancelButton" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button Grid.Column="4" x:Name="SaveButton" MinWidth="88" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveClick" Content="Save" IsEnabled="{CompiledBinding CanSave}" />
+        <!-- What stops the save may be on another tab; this goes to it. -->
+        <Button
+            Grid.Column="2"
+            x:Name="ShowProblemButton"
+            VerticalAlignment="Center"
+            Classes="TextButton Accent"
+            Click="OnShowProblemClick"
+            Content="{CompiledBinding ShowProblemLabel}"
+            IsVisible="{CompiledBinding HasProblemElsewhere}" />
+        <Button Grid.Column="3" VerticalAlignment="Center" Classes="TextButton" Click="OnResetClick" Content="Reset" IsEnabled="{CompiledBinding IsDirty}" />
+        <Button Grid.Column="4" x:Name="CancelButton" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
+        <Button Grid.Column="5" x:Name="SaveButton" MinWidth="88" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveClick" Content="Save" IsEnabled="{CompiledBinding CanSave}" />
       </Grid>
     </Border>
   </Grid>

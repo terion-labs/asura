@@ -882,11 +882,11 @@ public sealed class WorkspaceEditorViewModelTests
         using var editor = new WorkspaceEditorViewModel(Workspace([]), 4, [], [], []);
 
         Assert.Equal(
-            ["Use App Setting", "Off for This Workspace", "tmux with Screen Fallback"],
+            ["Use App Default", "Off for This Workspace", "tmux with Screen Fallback"],
             editor.TerminalMultiplexingOptions.Select(option => option.DisplayName),
             StringComparer.Ordinal);
         Assert.Equal(
-            ["Use App Setting", "Share the Global Profile", "Isolate This Workspace"],
+            ["Use App Default", "Share the Global Profile", "Isolate This Workspace"],
             editor.BrowserProfileOptions.Select(option => option.DisplayName),
             StringComparer.Ordinal);
     }
@@ -916,6 +916,217 @@ public sealed class WorkspaceEditorViewModelTests
             WorkspaceBrowserProfileMode.Shared,
             editor.SelectedBrowserProfile.Mode);
     }
+
+    /// <summary>
+    /// Choosing a tab is where the person looks, not a change to the
+    /// workspace: it must not ask to be saved or discarded.
+    /// </summary>
+    [Fact]
+    public void Choosing_a_settings_tab_is_not_an_edit()
+    {
+        using var editor = new WorkspaceEditorViewModel(Workspace([]), 4, [], [], []);
+
+        Assert.Equal(WorkspaceSettingsSection.General, editor.SelectedSection);
+        editor.SelectedSectionIndex = (int)WorkspaceSettingsSection.Network;
+
+        Assert.True(editor.IsNetworkSection);
+        Assert.False(editor.IsGeneralSection);
+        Assert.False(editor.IsDirty);
+        Assert.Equal(WorkspaceEditorCancelDisposition.Close, editor.RequestCancel());
+
+        // A strip mid-rebuild reports no segment; that is not a choice.
+        editor.SelectedSectionIndex = -1;
+        Assert.Equal(WorkspaceSettingsSection.Network, editor.SelectedSection);
+    }
+
+    /// <summary>
+    /// The footer names what stops a save from any tab, so it also has to
+    /// lead to the tab that holds it.
+    /// </summary>
+    [Fact]
+    public void A_problem_names_its_tab_and_can_be_shown()
+    {
+        var connection = LocalConnection("local");
+        var layout = Layout("single", "main");
+        var workspace = Workspace([new WorkspaceEntry.Tab(new WorkspaceEntryId("tab"), "Scratch",
+            layout.Id, [TerminalPanel("terminal", "main", connection.Id)])]);
+        using var editor = new WorkspaceEditorViewModel(workspace, 2, [connection], [], [layout]);
+        Assert.Null(editor.ProblemSection);
+        Assert.False(editor.HasProblemElsewhere);
+
+        var tab = Assert.Single(editor.WorkspaceTabEntries).Tab!;
+        Assert.True(tab.RemovePanel(tab.Panels[0].Id));
+
+        Assert.Equal(WorkspaceSettingsSection.Tabs, editor.ProblemSection);
+        Assert.True(editor.TabsHaveProblem);
+        Assert.False(editor.GeneralHasProblem);
+        Assert.True(editor.HasProblemElsewhere);
+        Assert.Equal("Show in Tabs", editor.ShowProblemLabel);
+
+        editor.ShowProblem();
+
+        Assert.True(editor.IsTabsSection);
+        Assert.False(editor.HasProblemElsewhere);
+    }
+
+    [Fact]
+    public void A_problem_with_the_workspace_itself_belongs_to_General()
+    {
+        using var editor = new WorkspaceEditorViewModel(Workspace([]), 1, [], [], []);
+        editor.SelectedSection = WorkspaceSettingsSection.Ai;
+
+        editor.Name = " ";
+
+        Assert.Equal(WorkspaceSettingsSection.General, editor.ProblemSection);
+        Assert.True(editor.GeneralHasProblem);
+        Assert.Equal("Show in General", editor.ShowProblemLabel);
+    }
+
+    [Fact]
+    public void Incomplete_AI_settings_of_its_own_are_a_problem_in_the_AI_tab()
+    {
+        using var editor = new WorkspaceEditorViewModel(Workspace([]), 1, [], [], [], [], []);
+
+        editor.AgentPolicy.IsEnabled = true;
+
+        Assert.Equal(WorkspaceSettingsSection.Ai, editor.ProblemSection);
+        Assert.True(editor.AiHasProblem);
+        Assert.Equal(
+            "This workspace has its own provider, model, instructions, and tool permissions.",
+            editor.AiModeSummary);
+    }
+
+    /// <summary>
+    /// "Custom" starts from what the agent already does in this workspace,
+    /// so turning it on changes nothing until something is changed. The
+    /// instructions stay empty: empty already follows the app's.
+    /// </summary>
+    [Fact]
+    public void AI_settings_of_its_own_start_as_a_copy_of_the_app_default()
+    {
+        var first = Provider("provider-a", "Alpha", "alpha-1", order: 0);
+        var second = Provider("provider-b", "Beta", "beta-2", order: 1);
+        var appDefault = new AgentPolicy(
+            second.Id.Value,
+            "beta-large",
+            AgentPolicy.InitialPermissions.SetItem(AgentCapability.RunCommands, AgentPermission.Auto))
+        {
+            CompactionModel = new AgentModelSelection(second.Id.Value, "beta-large"),
+            TitleModel = new AgentModelSelection(second.Id.Value, "beta-large"),
+            SystemPrompt = "Answer briefly.",
+        };
+        using var editor = new WorkspaceEditorViewModel(
+            Workspace([]),
+            3,
+            [],
+            [],
+            [],
+            [],
+            [first, second],
+            appDefaults: new WorkspaceAppDefaults(appDefault));
+        Assert.Equal("Beta, beta-large.", editor.InheritedAiSummary);
+        Assert.Equal(
+            "This workspace follows the default for all workspaces.",
+            editor.AiModeSummary);
+        Assert.Null(editor.CreateSaveRequest().Definition.AgentPolicyOverride);
+
+        editor.AgentPolicy.IsEnabled = true;
+
+        var policy = Assert.IsType<AgentPolicy>(editor.CreateSaveRequest().Definition.AgentPolicyOverride);
+        Assert.Equal("provider-b", policy.Provider);
+        Assert.Equal("beta-large", policy.Model);
+        Assert.Equal(AgentPermission.Auto, policy.GetPermission(AgentCapability.RunCommands));
+        Assert.Null(policy.SystemPrompt);
+        Assert.Equal(
+            "Every permission matches the app default.",
+            editor.AgentPolicy.PermissionDifferenceSummary);
+
+        var runCommands = editor.AgentPolicy.Capabilities.Single(item =>
+            item.Capability == AgentCapability.RunCommands);
+        runCommands.SelectedPermission = AgentPermission.Ask;
+
+        Assert.True(runCommands.ShowsDifference);
+        Assert.Equal("App default: Auto", runCommands.DefaultDescription);
+        Assert.Equal(
+            "1 permission differs from the app default, marked with a dot.",
+            editor.AgentPolicy.PermissionDifferenceSummary);
+    }
+
+    /// <summary>
+    /// A default whose provider this workspace can't use would start the
+    /// workspace's own settings broken, so they start from the first provider
+    /// it can use instead.
+    /// </summary>
+    [Fact]
+    public void AI_settings_of_its_own_skip_a_default_provider_that_is_turned_off()
+    {
+        var off = Provider("provider-off", "Off", "off-1", order: 0, isEnabled: false);
+        var on = Provider("provider-on", "On", "on-1", order: 1);
+        using var editor = new WorkspaceEditorViewModel(
+            Workspace([]),
+            3,
+            [],
+            [],
+            [],
+            [],
+            [off, on],
+            appDefaults: new WorkspaceAppDefaults(new AgentPolicy(
+                off.Id.Value,
+                "off-1",
+                AgentPolicy.InitialPermissions)
+            {
+                CompactionModel = new AgentModelSelection(off.Id.Value, "off-1"),
+                TitleModel = new AgentModelSelection(off.Id.Value, "off-1"),
+            }));
+
+        editor.AgentPolicy.IsEnabled = true;
+
+        Assert.True(editor.IsValid, editor.ValidationSummary);
+        Assert.Equal("provider-on", editor.CreateSaveRequest().Definition.AgentPolicyOverride!.Provider);
+    }
+
+    [Fact]
+    public void Follow_the_default_rows_say_what_the_default_is()
+    {
+        using var unknown = new WorkspaceEditorViewModel(Workspace([]), 4, [], [], []);
+        using var known = new WorkspaceEditorViewModel(
+            Workspace([]),
+            4,
+            [],
+            [],
+            [],
+            [],
+            appDefaults: new WorkspaceAppDefaults(
+                TerminalMultiplexing: TerminalMultiplexingMode.Automatic,
+                IsolatesBrowserProfile: false));
+
+        Assert.DoesNotContain("app default", unknown.TerminalContinuityDescription, StringComparison.Ordinal);
+        Assert.DoesNotContain("app default", unknown.BrowserProfileDescription, StringComparison.Ordinal);
+        Assert.EndsWith(
+            "The app default is tmux with Screen fallback.",
+            known.TerminalContinuityDescription,
+            StringComparison.Ordinal);
+        Assert.EndsWith(
+            "The app default shares one profile.",
+            known.BrowserProfileDescription,
+            StringComparison.Ordinal);
+        Assert.StartsWith("No default is set up yet.", known.InheritedAiSummary, StringComparison.Ordinal);
+    }
+
+    private static AiProviderProfileDescriptor Provider(
+        string id,
+        string name,
+        string model,
+        int order,
+        bool isEnabled = true) => new(
+        new AiProviderProfileId(id),
+        name,
+        AiProviderKind.OpenAi,
+        new Uri("https://api.example.test/v1/"),
+        model,
+        order,
+        IsEnabled: isEnabled,
+        RequiresCredential: true);
 
     private static WorkspaceDefinition Workspace(
         IReadOnlyList<WorkspaceEntry> entries,

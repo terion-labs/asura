@@ -256,7 +256,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             defaultIsolationImageReference:
                 _workspaceIsolationProvider?.DefaultImageReference
                 ?? WorkspaceIsolationImages.Default,
-            activeIsolationImageReference: ActiveIsolationImageReference);
+            activeIsolationImageReference: ActiveIsolationImageReference,
+            appDefaults: CurrentWorkspaceAppDefaults);
         WorkspaceSettings.PropertyChanged += OnWorkspaceSettingsPropertyChanged;
         NetworkSettings = new NetworkSettingsViewModel(
             _catalog,
@@ -597,6 +598,35 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     }
 
     public DefaultAgentPolicySettingsViewModel DefaultAgentPolicySettings { get; }
+
+    /// <summary>
+    /// The workspaces that keep AI settings of their own, so the default's
+    /// group can say which ones it does not reach.
+    /// </summary>
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnAiSettings
+    {
+        get;
+        private set
+        {
+            if (!field.SequenceEqual(value))
+            {
+                field = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(HasWorkspacesWithOwnAiSettings));
+            }
+        }
+    } = [];
+
+    public bool HasWorkspacesWithOwnAiSettings => WorkspacesWithOwnAiSettings.Count > 0;
+
+    /// <summary>
+    /// What a workspace that follows the app default gets today. Read when an
+    /// editor opens: these settings change while the app runs.
+    /// </summary>
+    private WorkspaceAppDefaults CurrentWorkspaceAppDefaults() => new(
+        DefaultAgentPolicySettings.Policy,
+        TerminalContinuity.Mode,
+        _browserProfilePreferences.Current.Sharing == BrowserProfileSharing.PerWorkspace);
 
     public SavedScreenAgentPolicyEditorViewModel DefaultAgentPolicy =>
         DefaultAgentPolicySettings.Editor;
@@ -9007,8 +9037,16 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 WorkspaceIconSymbol(item.Value.Icon),
                 item.Value.Entries.Count,
                 IsolationBadgeFor(item.Value),
-                _workspaceIsolationProvider is not null))
+                _workspaceIsolationProvider is not null)
+            {
+                HasOwnNetworkSettings = item.Value.NetworkOverride is not null,
+                HasOwnAiSettings = item.Value.AgentPolicyOverride is not null,
+            })
             .ToArray();
+        WorkspacesWithOwnAiSettings = WorkspaceSettingsLink.For(
+            snapshot.Workspaces.Select(item => item.Value),
+            WorkspaceSettingsSection.Ai,
+            workspace => workspace.AgentPolicyOverride is not null);
         var connections = snapshot.Connections
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
             .Select(item => ToConnectionItem(
