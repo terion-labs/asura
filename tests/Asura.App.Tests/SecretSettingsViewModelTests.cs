@@ -124,6 +124,66 @@ public sealed class SecretSettingsViewModelTests
     }
 
     /// <summary>
+    /// A route, a database and a cluster name credentials as a connection
+    /// does, so theirs are counted as used and cannot be deleted from under
+    /// them either.
+    /// </summary>
+    [Fact]
+    public async Task A_credential_a_route_database_or_cluster_uses_is_kept()
+    {
+        var routePassword = new SecretRef("secret.route");
+        var databasePassword = new SecretRef("secret.database");
+        var kubeconfig = new SecretRef("secret.kubeconfig");
+        var fixture = CreateFixture(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections =
+            [
+                Store(new NetworkConnectionProfile(
+                    new NetworkConnectionId("network.office"),
+                    NetworkConnectionProfile.CurrentSchemaVersion,
+                    "Office proxy",
+                    new NetworkConnectionConfiguration.Proxy(
+                        NetworkProxyProtocol.Socks5,
+                        "proxy.example.test",
+                        1080,
+                        "operator",
+                        routePassword))),
+            ],
+            DatabaseConnections =
+            [
+                Store(new DatabaseConnectionProfile(
+                    new DatabaseConnectionProfileId("database.warehouse"),
+                    DatabaseConnectionProfile.CurrentSchemaVersion,
+                    "Warehouse",
+                    "postgres",
+                    "Host=warehouse.example.test;Username=reader",
+                    passwordSecret: databasePassword)),
+            ],
+            KubernetesConnections =
+            [
+                Store(new KubernetesConnectionProfile(
+                    new KubernetesConnectionProfileId("cluster.production"),
+                    KubernetesConnectionProfile.CurrentSchemaVersion,
+                    "Production",
+                    null,
+                    "production",
+                    managedKubeconfigSecret: kubeconfig)),
+            ],
+        });
+        using var viewModel = fixture.CreateViewModel();
+        var anyOwner = new FileProviderProfileId("files.any");
+
+        Assert.False(await viewModel.DeleteAsync(Secret(routePassword, anyOwner), CancellationToken.None));
+        Assert.False(await viewModel.DeleteAsync(Secret(databasePassword, anyOwner), CancellationToken.None));
+        Assert.False(await viewModel.DeleteAsync(Secret(kubeconfig, anyOwner), CancellationToken.None));
+
+        Assert.Equal(0, fixture.Vault.DeleteCount);
+        Assert.Contains("route Office proxy", fixture.Errors[0], StringComparison.Ordinal);
+        Assert.Contains("database Warehouse", fixture.Errors[1], StringComparison.Ordinal);
+        Assert.Contains("Kubernetes connection Production", fixture.Errors[2], StringComparison.Ordinal);
+    }
+
+    /// <summary>
     /// A credential is shared or a workspace's own as the connection or
     /// route it was stored for is. Security &amp; Secrets lists the shared
     /// ones and names the workspaces that keep others; editors that look a

@@ -602,11 +602,26 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             .Select(item => item.Value)
             .Where(profile => SecretDefinitionReferences.Uses(profile, reference))
             .Select(profile => $"browser profile {profile.Name}");
+        var routes = snapshot.NetworkConnections
+            .Select(item => item.Value)
+            .Where(route => SecretDefinitionReferences.Uses(route, reference))
+            .Select(route => $"route {route.Name}");
+        var databases = snapshot.DatabaseConnections
+            .Select(item => item.Value)
+            .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
+            .Select(connection => $"database {connection.Name}");
+        var clusters = snapshot.KubernetesConnections
+            .Select(item => item.Value)
+            .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
+            .Select(connection => $"Kubernetes connection {connection.Name}");
         return [.. connections
             .Concat(fileProviders)
             .Concat(aiProviders)
             .Concat(mcpServers)
             .Concat(browserProfiles)
+            .Concat(routes)
+            .Concat(databases)
+            .Concat(clusters)
             .Order(StringComparer.OrdinalIgnoreCase)];
     }
 

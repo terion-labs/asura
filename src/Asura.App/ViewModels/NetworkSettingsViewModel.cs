@@ -1267,21 +1267,8 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     }
 
     private static HashSet<SecretRef> CredentialReferences(
-        NetworkConnectionConfiguration configuration) => configuration switch
-        {
-            NetworkConnectionConfiguration.Proxy proxy => Set(proxy.PasswordSecret),
-            NetworkConnectionConfiguration.WireGuard wireGuard =>
-                [wireGuard.ConfigurationSecret],
-            NetworkConnectionConfiguration.OpenVpn openVpn =>
-                Set(openVpn.ConfigurationSecret, openVpn.PasswordSecret),
-            NetworkConnectionConfiguration.AnyConnect anyConnect =>
-                Set(anyConnect.PasswordSecret, anyConnect.ClientCertificateSecret),
-            NetworkConnectionConfiguration.Tailscale tailscale => Set(tailscale.AuthKeySecret),
-            _ => throw new ArgumentOutOfRangeException(nameof(configuration)),
-        };
-
-    private static HashSet<SecretRef> Set(params SecretRef?[] references) =>
-        [.. references.OfType<SecretRef>()];
+        NetworkConnectionConfiguration configuration) =>
+        SecretDefinitionReferences.Of(configuration);
 
     private static SecretScope NetworkCredentialScope(NetworkConnectionId ownerId) =>
         new(SecretScopeKind.NetworkConnection, ownerId.Value);

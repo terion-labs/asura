@@ -53,6 +53,33 @@ internal static class SecretDefinitionReferences
     public static bool Uses(BrowserProfileDefinition profile, SecretRef reference) =>
         profile.Authentication?.PasswordSecret == reference;
 
+    public static bool Uses(NetworkConnectionProfile route, SecretRef reference) =>
+        Of(route.Configuration).Contains(reference);
+
+    public static bool Uses(DatabaseConnectionProfile connection, SecretRef reference) =>
+        connection.PasswordSecret == reference;
+
+    public static bool Uses(KubernetesConnectionProfile connection, SecretRef reference) =>
+        connection.ManagedKubeconfigSecret == reference;
+
+    /// <summary>The credentials a route's configuration names.</summary>
+    public static HashSet<SecretRef> Of(NetworkConnectionConfiguration configuration) =>
+        configuration switch
+        {
+            NetworkConnectionConfiguration.Proxy proxy => Set(proxy.PasswordSecret),
+            NetworkConnectionConfiguration.WireGuard wireGuard =>
+                [wireGuard.ConfigurationSecret],
+            NetworkConnectionConfiguration.OpenVpn openVpn =>
+                Set(openVpn.ConfigurationSecret, openVpn.PasswordSecret),
+            NetworkConnectionConfiguration.AnyConnect anyConnect =>
+                Set(anyConnect.PasswordSecret, anyConnect.ClientCertificateSecret),
+            NetworkConnectionConfiguration.Tailscale tailscale => Set(tailscale.AuthKeySecret),
+            _ => throw new ArgumentOutOfRangeException(nameof(configuration)),
+        };
+
+    private static HashSet<SecretRef> Set(params SecretRef?[] references) =>
+        [.. references.OfType<SecretRef>()];
+
     public static IEnumerable<McpServerCredentialBindingDescriptor>
         EnumerateMcpServerCredentialBindings(McpServerProfile profile)
     {
