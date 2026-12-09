@@ -83,6 +83,7 @@ internal static class Program
         "settings-networking-editor",
         "settings-workspace-editor-isolated",
         "settings-workspace-editor-networking",
+        "settings-workspace-editor-connections",
         "settings-workspace-editor-ai",
         "settings-terminal",
         "settings-terminal-light",
@@ -96,6 +97,7 @@ internal static class Program
         "settings-agent",
         "settings-mcp",
         "settings-secrets",
+        "settings-secrets-full",
         "settings-diagnostics",
         "settings-about",
         "overlay-command-palette",
@@ -380,6 +382,9 @@ internal sealed class QaApplication : Avalonia.Application
             vm => vm.ShowSettings(SettingsPage.Mcp),
             PrepareCapture: ScrollSettingsToMcp),
         new("settings-secrets", vm => vm.ShowSettings(SettingsPage.Secrets)),
+        // The whole page: the shared credentials under the forms, and the
+        // workspaces that keep credentials of their own.
+        new("settings-secrets-full", vm => vm.ShowSettings(SettingsPage.Secrets), Height: 1420),
         // With the page's own sections bound, as the product binds them: the
         // cache and logs, the crash-recovery runs, and the bundle.
         new(
@@ -888,7 +893,7 @@ internal sealed class QaApplication : Avalonia.Application
         {
             vm.ShowSettings(SettingsPage.Workspaces);
             vm.BeginEditWorkspace(new WorkspaceId("field"));
-        }, Height: 1500),
+        }, Height: 1500, PrepareCapture: ScrollWorkspaceEditorToIsolation),
         // The Tabs tab: the workspace's tabs and the selected tab's settings.
         new("settings-workspace-editor-tabs", vm =>
         {
@@ -1262,6 +1267,26 @@ internal sealed class QaApplication : Avalonia.Application
             .First(control => string.Equals(control.Name, "McpSettingsSection", StringComparison.Ordinal));
         var scroll = section.GetVisualAncestors().OfType<ScrollViewer>().First();
         scroll.Offset = new Vector(0, section.TranslatePoint(new Point(0, 0), scroll)!.Value.Y + scroll.Offset.Y);
+    }
+
+    /// <summary>
+    /// Brings the Isolation group to the top of the editor for the site's
+    /// frame, which is the Settings window's own height: the group this
+    /// route exists to show sits below it otherwise. The QA capture is tall
+    /// enough to hold the whole tab and is left as it is.
+    /// </summary>
+    private static void ScrollWorkspaceEditorToIsolation(MainWindow window)
+    {
+        if (!Program.IsWebsiteExport)
+        {
+            return;
+        }
+
+        var isolation = WorkspaceEditorWindowOf(window).GetVisualDescendants()
+            .OfType<SettingsGroup>()
+            .First(group => string.Equals(group.Heading, "Isolation", StringComparison.Ordinal));
+        var scroll = isolation.GetVisualAncestors().OfType<ScrollViewer>().First();
+        scroll.Offset = new Vector(0, isolation.TranslatePoint(new Point(0, 0), scroll)!.Value.Y + scroll.Offset.Y);
     }
 
     /// <summary>The Settings window showing the workspace editor, where its controls are.</summary>

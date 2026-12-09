@@ -454,9 +454,14 @@ internal sealed class MemoryOnlySecretVault : ISecretVault
         "qa_vault",
         "Isolated design QA vault");
 
+    /// <summary>
+    /// The sample credentials, by label and scope only: no value exists to
+    /// resolve, and a list asked for one scope gets that scope's.
+    /// </summary>
     public ValueTask<SecretVaultResult<IReadOnlyList<SecretMetadata>>> ListMetadataAsync(
         ListSecretMetadataRequest request, CancellationToken cancellationToken) =>
-        ValueTask.FromResult(SecretVaultResult<IReadOnlyList<SecretMetadata>>.Succeed([]));
+        ValueTask.FromResult(SecretVaultResult<IReadOnlyList<SecretMetadata>>.Succeed(
+            [.. QaData.Credentials.Where(item => request.Scope is null || item.Scope == request.Scope)]));
 
     public ValueTask<SecretVaultResult<SecretMetadata>> CreateAsync(
         CreateSecretRequest request, SecretMaterial material, CancellationToken cancellationToken) =>

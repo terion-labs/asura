@@ -18,7 +18,9 @@ title band is empty in a capture. `settings-diagnostics` and
 `settings-diagnostics-full` bind the Data & Diagnostics page's own sections —
 the cache and logs, three earlier runs' recovery snapshots, and the bundle — to
 sample collaborators, as the product binds its own; without them the page shows
-only its first group. `settings-terminal-light`,
+only its first group. `settings-secrets-full` is the Security & Secrets page
+at its whole height, down to the saved credentials; the sample vault holds
+labels and scopes only, with no value to resolve. `settings-terminal-light`,
 `settings-terminal-high-contrast`, `settings-terminal-scale-200` and
 `settings-appearance-scale-250` show the grouped form in the appearances it has
 to survive; the high-contrast route marks the Settings window with the
@@ -26,8 +28,8 @@ to survive; the high-contrast route marks the Settings window with the
 The workspace editor's routes each open one of its tabs:
 `settings-workspace-editor` and `settings-workspace-editor-isolated` show
 General, `settings-workspace-editor-tabs` the tab list,
-`settings-workspace-editor-connections` a workspace with connections of its
-own and `-connections-empty` one with none,
+`settings-workspace-editor-connections` a workspace with connections and
+credentials of its own and `-connections-empty` one with none,
 `settings-workspace-editor-networking` and `settings-workspace-editor-ai` a
 workspace with settings of its own, and their `-default` variants one that
 follows the app default. `settings-appearance-density-spacious` chooses Spacious density
@@ -110,7 +112,9 @@ alternate-density QA comparisons are omitted. The shell backdrop keeps its PNG
 alpha so a site can place its own blurred background underneath it. Because
 the headless platform has no native decorations, this mode adds the standard
 macOS traffic lights and applies the same rounded window silhouette to every
-frame.
+frame. `settings-workspace-editor-isolated` is scrolled to its Isolation group
+in this mode, since the site's frame is the Settings window's own height and
+the QA capture's taller one is not.
 
 Each frame is the headless compositor's own output with the window's render
 scaling set to 2, so text and strokes are rasterized once at the density of a

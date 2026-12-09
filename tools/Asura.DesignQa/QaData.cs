@@ -91,12 +91,16 @@ internal static class QaData
             "production")),
         // Two connections the Field workspace keeps to itself: no other
         // workspace lists them, and Settings › Connections leaves them out.
-        Stored(Connection(
-            "field-gateway",
+        Stored(new ConnectionProfile(
+            new ConnectionId("field-gateway"),
+            ConnectionProfile.CurrentSchemaVersion,
             "field-gateway",
             new ConnectionEndpoint.Ssh("gateway.field.example", 22, "survey"),
+            new ConnectionAuthentication.PrivateKey(new SecretRef(FieldGatewayKeyReference)),
+            ConnectionStartup.Default,
+            ConnectionKeepAlive.Disabled,
             SshHostKeyPolicy.AcceptNew,
-            "field") with
+            ["field"])
         {
             OwnerWorkspaceId = new WorkspaceId("field"),
         }),
@@ -218,6 +222,7 @@ internal static class QaData
     private static readonly NetworkConnectionId PersonalWireGuardId = new("personal-wireguard");
 
     private static readonly NetworkConnectionId ProtonOpenVpnId = new("proton-openvpn");
+    private static readonly NetworkConnectionId FieldSiteVpnId = new("field-site-vpn");
 
     public static IReadOnlyList<StoredDefinition<WorkspaceDefinition>> Workspaces { get; } =
     [
@@ -305,7 +310,7 @@ internal static class QaData
                 new WorkspaceIsolationMountDefinition("/Users/me/.ssh", "/home/me/.ssh", true),
             ],
             networkOverride: new NetworkPolicy(
-                [CorporateAnyConnectId, CorpProxyId],
+                [CorporateAnyConnectId, CorpProxyId, FieldSiteVpnId],
                 CorporateAnyConnectId,
                 isEnabled: true,
                 killSwitchEnabled: true))),
@@ -356,7 +361,58 @@ internal static class QaData
                 new SecretRef("qa-proton-openvpn-profile"),
                 "proton-user",
                 new SecretRef("qa-proton-openvpn-password")))),
+        // A route the Field workspace keeps to itself: only Field offers it,
+        // and Settings › Networking leaves it out of the shared list.
+        Stored(new NetworkConnectionProfile(
+            FieldSiteVpnId,
+            NetworkConnectionProfile.CurrentSchemaVersion,
+            "Field site VPN",
+            new NetworkConnectionConfiguration.Proxy(
+                NetworkProxyProtocol.Socks5,
+                "vpn.field.example",
+                1080,
+                "survey",
+                new SecretRef(FieldSiteVpnPasswordReference)))
+        {
+            OwnerWorkspaceId = new WorkspaceId("field"),
+        }),
     ];
+
+    private const string FieldSiteVpnPasswordReference = "qa-field-site-vpn-password";
+
+    private const string FieldGatewayKeyReference = "qa-field-gateway-key";
+
+    /// <summary>
+    /// What the sample vault holds, as metadata only: two credentials for
+    /// things every workspace shares, and two for the Field workspace's own
+    /// connection and route, which Security &amp; Secrets leaves to Field's
+    /// settings.
+    /// </summary>
+    public static IReadOnlyList<SecretMetadata> Credentials { get; } =
+    [
+        Credential("qa-database-password", "core-warehouse password", SecretKind.Password,
+            SecretScopeKind.DatabaseConnection, "core-warehouse"),
+        Credential("qa-corp-proxy-password", "Corp proxy password", SecretKind.Password,
+            SecretScopeKind.NetworkConnection, CorpProxyId.Value),
+        Credential(FieldGatewayKeyReference, "field-gateway key", SecretKind.PrivateKey,
+            SecretScopeKind.Connection, "field-gateway"),
+        Credential(FieldSiteVpnPasswordReference, "Field site VPN password", SecretKind.Password,
+            SecretScopeKind.NetworkConnection, FieldSiteVpnId.Value),
+    ];
+
+    private static SecretMetadata Credential(
+        string reference,
+        string label,
+        SecretKind kind,
+        SecretScopeKind scope,
+        string ownerId) => new(
+        new SecretRef(reference),
+        label,
+        kind,
+        new SecretScope(scope, ownerId),
+        SecretVaultPersistenceKind.MemoryOnly,
+        new DateTimeOffset(2026, 7, 14, 9, 30, 0, TimeSpan.Zero),
+        new DateTimeOffset(2026, 8, 2, 21, 14, 0, TimeSpan.Zero));
 
     /// <summary>The application default: the personal WireGuard tunnel, kill switch on.</summary>
     public static StoredDefinition<ApplicationNetworkSettings> ApplicationNetworkSettings { get; } =
