@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Button that closes a dialog or sheet without doing anything.</comment>
+  </data>
+  <data name="ConnectingTo" xml:space="preserve">
+    <value>Connecting to {name}…</value>
+    <comment>Progress text. {name} is the connection's name, such as production-api.</comment>
+  </data>
+  <data name="CouldNotConnect" xml:space="preserve">
+    <value>Couldn't connect to {name}.</value>
+    <comment>Status line after a failed connection. {name} is the connection's name.</comment>
+  </data>
+  <data name="DeleteItemTitle" xml:space="preserve">
+    <value>{kind, select, file {Delete File} folder {Delete Folder} other {Delete Item}}</value>
+    <comment>Title of the dialog that confirms a deletion. Translate each branch; keep the keys file, folder and other.</comment>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Done</value>
+    <comment>Button that closes a sheet after its changes are applied.</comment>
+  </data>
+  <data name="ItemCount" xml:space="preserve">
+    <value>{count, plural, =0 {No items} one {# item} other {# items}}</value>
+    <comment>A count of items in a list. # is the number.</comment>
+  </data>
+  <data name="LineNumber" xml:space="preserve">
+    <value>Line {line, number}</value>
+    <comment>Position in a text file, shown in a status bar.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+    <comment>Button or menu item that reloads what a panel shows.</comment>
+  </data>
+  <data name="RestartNow" xml:space="preserve">
+    <value>Restart Now</value>
+    <comment>Button that restarts Asura so a changed setting takes effect.</comment>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Retry</value>
+    <comment>Button that repeats an action that failed.</comment>
+  </data>
+</root>

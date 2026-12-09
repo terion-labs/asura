@@ -66,6 +66,10 @@
       Include="$(MSBuildThisFileDirectory)tests/xunit.runner.json"
       Link="xunit.runner.json"
       CopyToOutputDirectory="PreserveNewest" />
+    <!-- Every test assembly starts in en-US, whatever the machine's language and region. -->
+    <Compile
+      Include="$(MSBuildThisFileDirectory)tests/TestCulture.cs"
+      Link="Shared/TestCulture.cs" />
   </ItemGroup>
 
   <!--

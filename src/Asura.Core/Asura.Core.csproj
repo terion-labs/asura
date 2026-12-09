@@ -4,6 +4,9 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- The vocabulary's neutral resources are English, so an English UI
+         culture reads them without probing for a satellite assembly. -->
+    <NeutralLanguage>en</NeutralLanguage>
   </PropertyGroup>
 
 </Project>
