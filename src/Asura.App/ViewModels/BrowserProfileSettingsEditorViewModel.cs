@@ -5,6 +5,7 @@ using System.Windows.Input;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -410,7 +411,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         var selectedId = SelectedProfile?.Id;
         Profiles.Clear();
         foreach (var stored in snapshot.BrowserProfiles
-                     .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase))
+                     .OrderBy(item => item.Value.Name, DisplayOrder.Instance))
         {
             Profiles.Add(new BrowserProfileItemViewModel(
                 stored.Value.Id,
@@ -964,9 +965,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             var state = await _dataControl.ReadStateAsync(selection, revision, CancellationToken.None);
             if (generation != _stateGeneration) { return; }
             StateText = state.HasData
-                ? $"{Count(state.ActiveContexts, "open browser session", "open browser sessions")}, "
-                    + $"{Count(state.ActiveLeases, "panel using it", "panels using it")}, "
-                    + $"{Count(state.StoredBytes, "encrypted byte", "encrypted bytes")} saved between runs."
+                ? BrowserText.ProfileDataState(state.ActiveContexts, state.ActiveLeases, state.StoredBytes)
                 : "No saved or active web data for this profile.";
         }
         catch (Exception error) when (error is InvalidOperationException or IOException or UnauthorizedAccessException)
@@ -996,7 +995,4 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
 
         (CancelClearCommand as AsyncActionCommand)?.RaiseCanExecuteChanged();
     }
-
-    private static string Count(long count, string singular, string plural) =>
-        count == 1 ? $"1 {singular}" : $"{count:N0} {plural}";
 }

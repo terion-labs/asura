@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -29,7 +30,7 @@ public sealed class RecoveryDataControlViewModelTests
         Assert.Equal("2 snapshots", item.SnapshotLabel);
         Assert.Equal(ByteSize.Format(1536), item.SizeLabel);
         Assert.Equal(
-            "Last saved " + DisplayDates.Format(new DateTimeOffset(2026, 7, 23, 9, 30, 0, TimeSpan.Zero)),
+            "Last saved " + DateText.Format(new DateTimeOffset(2026, 7, 23, 9, 30, 0, TimeSpan.Zero)),
             item.UpdatedLabel);
         Assert.DoesNotContain(
             "private-run-id",

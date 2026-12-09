@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -119,18 +120,14 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
             .ToArray();
         var ownedConnections = OwnedConnectionCount(snapshot, id);
         var ownedRoutes = snapshot.NetworkConnections.Count(item => item.Value.OwnerWorkspaceId == id);
-        string[] owned =
-        [
-            .. new[] { Counted(ownedConnections, "connection"), Counted(ownedRoutes, "route") }.OfType<string>(),
-        ];
         var detail = string.Join(
             " ",
             new[]
             {
                 isOpen ? "Its open tabs keep running until they close." : null,
-                owned.Length == 0
+                ownedConnections + ownedRoutes == 0
                     ? null
-                    : $"Its {string.Join(" and ", owned)} {(ownedConnections + ownedRoutes == 1 ? "is" : "are")} now shared by all workspaces.",
+                    : SettingsText.OwnedNowShared(ownedConnections, ownedRoutes, ownedConnections),
                 stored.Value.IsIsolated
                     ? "Its isolate and installed packages are kept; remove them with the platform runtime."
                     : null,
@@ -421,14 +418,6 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         OnPropertyChanged(nameof(HasPending));
         OnPropertyChanged(nameof(CanUndo));
     }
-
-    /// <summary>"connection", "3 connections", or nothing for none.</summary>
-    private static string? Counted(int count, string noun) => count switch
-    {
-        0 => null,
-        1 => noun,
-        _ => $"{count} {noun}s",
-    };
 
     private static int OwnedConnectionCount(DefinitionCatalogSnapshot snapshot, WorkspaceId workspace) =>
         snapshot.Connections.Count(item => item.Value.OwnerWorkspaceId == workspace)

@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using FluentIcons.Common;
 
@@ -138,20 +139,16 @@ public sealed class McpServerProfileItemViewModel : ObservableObject
     };
 
     public string ArgumentSummary =>
-        ArgumentCount == 1 ? "1 argument" : $"{ArgumentCount:N0} arguments";
+        AgentText.ArgumentCount(ArgumentCount);
 
     public string EnvironmentBindingSummary =>
-        EnvironmentBindingCount == 1
-            ? "1 stored credential"
-            : $"{EnvironmentBindingCount:N0} stored credentials";
+        AgentText.StoredCredentialCount(EnvironmentBindingCount);
 
     public string CredentialBindingSummary =>
-        CredentialBindingCount == 1
-            ? "1 stored credential"
-            : $"{CredentialBindingCount:N0} stored credentials";
+        AgentText.StoredCredentialCount(CredentialBindingCount);
 
     public string EnabledToolSummary =>
-        CountText.OrNone(EnabledToolCount, "enabled tool", "enabled tools");
+        AgentText.EnabledToolCount(EnabledToolCount);
 
     public string TestActionLabel => IsTesting ? "Testing…" : "Test";
 

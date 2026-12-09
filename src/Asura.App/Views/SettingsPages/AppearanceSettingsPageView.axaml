@@ -7,6 +7,7 @@
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:icons="using:FluentIcons.Avalonia"
     xmlns:v="using:Asura.Core.Vocabulary"
     HorizontalContentAlignment="Stretch"
@@ -460,7 +461,7 @@
       </controls:SettingRow>
       <controls:SettingRow
           Label="Background opacity"
-          Value="{Binding #BackdropOpacitySlider.Value, StringFormat={}{0:0}%}"
+          Value="{Binding #BackdropOpacitySlider.Value, Converter={x:Static converters:PercentTextConverter.WholeNumber}}"
           IsStacked="True">
         <controls:SliderEndLabels StartLabel="Clear" EndLabel="Opaque">
           <Slider

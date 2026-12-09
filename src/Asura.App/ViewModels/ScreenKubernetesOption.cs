@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -11,7 +12,7 @@ public sealed record ScreenKubernetesOption(KubernetesConnectionProfileId Id, st
         IEnumerable<ScreenPanelDefinition> panels)
     {
         var options = profiles.Select(profile => new ScreenKubernetesOption(profile.Id, profile.Name, profile.IsEnabled))
-            .OrderBy(option => option.Name, StringComparer.OrdinalIgnoreCase).ToList();
+            .OrderBy(option => option.Name, DisplayOrder.Instance).ToList();
         foreach (var id in panels.Select(panel => panel.KubernetesTarget?.ProfileId).OfType<KubernetesConnectionProfileId>().Distinct())
         {
             if (options.All(option => option.Id != id))

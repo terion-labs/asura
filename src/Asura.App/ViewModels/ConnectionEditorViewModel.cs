@@ -3,6 +3,7 @@ using System.Runtime.CompilerServices;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -495,7 +496,7 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         List<ConnectionCredentialOption> options = [new(null, placeholder)];
         options.AddRange(_credentials
             .Where(credential => string.Equals(credential.Kind, kind.ToString(), StringComparison.Ordinal))
-            .OrderBy(credential => credential.Label, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(credential => credential.Label, DisplayOrder.Instance)
             .Select(credential => new ConnectionCredentialOption(credential.Reference, credential.Label)));
         if (Optional(reference) is { } savedReference
             && options.All(option => !string.Equals(option.Reference?.Value, savedReference, StringComparison.Ordinal)))

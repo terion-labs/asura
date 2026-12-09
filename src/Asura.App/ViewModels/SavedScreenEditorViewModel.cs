@@ -4,6 +4,7 @@ using System.Globalization;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -138,13 +139,13 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(layouts);
         ArgumentNullException.ThrowIfNull(connections);
         var layout = layouts
-            .OrderBy(candidate => candidate.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(candidate => candidate.Name, DisplayOrder.Instance)
             .ThenBy(candidate => candidate.Id.Value, StringComparer.Ordinal)
             .FirstOrDefault()
             ?? throw FailureReason.Readable(new InvalidOperationException(
                 "Create a layout before creating a saved screen."));
         var connectionId = connections
-            .OrderBy(candidate => candidate.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(candidate => candidate.Name, DisplayOrder.Instance)
             .Select(candidate => (ConnectionId?)candidate.Id)
             .FirstOrDefault();
         var panels = layout.Slots
@@ -256,7 +257,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     }
 
     public string LayoutSummary => SelectedLayout.Definition is { } layout
-        ? $"{layout.Grid.Columns} × {layout.Grid.Rows} grid · {CountText.Of(layout.Slots.Count, "panel", "panels")}"
+        ? $"{layout.Grid.Columns} × {layout.Grid.Rows} grid · {CommonText.PanelCount(layout.Slots.Count)}"
         : "The selected layout is no longer available.";
 
     public bool HasMissingLayout => !SelectedLayout.IsAvailable;
@@ -688,7 +689,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
         IReadOnlyList<LayoutDefinition> layouts)
     {
         var options = layouts
-            .OrderBy(layout => layout.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(layout => layout.Name, DisplayOrder.Instance)
             .ThenBy(layout => layout.Id.Value, StringComparer.Ordinal)
             .Select(layout => new SavedScreenLayoutOption(
                 layout.Id,
@@ -713,7 +714,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
         IReadOnlyList<ConnectionProfile> connections)
     {
         var options = connections
-            .OrderBy(connection => connection.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(connection => connection.Name, DisplayOrder.Instance)
             .Select(connection => new ScreenConnectionOption(
                 connection.Id,
                 connection.Name,
@@ -747,7 +748,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
         };
         options.AddRange(fileProviders
             .Where(profile => profile.Id != BuiltInHomeId)
-            .OrderBy(profile => profile.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(profile => profile.Name, DisplayOrder.Instance)
             .Select(profile => new ScreenFileProviderOption(
                 profile.Id,
                 profile.Name,

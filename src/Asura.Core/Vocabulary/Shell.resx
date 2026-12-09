@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # needs attention} other {{name}, # need attention}}</value>
+    <comment>Accessibility name of a button whose items need attention, such as “Workspaces, 3 need attention”. {name} is the button's name; # is how many.</comment>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> in Quick Terminal</value>
+    <comment>Where running sessions are, inside the quit confirmation. Starts with a space.</comment>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { in # window} other { in # windows}}</value>
+    <comment>Where running sessions are, inside the quit confirmation. Starts with a space. # is how many windows.</comment>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { in # window and Quick Terminal} other { in # windows and Quick Terminal}}</value>
+    <comment>Where running sessions are, inside the quit confirmation. Starts with a space. # is how many windows.</comment>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# session{place} is still running.} other {# sessions{place} are still running.}}</value>
+    <comment>First sentence of the quit confirmation. # is how many sessions; {place} is empty or where they run, such as “ in 2 windows”, starting with a space.</comment>
+  </data>
+</root>

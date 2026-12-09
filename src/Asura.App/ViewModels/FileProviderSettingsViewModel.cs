@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -151,7 +152,7 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
         ReplaceIfChanged(
             Definitions,
             [.. _snapshot.FileProviderProfiles
-                .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+                .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
                 .Select(item => CreateDefinitionItem(item, liveIds, diagnostics))]);
         var shared = _snapshot.VisibleIn(workspace: null).FileProviderProfiles
             .Select(item => item.Value.Id)

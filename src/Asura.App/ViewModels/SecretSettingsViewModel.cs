@@ -3,6 +3,7 @@ using System.Text;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -254,7 +255,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         var dependents = Dependencies(_catalog.Snapshot, secret.Reference);
         if (dependents.Length > 0)
         {
-            return Fail($"This credential is still referenced by: {string.Join(", ", dependents)}. Replace the reference before deleting it.");
+            return Fail($"This credential is still referenced by: {ListText.Join(dependents)}. Replace the reference before deleting it.");
         }
 
         var result = await _vault.DeleteAsync(
@@ -461,7 +462,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         var snapshot = _catalog.Snapshot;
         SecretMetadataViewModel[] values = [.. _metadata
             .Where(item => item.Scope.Kind != SecretScopeKind.WorkspaceChat)
-            .OrderBy(item => item.Label, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Label, DisplayOrder.Instance)
             .Select(item => Project(item, snapshot))];
         if (onlyIfChanged && Secrets.SequenceEqual(values))
         {
@@ -535,12 +536,12 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             ScopeLabel(metadata.Scope.Kind),
             // In the reader's own date style, as Files, Git and the agent
             // write a moment.
-            DisplayDates.Format(metadata.UpdatedAt),
-            DisplayDates.Format(metadata.LastUsedAt, "Never"),
+            DateText.Format(metadata.UpdatedAt),
+            DateText.Format(metadata.LastUsedAt, "Never"),
             metadata.Scope,
             dependencies.Length == 0
                 ? "Not used by any saved item"
-                : $"Used by: {string.Join(", ", dependencies)}",
+                : $"Used by: {ListText.Join(dependencies)}",
             dependencies.Length,
             WorkspaceOf(metadata.Scope, snapshot));
     }
@@ -622,7 +623,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             .Concat(routes)
             .Concat(databases)
             .Concat(clusters)
-            .Order(StringComparer.OrdinalIgnoreCase)];
+            .Order(DisplayOrder.Instance)];
     }
 
     private static SecretUsePurpose ManagementPurpose(

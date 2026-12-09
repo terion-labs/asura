@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -564,7 +565,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                 ApplyStoredRetention(saved.Value!.StoredPolicy, replaceSelection: true);
                 var completionStatus = saved.Value.PrunedSessionCount == 0
                     ? "History privacy settings saved."
-                    : $"History privacy settings saved; {CountLabel(saved.Value.PrunedSessionCount, "retained record")} removed.";
+                    : $"History privacy settings saved; {SettingsText.RetainedRecordCount(saved.Value.PrunedSessionCount)} removed.";
                 await RefreshCoreAsync(token);
                 if (_storedRetention?.Revision == saved.Value.StoredPolicy.Revision)
                 {
@@ -927,9 +928,6 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         string message) =>
         RecentSessionStoreResult<RecentSessionRetentionUpdateResult>.Failure(
             new RecentSessionStoreError(code, message));
-
-    private static string CountLabel(int count, string singular) =>
-        count == 1 ? $"1 {singular}" : $"{count:N0} {singular}s";
 
     private static void ReplaceIfChanged(
         ObservableCollection<RecentSessionHistoryItemViewModel> target,

@@ -2,6 +2,7 @@ using System.Globalization;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views.RuntimePanels;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Headless;
@@ -70,14 +71,14 @@ public sealed class RedisRuntimePanelHigTests
         var previous = CultureInfo.CurrentCulture;
         try
         {
-            // A size is written once, the same way everywhere in the app:
-            // never "1,5 KB" in an English interface.
+            // A size is written once, the same way everywhere in the app,
+            // with the number in the reader's region.
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("de-DE");
-            Assert.Equal(Asura.Application.ByteSize.Format(1_536), RedisKeyItemViewModel.FormatBytes(1_536));
-            Assert.Equal("1.5 KB", RedisKeyItemViewModel.FormatBytes(1_536));
+            Assert.Equal(ByteSize.Format(1_536), RedisKeyItemViewModel.FormatBytes(1_536));
+            Assert.Equal("1,5 KB", RedisKeyItemViewModel.FormatBytes(1_536));
             Assert.Equal("1 KB", RedisKeyItemViewModel.FormatBytes(1_000));
-            Assert.Equal("1.234 keys", RedisCounts.Count(1_234, "key", "keys"));
-            Assert.Equal("1 key", RedisCounts.Count(1, "key", "keys"));
+            Assert.Equal("1.234 keys", RedisText.KeyCount(1_234));
+            Assert.Equal("1 key", RedisText.KeyCount(1));
 
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("en-US");
             Assert.Equal("1.5 KB", RedisKeyItemViewModel.FormatBytes(1_536));
@@ -104,7 +105,7 @@ public sealed class RedisRuntimePanelHigTests
             foreach (var culture in new[] { "en-US", "de-DE" })
             {
                 CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(culture);
-                Assert.Equal(DisplayDates.FormatTime(received), message.Time);
+                Assert.Equal(DateText.FormatTime(received), message.Time);
                 Assert.Equal(received.ToLocalTime().ToString("T", CultureInfo.CurrentCulture), message.Time);
             }
         }

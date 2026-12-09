@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.Json;
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -228,9 +229,11 @@ public sealed record KubernetesResourceDetails(
     {
         if (!DateTimeOffset.TryParse(Text(value), CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal, out var timestamp)) { return string.Empty; }
         var elapsed = now - timestamp;
+        // Kubernetes writes ages as 3d 4h, 2h 5m and 7m; the shape stays, the
+        // words around it come from the vocabulary.
         var age = elapsed.TotalDays >= 1 ? $"{(int)elapsed.TotalDays}d {(int)elapsed.Hours}h"
             : elapsed.TotalHours >= 1 ? $"{(int)elapsed.TotalHours}h {elapsed.Minutes}m"
-            : elapsed.TotalMinutes >= 1 ? $"{(int)elapsed.TotalMinutes}m" : "just now";
-        return $"{age}{(age is "just now" ? "" : " ago")} · {DisplayDates.Format(timestamp)}";
+            : elapsed.TotalMinutes >= 1 ? $"{(int)elapsed.TotalMinutes}m" : null;
+        return $"{(age is null ? KubernetesText.AgeJustNow : DurationText.Ago(age))} · {DateText.Format(timestamp)}";
     }
 }

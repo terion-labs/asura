@@ -1,5 +1,6 @@
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 

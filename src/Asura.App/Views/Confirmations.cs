@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Views;
 
@@ -119,12 +120,10 @@ internal static class Confirmations
         ArgumentException.ThrowIfNullOrWhiteSpace(firstPath);
         return new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = count == 1 ? "Discard This Change?" : $"Discard {count} Changes?",
-            Detail = count == 1
-                ? $"“{firstPath}” returns to its last staged or committed content; an untracked file is deleted."
-                : $"“{firstPath}” and {count - 1} more return to their last staged or committed content; untracked files are deleted.",
+            Heading = GitText.DiscardChangesHeading(count),
+            Detail = GitText.DiscardChangesDetail(count, firstPath, count - 1),
             Notice = "Asura can’t undo a discarded working-tree change.",
-            ConfirmLabel = count == 1 ? "Discard Change" : "Discard Changes",
+            ConfirmLabel = GitText.DiscardChangesButton(count),
             Intent = ConfirmationIntent.Destructive,
             ConfirmAutomationName = "Confirm discard change",
             CancelAutomationName = "Cancel discard change",
@@ -310,7 +309,7 @@ internal static class Confirmations
         return new ConfirmationDialog(new ConfirmationDialogOptions
         {
             Heading = $"Let the agent use the tab “{target.TabName}”?",
-            Detail = $"This open tab has {CountLabel.InSentence(target.PanelCount, "panel")} in “{target.WorkspaceName}”. It was opened from the saved screen “{target.TemplateName}” (version {target.TemplateRevision}).",
+            Detail = $"This open tab has {CommonText.PanelCountInSentence(target.PanelCount)} in “{target.WorkspaceName}”. It was opened from the saved screen “{target.TemplateName}” (version {target.TemplateRevision}).",
             Notice = "Only this open tab is allowed. The saved screen allows nothing by itself, and later edits to it can’t point this permission at another tab.",
             ConfirmLabel = "Allow This Tab",
             Intent = ConfirmationIntent.Confirm,

@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text;
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -72,16 +73,11 @@ internal static class DatabaseGridCsv
             .ToArray();
         if (duplicates.Length > 0)
         {
-            var shown = string.Join(
-                ", ",
-                duplicates.Take(5).Select(header => $"“{DescribeHeader(header)}”"));
-            var remainder = duplicates.Length > 5
-                ? $" and {CountText.Of(duplicates.Length - 5, "other", "others")}"
-                : string.Empty;
-            throw Refused(
-                $"Column names in a CSV file must be unique, but {shown}{remainder} "
-                + (duplicates.Length == 1 ? "appears" : "appear")
-                + " more than once. Rename the repeated columns, then import again.");
+            var shown = duplicates.Take(5).Select(header => $"“{DescribeHeader(header)}”");
+            var names = duplicates.Length > 5
+                ? ListText.JoinAnd([.. shown, DatabaseText.OtherCount(duplicates.Length - 5)])
+                : ListText.Join(shown);
+            throw Refused(DatabaseText.CsvDuplicateColumns(duplicates.Length, names));
         }
 
         var data = new List<IReadOnlyList<string>>(Math.Max(0, rows.Count - 1));
@@ -91,7 +87,7 @@ internal static class DatabaseGridCsv
             if (row.Count != headers.Length)
             {
                 throw Refused(
-                    $"Row {rowIndex + 1:N0} of the CSV file has {CountText.Of(row.Count, "value", "values")}, but the header has {CountText.Of(headers.Length, "column", "columns")}. Fix that row, then import again.");
+                    DatabaseText.CsvRowWidthMismatch(rowIndex + 1, row.Count, headers.Length));
             }
 
             data.Add(row);
@@ -129,7 +125,7 @@ internal static class DatabaseGridCsv
             if (fields.Count >= maximumColumns)
             {
                 throw Refused(
-                    $"A row of the CSV file has more than {CountText.Of(maximumColumns, "column", "columns")}. Remove the extra columns, then import again.");
+                    DatabaseText.CsvTooManyColumns(maximumColumns));
             }
 
             if (rows.Count == 0 && field.Length > MaximumHeaderCharacters)

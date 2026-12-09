@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -111,7 +112,7 @@ public sealed partial class GitRuntimePanelViewModel
     {
         List<GitRefTreeNodeViewModel> roots = [];
         var folders = new Dictionary<string, GitRefTreeNodeViewModel>(StringComparer.Ordinal);
-        foreach (var item in refs.OrderBy(item => item.Name, StringComparer.Ordinal))
+        foreach (var item in refs.OrderBy(item => item.Name, DisplayOrder.Instance))
         {
             GitRefTreeNodeViewModel? parent = null;
             var segments = item.Name.Split('/');

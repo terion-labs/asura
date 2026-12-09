@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CpuCores" xml:space="preserve">
+    <value>{value, select, 1 {1 core} other {{cores} cores}}</value>
+    <comment>An amount of processor time in CPU cores, such as 0.25 cores. {value} and {cores} are the same number, already written for the region; keep the branch key 1 as it is.</comment>
+  </data>
+  <data name="DurationAbbreviatedDaysHours" xml:space="preserve">
+    <value>{days} d {hours} hr</value>
+    <comment>How long something lasted, in days and hours. Each placeholder is a number.</comment>
+  </data>
+  <data name="DurationAbbreviatedHoursMinutes" xml:space="preserve">
+    <value>{hours} hr {minutes} min</value>
+    <comment>How long something lasted, in hours and minutes. Each placeholder is a number.</comment>
+  </data>
+  <data name="DurationAbbreviatedMinutes" xml:space="preserve">
+    <value>{minutes} min</value>
+    <comment>How long something lasted, in minutes. {minutes} is a number.</comment>
+  </data>
+  <data name="DurationAbbreviatedSeconds" xml:space="preserve">
+    <value>{seconds} sec</value>
+    <comment>How long something lasted, in seconds. {seconds} is a number.</comment>
+  </data>
+  <data name="DurationAgo" xml:space="preserve">
+    <value>{duration} ago</value>
+    <comment>How long ago something happened. {duration} is a duration such as 5 s or 2 min 5 s.</comment>
+  </data>
+  <data name="DurationCompactDaysHoursMinutes" xml:space="preserve">
+    <value>{days}d {hours}h {minutes}m</value>
+    <comment>A compact duration, such as a process's uptime: 3d 4h 5m. Each placeholder is a number.</comment>
+  </data>
+  <data name="DurationCompactHoursMinutes" xml:space="preserve">
+    <value>{hours}h {minutes}m</value>
+    <comment>A compact duration, such as a process's uptime: 4h 5m. Each placeholder is a number.</comment>
+  </data>
+  <data name="DurationMilliseconds" xml:space="preserve">
+    <value>{value} ms</value>
+    <comment>A short duration in milliseconds. {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="DurationMinutesSeconds" xml:space="preserve">
+    <value>{minutes} min {seconds} s</value>
+    <comment>A duration of minutes and seconds, such as 2 min 5 s. Each placeholder is a number.</comment>
+  </data>
+  <data name="DurationSeconds" xml:space="preserve">
+    <value>{value} s</value>
+    <comment>A short duration in seconds. {value} is the number, already written for the region, such as 1.5.</comment>
+  </data>
+  <data name="ListAndEnd" xml:space="preserve">
+    <value>{list} and {last}</value>
+    <comment>Adds the last item to a list of three or more in a sentence: “camera, microphone and location”. {list} is the items before it.</comment>
+  </data>
+  <data name="ListAndMiddle" xml:space="preserve">
+    <value>{list}, {item}</value>
+    <comment>Adds an item other than the last to a list of three or more in a sentence. {list} is the items so far.</comment>
+  </data>
+  <data name="ListAndPair" xml:space="preserve">
+    <value>{first} and {second}</value>
+    <comment>A list of exactly two items in a sentence, such as “camera and microphone”.</comment>
+  </data>
+  <data name="ListItem" xml:space="preserve">
+    <value>{list}, {item}</value>
+    <comment>Adds one more item to a list that has no conjunction, such as the names in “Used by web, api, db”. {list} is the items so far; {item} is the next one.</comment>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{value}%</value>
+    <comment>A percentage. {value} is the number, already written for the region, such as 12.5.</comment>
+  </data>
+  <data name="PercentSpoken" xml:space="preserve">
+    <value>{value} percent</value>
+    <comment>A percentage as a screen reader says it. {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="RatePerSecond" xml:space="preserve">
+    <value>{size}/s</value>
+    <comment>A transfer rate. {size} is a size such as 1.5 MB.</comment>
+  </data>
+  <data name="RelativeDaysAgo" xml:space="preserve">
+    <value>{count, plural, other {# d ago}}</value>
+    <comment>When something happened, in days before now. # is the number of days, 1 to 6.</comment>
+  </data>
+  <data name="RelativeHoursAgo" xml:space="preserve">
+    <value>{count, plural, other {# hr ago}}</value>
+    <comment>When something happened, in hours before now. # is the number of hours, 1 to 23.</comment>
+  </data>
+  <data name="RelativeJustNow" xml:space="preserve">
+    <value>Just now</value>
+    <comment>When something happened less than a minute ago, in a list of recent items.</comment>
+  </data>
+  <data name="RelativeMinutesAgo" xml:space="preserve">
+    <value>{count, plural, other {# min ago}}</value>
+    <comment>When something happened, in minutes before now. # is the number of minutes, 1 to 59.</comment>
+  </data>
+  <data name="SizeBytes" xml:space="preserve">
+    <value>{value} B</value>
+    <comment>A size in bytes. {value} is the number, already written for the region. Translate the unit symbol, not the number.</comment>
+  </data>
+  <data name="SizeGibibytes" xml:space="preserve">
+    <value>{value} GiB</value>
+    <comment>A size in binary gibibytes. {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="SizeGigabytes" xml:space="preserve">
+    <value>{value} GB</value>
+    <comment>A size in gigabytes. {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="SizeKibibytes" xml:space="preserve">
+    <value>{value} KiB</value>
+    <comment>A size in binary kibibytes (1 KiB = 1,024 bytes). {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="SizeKilobytes" xml:space="preserve">
+    <value>{value} KB</value>
+    <comment>A size in kilobytes (1 KB = 1,000 bytes). {value} is the number, already written for the region, such as 1.5.</comment>
+  </data>
+  <data name="SizeMebibytes" xml:space="preserve">
+    <value>{value} MiB</value>
+    <comment>A size in binary mebibytes. {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="SizeMegabytes" xml:space="preserve">
+    <value>{value} MB</value>
+    <comment>A size in megabytes (1,000,000 bytes). {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="SizePetabytes" xml:space="preserve">
+    <value>{value} PB</value>
+    <comment>A size in petabytes. {value} is the number, already written for the region.</comment>
+  </data>
+  <data name="SizeTerabytes" xml:space="preserve">
+    <value>{value} TB</value>
+    <comment>A size in terabytes. {value} is the number, already written for the region.</comment>
+  </data>
+</root>

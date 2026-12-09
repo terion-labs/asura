@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -63,16 +64,16 @@ public sealed record RecentSessionHistoryItemViewModel(
 
     public string SessionIdentifier => SessionId.Value;
 
-    public string LastUsed => RelativeTime(Record.LastUsedAt, ObservedAt);
+    public string LastUsed => DateText.FormatRelative(Record.LastUsedAt, ObservedAt);
 
-    public string Started => DisplayDates.Format(Record.StartedAt);
+    public string Started => DateText.Format(Record.StartedAt);
 
     public string Ended => Record.EndedAt is { } endedAt
-        ? DisplayDates.Format(endedAt)
+        ? DateText.Format(endedAt)
         : "In progress";
 
     public string Duration => Record.EndedAt is { } endedAt
-        ? FormatDuration(endedAt - Record.StartedAt)
+        ? DurationText.Abbreviated(endedAt - Record.StartedAt)
         : "In progress";
 
     public string ReopenStatus => CanOpen
@@ -98,45 +99,6 @@ public sealed record RecentSessionHistoryItemViewModel(
         && string.Equals(LastUsed, other.LastUsed, StringComparison.Ordinal)
         && SourceGlyph == other.SourceGlyph;
 
-    private static string FormatDuration(TimeSpan duration)
-    {
-        if (duration < TimeSpan.FromMinutes(1))
-        {
-            return $"{Math.Max(0, (int)duration.TotalSeconds)} sec";
-        }
-
-        if (duration < TimeSpan.FromHours(1))
-        {
-            return $"{(int)duration.TotalMinutes} min";
-        }
-
-        return duration < TimeSpan.FromDays(1)
-            ? $"{(int)duration.TotalHours} hr {duration.Minutes} min"
-            : $"{(int)duration.TotalDays} d {duration.Hours} hr";
-    }
-
-    private static string RelativeTime(DateTimeOffset timestamp, DateTimeOffset observedAt)
-    {
-        var age = observedAt.ToUniversalTime() - timestamp.ToUniversalTime();
-        if (age < TimeSpan.Zero || age < TimeSpan.FromMinutes(1))
-        {
-            return "Just now";
-        }
-
-        if (age < TimeSpan.FromHours(1))
-        {
-            return $"{Math.Max(1, (int)age.TotalMinutes)} min ago";
-        }
-
-        if (age < TimeSpan.FromDays(1))
-        {
-            return $"{Math.Max(1, (int)age.TotalHours)} hr ago";
-        }
-
-        return age < TimeSpan.FromDays(7)
-            ? $"{Math.Max(1, (int)age.TotalDays)} d ago"
-            : DisplayDates.Format(timestamp);
-    }
 
     private static string PanelKindLabel(PanelKind kind) => PanelTypes.Name(kind);
 

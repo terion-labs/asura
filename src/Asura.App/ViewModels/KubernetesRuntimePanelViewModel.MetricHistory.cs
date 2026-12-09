@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -47,7 +48,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             MetricHistory = [.. history.Series.Select(series => KubernetesHistoryRow.Create(series, start, metric))];
             HistoryStatus = history.Availability switch
             {
-                KubernetesDataAvailability.Available when history.Series.Count > 0 => $"{DisplayDates.FormatShortTime(start)}–{DisplayDates.FormatShortTime(end)} · 1-minute samples · May include earlier pods with this name.",
+                KubernetesDataAvailability.Available when history.Series.Count > 0 => $"{DateText.FormatShortTime(start)}–{DateText.FormatShortTime(end)} · 1-minute samples · May include earlier pods with this name.",
                 KubernetesDataAvailability.Forbidden => "History access denied for this service.",
                 _ => "No history available from this service for this pod.",
             };

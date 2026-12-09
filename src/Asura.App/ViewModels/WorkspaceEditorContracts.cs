@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -130,7 +131,7 @@ public sealed record WorkspaceSettingsLink(
         Func<WorkspaceDefinition, bool> hasOwn) =>
         [.. workspaces
             .Where(hasOwn)
-            .OrderBy(workspace => workspace.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(workspace => workspace.Name, DisplayOrder.Instance)
             .ThenBy(workspace => workspace.Id.Value, StringComparer.Ordinal)
             .Select(workspace => new WorkspaceSettingsLink(workspace.Id, workspace.Name, section))];
 }

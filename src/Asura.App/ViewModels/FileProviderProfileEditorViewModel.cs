@@ -2,6 +2,7 @@ using System.Runtime.CompilerServices;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -638,7 +639,7 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     {
         var options = connections
             .Where(item => item.Endpoint is ConnectionEndpoint.Ssh)
-            .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Name, DisplayOrder.Instance)
             .Select(item => new FileProviderConnectionOption(item.Id, item.Name, true))
             .ToList();
         if (existing?.Configuration is FileProviderConfiguration.Sftp sftp
@@ -664,7 +665,7 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
         options.AddRange(secrets
             .Where(item => item.SecretScope.Kind == SecretScopeKind.FileProvider
                 && string.Equals(item.SecretScope.OwnerId, _id.Value, StringComparison.Ordinal))
-            .OrderBy(item => item.Label, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Label, DisplayOrder.Instance)
             .Select(item => new FileProviderSecretOption(
                 item.Reference,
                 item.Label,

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Column names in a CSV file must be unique, but {names} appears more than once. Rename the repeated columns, then import again.} other {Column names in a CSV file must be unique, but {names} appear more than once. Rename the repeated columns, then import again.}}</value>
+    <comment>Error when a CSV file repeats a column name. {count} is how many names repeat; {names} lists them in quotation marks.</comment>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Row {row, number} of the CSV file has {values, plural, one {# value} other {# values}}, but the header has {columns, plural, one {# column} other {# columns}}. Fix that row, then import again.</value>
+    <comment>Error when a CSV row has a different number of values than the header. Each placeholder is a number.</comment>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>A row of the CSV file has more than {count, plural, one {# column} other {# columns}}. Remove the extra columns, then import again.</value>
+    <comment>Error when a CSV row is wider than Asura can import. # is the limit.</comment>
+  </data>
+  <data name="FirstRows" xml:space="preserve">
+    <value>{count, plural, one {First # row} other {First # rows}}</value>
+    <comment>The start of a result that shows only its first rows. # is the number.</comment>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {No objects} one {# object} other {# objects}}</value>
+    <comment>How many tables, views and other objects a database lists. # is the number.</comment>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# other} other {# others}}</value>
+    <comment>The end of a list of names that shows only the first five, such as “id”, “name” and 3 others. # is the number not shown.</comment>
+  </data>
+  <data name="RowCount" xml:space="preserve">
+    <value>{count, plural, =0 {No rows} one {# row} other {# rows}}</value>
+    <comment>How many rows a query returned. # is the number.</comment>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# row} other {# rows}}</value>
+    <comment>How many rows a preview of a table file shows, where zero reads “0 rows”. # is the number.</comment>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# error} other {# errors}}</value>
+    <comment>How many errors the SQL editor found, in its gutter tooltip. # is the number.</comment>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# note} other {# notes}}</value>
+    <comment>How many notes the SQL editor found. # is the number.</comment>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# warning} other {# warnings}}</value>
+    <comment>How many warnings the SQL editor found. # is the number.</comment>
+  </data>
+</root>

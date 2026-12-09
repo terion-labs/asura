@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -83,7 +84,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 .OfType<KubernetesDetailEvent>().OrderByDescending(item => item.ObservedAt)];
             EventsStatus = page.IsTruncated || page.ContinueToken is not null || page.Items.Count > 100
                 ? "Showing the first 100 related events."
-                : RelatedEvents.Count == 0 ? "No events reported for this resource." : CountText.Of(RelatedEvents.Count, "related event", "related events");
+                : KubernetesText.RelatedEventCount(RelatedEvents.Count);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested || _lifetime.IsCancellationRequested) { }
         catch (KubernetesRequestException exception)

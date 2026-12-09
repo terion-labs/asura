@@ -6,6 +6,7 @@ using System.Text.Json;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -770,7 +771,7 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
         var text = $"0x{Convert.ToHexString(shown)}";
         return bytes.Length <= BinaryPreviewByteCount
             ? text
-            : $"{text}… ({CountText.Of(bytes.Length, "byte", "bytes")})";
+            : $"{text}… ({CommonText.ByteCount(bytes.Length)})";
     }
 
     private static string StateText(DatabaseEditValueState state) => state switch
@@ -1175,12 +1176,12 @@ public sealed class DatabaseStructureColumnViewModel(DatabaseColumnSchema column
 
     public string Default { get; } = column.DefaultExpression ?? string.Empty;
 
-    public string Flags { get; } = string.Join(", ", new[]
+    public string Flags { get; } = ListText.Join(new[]
     {
         column.IsIdentity ? "identity" : null,
         column.IsGenerated ? "generated" : null,
         column.IsReadOnly ? "read-only" : null,
-    }.Where(value => value is not null));
+    }.OfType<string>());
 
     private static string FormatType(DatabaseColumnSchema value)
     {

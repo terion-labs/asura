@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+    <comment>An item of a pop-up menu: the BrowserAuthenticationScheme value Basic. Title case, as menu items are.</comment>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+    <comment>An item of a pop-up menu: the BrowserAuthenticationScheme value Digest. Title case, as menu items are.</comment>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# open browser session} other {# open browser sessions}}, {panels, plural, one {# panel using it} other {# panels using it}}, {bytes, plural, one {# encrypted byte} other {# encrypted bytes}} saved between runs.</value>
+    <comment>What a browser profile holds now. Each placeholder is a number.</comment>
+  </data>
+</root>

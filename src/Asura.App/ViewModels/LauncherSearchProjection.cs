@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.App.ViewModels;
 
 internal static class LauncherSearchProjection
@@ -25,8 +27,8 @@ internal static class LauncherSearchProjection
             .ThenBy(item => item.Candidate.Kind == LauncherSearchResultKind.RecentSession
                 ? item.SourceIndex
                 : 0)
-            .ThenBy(item => item.Candidate.Group, StringComparer.OrdinalIgnoreCase)
-            .ThenBy(item => item.Candidate.Title, StringComparer.OrdinalIgnoreCase)
+            .ThenBy(item => item.Candidate.Group, DisplayOrder.Instance)
+            .ThenBy(item => item.Candidate.Title, DisplayOrder.Instance)
             .ThenBy(item => StableTargetId(item.Candidate.Target), StringComparer.Ordinal)
             .Select(item => item.Candidate)];
     }

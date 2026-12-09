@@ -1,5 +1,6 @@
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -409,7 +410,7 @@ public sealed class FileEntryMetadataViewModel
         ? "Folder"
         : FileEntryViewModel.FormatSize(Entry.Size);
 
-    public string Modified => DisplayDates.Format(Entry.LastModifiedAt);
+    public string Modified => DateText.Format(Entry.LastModifiedAt, "Unknown");
 
     public string Location => FileLocationPresentation.Display(Entry.Location);
 

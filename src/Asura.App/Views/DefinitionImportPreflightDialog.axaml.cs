@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -22,7 +23,7 @@ public sealed partial class DefinitionImportPreflightDialog : DialogWindow
         ModeLabel = plan.Mode == DefinitionImportMode.ReplaceExisting
             ? "Replace matching items"
             : "Stop on conflicts";
-        Summary = $"{CountLabel.Format(plan.DefinitionCount, "item")} · {CountLabel.Format(plan.Conflicts.Count, "conflict")} · {CountLabel.Format(plan.Issues.Count(issue => issue.IsBlocking), "blocking issue")}";
+        Summary = $"{CommonText.ItemCount(plan.DefinitionCount)} · {CommonText.ConflictCountOrNone(plan.Conflicts.Count)} · {CommonText.BlockingIssueCountOrNone(plan.Issues.Count(issue => issue.IsBlocking))}";
         CommitHint = plan.CanApply
             ? plan.Mode == DefinitionImportMode.ReplaceExisting
                 ? "Matching items are replaced all at once. Imports never include secret values: AI credentials are left unassigned, and AI providers and MCP servers stay off until you review them."

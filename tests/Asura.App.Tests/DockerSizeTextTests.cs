@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 

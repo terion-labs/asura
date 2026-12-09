@@ -99,9 +99,9 @@
           Tone="Warning"
           Glyph="Warning"
           IsVisible="{Binding HasMissingDefinitions}"
-          Text="{Binding MissingDefinitionCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=panel, StringFormat='Before saving, choose a replacement for what’s missing in {0}.'}"
+          Text="{Binding MissingDefinitionCount, Converter={x:Static views:CountLabel.Panels}, StringFormat='Before saving, choose a replacement for what’s missing in {0}.'}"
           AutomationProperties.LiveSetting="Assertive"
-          AutomationProperties.Name="{Binding MissingDefinitionCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=panel, StringFormat='Choose a replacement for what’s missing in {0}'}" />
+          AutomationProperties.Name="{Binding MissingDefinitionCount, Converter={x:Static views:CountLabel.Panels}, StringFormat='Choose a replacement for what’s missing in {0}'}" />
 
       <controls:Callout
           Tone="Warning"
@@ -231,7 +231,7 @@
 
       <Grid ColumnDefinitions="*,Auto">
         <TextBlock Classes="SectionHeading" Text="Panels &amp; connections" />
-        <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Panels.Count, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=panel}" />
+        <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Panels.Count, Converter={x:Static views:CountLabel.Panels}}" />
       </Grid>
 
       <ItemsControl ItemsSource="{Binding Panels}">

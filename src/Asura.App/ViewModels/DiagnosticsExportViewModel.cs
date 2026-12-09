@@ -1,4 +1,6 @@
+using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -171,7 +173,7 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
 
     public string ReceiptSummary => Receipt is null
         ? string.Empty
-        : $"{Receipt.ArtifactCount} artifact{(Receipt.ArtifactCount == 1 ? string.Empty : "s")} · "
+        : $"{SettingsText.ArtifactCount(Receipt.ArtifactCount)} · "
             + $"{ByteSize.Format(Receipt.ArchiveBytes)} archive";
 
     public string DigestSummary => Receipt is null ? string.Empty : $"SHA-256 {Receipt.Sha256}";
@@ -415,5 +417,5 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
     }
 
     private string CreateSuggestedFileName() =>
-        $"asura-diagnostics-{_timeProvider.GetUtcNow():yyyyMMdd-HHmmss}.zip";
+        string.Create(CultureInfo.InvariantCulture, $"asura-diagnostics-{_timeProvider.GetUtcNow():yyyyMMdd-HHmmss}.zip");
 }

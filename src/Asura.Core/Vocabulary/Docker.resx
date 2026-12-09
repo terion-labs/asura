@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContainerCount" xml:space="preserve">
+    <value>{count, plural, one {# container} other {# containers}}</value>
+    <comment>How many containers of a Compose stack an action reached. # is the number.</comment>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {No loaded rows} one {# loaded row} other {# loaded rows}}</value>
+    <comment>How many log lines are loaded. # is the number.</comment>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {No matching rows} one {# matching row} other {# matching rows}}</value>
+    <comment>How many log lines match a search. # is the number.</comment>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {No resources} one {# resource} other {# resources}}</value>
+    <comment>How many containers, images, volumes or networks the Docker panel lists. # is the number.</comment>
+  </data>
+</root>

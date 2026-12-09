@@ -2,6 +2,7 @@ using System.Runtime.CompilerServices;
 using System.Threading.Channels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -272,7 +273,7 @@ public sealed class FilePanelSession : IFilePanelSession
             SessionHealth.Healthy,
             activeCount > 0,
             activeCount > 0
-                ? (activeCount == 1 ? "1 file transfer is active." : $"{activeCount:N0} file transfers are active.")
+                ? FilesText.TransfersActive(activeCount)
                 : ReadyDetail()));
     }
 
@@ -413,7 +414,7 @@ public sealed class FilePanelSession : IFilePanelSession
             SessionLifecycle.Active,
             SessionHealth.Healthy,
             activeCount > 0
-                ? (activeCount == 1 ? "1 file transfer is active." : $"{activeCount:N0} file transfers are active.")
+                ? FilesText.TransfersActive(activeCount)
                 : ReadyDetail());
     }
 

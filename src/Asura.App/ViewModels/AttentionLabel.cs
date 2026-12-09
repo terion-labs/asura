@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -29,7 +30,7 @@ public static class AttentionLabel
             parts.Add(detail.Trim());
         }
 
-        return string.Join(", ", parts);
+        return ListText.Join(parts);
     }
 
     /// <summary>"Workspaces", "Workspaces, 1 needs attention", "Workspaces, 3 need attention".</summary>
@@ -39,10 +40,7 @@ public static class AttentionLabel
         return attentionCount switch
         {
             <= 0 => name,
-            1 => $"{name}, 1 needs attention",
-            _ => string.Create(
-                CultureInfo.CurrentCulture,
-                $"{name}, {attentionCount} need attention"),
+            _ => ShellText.NeedsAttentionCount(attentionCount, name),
         };
     }
 }

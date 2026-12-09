@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using System.ComponentModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -61,7 +62,7 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
 
         var providerOptions = (providerProfiles ?? [])
             .OrderBy(profile => profile.Order)
-            .ThenBy(profile => profile.Name, StringComparer.OrdinalIgnoreCase)
+            .ThenBy(profile => profile.Name, DisplayOrder.Instance)
             .ThenBy(profile => profile.Id.Value, StringComparer.Ordinal)
             .Select(profile => new ProviderOption(
                 profile.Id,

@@ -1,7 +1,9 @@
 using System.Globalization;
+using Asura.App.Converters;
 using Asura.App.ViewModels;
 using Asura.App.Views.RuntimePanels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.Tests;
@@ -147,10 +149,10 @@ public sealed class GitPanelPresentationTests
         var us = CultureInfo.GetCultureInfo("en-US");
         var german = CultureInfo.GetCultureInfo("de-DE");
 
-        Assert.Equal(local.ToString("g", us), GitDateText.Format(instant, us));
-        Assert.Equal(local.ToString("g", german), GitDateText.Format(instant, german));
-        Assert.DoesNotContain("+", GitDateText.Format(instant, us), StringComparison.Ordinal);
-        Assert.Equal("", GitDateText.Converter.Convert(null, typeof(string), null, us));
+        Assert.Equal(local.ToString("g", us), DateText.Format(instant, DateTextStyle.DateAndTime, us, TimeZoneInfo.Local));
+        Assert.Equal(local.ToString("g", german), DateText.Format(instant, DateTextStyle.DateAndTime, german, TimeZoneInfo.Local));
+        Assert.DoesNotContain("+", DateText.Format(instant, DateTextStyle.DateAndTime, us, TimeZoneInfo.Local), StringComparison.Ordinal);
+        Assert.Equal("", DateTextConverter.DateAndTime.Convert(null, typeof(string), null, us));
     }
 
     [Fact]
@@ -159,7 +161,7 @@ public sealed class GitPanelPresentationTests
         using var panel = CreatePanel(new FakeGitRepositoryClient());
         await panel.OpenRepositoryAsync("/repo");
         var commit = panel.Commits[0];
-        var expected = GitDateText.Format(commit.Commit.AuthoredAt, CultureInfo.CurrentCulture);
+        var expected = DateText.Format(commit.Commit.AuthoredAt);
 
         Assert.Equal(expected, commit.AuthoredAtText);
         panel.SelectedCommit = commit;

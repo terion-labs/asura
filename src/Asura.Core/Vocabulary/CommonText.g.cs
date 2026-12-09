@@ -10,8 +10,17 @@ public static partial class CommonText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Common", typeof(CommonText).Assembly);
 
+    /// <summary>{count, plural, =0 {No blocking issues} one {# blocking issue} other {# blocking issues}}</summary>
+    public static string BlockingIssueCountOrNone(long count) => Catalog.Format(nameof(BlockingIssueCountOrNone), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, one {# byte} other {# bytes}}</summary>
+    public static string ByteCount(long count) => Catalog.Format(nameof(ByteCount), MessageArgument.Of(count));
+
     /// <summary>Cancel</summary>
     public static string Cancel => Catalog.Get(nameof(Cancel));
+
+    /// <summary>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</summary>
+    public static string ConflictCountOrNone(long count) => Catalog.Format(nameof(ConflictCountOrNone), MessageArgument.Of(count));
 
     /// <summary>Connecting to {name}…</summary>
     public static string ConnectingTo(string name) => Catalog.Format(nameof(ConnectingTo), MessageArgument.Of(name));
@@ -28,8 +37,29 @@ public static partial class CommonText
     /// <summary>{count, plural, =0 {No items} one {# item} other {# items}}</summary>
     public static string ItemCount(long count) => Catalog.Format(nameof(ItemCount), MessageArgument.Of(count));
 
+    /// <summary>{count, plural, =0 {no items} one {# item} other {# items}}</summary>
+    public static string ItemCountInSentence(long count) => Catalog.Format(nameof(ItemCountInSentence), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, one {# item} other {# items}}</summary>
+    public static string ItemCountPlain(long count) => Catalog.Format(nameof(ItemCountPlain), MessageArgument.Of(count));
+
     /// <summary>Line {line, number}</summary>
     public static string LineNumber(long line) => Catalog.Format(nameof(LineNumber), MessageArgument.Of(line));
+
+    /// <summary>{count, plural, =0 {no new items} one {# new item} other {# new items}}</summary>
+    public static string NewItemCountInSentence(long count) => Catalog.Format(nameof(NewItemCountInSentence), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, one {# panel} other {# panels}}</summary>
+    public static string PanelCount(long count) => Catalog.Format(nameof(PanelCount), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, =0 {no panels} one {# panel} other {# panels}}</summary>
+    public static string PanelCountInSentence(long count) => Catalog.Format(nameof(PanelCountInSentence), MessageArgument.Of(count));
+
+    /// <summary>{kind, select, Terminal {{count, plural, one {# Terminal panel} other {# Terminal panels}}} Browser {{count, plural, one {# Browser panel} other {# Browser panels}}} FileViewer {{count, plural, one {# Files panel} other {# Files panels}}} Statistics {{count, plural, one {# Statistics panel} other {# Statistics panels}}} ProcessMonitor {{count, plural, one {# Processes panel} other {# Processes panels}}} DatabaseViewer {{count, plural, one {# Database panel} other {# Database panels}}} Docker {{count, plural, one {# Docker panel} other {# Docker panels}}} Kubernetes {{count, plural, one {# Kubernetes panel} other {# Kubernetes panels}}} Git {{count, plural, one {# Git panel} other {# Git panels}}} other {{count, plural, one {# panel} other {# panels}}}}</summary>
+    public static string PanelCountOfKind(string kind, long count) => Catalog.Format(nameof(PanelCountOfKind), MessageArgument.Of(kind), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, =0 {No panels} one {# panel} other {# panels}}</summary>
+    public static string PanelCountOrNone(long count) => Catalog.Format(nameof(PanelCountOrNone), MessageArgument.Of(count));
 
     /// <summary>Refresh</summary>
     public static string Refresh => Catalog.Get(nameof(Refresh));

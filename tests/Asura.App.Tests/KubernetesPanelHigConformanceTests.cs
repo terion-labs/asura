@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -126,7 +127,7 @@ public sealed class KubernetesPanelHigConformanceTests
 
         var shown = KubernetesHelmText.Updated(updated);
 
-        Assert.Equal(DisplayDates.Format(moment), shown);
+        Assert.Equal(DateText.Format(moment), shown);
         Assert.DoesNotContain("UTC", shown, StringComparison.Ordinal);
     }
 

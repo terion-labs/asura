@@ -4,6 +4,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.Overlays;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Templates;
@@ -663,7 +664,7 @@ public sealed partial class MainWindow : Window
         {
             var receipt = result.Value!;
             ViewModel.SetDefinitionBundleStatus(
-                $"Exported {CountLabel.InSentence(receipt.DefinitionCount, "item")} to “{Path.GetFileName(receipt.Path)}”."
+                $"Exported {CommonText.ItemCountInSentence(receipt.DefinitionCount)} to “{Path.GetFileName(receipt.Path)}”."
                 + (receipt.Warning is { } warning ? " " + warning : string.Empty));
         }
         else if (result.Error!.Code != DefinitionStoreErrorCode.Cancelled)
@@ -751,9 +752,9 @@ public sealed partial class MainWindow : Window
         (receipt.Inserted, receipt.Replaced) switch
         {
             (0, 0) => "Nothing was imported",
-            (_, 0) => $"Imported {CountLabel.InSentence(receipt.Inserted, "new item")}",
-            (0, _) => $"Replaced {CountLabel.InSentence(receipt.Replaced, "item")}",
-            _ => $"Imported {CountLabel.InSentence(receipt.Inserted, "new item")} and replaced {CountLabel.InSentence(receipt.Replaced, "item")}",
+            (_, 0) => $"Imported {CommonText.NewItemCountInSentence(receipt.Inserted)}",
+            (0, _) => $"Replaced {CommonText.ItemCountInSentence(receipt.Replaced)}",
+            _ => $"Imported {CommonText.NewItemCountInSentence(receipt.Inserted)} and replaced {CommonText.ItemCountInSentence(receipt.Replaced)}",
         };
 
     private async void OnRetryOnboardingClick(object? sender, RoutedEventArgs e)
@@ -1508,7 +1509,7 @@ public sealed partial class MainWindow : Window
             }
 
             finalStatus =
-                $"Exported {CountLabel.InSentence(result.Value!.Export.RecordCount, "session history record")} to “{Path.GetFileName(result.Value.Path)}”.";
+                $"Exported {SettingsText.SessionHistoryRecordCountInSentence(result.Value!.Export.RecordCount)} to “{Path.GetFileName(result.Value.Path)}”.";
         }
         catch (OperationCanceledException) when (exportCancellation.IsCancellationRequested)
         {

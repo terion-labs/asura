@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -119,7 +120,7 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
                 || item.Name.Contains(ConnectionSearchQuery.Trim(), StringComparison.OrdinalIgnoreCase)
                 || item.Kind.Contains(ConnectionSearchQuery.Trim(), StringComparison.OrdinalIgnoreCase)
                 || item.Detail.Contains(ConnectionSearchQuery.Trim(), StringComparison.OrdinalIgnoreCase))
-            .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)];
+            .OrderBy(item => item.Name, DisplayOrder.Instance)];
 
     /// <summary>
     /// The terminal connections one workspace lists, whether or not it is the
@@ -132,7 +133,7 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
     public IReadOnlyList<LauncherConnectionViewModel> OwnedBy(WorkspaceId workspace) =>
         [.. AllConnections
             .Where(item => item.Owner == workspace)
-            .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)];
+            .OrderBy(item => item.Name, DisplayOrder.Instance)];
 
     /// <summary>
     /// A saved connection by family and id, whether or not the workspace in
@@ -325,7 +326,7 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
                 .Concat(FileConnections)
                 .Concat(DatabaseConnections)
                 .Concat(KubernetesConnections)
-                .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)
+                .OrderBy(item => item.Name, DisplayOrder.Instance)
                 .Take(HomePreviewConnectionCount)],
             static (a, b) => a.PresentsSameAs(b));
     }

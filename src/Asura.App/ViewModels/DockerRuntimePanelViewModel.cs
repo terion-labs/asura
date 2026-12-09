@@ -1,7 +1,9 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
 using System.Windows.Input;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using FluentIcons.Common;
 
@@ -237,8 +239,8 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     public int ResourceCount => Resources.Count;
 
     public string ResourceSummary => IsVolumesSection && IsCalculatingVolumeSizes
-        ? $"{CountText.OrNone(ResourceCount, "resource", "resources")} · Loading sizes…"
-        : CountText.OrNone(ResourceCount, "resource", "resources");
+        ? $"{DockerText.ResourceCount(ResourceCount)} · Loading sizes…"
+        : DockerText.ResourceCount(ResourceCount);
 
     public bool ShowVolumeSizeLoading => IsVolumesSection && IsCalculatingVolumeSizes;
 
@@ -623,11 +625,11 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     public bool CanFollowLogs => !IsLogSearchActive;
 
     public string LogResultSummary => IsLogSearchActive
-        ? CountText.OrNone(LogRows.Count, "matching row", "matching rows")
-        : CountText.OrNone(LogRows.Count, "loaded row", "loaded rows");
+        ? DockerText.MatchingRowCount(LogRows.Count)
+        : DockerText.LoadedRowCount(LogRows.Count);
 
     public string LogDownloadFileName => SelectedResource?.Container is { } container
-        ? $"{SanitizeFileName(container.Name)}-{DateTimeOffset.Now:yyyyMMdd-HHmmss}.log"
+        ? string.Create(CultureInfo.InvariantCulture, $"{SanitizeFileName(container.Name)}-{DateTimeOffset.Now:yyyyMMdd-HHmmss}.log")
         : "container.log";
 
     public bool HasInlineShell => InlineShell is not null;
@@ -824,7 +826,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                 return;
             }
 
-            StatusText = $"{stack.Name} {ActionPastTense(action)} · {CountText.Of(targets.Length, "container", "containers")}";
+            StatusText = $"{stack.Name} {ActionPastTense(action)} · {DockerText.ContainerCount(targets.Length)}";
         }
         finally
         {
@@ -1754,7 +1756,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                     var containers = Array.AsReadOnly(group
                         .OrderByDescending(container => container.IsRunning)
                         .ThenByDescending(container => container.IsPaused)
-                        .ThenBy(container => container.Name, StringComparer.OrdinalIgnoreCase)
+                        .ThenBy(container => container.Name, DisplayOrder.Instance)
                         .Select(DockerResourceItemViewModel.From)
                         .ToArray());
                     return new DockerContainerStackViewModel(
@@ -1765,7 +1767,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                 })
                 .OrderBy(stack => stack.IsStandalone)
                 .ThenByDescending(stack => stack.HasRunningContainers)
-                .ThenBy(stack => stack.Name, StringComparer.OrdinalIgnoreCase)
+                .ThenBy(stack => stack.Name, DisplayOrder.Instance)
                 .ToArray());
             Resources = Array.AsReadOnly(ContainerStacks
                 .SelectMany(stack => stack.Containers)
@@ -1792,7 +1794,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                 snapshot.Volumes
                     .OrderByDescending(volume => volume.SizeBytes.HasValue)
                     .ThenByDescending(volume => volume.SizeBytes)
-                    .ThenBy(volume => volume.Name, StringComparer.OrdinalIgnoreCase)
+                    .ThenBy(volume => volume.Name, DisplayOrder.Instance)
                     .Select(DockerResourceItemViewModel.From)
                     .ToArray()),
             DockerPanelSection.Networks => Array.AsReadOnly(

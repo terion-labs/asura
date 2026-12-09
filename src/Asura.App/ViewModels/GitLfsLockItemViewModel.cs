@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -9,7 +10,7 @@ public sealed record GitLfsLockItemViewModel(GitLfsLock Item)
     public string OwnerName => Item.OwnerName;
     public string Id => Item.Id;
     public DateTimeOffset? LockedAt => Item.LockedAt;
-    public string LockedAtText => LockedAt is { } lockedAt ? GitDateText.Format(lockedAt, CultureInfo.CurrentCulture) : "";
+    public string LockedAtText => LockedAt is { } lockedAt ? DateText.Format(lockedAt) : "";
     /// <summary>
     /// Who holds the lock, whose it is and since when, on one line with
     /// middle dots between, as a Finder row runs its details together.

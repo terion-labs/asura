@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -116,7 +117,7 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(policy);
         var profilesById = profiles.ToDictionary(profile => profile.Id);
         var options = profiles
-            .OrderBy(profile => profile.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(profile => profile.Name, DisplayOrder.Instance)
             .Select(profile => new NetworkPolicyConnectionOptionViewModel(
                 profile.Id,
                 profile.Name,

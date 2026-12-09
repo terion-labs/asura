@@ -6,6 +6,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.SettingsPages;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
@@ -26,12 +27,12 @@ public sealed partial class MainWindow
     internal static IReadOnlyList<AppearanceTextScaleOption> AppearanceTextScaleOptions { get; } =
     [
         new("Follow System", null),
-        new("100%", 1),
-        new("125%", 1.25),
-        new("150%", 1.5),
-        new("175%", 1.75),
-        new("200%", 2),
-        new("250%", 2.5),
+        new(PercentText.Format(100), 1),
+        new(PercentText.Format(125), 1.25),
+        new(PercentText.Format(150), 1.5),
+        new(PercentText.Format(175), 1.75),
+        new(PercentText.Format(200), 2),
+        new(PercentText.Format(250), 2.5),
     ];
 
     private bool _changingKeybindingProfile;
@@ -788,7 +789,7 @@ public sealed partial class MainWindow
         var standard = AppearanceTextScaleOptions.FirstOrDefault(option =>
             option.Scale == textScale);
         return standard ?? new(
-            textScale!.Value.ToString("0.##%", CultureInfo.InvariantCulture),
+            PercentText.Format(textScale!.Value * 100, "0.##"),
             textScale);
     }
 

@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -55,9 +56,9 @@ public sealed class FileTransferViewModel : ObservableObject, IDisposable
             {
                 return ActiveCount == 1
                     ? active.HasKnownProgress
-                        ? $"Transfer · {active.ProgressPercent:0}%"
+                        ? $"Transfer · {PercentText.Format(active.ProgressPercent)}"
                         : "Transfer in progress"
-                    : CountText.Of(ActiveCount, "transfer", "transfers");
+                    : FilesText.TransferCount(ActiveCount);
             }
 
             if (FailedCount > 0)
@@ -220,10 +221,10 @@ public sealed class FileTransferViewModel : ObservableObject, IDisposable
         if (snapshot.TotalBytes is > 0 and var total)
         {
             var percent = Percent(snapshot);
-            return $"{percent.ToString("0", System.Globalization.CultureInfo.InvariantCulture)}% · {snapshot.BytesTransferred:N0} / {total:N0} bytes";
+            return $"{PercentText.Format(percent)} · {FilesText.TransferredOfTotal(snapshot.BytesTransferred, total)}";
         }
 
-        return $"{snapshot.BytesTransferred:N0} bytes";
+        return FilesText.TransferredBytes(snapshot.BytesTransferred);
     }
 
     private static double Percent(FilePanelTransferSnapshot snapshot) =>

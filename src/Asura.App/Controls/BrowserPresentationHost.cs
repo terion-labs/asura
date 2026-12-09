@@ -1,7 +1,9 @@
 using System.Diagnostics;
+using System.Globalization;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -1053,7 +1055,7 @@ public sealed class BrowserPresentationHost : ContentControl
         {
             0 => "a browser permission",
             1 => names[0],
-            _ => $"{string.Join(", ", names[..^1])} and {names[^1]}",
+            _ => ListText.JoinAnd(names),
         };
     }
 
@@ -1073,7 +1075,9 @@ public sealed class BrowserPresentationHost : ContentControl
 
     private static string FormatDownloadProgress(long received, long? total)
     {
-        static string Megabytes(long bytes) => $"{bytes / 1_048_576d:0.0} MB";
+        // Mebibytes written "MB" with one decimal, as the download sheet always has.
+        static string Megabytes(long bytes) =>
+            FormatsText.SizeMegabytes((bytes / 1_048_576d).ToString("0.0", CultureInfo.CurrentCulture));
         return total is { } totalBytes && totalBytes > 0
             ? $"Received {Megabytes(received)} of {Megabytes(totalBytes)}."
             : $"Received {Megabytes(received)}.";

@@ -1,4 +1,4 @@
-<controls:DialogWindow x:Class="Asura.App.Views.GitFileHistoryDialog" x:DataType="vm:GitFileInvestigationViewModel" xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:vm="using:Asura.App.ViewModels" xmlns:git="using:Asura.Git" xmlns:components="using:Asura.App.Views.Components" xmlns:controls="using:Asura.App.Controls" Width="1100" Height="760" MinWidth="700" MinHeight="480" Presentation="Inspector">
+<controls:DialogWindow x:Class="Asura.App.Views.GitFileHistoryDialog" x:DataType="vm:GitFileInvestigationViewModel" xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:vm="using:Asura.App.ViewModels" xmlns:converters="using:Asura.App.Converters" xmlns:git="using:Asura.Git" xmlns:components="using:Asura.App.Views.Components" xmlns:controls="using:Asura.App.Controls" Width="1100" Height="760" MinWidth="700" MinHeight="480" Presentation="Inspector">
   <!-- An inspector: consulted while working, so it opens beside the panel
        without blocking it and closes with ⌘W or Escape, like any window. -->
   <controls:DialogWindow.Styles>
@@ -71,7 +71,7 @@
                     <Grid ColumnDefinitions="45,90,140,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                       <TextBlock Text="{Binding LineNumber}" />
                       <Button Grid.Column="1" Classes="TextButton" Content="{Binding CommitSha}" ToolTip.Tip="{Binding Summary}" Click="OnBlameCommit" AutomationProperties.Name="Open responsible commit" />
-                      <TextBlock Grid.Column="2" Text="{Binding Author}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding AuthoredAt, Converter={x:Static vm:GitDateText.Converter}}" />
+                      <TextBlock Grid.Column="2" Text="{Binding Author}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding AuthoredAt, Converter={x:Static converters:DateTextConverter.DateAndTime}}" />
                       <TextBlock Grid.Column="3" Text="{Binding Text}" FontFamily="{DynamicResource ShellDataFontFamily}" TextWrapping="NoWrap" />
                     </Grid>
                   </DataTemplate>

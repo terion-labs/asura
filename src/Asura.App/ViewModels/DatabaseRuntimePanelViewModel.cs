@@ -9,6 +9,7 @@ using Asura.App.Controls;
 using Asura.Application;
 using Asura.Application.Previews;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -1646,7 +1647,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         OnPropertyChanged(nameof(PagePositionText));
         OnPropertyChanged(nameof(HasPreviousPage));
         OnPropertyChanged(nameof(HasNextPage));
-        ResultSummary = $"{CountText.OrNone(_allTables.Count, "object", "objects")} · {CurrentDatabaseLabel}";
+        ResultSummary = $"{DatabaseText.ObjectCount(_allTables.Count)} · {CurrentDatabaseLabel}";
         _isDatabaseOverview = true;
         OnPropertyChanged(nameof(IsDatabaseOverview));
         OnPropertyChanged(nameof(IsDatabaseObjectsOverview));
@@ -3208,8 +3209,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         var elapsedText = result.Elapsed.TotalMilliseconds
             .ToString("0", CultureInfo.InvariantCulture);
         ResultSummary = result.Truncated
-            ? $"First {CountText.Of(result.ValueRows.Count, "row", "rows")} (truncated) · {elapsedText} ms"
-            : $"{CountText.OrNone(result.ValueRows.Count, "row", "rows")} · {elapsedText} ms";
+            ? $"{DatabaseText.FirstRows(result.ValueRows.Count)} (truncated) · {elapsedText} ms"
+            : $"{DatabaseText.RowCount(result.ValueRows.Count)} · {elapsedText} ms";
         SelectedMode = DatabaseWorkspaceMode.Data;
         OnPropertyChanged(nameof(SelectedObject));
         OnPropertyChanged(nameof(HasSelectedObject));
@@ -3356,7 +3357,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         ResultRows = rows;
         var elapsed = result.Elapsed.TotalMilliseconds.ToString("0", CultureInfo.InvariantCulture);
         ResultSummary = result.Truncated && !page.HasMore
-            ? $"First {CountText.Of(valueRows.Count, "row", "rows")} · paging needs a primary key · {elapsed} ms"
+            ? $"{DatabaseText.FirstRows(valueRows.Count)} · paging needs a primary key · {elapsed} ms"
             : valueRows.Count == 0
                 ? $"No rows · {elapsed} ms"
                 : $"Rows {page.Offset + 1}–{page.Offset + valueRows.Count} · {elapsed} ms";

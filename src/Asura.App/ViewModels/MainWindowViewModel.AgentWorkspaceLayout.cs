@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -1346,8 +1347,8 @@ public sealed partial class MainWindowViewModel
                 .Concat(kubernetes)
                 .GroupBy(candidate => candidate.Identity, StringComparer.Ordinal)
                 .Select(group => group.First())
-                .OrderBy(candidate => candidate.Name, StringComparer.OrdinalIgnoreCase)
-                .ThenBy(candidate => candidate.Kind, StringComparer.OrdinalIgnoreCase)
+                .OrderBy(candidate => candidate.Name, DisplayOrder.Instance)
+                .ThenBy(candidate => candidate.Kind, DisplayOrder.Instance)
                 .Take(64)];
         }
 

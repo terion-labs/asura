@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -95,8 +96,8 @@ public sealed class RecentSessionHistoryProjectionTests
         Assert.Equal("2 min ago", item.LastUsed);
         // Started and ended read as every other date in the app does: local
         // time in the reader's own short date and time style.
-        Assert.Equal(DisplayDates.Format(Now.AddMinutes(-5)), item.Started);
-        Assert.Equal(DisplayDates.Format(Now.AddMinutes(-2)), item.Ended);
+        Assert.Equal(DateText.Format(Now.AddMinutes(-5)), item.Started);
+        Assert.Equal(DateText.Format(Now.AddMinutes(-2)), item.Ended);
         Assert.DoesNotContain("UTC", item.Started, StringComparison.Ordinal);
         Assert.Equal("3 min", item.Duration);
         Assert.Equal("Terminal · Closed", item.Detail);

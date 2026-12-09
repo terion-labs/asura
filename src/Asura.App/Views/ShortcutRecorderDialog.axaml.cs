@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -142,10 +143,8 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
         warningText.Text = warning;
         warningText.IsVisible = warning is not null;
         this.FindControl<TextBlock>("StrokeCountText")!.Text =
-            $"{_strokes.Count} of {_maximumStrokes} {(_maximumStrokes == 1 ? "stroke" : "strokes")}";
-        this.FindControl<DialogShell>("Shell")!.Subtitle = _maximumStrokes == 1
-            ? "Record one terminal stroke. Conflicts are checked before the profile can be saved."
-            : $"Record up to {_maximumStrokes} strokes. Conflicts are checked before the profile can be saved.";
+            SettingsText.StrokesOfMaximum(_strokes.Count, _maximumStrokes);
+        this.FindControl<DialogShell>("Shell")!.Subtitle = SettingsText.RecordStrokesSubtitle(_maximumStrokes);
         this.FindControl<TextBlock>("RecorderStatusText")!.Text =
             StatusText(_strokes.Count, _maximumStrokes, _replaceOnNextStroke);
         this.FindControl<Button>("RemoveLastButton")!.IsEnabled = hasStrokes;
@@ -163,7 +162,7 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
         if (strokeCount > maximumStrokes)
         {
             var extra = strokeCount - maximumStrokes;
-            return $"This imported shortcut has too many strokes. Remove {extra} {(extra == 1 ? "stroke" : "strokes")} to repair it.";
+            return SettingsText.RemoveExtraStrokes(extra);
         }
 
         if (strokeCount == 0)

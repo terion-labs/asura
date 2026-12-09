@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -16,13 +17,11 @@ public sealed record RecoveryRunItemViewModel
         RunId = runId;
         Title = $"Saved Recovery {displayNumber}";
         ClearAutomationName = $"Clear saved recovery {displayNumber}";
-        SnapshotLabel =
-            $"{snapshotCount.ToString("N0", CultureInfo.CurrentCulture)} "
-            + $"snapshot{(snapshotCount == 1 ? string.Empty : "s")}";
+        SnapshotLabel = SettingsText.SnapshotCount(snapshotCount);
         // Sizes and moments read as they do everywhere else in the app: the
         // shared byte units, and local time in the reader's own convention.
         SizeLabel = ByteSize.Format(payloadBytes);
-        UpdatedLabel = $"Last saved {DisplayDates.Format(lastUpdatedAt)}";
+        UpdatedLabel = $"Last saved {DateText.Format(lastUpdatedAt)}";
     }
 
     internal string RunId { get; }
@@ -418,8 +417,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
     private static string DiscardStatus(long deleted, string subject) =>
         deleted == 0
             ? $"The {subject} had already been removed."
-            : $"Cleared {deleted.ToString("N0", CultureInfo.InvariantCulture)} "
-                + $"snapshot{(deleted == 1 ? string.Empty : "s")}.";
+            : SettingsText.ClearedSnapshots(deleted);
 
     private static string InventoryStatus(RuntimeRecoveryInventory inventory)
     {
@@ -428,12 +426,8 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
             return "No saved crash recovery data from previous runs.";
         }
 
-        var snapshots =
-            $"{inventory.ListedSnapshotCount.ToString("N0", CultureInfo.InvariantCulture)} "
-            + $"snapshot{(inventory.ListedSnapshotCount == 1 ? string.Empty : "s")}";
-        var runs =
-            $"{inventory.ListedRunCount.ToString("N0", CultureInfo.InvariantCulture)} "
-            + $"previous run{(inventory.ListedRunCount == 1 ? string.Empty : "s")}";
+        var snapshots = SettingsText.SnapshotCount(inventory.ListedSnapshotCount);
+        var runs = SettingsText.PreviousRunCount(inventory.ListedRunCount);
         return inventory.HasAdditionalRuns
             ? $"Showing {snapshots} from the newest {runs}. "
                 + "Older recovery runs are also stored."

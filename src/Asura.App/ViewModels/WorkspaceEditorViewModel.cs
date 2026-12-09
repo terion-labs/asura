@@ -3,6 +3,7 @@ using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -1681,7 +1682,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
         return [.. options
             .OrderByDescending(option => option.IsAvailable)
-            .ThenBy(option => option.Name, StringComparer.OrdinalIgnoreCase)];
+            .ThenBy(option => option.Name, DisplayOrder.Instance)];
     }
 
     private static IReadOnlyList<WorkspaceLayoutOption> BuildLayoutOptions(
@@ -1713,7 +1714,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
         return [.. options
             .OrderByDescending(option => option.IsAvailable)
-            .ThenBy(option => option.Name, StringComparer.OrdinalIgnoreCase)];
+            .ThenBy(option => option.Name, DisplayOrder.Instance)];
     }
 
     private static IReadOnlyList<WorkspaceScreenOption> BuildScreenOptions(
@@ -1744,7 +1745,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
         return [.. options
             .OrderByDescending(option => option.IsAvailable)
-            .ThenBy(option => option.Name, StringComparer.OrdinalIgnoreCase)];
+            .ThenBy(option => option.Name, DisplayOrder.Instance)];
     }
 
     private static IReadOnlyList<ScreenFileProviderOption> BuildFileProviderOptions(
@@ -1782,6 +1783,6 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
         return [.. options
             .OrderByDescending(option => option.IsAvailable)
-            .ThenBy(option => option.Name, StringComparer.OrdinalIgnoreCase)];
+            .ThenBy(option => option.Name, DisplayOrder.Instance)];
     }
 }

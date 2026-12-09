@@ -19,9 +19,9 @@ public sealed class LanguageRegionSettingsViewModel : ObservableObject
 {
     // A day after the 12th and an hour after noon, so the sample shows the
     // order of day and month and which clock is in use.
-    private static readonly DateTime SampleTime = new(2026, 1, 31, 16, 5, 0, DateTimeKind.Unspecified);
+    private static readonly DateTimeOffset SampleTime = new(2026, 1, 31, 16, 5, 0, TimeSpan.Zero);
     private const double SampleNumber = 1234567.89;
-    private const double SampleSize = 1.5;
+    private const long SampleBytes = 1_500_000;
 
     private static readonly Lazy<IReadOnlyList<LocaleChoice>> Regions = new(CreateRegions);
 
@@ -99,10 +99,10 @@ public sealed class LanguageRegionSettingsViewModel : ObservableObject
         {
             var (_, formats) = LocaleResolution.CreateCultures(_settings.Resolve(_pending));
             return SettingsText.FormatSample(
-                SampleTime.ToString("d", formats),
-                SampleTime.ToString("t", formats),
+                DateText.Format(SampleTime, DateTextStyle.Date, formats, TimeZoneInfo.Utc),
+                DateText.Format(SampleTime, DateTextStyle.Time, formats, TimeZoneInfo.Utc),
                 SampleNumber.ToString("N2", formats),
-                SettingsText.FormatSampleSize(SampleSize.ToString("0.#", formats)));
+                ByteSize.FormatForRegion(SampleBytes, formats));
         }
     }
 

@@ -73,6 +73,9 @@ to 50,000 words. That is also the size of one translation.
 
 ### What is English-only by construction
 
+The formats slice replaced the constructs below; the table records what it
+found. See [ADR 0062](adr/0062-internationalization-vocabulary-and-formats.md).
+
 | Construct | Where | Why it breaks |
 |---|---|---|
 | `CountText.Of(count, "row", "rows")` | 25 calls | Two forms; Russian needs three, Arabic six, Japanese one |
@@ -107,7 +110,8 @@ same way.
 
 - The vocabulary and the formatting helpers live in `Asura.Core`, under
   `Vocabulary/`, which every layer that writes text for people already
-  references. `PlatformTerms` and `CountText` are there today. A separate
+  references. `PlatformTerms` is there; `CountText` was there and is now
+  deleted. A separate
   project would add nothing but a reference in 30 projects and 180 lock
   files.
 - One set of files per language, split by area so a file stays reviewable:
@@ -264,8 +268,8 @@ Deferred to the first translation:
 
 ### 2.6 Formats and other locale-sensitive behavior
 
-All of these move into `Asura.Core` as one helper each, so a panel
-never formats by hand:
+All of these moved into `Asura.Core.Vocabulary` as one helper each, so a
+panel never formats by hand (built in the formats slice; ADR 0062):
 
 | Concern | Today | Plan |
 |---|---|---|
@@ -279,7 +283,7 @@ never formats by hand:
 | Enum labels | `EnumDisplayConverter` | A vocabulary entry per member; a test fails when a bound enum has none |
 | Sort order of visible names | ordinal | One `DisplayOrder` comparer: culture-aware, case-insensitive, numeric ("item2" before "item10"). Keys and identifiers stay ordinal |
 | Filtering and search | ordinal, case-insensitive | Unchanged for now. The command palette should also match a command's English name |
-| 12- or 24-hour clock | from the culture | macOS keeps a separate 24-hour switch that .NET does not read; read it, or add a third override |
+| 12- or 24-hour clock | from the culture | Built: Asura reads the macOS switch and offers a third override; the time patterns of the format culture are adjusted at startup |
 
 Other items the survey turned up:
 

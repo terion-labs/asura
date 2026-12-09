@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -127,7 +128,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             if (_disposed || _inspection?.Reference != request.Node || request.Options != new KubernetesDrainOptions(AllowUnmanagedPods, DeleteEmptyDirData)) { return; }
             _drainReview = review;
             DrainPods = [.. review.Pods.Select(KubernetesDrainPodRow.FromReview)];
-            NodeStatus = $"Drain {ContextName}/{review.Node.Name}. Preview expires {DisplayDates.FormatTime(review.ExpiresAt)}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.";
+            NodeStatus = $"Drain {ContextName}/{review.Node.Name}. Preview expires {DateText.FormatTime(review.ExpiresAt)}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.";
             PublishNodeState();
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }

@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.Windows.Input;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -212,7 +213,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
             {
                 var discovery = await _session.DiscoverAsync(_lifetime.Token);
                 foreach (var kind in discovery.Resources.Where(item => item.Verbs.Contains("list", StringComparer.Ordinal))
-                    .OrderBy(item => item.Kind, StringComparer.OrdinalIgnoreCase).ThenBy(item => item.Group, StringComparer.Ordinal))
+                    .OrderBy(item => item.Kind, DisplayOrder.Instance).ThenBy(item => item.Group, StringComparer.Ordinal))
                 {
                     Kinds.Add(kind);
                 }

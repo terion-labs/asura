@@ -12,9 +12,21 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="BlockingIssueCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No blocking issues} one {# blocking issue} other {# blocking issues}}</value>
+    <comment>A number of problems that stop an import, shown on its own. # is the number.</comment>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{count, plural, one {# byte} other {# bytes}}</value>
+    <comment>An exact number of bytes, such as the length of a value. # is the number.</comment>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancel</value>
     <comment>Button that closes a dialog or sheet without doing anything.</comment>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</value>
+    <comment>A number of conflicts, shown on its own. # is the number.</comment>
   </data>
   <data name="ConnectingTo" xml:space="preserve">
     <value>Connecting to {name}…</value>
@@ -36,9 +48,37 @@
     <value>{count, plural, =0 {No items} one {# item} other {# items}}</value>
     <comment>A count of items in a list. # is the number.</comment>
   </data>
+  <data name="ItemCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {no items} one {# item} other {# items}}</value>
+    <comment>A number of items inside a sentence, where zero reads “no items”. # is the number.</comment>
+  </data>
+  <data name="ItemCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# item} other {# items}}</value>
+    <comment>A number of items, where zero reads “0 items”. # is the number.</comment>
+  </data>
   <data name="LineNumber" xml:space="preserve">
     <value>Line {line, number}</value>
     <comment>Position in a text file, shown in a status bar.</comment>
+  </data>
+  <data name="NewItemCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {no new items} one {# new item} other {# new items}}</value>
+    <comment>A number of items added by an import, inside a sentence. # is the number.</comment>
+  </data>
+  <data name="PanelCount" xml:space="preserve">
+    <value>{count, plural, one {# panel} other {# panels}}</value>
+    <comment>A number of panels, such as in a layout or a tab. # is the number.</comment>
+  </data>
+  <data name="PanelCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {no panels} one {# panel} other {# panels}}</value>
+    <comment>A number of panels inside a sentence, where zero reads “no panels”. # is the number.</comment>
+  </data>
+  <data name="PanelCountOfKind" xml:space="preserve">
+    <value>{kind, select, Terminal {{count, plural, one {# Terminal panel} other {# Terminal panels}}} Browser {{count, plural, one {# Browser panel} other {# Browser panels}}} FileViewer {{count, plural, one {# Files panel} other {# Files panels}}} Statistics {{count, plural, one {# Statistics panel} other {# Statistics panels}}} ProcessMonitor {{count, plural, one {# Processes panel} other {# Processes panels}}} DatabaseViewer {{count, plural, one {# Database panel} other {# Database panels}}} Docker {{count, plural, one {# Docker panel} other {# Docker panels}}} Kubernetes {{count, plural, one {# Kubernetes panel} other {# Kubernetes panels}}} Git {{count, plural, one {# Git panel} other {# Git panels}}} other {{count, plural, one {# panel} other {# panels}}}}</value>
+    <comment>A number of panels that are all of one type, such as 2 Terminal panels. The branch keys are panel types; translate only the text inside the braces and keep each type's own panel name.</comment>
+  </data>
+  <data name="PanelCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No panels} one {# panel} other {# panels}}</value>
+    <comment>A number of panels shown on its own, such as a caption. # is the number.</comment>
   </data>
   <data name="Refresh" xml:space="preserve">
     <value>Refresh</value>

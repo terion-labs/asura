@@ -2,6 +2,7 @@ using System.Globalization;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -71,7 +72,7 @@ public sealed class AgentHigCopyTests
         Assert.Equal("Terminal read · Read only · Approved by you", entry.Summary);
         Assert.Equal("Requested → Approved → Started → Succeeded", entry.Timeline);
         Assert.Equal("Took 25 ms · 1 result", entry.Result);
-        Assert.Equal(DisplayDates.FormatWithSeconds(Moment), entry.OccurredAt);
+        Assert.Equal(DateText.FormatWithSeconds(Moment), entry.OccurredAt);
         Assert.Contains(":03", entry.OccurredAt, StringComparison.Ordinal);
 
         // None of the identifiers reaches the card or its spoken name.
@@ -178,8 +179,8 @@ public sealed class AgentHigCopyTests
             Moment));
 
         Assert.Equal("Full access turned on", entry.Title);
-        Assert.Equal($"Access ends {DisplayDates.Format(Moment.AddHours(1))}", entry.Result);
-        Assert.Equal(DisplayDates.FormatWithSeconds(Moment), entry.OccurredAt);
+        Assert.Equal($"Access ends {DateText.Format(Moment.AddHours(1))}", entry.Result);
+        Assert.Equal(DateText.FormatWithSeconds(Moment), entry.OccurredAt);
         Assert.False(entry.HasSummary);
         Assert.False(entry.HasTimeline);
         Assert.Equal(["Policy generation", "Verified target"], entry.Details.Select(fact => fact.Label), StringComparer.Ordinal);
@@ -197,7 +198,7 @@ public sealed class AgentHigCopyTests
             "Which branch?",
             Moment));
 
-        Assert.Equal(DisplayDates.Format(Moment), question.ExpiresAt);
+        Assert.Equal(DateText.Format(Moment), question.ExpiresAt);
         Assert.Equal(
             Moment.ToLocalTime().ToString("g", CultureInfo.GetCultureInfo(cultureName)),
             question.ExpiresAt);

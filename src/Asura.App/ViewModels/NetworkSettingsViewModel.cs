@@ -4,6 +4,7 @@ using System.Text;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -1081,7 +1082,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         IReadOnlyList<WorkspaceDefinition> workspaces)
     {
         var projected = profiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => Describe(item, RouteUsage(item.Value.Id, defaultPolicy, workspaces)))
             .ToArray();
         if (Profiles.SequenceEqual(projected))
@@ -1127,12 +1128,12 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         var users = workspaces
             .Where(workspace => workspace.NetworkOverride is { } policy && Uses(policy, id))
             .Select(workspace => workspace.Name)
-            .Order(StringComparer.OrdinalIgnoreCase)
+            .Order(DisplayOrder.Instance)
             .ToArray();
         string?[] parts =
         [
             Uses(defaultPolicy, id) ? "Default route" : null,
-            users.Length == 0 ? null : $"Used by {string.Join(", ", users)}",
+            users.Length == 0 ? null : $"Used by {ListText.Join(users)}",
         ];
         return string.Join(" · ", parts.Where(part => part is not null));
     }

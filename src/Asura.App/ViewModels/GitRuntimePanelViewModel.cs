@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Windows.Input;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 
@@ -739,7 +740,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
                 return "";
             }
 
-            var authored = GitDateText.Format(detail.Commit.AuthoredAt, CultureInfo.CurrentCulture);
+            var authored = DateText.Format(detail.Commit.AuthoredAt);
             return $"{detail.Commit.AuthorName} <{detail.Commit.AuthorEmail}> · {authored}";
         }
     }
@@ -1509,7 +1510,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         {
             snapshot.Head.IsUnborn ? $"{snapshot.Head.BranchName} (no commits)" : snapshot.Head.BranchName,
             tracking,
-            CountText.OrNone(changeCount, "change", "changes"),
+            GitText.ChangeCount(changeCount),
         }.Where(part => part.Length > 0));
 
         // A full snapshot always re-asks for the diff — file content can

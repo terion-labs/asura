@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# file} other {# files}}</value>
+    <comment>How many files an archive holds, in its summary. # is the number.</comment>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Details</value>
+    <comment>An item of a pop-up menu: the FileBrowserViewMode value Details. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Grid</value>
+    <comment>An item of a pop-up menu: the FileBrowserViewMode value Grid. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>List</value>
+    <comment>An item of a pop-up menu: the FileBrowserViewMode value List. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No files} one {# file} other {# files}}</value>
+    <comment>How many files a folder of a treemap holds, or a store of Asura's caches and logs. # is the number.</comment>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Ascending</value>
+    <comment>An item of a pop-up menu: the FileEntrySortDirection value Ascending. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Descending</value>
+    <comment>An item of a pop-up menu: the FileEntrySortDirection value Descending. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Kind</value>
+    <comment>An item of a pop-up menu: the FileEntrySortField value Kind. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Modified</value>
+    <comment>An item of a pop-up menu: the FileEntrySortField value Modified. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Name</value>
+    <comment>An item of a pop-up menu: the FileEntrySortField value Name. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Size</value>
+    <comment>An item of a pop-up menu: the FileEntrySortField value Size. Title case, as menu items are.</comment>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ items}}</value>
+    <comment>A count of items in a folder that has not been read to the end, so there may be more. # is the number.</comment>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# result} other {# results}}</value>
+    <comment>How many entries match the filter in the Files panel. # is the number.</comment>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ results}}</value>
+    <comment>How many entries a search found so far while it still runs. # is the number.</comment>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# search result} other {# search results}}</value>
+    <comment>How many files a search found. # is the number.</comment>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No tracked files} one {# tracked file} other {# tracked files}}</value>
+    <comment>How many files Git tracks, over the repository statistics treemap. # is the number.</comment>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# transfer} other {# transfers}}</value>
+    <comment>How many file transfers are running, in the transfer indicator. # is the number.</comment>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, other {# bytes}}</value>
+    <comment>Bytes copied so far by a file transfer whose total size is unknown.</comment>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, other {# bytes}}</value>
+    <comment>Progress of a file transfer: bytes copied so far of the total, such as 1,204 / 5,000 bytes.</comment>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {# file transfer is active.} other {# file transfers are active.}}</value>
+    <comment>The Files panel's session detail while transfers run. # is the number.</comment>
+  </data>
+</root>

@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Application;
 
 /// <summary>
@@ -45,8 +47,6 @@ public sealed class UnsupportedConnectionParameterException : ArgumentException
         ArgumentNullException.ThrowIfNull(parameters);
         return parameters.Count == 0
             ? $"This build's {engine} driver can't use a parameter in the URL. Write the connection out as keyword=value pairs instead."
-            : $"This build's {engine} driver doesn't understand {string.Join(", ", parameters)}. Remove "
-                + (parameters.Count == 1 ? "it" : "them")
-                + " from the URL, or write the connection out as keyword=value pairs instead.";
+            : ConnectionsText.UnsupportedUrlParameters(engine, ListText.Join(parameters), parameters.Count);
     }
 }

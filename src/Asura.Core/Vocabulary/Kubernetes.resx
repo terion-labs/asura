@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>just now</value>
+    <comment>The age of an event that happened less than a minute ago, before its date.</comment>
+  </data>
+  <data name="ContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {No contexts found} one {# context found} other {# contexts found}}</value>
+    <comment>The result of reviewing a kubeconfig file. # is the number of contexts.</comment>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {No Helm releases} one {# Helm release} other {# Helm releases}}</value>
+    <comment>How many Helm releases the cluster has. # is the number.</comment>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {No events reported for this resource.} one {# related event} other {# related events}}</value>
+    <comment>How many events concern the selected resource. # is the number.</comment>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {No resources} one {# resource} other {# resources}}</value>
+    <comment>How many resources of a kind the cluster lists. # is the number.</comment>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} of {total, plural, one {# resource} other {# resources}}</value>
+    <comment>How many resources match the filter out of how many there are, such as 5 of 120 resources.</comment>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Scale to # replica} other {Scale to # replicas}}</value>
+    <comment>Accessibility name of the action that changes a workload's replica count. # is the new count.</comment>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Scale to # Replica} other {Scale to # Replicas}}</value>
+    <comment>Title of the dialog that confirms the new replica count. # is the new count.</comment>
+  </data>
+</root>

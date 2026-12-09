@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -162,7 +163,7 @@ public sealed class WorkspaceEntryEditorViewModel : ObservableObject, IDisposabl
                 : $"{screen.Name} · {screen.LayoutName}",
         WorkspaceEditorEntryKind.WorkspaceTab => Tab is null
             ? "Tab unavailable"
-            : $"{Tab.SelectedLayout.DisplayName} · {Tab.Panels.Count} panel{(Tab.Panels.Count == 1 ? string.Empty : "s")}",
+            : $"{Tab.SelectedLayout.DisplayName} · {CommonText.PanelCount(Tab.Panels.Count)}",
         _ => throw new ArgumentOutOfRangeException(),
     };
 
