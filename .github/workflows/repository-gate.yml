@@ -948,7 +948,9 @@ jobs:
             --fail-on-no-commits \
             --generate-notes \
             --latest \
-            --notes "Developer ID signed and notarized Apple Silicon build. The portable archive and Velopack full package/feed contain the same verified app, including the signed updater metadata required for user-initiated in-app updates. The Linux .deb (Debian 13, Ubuntu 24.04 and newer), .rpm (Fedora 39, RHEL 10 and newer), AppImage and portable tarballs are self-contained x64 and arm64 builds of the same tagged source, unsigned. The AppImage updates in-app from the Velopack full package and feed beside it; the packages and tarballs have no updater. Install steps are in the README." \
+            --notes "[Source code and build scripts](https://github.com/${GITHUB_REPOSITORY}/archive/${GITHUB_SHA}.tar.gz) · [Build instructions](https://github.com/${GITHUB_REPOSITORY}/blob/${GITHUB_SHA}/README.md) · [Additional networking sources](https://github.com/${GITHUB_REPOSITORY}/releases/download/${ASURA_RELEASE_TAG}/Asura-networking-sources.zip) · [AGPL-3.0-only and third-party permissions](https://github.com/${GITHUB_REPOSITORY}/blob/${GITHUB_SHA}/licenses/THIRD-PARTY-NOTICES.md)
+
+          Developer ID signed and notarized Apple Silicon build. The portable archive and Velopack full package/feed contain the same verified app, including the signed updater metadata required for user-initiated in-app updates. The Linux .deb (Debian 13, Ubuntu 24.04 and newer), .rpm (Fedora 39, RHEL 10 and newer), AppImage and portable tarballs are self-contained x64 and arm64 builds of the same tagged source, unsigned. The AppImage updates in-app from the Velopack full package and feed beside it; the packages and tarballs have no updater. Install steps are in the README." \
             --title "Asura ${RELEASE_VERSION} early release" \
             --verify-tag
       - name: Remove temporary signing credentials

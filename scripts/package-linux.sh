@@ -153,12 +153,18 @@ for required in \
     libasura_pty.so \
     "${agent_desktop_code_files[@]}" \
     "runtimes/${rid}/native/asura-sql-language" \
+    ASURA-LICENSE.txt \
     THIRD-PARTY-NOTICES.md; do
     if [[ ! -f "${publish_dir}/${required}" ]]; then
         echo "The publish at ${publish_dir} is missing ${required}." >&2
         exit 1
     fi
 done
+if ! cmp -s "${repository_dir}/LICENSE" "${publish_dir}/ASURA-LICENSE.txt" \
+    || ! cmp -s "${repository_dir}/licenses/THIRD-PARTY-NOTICES.md" "${publish_dir}/THIRD-PARTY-NOTICES.md"; then
+    echo "Stale license material in the Linux publish." >&2
+    exit 1
+fi
 if [[ ! -x "${publish_dir}/Asura" ]]; then
     echo "The publish's Asura launcher is not executable." >&2
     exit 1
@@ -320,7 +326,7 @@ Name: asura
 Version: ${version}
 Release: 1
 Summary: ${summary}
-License: MIT
+License: AGPL-3.0-only
 URL: https://asura.sh
 AutoReqProv: no
 EOF

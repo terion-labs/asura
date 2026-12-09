@@ -5,9 +5,75 @@ publish and indexes the runtime notices currently bundled with the application.
 Package authors retain all rights granted by their respective licenses.
 Asura does not claim ownership of these components.
 
+## Asura licensing and source
+
+Copyright (c) 2026 Terion Labs and contributors. Unless separately identified,
+Asura is free software under the GNU Affero General Public License, version 3
+only (AGPL-3.0-only). You may redistribute and modify it under those terms.
+It comes without warranty, including merchantability or fitness for a particular
+purpose. See ASURA-LICENSE.txt (LICENSE in the repository) for the full text.
+
+Find the corresponding source, build scripts and networking sources for an
+official build at https://github.com/terion-labs/asura/releases under the
+matching vVERSION tag. The desktop Help menu opens Release Notes. Distributors
+of modified builds must provide their own corresponding source as applicable.
+
+### Additional permission under GNU AGPL version 3, section 7
+
+For Asura code they have authority to license, Terion Labs and contributors
+grant permission to link or combine that code with the following unmodified
+packages, individually or together, and to convey the resulting work:
+
+- Oracle.ManagedDataAccess.Core 23.7.0 (Oracle Free Distribution, Hosting, and Use Terms and Conditions)
+- Microsoft.Data.SqlClient.SNI.runtime 6.0.2 (Microsoft Software License Terms for the SNI library)
+- FirebirdSql.Data.FirebirdClient 10.3.1 (Initial Developer's Public License 1.0)
+- Svg.Custom 5.1.1 (Microsoft Public License)
+
+These packages may remain under their own terms. The Corresponding Source
+for the combination may omit the source of those packages to the extent
+their own licenses permit. All other AGPL obligations continue to apply,
+including for Asura's adapter code and build scripts. This permission grants
+no rights in third-party code. Comply with each package's own terms and
+retain required notices. You may remove this permission as provided in
+section 7. A contributor may extend it to their changes.
+
+FirebirdSql.Data.FirebirdClient (c) 2002–2024, [source for 10.3.1](https://github.com/FirebirdSQL/NETProvider/tree/a5356c6ae84e9da00e773bb2cd0e68ccfcfb0e7b).
+Svg.Custom, copyright © Wiesław Šoltés 2026, [source for 5.1.1](https://github.com/wieslawsoltes/Svg.Skia/tree/3261e036769d0deba1f621265c7ab7000e3ce470).
+
+The macOS icon artwork identified in assets/macos/product-identity.json
+remains under the MIT license. No trademark rights are granted.
+The following notice applies to that artwork and preserves the terms of
+earlier MIT distributions of Asura.
+
+```text
+MIT License
+
+Copyright (c) 2026 Terion Labs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Included materials
+
 The application bundle also includes:
 
-- `ASURA-LICENSE.txt`, Asura's MIT license;
+- `ASURA-LICENSE.txt`, the GNU Affero General Public License version 3;
 - `AVALONIA-NATIVE-LICENSE.txt` beside the macOS native bridge, rebuilt from
   Avalonia 12.0.5 commit `fee9c561ce036e8a3e8cee2397c75ca599b4790d` with
   accessibility lifetime repairs and the file-dialog class namespace fix;

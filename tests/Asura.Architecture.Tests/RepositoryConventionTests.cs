@@ -428,6 +428,36 @@ public sealed partial class RepositoryConventionTests
     }
 
     [Fact]
+    public void Desktop_dependency_versions_match_the_section_seven_permissions()
+    {
+        var notices = File.ReadAllText(Path.Combine(RepositoryRoot, "licenses", "THIRD-PARTY-NOTICES.md"));
+        var desktop = Path.Combine(RepositoryRoot, "src", "Asura.Desktop");
+        string[] packages =
+        [
+            "Oracle.ManagedDataAccess.Core",
+            "Microsoft.Data.SqlClient.SNI.runtime",
+            "FirebirdSql.Data.FirebirdClient",
+            "Svg.Custom",
+        ];
+
+        foreach (var path in Directory.EnumerateFiles(desktop, "packages*.lock.json"))
+        {
+            using var lockFile = JsonDocument.Parse(File.ReadAllBytes(path));
+            foreach (var target in lockFile.RootElement.GetProperty("dependencies").EnumerateObject())
+            {
+                foreach (var package in packages)
+                {
+                    if (target.Value.TryGetProperty(package, out var entry))
+                    {
+                        var version = entry.GetProperty("resolved").GetString();
+                        Assert.Contains($"- {package} {version} (", notices, StringComparison.Ordinal);
+                    }
+                }
+            }
+        }
+    }
+
+    [Fact]
     public void Managed_third_party_notice_table_matches_the_macos_catalog()
     {
         using var catalog = JsonDocument.Parse(File.ReadAllBytes(Path.Combine(

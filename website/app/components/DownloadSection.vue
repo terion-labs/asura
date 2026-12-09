@@ -17,7 +17,7 @@ const base = useRuntimeConfig().app.baseURL
       />
       <h2 data-reveal class="section-title download__title">Get Asura</h2>
       <p data-reveal style="--rd: 1" class="section-lede download__lede">
-        Free and open source under the MIT license. A signed and notarized
+        Free and open source under AGPL-3.0-only. A signed and notarized
         build for {{ platforms.shipped }}, and an early build for
         {{ platforms.linux }}. {{ platforms.upcoming }}.
       </p>

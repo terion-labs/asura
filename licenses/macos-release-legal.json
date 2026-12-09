@@ -12,13 +12,13 @@
     "status": "accepted-by-project-owner",
     "basis": "documented-engineering-evidence-without-independent-legal-review",
     "reviewedBy": "terion",
-    "reviewedAtUtc": "2026-11-05T10:36:18Z"
+    "reviewedAtUtc": "2026-12-09T11:13:08Z"
   },
   "dispositions": {
     "managedComponents": {
       "status": "accepted-by-owner-for-macos",
       "scope": "macos-arm64",
-      "comment": "The project owner explicitly approved publication of the current macOS dependency closure for Asura 0.1.41, including official Microsoft.Data.SqlClient 6.0.2 MIT provenance, the first-party connection backend and authenticated MCP server, ModelContextProtocol 2.2.0 packages, and the ASP.NET Core runtime. The documented SMBLibrary Native AOT replacement path, remaining Inter provenance exception, SSH.NET 2026.0.0 and SharpCompress 0.50.3 exceptions remain accepted without independent legal review. Linux ARM64 and x64 backends have separate owner-accepted records. Engineering evidence renewed for the Avalonia.Native 12.0.5 macOS accessibility lifetime repair: the upstream revision and MIT license remain unchanged; the native bridge is rebuilt with a retained patch, generated ABI header, exact source archive hash, native regression test and build receipt. The notice now records that modification; this is not a new independent legal review. Engineering evidence renewed for the first-party Asura.Processes launcher, which starts programs with posix_spawn instead of forking the app; it has no dependencies beyond the base library and the C library, and no third-party package changed. The project owner accepts it; this is not a new independent legal review. On 2026-10-29, for the next release, MySqlConnector moved from 2.4.0 to 2.6.1 to take the fix for GHSA-473q-m89c-ghf8; the package, publisher, MIT license and .NET 10 dependencies are unchanged, so only its version and hashes changed in the lock files, the managed-component catalogs and the notices. This records engineering maintenance under the existing disposition and does not claim a new owner decision or independent legal review. Engineering evidence renewed for the Linux shim build: the vendored CMake now gives the Linux shim and its version probe a $ORIGIN runpath and lets clang accept the GCC-only warning suppression; only the binding patch-set and source-snapshot hashes changed in the CEF catalog, and the pinned CEF release, upstream binding revision, native ABI, licenses and notices remain unchanged. On 2026-11-10 the bound THIRD-PARTY-NOTICES.md digest was renewed because the notice now names the agent-desktop 1.2.0 desktop automation library (ADR 0061), its helper, its generated crate notice and the Rust standard library notices. This rebinds the notice text only. It records no project-owner decision about agent-desktop and no legal review: that component is not covered by any disposition in this record, and licenses/native-desktop-automation-components.json records it as BLOCKED pending review; like the native terminal catalog, that state is a record and does not stop publication. The bound licenses/managed-components.json digest was renewed for the same reason: it now lists the first-party Asura.DesktopAutomation project, which has no third-party dependencies. This is engineering maintenance, not an owner decision about agent-desktop."
+      "comment": "The project owner explicitly approved publication of the current macOS dependency closure for Asura 0.1.41, including official Microsoft.Data.SqlClient 6.0.2 MIT provenance, the first-party connection backend and authenticated MCP server, ModelContextProtocol 2.2.0 packages, and the ASP.NET Core runtime. The documented SMBLibrary Native AOT replacement path, remaining Inter provenance exception, SSH.NET 2026.0.0 and SharpCompress 0.50.3 exceptions remain accepted without independent legal review. Linux ARM64 and x64 backends have separate owner-accepted records. Engineering evidence renewed for the Avalonia.Native 12.0.5 macOS accessibility lifetime repair: the upstream revision and MIT license remain unchanged; the native bridge is rebuilt with a retained patch, generated ABI header, exact source archive hash, native regression test and build receipt. The notice now records that modification; this is not a new independent legal review. Engineering evidence renewed for the first-party Asura.Processes launcher, which starts programs with posix_spawn instead of forking the app; it has no dependencies beyond the base library and the C library, and no third-party package changed. The project owner accepts it; this is not a new independent legal review. On 2026-10-29, for the next release, MySqlConnector moved from 2.4.0 to 2.6.1 to take the fix for GHSA-473q-m89c-ghf8; the package, publisher, MIT license and .NET 10 dependencies are unchanged, so only its version and hashes changed in the lock files, the managed-component catalogs and the notices. This records engineering maintenance under the existing disposition and does not claim a new owner decision or independent legal review. Engineering evidence renewed for the Linux shim build: the vendored CMake now gives the Linux shim and its version probe a $ORIGIN runpath and lets clang accept the GCC-only warning suppression; only the binding patch-set and source-snapshot hashes changed in the CEF catalog, and the pinned CEF release, upstream binding revision, native ABI, licenses and notices remain unchanged. On 2026-11-10 the bound THIRD-PARTY-NOTICES.md digest was renewed because the notice now names the agent-desktop 1.2.0 desktop automation library (ADR 0061), its helper, its generated crate notice and the Rust standard library notices. This rebinds the notice text only. It records no project-owner decision about agent-desktop and no legal review: that component is not covered by any disposition in this record, and licenses/native-desktop-automation-components.json records it as BLOCKED pending review; like the native terminal catalog, that state is a record and does not stop publication. The bound licenses/managed-components.json digest was renewed for the same reason: it now lists the first-party Asura.DesktopAutomation project, which has no third-party dependencies. This is engineering maintenance, not an owner decision about agent-desktop. On 2026-12-09 the project owner approved the move to AGPL-3.0-only, revised SMBLibrary instructions and section 7 permissions for Oracle.ManagedDataAccess.Core 23.7.0, FirebirdSql.Data.FirebirdClient 10.3.1, Svg.Custom 5.1.1 and Microsoft.Data.SqlClient.SNI.runtime 6.0.2. This macOS record covers only macOS inputs. The SNI permission grants no Windows release clearance. Third-party terms remain applicable."
     },
     "nativeTerminalAndShell": {
       "status": "accepted-by-owner-for-macos",
@@ -39,7 +39,7 @@
   "evidence": [
     {
       "path": "LICENSE",
-      "sha256": "4789c9c62f487a7c929260adcc550facc92f7b48b56a8338e336cc70e5f70cd7"
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
     },
     {
       "path": "assets/macos/product-identity.json",
@@ -55,7 +55,7 @@
     },
     {
       "path": "licenses/SMBLIBRARY-SOURCE-AND-RELINKING.md",
-      "sha256": "965b93f0b3fa6a2a62e7e8d18accf5236781e737929126b12bdd79d40e5e1475"
+      "sha256": "4c25fd161cd351a0d551ac0b8554e03f591462a3a98d1bedbfbdd082b10eed9e"
     },
     {
       "path": "licenses/SMBLIBRARY-SOURCE.json",
@@ -67,7 +67,7 @@
     },
     {
       "path": "licenses/THIRD-PARTY-NOTICES.md",
-      "sha256": "e876495ffd40d6423a93dc2d421ec0729fa751d45510795590cee50c320704e0"
+      "sha256": "52bd128315eadc758f4f4f16cb1ea6300e398732fff33c339ba558e1c2c31c9e"
     },
     {
       "path": "licenses/cef-runtime-components.json",

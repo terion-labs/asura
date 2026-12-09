@@ -101,5 +101,5 @@ replacement `Contents/MacOS/Asura` executable. Developer ID signing and
 notarization are not required to exercise or inspect a locally rebuilt copy.
 
 Asura imposes no term that forbids reverse engineering for debugging a
-modified SMBLibrary. The Asura source remains under MIT. SMBLibrary and
+modified SMBLibrary. Asura uses AGPL-3.0-only with the permissions in `THIRD-PARTY-NOTICES.md`. SMBLibrary and
 any modifications to it remain governed by `LGPL-3.0-or-later`.

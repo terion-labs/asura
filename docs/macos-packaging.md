@@ -407,7 +407,7 @@ and executable digests but does not launch the candidate.
 ## Outstanding release work
 
 `licenses/macos-release-legal.json` is the single macOS legal-closure decision.
-It hashes the MIT project license, SMBLibrary source and replacement materials,
+It hashes the AGPL-3.0-only project license, SMBLibrary source and replacement materials,
 managed catalog, Ghostty and shell evidence, Inter font catalog, CEF catalog,
 and SQL worker legal maps. Local packaging validates and carries either state
 without changing it. The tag workflow runs the stricter
@@ -418,12 +418,12 @@ for the managed catalog, native terminal and shell resources, CEF, and SQL
 worker. The record hashes each nested evidence set, so an owner decision applies
 only to those exact bytes. Windows and Linux are explicitly outside this record.
 
-The project owner accepted the documented macOS distribution risks without an
-independent legal review. `review.status` and `review.basis` state that decision
-directly; `legalClearance` means internal release clearance, not a legal opinion
-from counsel.
+Check `review.status` and `review.basis` for the owner's decision on the current
+evidence. A change to the licensing terms requires renewed owner review.
+`legalClearance` records internal release clearance.
 
-Asura is MIT licensed. SMBLibrary remains LGPL-3.0-or-later and is compiled
+Asura uses AGPL-3.0-only with the section 7 permissions in
+`licenses/THIRD-PARTY-NOTICES.md`. SMBLibrary remains LGPL-3.0-or-later and is compiled
 into the Native AOT executable. The bundle retains LGPLv3 and GPLv3 text, exact
 source provenance for upstream commit
 `255339717ccc9a278579d563f42939d9f2668506`, and
@@ -433,8 +433,7 @@ for the exact macOS closure.
 
 The pipeline supports Developer ID signing, Chromium JIT hardened-runtime
 entitlements, notarization, and stapling, but possession of credentials does
-not itself make a distributable release. The owner has made the license
-decision. DMG or PKG creation, update-feed policy, and release-identity
+not itself make a distributable release. DMG or PKG creation, update-feed policy, and release-identity
 operations remain separate gates. An unsigned or ad-hoc local candidate must
 not be represented as notarized.
 
