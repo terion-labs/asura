@@ -10791,7 +10791,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } statisticsConnectionId
                 ? FindConnection(new ConnectionId(statisticsConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             return connection is null
                 ? new UnavailableRuntimePanelViewModel(
                     PanelInstanceId.New(),
@@ -10836,7 +10836,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } browserConnectionId
                 ? FindConnection(new ConnectionId(browserConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (connection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -10901,7 +10901,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } dockerConnectionId
                 ? FindConnection(new ConnectionId(dockerConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             return connection is null
                 ? new UnavailableRuntimePanelViewModel(
                     PanelInstanceId.New(),
@@ -10920,7 +10920,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } gitConnectionId
                 ? FindConnection(new ConnectionId(gitConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             return connection is null
                 ? new UnavailableRuntimePanelViewModel(
                     PanelInstanceId.New(),
@@ -10940,7 +10940,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } processConnectionId
                 ? FindConnection(new ConnectionId(processConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (connection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -11132,7 +11132,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
             var browserRoute = panel.ConnectionId is { } browserConnectionId
                 ? FindConnection(browserConnectionId)
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (browserRoute is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -11206,7 +11206,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var dockerConnection = panel.ConnectionId is { } dockerConnectionId
                 ? FindConnection(dockerConnectionId)
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (dockerConnection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -11228,7 +11228,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var gitConnection = panel.ConnectionId is { } gitConnectionId
                 ? FindConnection(gitConnectionId)
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (gitConnection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -11259,7 +11259,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var connection = panel.ConnectionId is { } connectionId
             ? FindConnection(connectionId)
-            : LocalConnection();
+            : LocalConnection(workspaceId);
         if (connection is null)
         {
             return new UnavailableRuntimePanelViewModel(
@@ -11391,7 +11391,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     StringComparison.Ordinal)
                     ? initialLocation
                     : selectedProfile.StartLocation;
-            connection ??= ConnectionForFileProfile(selectedProfileId)
+            connection ??= ConnectionForFileProfile(selectedProfileId, workspaceId)
                 ?? BuiltInConnections.Local;
             return new FileRuntimePanelViewModel(
                 panelId,
@@ -11414,7 +11414,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new FileProviderProfileId(workspaceProfile.Id));
         }
 
-        connection ??= ConnectionForFileProfile(initialProfileId) ?? LocalConnection();
+        connection ??= ConnectionForFileProfile(initialProfileId, workspaceId) ?? LocalConnection(workspaceId);
         var hostBackends = WorkspaceRuntimeServicesFor(workspaceId)?.Backends
             ?? _hostWorkspaceRuntimeServices.Backends;
         var owner = new SessionOwner(
@@ -11503,7 +11503,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "The embedded browser is unavailable in this build.");
         }
 
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
         {
             return new UnavailableRuntimePanelViewModel(
@@ -11707,7 +11707,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         PanelKind kind,
         ConnectionProfile? connection = null)
     {
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (WorkspaceUsesIsolation(workspaceId)
             && WorkspaceRuntimeServicesFor(workspaceId) is null)
         {
@@ -11913,7 +11913,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "Docker support is unavailable in this build.");
         }
 
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
         {
             return new UnavailableRuntimePanelViewModel(
@@ -11954,7 +11954,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "Git support is unavailable in this build.");
         }
 
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
         {
             return new UnavailableRuntimePanelViewModel(
@@ -13038,15 +13038,26 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             ? "The saved connection this Git connection references no longer exists. Edit the Git connection and choose its SSH connection again."
             : "That connection no longer exists.";
 
-    private ConnectionProfile? LocalConnection() => VisibleCatalog.Connections
-        .Select(item => item.Value)
-        .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
+    /// <summary>
+    /// The local connection a panel gets when it names none: the first one
+    /// its workspace lists. A panel is built for <paramref name="workspace"/>,
+    /// which while a workspace opens or is restored is not yet the one in
+    /// front, so building it reads that workspace's connections and never
+    /// the ones the workspace being left keeps to itself. Without a
+    /// workspace, the one in front.
+    /// </summary>
+    private ConnectionProfile? LocalConnection(WorkspaceInstanceId? workspace = null) =>
+        (workspace is { } id ? CatalogVisibleIn(id) : VisibleCatalog).Connections
+            .Select(item => item.Value)
+            .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
 
-    private ConnectionProfile? ConnectionForFileProfile(FileProviderProfileId? profileId)
+    private ConnectionProfile? ConnectionForFileProfile(
+        FileProviderProfileId? profileId,
+        WorkspaceInstanceId workspace)
     {
         if (profileId is null || profileId == BuiltInFileProviders.HomeId)
         {
-            return LocalConnection();
+            return LocalConnection(workspace);
         }
 
         return _catalog.Snapshot.Connections

@@ -182,6 +182,33 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             connection => connection.Name.EndsWith("only", StringComparison.Ordinal));
     }
 
+    /// <summary>
+    /// A panel that names no connection gets the local one its own workspace
+    /// lists. A workspace is built before it comes to the front, so the
+    /// default must not be read from the workspace being left: that would
+    /// hand one workspace a connection another keeps to itself, and change
+    /// with whatever happened to be open.
+    /// </summary>
+    [Fact]
+    public async Task A_workspace_opens_its_default_terminal_over_its_own_local_connection()
+    {
+        var (client, _) = CreateSessionClient();
+        var snapshot = CatalogWithOwnedConnections();
+        // No local connection is shared: each workspace has only its own.
+        using var viewModel = CreateViewModel(client, snapshot with
+        {
+            Connections = [.. snapshot.Connections.Where(item => item.Value.OwnerWorkspaceId is not null)],
+        });
+        Assert.True(await viewModel.OpenWorkspaceAsync(WorkspaceId));
+
+        Assert.True(await viewModel.OpenWorkspaceAsync(SecondWorkspaceId));
+
+        Assert.Null(viewModel.OperationError);
+        var terminal = Assert.IsType<TerminalRuntimePanelViewModel>(
+            Assert.Single(viewModel.RuntimeWorkspace!.Tabs[0].Panels));
+        Assert.Equal(new ConnectionId("second-only"), terminal.ConnectionId);
+    }
+
     private static DefinitionCatalogSnapshot CatalogWithOwnedConnections()
     {
         var snapshot = CreateCatalogSnapshot();
