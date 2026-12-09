@@ -28,10 +28,10 @@ const year = new Date().getFullYear()
       </nav>
       <nav class="footer__links" aria-label="Project">
         <span class="footer__heading">Project</span>
-        <a :href="repoUrl">GitHub</a>
+        <a :href="repoUrl">Source on GitHub</a>
         <a :href="releasesUrl">Releases</a>
         <a :href="`${repoUrl}/issues`">Issues</a>
-        <a :href="`${repoUrl}/blob/main/LICENSE`">MIT license</a>
+        <a :href="`${repoUrl}/blob/main/LICENSE`">AGPL-3.0-only</a>
       </nav>
     </div>
     <div class="wrap footer__meta">

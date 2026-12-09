@@ -4,7 +4,12 @@ Asura is a native desktop terminal workspace with an integrated AI agent, embedd
 
 The agent runs in-process directly inside the desktop app. There is no Electron overhead, no Node.js sidecar, and nothing to install on remote servers.
 
-Website: [asura.sh](https://asura.sh) | License: [MIT](./LICENSE)
+Website: [asura.sh](https://asura.sh) | License: [AGPL-3.0-only](./LICENSE) · [Licensing and contributions](./CONTRIBUTING.md)
+
+The [additional permissions and third-party terms](./licenses/THIRD-PARTY-NOTICES.md)
+cover bundled components, including separately licensed database drivers.
+See [releases](https://github.com/terion-labs/asura/releases) for the source
+matching each download and [building from source](#build-from-source) for setup.
 
 ## Why Asura
 

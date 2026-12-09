@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: 'Is it open source?',
-    a: 'Yes. Asura is MIT licensed. The whole app, the native terminal and browser builds, and the website are in one GitHub repository.',
+    a: 'Yes. Asura’s source is available under AGPL-3.0-only. Bundled third-party components have their own licenses. Each release links to its source and build instructions.',
   },
 ]
 </script>
@@ -113,7 +113,7 @@ const faqs = [
               <li>Embedded Chromium</li>
               <li>Agent actions gated by approval</li>
               <li>A VM and a VPN per workspace</li>
-              <li>MIT licensed</li>
+              <li>AGPL-3.0-only</li>
             </ul>
           </div>
           <div class="shot hero__shot">

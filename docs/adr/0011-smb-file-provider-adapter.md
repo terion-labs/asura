@@ -21,7 +21,7 @@ it creates for DFS referrals inherit that same network boundary. Non-isolated
 Direct connections use an owned host child; a failed guest route never falls back
 to it. Authentication remains end-to-end between SMBLibrary and the server.
 
-SMBLibrary is licensed `LGPL-3.0-or-later`, not MIT. Asura remains MIT, while SMBLibrary keeps its own license. The macOS Native AOT distribution retains the applicable notices and publishes an exact source-and-rebuild path for the user's LGPL replacement rights. Organizations that cannot accept those obligations must obtain the vendor's commercial license or replace this private adapter. The project owner accepted the documented path for the exact macOS closure without an independent legal review; dependency drift requires a new decision.
+SMBLibrary is licensed `LGPL-3.0-or-later`, not MIT. Asura now uses AGPL-3.0-only. SMBLibrary keeps its own license. The macOS Native AOT distribution retains the applicable notices and publishes an exact source-and-rebuild path for the user's LGPL replacement rights. Organizations that cannot accept those obligations must obtain the vendor's commercial license or replace this private adapter. The project owner accepted the documented path for the exact macOS closure without an independent legal review; dependency drift requires a new decision.
 
 ### Identity, authentication, and transport state
 

@@ -150,6 +150,13 @@
     <LinkerFlavor Condition="'$(AsuraNativeAotLinker)' != ''">$(AsuraNativeAotLinker)</LinkerFlavor>
   </PropertyGroup>
 
+  <!-- The macOS bundle already collects these from the managed evidence catalog. -->
+  <ItemGroup Condition="'$(AsuraEffectiveRuntimeIdentifier)' == 'linux-x64' or '$(AsuraEffectiveRuntimeIdentifier)' == 'linux-arm64' or '$(AsuraWindowsBuild)' == 'true'">
+    <Content Include="$(NuGetPackageRoot)/oracle.manageddataaccess.core/23.7.0/LICENSE.txt" Link="ORACLE-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(NuGetPackageRoot)/firebirdsql.data.firebirdclient/10.3.1/license.txt" Link="FIREBIRD-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(NuGetPackageRoot)/microsoft.data.sqlclient.sni.runtime/6.0.2/LICENSE.txt" Link="SNI-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="'$(AsuraWindowsBuild)' == 'true'" />
+  </ItemGroup>
+
   <ItemGroup Condition="Exists('$(AsuraRuntimePackDirectory)/LICENSE.TXT') and Exists('$(AsuraRuntimePackDirectory)/THIRD-PARTY-NOTICES.TXT')">
     <Content Include="$(AsuraRuntimePackDirectory)/LICENSE.TXT" Link="DOTNET-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="$(AsuraRuntimePackDirectory)/THIRD-PARTY-NOTICES.TXT" Link="DOTNET-THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
