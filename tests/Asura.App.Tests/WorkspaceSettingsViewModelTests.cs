@@ -406,6 +406,26 @@ public sealed class WorkspaceSettingsViewModelTests
         // The list follows the catalog and is no part of the draft.
         viewModel.ApplyCatalog(snapshot);
         Assert.False(editor.IsDirty);
+
+        // A connection saved while the editor is open, here or for another
+        // workspace, reaches the choices the same way the first ones did.
+        var added = new ConnectionId("connection.added");
+        var addedElsewhere = new ConnectionId("connection.added-elsewhere");
+        snapshot = snapshot with
+        {
+            Connections =
+            [
+                .. snapshot.Connections,
+                Store(Owned(added, "Added", WorkspaceId), 1),
+                Store(Owned(addedElsewhere, "Added elsewhere", other), 1),
+            ],
+        };
+        fixture.Proxy.CurrentSnapshot = snapshot;
+        viewModel.ApplyCatalog(snapshot);
+
+        Assert.Contains(editor.ConnectionOptions, option => option.Id == added);
+        Assert.DoesNotContain(editor.ConnectionOptions, option => option.Id == addedElsewhere);
+        Assert.False(editor.IsDirty);
     }
 
     [Fact]

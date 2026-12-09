@@ -1174,6 +1174,86 @@ public sealed class WorkspaceEditorViewModelTests
     private static string AbsoluteHostPath(string leaf) =>
         Path.Combine(Path.GetTempPath(), "asura-editor", leaf);
 
+    /// <summary>
+    /// A connection saved while the editor is open, on its Connections tab
+    /// or anywhere else, becomes a choice for its tabs without reopening it.
+    /// The lists grow in place: a picker already on screen keeps its list
+    /// and its selection, and the draft is not touched.
+    /// </summary>
+    [Fact]
+    public void A_connection_saved_while_the_editor_is_open_joins_what_its_tabs_choose_from()
+    {
+        var layout = Layout("layout", "left", "right");
+        var local = LocalConnection("local");
+        var workspace = Workspace(
+        [
+            new WorkspaceEntry.Tab(
+                new WorkspaceEntryId("tab"),
+                "Tab",
+                layout.Id,
+                [
+                    TerminalPanel("terminal", "left", local.Id),
+                    new ScreenPanelDefinition(
+                        new ScreenPanelId("browser"),
+                        new LayoutSlotId("right"),
+                        ScreenPanelKind.Browser,
+                        "Browser",
+                        local.Id,
+                        PanelStartupBehavior.None),
+                ]),
+        ]);
+        using var editor = new WorkspaceEditorViewModel(workspace, 4, [local], [], [layout]);
+        var options = editor.ConnectionOptions;
+        var tab = editor.Entries.Single().Tab!;
+        var terminal = tab.Panels.Single(panel => panel.IsTerminal);
+        var browser = tab.Panels.Single(panel => !panel.IsTerminal);
+        var browserOptions = browser.ApplicableConnectionOptions;
+        var selected = terminal.SelectedConnection;
+
+        var bastion = new ConnectionProfile(
+            new ConnectionId("bastion"),
+            ConnectionProfile.CurrentSchemaVersion,
+            "Bastion",
+            new ConnectionEndpoint.Ssh("bastion.example.test", username: "ops"),
+            new ConnectionAuthentication.SshAgent(),
+            ConnectionStartup.Default,
+            ConnectionKeepAlive.Disabled,
+            SshHostKeyPolicy.Strict);
+        var files = new FileProviderProfile(
+            new FileProviderProfileId("files.client"),
+            FileProviderProfile.CurrentSchemaVersion,
+            "Client files",
+            new FileProviderConfiguration.Local("/tmp"));
+        var cluster = new KubernetesConnectionProfile(
+            new KubernetesConnectionProfileId("cluster.client"),
+            KubernetesConnectionProfile.CurrentSchemaVersion,
+            "Client cluster",
+            "/tmp/config",
+            "production");
+        editor.ApplyConnectionCatalog([local, bastion], [files], [cluster]);
+
+        Assert.Same(options, editor.ConnectionOptions);
+        Assert.Equal(
+            ["Bastion", "Local"],
+            editor.ConnectionOptions.Select(option => option.Name),
+            StringComparer.Ordinal);
+        Assert.Same(options, terminal.ApplicableConnectionOptions);
+        Assert.Same(browserOptions, browser.ApplicableConnectionOptions);
+        Assert.Contains(browser.ApplicableConnectionOptions, option => option.Id == bastion.Id);
+        Assert.Contains(editor.FileProviderOptions, option => option.Id == files.Id);
+        Assert.Same(editor.FileProviderOptions, terminal.FileProviderOptions);
+        Assert.Contains(terminal.KubernetesOptions, option => option.Id == cluster.Id);
+        Assert.Same(selected, terminal.SelectedConnection);
+        Assert.False(editor.IsDirty);
+
+        // Applying the same catalog again adds nothing twice.
+        editor.ApplyConnectionCatalog([local, bastion], [files], [cluster]);
+        Assert.Equal(2, editor.ConnectionOptions.Count);
+        Assert.Equal(2, browser.ApplicableConnectionOptions.Count);
+
+        Assert.True(editor.AddConnection(bastion.Id).IsSuccess);
+    }
+
     private static ConnectionProfile LocalConnection(string id) => new(
         new ConnectionId(id),
         ConnectionProfile.CurrentSchemaVersion,

@@ -16,6 +16,9 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     private static readonly FileProviderProfileId BuiltInHomeId = new("builtin.files.home");
     private readonly WorkspaceDefinition _original;
     private readonly IReadOnlyDictionary<ScreenId, ScreenDefinition> _screens;
+    private readonly ObservableCollection<ScreenConnectionOption> _connectionOptions;
+    private readonly ObservableCollection<ScreenFileProviderOption> _fileProviderOptions;
+    private readonly ObservableCollection<ScreenKubernetesOption> _kubernetesOptions;
     private readonly IReadOnlyList<AiProviderProfileDescriptor>? _aiProviders;
     private readonly WorkspaceAppDefaults _appDefaults;
     private IReadOnlyList<NetworkConnectionProfile> _networkConnections;
@@ -167,12 +170,12 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         _readOnlyEntries = new(_entries);
         _readOnlyIsolationMounts = new(_isolationMounts);
 
-        ConnectionOptions = BuildConnectionOptions(workspace, connections, screens);
+        _connectionOptions = [.. BuildConnectionOptions(workspace, connections, screens)];
         LayoutOptions = BuildLayoutOptions(workspace, layouts, screens);
         ScreenOptions = BuildScreenOptions(workspace, screens, LayoutOptions);
-        FileProviderOptions = BuildFileProviderOptions(workspace, screens, fileProviders);
-        KubernetesOptions = ScreenKubernetesOption.Build(kubernetesConnections ?? [],
-            workspace.Entries.OfType<WorkspaceEntry.Tab>().SelectMany(tab => tab.Panels));
+        _fileProviderOptions = [.. BuildFileProviderOptions(workspace, screens, fileProviders)];
+        _kubernetesOptions = [.. ScreenKubernetesOption.Build(kubernetesConnections ?? [],
+            workspace.Entries.OfType<WorkspaceEntry.Tab>().SelectMany(tab => tab.Panels))];
         RestoreEntries();
         RestoreIsolationMounts();
         RefreshIconChoices();
@@ -419,15 +422,101 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         }
     }
 
-    public IReadOnlyList<ScreenConnectionOption> ConnectionOptions { get; }
+    /// <summary>
+    /// The connections a tab can open. The three lists of connections are
+    /// each one collection for the editor's life, handed to every tab and
+    /// panel editor, so a connection saved while the editor is open reaches
+    /// the pickers already on screen (<see cref="ApplyConnectionCatalog"/>).
+    /// </summary>
+    public IReadOnlyList<ScreenConnectionOption> ConnectionOptions => _connectionOptions;
 
     public IReadOnlyList<WorkspaceScreenOption> ScreenOptions { get; }
 
     public IReadOnlyList<WorkspaceLayoutOption> LayoutOptions { get; }
 
-    public IReadOnlyList<ScreenFileProviderOption> FileProviderOptions { get; }
+    public IReadOnlyList<ScreenFileProviderOption> FileProviderOptions => _fileProviderOptions;
 
-    public IReadOnlyList<ScreenKubernetesOption> KubernetesOptions { get; }
+    public IReadOnlyList<ScreenKubernetesOption> KubernetesOptions => _kubernetesOptions;
+
+    /// <summary>
+    /// Adds the connections saved since the editor opened to what its tabs
+    /// choose from: one added on the Connections tab is a choice on the Tabs
+    /// tab at once. Nothing already listed is replaced or removed, so no
+    /// picker loses its selection and the draft is not touched; a connection
+    /// deleted meanwhile stays listed until the editor is reopened, and the
+    /// catalog refuses a save that still uses it.
+    /// </summary>
+    public void ApplyConnectionCatalog(
+        IReadOnlyList<ConnectionProfile> connections,
+        IReadOnlyList<FileProviderProfile> fileProviders,
+        IReadOnlyList<KubernetesConnectionProfile> kubernetesConnections)
+    {
+        ArgumentNullException.ThrowIfNull(connections);
+        ArgumentNullException.ThrowIfNull(fileProviders);
+        ArgumentNullException.ThrowIfNull(kubernetesConnections);
+        IReadOnlyList<ScreenDefinition> screens = [.. _screens.Values];
+        var added = Offer(
+            _connectionOptions,
+            BuildConnectionOptions(_original, connections, screens),
+            static option => option.Id,
+            static option => option.IsAvailable);
+        _ = Offer(
+            _fileProviderOptions,
+            BuildFileProviderOptions(_original, screens, fileProviders),
+            static option => option.Id,
+            static option => option.IsAvailable);
+        _ = Offer(
+            _kubernetesOptions,
+            ScreenKubernetesOption.Build(kubernetesConnections, []),
+            static option => option.Id,
+            static option => option.IsAvailable);
+        if (added)
+        {
+            foreach (var entry in _entries)
+            {
+                entry.Tab?.OfferConnections();
+            }
+        }
+    }
+
+    /// <summary>
+    /// Inserts what <paramref name="latest"/> has and <paramref name="options"/>
+    /// lacks, each after the option it follows in <paramref name="latest"/>.
+    /// </summary>
+    private static bool Offer<TOption, TId>(
+        ObservableCollection<TOption> options,
+        IReadOnlyList<TOption> latest,
+        Func<TOption, TId> id,
+        Func<TOption, bool> isAvailable)
+        where TId : IEquatable<TId>
+    {
+        var added = false;
+        var next = 0;
+        foreach (var option in latest)
+        {
+            var listed = -1;
+            for (var index = 0; index < options.Count; index++)
+            {
+                if (id(options[index]).Equals(id(option)))
+                {
+                    listed = index;
+                    break;
+                }
+            }
+
+            if (listed >= 0)
+            {
+                next = listed + 1;
+            }
+            else if (isAvailable(option))
+            {
+                options.Insert(next++, option);
+                added = true;
+            }
+        }
+
+        return added;
+    }
 
     /// <summary>The durable launcher and keyboard traversal order.</summary>
     public ReadOnlyObservableCollection<WorkspaceEntryEditorViewModel> Entries => _readOnlyEntries;

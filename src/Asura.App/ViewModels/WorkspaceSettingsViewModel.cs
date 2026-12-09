@@ -153,6 +153,15 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
                 .SingleOrDefault(item =>
                     item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value
                 ?? ApplicationNetworkSettings.Default);
+        if (Editor is { } editor)
+        {
+            var listed = snapshot.VisibleIn(editor.Id);
+            editor.ApplyConnectionCatalog(
+                [.. listed.Connections.Select(item => item.Value)],
+                [.. listed.FileProviderProfiles.Select(item => item.Value)],
+                [.. listed.KubernetesConnections.Select(item => item.Value)]);
+        }
+
         RefreshOwnConnections();
     }
 
