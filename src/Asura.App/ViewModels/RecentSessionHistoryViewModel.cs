@@ -60,6 +60,12 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
 
     public ObservableCollection<RecentSessionHistoryItemViewModel> RecentSessions { get; } = [];
 
+    /// <summary>
+    /// Every retained session: what Export All writes and Clear removes. The
+    /// lists people open a session from hold the listed ones only, which
+    /// leaves out a session over a connection another workspace keeps to
+    /// itself.
+    /// </summary>
     public ObservableCollection<RecentSessionHistoryItemViewModel> Sessions { get; } = [];
 
     public ObservableCollection<RecentSessionHistoryItemViewModel> FilteredSessions { get; } = [];
@@ -98,6 +104,9 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
     public bool HasSessions => Sessions.Count > 0;
 
     public bool HasNoSessions => !HasSessions;
+
+    /// <summary>Whether the workspace in front has any session to list.</summary>
+    public bool HasListedSessions => Sessions.Any(item => item.IsListed);
 
     public bool HasFilteredSessions => FilteredSessions.Count > 0;
 
@@ -180,7 +189,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         ? $"{FilteredSessions.Count} retained"
         : $"{FilteredSessions.Count} matched";
 
-    public string SearchEmptyState => HasSessions
+    public string SearchEmptyState => HasListedSessions
         ? $"No retained sessions match ‘{SearchQuery.Trim()}’."
         : RecentSessionStatus;
 
@@ -623,7 +632,8 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         ReplaceIfChanged(
             Sessions,
             [.. Sessions.Select(item => projectItem(item.Record, item.ObservedAt))]);
-        ReplaceIfChanged(RecentSessions, [.. Sessions.Take(8)]);
+        ReplaceIfChanged(RecentSessions, [.. Listed(Sessions).Take(8)]);
+        OnPropertyChanged(nameof(HasListedSessions));
         RefreshSearchResults();
         SnapshotChanged?.Invoke(this, EventArgs.Empty);
     }
@@ -775,7 +785,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         HasFailure = false;
         HasUnreadableHistory = false;
         ReplaceIfChanged(Sessions, items);
-        ReplaceIfChanged(RecentSessions, [.. items.Take(8)]);
+        ReplaceIfChanged(RecentSessions, [.. Listed(items).Take(8)]);
         RecentSessionStatus = Sessions.Count > 0
             ? "Recent sessions keep only names, times, and similar details. Terminal commands and output aren't stored."
             : _storedRetention is { Policy.IsEnabled: false }
@@ -843,10 +853,14 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         OnPropertyChanged(nameof(RequiresRetentionConfirmation));
     }
 
+    private static IEnumerable<RecentSessionHistoryItemViewModel> Listed(
+        IEnumerable<RecentSessionHistoryItemViewModel> items) =>
+        items.Where(item => item.IsListed);
+
     private void RefreshSearchResults(bool preserveSelection = true)
     {
         var selectedSessionId = preserveSelection ? SelectedSession?.SessionId : null;
-        var results = RecentSessionHistoryProjection.Search(SearchQuery, Sessions);
+        var results = RecentSessionHistoryProjection.Search(SearchQuery, Listed(Sessions));
         ReplaceIfChanged(FilteredSessions, results);
         SelectedSession = RecentSessionHistoryProjection.ResolveSelection(
             results,
@@ -891,6 +905,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         OnPropertyChanged(nameof(HasNoRecentSessions));
         OnPropertyChanged(nameof(HasSessions));
         OnPropertyChanged(nameof(HasNoSessions));
+        OnPropertyChanged(nameof(HasListedSessions));
         NotifyActionStateChanged();
     }
 

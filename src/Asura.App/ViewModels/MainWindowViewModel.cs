@@ -711,6 +711,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// reads <see cref="Connections"/>, which holds only what the workspace
     /// in front lists.
     /// </summary>
+    /// <summary>
+    /// The terminal connections every workspace shares, whichever workspace
+    /// is in front.
+    /// </summary>
+    public ObservableCollection<LauncherConnectionViewModel> SharedTerminalConnections =>
+        Launcher.SharedTerminalConnections;
+
     public ObservableCollection<LauncherConnectionViewModel> EveryTerminalConnection =>
         Launcher.EveryTerminalConnection;
 
@@ -898,6 +905,20 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public bool HasNoSecrets => SecretSettings.HasNoSecrets;
 
     /// <summary>
+    /// The credentials for what every workspace shares, which is what
+    /// Security &amp; Secrets lists. A workspace's own are in its settings.
+    /// </summary>
+    public ObservableCollection<SecretMetadataViewModel> SharedSecrets =>
+        SecretSettings.SharedSecrets;
+
+    public bool HasNoSharedSecrets => SecretSettings.HasNoSharedSecrets;
+
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnSecrets =>
+        SecretSettings.WorkspacesWithOwnSecrets;
+
+    public bool HasWorkspacesWithOwnSecrets => SecretSettings.HasWorkspacesWithOwnSecrets;
+
+    /// <summary>
     /// The browser-view factory, for surfaces that host a page of their own — the
     /// file preview of an HTML document uses the same engine the browser panel
     /// does rather than a second one.
@@ -910,6 +931,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     public ObservableCollection<FileProviderProfileItemViewModel> FileProviderDefinitions =>
         FileProviderSettings.Definitions;
+
+    /// <summary>The saved file providers every workspace shares.</summary>
+    public ObservableCollection<FileProviderProfileItemViewModel> SharedFileProviderDefinitions =>
+        FileProviderSettings.SharedDefinitions;
 
     public FileProviderSettingsViewModel FileProviderSettings { get; }
 
@@ -1049,9 +1074,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     public bool HasNoRecentSessions => History.HasNoRecentSessions;
 
-    public bool HasHistorySessions => History.HasSessions;
+    /// <summary>Whether the workspace in front has any session to list.</summary>
+    public bool HasHistorySessions => History.HasListedSessions;
 
-    public bool HasNoHistorySessions => History.HasNoSessions;
+    public bool HasNoHistorySessions => !History.HasListedSessions;
 
     public bool HasFilteredHistorySessions => History.HasFilteredSessions;
 
@@ -1485,6 +1511,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             nameof(FileProviderSettingsViewModel.Definitions) =>
                 [nameof(FileProviderDefinitions)],
+            nameof(FileProviderSettingsViewModel.SharedDefinitions) =>
+                [nameof(SharedFileProviderDefinitions)],
             nameof(FileProviderSettingsViewModel.Profiles) =>
                 [
                     nameof(FileProviderProfiles),
@@ -1510,6 +1538,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             nameof(SecretSettingsViewModel.Status) => nameof(SecretVaultStatus),
             nameof(SecretSettingsViewModel.HasNoSecrets) => nameof(HasNoSecrets),
             nameof(SecretSettingsViewModel.Secrets) => nameof(Secrets),
+            nameof(SecretSettingsViewModel.SharedSecrets) => nameof(SharedSecrets),
+            nameof(SecretSettingsViewModel.HasNoSharedSecrets) => nameof(HasNoSharedSecrets),
+            nameof(SecretSettingsViewModel.WorkspacesWithOwnSecrets) =>
+                nameof(WorkspacesWithOwnSecrets),
+            nameof(SecretSettingsViewModel.HasWorkspacesWithOwnSecrets) =>
+                nameof(HasWorkspacesWithOwnSecrets),
             _ => null,
         };
         if (propertyName is not null)
@@ -1524,6 +1558,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _ = eventArgs;
         AiProviderSettings.ApplyCatalog(_catalog.Snapshot);
         RefreshMcpServerDefinitions(_catalog.Snapshot);
+        WorkspaceSettings.RefreshOwnConnections();
     }
 
     private async void OnMcpServerDiagnosticsChanged(
@@ -2910,7 +2945,43 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             TryGetWorkspaceDefinitionId(workspace, out var id) ? id : null);
 
     private WorkspaceOwnConnections OwnConnectionsOf(WorkspaceId workspace) =>
-        new(Launcher.OwnedBy(workspace), Launcher.SharedConnectionCount);
+        new(Launcher.OwnedBy(workspace), Launcher.SharedConnectionCount)
+        {
+            Credentials = SecretSettings.OwnedBy(workspace),
+        };
+
+    /// <summary>
+    /// Deletes or shares one of a workspace's own routes from its Network
+    /// settings. The Networking page says why a route can't be changed in
+    /// notices of its own, which can't be seen from there, so a refusal is
+    /// also shown the way the window shows any other.
+    /// </summary>
+    public async Task<bool> ChangeWorkspaceRouteAsync(
+        NetworkConnectionId route,
+        Func<NetworkConnectionProfileItemViewModel, ValueTask<bool>> change)
+    {
+        ArgumentNullException.ThrowIfNull(change);
+        ClearError();
+        NetworkSettings.ClearStatus();
+        if (NetworkSettings.Find(route) is not { } item)
+        {
+            OperationError = "That route no longer exists.";
+            return false;
+        }
+
+        if (await change(item))
+        {
+            return true;
+        }
+
+        // Declined at the confirmation, nothing was refused and nothing is said.
+        if (NetworkSettings.HasError)
+        {
+            OperationError = NetworkSettings.OperationStatus;
+        }
+
+        return false;
+    }
 
     /// <summary>
     /// Moves a saved connection into one workspace, or back to all of them
@@ -2958,7 +3029,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         NotifyConnectionOptionsChanged();
-        Launcher.RefreshSearchResults();
+
+        // Which sessions a workspace lists follows the same owners; publishing
+        // them refreshes the launcher's search results as well.
+        RefreshRecentSessionAvailability();
     }
 
     private static bool HasOwnedConnections(DefinitionCatalogSnapshot snapshot) =>
@@ -9051,8 +9125,23 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             CanOpenDefinition(record.SourceDefinition),
             observedAt,
             connection?.Kind,
-            connection?.Detail);
+            connection?.Detail,
+            IsRecentSessionListed(_catalog.Snapshot, record.SourceDefinition, Launcher.Scope));
     }
+
+    /// <summary>
+    /// Whether a workspace lists a session: it does unless the session ran
+    /// over a connection another workspace keeps to itself. A session over a
+    /// shared connection, a saved screen, a workspace, or a connection that
+    /// has since been deleted is listed everywhere.
+    /// </summary>
+    internal static bool IsRecentSessionListed(
+        DefinitionCatalogSnapshot catalog,
+        DefinitionKey source,
+        WorkspaceId? workspace) =>
+        source.Kind != ConnectionProfile.Kind
+        || catalog.Connections.FirstOrDefault(item => item.Value.Key == source) is not { } connection
+        || catalog.IsVisibleIn(connection.Value, workspace);
 
     private void OnHistorySnapshotChanged(object? sender, EventArgs eventArgs)
     {
@@ -9070,10 +9159,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new[] { nameof(HasRecentSessions) },
             nameof(RecentSessionHistoryViewModel.HasNoRecentSessions) =>
                 [nameof(HasNoRecentSessions)],
-            nameof(RecentSessionHistoryViewModel.HasSessions) =>
-                [nameof(HasHistorySessions)],
-            nameof(RecentSessionHistoryViewModel.HasNoSessions) =>
-                [nameof(HasNoHistorySessions)],
+            nameof(RecentSessionHistoryViewModel.HasListedSessions) =>
+                [nameof(HasHistorySessions), nameof(HasNoHistorySessions)],
             nameof(RecentSessionHistoryViewModel.HasFilteredSessions) =>
                 [nameof(HasFilteredHistorySessions)],
             nameof(RecentSessionHistoryViewModel.HasNoFilteredSessions) =>
@@ -9293,6 +9380,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         AppearanceSettings.ApplyCatalog(snapshot);
         BrowserProfileSettingsEditor.ApplyCatalog(snapshot);
         NetworkSettings.ApplyCatalog(snapshot);
+        SecretSettings.ApplyCatalog();
         WorkspaceSettings.ApplyCatalog(snapshot);
         RefreshOpenWorkspaceNetworkPolicies(snapshot);
         RefreshBrowserPanelProfileOptions(snapshot);
@@ -10089,7 +10177,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             IsAvailable: true,
             UnavailableReason: null,
             ["workspace", workspace.Id.Value, workspace.Description])));
-        candidates.AddRange(HistorySessions.Select(recent => new LauncherSearchResultViewModel(
+        candidates.AddRange(HistorySessions.Where(recent => recent.IsListed).Select(recent => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.RecentSession(recent.SessionId),
             Symbol.History,
             $"Recent Session · {recent.SourceKind}",

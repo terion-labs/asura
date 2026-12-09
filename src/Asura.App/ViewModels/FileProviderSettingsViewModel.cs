@@ -39,6 +39,12 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
 
     public ObservableCollection<FileProviderProfileItemViewModel> Definitions { get; } = [];
 
+    /// <summary>
+    /// The saved file providers every workspace shares: what a Settings page
+    /// that covers the shared things offers to choose from.
+    /// </summary>
+    public ObservableCollection<FileProviderProfileItemViewModel> SharedDefinitions { get; } = [];
+
     public IReadOnlyList<FileProviderProfileDescriptor> Profiles => _liveProfiles();
 
     public void ApplyCatalog(DefinitionCatalogSnapshot snapshot)
@@ -147,7 +153,12 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
             [.. _snapshot.FileProviderProfiles
                 .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
                 .Select(item => CreateDefinitionItem(item, liveIds, diagnostics))]);
+        var shared = _snapshot.VisibleIn(workspace: null).FileProviderProfiles
+            .Select(item => item.Value.Id)
+            .ToHashSet();
+        ReplaceIfChanged(SharedDefinitions, [.. Definitions.Where(item => shared.Contains(item.Id))]);
         OnPropertyChanged(nameof(Definitions));
+        OnPropertyChanged(nameof(SharedDefinitions));
         OnPropertyChanged(nameof(Profiles));
     }
 

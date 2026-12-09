@@ -1033,6 +1033,200 @@ public sealed class NetworkSettingsViewModelTests
             viewModel.WorkspacesWithOwnSettings[0].AccessibleName);
     }
 
+    /// <summary>
+    /// Settings › Networking is the page for what every workspace shares: a
+    /// route that belongs to one workspace is left out of the list and out
+    /// of the default, and the page says which workspaces have such routes.
+    /// </summary>
+    [Fact]
+    public void Settings_lists_the_shared_routes_and_names_the_workspaces_with_their_own()
+    {
+        var shared = Profile(SocksProxy());
+        var own = Profile(SocksProxy(), new NetworkConnectionId("field-vpn"), "Field VPN") with
+        {
+            OwnerWorkspaceId = new WorkspaceId("field"),
+        };
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [Store(shared, 2), Store(own, 3)],
+            Workspaces =
+            [
+                Store(Named("plain", "Plain"), 1),
+                Store(Named("field", "Field"), 1),
+            ],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+
+        Assert.Equal(shared.Id, Assert.Single(viewModel.Profiles).Id);
+        Assert.Equal(shared.Id, Assert.Single(viewModel.Policy.Connections).Id);
+        var link = Assert.Single(viewModel.WorkspacesWithOwnRoutes);
+        Assert.Equal("Field", link.Name);
+        Assert.Equal(WorkspaceSettingsSection.Network, link.Section);
+        Assert.True(viewModel.HasWorkspacesWithOwnRoutes);
+        Assert.Equal(
+            ["Field", "Plain"],
+            viewModel.MoveTargets.Select(target => target.Name).Order(StringComparer.Ordinal),
+            StringComparer.Ordinal);
+        // The workspace's settings still reach its route by id.
+        Assert.Equal("Field VPN", viewModel.Find(own.Id)?.Name);
+        Assert.Null(viewModel.Find(new NetworkConnectionId("gone")));
+    }
+
+    [Fact]
+    public async Task A_route_added_from_a_workspace_belongs_to_that_workspace()
+    {
+        var field = new WorkspaceId("field");
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            Workspaces = [Store(Named("field", "Field"), 1)],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+
+        viewModel.BeginCreateProfile(field);
+        viewModel.ProfileEditor!.Name = "Field VPN";
+        viewModel.ProfileEditor.Host = "vpn.example.test";
+        viewModel.ProfileEditor.Port = "1080";
+        Assert.True(await viewModel.SaveProfileAsync(CancellationToken.None), viewModel.OperationStatus);
+
+        Assert.Equal(field, fixture.Proxy.LastProfile?.OwnerWorkspaceId);
+        Assert.Empty(viewModel.Profiles);
+        Assert.Equal("Field", Assert.Single(viewModel.WorkspacesWithOwnRoutes).Name);
+
+        // The next route added from Settings is shared again.
+        viewModel.BeginCreateProfile();
+        viewModel.ProfileEditor!.Name = "Office proxy";
+        viewModel.ProfileEditor.Host = "proxy.example.test";
+        viewModel.ProfileEditor.Port = "1080";
+        Assert.True(await viewModel.SaveProfileAsync(CancellationToken.None), viewModel.OperationStatus);
+        Assert.Null(fixture.Proxy.LastProfile?.OwnerWorkspaceId);
+        Assert.Equal("Office proxy", Assert.Single(viewModel.Profiles).Name);
+    }
+
+    [Fact]
+    public async Task Moving_a_route_says_where_it_went_or_why_it_stayed()
+    {
+        var field = new WorkspaceId("field");
+        var shared = Profile(SocksProxy());
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [Store(shared, 2)],
+            Workspaces = [Store(Named("field", "Field"), 1)],
+        });
+        using var viewModel = new NetworkSettingsViewModel(fixture.Catalog, Vault().Vault);
+        var item = Assert.Single(viewModel.Profiles);
+
+        Assert.True(await viewModel.MoveProfileAsync(item, field, CancellationToken.None));
+        Assert.Equal("“Office proxy” now belongs to the “Field” workspace.", viewModel.OperationStatus);
+        Assert.False(viewModel.HasError);
+        Assert.Empty(viewModel.Profiles);
+
+        Assert.True(await viewModel.MoveProfileAsync(item, owner: null, CancellationToken.None));
+        Assert.Equal("“Office proxy” is now shared by all workspaces.", viewModel.OperationStatus);
+        Assert.Single(viewModel.Profiles);
+
+        fixture.Proxy.NextMoveError = new DefinitionStoreError(
+            DefinitionStoreErrorCode.DependencyConflict,
+            "“Office proxy” is the default route. Choose another default in Settings › Networking first.");
+        Assert.False(await viewModel.MoveProfileAsync(item, field, CancellationToken.None));
+        Assert.True(viewModel.HasError);
+        Assert.StartsWith("“Office proxy” is the default route.", viewModel.OperationStatus, StringComparison.Ordinal);
+        Assert.Single(viewModel.Profiles);
+    }
+
+    /// <summary>
+    /// A workspace's Network tab offers the shared routes and its own. Its
+    /// own are marked, and one added while the tab lists routes is offered
+    /// at once: someone who adds a route to a workspace means to use it.
+    /// </summary>
+    [Fact]
+    public void A_workspace_offers_its_own_routes_beside_the_shared_ones()
+    {
+        var shared = Profile(SocksProxy());
+        var workspace = Workspace(new NetworkPolicy([shared.Id], shared.Id, true, false));
+        var own = Profile(SocksProxy(), new NetworkConnectionId("own-vpn"), "Own VPN") with
+        {
+            OwnerWorkspaceId = workspace.Id,
+        };
+        var elsewhere = Profile(SocksProxy(), new NetworkConnectionId("other-vpn"), "Other VPN") with
+        {
+            OwnerWorkspaceId = new WorkspaceId("other"),
+        };
+        var fixture = Catalog(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections = [Store(shared, 1), Store(elsewhere, 1)],
+            Workspaces = [Store(workspace, 2), Store(Named("other", "Other"), 1)],
+        });
+        using var settings = new WorkspaceSettingsViewModel(fixture.Catalog);
+        Assert.True(settings.TryBeginEdit(workspace.Id, out _, out _));
+        var editor = settings.Editor!;
+        Assert.True(editor.CanHaveOwnRoutes);
+        Assert.Equal(shared.Id, Assert.Single(editor.NetworkPolicy.Connections).Id);
+        Assert.False(editor.IsDirty);
+
+        var updated = fixture.Proxy.CurrentSnapshot with
+        {
+            NetworkConnections = [Store(shared, 1), Store(elsewhere, 1), Store(own, 1)],
+        };
+        fixture.Proxy.CurrentSnapshot = updated;
+        settings.ApplyCatalog(updated);
+
+        var added = editor.NetworkPolicy.Connections.Single(option => option.Id == own.Id);
+        Assert.True(added.IsOwn);
+        Assert.True(added.IsAvailable);
+        Assert.False(editor.NetworkPolicy.Connections.Single(option => option.Id == shared.Id).IsOwn);
+        Assert.DoesNotContain(editor.NetworkPolicy.Connections, option => option.Id == elsewhere.Id);
+        Assert.True(editor.IsDirty);
+        Assert.Equal(
+            [shared.Id, own.Id],
+            editor.CreateSaveRequest().Definition.NetworkOverride!.Connections);
+        // The route in use stays the one that was chosen.
+        Assert.Equal(shared.Id, editor.NetworkPolicy.SelectedConnection?.Id);
+    }
+
+    [Fact]
+    public void A_workspace_that_follows_the_default_is_told_about_its_own_routes()
+    {
+        var workspace = Workspace(networkOverride: null);
+        var own = Profile(SocksProxy(), new NetworkConnectionId("own-vpn"), "Own VPN") with
+        {
+            OwnerWorkspaceId = workspace.Id,
+        };
+        using var editor = new WorkspaceEditorViewModel(
+            workspace,
+            4,
+            [],
+            [],
+            [],
+            fileProviders: [],
+            networkConnections: [Profile(SocksProxy()), own],
+            applicationNetworkSettings: ApplicationNetworkSettings.Default);
+
+        Assert.Equal(
+            "This workspace follows the default for all workspaces. It has a route of its own; choose Custom to use it.",
+            editor.NetworkModeSummary);
+
+        editor.OverridesNetworkSettings = true;
+        Assert.Equal(
+            "This workspace keeps its own route, kill switch, and list of offered routes.",
+            editor.NetworkModeSummary);
+        Assert.True(editor.NetworkPolicy.Connections.Single(option => option.Id == own.Id).IsOwn);
+    }
+
+    private static NetworkConnectionConfiguration.Proxy SocksProxy() =>
+        new(NetworkProxyProtocol.Socks5, "proxy.example.test", 1080);
+
+    private static WorkspaceDefinition Named(
+        string id,
+        string name,
+        NetworkPolicy? networkOverride = null) => new(
+        new WorkspaceId(id),
+        WorkspaceDefinition.CurrentSchemaVersion,
+        name,
+        null,
+        null,
+        [],
+        networkOverride: networkOverride);
+
     private static NetworkConnectionProfile Profile(
         NetworkConnectionConfiguration configuration,
         NetworkConnectionId? id = null,
@@ -1237,6 +1431,9 @@ public sealed class NetworkSettingsViewModelTests
 
         public bool FailNextProfileSave { get; set; }
 
+        /// <summary>What the next move is refused with; null lets it through.</summary>
+        public DefinitionStoreError? NextMoveError { get; set; }
+
         protected override object? Invoke(
             MethodInfo? targetMethod,
             object?[]? args) => targetMethod?.Name switch
@@ -1247,8 +1444,31 @@ public sealed class NetworkSettingsViewModelTests
                     SaveSettings(args!),
                 nameof(IDefinitionCatalog.SaveWorkspaceAsync) => SaveWorkspace(args!),
                 nameof(IDefinitionCatalog.DeleteAsync) => Delete(args!),
+                nameof(IDefinitionCatalog.SetConnectionOwnerAsync) => Move(args!),
                 _ => throw new NotSupportedException(targetMethod?.Name),
             };
+
+        private ValueTask<DefinitionStoreError?> Move(object?[] args)
+        {
+            if (NextMoveError is { } error)
+            {
+                NextMoveError = null;
+                return ValueTask.FromResult<DefinitionStoreError?>(error);
+            }
+
+            var key = Assert.IsType<DefinitionKey>(args[0]);
+            var owner = args[1] as WorkspaceId?;
+            CurrentSnapshot = CurrentSnapshot with
+            {
+                NetworkConnections =
+                [
+                    .. CurrentSnapshot.NetworkConnections.Select(item => item.Value.Key == key
+                        ? item with { Value = item.Value with { OwnerWorkspaceId = owner } }
+                        : item),
+                ],
+            };
+            return ValueTask.FromResult<DefinitionStoreError?>(null);
+        }
 
         private ValueTask<DefinitionStoreResult<StoredDefinition<NetworkConnectionProfile>>>
             SaveProfile(object?[] args)

@@ -653,7 +653,10 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 profile.Id,
                 profile.SchemaVersion,
                 profile.Name,
-                detached);
+                detached)
+            {
+                OwnerWorkspaceId = profile.OwnerWorkspaceId,
+            };
     }
 
     private static IDurableDefinition DetachImportedDatabaseRecovery(IDurableDefinition definition)

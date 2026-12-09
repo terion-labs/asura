@@ -58,11 +58,15 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             viewModel.WorkspacesWithOwnConnections.Select(link => link.Name),
             StringComparer.Ordinal);
         // Finding a connection by id reads every connection, whichever
-        // workspace is in front; so does the credential picker in Settings,
-        // because the vault covers them all.
+        // workspace is in front. Security & Secrets stores credentials for
+        // the shared ones; a workspace's own are stored from its settings.
         Assert.Equal(
             ["First only", "Local", "Second only"],
             viewModel.EveryTerminalConnection.Select(item => item.Name),
+            StringComparer.Ordinal);
+        Assert.Equal(
+            ["Local"],
+            viewModel.SharedTerminalConnections.Select(item => item.Name),
             StringComparer.Ordinal);
         Assert.Null(viewModel.OperationError);
     }

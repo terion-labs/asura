@@ -1469,6 +1469,199 @@ public sealed class DefinitionCatalogTests
         Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, sharedThroughOwned.Error!.Code);
     }
 
+    [Fact]
+    public async Task A_workspaces_own_route_is_offered_only_in_that_workspace()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var shared = await SaveRouteAsync(fixture, CreateRoute("network.office", "Office proxy"));
+        var own = await SaveRouteAsync(
+            fixture,
+            CreateRoute("network.client", "Client VPN") with { OwnerWorkspaceId = client });
+
+        var snapshot = fixture.Catalog.Snapshot;
+        Assert.Equal([shared.Value.Id], snapshot.RoutesIn(workspace: null).Select(item => item.Id));
+        Assert.Equal([shared.Value.Id], snapshot.RoutesIn(other).Select(item => item.Id));
+        Assert.Equal(
+            new[] { own.Value.Id.Value, shared.Value.Id.Value }.Order(StringComparer.Ordinal),
+            snapshot.RoutesIn(client).Select(item => item.Id.Value).Order(StringComparer.Ordinal));
+        Assert.Equal(
+            snapshot.RoutesIn(client).Count,
+            snapshot.VisibleIn(client).NetworkConnections.Count);
+
+        // A save that names another owner, or none, leaves the route where
+        // it is: only a move changes who it belongs to.
+        var renamed = await fixture.Catalog.SaveNetworkConnectionAsync(
+            CreateRoute("network.client", "Client VPN 2") with { OwnerWorkspaceId = other },
+            own.Revision,
+            CancellationToken.None);
+        Assert.True(renamed.IsSuccess, renamed.Error?.Message);
+        Assert.Equal(client, renamed.Value!.Value.OwnerWorkspaceId);
+
+        var stranded = await fixture.Catalog.SaveNetworkConnectionAsync(
+            CreateRoute("network.lost", "Lost") with { OwnerWorkspaceId = new WorkspaceId("gone") },
+            expectedRevision: null,
+            CancellationToken.None);
+        Assert.False(stranded.IsSuccess);
+    }
+
+    [Fact]
+    public async Task A_route_can_be_offered_only_where_it_is_listed()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var own = await SaveRouteAsync(
+            fixture,
+            CreateRoute("network.client", "Client VPN") with { OwnerWorkspaceId = client });
+        var policy = new NetworkPolicy([own.Value.Id], own.Value.Id, true, false);
+
+        var settings = Assert.Single(fixture.Catalog.Snapshot.ApplicationNetworkSettings);
+        var asDefault = await fixture.Catalog.SaveApplicationNetworkSettingsAsync(
+            new ApplicationNetworkSettings(
+                settings.Value.Id,
+                settings.Value.SchemaVersion,
+                settings.Value.Name,
+                policy),
+            settings.Revision,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, asDefault.Error!.Code);
+        Assert.Contains("Client VPN", asDefault.Error.Message, StringComparison.Ordinal);
+
+        var elsewhere = await SaveOverrideAsync(fixture, other, policy);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, elsewhere.Error!.Code);
+        Assert.Contains("“Client”", elsewhere.Error.Message, StringComparison.Ordinal);
+
+        var atHome = await SaveOverrideAsync(fixture, client, policy);
+        Assert.True(atHome.IsSuccess, atHome.Error?.Message);
+    }
+
+    [Fact]
+    public async Task A_route_moves_into_a_workspace_only_when_nothing_else_relies_on_it()
+    {
+        var fixture = new CatalogFixture();
+        var (client, other) = await AddWorkspacesAsync(fixture);
+        var route = await SaveRouteAsync(fixture, CreateRoute("network.office", "Office proxy"));
+        var policy = new NetworkPolicy([route.Value.Id], route.Value.Id, true, false);
+
+        // The default route stays shared: every workspace that follows the
+        // default goes through it.
+        var settings = Assert.Single(fixture.Catalog.Snapshot.ApplicationNetworkSettings);
+        Assert.True((await fixture.Catalog.SaveApplicationNetworkSettingsAsync(
+            new ApplicationNetworkSettings(
+                settings.Value.Id,
+                settings.Value.SchemaVersion,
+                settings.Value.Name,
+                policy),
+            settings.Revision,
+            CancellationToken.None)).IsSuccess);
+        var asDefault = await fixture.Catalog.SetConnectionOwnerAsync(
+            route.Value.Key,
+            client,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, asDefault!.Code);
+        Assert.Contains("default route", asDefault.Message, StringComparison.Ordinal);
+
+        // Turned off, the default no longer goes through it, though its id
+        // is still in the stored policy.
+        settings = Assert.Single(fixture.Catalog.Snapshot.ApplicationNetworkSettings);
+        Assert.True((await fixture.Catalog.SaveApplicationNetworkSettingsAsync(
+            new ApplicationNetworkSettings(
+                settings.Value.Id,
+                settings.Value.SchemaVersion,
+                settings.Value.Name,
+                new NetworkPolicy([route.Value.Id], route.Value.Id, false, false)),
+            settings.Revision,
+            CancellationToken.None)).IsSuccess);
+
+        Assert.True((await SaveOverrideAsync(fixture, other, policy)).IsSuccess);
+        var offeredElsewhere = await fixture.Catalog.SetConnectionOwnerAsync(
+            route.Value.Key,
+            client,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, offeredElsewhere!.Code);
+        Assert.Contains("“Other”", offeredElsewhere.Message, StringComparison.Ordinal);
+
+        // The workspace that offers it can take it, and give it back.
+        Assert.Null(await fixture.Catalog.SetConnectionOwnerAsync(
+            route.Value.Key,
+            other,
+            CancellationToken.None));
+        Assert.Empty(fixture.Catalog.Snapshot.RoutesIn(client));
+        Assert.Null(await fixture.Catalog.SetConnectionOwnerAsync(
+            route.Value.Key,
+            owner: null,
+            CancellationToken.None));
+        Assert.Single(fixture.Catalog.Snapshot.RoutesIn(client));
+    }
+
+    [Fact]
+    public async Task A_route_is_deleted_once_nothing_goes_through_it()
+    {
+        var fixture = new CatalogFixture();
+        var (client, _) = await AddWorkspacesAsync(fixture);
+        var route = await SaveRouteAsync(
+            fixture,
+            CreateRoute("network.client", "Client VPN") with { OwnerWorkspaceId = client });
+        var policy = new NetworkPolicy([route.Value.Id], route.Value.Id, true, false);
+        var offering = await SaveOverrideAsync(fixture, client, policy);
+        Assert.True(offering.IsSuccess, offering.Error?.Message);
+
+        var offered = await fixture.Catalog.DeleteAsync(
+            route.Value.Key,
+            route.Revision,
+            CancellationToken.None);
+        Assert.Equal(DefinitionStoreErrorCode.DependencyConflict, offered.Error!.Code);
+
+        var withdrawn = await SaveOverrideAsync(fixture, client, policy: null);
+        Assert.True(withdrawn.IsSuccess, withdrawn.Error?.Message);
+        var deleted = await fixture.Catalog.DeleteAsync(
+            route.Value.Key,
+            route.Revision,
+            CancellationToken.None);
+        Assert.True(deleted.IsSuccess, deleted.Error?.Message);
+    }
+
+    private static NetworkConnectionProfile CreateRoute(string id, string name) =>
+        new(
+            new NetworkConnectionId(id),
+            NetworkConnectionProfile.CurrentSchemaVersion,
+            name,
+            new NetworkConnectionConfiguration.Proxy(
+                NetworkProxyProtocol.Socks5,
+                "proxy.example.com",
+                1080));
+
+    private static async Task<StoredDefinition<NetworkConnectionProfile>> SaveRouteAsync(
+        CatalogFixture fixture,
+        NetworkConnectionProfile route)
+    {
+        var saved = await fixture.Catalog.SaveNetworkConnectionAsync(
+            route,
+            expectedRevision: null,
+            CancellationToken.None);
+        Assert.True(saved.IsSuccess, saved.Error?.Message);
+        return saved.Value!;
+    }
+
+    private static async Task<DefinitionStoreResult<StoredDefinition<WorkspaceDefinition>>> SaveOverrideAsync(
+        CatalogFixture fixture,
+        WorkspaceId workspace,
+        NetworkPolicy? policy)
+    {
+        var stored = fixture.Catalog.Snapshot.Workspaces.Single(item => item.Value.Id == workspace);
+        return await fixture.Catalog.SaveWorkspaceAsync(
+            new WorkspaceDefinition(
+                stored.Value.Id,
+                stored.Value.SchemaVersion,
+                stored.Value.Name,
+                description: null,
+                accent: null,
+                entries: [],
+                networkOverride: policy),
+            stored.Revision,
+            CancellationToken.None);
+    }
+
     private static async Task<(WorkspaceId Client, WorkspaceId Other)> AddWorkspacesAsync(
         CatalogFixture fixture)
     {

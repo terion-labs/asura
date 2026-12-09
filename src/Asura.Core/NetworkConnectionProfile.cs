@@ -6,7 +6,7 @@ namespace Asura.Core;
 /// A reusable proxy or VPN definition. Secret material remains in the secret vault and
 /// is referenced only by opaque identifiers.
 /// </summary>
-public sealed record NetworkConnectionProfile : IDurableDefinition
+public sealed record NetworkConnectionProfile : IDurableDefinition, IWorkspaceOwned
 {
     public const int CurrentSchemaVersion = 1;
 
@@ -36,6 +36,14 @@ public sealed record NetworkConnectionProfile : IDurableDefinition
     public int SchemaVersion { get; }
 
     public string Name { get; }
+
+    /// <summary>
+    /// The workspace this route belongs to; null when every workspace can be
+    /// offered it. Left out of the stored form while null, so a shared route
+    /// is written exactly as it was before routes could have an owner.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public WorkspaceId? OwnerWorkspaceId { get; init; }
 
     public NetworkConnectionConfiguration Configuration { get; }
 

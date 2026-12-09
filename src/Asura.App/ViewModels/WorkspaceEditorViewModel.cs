@@ -144,7 +144,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             NetworkPolicyResolver.Resolve(
                 _applicationNetworkSettings,
                 workspace,
-                _networkConnections));
+                _networkConnections),
+            workspace: workspace.Id);
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         TerminalMultiplexingOptions =
         [
@@ -234,9 +235,24 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     /// What the mode currently means for this workspace, so the row that
     /// chooses it also says what was chosen.
     /// </summary>
+    /// <remarks>
+    /// The default offers shared routes only, so a workspace that follows it
+    /// while it has routes of its own is told how to reach them.
+    /// </remarks>
     public string NetworkModeSummary => OverridesNetworkSettings
         ? "This workspace keeps its own route, kill switch, and list of offered routes."
-        : "This workspace follows the default for all workspaces.";
+        : _networkConnections.Count(route => route.OwnerWorkspaceId == Id) switch
+        {
+            0 => "This workspace follows the default for all workspaces.",
+            1 => "This workspace follows the default for all workspaces. It has a route of its own; choose Custom to use it.",
+            var count => $"This workspace follows the default for all workspaces. It has {count} routes of its own; choose Custom to use them.",
+        };
+
+    /// <summary>
+    /// A workspace that hasn't been saved has nothing a route could belong
+    /// to yet.
+    /// </summary>
+    public bool CanHaveOwnRoutes => !IsNew;
 
     /// <summary>
     /// What the AI mode currently means for this workspace, as
@@ -718,6 +734,16 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         var count => $"{count} connections are shared by all workspaces, this one included.",
     };
 
+    /// <summary>
+    /// The credentials stored for this workspace's own connections and
+    /// routes. Like the connections, each is its own saved thing and never
+    /// part of the draft. Empty until the vault has been read, which the
+    /// Connections tab asks for when it is shown.
+    /// </summary>
+    public IReadOnlyList<SecretMetadataViewModel> OwnCredentials => _connections.Credentials;
+
+    public bool HasOwnCredentials => OwnCredentials.Count > 0;
+
     public void ApplyConnections(WorkspaceOwnConnections connections)
     {
         ArgumentNullException.ThrowIfNull(connections);
@@ -726,6 +752,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(HasOwnConnections));
         OnPropertyChanged(nameof(ShowNoOwnConnections));
         OnPropertyChanged(nameof(SharedConnectionsSummary));
+        OnPropertyChanged(nameof(OwnCredentials));
+        OnPropertyChanged(nameof(HasOwnCredentials));
     }
 
     public bool IsAiSection => _selectedSection == WorkspaceSettingsSection.Ai;
@@ -1071,7 +1099,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             NetworkPolicyResolver.Resolve(
                 _applicationNetworkSettings,
                 _original,
-                _networkConnections));
+                _networkConnections),
+            workspace: Id);
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         OnPropertyChanged(nameof(NetworkPolicy));
 
@@ -1106,11 +1135,23 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(applicationNetworkSettings);
         var previous = NetworkPolicy;
         NetworkPolicy policy;
+
+        // A route just added for this workspace is offered at once: nothing
+        // else can use it, so there is no other reason to have added it.
+        // Offering it is an edit like any other and waits for Save.
+        var known = previous.Connections.Select(option => option.Id).ToHashSet();
+        var added = OverridesNetworkSettings
+            ? networkConnections
+                .Where(route => route.OwnerWorkspaceId == Id && !known.Contains(route.Id))
+                .Select(route => route.Id)
+                .ToArray()
+            : [];
         if (OverridesNetworkSettings)
         {
             var available = previous.Connections
                 .Where(option => option.IsAvailable)
                 .Select(option => option.Id)
+                .Concat(added)
                 .ToArray();
             var selected = previous.SelectedConnection?.Id;
             policy = new NetworkPolicy(
@@ -1132,12 +1173,20 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         NetworkPolicy = new NetworkPolicyEditorViewModel(
             _networkConnections,
             policy,
-            isDirty: previous.IsDirty);
+            isDirty: previous.IsDirty || added.Length > 0,
+            workspace: Id);
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         previous.Dispose();
         OnPropertyChanged(nameof(NetworkPolicy));
         PublishNetworkMode();
-        PublishState();
+        if (added.Length > 0)
+        {
+            Changed();
+        }
+        else
+        {
+            PublishState();
+        }
     }
 
     public void Dispose()

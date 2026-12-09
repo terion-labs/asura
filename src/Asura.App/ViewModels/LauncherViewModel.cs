@@ -58,11 +58,17 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
 
     /// <summary>
     /// Every saved terminal connection, whichever workspace is in front. For
-    /// finding the card of a connection something already uses, and for
-    /// Settings pages that cover every workspace; a list people pick a
-    /// connection to open from reads <see cref="Connections"/>.
+    /// finding the card of a connection something already uses; a list
+    /// people pick a connection to open from reads <see cref="Connections"/>.
     /// </summary>
     public ObservableCollection<LauncherConnectionViewModel> EveryTerminalConnection { get; } = [];
+
+    /// <summary>
+    /// The terminal connections every workspace shares, whichever workspace
+    /// is in front: what a Settings page that covers the shared things
+    /// offers to choose from.
+    /// </summary>
+    public ObservableCollection<LauncherConnectionViewModel> SharedTerminalConnections { get; } = [];
 
     public ObservableCollection<LauncherConnectionViewModel> FileConnections { get; } = [];
 
@@ -299,6 +305,10 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
     private void ProjectConnections()
     {
         ReplaceIfChanged(EveryTerminalConnection, _terminalConnections, static (a, b) => a.PresentsSameAs(b));
+        ReplaceIfChanged(
+            SharedTerminalConnections,
+            [.. _terminalConnections.Where(item => item.Owner is null)],
+            static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(Connections, Visible(_terminalConnections), static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(FileConnections, Visible(_fileConnections), static (a, b) => a.PresentsSameAs(b));
         ReplaceIfChanged(

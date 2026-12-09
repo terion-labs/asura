@@ -1,8 +1,9 @@
 namespace Asura.Core;
 
 /// <summary>
-/// A saved connection of any kind. With no owner it is shared: every
-/// workspace lists it. With an owner, only that workspace lists it.
+/// A saved connection of any kind, or a saved route. With no owner it is
+/// shared: every workspace lists it. With an owner, only that workspace
+/// lists it.
 /// </summary>
 /// <remarks>
 /// The owner is stored on the connection, not listed on the workspace, so a

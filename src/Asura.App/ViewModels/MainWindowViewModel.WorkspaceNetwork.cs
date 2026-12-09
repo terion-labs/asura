@@ -89,9 +89,9 @@ public sealed partial class MainWindowViewModel
             .Select(stored => stored.Value)
             .SingleOrDefault()
             ?? ApplicationNetworkSettings.Default;
-        var connections = snapshot.NetworkConnections
-            .Select(stored => stored.Value)
-            .ToArray();
+        // The default chooses among the shared routes. A workspace's own
+        // settings name the routes they offer, its own included.
+        var connections = snapshot.RoutesIn(workspace: null);
         if (!_runtimeSources.TryGetValue(workspace.Id, out var source)
             || source.SourceDefinition.Kind != WorkspaceDefinition.Kind)
         {

@@ -843,7 +843,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
                     AuthenticationRoutes.Add(new(BrowserHttpAuthentication.SshRouteIdentity(connection), $"SSH · {connection.Name}"));
                 }
             }
-            foreach (var stored in _catalog.Snapshot.NetworkConnections)
+            foreach (var stored in _catalog.Snapshot.VisibleIn(workspace: null).NetworkConnections)
             {
                 AuthenticationRoutes.Add(new(BrowserHttpAuthentication.NetworkRouteIdentity(stored.Value), $"Workspace network · {stored.Value.Name}"));
             }

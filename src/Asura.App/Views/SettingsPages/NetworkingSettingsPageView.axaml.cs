@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -18,10 +19,9 @@ public sealed partial class NetworkingSettingsPageView : UserControl
     {
         _ = sender;
         _ = e;
-        if (ViewModel is { } viewModel)
+        if (ViewModel is { } viewModel && TopLevel.GetTopLevel(this) is Window owner)
         {
-            viewModel.BeginCreateProfile();
-            await ShowEditorAsync(viewModel);
+            await NetworkConnectionEditorDialog.AddAsync(viewModel, owner: null, owner);
         }
     }
 
@@ -29,44 +29,63 @@ public sealed partial class NetworkingSettingsPageView : UserControl
     {
         _ = e;
         if (ViewModel is { } viewModel
-            && sender is Control { DataContext: NetworkConnectionProfileItemViewModel item })
+            && sender is Control { DataContext: NetworkConnectionProfileItemViewModel item }
+            && TopLevel.GetTopLevel(this) is Window owner)
         {
-            // The draft exists before the vault is asked for its credential
-            // list, so the dialog opens at once and fills in as the list arrives.
-            var editing = viewModel.BeginEditProfileAsync(item, CancellationToken.None);
-            await ShowEditorAsync(viewModel);
-            await editing;
+            await NetworkConnectionEditorDialog.EditAsync(viewModel, item, owner);
         }
     }
 
     private async void OnDeleteProfileClick(object? sender, RoutedEventArgs e)
     {
         _ = e;
-        if (ViewModel is not { } viewModel
-            || sender is not Control { DataContext: NetworkConnectionProfileItemViewModel item }
-            || TopLevel.GetTopLevel(this) is not Window owner)
+        if (ViewModel is { } viewModel
+            && sender is Control { DataContext: NetworkConnectionProfileItemViewModel item }
+            && TopLevel.GetTopLevel(this) is Window owner)
         {
-            return;
+            await NetworkConnectionEditorDialog.DeleteAsync(viewModel, item, owner);
         }
-
-        // A connection's credentials go with it: every other definition asks
-        // first, so this one does too.
-        if (!await Confirmations.DefinitionDelete("Route", item.Name)
-                .ShowDialog<bool>(owner))
-        {
-            return;
-        }
-
-        await viewModel.DeleteProfileAsync(item, CancellationToken.None);
     }
 
-    private async Task ShowEditorAsync(NetworkSettingsViewModel viewModel)
+    /// <summary>
+    /// Fills a route's Move to Workspace with the workspaces as they are
+    /// now. With no workspace to move to, the item is left out instead of
+    /// opening empty.
+    /// </summary>
+    private void OnProfileMenuOpening(object? sender, System.ComponentModel.CancelEventArgs e)
     {
-        if (!viewModel.HasProfileEditor || TopLevel.GetTopLevel(this) is not Window owner)
+        _ = e;
+        if (sender is not ContextMenu menu
+            || ViewModel is not { } viewModel
+            || menu.Items.OfType<MenuItem>().FirstOrDefault(item => item.Tag is "MoveToWorkspace")
+                is not { } move)
         {
             return;
         }
 
-        await new NetworkConnectionEditorDialog(viewModel).ShowDialog(owner);
+        var route = (menu.DataContext ?? menu.PlacementTarget?.DataContext)
+            as NetworkConnectionProfileItemViewModel;
+        move.Items.Clear();
+        move.IsVisible = route is not null && viewModel.MoveTargets.Count > 0;
+        if (route is null)
+        {
+            return;
+        }
+
+        foreach (var workspace in viewModel.MoveTargets)
+        {
+            var target = new MenuItem { Header = GitMenuText.Literal(workspace.Name) };
+            var owner = workspace.Id;
+            target.Click += (_, _) => Move(route, owner);
+            move.Items.Add(target);
+        }
+    }
+
+    private async void Move(NetworkConnectionProfileItemViewModel route, WorkspaceId owner)
+    {
+        if (ViewModel is { } viewModel)
+        {
+            await viewModel.MoveProfileAsync(route, owner, CancellationToken.None);
+        }
     }
 }

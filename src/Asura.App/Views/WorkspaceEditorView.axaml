@@ -7,6 +7,7 @@
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:icons="using:FluentIcons.Avalonia"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:core="using:Asura.Core"
     xmlns:application="using:Asura.Application"
     xmlns:views="using:Asura.App.Views"
     x:DataType="vm:WorkspaceEditorViewModel">
@@ -780,6 +781,57 @@
                   </Border>
                 </StackPanel>
               </controls:SettingsGroup>
+              <!-- The credentials stored for this workspace's connections
+                   and routes. They are stored while editing the connection
+                   or route they are for; here they are renamed, replaced and
+                   deleted, as Security & Secrets does for the shared ones. -->
+              <controls:SettingsGroup
+                  Heading="Credentials"
+                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Stored in {0} for this workspace’s own connections and routes.'}"
+                  IsVisible="{Binding HasOwnCredentials}">
+                <StackPanel>
+                  <ListBox
+                      x:Name="OwnCredentialList"
+                      Classes="Rows Separated"
+                      ItemsSource="{Binding OwnCredentials}"
+                      AutomationProperties.Name="This workspace's credentials">
+                    <ListBox.ItemTemplate>
+                      <DataTemplate x:DataType="vm:SecretMetadataViewModel">
+                        <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Classes="MiddleTruncatedDetail" Title="{Binding Label}" Detail="{Binding Dependencies}">
+                          <controls:ListItem.ContextMenu>
+                            <ContextMenu>
+                              <MenuItem Header="Edit…" Click="OnEditOwnCredentialClick" />
+                              <Separator />
+                              <MenuItem Header="Delete…" Click="OnDeleteOwnCredentialClick" />
+                            </ContextMenu>
+                          </controls:ListItem.ContextMenu>
+                          <controls:ListItem.Leading>
+                            <controls:IdentityTile TileSize="Small" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="Key" />
+                          </controls:ListItem.Leading>
+                          <controls:ListItem.Trailing>
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
+                              <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
+                              <Button Classes="SecondaryButton" Click="OnEditOwnCredentialClick" Content="Edit…" AutomationProperties.Name="{Binding Label, StringFormat={}Edit credential {0}}" />
+                            </StackPanel>
+                          </controls:ListItem.Trailing>
+                        </controls:ListItem>
+                      </DataTemplate>
+                    </ListBox.ItemTemplate>
+                  </ListBox>
+                  <Border Classes="ListActionBar">
+                    <Button
+                        x:Name="DeleteOwnCredentialButton"
+                        HorizontalAlignment="Left"
+                        Classes="IconButton"
+                        Click="OnDeleteOwnCredentialClick"
+                        IsEnabled="False"
+                        ToolTip.Tip="Delete credential…"
+                        AutomationProperties.Name="Delete selected credential">
+                      <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
+                    </Button>
+                  </Border>
+                </StackPanel>
+              </controls:SettingsGroup>
               <controls:SettingsGroup Heading="Shared by all workspaces">
                 <controls:SettingRow
                     Label="Shared connections"
@@ -850,9 +902,13 @@
                       IsChecked="{Binding NetworkPolicy.KillSwitchEnabled, Mode=TwoWay}"
                       AutomationProperties.Name="Workspace kill switch" />
                 </controls:SettingRow>
+                <!-- One list for both kinds of route. A route of the
+                     workspace's own is its own saved thing: adding, changing
+                     or deleting it takes effect at once, and only ticking it
+                     is part of the draft Save stores. -->
                 <controls:SettingRow
                     Label="Routes offered in this workspace"
-                    Description="The routes this workspace can switch between. Routes are saved once and shared by all workspaces."
+                    Description="The routes this workspace can switch between: the shared ones, and any added here for this workspace only."
                     IsStacked="True"
                     IsVisible="{Binding OverridesNetworkSettings}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
@@ -870,13 +926,33 @@
                                 ContentPadding="{DynamicResource ShellListRowPadding}"
                                 Title="{Binding Name}"
                                 Detail="{Binding Summary}">
+                              <!-- Only the workspace's own routes are
+                                   changed from here; the menu stays shut
+                                   over a shared one. -->
+                              <controls:ListItem.ContextMenu>
+                                <ContextMenu Opening="OnRouteMenuOpening">
+                                  <MenuItem Header="Edit…" Click="OnEditOwnRouteClick" />
+                                  <MenuItem Header="Share with All Workspaces" Click="OnShareOwnRouteClick" />
+                                  <Separator />
+                                  <MenuItem Header="Delete…" Click="OnDeleteOwnRouteClick" />
+                                </ContextMenu>
+                              </controls:ListItem.ContextMenu>
                               <controls:ListItem.Leading>
                                 <CheckBox
                                     IsChecked="{Binding IsAvailable, Mode=TwoWay}"
                                     AutomationProperties.Name="{Binding Name, StringFormat=Offer {0} in this workspace}" />
                               </controls:ListItem.Leading>
                               <controls:ListItem.Trailing>
-                                <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding KindLabel}" />
+                                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
+                                  <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="This workspace only" IsVisible="{Binding IsOwn}" />
+                                  <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding KindLabel}" />
+                                  <Button
+                                      Classes="SecondaryButton"
+                                      Click="OnEditOwnRouteClick"
+                                      Content="Edit…"
+                                      IsVisible="{Binding IsOwn}"
+                                      AutomationProperties.Name="{Binding Name, StringFormat={}Edit route {0}}" />
+                                </StackPanel>
                               </controls:ListItem.Trailing>
                             </controls:ListItem>
                           </DataTemplate>
@@ -891,15 +967,24 @@
                         Classes="Warning"
                         Text="Deselect the missing routes before saving this workspace."
                         IsVisible="{Binding NetworkPolicy.HasMissingConnections}" />
-                    <!-- The way to where routes are added and edited, in
-                         place of a sentence naming the page. -->
-                    <Button
-                        x:Name="ManageRoutesButton"
-                        HorizontalAlignment="Left"
-                        Classes="TextButton Accent"
-                        Click="OnManageRoutesClick"
-                        Content="Manage Routes…"
-                        AutomationProperties.Name="Manage routes in Networking settings" />
+                    <!-- A route added here belongs to this workspace; the
+                         shared ones are added and edited on their page, one
+                         click away in place of a sentence naming it. -->
+                    <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceLg}">
+                      <Button
+                          x:Name="AddOwnRouteButton"
+                          Classes="TextButton Accent"
+                          Click="OnAddOwnRouteClick"
+                          Content="Add Route to This Workspace…"
+                          IsVisible="{Binding CanHaveOwnRoutes}"
+                          AutomationProperties.Name="Add a route for this workspace only" />
+                      <Button
+                          x:Name="ManageRoutesButton"
+                          Classes="TextButton Accent"
+                          Click="OnManageRoutesClick"
+                          Content="Manage Shared Routes…"
+                          AutomationProperties.Name="Manage shared routes in Networking settings" />
+                    </StackPanel>
                   </StackPanel>
                 </controls:SettingRow>
                 <!-- Following the default, the way to change it is one click

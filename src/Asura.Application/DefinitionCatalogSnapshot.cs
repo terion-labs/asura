@@ -30,10 +30,10 @@ public sealed record DefinitionCatalogSnapshot(
     public IReadOnlyList<StoredDefinition<ApplicationNetworkSettings>> ApplicationNetworkSettings { get; init; } = [];
 
     /// <summary>
-    /// The workspace a connection belongs to, or null when every workspace
-    /// shares it. A connection whose workspace is gone reads as shared, so
+    /// The workspace a connection or route belongs to, or null when every
+    /// workspace shares it. One whose workspace is gone reads as shared, so
     /// deleting a workspace never strands what it owned, and undoing the
-    /// delete hands the connections back.
+    /// delete hands them back.
     /// </summary>
     public WorkspaceId? OwnerOf(IWorkspaceOwned connection)
     {
@@ -45,9 +45,9 @@ public sealed record DefinitionCatalogSnapshot(
     }
 
     /// <summary>
-    /// This catalog as one workspace lists it: the shared connections plus
-    /// the ones that workspace owns. Null lists the shared connections only.
-    /// Listing code reads this; looking a connection up by id reads the whole
+    /// This catalog as one workspace lists it: the shared connections and
+    /// routes plus the ones that workspace owns. Null lists the shared ones
+    /// only. Listing code reads this; looking one up by id reads the whole
     /// catalog, so a tab that already uses another workspace's connection
     /// keeps working.
     /// </summary>
@@ -57,7 +57,16 @@ public sealed record DefinitionCatalogSnapshot(
         FileProviderProfiles = Visible(FileProviderProfiles, workspace),
         DatabaseConnections = Visible(DatabaseConnections, workspace),
         KubernetesConnections = Visible(KubernetesConnections, workspace),
+        NetworkConnections = Visible(NetworkConnections, workspace),
     };
+
+    /// <summary>
+    /// The routes a workspace can be offered: the shared ones plus its own.
+    /// Null gives the shared routes, which is what the default every
+    /// workspace follows chooses from.
+    /// </summary>
+    public IReadOnlyList<NetworkConnectionProfile> RoutesIn(WorkspaceId? workspace) =>
+        [.. Visible(NetworkConnections, workspace).Select(item => item.Value)];
 
     /// <summary>
     /// What an editor offers for a set of panels: what <see cref="VisibleIn"/>

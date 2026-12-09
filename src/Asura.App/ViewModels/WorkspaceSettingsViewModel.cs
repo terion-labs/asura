@@ -148,11 +148,22 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         ArgumentNullException.ThrowIfNull(snapshot);
         Editor?.ApplyNetworkCatalog(
-            [.. snapshot.NetworkConnections.Select(item => item.Value)],
+            snapshot.RoutesIn(Editor.Id),
             snapshot.ApplicationNetworkSettings
                 .SingleOrDefault(item =>
                     item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value
                 ?? ApplicationNetworkSettings.Default);
+        RefreshOwnConnections();
+    }
+
+    /// <summary>
+    /// Shows the open editor its workspace's own connections and credentials
+    /// as they are now. The catalog changing does this; so does the vault's
+    /// list arriving.
+    /// </summary>
+    public void RefreshOwnConnections()
+    {
+        ThrowIfDisposed();
         if (Editor is { } editor)
         {
             editor.ApplyConnections(_ownConnections(editor.Id));
@@ -403,8 +414,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
                 ?? definition.IsolationImageReference
                 ?? _defaultIsolationImageReference,
             defaultIsolationImageReference: _defaultIsolationImageReference,
-            networkConnections:
-                [.. snapshot.NetworkConnections.Select(item => item.Value)],
+            networkConnections: snapshot.RoutesIn(definition.Id),
             applicationNetworkSettings: snapshot.ApplicationNetworkSettings
                 .SingleOrDefault(item =>
                     item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value

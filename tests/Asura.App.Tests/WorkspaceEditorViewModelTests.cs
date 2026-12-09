@@ -938,6 +938,27 @@ public sealed class WorkspaceEditorViewModelTests
             editor.SharedConnectionsSummary);
         Assert.Contains(nameof(WorkspaceEditorViewModel.OwnConnections), changed, StringComparer.Ordinal);
         Assert.False(editor.IsDirty);
+
+        // The credentials stored for them arrive the same way, once the
+        // vault has been read.
+        Assert.False(editor.HasOwnCredentials);
+        var credential = new SecretMetadataViewModel(
+            new SecretRef("secret.client-shell"),
+            "Client shell password",
+            nameof(SecretKind.Password),
+            "Connection",
+            "Never",
+            "Never",
+            new SecretScope(SecretScopeKind.Connection, "client-shell"),
+            "Used by: Client shell",
+            1,
+            new WorkspaceId("client"));
+        editor.ApplyConnections(new([row], SharedCount: 3) { Credentials = [credential] });
+
+        Assert.Same(credential, Assert.Single(editor.OwnCredentials));
+        Assert.True(editor.HasOwnCredentials);
+        Assert.Contains(nameof(WorkspaceEditorViewModel.HasOwnCredentials), changed, StringComparer.Ordinal);
+        Assert.False(editor.IsDirty);
     }
 
     /// <summary>

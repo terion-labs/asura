@@ -1,6 +1,7 @@
 using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -28,6 +29,51 @@ public sealed partial class NetworkConnectionEditorDialog : DialogWindow
     }
 
     private NetworkSettingsViewModel? ViewModel => DataContext as NetworkSettingsViewModel;
+
+    /// <summary>
+    /// Adds a route, as a sheet over <paramref name="window"/>. The Routes
+    /// list adds a shared one; a workspace's Network settings add one for
+    /// that workspace, its <paramref name="owner"/>.
+    /// </summary>
+    public static async Task AddAsync(
+        NetworkSettingsViewModel settings,
+        WorkspaceId? owner,
+        Window window)
+    {
+        settings.BeginCreateProfile(owner);
+        await ShowAsync(settings, window);
+    }
+
+    public static async Task EditAsync(
+        NetworkSettingsViewModel settings,
+        NetworkConnectionProfileItemViewModel route,
+        Window window)
+    {
+        // The draft exists before the vault is asked for its credential
+        // list, so the dialog opens at once and fills in as the list arrives.
+        var editing = settings.BeginEditProfileAsync(route, CancellationToken.None);
+        await ShowAsync(settings, window);
+        await editing;
+    }
+
+    /// <summary>
+    /// Deletes a route after asking. A route's credentials go with it: every
+    /// other definition asks first, so this one does too.
+    /// </summary>
+    public static async Task<bool> DeleteAsync(
+        NetworkSettingsViewModel settings,
+        NetworkConnectionProfileItemViewModel route,
+        Window window) =>
+        await Confirmations.DefinitionDelete("Route", route.Name).ShowDialog<bool>(window)
+        && await settings.DeleteProfileAsync(route, CancellationToken.None);
+
+    private static async Task ShowAsync(NetworkSettingsViewModel settings, Window window)
+    {
+        if (settings.HasProfileEditor)
+        {
+            await new NetworkConnectionEditorDialog(settings).ShowDialog(window);
+        }
+    }
 
     protected override void OnOpened(EventArgs e)
     {

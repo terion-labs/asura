@@ -357,6 +357,55 @@ public sealed class DeleteUndoDefinitionTests
         Assert.Equal(3, catalog.Snapshot.Connections.Count);
     }
 
+    /// <summary>
+    /// Routes a workspace kept to itself outlive it the same way, and the
+    /// notice counts them beside the connections.
+    /// </summary>
+    [Theory]
+    [InlineData(0, 1, "Its route is now shared by all workspaces.")]
+    [InlineData(1, 1, "Its connection and route are now shared by all workspaces.")]
+    [InlineData(1, 2, "Its connection and 2 routes are now shared by all workspaces.")]
+    public async Task A_workspace_delete_says_its_routes_are_now_shared(
+        int connections,
+        int routes,
+        string expected)
+    {
+        var field = Workspace("field", "Field", 0);
+        var catalog = new Catalog(
+            connections: Enumerable.Range(0, connections).Select(index =>
+            {
+                var stored = Connection($"own-{index}", $"field-{index}");
+                return stored with { Value = stored.Value with { OwnerWorkspaceId = field.Value.Id } };
+            }),
+            workspaces: [field])
+        {
+            Routes =
+            [
+                .. Enumerable.Range(0, routes).Select(index => new StoredDefinition<NetworkConnectionProfile>(
+                    new NetworkConnectionProfile(
+                        new NetworkConnectionId($"route-{index}"),
+                        NetworkConnectionProfile.CurrentSchemaVersion,
+                        $"Field VPN {index}",
+                        new NetworkConnectionConfiguration.Proxy(
+                            NetworkProxyProtocol.Socks5,
+                            "vpn.example.test",
+                            1080))
+                    {
+                        OwnerWorkspaceId = field.Value.Id,
+                    },
+                    1,
+                    DateTimeOffset.UnixEpoch,
+                    DateTimeOffset.UnixEpoch)),
+            ],
+        };
+        using var vault = new Vault();
+        var undo = new DefinitionDeleteUndoViewModel(catalog, vault);
+
+        Assert.True((await undo.DeleteWorkspaceAsync(field.Value.Id, 3, isOpen: false, CancellationToken.None)).IsSuccess);
+
+        Assert.Equal(expected, undo.Detail);
+    }
+
     private static StoredDefinition<ConnectionProfile> Connection(string id, string name) =>
         new(
             new ConnectionProfile(
@@ -398,8 +447,13 @@ public sealed class DeleteUndoDefinitionTests
         private readonly List<StoredDefinition<ConnectionProfile>> _connections = [.. connections ?? []];
         private readonly List<StoredDefinition<WorkspaceDefinition>> _workspaces = [.. workspaces ?? []];
 
+        public IReadOnlyList<StoredDefinition<NetworkConnectionProfile>> Routes { get; init; } = [];
+
         public DefinitionCatalogSnapshot Snapshot =>
-            new([.. _connections], [], [], [.. _workspaces], [], [], [], [], []);
+            new DefinitionCatalogSnapshot([.. _connections], [], [], [.. _workspaces], [], [], [], [], []) with
+            {
+                NetworkConnections = Routes,
+            };
 
         public event EventHandler? Changed
         {

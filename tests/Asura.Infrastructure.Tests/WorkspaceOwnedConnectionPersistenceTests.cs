@@ -9,7 +9,7 @@ public sealed class WorkspaceOwnedConnectionPersistenceTests
     private static readonly WorkspaceId Owner = new("workspace.client");
 
     [Fact]
-    public async Task Every_kind_of_connection_keeps_its_workspace_across_a_restart()
+    public async Task Every_kind_of_connection_and_a_route_keep_their_workspace_across_a_restart()
     {
         await using var temporary = TemporaryDatabase.Create();
         var terminal = Local("ssh.owned") with { OwnerWorkspaceId = Owner };
@@ -40,13 +40,27 @@ public sealed class WorkspaceOwnedConnectionPersistenceTests
             OwnerWorkspaceId = Owner,
         };
 
+        var route = new NetworkConnectionProfile(
+            new NetworkConnectionId("network.owned"),
+            NetworkConnectionProfile.CurrentSchemaVersion,
+            "Client VPN",
+            new NetworkConnectionConfiguration.Proxy(
+                NetworkProxyProtocol.Socks5,
+                "proxy.example.com",
+                1080))
+        {
+            OwnerWorkspaceId = Owner,
+        };
+
         await SaveAsync(temporary, terminal);
+        await SaveAsync(temporary, route);
         await SaveAsync(temporary, files);
         await SaveAsync(temporary, database);
         await SaveAsync(temporary, cluster);
         await temporary.ReopenAsync();
 
         Assert.Equal(Owner, (await LoadAsync(temporary, terminal)).OwnerWorkspaceId);
+        Assert.Equal(Owner, (await LoadAsync(temporary, route)).OwnerWorkspaceId);
         Assert.Equal(Owner, (await LoadAsync(temporary, files)).OwnerWorkspaceId);
         Assert.Equal(Owner, (await LoadAsync(temporary, database)).OwnerWorkspaceId);
         Assert.Equal(Owner, (await LoadAsync(temporary, cluster)).OwnerWorkspaceId);
@@ -68,6 +82,29 @@ public sealed class WorkspaceOwnedConnectionPersistenceTests
             ConnectionProfile.Kind,
             shared.ToJsonString()));
         Assert.Null(restored.OwnerWorkspaceId);
+    }
+
+    [Fact]
+    public void A_shared_route_is_stored_as_it_was_before_routes_had_owners()
+    {
+        var route = new NetworkConnectionProfile(
+            new NetworkConnectionId("network.shared"),
+            NetworkConnectionProfile.CurrentSchemaVersion,
+            "Office proxy",
+            new NetworkConnectionConfiguration.Proxy(
+                NetworkProxyProtocol.Socks5,
+                "proxy.example.com",
+                1080));
+        var shared = JsonNode.Parse(DefinitionJson.Serialize(route))!.AsObject();
+        var owned = JsonNode.Parse(DefinitionJson.Serialize(
+            route with { OwnerWorkspaceId = Owner }))!.AsObject();
+
+        Assert.False(shared.ContainsKey("ownerWorkspaceId"));
+        Assert.True(owned.ContainsKey("ownerWorkspaceId"));
+        var restored = Assert.IsType<NetworkConnectionProfile>(DefinitionJson.Deserialize(
+            NetworkConnectionProfile.Kind,
+            owned.ToJsonString()));
+        Assert.Equal(Owner, restored.OwnerWorkspaceId);
     }
 
     private static ConnectionProfile Local(string id) =>

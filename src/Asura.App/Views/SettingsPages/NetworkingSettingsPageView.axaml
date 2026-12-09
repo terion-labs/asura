@@ -10,15 +10,16 @@
     xmlns:icons="using:FluentIcons.Avalonia">
   <!--
     Two things live here: the route every workspace uses unless it says
-    otherwise, and the saved routes any workspace can be offered. Editing a
-    route is a dialog, like every other definition editor, so the page stays a
-    page.
+    otherwise, and the saved routes any workspace can be offered. A route
+    saved for one workspace only is kept in that workspace's Network settings,
+    and the list here names the workspaces that have one. Editing a route is a
+    dialog, like every other definition editor, so the page stays a page.
   -->
   <StackPanel Classes="SettingsPage">
       <components:ErrorNoticesView DataContext="{Binding ErrorNotices}" />
     <components:SettingsPageHeader
         Heading="Networking"
-        Description="Send workspace traffic through a saved proxy or VPN. Routes are shared by all workspaces; each workspace follows the default below or chooses its own." />
+        Description="Send workspace traffic through a saved proxy or VPN. Each workspace follows the default below or chooses its own route." />
 
     <controls:SettingsGroup
         Heading="Default for workspaces"
@@ -115,7 +116,7 @@
 
     <controls:SettingsGroup
         Heading="Routes"
-        Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Saved proxies and VPNs, shared by all workspaces. Credentials stay in {0}.'}">
+        Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Saved proxies and VPNs every workspace can be offered. Credentials stay in {0}.'}">
 
       <!-- The status line shows only while there is one and no error
            notice stands in for it. An empty wrapper would still take a
@@ -151,8 +152,11 @@
               <DataTemplate x:DataType="vm:NetworkConnectionProfileItemViewModel">
                 <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Detail}">
                   <controls:ListItem.ContextMenu>
-                    <ContextMenu>
+                    <!-- Move to Workspace lists the workspaces as they are
+                         when the menu opens. -->
+                    <ContextMenu Opening="OnProfileMenuOpening">
                       <MenuItem Header="Edit…" Click="OnEditProfileClick" />
+                      <MenuItem Header="Move to Workspace" Tag="MoveToWorkspace" />
                       <Separator />
                       <MenuItem Header="Delete…" Click="OnDeleteProfileClick" />
                     </ContextMenu>
@@ -200,6 +204,29 @@
             </StackPanel>
           </Border>
       </StackPanel>
+    </controls:SettingsGroup>
+    <!-- Where the routes this list leaves out are: each name leads to that
+         workspace's Network settings. -->
+    <controls:SettingsGroup IsVisible="{Binding HasWorkspacesWithOwnRoutes}">
+      <controls:SettingRow
+          Label="Workspaces with their own routes"
+          Description="These keep routes only they can use. Open a workspace’s Network settings to see them.">
+        <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnRoutes}">
+          <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+              <WrapPanel HorizontalAlignment="Right" />
+            </ItemsPanelTemplate>
+          </ItemsControl.ItemsPanel>
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+              <Button
+                  Classes="TextButton Accent"
+                  Content="{Binding Name}"
+                  AutomationProperties.Name="{Binding AccessibleName}" />
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </controls:SettingRow>
     </controls:SettingsGroup>
   </StackPanel>
 </UserControl>

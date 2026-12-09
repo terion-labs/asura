@@ -163,8 +163,8 @@ public interface IDefinitionCatalog
                 "This catalog cannot store application network settings.")));
 
     /// <summary>
-    /// Moves a saved connection into one workspace, or back to every
-    /// workspace when <paramref name="owner"/> is null. Saving a connection
+    /// Moves a saved connection or route into one workspace, or back to
+    /// every workspace when <paramref name="owner"/> is null. Saving one
     /// never changes who owns it; this does. Returns null on success.
     /// </summary>
     ValueTask<DefinitionStoreError?> SetConnectionOwnerAsync(

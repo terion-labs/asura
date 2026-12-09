@@ -1610,7 +1610,7 @@
               <controls:Callout Glyph="Shield" Text="{Binding SecretVaultStatus}" />
               <controls:SettingsGroup Heading="New connection credential">
                 <controls:LabeledField x:Name="SecretConnectionField" Classes="FormRow" Label="Connection">
-                  <ComboBox x:Name="SecretConnectionPicker" ItemsSource="{Binding EveryTerminalConnection}" PlaceholderText="Choose a connection">
+                  <ComboBox x:Name="SecretConnectionPicker" ItemsSource="{Binding SharedTerminalConnections}" PlaceholderText="Choose a connection">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
@@ -1635,7 +1635,7 @@
               </controls:SettingsGroup>
               <controls:SettingsGroup Heading="New file-provider credential">
                 <controls:LabeledField x:Name="SecretFileProviderField" Classes="FormRow" Label="File provider">
-                  <ComboBox x:Name="SecretFileProviderPicker" ItemsSource="{Binding FileProviderDefinitions}" PlaceholderText="Choose a file provider">
+                  <ComboBox x:Name="SecretFileProviderPicker" ItemsSource="{Binding SharedFileProviderDefinitions}" PlaceholderText="Choose a file provider">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
@@ -1659,14 +1659,19 @@
                 </Grid>
               </controls:SettingsGroup>
               <!-- Credentials are stored from the forms above; – removes the
-                   selected one, as its context menu and Delete do. -->
-              <controls:SettingsGroup Heading="Saved credentials">
+                   selected one, as its context menu and Delete do. The page
+                   covers what every workspace shares: a credential for a
+                   workspace's own connection or route is listed in that
+                   workspace's settings, named in the group below. -->
+              <controls:SettingsGroup
+                  Heading="Saved credentials"
+                  Description="For the connections, routes and providers every workspace shares.">
                 <Panel>
-                  <StackPanel IsVisible="{Binding !HasNoSecrets}">
+                  <StackPanel IsVisible="{Binding !HasNoSharedSecrets}">
                     <ListBox
                         x:Name="SecretList"
                         Classes="Rows Separated"
-                        ItemsSource="{Binding Secrets}"
+                        ItemsSource="{Binding SharedSecrets}"
                         AutomationProperties.Name="Stored credentials">
                       <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:SecretMetadataViewModel">
@@ -1707,11 +1712,34 @@
                   </StackPanel>
                   <controls:StateOverlay
                       Margin="{controls:Inset Xl}"
-                      IsVisible="{Binding HasNoSecrets}"
+                      IsVisible="{Binding HasNoSharedSecrets}"
                       Kind="Empty"
                       Heading="No stored credentials"
                       Body="Saved credentials appear here." />
                 </Panel>
+              </controls:SettingsGroup>
+              <!-- Where the credentials this list leaves out are: each name
+                   leads to that workspace's Connections tab. -->
+              <controls:SettingsGroup IsVisible="{Binding HasWorkspacesWithOwnSecrets}">
+                <controls:SettingRow
+                    Label="Workspaces with their own credentials"
+                    Description="Credentials for a workspace’s own connections and routes are listed in its settings.">
+                  <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnSecrets}">
+                    <ItemsControl.ItemsPanel>
+                      <ItemsPanelTemplate>
+                        <WrapPanel HorizontalAlignment="Right" />
+                      </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate x:DataType="vm:WorkspaceSettingsLink">
+                        <Button
+                            Classes="TextButton Accent"
+                            Content="{Binding Name}"
+                            AutomationProperties.Name="{Binding AccessibleName}" />
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                </controls:SettingRow>
               </controls:SettingsGroup>
             </StackPanel>
 

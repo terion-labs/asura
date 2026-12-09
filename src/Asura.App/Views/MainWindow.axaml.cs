@@ -1063,6 +1063,60 @@ public sealed partial class MainWindow : Window
     }
 
     /// <summary>
+    /// A workspace's Connections tab lists its credentials, so showing the
+    /// tab reads the vault, as opening Security &amp; Secrets does.
+    /// </summary>
+    private async void OnWorkspaceCredentialsRequested(object? sender, EventArgs e)
+    {
+        _ = sender;
+        _ = e;
+        try
+        {
+            await ViewModel.RefreshSecretsAsync(_lifetime.Token);
+        }
+        catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
+        {
+        }
+    }
+
+    /// <summary>
+    /// Add Route… on a workspace's Network tab: the Networking page's editor,
+    /// and what it saves belongs to that workspace.
+    /// </summary>
+    private async void OnAddWorkspaceRouteRequested(object? sender, WorkspaceId workspace) =>
+        await NetworkConnectionEditorDialog.AddAsync(
+            ViewModel.NetworkSettings,
+            workspace,
+            DialogOwnerFor(sender));
+
+    private async void OnEditWorkspaceRouteRequested(object? sender, NetworkConnectionId route)
+    {
+        if (ViewModel.NetworkSettings.Find(route) is { } item)
+        {
+            await NetworkConnectionEditorDialog.EditAsync(
+                ViewModel.NetworkSettings,
+                item,
+                DialogOwnerFor(sender));
+        }
+    }
+
+    private async void OnDeleteWorkspaceRouteRequested(object? sender, NetworkConnectionId route)
+    {
+        var owner = DialogOwnerFor(sender);
+        _ = await ViewModel.ChangeWorkspaceRouteAsync(
+            route,
+            item => new(NetworkConnectionEditorDialog.DeleteAsync(ViewModel.NetworkSettings, item, owner)));
+    }
+
+    private async void OnShareWorkspaceRouteRequested(object? sender, NetworkConnectionId route)
+    {
+        _ = sender;
+        _ = await ViewModel.ChangeWorkspaceRouteAsync(
+            route,
+            item => ViewModel.NetworkSettings.MoveProfileAsync(item, owner: null, _lifetime.Token));
+    }
+
+    /// <summary>
     /// Fills a shared connection's Move to Workspace with the workspaces as
     /// they are now. With no workspace to move to, the item is left out
     /// instead of opening empty.

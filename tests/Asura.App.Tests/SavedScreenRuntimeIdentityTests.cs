@@ -1559,6 +1559,76 @@ public sealed class SavedScreenRuntimeIdentityTests
         }
     }
 
+    /// <summary>
+    /// Recents follow the connections a workspace lists. A session over a
+    /// connection another workspace keeps to itself is left out of the list
+    /// and of search until its workspace is in front; one over a shared
+    /// connection, or over a connection since deleted, is listed everywhere.
+    /// Nothing is dropped from the history itself.
+    /// </summary>
+    [Fact]
+    public async Task Recent_sessions_follow_the_connections_the_workspace_in_front_lists()
+    {
+        var shared = LocalConnection("recents-shared", "Shared");
+        var first = WorkspaceOver(shared, "recents-first", "First");
+        var second = WorkspaceOver(shared, "recents-second", "Second");
+        var own = LocalConnection("recents-own", "First only") with { OwnerWorkspaceId = first.Id };
+        var now = DateTimeOffset.UtcNow;
+        RecentSessionRecord Record(string id, DefinitionKey source, int minutesAgo) => new(
+            new SessionId(id),
+            source,
+            PanelKind.Terminal,
+            $"Needle {id}",
+            now.AddMinutes(-minutesAgo),
+            now.AddMinutes(-minutesAgo + 1),
+            RecentSessionOutcome.GracefullyClosed);
+        var ownSession = new SessionId("recent-own");
+        var store = new MemoryRecentSessionStore(
+            Record("recent-shared", shared.Key, 30),
+            Record(ownSession.Value, own.Key, 20),
+            Record("recent-deleted", new DefinitionKey(ConnectionProfile.Kind, "recents-deleted"), 10));
+        using var viewModel = CreateViewModel(
+            new DefinitionCatalogSnapshot(
+                [Store(shared), Store(own)],
+                [],
+                [],
+                [Store(first), Store(second)],
+                [], [], [], [], []),
+            new EmptyFileClients(),
+            recentSessionHistory: new RecentSessionHistory(store));
+        await viewModel.FlushRecentSessionHistoryAsync(CancellationToken.None);
+
+        string[] Searched()
+        {
+            viewModel.LauncherSearchQuery = "Needle";
+            string[] found = [.. viewModel.LauncherSearchResults
+                .Select(result => result.Target)
+                .OfType<LauncherSearchTarget.RecentSession>()
+                .Select(target => target.Id.Value)
+                .Order(StringComparer.Ordinal)];
+            viewModel.LauncherSearchQuery = string.Empty;
+            return found;
+        }
+
+        // No workspace in front: only what every workspace shares.
+        Assert.Equal(3, viewModel.HistorySessions.Count);
+        Assert.DoesNotContain(viewModel.RecentSessions, item => item.SessionId == ownSession);
+        Assert.Equal(2, viewModel.FilteredHistorySessions.Count);
+        Assert.Equal(["recent-deleted", "recent-shared"], Searched());
+
+        Assert.True(await viewModel.OpenWorkspaceAsync(first.Id));
+        Assert.Contains(viewModel.RecentSessions, item => item.SessionId == ownSession);
+        Assert.Contains(viewModel.FilteredHistorySessions, item => item.SessionId == ownSession);
+        Assert.Equal(["recent-deleted", "recent-own", "recent-shared"], Searched());
+
+        Assert.True(await viewModel.OpenWorkspaceAsync(second.Id));
+        Assert.DoesNotContain(viewModel.RecentSessions, item => item.SessionId == ownSession);
+        Assert.DoesNotContain(viewModel.FilteredHistorySessions, item => item.SessionId == ownSession);
+        Assert.Equal(["recent-deleted", "recent-shared"], Searched());
+        // Export All and Clear still cover it.
+        Assert.Contains(viewModel.HistorySessions, item => item.SessionId == ownSession);
+    }
+
     [Fact]
     public async Task Full_history_and_unified_search_include_records_older_than_launcher_preview()
     {

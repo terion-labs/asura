@@ -96,9 +96,9 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
     /// <summary>
     /// Deletes a saved workspace and holds it, and its place in the rail, for
     /// Undo. Running tabs of an open workspace, an isolated workspace's
-    /// isolate and the workspace's own connections are not touched; the
-    /// notice says so. The connections are listed as shared until Undo gives
-    /// them their workspace back.
+    /// isolate and the workspace's own connections and routes are not
+    /// touched; the notice says so. They are listed as shared until Undo
+    /// gives them their workspace back.
     /// </summary>
     public async ValueTask<DefinitionStoreResult<Unit>> DeleteWorkspaceAsync(
         WorkspaceId id,
@@ -117,18 +117,20 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
             .OrderBy(item => item.Value.SortOrder)
             .Select(item => item.Value.Id)
             .ToArray();
-        var owned = OwnedConnectionCount(snapshot, id);
+        var ownedConnections = OwnedConnectionCount(snapshot, id);
+        var ownedRoutes = snapshot.NetworkConnections.Count(item => item.Value.OwnerWorkspaceId == id);
+        string[] owned =
+        [
+            .. new[] { Counted(ownedConnections, "connection"), Counted(ownedRoutes, "route") }.OfType<string>(),
+        ];
         var detail = string.Join(
             " ",
             new[]
             {
                 isOpen ? "Its open tabs keep running until they close." : null,
-                owned switch
-                {
-                    0 => null,
-                    1 => "Its connection is now shared by all workspaces.",
-                    _ => $"Its {owned} connections are now shared by all workspaces.",
-                },
+                owned.Length == 0
+                    ? null
+                    : $"Its {string.Join(" and ", owned)} {(ownedConnections + ownedRoutes == 1 ? "is" : "are")} now shared by all workspaces.",
                 stored.Value.IsIsolated
                     ? "Its isolate and installed packages are kept; remove them with the platform runtime."
                     : null,
@@ -419,6 +421,14 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         OnPropertyChanged(nameof(HasPending));
         OnPropertyChanged(nameof(CanUndo));
     }
+
+    /// <summary>"connection", "3 connections", or nothing for none.</summary>
+    private static string? Counted(int count, string noun) => count switch
+    {
+        0 => null,
+        1 => noun,
+        _ => $"{count} {noun}s",
+    };
 
     private static int OwnedConnectionCount(DefinitionCatalogSnapshot snapshot, WorkspaceId workspace) =>
         snapshot.Connections.Count(item => item.Value.OwnerWorkspaceId == workspace)

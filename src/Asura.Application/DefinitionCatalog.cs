@@ -680,6 +680,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _networkConnections,
+            incoming => KeptOwner(Snapshot.NetworkConnections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateNetworkConnection,
             cancellationToken);
 
@@ -997,7 +1001,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
 
         var networkPolicyDependency = ValidateNetworkPolicyDependencies(
-            definition.NetworkOverride);
+            definition.NetworkOverride,
+            definition.Id);
         if (networkPolicyDependency is not null)
         {
             return networkPolicyDependency;
@@ -1259,7 +1264,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     }
 
     private DefinitionStoreError? ValidateNetworkConnection(NetworkConnectionProfile definition) =>
-        ValidateName(Snapshot.NetworkConnections, definition);
+        ValidateName(Snapshot.NetworkConnections, definition)
+        ?? ValidateOwnership(Snapshot.NetworkConnections, definition);
 
     private DefinitionStoreError? ValidateApplicationNetworkSettings(
         ApplicationNetworkSettings definition)
@@ -1269,33 +1275,67 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             return Invalid("Asura's network settings are damaged and can't be read.");
         }
 
-        return ValidateNetworkPolicyDependencies(definition.Policy);
+        return ValidateNetworkPolicyDependencies(definition.Policy, workspace: null);
     }
 
-    private DefinitionStoreError? ValidateNetworkPolicyDependencies(NetworkPolicy? policy)
+    /// <summary>
+    /// A policy can only offer routes its holder can use: the default, the
+    /// shared ones; a workspace, those and its own.
+    /// </summary>
+    private DefinitionStoreError? ValidateNetworkPolicyDependencies(
+        NetworkPolicy? policy,
+        WorkspaceId? workspace)
     {
         if (policy is null)
         {
             return null;
         }
 
-        var knownIds = Snapshot.NetworkConnections
-            .Select(item => item.Value.Id)
-            .ToHashSet();
-        return policy.Connections.Any(id => !knownIds.Contains(id))
-            ? new DefinitionStoreError(
-                DefinitionStoreErrorCode.DependencyConflict,
-                "The network settings use a route that no longer exists. Choose another route.")
-            : null;
+        var routes = Snapshot.NetworkConnections.ToDictionary(item => item.Value.Id, item => item.Value);
+        foreach (var id in policy.Connections)
+        {
+            if (!routes.TryGetValue(id, out var route))
+            {
+                return new DefinitionStoreError(
+                    DefinitionStoreErrorCode.DependencyConflict,
+                    "The network settings use a route that no longer exists. Choose another route.");
+            }
+
+            if (!Snapshot.IsVisibleIn(route, workspace))
+            {
+                return new DefinitionStoreError(
+                    DefinitionStoreErrorCode.DependencyConflict,
+                    $"Only the “{OwnerName(route)}” workspace can use the route “{route.Name}”. Choose another route, or share “{route.Name}” with all workspaces.");
+            }
+        }
+
+        return null;
     }
 
+    private string OwnerName(IWorkspaceOwned definition) =>
+        Snapshot.Workspaces.First(item => item.Value.Id == Snapshot.OwnerOf(definition)).Value.Name;
+
+    /// <summary>
+    /// Whether a policy still needs a route. The default offers every shared
+    /// route without listing any, so it needs only the one it sends traffic
+    /// through; a workspace lists the routes it offers and needs each.
+    /// </summary>
     private bool IsNetworkPolicyDependency(string connectionId) =>
+        IsDefaultRoute(connectionId) || WorkspaceOffering(connectionId, except: null) is not null;
+
+    private bool IsDefaultRoute(string connectionId) =>
         Snapshot.ApplicationNetworkSettings.Any(item =>
-            item.Value.Policy.Connections.Any(id =>
-                string.Equals(id.Value, connectionId, StringComparison.Ordinal)))
-        || Snapshot.Workspaces.Any(item =>
-            item.Value.NetworkOverride?.Connections.Any(id =>
-                string.Equals(id.Value, connectionId, StringComparison.Ordinal)) == true);
+            item.Value.Policy is { IsEnabled: true, SelectedConnectionId: { } selected }
+            && string.Equals(selected.Value, connectionId, StringComparison.Ordinal));
+
+    /// <summary>A workspace, other than <paramref name="except"/>, whose own settings offer the route.</summary>
+    private WorkspaceDefinition? WorkspaceOffering(string connectionId, WorkspaceId? except) =>
+        Snapshot.Workspaces
+            .Select(item => item.Value)
+            .FirstOrDefault(workspace =>
+                workspace.Id != except
+                && workspace.NetworkOverride?.Connections.Any(id =>
+                    string.Equals(id.Value, connectionId, StringComparison.Ordinal)) == true);
 
     private static DefinitionStoreError? ValidateName<TDefinition>(
         IReadOnlyList<StoredDefinition<TDefinition>> definitions,
@@ -1843,9 +1883,9 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     }
 
     /// <summary>
-    /// Moves a saved connection into one workspace, or back to all of them.
-    /// This is the only way an existing connection changes owner: saving one
-    /// keeps the owner it is stored with.
+    /// Moves a saved connection or route into one workspace, or back to all
+    /// of them. This is the only way an existing one changes owner: saving
+    /// one keeps the owner it is stored with.
     /// </summary>
     public async ValueTask<DefinitionStoreError?> SetConnectionOwnerAsync(
         DefinitionKey key,
@@ -1896,9 +1936,20 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                         static (connection, to) => connection with { OwnerWorkspaceId = to },
                         cancellationToken)
                     .ConfigureAwait(false),
+                var kind when kind == NetworkConnectionProfile.Kind =>
+                    ValidateRouteMove(key, owner)
+                    ?? await MoveAsync(
+                            Snapshot.NetworkConnections,
+                            _networkConnections,
+                            key,
+                            owner,
+                            static (route, to) => route with { OwnerWorkspaceId = to },
+                            cancellationToken,
+                            noun: "route")
+                        .ConfigureAwait(false),
                 _ => new(
                     DefinitionStoreErrorCode.UnsupportedKind,
-                    "Only connections can belong to a workspace."),
+                    "Only connections and routes can belong to a workspace."),
             };
         }
         finally
@@ -1913,7 +1964,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         DefinitionKey key,
         WorkspaceId? owner,
         Func<TDefinition, WorkspaceId?, TDefinition> withOwner,
-        CancellationToken cancellationToken)
+        CancellationToken cancellationToken,
+        string noun = "connection")
         where TDefinition : IDurableDefinition, IWorkspaceOwned
     {
         var stored = definitions.FirstOrDefault(item => item.Value.Key == key);
@@ -1921,7 +1973,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         {
             return new(
                 DefinitionStoreErrorCode.NotFound,
-                "That connection no longer exists.");
+                $"That {noun} no longer exists.");
         }
 
         if (stored.Value.OwnerWorkspaceId == owner)
@@ -1930,7 +1982,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
 
         var moved = withOwner(stored.Value, owner);
-        if (ValidateRoute(moved) is { } unreachable)
+        if (ValidateThrough(moved) is { } unreachable)
         {
             return unreachable;
         }
@@ -1968,6 +2020,35 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     }
 
     /// <summary>
+    /// A route given to one workspace has to leave everyone else free of it:
+    /// it can't be the route the default sends traffic through, and no other
+    /// workspace's own settings can offer it. Sharing a route never strands
+    /// anyone.
+    /// </summary>
+    private DefinitionStoreError? ValidateRouteMove(DefinitionKey key, WorkspaceId? owner)
+    {
+        if (owner is not { } target
+            || Snapshot.NetworkConnections.FirstOrDefault(item => item.Value.Key == key)
+                is not { Value: { } route })
+        {
+            return null;
+        }
+
+        if (IsDefaultRoute(key.Value))
+        {
+            return new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                $"“{route.Name}” is the default route. Choose another default in Settings › Networking first.");
+        }
+
+        return WorkspaceOffering(key.Value, except: target) is { } other
+            ? new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                $"The “{other.Name}” workspace offers “{route.Name}”. Deselect it in that workspace's Network settings first.")
+            : null;
+    }
+
+    /// <summary>
     /// The owner a save writes. Ownership has one writer, the move above, so
     /// an editor that rebuilds a connection from its fields can't drop or
     /// change it; only a connection being created takes the owner it arrives
@@ -1997,14 +2078,14 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                 "That workspace no longer exists, so nothing can be added to it.");
         }
 
-        return ValidateRoute(definition);
+        return ValidateThrough(definition);
     }
 
     /// <summary>
     /// A connection that goes through another one must be able to reach it:
     /// the other is shared, or belongs to the same workspace.
     /// </summary>
-    private DefinitionStoreError? ValidateRoute(IWorkspaceOwned definition)
+    private DefinitionStoreError? ValidateThrough(IWorkspaceOwned definition)
     {
         if (Through(definition) is not { } throughId
             || Snapshot.Connections.FirstOrDefault(item => item.Value.Id == throughId)

@@ -188,6 +188,13 @@
           DeleteConnectionRequested="OnDeleteConnectionClick"
           MoveConnectionRequested="OnMoveConnectionRequested"
           SharedConnectionsRequested="OnManageConnectionsClick"
+          CredentialsRequested="OnWorkspaceCredentialsRequested"
+          EditCredentialRequested="OnEditSecretClick"
+          DeleteCredentialRequested="OnDeleteSecretClick"
+          AddRouteRequested="OnAddWorkspaceRouteRequested"
+          EditRouteRequested="OnEditWorkspaceRouteRequested"
+          DeleteRouteRequested="OnDeleteWorkspaceRouteRequested"
+          ShareRouteRequested="OnShareWorkspaceRouteRequested"
           SaveRequested="OnWorkspaceEditorSaveRequested"
           CancelRequested="OnWorkspaceEditorCancelRequested" />
     </DataTemplate>

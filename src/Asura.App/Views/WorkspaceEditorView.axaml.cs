@@ -30,6 +30,9 @@ public sealed partial class WorkspaceEditorView : UserControl
         SettingsView.FollowListSelection(
             this.FindControl<ListBox>("OwnConnectionList")!,
             this.FindControl<Button>("DeleteOwnConnectionButton")!);
+        SettingsView.FollowListSelection(
+            this.FindControl<ListBox>("OwnCredentialList")!,
+            this.FindControl<Button>("DeleteOwnCredentialButton")!);
     }
 
     public WorkspaceEditorView(WorkspaceEditorViewModel editor)
@@ -92,6 +95,32 @@ public sealed partial class WorkspaceEditorView : UserControl
     /// </summary>
     public event EventHandler<RoutedEventArgs>? SharedConnectionsRequested;
 
+    /// <summary>
+    /// Asks for this workspace's credentials to be read from the vault. The
+    /// Connections tab lists them, and reading the vault can ask the system
+    /// for permission, so it waits until that tab is the one on show.
+    /// </summary>
+    public event EventHandler? CredentialsRequested;
+
+    /// <summary>
+    /// Edit and delete act on the credential the sender carries as its data,
+    /// as the same requests from Security &amp; Secrets do.
+    /// </summary>
+    public event EventHandler<RoutedEventArgs>? EditCredentialRequested;
+
+    public event EventHandler<RoutedEventArgs>? DeleteCredentialRequested;
+
+    /// <summary>Asks for a new route that belongs to this workspace.</summary>
+    public event EventHandler<WorkspaceId>? AddRouteRequested;
+
+    /// <summary>Edit and delete name one of this workspace's own routes.</summary>
+    public event EventHandler<NetworkConnectionId>? EditRouteRequested;
+
+    public event EventHandler<NetworkConnectionId>? DeleteRouteRequested;
+
+    /// <summary>Asks to hand one of this workspace's routes to every workspace.</summary>
+    public event EventHandler<NetworkConnectionId>? ShareRouteRequested;
+
     public WorkspaceEditorViewModel? Editor => DataContext as WorkspaceEditorViewModel;
 
     public bool FocusInitialControl() =>
@@ -138,6 +167,64 @@ public sealed partial class WorkspaceEditorView : UserControl
     private void OnManageSharedConnectionsClick(object? sender, RoutedEventArgs e) =>
         SharedConnectionsRequested?.Invoke(sender, e);
 
+    private void OnEditOwnCredentialClick(object? sender, RoutedEventArgs e) =>
+        EditCredentialRequested?.Invoke(sender, e);
+
+    private void OnDeleteOwnCredentialClick(object? sender, RoutedEventArgs e) =>
+        DeleteCredentialRequested?.Invoke(sender, e);
+
+    private void OnAddOwnRouteClick(object? sender, RoutedEventArgs e)
+    {
+        _ = e;
+        if (Editor is { CanHaveOwnRoutes: true } editor)
+        {
+            AddRouteRequested?.Invoke(sender, editor.Id);
+        }
+    }
+
+    private void OnEditOwnRouteClick(object? sender, RoutedEventArgs e)
+    {
+        _ = e;
+        if (OwnRoute(sender) is { } route)
+        {
+            EditRouteRequested?.Invoke(sender, route.Id);
+        }
+    }
+
+    private void OnDeleteOwnRouteClick(object? sender, RoutedEventArgs e)
+    {
+        _ = e;
+        if (OwnRoute(sender) is { } route)
+        {
+            DeleteRouteRequested?.Invoke(sender, route.Id);
+        }
+    }
+
+    private void OnShareOwnRouteClick(object? sender, RoutedEventArgs e)
+    {
+        _ = e;
+        if (OwnRoute(sender) is { } route)
+        {
+            ShareRouteRequested?.Invoke(sender, route.Id);
+        }
+    }
+
+    /// <summary>A shared route is changed on its own page, so its row has no menu.</summary>
+    private void OnRouteMenuOpening(object? sender, CancelEventArgs e)
+    {
+        if (sender is ContextMenu menu
+            && (menu.DataContext ?? menu.PlacementTarget?.DataContext)
+                is not NetworkPolicyConnectionOptionViewModel { IsOwn: true })
+        {
+            e.Cancel = true;
+        }
+    }
+
+    private static NetworkPolicyConnectionOptionViewModel? OwnRoute(object? sender) =>
+        sender is Control { DataContext: NetworkPolicyConnectionOptionViewModel { IsOwn: true } route }
+            ? route
+            : null;
+
     /// <summary>A double-click on a row edits it, as Edit… on the row does.</summary>
     private void OnOwnConnectionListDoubleTapped(object? sender, TappedEventArgs e)
     {
@@ -167,6 +254,7 @@ public sealed partial class WorkspaceEditorView : UserControl
         _observedEditor?.PropertyChanged += OnEditorPropertyChanged;
 
         ConfigurePickers();
+        RequestCredentialsWhenShown();
         // After the binding pass, not during DataContextChanged: the entry
         // list's ItemsSource has not delivered the new editor's entries yet, so
         // selecting the first entry now is coerced back to nothing — which is
@@ -320,6 +408,15 @@ public sealed partial class WorkspaceEditorView : UserControl
         {
             // Each tab opens at its top, wherever the one before it was left.
             this.FindControl<ScrollViewer>("DetailScroll")!.Offset = default;
+            RequestCredentialsWhenShown();
+        }
+    }
+
+    private void RequestCredentialsWhenShown()
+    {
+        if (Editor is { IsConnectionsSection: true, CanHaveOwnConnections: true })
+        {
+            CredentialsRequested?.Invoke(this, EventArgs.Empty);
         }
     }
 
