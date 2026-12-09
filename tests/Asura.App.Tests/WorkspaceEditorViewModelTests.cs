@@ -425,36 +425,6 @@ public sealed class WorkspaceEditorViewModelTests
     }
 
     /// <summary>
-    /// The rail is how you move between workspaces, so the one you are editing
-    /// has to be in it — including the one that does not exist yet.
-    /// </summary>
-    [Fact]
-    public void The_rail_marks_the_open_workspace_and_includes_an_unsaved_one()
-    {
-        var other = new WorkspaceDefinition(
-            new WorkspaceId("other"),
-            WorkspaceDefinition.CurrentSchemaVersion,
-            "Other",
-            null,
-            null,
-            [new WorkspaceEntry.ScreenReference(new WorkspaceEntryId("e"), new ScreenId("s"))]);
-        using var saved = new WorkspaceEditorViewModel(Workspace([]), 3, [], [], []);
-        using var unsaved = WorkspaceEditorViewModel.CreateNew([], [], []);
-
-        saved.SetPeers([Workspace([]), other]);
-        unsaved.SetPeers([Workspace([]), other]);
-
-        Assert.Equal(2, saved.PeerCount);
-        Assert.Single(saved.Peers, peer => peer.IsCurrent);
-        Assert.Equal(saved.Id, saved.Peers.Single(peer => peer.IsCurrent).Id);
-        Assert.Equal("1 screen", saved.Peers.Single(peer => peer.Id == other.Id).Summary);
-        Assert.Equal("Empty", saved.Peers.Single(peer => peer.Id == saved.Id).Summary);
-
-        Assert.Equal(3, unsaved.PeerCount);
-        Assert.Equal(unsaved.Id, unsaved.Peers.Single(peer => peer.IsCurrent).Id);
-    }
-
-    /// <summary>
     /// A tab row has to say two things the name does not: what it opens, and
     /// whether editing it elsewhere changes this workspace.
     /// </summary>
@@ -940,6 +910,58 @@ public sealed class WorkspaceEditorViewModelTests
     }
 
     /// <summary>
+    /// Connections sits between Tabs and Network, and what it lists is saved
+    /// on its own: receiving the list is not an edit to the workspace.
+    /// </summary>
+    [Fact]
+    public void The_connections_tab_lists_what_only_this_workspace_has_without_dirtying_it()
+    {
+        using var editor = new WorkspaceEditorViewModel(Workspace([]), 4, [], [], []);
+        var changed = new List<string?>();
+        editor.PropertyChanged += (_, e) => changed.Add(e.PropertyName);
+
+        editor.SelectedSectionIndex = 2;
+        Assert.True(editor.IsConnectionsSection);
+        Assert.Equal("Connections", WorkspaceEditorViewModel.SectionTitle(editor.SelectedSection));
+        Assert.True(editor.CanHaveOwnConnections);
+        Assert.True(editor.ShowNoOwnConnections);
+        Assert.Equal("No connection is shared yet.", editor.SharedConnectionsSummary);
+
+        var row = new LauncherConnectionViewModel(
+            new ConnectionId("client-shell"), 1, "Client shell", "SSH", "ops@client", "Ready", true, []);
+        editor.ApplyConnections(new([row], SharedCount: 3));
+
+        Assert.Same(row, Assert.Single(editor.OwnConnections));
+        Assert.False(editor.ShowNoOwnConnections);
+        Assert.Equal(
+            "3 connections are shared by all workspaces, this one included.",
+            editor.SharedConnectionsSummary);
+        Assert.Contains(nameof(WorkspaceEditorViewModel.OwnConnections), changed, StringComparer.Ordinal);
+        Assert.False(editor.IsDirty);
+
+        // The credentials stored for them arrive the same way, once the
+        // vault has been read.
+        Assert.False(editor.HasOwnCredentials);
+        var credential = new SecretMetadataViewModel(
+            new SecretRef("secret.client-shell"),
+            "Client shell password",
+            nameof(SecretKind.Password),
+            "Connection",
+            "Never",
+            "Never",
+            new SecretScope(SecretScopeKind.Connection, "client-shell"),
+            "Used by: Client shell",
+            1,
+            new WorkspaceId("client"));
+        editor.ApplyConnections(new([row], SharedCount: 3) { Credentials = [credential] });
+
+        Assert.Same(credential, Assert.Single(editor.OwnCredentials));
+        Assert.True(editor.HasOwnCredentials);
+        Assert.Contains(nameof(WorkspaceEditorViewModel.HasOwnCredentials), changed, StringComparer.Ordinal);
+        Assert.False(editor.IsDirty);
+    }
+
+    /// <summary>
     /// The footer names what stops a save from any tab, so it also has to
     /// lead to the tab that holds it.
     /// </summary>
@@ -1151,6 +1173,86 @@ public sealed class WorkspaceEditorViewModelTests
 
     private static string AbsoluteHostPath(string leaf) =>
         Path.Combine(Path.GetTempPath(), "asura-editor", leaf);
+
+    /// <summary>
+    /// A connection saved while the editor is open, on its Connections tab
+    /// or anywhere else, becomes a choice for its tabs without reopening it.
+    /// The lists grow in place: a picker already on screen keeps its list
+    /// and its selection, and the draft is not touched.
+    /// </summary>
+    [Fact]
+    public void A_connection_saved_while_the_editor_is_open_joins_what_its_tabs_choose_from()
+    {
+        var layout = Layout("layout", "left", "right");
+        var local = LocalConnection("local");
+        var workspace = Workspace(
+        [
+            new WorkspaceEntry.Tab(
+                new WorkspaceEntryId("tab"),
+                "Tab",
+                layout.Id,
+                [
+                    TerminalPanel("terminal", "left", local.Id),
+                    new ScreenPanelDefinition(
+                        new ScreenPanelId("browser"),
+                        new LayoutSlotId("right"),
+                        ScreenPanelKind.Browser,
+                        "Browser",
+                        local.Id,
+                        PanelStartupBehavior.None),
+                ]),
+        ]);
+        using var editor = new WorkspaceEditorViewModel(workspace, 4, [local], [], [layout]);
+        var options = editor.ConnectionOptions;
+        var tab = editor.Entries.Single().Tab!;
+        var terminal = tab.Panels.Single(panel => panel.IsTerminal);
+        var browser = tab.Panels.Single(panel => !panel.IsTerminal);
+        var browserOptions = browser.ApplicableConnectionOptions;
+        var selected = terminal.SelectedConnection;
+
+        var bastion = new ConnectionProfile(
+            new ConnectionId("bastion"),
+            ConnectionProfile.CurrentSchemaVersion,
+            "Bastion",
+            new ConnectionEndpoint.Ssh("bastion.example.test", username: "ops"),
+            new ConnectionAuthentication.SshAgent(),
+            ConnectionStartup.Default,
+            ConnectionKeepAlive.Disabled,
+            SshHostKeyPolicy.Strict);
+        var files = new FileProviderProfile(
+            new FileProviderProfileId("files.client"),
+            FileProviderProfile.CurrentSchemaVersion,
+            "Client files",
+            new FileProviderConfiguration.Local("/tmp"));
+        var cluster = new KubernetesConnectionProfile(
+            new KubernetesConnectionProfileId("cluster.client"),
+            KubernetesConnectionProfile.CurrentSchemaVersion,
+            "Client cluster",
+            "/tmp/config",
+            "production");
+        editor.ApplyConnectionCatalog([local, bastion], [files], [cluster]);
+
+        Assert.Same(options, editor.ConnectionOptions);
+        Assert.Equal(
+            ["Bastion", "Local"],
+            editor.ConnectionOptions.Select(option => option.Name),
+            StringComparer.Ordinal);
+        Assert.Same(options, terminal.ApplicableConnectionOptions);
+        Assert.Same(browserOptions, browser.ApplicableConnectionOptions);
+        Assert.Contains(browser.ApplicableConnectionOptions, option => option.Id == bastion.Id);
+        Assert.Contains(editor.FileProviderOptions, option => option.Id == files.Id);
+        Assert.Same(editor.FileProviderOptions, terminal.FileProviderOptions);
+        Assert.Contains(terminal.KubernetesOptions, option => option.Id == cluster.Id);
+        Assert.Same(selected, terminal.SelectedConnection);
+        Assert.False(editor.IsDirty);
+
+        // Applying the same catalog again adds nothing twice.
+        editor.ApplyConnectionCatalog([local, bastion], [files], [cluster]);
+        Assert.Equal(2, editor.ConnectionOptions.Count);
+        Assert.Equal(2, browser.ApplicableConnectionOptions.Count);
+
+        Assert.True(editor.AddConnection(bastion.Id).IsSuccess);
+    }
 
     private static ConnectionProfile LocalConnection(string id) => new(
         new ConnectionId(id),

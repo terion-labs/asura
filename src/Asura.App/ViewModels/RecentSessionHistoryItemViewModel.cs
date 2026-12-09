@@ -9,7 +9,8 @@ public sealed record RecentSessionHistoryItemViewModel(
     bool CanOpen,
     DateTimeOffset ObservedAt,
     string? SourceTransport = null,
-    string? SourceEndpoint = null)
+    string? SourceEndpoint = null,
+    bool IsListed = true)
 {
     public SessionId SessionId => Record.SessionId;
 
@@ -90,6 +91,7 @@ public sealed record RecentSessionHistoryItemViewModel(
         other is not null
         && SessionId == other.SessionId
         && CanOpen == other.CanOpen
+        && IsListed == other.IsListed
         && string.Equals(Title, other.Title, StringComparison.Ordinal)
         && string.Equals(Endpoint, other.Endpoint, StringComparison.Ordinal)
         && string.Equals(SourceKind, other.SourceKind, StringComparison.Ordinal)

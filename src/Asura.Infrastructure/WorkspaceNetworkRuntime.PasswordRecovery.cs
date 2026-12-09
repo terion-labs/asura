@@ -57,7 +57,10 @@ public sealed partial class WorkspaceNetworkRuntime
                 NetworkConnectionConfiguration.OpenVpn vpn => new NetworkConnectionConfiguration.OpenVpn(vpn.ConfigurationSecret, vpn.Username),
                 _ => throw new InvalidOperationException("The selected connection has no replaceable password."),
             };
-            var retryProfile = new NetworkConnectionProfile(selected.Id, selected.SchemaVersion, selected.Name, configuration);
+            var retryProfile = new NetworkConnectionProfile(selected.Id, selected.SchemaVersion, selected.Name, configuration)
+            {
+                OwnerWorkspaceId = selected.OwnerWorkspaceId,
+            };
             var retryUpdate = new WorkspaceNetworkPolicyUpdate(update.Policy,
                 [.. update.Connections.Select(connection => connection.Id == selected.Id ? retryProfile : connection)]);
             result = await ApplyAttemptAsync(retryUpdate, progress, cancellationToken, material).ConfigureAwait(false);

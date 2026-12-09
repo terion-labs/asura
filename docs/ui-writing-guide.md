@@ -95,6 +95,8 @@ Use one word for each concept everywhere.
 | layout | The grid of slots a screen places its panels in, edited in the Layout Designer | grid, arrangement |
 | panel | One tool inside a tab, such as a terminal or a browser | pane (except in Settings), widget, adapter |
 | connection | A saved way to reach a host, database, cluster, or file store: something a tab or panel opens | target, profile, endpoint |
+| shared connection | A connection every workspace lists, managed in Settings › Connections | global connection, app connection |
+| a workspace's own connection | A connection only that workspace lists, managed on the Connections tab of its Workspace Settings; the group is headed "This workspace only" | private connection, scoped connection, local connection |
 | route | A saved proxy or VPN that workspace traffic goes through; "Direct" is going without one | network connection, tunnel, profile |
 | definition | Never in UI text. Name the thing instead: workspace, screen, layout, connection | definition(s) |
 | Sign In, Sign Out | Account and credential flows | Log In, Login |

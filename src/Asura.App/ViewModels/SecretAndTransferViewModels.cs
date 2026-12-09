@@ -16,7 +16,8 @@ public sealed record SecretMetadataViewModel(
     string LastUsed,
     SecretScope SecretScope,
     string Dependencies,
-    int DependencyCount);
+    int DependencyCount,
+    WorkspaceId? Workspace = null);
 
 public sealed class FileTransferItemViewModel : ObservableObject
 {

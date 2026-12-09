@@ -267,7 +267,11 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _connections,
-            ValidateConnectionName,
+            incoming => KeptOwner(Snapshot.Connections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
+            ValidateConnection,
             cancellationToken);
 
     public async ValueTask<DefinitionStoreResult<StoredDefinition<LayoutDefinition>>> SaveLayoutAsync(
@@ -584,6 +588,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _fileProviderProfiles,
+            incoming => KeptOwner(Snapshot.FileProviderProfiles, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateFileProviderProfile,
             cancellationToken);
 
@@ -636,8 +644,16 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             KubernetesConnectionProfile definition,
             long? expectedRevision,
             CancellationToken cancellationToken) =>
-        SaveValidatedAsync(definition, expectedRevision, _kubernetesConnections,
-            ValidateKubernetesConnection, cancellationToken);
+        SaveValidatedAsync(
+            definition,
+            expectedRevision,
+            _kubernetesConnections,
+            incoming => KeptOwner(Snapshot.KubernetesConnections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
+            ValidateKubernetesConnection,
+            cancellationToken);
 
     public ValueTask<DefinitionStoreResult<StoredDefinition<DatabaseConnectionProfile>>>
         SaveDatabaseConnectionAsync(
@@ -648,6 +664,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _databaseConnections,
+            incoming => KeptOwner(Snapshot.DatabaseConnections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateDatabaseConnection,
             cancellationToken);
 
@@ -660,6 +680,10 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             definition,
             expectedRevision,
             _networkConnections,
+            incoming => KeptOwner(Snapshot.NetworkConnections, incoming) is var owner
+                && owner == incoming.OwnerWorkspaceId
+                    ? incoming
+                    : incoming with { OwnerWorkspaceId = owner },
             ValidateNetworkConnection,
             cancellationToken);
 
@@ -802,10 +826,30 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
     }
 
+    private ValueTask<DefinitionStoreResult<StoredDefinition<TDefinition>>> SaveValidatedAsync<TDefinition>(
+        TDefinition definition,
+        long? expectedRevision,
+        IDefinitionRepository<TDefinition> repository,
+        Func<TDefinition, DefinitionStoreError?> validate,
+        CancellationToken cancellationToken)
+        where TDefinition : IDurableDefinition =>
+        SaveValidatedAsync(
+            definition,
+            expectedRevision,
+            repository,
+            static incoming => incoming,
+            validate,
+            cancellationToken);
+
+    /// <param name="prepare">
+    /// Runs under the mutation gate, before validation, so it can settle what
+    /// the stored copy decides rather than the caller.
+    /// </param>
     private async ValueTask<DefinitionStoreResult<StoredDefinition<TDefinition>>> SaveValidatedAsync<TDefinition>(
         TDefinition definition,
         long? expectedRevision,
         IDefinitionRepository<TDefinition> repository,
+        Func<TDefinition, TDefinition> prepare,
         Func<TDefinition, DefinitionStoreError?> validate,
         CancellationToken cancellationToken)
         where TDefinition : IDurableDefinition
@@ -814,6 +858,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         await _mutationGate.WaitAsync(cancellationToken).ConfigureAwait(false);
         try
         {
+            definition = prepare(definition);
             var error = validate(definition);
             if (error is not null)
             {
@@ -845,8 +890,9 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
     }
 
-    private DefinitionStoreError? ValidateConnectionName(ConnectionProfile definition) =>
-        ValidateName(Snapshot.Connections, definition);
+    private DefinitionStoreError? ValidateConnection(ConnectionProfile definition) =>
+        ValidateName(Snapshot.Connections, definition)
+        ?? ValidateOwnership(Snapshot.Connections, definition);
 
     private DefinitionStoreError? ValidateThemeName(ThemePreference definition) =>
         ValidateName(Snapshot.Themes, definition);
@@ -955,7 +1001,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         }
 
         var networkPolicyDependency = ValidateNetworkPolicyDependencies(
-            definition.NetworkOverride);
+            definition.NetworkOverride,
+            definition.Id);
         if (networkPolicyDependency is not null)
         {
             return networkPolicyDependency;
@@ -1098,7 +1145,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
 
     private DefinitionStoreError? ValidateFileProviderProfile(FileProviderProfile definition)
     {
-        var duplicate = ValidateName(Snapshot.FileProviderProfiles, definition);
+        var duplicate = ValidateName(Snapshot.FileProviderProfiles, definition)
+            ?? ValidateOwnership(Snapshot.FileProviderProfiles, definition);
         if (duplicate is not null)
         {
             return duplicate;
@@ -1167,7 +1215,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
 
     private DefinitionStoreError? ValidateKubernetesConnection(KubernetesConnectionProfile definition)
     {
-        var duplicate = ValidateName(Snapshot.KubernetesConnections, definition);
+        var duplicate = ValidateName(Snapshot.KubernetesConnections, definition)
+            ?? ValidateOwnership(Snapshot.KubernetesConnections, definition);
         if (duplicate is not null)
         {
             return duplicate;
@@ -1193,7 +1242,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     private DefinitionStoreError? ValidateDatabaseConnection(
         DatabaseConnectionProfile definition)
     {
-        var duplicate = ValidateName(Snapshot.DatabaseConnections, definition);
+        var duplicate = ValidateName(Snapshot.DatabaseConnections, definition)
+            ?? ValidateOwnership(Snapshot.DatabaseConnections, definition);
         if (duplicate is not null)
         {
             return duplicate;
@@ -1214,7 +1264,8 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     }
 
     private DefinitionStoreError? ValidateNetworkConnection(NetworkConnectionProfile definition) =>
-        ValidateName(Snapshot.NetworkConnections, definition);
+        ValidateName(Snapshot.NetworkConnections, definition)
+        ?? ValidateOwnership(Snapshot.NetworkConnections, definition);
 
     private DefinitionStoreError? ValidateApplicationNetworkSettings(
         ApplicationNetworkSettings definition)
@@ -1224,33 +1275,67 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             return Invalid("Asura's network settings are damaged and can't be read.");
         }
 
-        return ValidateNetworkPolicyDependencies(definition.Policy);
+        return ValidateNetworkPolicyDependencies(definition.Policy, workspace: null);
     }
 
-    private DefinitionStoreError? ValidateNetworkPolicyDependencies(NetworkPolicy? policy)
+    /// <summary>
+    /// A policy can only offer routes its holder can use: the default, the
+    /// shared ones; a workspace, those and its own.
+    /// </summary>
+    private DefinitionStoreError? ValidateNetworkPolicyDependencies(
+        NetworkPolicy? policy,
+        WorkspaceId? workspace)
     {
         if (policy is null)
         {
             return null;
         }
 
-        var knownIds = Snapshot.NetworkConnections
-            .Select(item => item.Value.Id)
-            .ToHashSet();
-        return policy.Connections.Any(id => !knownIds.Contains(id))
-            ? new DefinitionStoreError(
-                DefinitionStoreErrorCode.DependencyConflict,
-                "The network settings use a route that no longer exists. Choose another route.")
-            : null;
+        var routes = Snapshot.NetworkConnections.ToDictionary(item => item.Value.Id, item => item.Value);
+        foreach (var id in policy.Connections)
+        {
+            if (!routes.TryGetValue(id, out var route))
+            {
+                return new DefinitionStoreError(
+                    DefinitionStoreErrorCode.DependencyConflict,
+                    "The network settings use a route that no longer exists. Choose another route.");
+            }
+
+            if (!Snapshot.IsVisibleIn(route, workspace))
+            {
+                return new DefinitionStoreError(
+                    DefinitionStoreErrorCode.DependencyConflict,
+                    $"Only the “{OwnerName(route)}” workspace can use the route “{route.Name}”. Choose another route, or share “{route.Name}” with all workspaces.");
+            }
+        }
+
+        return null;
     }
 
+    private string OwnerName(IWorkspaceOwned definition) =>
+        Snapshot.Workspaces.First(item => item.Value.Id == Snapshot.OwnerOf(definition)).Value.Name;
+
+    /// <summary>
+    /// Whether a policy still needs a route. The default offers every shared
+    /// route without listing any, so it needs only the one it sends traffic
+    /// through; a workspace lists the routes it offers and needs each.
+    /// </summary>
     private bool IsNetworkPolicyDependency(string connectionId) =>
+        IsDefaultRoute(connectionId) || WorkspaceOffering(connectionId, except: null) is not null;
+
+    private bool IsDefaultRoute(string connectionId) =>
         Snapshot.ApplicationNetworkSettings.Any(item =>
-            item.Value.Policy.Connections.Any(id =>
-                string.Equals(id.Value, connectionId, StringComparison.Ordinal)))
-        || Snapshot.Workspaces.Any(item =>
-            item.Value.NetworkOverride?.Connections.Any(id =>
-                string.Equals(id.Value, connectionId, StringComparison.Ordinal)) == true);
+            item.Value.Policy is { IsEnabled: true, SelectedConnectionId: { } selected }
+            && string.Equals(selected.Value, connectionId, StringComparison.Ordinal));
+
+    /// <summary>A workspace, other than <paramref name="except"/>, whose own settings offer the route.</summary>
+    private WorkspaceDefinition? WorkspaceOffering(string connectionId, WorkspaceId? except) =>
+        Snapshot.Workspaces
+            .Select(item => item.Value)
+            .FirstOrDefault(workspace =>
+                workspace.Id != except
+                && workspace.NetworkOverride?.Connections.Any(id =>
+                    string.Equals(id.Value, connectionId, StringComparison.Ordinal)) == true);
 
     private static DefinitionStoreError? ValidateName<TDefinition>(
         IReadOnlyList<StoredDefinition<TDefinition>> definitions,
@@ -1796,6 +1881,242 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             browserProfileOverride: WorkspaceBrowserProfileMode.Isolated);
         return new FirstRunDefinitions(connection, layout, screen, workspace);
     }
+
+    /// <summary>
+    /// Moves a saved connection or route into one workspace, or back to all
+    /// of them. This is the only way an existing one changes owner: saving
+    /// one keeps the owner it is stored with.
+    /// </summary>
+    public async ValueTask<DefinitionStoreError?> SetConnectionOwnerAsync(
+        DefinitionKey key,
+        WorkspaceId? owner,
+        CancellationToken cancellationToken)
+    {
+        await _mutationGate.WaitAsync(cancellationToken).ConfigureAwait(false);
+        try
+        {
+            if (owner is { } target && Snapshot.Workspaces.All(item => item.Value.Id != target))
+            {
+                return new(
+                    DefinitionStoreErrorCode.NotFound,
+                    "That workspace no longer exists.");
+            }
+
+            return key.Kind switch
+            {
+                var kind when kind == ConnectionProfile.Kind => await MoveAsync(
+                        Snapshot.Connections,
+                        _connections,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == FileProviderProfile.Kind => await MoveAsync(
+                        Snapshot.FileProviderProfiles,
+                        _fileProviderProfiles,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == DatabaseConnectionProfile.Kind => await MoveAsync(
+                        Snapshot.DatabaseConnections,
+                        _databaseConnections,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == KubernetesConnectionProfile.Kind => await MoveAsync(
+                        Snapshot.KubernetesConnections,
+                        _kubernetesConnections,
+                        key,
+                        owner,
+                        static (connection, to) => connection with { OwnerWorkspaceId = to },
+                        cancellationToken)
+                    .ConfigureAwait(false),
+                var kind when kind == NetworkConnectionProfile.Kind =>
+                    ValidateRouteMove(key, owner)
+                    ?? await MoveAsync(
+                            Snapshot.NetworkConnections,
+                            _networkConnections,
+                            key,
+                            owner,
+                            static (route, to) => route with { OwnerWorkspaceId = to },
+                            cancellationToken,
+                            noun: "route")
+                        .ConfigureAwait(false),
+                _ => new(
+                    DefinitionStoreErrorCode.UnsupportedKind,
+                    "Only connections and routes can belong to a workspace."),
+            };
+        }
+        finally
+        {
+            _mutationGate.Release();
+        }
+    }
+
+    private async ValueTask<DefinitionStoreError?> MoveAsync<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        IDefinitionRepository<TDefinition> repository,
+        DefinitionKey key,
+        WorkspaceId? owner,
+        Func<TDefinition, WorkspaceId?, TDefinition> withOwner,
+        CancellationToken cancellationToken,
+        string noun = "connection")
+        where TDefinition : IDurableDefinition, IWorkspaceOwned
+    {
+        var stored = definitions.FirstOrDefault(item => item.Value.Key == key);
+        if (stored is null)
+        {
+            return new(
+                DefinitionStoreErrorCode.NotFound,
+                $"That {noun} no longer exists.");
+        }
+
+        if (stored.Value.OwnerWorkspaceId == owner)
+        {
+            return null;
+        }
+
+        var moved = withOwner(stored.Value, owner);
+        if (ValidateThrough(moved) is { } unreachable)
+        {
+            return unreachable;
+        }
+
+        // A connection that others go through has to stay where each of them
+        // can still reach it.
+        if (owner is { } target
+            && moved is ConnectionProfile connection
+            && SavedConnections()
+                .FirstOrDefault(other =>
+                    Through(other.Connection) == connection.Id
+                    && Snapshot.OwnerOf(other.Connection) != target)
+                is { Name: { } dependent })
+        {
+            return new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                $"“{dependent}” connects through this one, so it has to stay where “{dependent}” can use it. Move “{dependent}” first.");
+        }
+
+        var saved = await repository.SaveAsync(moved, stored.Revision, cancellationToken)
+            .ConfigureAwait(false);
+        if (!saved.IsSuccess)
+        {
+            return saved.Error;
+        }
+
+        var refreshed = await RefreshCoreAsync(cancellationToken).ConfigureAwait(false);
+        if (!refreshed.IsSuccess)
+        {
+            return refreshed.Error;
+        }
+
+        Changed?.Invoke(this, EventArgs.Empty);
+        return null;
+    }
+
+    /// <summary>
+    /// A route given to one workspace has to leave everyone else free of it:
+    /// it can't be the route the default sends traffic through, and no other
+    /// workspace's own settings can offer it. Sharing a route never strands
+    /// anyone.
+    /// </summary>
+    private DefinitionStoreError? ValidateRouteMove(DefinitionKey key, WorkspaceId? owner)
+    {
+        if (owner is not { } target
+            || Snapshot.NetworkConnections.FirstOrDefault(item => item.Value.Key == key)
+                is not { Value: { } route })
+        {
+            return null;
+        }
+
+        if (IsDefaultRoute(key.Value))
+        {
+            return new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                $"“{route.Name}” is the default route. Choose another default in Settings › Networking first.");
+        }
+
+        return WorkspaceOffering(key.Value, except: target) is { } other
+            ? new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                $"The “{other.Name}” workspace offers “{route.Name}”. Deselect it in that workspace's Network settings first.")
+            : null;
+    }
+
+    /// <summary>
+    /// The owner a save writes. Ownership has one writer, the move above, so
+    /// an editor that rebuilds a connection from its fields can't drop or
+    /// change it; only a connection being created takes the owner it arrives
+    /// with.
+    /// </summary>
+    private static WorkspaceId? KeptOwner<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        TDefinition incoming)
+        where TDefinition : IDurableDefinition, IWorkspaceOwned =>
+        definitions.FirstOrDefault(item => item.Value.Key == incoming.Key) is { } stored
+            ? stored.Value.OwnerWorkspaceId
+            : incoming.OwnerWorkspaceId;
+
+    private DefinitionStoreError? ValidateOwnership<TDefinition>(
+        IReadOnlyList<StoredDefinition<TDefinition>> definitions,
+        TDefinition definition)
+        where TDefinition : IDurableDefinition, IWorkspaceOwned
+    {
+        // A stored connection may outlive its workspace and read as shared; a
+        // new one must not be created for a workspace that isn't there.
+        if (definition.OwnerWorkspaceId is not null
+            && Snapshot.OwnerOf(definition) is null
+            && definitions.All(item => item.Value.Key != definition.Key))
+        {
+            return new(
+                DefinitionStoreErrorCode.DependencyConflict,
+                "That workspace no longer exists, so nothing can be added to it.");
+        }
+
+        return ValidateThrough(definition);
+    }
+
+    /// <summary>
+    /// A connection that goes through another one must be able to reach it:
+    /// the other is shared, or belongs to the same workspace.
+    /// </summary>
+    private DefinitionStoreError? ValidateThrough(IWorkspaceOwned definition)
+    {
+        if (Through(definition) is not { } throughId
+            || Snapshot.Connections.FirstOrDefault(item => item.Value.Id == throughId)
+                is not { } through
+            || Snapshot.IsVisibleIn(through.Value, Snapshot.OwnerOf(definition)))
+        {
+            return null;
+        }
+
+        var owner = Snapshot.OwnerOf(through.Value);
+        var workspace = Snapshot.Workspaces.First(item => item.Value.Id == owner).Value.Name;
+        return new(
+            DefinitionStoreErrorCode.DependencyConflict,
+            $"This connects through “{through.Value.Name}”, which only the “{workspace}” workspace can use. Move “{through.Value.Name}” first, or choose another connection.");
+    }
+
+    private IEnumerable<(string Name, IWorkspaceOwned Connection)> SavedConnections() =>
+        Snapshot.Connections.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value))
+            .Concat(Snapshot.FileProviderProfiles.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value)))
+            .Concat(Snapshot.DatabaseConnections.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value)))
+            .Concat(Snapshot.KubernetesConnections.Select(item => (item.Value.Name, (IWorkspaceOwned)item.Value)));
+
+    /// <summary>The saved connection this one connects through, if it has one.</summary>
+    private static ConnectionId? Through(IWorkspaceOwned connection) => connection switch
+    {
+        ConnectionProfile profile => profile.HostConnectionId,
+        FileProviderProfile { Configuration: FileProviderConfiguration.Sftp sftp } => sftp.ConnectionId,
+        DatabaseConnectionProfile database => database.TunnelConnectionId,
+        KubernetesConnectionProfile kubernetes => kubernetes.TunnelConnectionId,
+        _ => null,
+    };
 
     private static DefinitionStoreError MissingWorkspaceDependency(string kind) =>
         new(

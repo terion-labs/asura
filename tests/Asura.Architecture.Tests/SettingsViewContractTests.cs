@@ -22,6 +22,7 @@ public sealed class SettingsViewContractTests
             ["DeleteBrowserProfileRequested"] = "OnDeleteBrowserProfileClick",
             ["ClearKeybindingPrefixRequested"] = "OnClearKeybindingPrefixClick",
             ["CloneKeybindingPresetRequested"] = "OnCloneKeybindingPresetClick",
+            ["ConnectionMenuOpening"] = "OnConnectionMenuOpening",
             ["CreateAiProviderSecretRequested"] = "OnCreateAiProviderSecretClick",
             ["CreateConnectionSecretRequested"] = "OnCreateConnectionSecretClick",
             ["CreateFileProviderSecretRequested"] = "OnCreateFileProviderSecretClick",
@@ -992,6 +993,27 @@ public sealed class SettingsViewContractTests
             Assert.False(string.IsNullOrWhiteSpace(
                 AttributeValue(FindNamedElement(root, picker), "PlaceholderText")));
         }
+
+        // The page covers what every workspace shares, so its pickers and
+        // its list read the shared connections, providers and credentials.
+        // Bound to what the workspace in front sees, they would change with
+        // whichever workspace happened to be open; a workspace's own
+        // credentials are in its settings, which the page links to.
+        Assert.Equal(
+            "{Binding SharedTerminalConnections}",
+            AttributeValue(FindNamedElement(root, "SecretConnectionPicker"), "ItemsSource"));
+        Assert.Equal(
+            "{Binding SharedFileProviderDefinitions}",
+            AttributeValue(FindNamedElement(root, "SecretFileProviderPicker"), "ItemsSource"));
+        Assert.Equal(
+            "{Binding SharedSecrets}",
+            AttributeValue(FindNamedElement(root, "SecretList"), "ItemsSource"));
+        Assert.Contains(
+            root.Descendants(),
+            element => string.Equals(
+                AttributeValue(element, "ItemsSource"),
+                "{Binding WorkspacesWithOwnSecrets}",
+                StringComparison.Ordinal));
 
         var handlers = File.ReadAllText(Path.Combine(
             ApplicationViews.RepositoryRoot,

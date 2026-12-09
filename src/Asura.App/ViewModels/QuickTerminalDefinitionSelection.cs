@@ -22,7 +22,8 @@ internal sealed record QuickTerminalDefinitionSelection(
     public static QuickTerminalDefinitionSelection Resolve(DefinitionCatalogSnapshot snapshot)
     {
         ArgumentNullException.ThrowIfNull(snapshot);
-        var connection = snapshot.Connections
+        // The Quick Terminal belongs to no workspace: shared connections only.
+        var connection = snapshot.VisibleIn(workspace: null).Connections
             .Where(item => item.Value.Endpoint is ConnectionEndpoint.Local)
             .OrderByDescending(item => item.Value.Id == BuiltInLocalConnectionId)
             .ThenBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)

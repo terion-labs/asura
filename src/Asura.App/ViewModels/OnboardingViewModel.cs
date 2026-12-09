@@ -42,7 +42,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
         IUiThreadDispatcher? uiThreadDispatcher = null)
         : this(
             progressStore,
-            () => catalog?.Snapshot.Connections
+            () => catalog?.Snapshot.VisibleIn(workspace: null).Connections
                 .Select(item => item.Value)
                 .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local),
             connectionRuntime,

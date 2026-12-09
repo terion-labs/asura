@@ -27,8 +27,11 @@ public sealed record NetworkConnectionProfileItemViewModel(
 }
 
 /// <summary>
-/// Owns the reusable connection profiles and the application default policy. Runtime
-/// connection state belongs to the workspace network coordinator, not this editor.
+/// Owns the saved routes and the application default policy. A route is
+/// shared by every workspace or belongs to one; the page lists the shared
+/// ones, and a workspace's Network settings reach its own through the same
+/// editor. Runtime connection state belongs to the workspace network
+/// coordinator, not this editor.
 /// </summary>
 public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
 {
@@ -38,6 +41,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     private readonly Dictionary<NetworkCredentialTarget, PendingNetworkCredential>
         _pendingCredentials = [];
     private NetworkConnectionProfileEditorViewModel? _profileEditor;
+    private WorkspaceId? _newProfileOwner;
     private NetworkPolicyEditorViewModel _policy;
     private long? _policyRevision;
     private string _applicationSettingsName;
@@ -70,7 +74,31 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         ApplyCatalog(_catalog.Snapshot);
     }
 
+    /// <summary>The routes every workspace can be offered.</summary>
     public ObservableCollection<NetworkConnectionProfileItemViewModel> Profiles { get; } = [];
+
+    /// <summary>
+    /// The workspaces that have routes of their own, which the list above
+    /// leaves out. Each leads to that workspace's Network settings.
+    /// </summary>
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnRoutes
+    {
+        get;
+        private set
+        {
+            if (!field.SequenceEqual(value))
+            {
+                field = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(HasWorkspacesWithOwnRoutes));
+            }
+        }
+    } = [];
+
+    public bool HasWorkspacesWithOwnRoutes => WorkspacesWithOwnRoutes.Count > 0;
+
+    /// <summary>The workspaces a shared route can be moved to, in name order.</summary>
+    public IReadOnlyList<WorkspaceSettingsLink> MoveTargets { get; private set; } = [];
 
     /// <summary>
     /// The workspaces that keep network settings of their own, so the
@@ -274,7 +302,11 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         private set => SetProperty(ref _hasError, value);
     }
 
-    public void BeginCreateProfile()
+    /// <summary>
+    /// Opens a draft for a new route. With an <paramref name="owner"/> the
+    /// route is saved for that workspace only; without one it is shared.
+    /// </summary>
+    public void BeginCreateProfile(WorkspaceId? owner = null)
     {
         ThrowIfDisposed();
         if (IsTestingProfile)
@@ -289,8 +321,45 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             return;
         }
 
+        _newProfileOwner = owner;
         ProfileEditor = new();
         ClearStatus();
+    }
+
+    /// <summary>
+    /// A saved route by id, shared or a workspace's own, as the list rows
+    /// describe one. Edit, delete and move take this.
+    /// </summary>
+    public NetworkConnectionProfileItemViewModel? Find(NetworkConnectionId id) =>
+        _catalog.Snapshot.NetworkConnections.FirstOrDefault(item => item.Value.Id == id) is { } stored
+            ? Describe(stored, usage: string.Empty)
+            : null;
+
+    /// <summary>
+    /// Gives a route to one workspace, or back to all of them when
+    /// <paramref name="owner"/> is null.
+    /// </summary>
+    public async ValueTask<bool> MoveProfileAsync(
+        NetworkConnectionProfileItemViewModel item,
+        WorkspaceId? owner,
+        CancellationToken cancellationToken)
+    {
+        ThrowIfDisposed();
+        ArgumentNullException.ThrowIfNull(item);
+        var error = await _catalog.SetConnectionOwnerAsync(
+            new DefinitionKey(NetworkConnectionProfile.Kind, item.Id.Value),
+            owner,
+            cancellationToken);
+        if (error is not null)
+        {
+            return Fail(error.Message);
+        }
+
+        ApplyCatalog(_catalog.Snapshot);
+        Succeed(MoveTargets.FirstOrDefault(target => target.Id == owner) is { } workspace
+            ? $"“{item.Name}” now belongs to the “{workspace.Name}” workspace."
+            : $"“{item.Name}” is now shared by all workspaces.");
+        return true;
     }
 
     public async ValueTask BeginEditProfileAsync(
@@ -410,6 +479,13 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                 "network.connection.save.refused",
                 exception,
                 "Asura can’t save the route with these settings. Check each value, then save again."));
+        }
+
+        // Only a new route takes an owner from here; the catalog keeps the
+        // one an existing route is stored with.
+        if (ProfileEditor.IsNew && _newProfileOwner is { } owner)
+        {
+            request = request with { Profile = request.Profile with { OwnerWorkspaceId = owner } };
         }
 
         var original = _catalog.Snapshot.NetworkConnections
@@ -673,7 +749,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         {
             policy = NetworkPolicyResolver.ResolveApplication(
                 Policy.CreatePolicy(),
-                [.. _catalog.Snapshot.NetworkConnections.Select(item => item.Value)]);
+                _catalog.Snapshot.RoutesIn(workspace: null));
         }
         catch (InvalidOperationException exception)
         {
@@ -722,7 +798,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         var settings = snapshot.ApplicationNetworkSettings.SingleOrDefault(item =>
             item.Value.Id == ApplicationNetworkSettings.DefaultId)?.Value
             ?? ApplicationNetworkSettings.Default;
-        var connections = snapshot.NetworkConnections.Select(item => item.Value).ToArray();
+        var connections = snapshot.RoutesIn(workspace: null);
         Policy = new(
             connections,
             NetworkPolicyResolver.ResolveApplication(settings.Policy, connections),
@@ -748,11 +824,27 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
             StringComparison.Ordinal);
 
         var workspaces = snapshot.Workspaces.Select(item => item.Value).ToArray();
-        ReplaceProfiles(snapshot.NetworkConnections, settings.Policy, workspaces);
+
+        // The default chooses among the shared routes, and the page lists
+        // those; a workspace's own are reached from its Network settings.
+        var shared = snapshot.RoutesIn(workspace: null);
+        ReplaceProfiles(snapshot.VisibleIn(workspace: null).NetworkConnections, settings.Policy, workspaces);
         WorkspacesWithOwnSettings = WorkspaceSettingsLink.For(
             workspaces,
             WorkspaceSettingsSection.Network,
             workspace => workspace.NetworkOverride is not null);
+        var owners = snapshot.NetworkConnections
+            .Select(item => snapshot.OwnerOf(item.Value))
+            .OfType<WorkspaceId>()
+            .ToHashSet();
+        WorkspacesWithOwnRoutes = WorkspaceSettingsLink.For(
+            workspaces,
+            WorkspaceSettingsSection.Network,
+            workspace => owners.Contains(workspace.Id));
+        MoveTargets = WorkspaceSettingsLink.For(
+            workspaces,
+            WorkspaceSettingsSection.Network,
+            static _ => true);
         if (policyRevisionChanged || profilesChanged)
         {
             // A route being saved as it changes keeps whatever was chosen
@@ -762,9 +854,9 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
                 && Policy.IsValid;
             var policy = NetworkPolicyResolver.ResolveApplication(
                 preserveDraft ? Policy.CreatePolicy() : settings.Policy,
-                [.. snapshot.NetworkConnections.Select(item => item.Value)]);
+                shared);
             Policy = new(
-                [.. snapshot.NetworkConnections.Select(item => item.Value)],
+                shared,
                 policy,
                 isDirty: preserveDraft);
         }
@@ -990,13 +1082,7 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     {
         var projected = profiles
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
-            .Select(item => new NetworkConnectionProfileItemViewModel(
-                item.Value.Id,
-                item.Revision,
-                item.Value.Name,
-                item.Value.ConnectionKind,
-                NetworkConnectionPresentation.Summary(item.Value.Configuration),
-                RouteUsage(item.Value.Id, defaultPolicy, workspaces)))
+            .Select(item => Describe(item, RouteUsage(item.Value.Id, defaultPolicy, workspaces)))
             .ToArray();
         if (Profiles.SequenceEqual(projected))
         {
@@ -1012,6 +1098,17 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(HasProfiles));
         OnPropertyChanged(nameof(HasNoProfiles));
     }
+
+    private static NetworkConnectionProfileItemViewModel Describe(
+        StoredDefinition<NetworkConnectionProfile> stored,
+        string usage) =>
+        new(
+            stored.Value.Id,
+            stored.Revision,
+            stored.Value.Name,
+            stored.Value.ConnectionKind,
+            NetworkConnectionPresentation.Summary(stored.Value.Configuration),
+            usage);
 
     /// <summary>
     /// Who sends traffic through a route: the default every workspace follows,
@@ -1170,21 +1267,8 @@ public sealed class NetworkSettingsViewModel : ObservableObject, IDisposable
     }
 
     private static HashSet<SecretRef> CredentialReferences(
-        NetworkConnectionConfiguration configuration) => configuration switch
-        {
-            NetworkConnectionConfiguration.Proxy proxy => Set(proxy.PasswordSecret),
-            NetworkConnectionConfiguration.WireGuard wireGuard =>
-                [wireGuard.ConfigurationSecret],
-            NetworkConnectionConfiguration.OpenVpn openVpn =>
-                Set(openVpn.ConfigurationSecret, openVpn.PasswordSecret),
-            NetworkConnectionConfiguration.AnyConnect anyConnect =>
-                Set(anyConnect.PasswordSecret, anyConnect.ClientCertificateSecret),
-            NetworkConnectionConfiguration.Tailscale tailscale => Set(tailscale.AuthKeySecret),
-            _ => throw new ArgumentOutOfRangeException(nameof(configuration)),
-        };
-
-    private static HashSet<SecretRef> Set(params SecretRef?[] references) =>
-        [.. references.OfType<SecretRef>()];
+        NetworkConnectionConfiguration configuration) =>
+        SecretDefinitionReferences.Of(configuration);
 
     private static SecretScope NetworkCredentialScope(NetworkConnectionId ownerId) =>
         new(SecretScopeKind.NetworkConnection, ownerId.Value);

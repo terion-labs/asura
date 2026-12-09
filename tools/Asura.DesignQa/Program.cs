@@ -83,6 +83,7 @@ internal static class Program
         "settings-networking-editor",
         "settings-workspace-editor-isolated",
         "settings-workspace-editor-networking",
+        "settings-workspace-editor-connections",
         "settings-workspace-editor-ai",
         "settings-terminal",
         "settings-terminal-light",
@@ -96,6 +97,7 @@ internal static class Program
         "settings-agent",
         "settings-mcp",
         "settings-secrets",
+        "settings-secrets-full",
         "settings-diagnostics",
         "settings-about",
         "overlay-command-palette",
@@ -380,6 +382,9 @@ internal sealed class QaApplication : Avalonia.Application
             vm => vm.ShowSettings(SettingsPage.Mcp),
             PrepareCapture: ScrollSettingsToMcp),
         new("settings-secrets", vm => vm.ShowSettings(SettingsPage.Secrets)),
+        // The whole page: the shared credentials under the forms, and the
+        // workspaces that keep credentials of their own.
+        new("settings-secrets-full", vm => vm.ShowSettings(SettingsPage.Secrets), Height: 1420),
         // With the page's own sections bound, as the product binds them: the
         // cache and logs, the crash-recovery runs, and the bundle.
         new(
@@ -888,7 +893,7 @@ internal sealed class QaApplication : Avalonia.Application
         {
             vm.ShowSettings(SettingsPage.Workspaces);
             vm.BeginEditWorkspace(new WorkspaceId("field"));
-        }, Height: 1500),
+        }, Height: 1500, PrepareCapture: ScrollWorkspaceEditorToIsolation),
         // The Tabs tab: the workspace's tabs and the selected tab's settings.
         new("settings-workspace-editor-tabs", vm =>
         {
@@ -896,6 +901,26 @@ internal sealed class QaApplication : Avalonia.Application
             vm.BeginEditWorkspace(new WorkspaceId("operations"));
             vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Tabs;
         }, Height: 1200),
+        // The Connections tab of a workspace with connections of its own,
+        // and of one with none.
+        new(
+            "settings-workspace-editor-connections",
+            vm =>
+            {
+                vm.ShowSettings(SettingsPage.Workspaces);
+                vm.BeginEditWorkspace(new WorkspaceId("field"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Connections;
+            },
+            Height: 1200),
+        new(
+            "settings-workspace-editor-connections-empty",
+            vm =>
+            {
+                vm.ShowSettings(SettingsPage.Workspaces);
+                vm.BeginEditWorkspace(new WorkspaceId("operations"));
+                vm.WorkspaceEditor!.SelectedSection = WorkspaceSettingsSection.Connections;
+            },
+            Height: 1200),
         // The Network tab of a workspace with network settings of its own:
         // its route, kill switch, and the routes it offers.
         new(
@@ -985,12 +1010,12 @@ internal sealed class QaApplication : Avalonia.Application
             {
                 vm.ShowSettings(SettingsPage.Workspaces);
                 vm.BeginEditWorkspace(new WorkspaceId("operations"));
-                // Dirty on purpose: the rail has to carry an edit in progress
-                // with it, or it is a list you cannot use.
+                // Dirty on purpose: asking for another workspace's settings
+                // has to save the edit in progress before the editor moves.
                 vm.WorkspaceEditor!.Name = "Operations (renamed)";
             },
             Height: 1200,
-            PrepareCapture: SelectDataInTheRail),
+            PrepareCapture: SwitchTheEditorToData),
         // Keyboard focus has its own visuals; capturing it keeps the focus ring
         // reviewable instead of only reachable by hand.
         new("settings-appearance-focused", vm => vm.ShowSettings(SettingsPage.Appearance), FocusFirst: "Search settings"),
@@ -1244,6 +1269,26 @@ internal sealed class QaApplication : Avalonia.Application
         scroll.Offset = new Vector(0, section.TranslatePoint(new Point(0, 0), scroll)!.Value.Y + scroll.Offset.Y);
     }
 
+    /// <summary>
+    /// Brings the Isolation group to the top of the editor for the site's
+    /// frame, which is the Settings window's own height: the group this
+    /// route exists to show sits below it otherwise. The QA capture is tall
+    /// enough to hold the whole tab and is left as it is.
+    /// </summary>
+    private static void ScrollWorkspaceEditorToIsolation(MainWindow window)
+    {
+        if (!Program.IsWebsiteExport)
+        {
+            return;
+        }
+
+        var isolation = WorkspaceEditorWindowOf(window).GetVisualDescendants()
+            .OfType<SettingsGroup>()
+            .First(group => string.Equals(group.Heading, "Isolation", StringComparison.Ordinal));
+        var scroll = isolation.GetVisualAncestors().OfType<ScrollViewer>().First();
+        scroll.Offset = new Vector(0, isolation.TranslatePoint(new Point(0, 0), scroll)!.Value.Y + scroll.Offset.Y);
+    }
+
     /// <summary>The Settings window showing the workspace editor, where its controls are.</summary>
     private static Window WorkspaceEditorWindowOf(MainWindow window) =>
         window.IsWorkspaceEditorShown && SettingsWindow.Current is { } settings
@@ -1326,20 +1371,29 @@ internal sealed class QaApplication : Avalonia.Application
     }
 
     /// <summary>
-    /// Switches the editor to another workspace through the rail's own selection
-    /// path, so the capture shows what happens to the edit that was in progress.
+    /// Asks for another workspace's settings while one is being edited, the
+    /// way Workspace Settings… on that workspace does. The editor may move
+    /// only once the edit in progress is saved, so the route fails when the
+    /// editor did not move or the rename it left behind is gone.
     /// </summary>
-    private static void SelectDataInTheRail(MainWindow window)
+    private static void SwitchTheEditorToData(MainWindow window)
     {
-        var rail = WorkspaceEditorWindowOf(window).GetVisualDescendants()
-            .OfType<ListBox>()
-            .FirstOrDefault(list => string.Equals(list.Name, "PeerList", StringComparison.Ordinal))
-            ?? throw new InvalidOperationException("The workspace editor has no rail.");
-        rail.SelectedItem = rail.Items
-            .OfType<WorkspaceRailItemViewModel>()
-            .FirstOrDefault(peer => peer.Id == new WorkspaceId("data"))
-            ?? throw new InvalidOperationException("The rail does not list the Data workspace.");
+        var viewModel = (MainWindowViewModel)window.DataContext!;
+        var data = new WorkspaceId("data");
+        _ = window.EditWorkspaceAsync(data);
         Dispatcher.UIThread.RunJobs();
+        if (!window.IsWorkspaceEditorShown || viewModel.WorkspaceEditor?.Id != data)
+        {
+            throw new InvalidOperationException(
+                "The workspace editor did not move to the Data workspace.");
+        }
+
+        if (!viewModel.Workspaces.Any(workspace =>
+                string.Equals(workspace.Name, "Operations (renamed)", StringComparison.Ordinal)))
+        {
+            throw new InvalidOperationException(
+                "Moving the editor to another workspace lost the edit that was in progress.");
+        }
     }
 
     private static Point CenterInWindow(Control control, Window window) =>

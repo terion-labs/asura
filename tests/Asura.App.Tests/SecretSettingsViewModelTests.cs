@@ -123,6 +123,171 @@ public sealed class SecretSettingsViewModelTests
         Assert.Contains("file provider Production FTP", fixture.Errors.Single(), StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// A route, a database and a cluster name credentials as a connection
+    /// does, so theirs are counted as used and cannot be deleted from under
+    /// them either.
+    /// </summary>
+    [Fact]
+    public async Task A_credential_a_route_database_or_cluster_uses_is_kept()
+    {
+        var routePassword = new SecretRef("secret.route");
+        var databasePassword = new SecretRef("secret.database");
+        var kubeconfig = new SecretRef("secret.kubeconfig");
+        var fixture = CreateFixture(DefinitionCatalogSnapshot.Empty with
+        {
+            NetworkConnections =
+            [
+                Store(new NetworkConnectionProfile(
+                    new NetworkConnectionId("network.office"),
+                    NetworkConnectionProfile.CurrentSchemaVersion,
+                    "Office proxy",
+                    new NetworkConnectionConfiguration.Proxy(
+                        NetworkProxyProtocol.Socks5,
+                        "proxy.example.test",
+                        1080,
+                        "operator",
+                        routePassword))),
+            ],
+            DatabaseConnections =
+            [
+                Store(new DatabaseConnectionProfile(
+                    new DatabaseConnectionProfileId("database.warehouse"),
+                    DatabaseConnectionProfile.CurrentSchemaVersion,
+                    "Warehouse",
+                    "postgres",
+                    "Host=warehouse.example.test;Username=reader",
+                    passwordSecret: databasePassword)),
+            ],
+            KubernetesConnections =
+            [
+                Store(new KubernetesConnectionProfile(
+                    new KubernetesConnectionProfileId("cluster.production"),
+                    KubernetesConnectionProfile.CurrentSchemaVersion,
+                    "Production",
+                    null,
+                    "production",
+                    managedKubeconfigSecret: kubeconfig)),
+            ],
+        });
+        using var viewModel = fixture.CreateViewModel();
+        var anyOwner = new FileProviderProfileId("files.any");
+
+        Assert.False(await viewModel.DeleteAsync(Secret(routePassword, anyOwner), CancellationToken.None));
+        Assert.False(await viewModel.DeleteAsync(Secret(databasePassword, anyOwner), CancellationToken.None));
+        Assert.False(await viewModel.DeleteAsync(Secret(kubeconfig, anyOwner), CancellationToken.None));
+
+        Assert.Equal(0, fixture.Vault.DeleteCount);
+        Assert.Contains("route Office proxy", fixture.Errors[0], StringComparison.Ordinal);
+        Assert.Contains("database Warehouse", fixture.Errors[1], StringComparison.Ordinal);
+        Assert.Contains("Kubernetes connection Production", fixture.Errors[2], StringComparison.Ordinal);
+    }
+
+    /// <summary>
+    /// A credential is shared or a workspace's own as the connection or
+    /// route it was stored for is. Security &amp; Secrets lists the shared
+    /// ones and names the workspaces that keep others; editors that look a
+    /// credential up still see them all.
+    /// </summary>
+    [Fact]
+    public async Task A_credential_belongs_to_the_workspace_its_connection_or_route_does()
+    {
+        var client = new WorkspaceId("workspace.client");
+        var sharedFiles = LocalProfile("files.shared", "Shared files");
+        var clientFiles = LocalProfile("files.client", "Client files") with { OwnerWorkspaceId = client };
+        var clientRoute = new NetworkConnectionProfile(
+            new NetworkConnectionId("network.client"),
+            NetworkConnectionProfile.CurrentSchemaVersion,
+            "Client VPN",
+            new NetworkConnectionConfiguration.Proxy(NetworkProxyProtocol.Socks5, "vpn.example.test", 1080))
+        {
+            OwnerWorkspaceId = client,
+        };
+        var fixture = CreateFixture(DefinitionCatalogSnapshot.Empty with
+        {
+            Workspaces =
+            [
+                Store(new WorkspaceDefinition(
+                    client,
+                    WorkspaceDefinition.CurrentSchemaVersion,
+                    "Client",
+                    null,
+                    null,
+                    [])),
+            ],
+            FileProviderProfiles = [Store(sharedFiles), Store(clientFiles)],
+            NetworkConnections = [Store(clientRoute)],
+        });
+        fixture.Vault.Metadata =
+        [
+            Metadata("Shared password", SecretScopeKind.FileProvider, sharedFiles.Id.Value),
+            Metadata("Client password", SecretScopeKind.FileProvider, clientFiles.Id.Value),
+            Metadata("Client VPN password", SecretScopeKind.NetworkConnection, clientRoute.Id.Value),
+            Metadata("Model key", SecretScopeKind.AiProvider, "provider.any"),
+            Metadata("Left behind", SecretScopeKind.Connection, "ssh.deleted"),
+            Metadata("Chat", SecretScopeKind.WorkspaceChat, client.Value),
+        ];
+        using var viewModel = fixture.CreateViewModel();
+        var projectionChanges = 0;
+        viewModel.ProjectionChanged += (_, _) => projectionChanges++;
+
+        await viewModel.RefreshAsync(CancellationToken.None);
+
+        Assert.Equal(5, viewModel.Secrets.Count);
+        Assert.Equal(
+            ["Left behind", "Model key", "Shared password"],
+            viewModel.SharedSecrets.Select(secret => secret.Label),
+            StringComparer.Ordinal);
+        Assert.False(viewModel.HasNoSharedSecrets);
+        Assert.Equal(
+            ["Client password", "Client VPN password"],
+            viewModel.OwnedBy(client).Select(secret => secret.Label),
+            StringComparer.Ordinal);
+        Assert.Empty(viewModel.OwnedBy(new WorkspaceId("workspace.other")));
+        var link = Assert.Single(viewModel.WorkspacesWithOwnSecrets);
+        Assert.Equal("Client", link.Name);
+        Assert.Equal(WorkspaceSettingsSection.Connections, link.Section);
+        Assert.Equal(1, projectionChanges);
+
+        // Sharing the connection and the route shares their credentials;
+        // nothing is read from the vault again.
+        fixture.SetSnapshot(fixture.Catalog.Snapshot with
+        {
+            FileProviderProfiles = [Store(sharedFiles), Store(clientFiles with { OwnerWorkspaceId = null })],
+            NetworkConnections = [Store(clientRoute with { OwnerWorkspaceId = null })],
+        });
+        viewModel.ApplyCatalog();
+
+        Assert.Equal(5, viewModel.SharedSecrets.Count);
+        Assert.Empty(viewModel.OwnedBy(client));
+        Assert.False(viewModel.HasWorkspacesWithOwnSecrets);
+        Assert.Equal(2, projectionChanges);
+        Assert.Equal(1, fixture.Vault.ListCount);
+
+        // A catalog change that moves no credential republishes nothing.
+        viewModel.ApplyCatalog();
+        Assert.Equal(2, projectionChanges);
+    }
+
+    /// <summary>
+    /// A workspace that was deleted leaves its connections shared, so their
+    /// credentials are listed with the shared ones rather than nowhere.
+    /// </summary>
+    [Fact]
+    public void A_credential_whose_workspace_is_gone_is_listed_as_shared()
+    {
+        var orphan = LocalProfile("files.orphan", "Orphan") with
+        {
+            OwnerWorkspaceId = new WorkspaceId("workspace.gone"),
+        };
+        var snapshot = DefinitionCatalogSnapshot.Empty with { FileProviderProfiles = [Store(orphan)] };
+
+        Assert.Null(SecretSettingsViewModel.WorkspaceOf(
+            new SecretScope(SecretScopeKind.FileProvider, orphan.Id.Value),
+            snapshot));
+        Assert.Null(SecretSettingsViewModel.WorkspaceOf(SecretScope.Global, snapshot));
+    }
+
     [Fact]
     public void Dispose_rejects_future_vault_work()
     {
@@ -153,6 +318,15 @@ public sealed class SecretSettingsViewModelTests
         where T : IDurableDefinition =>
         new(definition, 1, DateTimeOffset.UnixEpoch, DateTimeOffset.UnixEpoch);
 
+    private static SecretMetadata Metadata(string label, SecretScopeKind kind, string ownerId) => new(
+        SecretRef.New(),
+        label,
+        SecretKind.Password,
+        new SecretScope(kind, ownerId),
+        SecretVaultPersistenceKind.MemoryOnly,
+        DateTimeOffset.UnixEpoch,
+        DateTimeOffset.UnixEpoch);
+
     private static SecretMetadataViewModel Secret(
         SecretRef reference,
         FileProviderProfileId profileId) => new(
@@ -171,6 +345,9 @@ public sealed class SecretSettingsViewModelTests
         VaultProxy Vault,
         List<string> Errors)
     {
+        public void SetSnapshot(DefinitionCatalogSnapshot snapshot) =>
+            ((CatalogProxy)(object)Catalog).Snapshot = snapshot;
+
         public SecretSettingsViewModel CreateViewModel() => new(
             Catalog,
             (ISecretVault)(object)Vault,
@@ -199,6 +376,15 @@ public sealed class SecretSettingsViewModelTests
     public class VaultProxy : DispatchProxy
     {
         private IReadOnlyList<SecretMetadata> _metadata = [];
+
+        /// <summary>What the vault already holds.</summary>
+        public IReadOnlyList<SecretMetadata> Metadata
+        {
+            get => _metadata;
+            set => _metadata = value;
+        }
+
+        public int ListCount { get; private set; }
 
         public CreateSecretRequest? CreateRequest { get; private set; }
 
@@ -234,6 +420,11 @@ public sealed class SecretSettingsViewModelTests
                 DeleteCount++;
                 return ValueTask.FromResult(
                     SecretVaultResult<Unit>.Succeed(Unit.Value));
+            }
+
+            if (targetMethod?.Name == nameof(ISecretVault.ListMetadataAsync))
+            {
+                ListCount++;
             }
 
             return targetMethod?.Name switch

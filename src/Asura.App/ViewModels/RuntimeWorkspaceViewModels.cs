@@ -3351,7 +3351,10 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 connection.Startup.Environment),
             connection.KeepAlive,
             connection.HostKeyPolicy,
-            connection.Tags);
+            connection.Tags)
+        {
+            OwnerWorkspaceId = connection.OwnerWorkspaceId,
+        };
 
     private static string ProgressTitle(ConnectionProgressStage stage) => stage switch
     {

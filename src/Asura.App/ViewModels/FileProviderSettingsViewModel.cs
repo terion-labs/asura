@@ -39,6 +39,12 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
 
     public ObservableCollection<FileProviderProfileItemViewModel> Definitions { get; } = [];
 
+    /// <summary>
+    /// The saved file providers every workspace shares: what a Settings page
+    /// that covers the shared things offers to choose from.
+    /// </summary>
+    public ObservableCollection<FileProviderProfileItemViewModel> SharedDefinitions { get; } = [];
+
     public IReadOnlyList<FileProviderProfileDescriptor> Profiles => _liveProfiles();
 
     public void ApplyCatalog(DefinitionCatalogSnapshot snapshot)
@@ -48,14 +54,26 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
         RefreshDefinitions();
     }
 
+    /// <param name="profileId">The file connection to edit, or null for a new one.</param>
+    /// <param name="newOwner">
+    /// The workspace a new file connection is being added to; an existing
+    /// one keeps its own. The SSH connections offered are the ones it can use.
+    /// </param>
     public FileProviderProfileEditorViewModel CreateEditor(
-        FileProviderProfileId? profileId = null)
+        FileProviderProfileId? profileId = null,
+        WorkspaceId? newOwner = null)
     {
         ThrowIfDisposed();
         var runtime = _runtime
             ?? throw FailureReason.Readable(new InvalidOperationException(
                 "File connections aren’t available in this version of Asura."));
-        var connections = _catalog.Snapshot.Connections
+        var catalog = _catalog.Snapshot;
+        var existing = profileId is { } id
+            ? catalog.FileProviderProfiles.SingleOrDefault(item => item.Value.Id == id)
+            : null;
+        var connections = catalog
+            .VisibleIn(existing is null ? newOwner : catalog.OwnerOf(existing.Value))
+            .Connections
             .Select(item => item.Value)
             .ToArray();
         var secrets = _secretMetadata();
@@ -64,8 +82,7 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
             return new FileProviderProfileEditorViewModel(runtime, connections, secrets);
         }
 
-        var stored = _catalog.Snapshot.FileProviderProfiles
-            .SingleOrDefault(item => item.Value.Id == profileId.Value)
+        var stored = existing
             ?? throw FailureReason.Readable(new InvalidOperationException(
                 "That file connection no longer exists."));
         return new FileProviderProfileEditorViewModel(
@@ -136,7 +153,12 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
             [.. _snapshot.FileProviderProfiles
                 .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
                 .Select(item => CreateDefinitionItem(item, liveIds, diagnostics))]);
+        var shared = _snapshot.VisibleIn(workspace: null).FileProviderProfiles
+            .Select(item => item.Value.Id)
+            .ToHashSet();
+        ReplaceIfChanged(SharedDefinitions, [.. Definitions.Where(item => shared.Contains(item.Id))]);
         OnPropertyChanged(nameof(Definitions));
+        OnPropertyChanged(nameof(SharedDefinitions));
         OnPropertyChanged(nameof(Profiles));
     }
 

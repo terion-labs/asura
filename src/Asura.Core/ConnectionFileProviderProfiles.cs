@@ -28,6 +28,11 @@ public static class ConnectionFileProviderProfiles
             connection.Name,
             new FileProviderConfiguration.Sftp(
                 connection.Id,
-                connection.Startup.Directory ?? "/"));
+                connection.Startup.Directory ?? "/"))
+        {
+            // The files of a workspace's own connection are that
+            // workspace's too.
+            OwnerWorkspaceId = connection.OwnerWorkspaceId,
+        };
     }
 }

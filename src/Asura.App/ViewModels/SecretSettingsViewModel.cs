@@ -11,6 +11,12 @@ namespace Asura.App.ViewModels;
 /// projection. The shell supplies the runtime effects that cross feature
 /// boundaries after a credential changes.
 /// </summary>
+/// <remarks>
+/// A credential belongs to whatever it was stored for, so it is shared or a
+/// workspace's own exactly as that connection or route is. Nothing about
+/// the workspace is stored with the credential: move the connection and its
+/// credentials follow.
+/// </remarks>
 public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
 {
     private readonly IDefinitionCatalog _catalog;
@@ -22,6 +28,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
     private readonly Action _clearError;
     private readonly Action<string> _setError;
     private string _status = $"Checking {PlatformTerms.SecretStore}…";
+    private IReadOnlyList<SecretMetadata> _metadata = [];
     private bool _disposed;
 
     public SecretSettingsViewModel(
@@ -47,9 +54,45 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
 
     public event EventHandler? ProjectionChanged;
 
+    /// <summary>
+    /// Every stored credential, whoever it belongs to. Editors that look one
+    /// up by what it is for read this; the lists people manage credentials
+    /// in read <see cref="SharedSecrets"/> or <see cref="OwnedBy"/>.
+    /// </summary>
     public ObservableCollection<SecretMetadataViewModel> Secrets { get; } = [];
 
     public bool HasNoSecrets => Secrets.Count == 0;
+
+    /// <summary>
+    /// The credentials for what every workspace shares: what Security &amp;
+    /// Secrets lists.
+    /// </summary>
+    public ObservableCollection<SecretMetadataViewModel> SharedSecrets { get; } = [];
+
+    public bool HasNoSharedSecrets => SharedSecrets.Count == 0;
+
+    /// <summary>
+    /// The workspaces that have credentials of their own, which the shared
+    /// list leaves out. Each leads to that workspace's Connections tab.
+    /// </summary>
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnSecrets { get; private set; } = [];
+
+    public bool HasWorkspacesWithOwnSecrets => WorkspacesWithOwnSecrets.Count > 0;
+
+    /// <summary>The credentials for one workspace's own connections and routes.</summary>
+    public IReadOnlyList<SecretMetadataViewModel> OwnedBy(WorkspaceId workspace) =>
+        [.. Secrets.Where(secret => secret.Workspace == workspace)];
+
+    /// <summary>
+    /// Sorts the credentials already listed again after the catalog changed,
+    /// without asking the vault: a connection that moved takes its
+    /// credentials with it.
+    /// </summary>
+    public void ApplyCatalog()
+    {
+        ThrowIfDisposed();
+        Publish(onlyIfChanged: true);
+    }
 
     public IReadOnlyList<SecretKind> Kinds { get; } = Enum.GetValues<SecretKind>();
 
@@ -327,13 +370,8 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
                 return;
             }
 
-            var metadata =
-                ((SecretVaultResult<IReadOnlyList<SecretMetadata>>.Success)result).Value;
-            Replace(metadata
-                .Where(item => item.Scope.Kind != SecretScopeKind.WorkspaceChat)
-                .OrderBy(item => item.Label, StringComparer.OrdinalIgnoreCase)
-                .Select(item => Project(item, _catalog.Snapshot)));
-            ProjectionChanged?.Invoke(this, EventArgs.Empty);
+            _metadata = ((SecretVaultResult<IReadOnlyList<SecretMetadata>>.Success)result).Value;
+            Publish(onlyIfChanged: false);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
@@ -412,16 +450,77 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         }
     }
 
-    private void Replace(IEnumerable<SecretMetadataViewModel> values)
+    /// <param name="onlyIfChanged">
+    /// A catalog change happens far more often than one that moves a
+    /// credential, so it publishes only a list that differs. A read of the
+    /// vault always publishes: what a credential holds can change with
+    /// nothing in its row changing.
+    /// </param>
+    private void Publish(bool onlyIfChanged)
     {
+        var snapshot = _catalog.Snapshot;
+        SecretMetadataViewModel[] values = [.. _metadata
+            .Where(item => item.Scope.Kind != SecretScopeKind.WorkspaceChat)
+            .OrderBy(item => item.Label, StringComparer.OrdinalIgnoreCase)
+            .Select(item => Project(item, snapshot))];
+        if (onlyIfChanged && Secrets.SequenceEqual(values))
+        {
+            return;
+        }
+
         Secrets.Clear();
+        SharedSecrets.Clear();
         foreach (var value in values)
         {
             Secrets.Add(value);
+            if (value.Workspace is null)
+            {
+                SharedSecrets.Add(value);
+            }
         }
 
+        var owners = values.Select(value => value.Workspace).OfType<WorkspaceId>().ToHashSet();
+        WorkspacesWithOwnSecrets = WorkspaceSettingsLink.For(
+            snapshot.Workspaces.Select(item => item.Value),
+            WorkspaceSettingsSection.Connections,
+            workspace => owners.Contains(workspace.Id));
         OnPropertyChanged(nameof(Secrets));
         OnPropertyChanged(nameof(HasNoSecrets));
+        OnPropertyChanged(nameof(SharedSecrets));
+        OnPropertyChanged(nameof(HasNoSharedSecrets));
+        OnPropertyChanged(nameof(WorkspacesWithOwnSecrets));
+        OnPropertyChanged(nameof(HasWorkspacesWithOwnSecrets));
+        ProjectionChanged?.Invoke(this, EventArgs.Empty);
+    }
+
+    /// <summary>
+    /// The workspace a credential belongs to: the owner of the connection or
+    /// route it was stored for. Null when that is shared, when it no longer
+    /// exists, or when the credential is for something no workspace owns
+    /// (an AI provider, an MCP server, a browser profile, an unsaved
+    /// database tab's recovery).
+    /// </summary>
+    internal static WorkspaceId? WorkspaceOf(SecretScope scope, DefinitionCatalogSnapshot snapshot)
+    {
+        ArgumentNullException.ThrowIfNull(scope);
+        ArgumentNullException.ThrowIfNull(snapshot);
+        return scope.Kind switch
+        {
+            SecretScopeKind.Connection => Owner(snapshot.Connections),
+            SecretScopeKind.FileProvider => Owner(snapshot.FileProviderProfiles),
+            SecretScopeKind.DatabaseConnection => Owner(snapshot.DatabaseConnections),
+            SecretScopeKind.KubernetesConnection => Owner(snapshot.KubernetesConnections),
+            SecretScopeKind.NetworkConnection => Owner(snapshot.NetworkConnections),
+            _ => null,
+        };
+
+        WorkspaceId? Owner<TDefinition>(IReadOnlyList<StoredDefinition<TDefinition>> definitions)
+            where TDefinition : IDurableDefinition, IWorkspaceOwned =>
+            definitions.FirstOrDefault(item =>
+                    string.Equals(item.Value.Key.Value, scope.OwnerId, StringComparison.Ordinal))
+                is { } stored
+                ? snapshot.OwnerOf(stored.Value)
+                : null;
     }
 
     private static SecretMetadataViewModel Project(
@@ -442,7 +541,8 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             dependencies.Length == 0
                 ? "Not used by any saved item"
                 : $"Used by: {string.Join(", ", dependencies)}",
-            dependencies.Length);
+            dependencies.Length,
+            WorkspaceOf(metadata.Scope, snapshot));
     }
 
     /// <summary>A credential's kind in words, not the enum value ("ApiKey").</summary>
@@ -502,11 +602,26 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             .Select(item => item.Value)
             .Where(profile => SecretDefinitionReferences.Uses(profile, reference))
             .Select(profile => $"browser profile {profile.Name}");
+        var routes = snapshot.NetworkConnections
+            .Select(item => item.Value)
+            .Where(route => SecretDefinitionReferences.Uses(route, reference))
+            .Select(route => $"route {route.Name}");
+        var databases = snapshot.DatabaseConnections
+            .Select(item => item.Value)
+            .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
+            .Select(connection => $"database {connection.Name}");
+        var clusters = snapshot.KubernetesConnections
+            .Select(item => item.Value)
+            .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
+            .Select(connection => $"Kubernetes connection {connection.Name}");
         return [.. connections
             .Concat(fileProviders)
             .Concat(aiProviders)
             .Concat(mcpServers)
             .Concat(browserProfiles)
+            .Concat(routes)
+            .Concat(databases)
+            .Concat(clusters)
             .Order(StringComparer.OrdinalIgnoreCase)];
     }
 

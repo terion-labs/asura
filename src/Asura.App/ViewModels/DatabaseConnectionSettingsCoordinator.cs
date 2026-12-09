@@ -37,6 +37,10 @@ public sealed class DatabaseConnectionSettingsCoordinator
     /// password. Updates keep the existing profile id and its stored secret
     /// unless a new password is being stored.
     /// </summary>
+    /// <param name="newOwner">
+    /// The workspace a new connection is being added to; null adds one every
+    /// workspace shares. An existing connection keeps the owner it has.
+    /// </param>
     public async Task<DatabaseConnectionProfile?> SaveDatabaseConnectionAsync(
         DatabaseConnectionProfileId? existingId,
         string name,
@@ -46,7 +50,8 @@ public sealed class DatabaseConnectionSettingsCoordinator
         ConnectionId? tunnelConnectionId,
         DatabaseInlineTunnelRequest? inlineTunnel = null,
         CancellationToken cancellationToken = default,
-        DatabaseConnectionProfileId? draftId = null)
+        DatabaseConnectionProfileId? draftId = null,
+        WorkspaceId? newOwner = null)
     {
         if (_databaseConnectionCatalog is null || string.IsNullOrWhiteSpace(name))
         {
@@ -122,7 +127,10 @@ public sealed class DatabaseConnectionSettingsCoordinator
                 details with { Password = null }),
             secret,
             inline is null ? tunnelConnectionId : null,
-            inline);
+            inline)
+        {
+            OwnerWorkspaceId = newOwner,
+        };
         var saved = await _catalog.SaveDatabaseConnectionAsync(
             profile,
             existing?.Revision,

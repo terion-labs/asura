@@ -1310,7 +1310,8 @@ public sealed partial class MainWindowViewModel
 
         private AgentConnectionTarget[] BuildCandidates()
         {
-            var execution = owner.PanelConnectionOptions
+            var options = owner.ConnectionOptionsFor(WorkspaceId);
+            var execution = options.Execution
                 .Where(option => option.CanOpen)
                 .Select(option => new AgentConnectionTarget(
                     Identity(option.Selection),
@@ -1319,7 +1320,7 @@ public sealed partial class MainWindowViewModel
                     option.Kind,
                     ExecutionKinds(option.Selection)))
                 .Where(candidate => candidate.SupportedKinds.Count > 0);
-            var files = owner.FileConnectionOptions
+            var files = options.Files
                 .Where(option => option.CanOpen)
                 .Select(option => new AgentConnectionTarget(
                     Identity(option.Selection),
@@ -1327,7 +1328,7 @@ public sealed partial class MainWindowViewModel
                     option.Name,
                     option.Kind,
                     [PanelKind.FileViewer]));
-            var databases = owner.DatabasePanelConnectionOptions
+            var databases = options.Databases
                 .Where(option => option.CanOpen)
                 .Select(option => new AgentConnectionTarget(
                     Identity(option.Selection),
@@ -1335,7 +1336,7 @@ public sealed partial class MainWindowViewModel
                     option.Name,
                     option.Kind,
                     [PanelKind.DatabaseViewer]));
-            var kubernetes = owner.KubernetesPanelConnectionOptions
+            var kubernetes = options.Kubernetes
                 .Where(option => option.CanOpen)
                 .Select(option => new AgentConnectionTarget(Identity(option.Selection), option.Selection,
                     option.Name, option.Kind, [PanelKind.Kubernetes]));

@@ -832,7 +832,9 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         AuthenticationRoutes.Add(new("local", "Direct"));
         if (_catalog is not null)
         {
-            foreach (var stored in _catalog.Snapshot.Connections)
+            // A browser profile is shared, so it can only sign in through a
+            // connection every workspace has.
+            foreach (var stored in _catalog.Snapshot.VisibleIn(workspace: null).Connections)
             {
                 var connection = stored.Value.ResolveHostConnection(id => _catalog.Snapshot.Connections
                     .SingleOrDefault(candidate => candidate.Value.Id == id)?.Value);
@@ -841,7 +843,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
                     AuthenticationRoutes.Add(new(BrowserHttpAuthentication.SshRouteIdentity(connection), $"SSH · {connection.Name}"));
                 }
             }
-            foreach (var stored in _catalog.Snapshot.NetworkConnections)
+            foreach (var stored in _catalog.Snapshot.VisibleIn(workspace: null).NetworkConnections)
             {
                 AuthenticationRoutes.Add(new(BrowserHttpAuthentication.NetworkRouteIdentity(stored.Value), $"Workspace network · {stored.Value.Name}"));
             }

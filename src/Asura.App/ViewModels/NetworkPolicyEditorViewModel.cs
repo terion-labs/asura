@@ -14,13 +14,15 @@ public sealed class NetworkPolicyConnectionOptionViewModel : ObservableObject
         string name,
         NetworkConnectionKind? kind,
         string summary,
-        bool isAvailable)
+        bool isAvailable,
+        bool isOwn = false)
     {
         Id = id;
         Name = name;
         Kind = kind;
         Summary = summary;
         _isAvailable = isAvailable;
+        IsOwn = isOwn;
     }
 
     public event EventHandler? Changed;
@@ -32,6 +34,12 @@ public sealed class NetworkPolicyConnectionOptionViewModel : ObservableObject
     public NetworkConnectionKind? Kind { get; }
 
     public string Summary { get; }
+
+    /// <summary>
+    /// Whether the route belongs to the workspace being edited: only it can
+    /// offer the route, and its settings are where the route is changed.
+    /// </summary>
+    public bool IsOwn { get; }
 
     public bool IsMissing => Kind is null;
 
@@ -94,10 +102,15 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
     private bool _isDirty;
     private bool _disposed;
 
+    /// <param name="workspace">
+    /// The workspace whose settings these are, so its own routes can be told
+    /// from the shared ones; null for the default every workspace follows.
+    /// </param>
     public NetworkPolicyEditorViewModel(
         IReadOnlyList<NetworkConnectionProfile> profiles,
         NetworkPolicy policy,
-        bool isDirty = false)
+        bool isDirty = false,
+        WorkspaceId? workspace = null)
     {
         ArgumentNullException.ThrowIfNull(profiles);
         ArgumentNullException.ThrowIfNull(policy);
@@ -109,7 +122,8 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
                 profile.Name,
                 profile.ConnectionKind,
                 NetworkConnectionPresentation.Summary(profile.Configuration),
-                policy.Connections.Contains(profile.Id)))
+                policy.Connections.Contains(profile.Id),
+                isOwn: workspace is not null && profile.OwnerWorkspaceId == workspace))
             .ToList();
         foreach (var missingId in policy.Connections.Where(id => !profilesById.ContainsKey(id)))
         {

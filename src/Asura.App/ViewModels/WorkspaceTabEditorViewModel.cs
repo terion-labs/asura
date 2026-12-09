@@ -48,6 +48,18 @@ public sealed class WorkspaceTabEditorViewModel : ObservableObject, IDisposable
 
     public WorkspaceEntryId Id { get; }
 
+    /// <summary>
+    /// Tells the panels the list of connections grew, for the ones that
+    /// offer only part of it.
+    /// </summary>
+    internal void OfferConnections()
+    {
+        foreach (var panel in _panels)
+        {
+            panel.OfferConnections();
+        }
+    }
+
     public IReadOnlyList<WorkspaceLayoutOption> LayoutOptions { get; }
 
     public ReadOnlyObservableCollection<WorkspaceTabPanelEditorViewModel> Panels => _readOnlyPanels;

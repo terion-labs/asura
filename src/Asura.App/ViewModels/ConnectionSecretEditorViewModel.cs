@@ -48,7 +48,7 @@ public sealed class ConnectionSecretEditorViewModel(
     }
 
     public string StorageHint => vault.Availability.CanPersist
-        ? $"Saved credentials stay in {PlatformTerms.SecretStore} if you cancel the connection. Manage them in Settings › Security & Secrets."
+        ? $"Saved credentials stay in {PlatformTerms.SecretStore} if you cancel the connection. Manage them in Settings › Security & Secrets, or in the workspace’s settings when the connection belongs to one."
         : vault.Availability.Message;
 
     public string Title => kind == SecretKind.PrivateKey ? "Add Private Key" : "Add Credential";

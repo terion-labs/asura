@@ -1552,6 +1552,41 @@ public sealed class FileRuntimePanelViewModelTests
             StringComparison.OrdinalIgnoreCase);
     }
 
+    /// <summary>
+    /// The running providers cover every workspace. A transfer offers the
+    /// ones this panel's workspace lists, and the one the panel is showing
+    /// if a tab brought it in, but not a provider another workspace keeps to
+    /// itself.
+    /// </summary>
+    [Fact]
+    public async Task A_transfer_offers_no_provider_another_workspace_keeps_to_itself()
+    {
+        var client = new StubFilePanelClient();
+        var mine = client.AddProfile("files.mine", "Mine");
+        var theirs = client.AddProfile("files.theirs", "Theirs");
+        client.Entries.Add(Entry(mine.Root, "archive.zip", FilePanelEntryKind.File, 2048));
+        using var panel = new FileRuntimePanelViewModel(
+            PanelInstanceId.New(),
+            "Files",
+            client,
+            new StubTransferQueue(),
+            profilesListedElsewhere: () => new HashSet<string>(StringComparer.Ordinal) { theirs.Id });
+        await panel.Initialization;
+        await panel.SelectProfileAsync(mine);
+        panel.SelectedEntry = Assert.Single(panel.Entries);
+
+        Assert.Equal(
+            ["builtin.files.home", mine.Id],
+            panel.CreateDownloadEditor().Profiles.Select(profile => profile.Id),
+            StringComparer.Ordinal);
+        // Finding a provider by id still reads all of them.
+        Assert.Contains(theirs, panel.Profiles);
+
+        await panel.SelectProfileAsync(theirs);
+
+        Assert.Contains(theirs, panel.OfferedProfiles);
+    }
+
     [Fact]
     public async Task DownloadEditorPrefersBuiltInHomeDestination()
     {

@@ -6,7 +6,7 @@ namespace Asura.Core;
 /// Durable file-provider configuration. Authentication material is represented only by opaque
 /// secret references and is resolved inside the provider adapter at execution time.
 /// </summary>
-public sealed record FileProviderProfile : IDurableDefinition
+public sealed record FileProviderProfile : IDurableDefinition, IWorkspaceOwned
 {
     public const int CurrentSchemaVersion = 1;
 
@@ -39,6 +39,15 @@ public sealed record FileProviderProfile : IDurableDefinition
     public int SchemaVersion { get; }
 
     public string Name { get; }
+
+    /// <summary>
+    /// The workspace this connection belongs to; null when every workspace
+    /// shares it. Left out of the stored form while null, so a shared
+    /// connection is written exactly as it was before connections could have
+    /// an owner.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public WorkspaceId? OwnerWorkspaceId { get; init; }
 
     public FileProviderConfiguration Configuration { get; }
 

@@ -1,3 +1,4 @@
+using System.Collections.ObjectModel;
 using Asura.Core;
 
 namespace Asura.App.ViewModels;
@@ -10,6 +11,7 @@ namespace Asura.App.ViewModels;
 public sealed class WorkspaceTabPanelEditorViewModel : ObservableObject
 {
     private readonly ScreenPanelDefinition _original;
+    private readonly ObservableCollection<ScreenConnectionOption>? _routableConnectionOptions;
     private IReadOnlyList<WorkspaceLayoutSlotOption> _slotOptions = [];
     private WorkspaceLayoutSlotOption? _selectedSlot;
     private ScreenConnectionOption? _selectedConnection;
@@ -33,6 +35,9 @@ public sealed class WorkspaceTabPanelEditorViewModel : ObservableObject
         FileProviderOptions = fileProviderOptions
             ?? throw new ArgumentNullException(nameof(fileProviderOptions));
         KubernetesOptions = kubernetesOptions ?? [];
+        _routableConnectionOptions = Kind is ScreenPanelKind.Browser or ScreenPanelKind.Docker or ScreenPanelKind.Git
+            ? [.. ConnectionOptions.Where(IsRoutable)]
+            : null;
         _selectedKubernetes = KubernetesOptions.SingleOrDefault(option => option.Id == panel.KubernetesTarget?.ProfileId);
         _kubernetesNamespace = panel.KubernetesTarget?.NamespaceName ?? string.Empty;
         _title = panel.Title ?? string.Empty;
@@ -107,12 +112,41 @@ public sealed class WorkspaceTabPanelEditorViewModel : ObservableObject
 
     public IReadOnlyList<ScreenConnectionOption> ConnectionOptions { get; }
 
+    /// <summary>
+    /// The connections this kind of panel can use: all of them, or for a
+    /// browser, Docker or Git panel the local and SSH ones. Either way it is
+    /// one list for the panel's life, so a connection saved while the editor
+    /// is open joins it without the picker losing its selection.
+    /// </summary>
     public IReadOnlyList<ScreenConnectionOption> ApplicableConnectionOptions =>
-        Kind is ScreenPanelKind.Browser or ScreenPanelKind.Docker or ScreenPanelKind.Git
-            ? [.. ConnectionOptions
-                .Where(option => option.ConnectionKind is ConnectionKind.Local or ConnectionKind.Ssh
-                    || !option.IsAvailable && option.Id == _original.ConnectionId)]
-            : ConnectionOptions;
+        _routableConnectionOptions ?? ConnectionOptions;
+
+    /// <summary>
+    /// Brings a part of the list up to date after <see cref="ConnectionOptions"/>
+    /// grew. A panel that offers every connection shows that list itself.
+    /// </summary>
+    internal void OfferConnections()
+    {
+        if (_routableConnectionOptions is not { } routable)
+        {
+            return;
+        }
+
+        var index = 0;
+        foreach (var option in ConnectionOptions.Where(IsRoutable))
+        {
+            if (index >= routable.Count || routable[index] != option)
+            {
+                routable.Insert(index, option);
+            }
+
+            index++;
+        }
+    }
+
+    private bool IsRoutable(ScreenConnectionOption option) =>
+        option.ConnectionKind is ConnectionKind.Local or ConnectionKind.Ssh
+        || !option.IsAvailable && option.Id == _original.ConnectionId;
 
     public IReadOnlyList<ScreenFileProviderOption> FileProviderOptions { get; }
 

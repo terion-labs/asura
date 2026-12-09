@@ -131,6 +131,7 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
     private readonly FilePanelLocation? _initialLocation;
     private readonly string? _initialLocationText;
     private readonly FileProviderProfileId? _recoveryProfileId;
+    private readonly Func<IReadOnlySet<string>>? _profilesListedElsewhere;
     private readonly object _initializationGate = new();
     private readonly object _initialSelectionGate = new();
     private readonly AsyncActionCommand _retryCommand;
@@ -268,11 +269,13 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
         FileTransferClipboard? clipboard = null,
         FileProviderProfileId? recoveryProfileId = null,
         KubernetesFileTarget? kubernetesTarget = null,
-        IFileTrash? trash = null)
+        IFileTrash? trash = null,
+        Func<IReadOnlySet<string>>? profilesListedElsewhere = null)
         : base(id, PanelKind.FileViewer, title, "Files")
     {
         KubernetesTarget = kubernetesTarget;
         _trash = trash;
+        _profilesListedElsewhere = profilesListedElsewhere;
         _clipboard = clipboard;
         _recoveryProfileId = recoveryProfileId;
         _clipboard?.Changed += OnTransferClipboardChanged;
@@ -338,7 +341,30 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
         }
     }
 
+    /// <summary>
+    /// Every running file provider, for finding the one a location names.
+    /// What the panel offers to choose from is <see cref="OfferedProfiles"/>.
+    /// </summary>
     public ObservableCollection<FileProviderProfileDescriptor> Profiles { get; } = [];
+
+    /// <summary>
+    /// The providers this panel offers as somewhere to send files: the ones
+    /// its workspace lists, and the one it is showing. The running providers
+    /// cover every workspace, so one another workspace keeps to itself is
+    /// left out.
+    /// </summary>
+    public IReadOnlyList<FileProviderProfileDescriptor> OfferedProfiles
+    {
+        get
+        {
+            var elsewhere = _profilesListedElsewhere?.Invoke();
+            return elsewhere is null or { Count: 0 }
+                ? Profiles
+                : [.. Profiles.Where(profile =>
+                    !elsewhere.Contains(profile.Id)
+                    || string.Equals(profile.Id, SelectedProfile?.Id, StringComparison.Ordinal))];
+        }
+    }
 
     public ObservableCollection<FileEntryViewModel> Entries { get; } = [];
 
@@ -1836,7 +1862,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
         return new FileTransferEditorViewModel(
             SelectedEntry.Entry,
-            Profiles,
+            OfferedProfiles,
             SelectedProfile?.Id);
     }
 
@@ -1969,7 +1995,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
         return new FileTransferEditorViewModel(
             SelectedEntry!.Entry,
-            Profiles,
+            OfferedProfiles,
             "builtin.files.home");
     }
 
@@ -2103,7 +2129,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             file.Length,
             file.LastWriteTimeUtc,
             file.Name.StartsWith('.'));
-        var editor = new FileTransferEditorViewModel(source, Profiles, SelectedProfile.Id)
+        var editor = new FileTransferEditorViewModel(source, OfferedProfiles, SelectedProfile.Id)
         {
             Destination = ChildLocationDisplay(CurrentLocation, file.Name),
         };
@@ -2366,7 +2392,9 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             return;
         }
 
-        _ = SelectProfileAsync(Profiles[0]);
+        // The provider this panel was showing is gone. It moves to one its
+        // workspace lists, not to whichever provider happens to run first.
+        _ = SelectProfileAsync(OfferedProfiles.FirstOrDefault() ?? Profiles[0]);
     }
 
     private Task SelectInitialProfileAsync(

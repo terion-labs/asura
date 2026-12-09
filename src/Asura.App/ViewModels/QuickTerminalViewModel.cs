@@ -324,8 +324,12 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
 
     public string ProfileName { get; }
 
+    /// <summary>
+    /// The Quick Terminal belongs to no workspace, so it offers the shared
+    /// connections whichever workspace is in front.
+    /// </summary>
     public IEnumerable<PanelConnectionOptionViewModel> ConnectionOptions =>
-        _mainWindow.Connections.Select(connection => new PanelConnectionOptionViewModel(
+        _mainWindow.Launcher.TerminalConnectionsIn(workspace: null).Select(connection => new PanelConnectionOptionViewModel(
             new PanelConnectionOptionViewModel.Target.Connection(connection.Id),
             connection.Name,
             connection.Kind,

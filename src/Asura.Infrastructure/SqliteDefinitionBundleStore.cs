@@ -608,7 +608,8 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
     private static KubernetesConnectionProfile DetachKubernetesAuthority(KubernetesConnectionProfile profile) =>
         new(profile.Id, profile.SchemaVersion, profile.Name, profile.KubeconfigPath, profile.ContextName,
             profile.DefaultNamespace, profile.TunnelConnectionId, managedKubeconfigSecret: null,
-            isEnabled: false, trustedExecFingerprint: null);
+            isEnabled: false, trustedExecFingerprint: null)
+        { OwnerWorkspaceId = profile.OwnerWorkspaceId };
 
     private static NetworkConnectionProfile DetachImportedNetworkCredentials(
         NetworkConnectionProfile profile)
@@ -652,7 +653,10 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 profile.Id,
                 profile.SchemaVersion,
                 profile.Name,
-                detached);
+                detached)
+            {
+                OwnerWorkspaceId = profile.OwnerWorkspaceId,
+            };
     }
 
     private static IDurableDefinition DetachImportedDatabaseRecovery(IDurableDefinition definition)

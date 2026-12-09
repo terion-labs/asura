@@ -16,6 +16,9 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     private static readonly FileProviderProfileId BuiltInHomeId = new("builtin.files.home");
     private readonly WorkspaceDefinition _original;
     private readonly IReadOnlyDictionary<ScreenId, ScreenDefinition> _screens;
+    private readonly ObservableCollection<ScreenConnectionOption> _connectionOptions;
+    private readonly ObservableCollection<ScreenFileProviderOption> _fileProviderOptions;
+    private readonly ObservableCollection<ScreenKubernetesOption> _kubernetesOptions;
     private readonly IReadOnlyList<AiProviderProfileDescriptor>? _aiProviders;
     private readonly WorkspaceAppDefaults _appDefaults;
     private IReadOnlyList<NetworkConnectionProfile> _networkConnections;
@@ -42,6 +45,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     private bool _isDirty;
     private IReadOnlyList<DefinitionValidationIssue> _validationIssues = [];
     private WorkspaceSettingsSection _selectedSection;
+    private WorkspaceOwnConnections _connections = WorkspaceOwnConnections.None;
     private string? _lastOperationError;
     private bool _disposed;
     private readonly bool _isIsolationAvailable;
@@ -143,7 +147,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             NetworkPolicyResolver.Resolve(
                 _applicationNetworkSettings,
                 workspace,
-                _networkConnections));
+                _networkConnections),
+            workspace: workspace.Id);
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         TerminalMultiplexingOptions =
         [
@@ -165,12 +170,12 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         _readOnlyEntries = new(_entries);
         _readOnlyIsolationMounts = new(_isolationMounts);
 
-        ConnectionOptions = BuildConnectionOptions(workspace, connections, screens);
+        _connectionOptions = [.. BuildConnectionOptions(workspace, connections, screens)];
         LayoutOptions = BuildLayoutOptions(workspace, layouts, screens);
         ScreenOptions = BuildScreenOptions(workspace, screens, LayoutOptions);
-        FileProviderOptions = BuildFileProviderOptions(workspace, screens, fileProviders);
-        KubernetesOptions = ScreenKubernetesOption.Build(kubernetesConnections ?? [],
-            workspace.Entries.OfType<WorkspaceEntry.Tab>().SelectMany(tab => tab.Panels));
+        _fileProviderOptions = [.. BuildFileProviderOptions(workspace, screens, fileProviders)];
+        _kubernetesOptions = [.. ScreenKubernetesOption.Build(kubernetesConnections ?? [],
+            workspace.Entries.OfType<WorkspaceEntry.Tab>().SelectMany(tab => tab.Panels))];
         RestoreEntries();
         RestoreIsolationMounts();
         RefreshIconChoices();
@@ -233,9 +238,24 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     /// What the mode currently means for this workspace, so the row that
     /// chooses it also says what was chosen.
     /// </summary>
+    /// <remarks>
+    /// The default offers shared routes only, so a workspace that follows it
+    /// while it has routes of its own is told how to reach them.
+    /// </remarks>
     public string NetworkModeSummary => OverridesNetworkSettings
         ? "This workspace keeps its own route, kill switch, and list of offered routes."
-        : "This workspace follows the default for all workspaces.";
+        : _networkConnections.Count(route => route.OwnerWorkspaceId == Id) switch
+        {
+            0 => "This workspace follows the default for all workspaces.",
+            1 => "This workspace follows the default for all workspaces. It has a route of its own; choose Custom to use it.",
+            var count => $"This workspace follows the default for all workspaces. It has {count} routes of its own; choose Custom to use them.",
+        };
+
+    /// <summary>
+    /// A workspace that hasn't been saved has nothing a route could belong
+    /// to yet.
+    /// </summary>
+    public bool CanHaveOwnRoutes => !IsNew;
 
     /// <summary>
     /// What the AI mode currently means for this workspace, as
@@ -403,51 +423,100 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     }
 
     /// <summary>
-    /// The other workspaces, for the editor's rail. Supplied by the host rather
-    /// than read here, because the editor owns one isolated snapshot and the
-    /// catalog is the host's to know.
+    /// The connections a tab can open. The three lists of connections are
+    /// each one collection for the editor's life, handed to every tab and
+    /// panel editor, so a connection saved while the editor is open reaches
+    /// the pickers already on screen (<see cref="ApplyConnectionCatalog"/>).
     /// </summary>
-    public ObservableCollection<WorkspaceRailItemViewModel> Peers { get; } = [];
-
-    public int PeerCount => Peers.Count;
-
-    public void SetPeers(IReadOnlyList<WorkspaceDefinition> workspaces)
-    {
-        ArgumentNullException.ThrowIfNull(workspaces);
-        Peers.Clear();
-        foreach (var workspace in workspaces.OrderBy(
-            item => item.Name,
-            StringComparer.OrdinalIgnoreCase))
-        {
-            Peers.Add(WorkspaceRailItemViewModel.From(workspace, workspace.Id == Id));
-        }
-
-        // A workspace being created is not in the catalog yet, so the rail would
-        // show every workspace except the one on screen.
-        if (Peers.All(peer => peer.Id != Id))
-        {
-            Peers.Add(new WorkspaceRailItemViewModel(
-                Id,
-                Name,
-                "New",
-                EffectiveColor,
-                TileSymbol,
-                IsCurrent: true));
-        }
-
-        OnPropertyChanged(nameof(Peers));
-        OnPropertyChanged(nameof(PeerCount));
-    }
-
-    public IReadOnlyList<ScreenConnectionOption> ConnectionOptions { get; }
+    public IReadOnlyList<ScreenConnectionOption> ConnectionOptions => _connectionOptions;
 
     public IReadOnlyList<WorkspaceScreenOption> ScreenOptions { get; }
 
     public IReadOnlyList<WorkspaceLayoutOption> LayoutOptions { get; }
 
-    public IReadOnlyList<ScreenFileProviderOption> FileProviderOptions { get; }
+    public IReadOnlyList<ScreenFileProviderOption> FileProviderOptions => _fileProviderOptions;
 
-    public IReadOnlyList<ScreenKubernetesOption> KubernetesOptions { get; }
+    public IReadOnlyList<ScreenKubernetesOption> KubernetesOptions => _kubernetesOptions;
+
+    /// <summary>
+    /// Adds the connections saved since the editor opened to what its tabs
+    /// choose from: one added on the Connections tab is a choice on the Tabs
+    /// tab at once. Nothing already listed is replaced or removed, so no
+    /// picker loses its selection and the draft is not touched; a connection
+    /// deleted meanwhile stays listed until the editor is reopened, and the
+    /// catalog refuses a save that still uses it.
+    /// </summary>
+    public void ApplyConnectionCatalog(
+        IReadOnlyList<ConnectionProfile> connections,
+        IReadOnlyList<FileProviderProfile> fileProviders,
+        IReadOnlyList<KubernetesConnectionProfile> kubernetesConnections)
+    {
+        ArgumentNullException.ThrowIfNull(connections);
+        ArgumentNullException.ThrowIfNull(fileProviders);
+        ArgumentNullException.ThrowIfNull(kubernetesConnections);
+        IReadOnlyList<ScreenDefinition> screens = [.. _screens.Values];
+        var added = Offer(
+            _connectionOptions,
+            BuildConnectionOptions(_original, connections, screens),
+            static option => option.Id,
+            static option => option.IsAvailable);
+        _ = Offer(
+            _fileProviderOptions,
+            BuildFileProviderOptions(_original, screens, fileProviders),
+            static option => option.Id,
+            static option => option.IsAvailable);
+        _ = Offer(
+            _kubernetesOptions,
+            ScreenKubernetesOption.Build(kubernetesConnections, []),
+            static option => option.Id,
+            static option => option.IsAvailable);
+        if (added)
+        {
+            foreach (var entry in _entries)
+            {
+                entry.Tab?.OfferConnections();
+            }
+        }
+    }
+
+    /// <summary>
+    /// Inserts what <paramref name="latest"/> has and <paramref name="options"/>
+    /// lacks, each after the option it follows in <paramref name="latest"/>.
+    /// </summary>
+    private static bool Offer<TOption, TId>(
+        ObservableCollection<TOption> options,
+        IReadOnlyList<TOption> latest,
+        Func<TOption, TId> id,
+        Func<TOption, bool> isAvailable)
+        where TId : IEquatable<TId>
+    {
+        var added = false;
+        var next = 0;
+        foreach (var option in latest)
+        {
+            var listed = -1;
+            for (var index = 0; index < options.Count; index++)
+            {
+                if (id(options[index]).Equals(id(option)))
+                {
+                    listed = index;
+                    break;
+                }
+            }
+
+            if (listed >= 0)
+            {
+                next = listed + 1;
+            }
+            else if (isAvailable(option))
+            {
+                options.Insert(next++, option);
+                added = true;
+            }
+        }
+
+        return added;
+    }
 
     /// <summary>The durable launcher and keyboard traversal order.</summary>
     public ReadOnlyObservableCollection<WorkspaceEntryEditorViewModel> Entries => _readOnlyEntries;
@@ -709,6 +778,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             OnPropertyChanged(nameof(HasProblemElsewhere));
             OnPropertyChanged(nameof(IsGeneralSection));
             OnPropertyChanged(nameof(IsTabsSection));
+            OnPropertyChanged(nameof(IsConnectionsSection));
             OnPropertyChanged(nameof(IsNetworkSection));
             OnPropertyChanged(nameof(IsAiSection));
         }
@@ -725,7 +795,55 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public bool IsTabsSection => _selectedSection == WorkspaceSettingsSection.Tabs;
 
+    public bool IsConnectionsSection => _selectedSection == WorkspaceSettingsSection.Connections;
+
     public bool IsNetworkSection => _selectedSection == WorkspaceSettingsSection.Network;
+
+    /// <summary>
+    /// The connections only this workspace lists. They are not part of the
+    /// draft: each is saved, changed and deleted on its own, at once, so the
+    /// list follows the catalog and never makes the editor dirty.
+    /// </summary>
+    public IReadOnlyList<LauncherConnectionViewModel> OwnConnections => _connections.Own;
+
+    public bool HasOwnConnections => OwnConnections.Count > 0;
+
+    /// <summary>
+    /// A workspace that hasn't been saved has nothing a connection could
+    /// belong to yet.
+    /// </summary>
+    public bool CanHaveOwnConnections => !IsNew;
+
+    public bool ShowNoOwnConnections => CanHaveOwnConnections && !HasOwnConnections;
+
+    public string SharedConnectionsSummary => _connections.SharedCount switch
+    {
+        0 => "No connection is shared yet.",
+        1 => "1 connection is shared by all workspaces, this one included.",
+        var count => $"{count} connections are shared by all workspaces, this one included.",
+    };
+
+    /// <summary>
+    /// The credentials stored for this workspace's own connections and
+    /// routes. Like the connections, each is its own saved thing and never
+    /// part of the draft. Empty until the vault has been read, which the
+    /// Connections tab asks for when it is shown.
+    /// </summary>
+    public IReadOnlyList<SecretMetadataViewModel> OwnCredentials => _connections.Credentials;
+
+    public bool HasOwnCredentials => OwnCredentials.Count > 0;
+
+    public void ApplyConnections(WorkspaceOwnConnections connections)
+    {
+        ArgumentNullException.ThrowIfNull(connections);
+        _connections = connections;
+        OnPropertyChanged(nameof(OwnConnections));
+        OnPropertyChanged(nameof(HasOwnConnections));
+        OnPropertyChanged(nameof(ShowNoOwnConnections));
+        OnPropertyChanged(nameof(SharedConnectionsSummary));
+        OnPropertyChanged(nameof(OwnCredentials));
+        OnPropertyChanged(nameof(HasOwnCredentials));
+    }
 
     public bool IsAiSection => _selectedSection == WorkspaceSettingsSection.Ai;
 
@@ -766,6 +884,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         WorkspaceSettingsSection.General => "General",
         WorkspaceSettingsSection.Tabs => "Tabs",
+        WorkspaceSettingsSection.Connections => "Connections",
         WorkspaceSettingsSection.Network => "Network",
         WorkspaceSettingsSection.Ai => "AI",
         _ => throw new ArgumentOutOfRangeException(nameof(section), section, null),
@@ -1069,7 +1188,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             NetworkPolicyResolver.Resolve(
                 _applicationNetworkSettings,
                 _original,
-                _networkConnections));
+                _networkConnections),
+            workspace: Id);
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         OnPropertyChanged(nameof(NetworkPolicy));
 
@@ -1104,11 +1224,23 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(applicationNetworkSettings);
         var previous = NetworkPolicy;
         NetworkPolicy policy;
+
+        // A route just added for this workspace is offered at once: nothing
+        // else can use it, so there is no other reason to have added it.
+        // Offering it is an edit like any other and waits for Save.
+        var known = previous.Connections.Select(option => option.Id).ToHashSet();
+        var added = OverridesNetworkSettings
+            ? networkConnections
+                .Where(route => route.OwnerWorkspaceId == Id && !known.Contains(route.Id))
+                .Select(route => route.Id)
+                .ToArray()
+            : [];
         if (OverridesNetworkSettings)
         {
             var available = previous.Connections
                 .Where(option => option.IsAvailable)
                 .Select(option => option.Id)
+                .Concat(added)
                 .ToArray();
             var selected = previous.SelectedConnection?.Id;
             policy = new NetworkPolicy(
@@ -1130,12 +1262,20 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         NetworkPolicy = new NetworkPolicyEditorViewModel(
             _networkConnections,
             policy,
-            isDirty: previous.IsDirty);
+            isDirty: previous.IsDirty || added.Length > 0,
+            workspace: Id);
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         previous.Dispose();
         OnPropertyChanged(nameof(NetworkPolicy));
         PublishNetworkMode();
-        PublishState();
+        if (added.Length > 0)
+        {
+            Changed();
+        }
+        else
+        {
+            PublishState();
+        }
     }
 
     public void Dispose()

@@ -164,6 +164,82 @@ public sealed class RecentSessionHistoryViewModelTests
         Assert.False(refreshed.CanOpen);
     }
 
+    /// <summary>
+    /// A session another workspace keeps to itself stays in the history, so
+    /// Export All and Clear cover it, but the list, the launcher preview and
+    /// search leave it out until its workspace is in front.
+    /// </summary>
+    [Fact]
+    public async Task A_session_the_workspace_in_front_does_not_list_is_kept_but_not_shown()
+    {
+        var startedAt = new DateTimeOffset(2026, 8, 26, 13, 0, 0, TimeSpan.Zero);
+        RecentSessionRecord Record(string id, string source, string title, int minutesAgo) => new(
+            new SessionId(id),
+            new DefinitionKey(DefinitionKind.Connection, source),
+            PanelKind.Terminal,
+            title,
+            startedAt.AddMinutes(-minutesAgo),
+            startedAt.AddMinutes(-minutesAgo + 1),
+            RecentSessionOutcome.GracefullyClosed);
+        var store = new TestStore(
+            Record("shared", "shared-source", "Needle shared", 2),
+            Record("elsewhere", "other-source", "Needle elsewhere", 5));
+        var clock = new MutableTimeProvider(startedAt);
+        static Func<RecentSessionRecord, DateTimeOffset, RecentSessionHistoryItemViewModel> Listing(
+            bool otherWorkspaceInFront) => (record, observedAt) => new RecentSessionHistoryItemViewModel(
+                record,
+                CanOpen: true,
+                observedAt,
+                IsListed: otherWorkspaceInFront
+                    || !string.Equals(record.SourceDefinition.Value, "other-source", StringComparison.Ordinal));
+        using var viewModel = new RecentSessionHistoryViewModel(
+            new RecentSessionHistory(store, clock),
+            clock,
+            Listing(otherWorkspaceInFront: false));
+
+        viewModel.StartLoading();
+        Assert.True((await viewModel.DrainAsync(CancellationToken.None)).IsSuccess);
+
+        Assert.Equal(2, viewModel.Sessions.Count);
+        Assert.True(viewModel.HasListedSessions);
+        Assert.Equal(new SessionId("shared"), Assert.Single(viewModel.RecentSessions).SessionId);
+        viewModel.SearchQuery = "needle";
+        Assert.Equal("1 matched", viewModel.ResultCount);
+        Assert.Equal(new SessionId("shared"), viewModel.SelectedSession!.SessionId);
+
+        viewModel.RefreshAvailability(Listing(otherWorkspaceInFront: true));
+
+        Assert.Equal(2, viewModel.RecentSessions.Count);
+        Assert.Equal("2 matched", viewModel.ResultCount);
+    }
+
+    [Fact]
+    public async Task A_history_of_only_another_workspaces_sessions_reads_as_empty()
+    {
+        var startedAt = new DateTimeOffset(2026, 8, 26, 13, 0, 0, TimeSpan.Zero);
+        var store = new TestStore(new RecentSessionRecord(
+            new SessionId("elsewhere"),
+            new DefinitionKey(DefinitionKind.Connection, "other-source"),
+            PanelKind.Terminal,
+            "Elsewhere",
+            startedAt.AddMinutes(-5),
+            startedAt.AddMinutes(-1),
+            RecentSessionOutcome.GracefullyClosed));
+        var clock = new MutableTimeProvider(startedAt);
+        using var viewModel = new RecentSessionHistoryViewModel(
+            new RecentSessionHistory(store, clock),
+            clock,
+            static (record, observedAt) =>
+                new RecentSessionHistoryItemViewModel(record, CanOpen: true, observedAt, IsListed: false));
+
+        viewModel.StartLoading();
+        Assert.True((await viewModel.DrainAsync(CancellationToken.None)).IsSuccess);
+
+        Assert.Single(viewModel.Sessions);
+        Assert.False(viewModel.HasListedSessions);
+        Assert.Empty(viewModel.RecentSessions);
+    }
+
     [Theory]
     [InlineData(false)]
     [InlineData(true)]

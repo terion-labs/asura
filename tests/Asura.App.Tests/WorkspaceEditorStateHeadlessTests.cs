@@ -44,6 +44,87 @@ public sealed class WorkspaceEditorStateHeadlessTests
         finally { window.Close(); }
     });
 
+    /// <summary>
+    /// A workspace's own routes and credentials are saved things, not part
+    /// of the draft, so the editor hands each request to its host. Showing
+    /// the Connections tab is what asks for the credentials: reading the
+    /// vault can prompt, so it waits for the tab that lists them.
+    /// </summary>
+    [Fact]
+    public Task The_editor_asks_its_host_for_a_workspaces_own_routes_and_credentials() => RunAsync(async () =>
+    {
+        var workspace = new WorkspaceDefinition(
+            new WorkspaceId("workspace"),
+            WorkspaceDefinition.CurrentSchemaVersion,
+            "Workspace",
+            null,
+            null,
+            []);
+        var own = new NetworkConnectionProfile(
+            new NetworkConnectionId("own-vpn"),
+            NetworkConnectionProfile.CurrentSchemaVersion,
+            "Own VPN",
+            new NetworkConnectionConfiguration.Proxy(NetworkProxyProtocol.Socks5, "vpn.example.test", 1080))
+        {
+            OwnerWorkspaceId = workspace.Id,
+        };
+        using var editor = new WorkspaceEditorViewModel(
+            workspace,
+            1,
+            [],
+            [],
+            [],
+            fileProviders: [],
+            networkConnections: [own],
+            applicationNetworkSettings: ApplicationNetworkSettings.Default);
+        var view = new WorkspaceEditorView(editor);
+        var credentialRequests = 0;
+        WorkspaceId? routeAddedTo = null;
+        object? deleted = null;
+        view.CredentialsRequested += (_, _) => credentialRequests++;
+        view.AddRouteRequested += (_, id) => routeAddedTo = id;
+        view.DeleteCredentialRequested += (sender, _) => deleted = (sender as Control)?.DataContext;
+        var window = new Window { Content = view, Width = 1100, Height = 800 };
+        window.Show();
+        window.UpdateLayout();
+        try
+        {
+            await Dispatcher.UIThread.InvokeAsync(() => { }, DispatcherPriority.Background);
+            Assert.Equal(0, credentialRequests);
+
+            editor.SelectedSection = WorkspaceSettingsSection.Connections;
+            Assert.Equal(1, credentialRequests);
+            var credential = new SecretMetadataViewModel(
+                new SecretRef("secret.own-vpn"),
+                "Own VPN password",
+                nameof(SecretKind.Password),
+                "Route",
+                "Never",
+                "Never",
+                new SecretScope(SecretScopeKind.NetworkConnection, own.Id.Value),
+                "Used by: Own VPN",
+                1,
+                workspace.Id);
+            editor.ApplyConnections(new([], SharedCount: 0) { Credentials = [credential] });
+            await Dispatcher.UIThread.InvokeAsync(() => { }, DispatcherPriority.Background);
+
+            var list = view.FindControl<ListBox>("OwnCredentialList")!;
+            var delete = view.FindControl<Button>("DeleteOwnCredentialButton")!;
+            Assert.False(delete.IsEnabled);
+            list.SelectedIndex = 0;
+            Assert.True(delete.IsEnabled);
+            delete.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+            Assert.Same(credential, deleted);
+
+            editor.SelectedSection = WorkspaceSettingsSection.Network;
+            view.FindControl<Button>("AddOwnRouteButton")!
+                .RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+            Assert.Equal(workspace.Id, routeAddedTo);
+            Assert.False(editor.IsDirty);
+        }
+        finally { window.Close(); }
+    });
+
     private static WorkspaceEditorViewModel CreateEditor(bool multipleModels) => new(
         new WorkspaceDefinition(new WorkspaceId("workspace"), WorkspaceDefinition.CurrentSchemaVersion,
             "Workspace", null, null, [], isIsolated: true),

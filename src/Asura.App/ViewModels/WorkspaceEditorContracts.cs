@@ -22,6 +22,9 @@ public enum WorkspaceSettingsSection
     /// <summary>What it opens.</summary>
     Tabs,
 
+    /// <summary>The connections only it lists.</summary>
+    Connections,
+
     /// <summary>The route its traffic takes.</summary>
     Network,
 
@@ -130,6 +133,28 @@ public sealed record WorkspaceSettingsLink(
             .OrderBy(workspace => workspace.Name, StringComparer.OrdinalIgnoreCase)
             .ThenBy(workspace => workspace.Id.Value, StringComparer.Ordinal)
             .Select(workspace => new WorkspaceSettingsLink(workspace.Id, workspace.Name, section))];
+}
+
+/// <summary>
+/// A saved connection being moved into one workspace, or back to all of them
+/// when <see cref="Owner"/> is null.
+/// </summary>
+public sealed record ConnectionMoveRequest(
+    LauncherConnectionViewModel Connection,
+    WorkspaceId? Owner);
+
+/// <summary>
+/// The connections a workspace's settings show: the ones only it lists, how
+/// many more every workspace shares, and the credentials stored for its own
+/// connections and routes.
+/// </summary>
+public sealed record WorkspaceOwnConnections(
+    IReadOnlyList<LauncherConnectionViewModel> Own,
+    int SharedCount)
+{
+    public static WorkspaceOwnConnections None { get; } = new([], 0);
+
+    public IReadOnlyList<SecretMetadataViewModel> Credentials { get; init; } = [];
 }
 
 /// <summary>

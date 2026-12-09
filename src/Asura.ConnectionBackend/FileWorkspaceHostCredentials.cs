@@ -35,6 +35,7 @@ internal sealed class FileWorkspaceHostCredentials(FileProviderProfile profile, 
         ? new ConnectionProfile(connection.Id, connection.SchemaVersion, connection.Name, connection.Endpoint,
             new ConnectionAuthentication.SshAgent(), connection.Startup, connection.KeepAlive, connection.HostKeyPolicy,
             connection.Tags, connection.PreferredPanel, connection.HostConnectionId)
+        { OwnerWorkspaceId = connection.OwnerWorkspaceId }
         : connection;
 
     internal async Task<FileWorkspaceReply> HandleAsync(FileWorkspaceMessage message, CancellationToken token)

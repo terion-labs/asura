@@ -257,7 +257,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 _workspaceIsolationProvider?.DefaultImageReference
                 ?? WorkspaceIsolationImages.Default,
             activeIsolationImageReference: ActiveIsolationImageReference,
-            appDefaults: CurrentWorkspaceAppDefaults);
+            appDefaults: CurrentWorkspaceAppDefaults,
+            ownConnections: OwnConnectionsOf);
         WorkspaceSettings.PropertyChanged += OnWorkspaceSettingsPropertyChanged;
         NetworkSettings = new NetworkSettingsViewModel(
             _catalog,
@@ -620,6 +621,26 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public bool HasWorkspacesWithOwnAiSettings => WorkspacesWithOwnAiSettings.Count > 0;
 
     /// <summary>
+    /// The workspaces that keep connections of their own, so the list of
+    /// shared connections can say where the others are.
+    /// </summary>
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnConnections
+    {
+        get;
+        private set
+        {
+            if (!field.SequenceEqual(value))
+            {
+                field = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(HasWorkspacesWithOwnConnections));
+            }
+        }
+    } = [];
+
+    public bool HasWorkspacesWithOwnConnections => WorkspacesWithOwnConnections.Count > 0;
+
+    /// <summary>
     /// What a workspace that follows the app default gets today. Read when an
     /// editor opens: these settings change while the app runs.
     /// </summary>
@@ -684,6 +705,23 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public ObservableCollection<LauncherConnectionViewModel> Connections => Launcher.Connections;
 
     /// <summary>
+    /// Every saved terminal connection, for finding one by id. A tab, a recent
+    /// session or a workspace that already uses a connection keeps it
+    /// whichever workspace is in front, so nothing that starts from an id
+    /// reads <see cref="Connections"/>, which holds only what the workspace
+    /// in front lists.
+    /// </summary>
+    /// <summary>
+    /// The terminal connections every workspace shares, whichever workspace
+    /// is in front.
+    /// </summary>
+    public ObservableCollection<LauncherConnectionViewModel> SharedTerminalConnections =>
+        Launcher.SharedTerminalConnections;
+
+    public ObservableCollection<LauncherConnectionViewModel> EveryTerminalConnection =>
+        Launcher.EveryTerminalConnection;
+
+    /// <summary>
     /// Saved file-transfer providers, presented as connection cards so the
     /// launcher manages every connection family in one place.
     /// </summary>
@@ -706,12 +744,38 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public int SavedConnectionShortcutCount => SavedConnectionShortcuts.Count;
 
     public IEnumerable<PanelConnectionOptionViewModel> PanelConnectionOptions =>
-        Connections.Select(connection => new PanelConnectionOptionViewModel(
+        PanelConnectionOptionsFor(Connections);
+
+    private IEnumerable<PanelConnectionOptionViewModel> PanelConnectionOptionsFor(
+        IEnumerable<LauncherConnectionViewModel> connections) =>
+        connections.Select(connection => new PanelConnectionOptionViewModel(
             new PanelConnectionOptionViewModel.Target.Connection(connection.Id),
             PanelConnectionDisplayName(connection),
             connection.Kind,
             connection.Detail,
             connection.CanOpen));
+
+    /// <summary>
+    /// What one workspace may open, whether or not it is in front: an agent
+    /// works in its own workspace, and is offered that workspace's
+    /// connections, not those of whichever workspace the window shows.
+    /// </summary>
+    internal WorkspaceConnectionOptions ConnectionOptionsFor(WorkspaceInstanceId workspace)
+    {
+        WorkspaceId? scope = TryGetWorkspaceDefinitionId(workspace, out var id) ? id : null;
+        var visible = _catalog.Snapshot.VisibleIn(scope);
+        return new(
+            PanelConnectionOptionsFor(Launcher.TerminalConnectionsIn(scope)),
+            BuildFileConnectionOptions(visible),
+            DatabasePanelConnectionOptionsIn(visible),
+            KubernetesPanelConnectionOptionsIn(visible));
+    }
+
+    internal sealed record WorkspaceConnectionOptions(
+        IEnumerable<PanelConnectionOptionViewModel> Execution,
+        IEnumerable<PanelConnectionOptionViewModel> Files,
+        IEnumerable<PanelConnectionOptionViewModel> Databases,
+        IEnumerable<PanelConnectionOptionViewModel> Kubernetes);
 
     public IEnumerable<PanelConnectionOptionViewModel> BrowserConnectionOptions =>
         Connections
@@ -725,14 +789,18 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 CanOpen: true));
 
     public IReadOnlyList<PanelConnectionOptionViewModel> FileConnectionOptions =>
-        BuildFileConnectionOptions();
+        BuildFileConnectionOptions(VisibleCatalog);
 
     /// <summary>
     /// What the database panel's connection pill offers: saved database
     /// connections — not tunnels; a profile carries its own route.
     /// </summary>
     public IEnumerable<PanelConnectionOptionViewModel> DatabasePanelConnectionOptions =>
-        _catalog.Snapshot.DatabaseConnections.Select(item =>
+        DatabasePanelConnectionOptionsIn(VisibleCatalog);
+
+    private IEnumerable<PanelConnectionOptionViewModel> DatabasePanelConnectionOptionsIn(
+        DefinitionCatalogSnapshot visible) =>
+        visible.DatabaseConnections.Select(item =>
         {
             var profile = item.Value;
             var driver = _databaseConnectionCatalog?.Drivers
@@ -837,6 +905,20 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public bool HasNoSecrets => SecretSettings.HasNoSecrets;
 
     /// <summary>
+    /// The credentials for what every workspace shares, which is what
+    /// Security &amp; Secrets lists. A workspace's own are in its settings.
+    /// </summary>
+    public ObservableCollection<SecretMetadataViewModel> SharedSecrets =>
+        SecretSettings.SharedSecrets;
+
+    public bool HasNoSharedSecrets => SecretSettings.HasNoSharedSecrets;
+
+    public IReadOnlyList<WorkspaceSettingsLink> WorkspacesWithOwnSecrets =>
+        SecretSettings.WorkspacesWithOwnSecrets;
+
+    public bool HasWorkspacesWithOwnSecrets => SecretSettings.HasWorkspacesWithOwnSecrets;
+
+    /// <summary>
     /// The browser-view factory, for surfaces that host a page of their own — the
     /// file preview of an HTML document uses the same engine the browser panel
     /// does rather than a second one.
@@ -849,6 +931,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     public ObservableCollection<FileProviderProfileItemViewModel> FileProviderDefinitions =>
         FileProviderSettings.Definitions;
+
+    /// <summary>The saved file providers every workspace shares.</summary>
+    public ObservableCollection<FileProviderProfileItemViewModel> SharedFileProviderDefinitions =>
+        FileProviderSettings.SharedDefinitions;
 
     public FileProviderSettingsViewModel FileProviderSettings { get; }
 
@@ -988,9 +1074,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     public bool HasNoRecentSessions => History.HasNoRecentSessions;
 
-    public bool HasHistorySessions => History.HasSessions;
+    /// <summary>Whether the workspace in front has any session to list.</summary>
+    public bool HasHistorySessions => History.HasListedSessions;
 
-    public bool HasNoHistorySessions => History.HasNoSessions;
+    public bool HasNoHistorySessions => !History.HasListedSessions;
 
     public bool HasFilteredHistorySessions => History.HasFilteredSessions;
 
@@ -1218,6 +1305,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 _runtimeHistorySource = value is null
                     ? null
                     : _runtimeSources.GetValueOrDefault(value.Id);
+                FollowFrontWorkspaceConnections();
                 ActivateWorkspaceAgentChat(value?.Id);
                 SyncAgentPanelPlacement(value);
                 StartTrackingRecovery(value);
@@ -1423,6 +1511,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             nameof(FileProviderSettingsViewModel.Definitions) =>
                 [nameof(FileProviderDefinitions)],
+            nameof(FileProviderSettingsViewModel.SharedDefinitions) =>
+                [nameof(SharedFileProviderDefinitions)],
             nameof(FileProviderSettingsViewModel.Profiles) =>
                 [
                     nameof(FileProviderProfiles),
@@ -1448,6 +1538,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             nameof(SecretSettingsViewModel.Status) => nameof(SecretVaultStatus),
             nameof(SecretSettingsViewModel.HasNoSecrets) => nameof(HasNoSecrets),
             nameof(SecretSettingsViewModel.Secrets) => nameof(Secrets),
+            nameof(SecretSettingsViewModel.SharedSecrets) => nameof(SharedSecrets),
+            nameof(SecretSettingsViewModel.HasNoSharedSecrets) => nameof(HasNoSharedSecrets),
+            nameof(SecretSettingsViewModel.WorkspacesWithOwnSecrets) =>
+                nameof(WorkspacesWithOwnSecrets),
+            nameof(SecretSettingsViewModel.HasWorkspacesWithOwnSecrets) =>
+                nameof(HasWorkspacesWithOwnSecrets),
             _ => null,
         };
         if (propertyName is not null)
@@ -1462,6 +1558,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _ = eventArgs;
         AiProviderSettings.ApplyCatalog(_catalog.Snapshot);
         RefreshMcpServerDefinitions(_catalog.Snapshot);
+        WorkspaceSettings.RefreshOwnConnections();
     }
 
     private async void OnMcpServerDiagnosticsChanged(
@@ -2824,6 +2921,143 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IsDefinitionEditorVisible = true;
     }
 
+    /// <summary>
+    /// The saved workspace in front, if the workspace in front is a saved
+    /// one. A connection that belongs to a workspace is offered only there.
+    /// </summary>
+    private WorkspaceId? FrontWorkspaceDefinitionId =>
+        RuntimeWorkspace is { } front && TryGetWorkspaceDefinitionId(front.Id, out var id)
+            ? id
+            : null;
+
+    /// <summary>
+    /// The catalog as the workspace in front lists it: the shared connections
+    /// and its own. Everything that offers connections to choose from reads
+    /// this; finding one by id reads the whole catalog, so a tab keeps the
+    /// connection it already has.
+    /// </summary>
+    private DefinitionCatalogSnapshot VisibleCatalog =>
+        _catalog.Snapshot.VisibleIn(FrontWorkspaceDefinitionId);
+
+    /// <summary>As <see cref="VisibleCatalog"/>, for a workspace that may not be in front.</summary>
+    internal DefinitionCatalogSnapshot CatalogVisibleIn(WorkspaceInstanceId workspace) =>
+        _catalog.Snapshot.VisibleIn(
+            TryGetWorkspaceDefinitionId(workspace, out var id) ? id : null);
+
+    private WorkspaceOwnConnections OwnConnectionsOf(WorkspaceId workspace) =>
+        new(Launcher.OwnedBy(workspace), Launcher.SharedConnectionCount)
+        {
+            Credentials = SecretSettings.OwnedBy(workspace),
+        };
+
+    /// <summary>
+    /// Deletes or shares one of a workspace's own routes from its Network
+    /// settings. The Networking page says why a route can't be changed in
+    /// notices of its own, which can't be seen from there, so a refusal is
+    /// also shown the way the window shows any other.
+    /// </summary>
+    public async Task<bool> ChangeWorkspaceRouteAsync(
+        NetworkConnectionId route,
+        Func<NetworkConnectionProfileItemViewModel, ValueTask<bool>> change)
+    {
+        ArgumentNullException.ThrowIfNull(change);
+        ClearError();
+        NetworkSettings.ClearStatus();
+        if (NetworkSettings.Find(route) is not { } item)
+        {
+            OperationError = "That route no longer exists.";
+            return false;
+        }
+
+        if (await change(item))
+        {
+            return true;
+        }
+
+        // Declined at the confirmation, nothing was refused and nothing is said.
+        if (NetworkSettings.HasError)
+        {
+            OperationError = NetworkSettings.OperationStatus;
+        }
+
+        return false;
+    }
+
+    /// <summary>
+    /// Moves a saved connection into one workspace, or back to all of them
+    /// when <paramref name="owner"/> is null.
+    /// </summary>
+    public async Task<bool> MoveConnectionAsync(
+        LauncherConnectionViewModel connection,
+        WorkspaceId? owner,
+        CancellationToken cancellationToken)
+    {
+        ArgumentNullException.ThrowIfNull(connection);
+        ClearError();
+        var kind = connection.Family switch
+        {
+            SavedConnectionFamily.Files => FileProviderProfile.Kind,
+            SavedConnectionFamily.Database => DatabaseConnectionProfile.Kind,
+            SavedConnectionFamily.Kubernetes => KubernetesConnectionProfile.Kind,
+            _ => ConnectionProfile.Kind,
+        };
+        var error = await _catalog.SetConnectionOwnerAsync(
+            new DefinitionKey(kind, connection.TargetId),
+            owner,
+            cancellationToken);
+        ApplyError(error);
+        return error is null;
+    }
+
+    /// <summary>
+    /// Points every connection list at the workspace now in front. Nothing
+    /// moves unless some connection has an owner, so switching workspaces
+    /// costs nothing for a catalog of shared connections.
+    /// </summary>
+    private void FollowFrontWorkspaceConnections()
+    {
+        var scope = FrontWorkspaceDefinitionId;
+        if (Launcher.Scope == scope)
+        {
+            return;
+        }
+
+        Launcher.Scope = scope;
+        if (!HasOwnedConnections(_catalog.Snapshot))
+        {
+            return;
+        }
+
+        NotifyConnectionOptionsChanged();
+
+        // Which sessions a workspace lists follows the same owners; publishing
+        // them refreshes the launcher's search results as well.
+        RefreshRecentSessionAvailability();
+    }
+
+    private static bool HasOwnedConnections(DefinitionCatalogSnapshot snapshot) =>
+        OwnersOfConnections(snapshot).Count > 0;
+
+    private static HashSet<WorkspaceId> OwnersOfConnections(DefinitionCatalogSnapshot snapshot) =>
+        [.. snapshot.Connections.Select(item => snapshot.OwnerOf(item.Value))
+            .Concat(snapshot.FileProviderProfiles.Select(item => snapshot.OwnerOf(item.Value)))
+            .Concat(snapshot.DatabaseConnections.Select(item => snapshot.OwnerOf(item.Value)))
+            .Concat(snapshot.KubernetesConnections.Select(item => snapshot.OwnerOf(item.Value)))
+            .OfType<WorkspaceId>()
+            .Distinct()];
+
+    private void NotifyConnectionOptionsChanged()
+    {
+        OnPropertyChanged(nameof(PanelConnectionOptions));
+        OnPropertyChanged(nameof(BrowserConnectionOptions));
+        OnPropertyChanged(nameof(DatabasePanelConnectionOptions));
+        OnPropertyChanged(nameof(KubernetesPanelConnectionOptions));
+        OnPropertyChanged(nameof(FileConnectionOptions));
+        OnPropertyChanged(nameof(DatabaseConnectionOptions));
+        OnPropertyChanged(nameof(SavedConnectionShortcuts));
+        OnPropertyChanged(nameof(SavedConnectionShortcutCount));
+    }
+
     public bool TryGetWorkspaceDefinitionId(
         WorkspaceInstanceId runtimeId,
         out WorkspaceId workspaceId)
@@ -3175,7 +3409,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (runtime.Tabs.Count == 0)
             {
                 var firstConnection = ResolveWorkspaceConnectionDefinitions(workspace).FirstOrDefault()
-                    ?? _catalog.Snapshot.Connections.FirstOrDefault()?.Value;
+                    ?? _catalog.Snapshot.VisibleIn(workspace.Id).Connections.FirstOrDefault()?.Value;
                 if (firstConnection is not null)
                 {
                     runtime.Tabs.Add(CreateConnectionTab(
@@ -3330,7 +3564,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return false;
         }
 
-        var launchItem = Connections.SingleOrDefault(item => item.Id == connectionId);
+        var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (launchItem is not { CanOpen: true })
         {
             SetError(launchItem?.Status ?? "That connection is unavailable on this platform.");
@@ -3341,7 +3575,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             WorkspaceInstanceId.New(),
             connection.Name,
             ThemePreference.BrandAccent.ToString(),
-            [.. Connections.Where(item => item.Id == connection.Id)],
+            [.. EveryTerminalConnection.Where(item => item.Id == connection.Id)],
             CurrentAgentPolicyProvenance());
         try
         {
@@ -4427,8 +4661,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 OperationError
                 ?? "Asura couldn't restart the workspace to apply its new isolation settings. Close the workspace and open it again."));
 
-    public ConnectionEditorViewModel CreateConnectionEditor(ConnectionId? connectionId = null)
-        => TerminalConnectionSettings.CreateEditor(connectionId);
+    public ConnectionEditorViewModel CreateConnectionEditor(
+        ConnectionId? connectionId = null,
+        WorkspaceId? newOwner = null)
+        => TerminalConnectionSettings.CreateEditor(connectionId, newOwner);
 
     public async ValueTask<DefinitionStoreResult<StoredDefinition<ConnectionProfile>>> SaveConnectionAsync(
         ConnectionEditorSaveRequest request,
@@ -4442,28 +4678,34 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     }
 
     public FileProviderProfileEditorViewModel CreateFileProviderEditor(
-        FileProviderProfileId? profileId = null) =>
-        FileProviderSettings.CreateEditor(profileId);
+        FileProviderProfileId? profileId = null,
+        WorkspaceId? newOwner = null) =>
+        FileProviderSettings.CreateEditor(profileId, newOwner);
 
     /// <summary>
     /// Builds the single editor that covers every connection family. A locked
     /// family (used when editing an existing definition) restricts the type
     /// selector to that family; otherwise every available family contributes.
     /// </summary>
+    /// <param name="newOwner">
+    /// The workspace a new connection is being added to; null adds one every
+    /// workspace shares. Ignored when editing: a connection keeps its owner.
+    /// </param>
     public UnifiedConnectionEditorViewModel CreateUnifiedConnectionEditor(
         SavedConnectionFamily? lockedFamily = null,
         ConnectionId? terminalConnectionId = null,
         FileProviderProfileId? fileProfileId = null,
         DatabaseConnectionProfileId? databaseProfileId = null,
         SavedConnectionFamily initialFamily = SavedConnectionFamily.Terminal,
-        KubernetesConnectionProfileId? kubernetesProfileId = null)
+        KubernetesConnectionProfileId? kubernetesProfileId = null,
+        WorkspaceId? newOwner = null)
     {
-        var terminal = CreateConnectionEditor(terminalConnectionId);
+        var terminal = CreateConnectionEditor(terminalConnectionId, newOwner);
         FileProviderProfileEditorViewModel? files = null;
         if (_fileProviderRuntime is not null
             && lockedFamily is null or SavedConnectionFamily.Files)
         {
-            files = CreateFileProviderEditor(fileProfileId);
+            files = CreateFileProviderEditor(fileProfileId, newOwner);
         }
 
         DatabaseConnectionEditorViewModel? database = null;
@@ -4478,9 +4720,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                         "That database connection no longer exists."));
             }
 
+            var catalog = _catalog.Snapshot;
             database = new DatabaseConnectionEditorViewModel(
                 _databaseConnectionCatalog,
-                [.. _catalog.Snapshot.Connections.Select(item => item.Value)],
+                [.. catalog
+                    .VisibleIn(existing is null ? newOwner : catalog.OwnerOf(existing))
+                    .Connections
+                    .Select(item => item.Value)],
                 existing,
                 existing?.PasswordSecret is not null
                     ? token => ResolveDatabasePasswordAsync(existing, token)
@@ -5934,9 +6180,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var connection = tab?.ActivePanel is TerminalRuntimePanelViewModel terminal
             ? FindConnection(terminal.ConnectionId)
             : null;
-        connection ??= _catalog.Snapshot.Connections
-            .Select(item => item.Value)
-            .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
+        connection ??= LocalConnection();
         if (workspace is null || tab is null || connection is null)
         {
             SetError(orientation is null
@@ -6331,7 +6575,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         Notifications.Watch(workspace);
-        workspace.AddConnections(Connections.Where(item => item.Id == connection.Id));
+        workspace.AddConnections(EveryTerminalConnection.Where(item => item.Id == connection.Id));
         StartTrackingRecovery(replacement);
         TrackRecentSession(replacement);
         AgentWorkspaceScope.ResetTerminalOptions();
@@ -6477,7 +6721,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         Notifications.Watch(workspace);
-        workspace.AddConnections(Connections.Where(item => item.Id == connection.Id));
+        workspace.AddConnections(EveryTerminalConnection.Where(item => item.Id == connection.Id));
         StartTrackingRecovery(replacement);
         StartAcceptedRuntimePanel(replacement);
         QueueRuntimeRecoverySnapshot();
@@ -6877,7 +7121,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var workspace = RuntimeWorkspace;
         var connection = FindConnection(connectionId);
-        var launchItem = Connections.SingleOrDefault(item => item.Id == connectionId);
+        var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (workspace is null)
         {
             SetError("Open a workspace before adding a saved connection as a tab.");
@@ -6973,7 +7217,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var workspace = RuntimeWorkspace;
         var connection = FindConnection(connectionId);
-        var launchItem = Connections.SingleOrDefault(item => item.Id == connectionId);
+        var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (workspace is null)
         {
             SetError("Open a workspace before adding a saved connection as a tab.");
@@ -7166,9 +7410,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var connection = ActivePanel is TerminalRuntimePanelViewModel terminal
             ? FindConnection(terminal.ConnectionId)
             : null;
-        connection ??= _catalog.Snapshot.Connections
-            .Select(item => item.Value)
-            .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
+        connection ??= LocalConnection();
         if (workspace is null || connection is null)
         {
             SetError("Open a workspace with a local connection before creating a tab.");
@@ -7625,7 +7867,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .OfType<TerminalRuntimePanelViewModel>()
             .Select(panel => panel.ConnectionId)
             .ToHashSet();
-        workspace.AddConnections(Connections.Where(connection =>
+        workspace.AddConnections(EveryTerminalConnection.Where(connection =>
             connectionIds.Contains(connection.Id)));
         TrackRecentSessions(tab.Panels);
         workspace.ActiveTab = tab;
@@ -8875,7 +9117,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         // the row truthful after the connection is edited, and leaves it null for
         // a definition that no longer exists.
         var connection = record.SourceDefinition.Kind == ConnectionProfile.Kind
-            ? Connections.FirstOrDefault(item => string.Equals(item.Id.Value, record.SourceDefinition.Value, StringComparison.Ordinal))
+            ? EveryTerminalConnection.FirstOrDefault(item => string.Equals(item.Id.Value, record.SourceDefinition.Value, StringComparison.Ordinal))
             : null;
 
         return new RecentSessionHistoryItemViewModel(
@@ -8883,8 +9125,23 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             CanOpenDefinition(record.SourceDefinition),
             observedAt,
             connection?.Kind,
-            connection?.Detail);
+            connection?.Detail,
+            IsRecentSessionListed(_catalog.Snapshot, record.SourceDefinition, Launcher.Scope));
     }
+
+    /// <summary>
+    /// Whether a workspace lists a session: it does unless the session ran
+    /// over a connection another workspace keeps to itself. A session over a
+    /// shared connection, a saved screen, a workspace, or a connection that
+    /// has since been deleted is listed everywhere.
+    /// </summary>
+    internal static bool IsRecentSessionListed(
+        DefinitionCatalogSnapshot catalog,
+        DefinitionKey source,
+        WorkspaceId? workspace) =>
+        source.Kind != ConnectionProfile.Kind
+        || catalog.Connections.FirstOrDefault(item => item.Value.Key == source) is not { } connection
+        || catalog.IsVisibleIn(connection.Value, workspace);
 
     private void OnHistorySnapshotChanged(object? sender, EventArgs eventArgs)
     {
@@ -8902,10 +9159,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new[] { nameof(HasRecentSessions) },
             nameof(RecentSessionHistoryViewModel.HasNoRecentSessions) =>
                 [nameof(HasNoRecentSessions)],
-            nameof(RecentSessionHistoryViewModel.HasSessions) =>
-                [nameof(HasHistorySessions)],
-            nameof(RecentSessionHistoryViewModel.HasNoSessions) =>
-                [nameof(HasNoHistorySessions)],
+            nameof(RecentSessionHistoryViewModel.HasListedSessions) =>
+                [nameof(HasHistorySessions), nameof(HasNoHistorySessions)],
             nameof(RecentSessionHistoryViewModel.HasFilteredSessions) =>
                 [nameof(HasFilteredHistorySessions)],
             nameof(RecentSessionHistoryViewModel.HasNoFilteredSessions) =>
@@ -8971,7 +9226,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     private bool CanOpenDefinition(DefinitionKey key) => key.Kind switch
     {
-        var kind when kind == ConnectionProfile.Kind => Connections
+        var kind when kind == ConnectionProfile.Kind => EveryTerminalConnection
             .Any(item => string.Equals(item.Id.Value, key.Value, StringComparison.Ordinal) && item.CanOpen),
         var kind when kind == ScreenDefinition.Kind => _catalog.Snapshot.Screens
             .Any(item => item.Value.Key == key),
@@ -9047,19 +9302,35 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             snapshot.Workspaces.Select(item => item.Value),
             WorkspaceSettingsSection.Ai,
             workspace => workspace.AgentPolicyOverride is not null);
+        var connectionOwners = OwnersOfConnections(snapshot);
+        WorkspacesWithOwnConnections = WorkspaceSettingsLink.For(
+            snapshot.Workspaces.Select(item => item.Value),
+            WorkspaceSettingsSection.Connections,
+            workspace => connectionOwners.Contains(workspace.Id));
+        // The launcher is handed every connection with its owner and shows
+        // the ones the workspace in front may list.
         var connections = snapshot.Connections
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
             .Select(item => ToConnectionItem(
                 ResolveForDisplay(snapshot, item.Value),
-                item.Revision))
+                item.Revision) with
+            {
+                Owner = snapshot.OwnerOf(item.Value),
+            })
             .ToArray();
         var fileConnections = snapshot.FileProviderProfiles
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
-            .Select(item => ToFileConnectionItem(item.Value, item.Revision))
+            .Select(item => ToFileConnectionItem(item.Value, item.Revision) with
+            {
+                Owner = snapshot.OwnerOf(item.Value),
+            })
             .ToArray();
         var databaseConnections = snapshot.DatabaseConnections
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
-            .Select(item => ToDatabaseConnectionItem(item.Value, item.Revision))
+            .Select(item => ToDatabaseConnectionItem(item.Value, item.Revision) with
+            {
+                Owner = snapshot.OwnerOf(item.Value),
+            })
             .ToArray();
         var layoutsById = snapshot.Layouts.ToDictionary(item => item.Value.Id, item => item.Value);
         var screens = snapshot.Screens
@@ -9078,6 +9349,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     ScreenSummary(item.Value, snapshot));
             })
             .ToArray();
+        Launcher.Scope = FrontWorkspaceDefinitionId;
         Launcher.ApplyCatalog(
             workspaces,
             connections,
@@ -9087,7 +9359,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             [.. snapshot.KubernetesConnections.Select(item => new LauncherConnectionViewModel(
                 new ConnectionId(item.Value.Id.Value), item.Revision, item.Value.Name, "Kubernetes", item.Value.ContextName,
                 item.Value.IsEnabled ? "Validated on connect" : "Turned off in Settings",
-                item.Value.IsEnabled, [], SavedConnectionFamily.Kubernetes, item.Value.Id.Value))]);
+                item.Value.IsEnabled, [], SavedConnectionFamily.Kubernetes, item.Value.Id.Value)
+            {
+                Owner = snapshot.OwnerOf(item.Value),
+            })]);
         ReconcileAgentSavedScreenTemplate();
         // A rail item that was replaced arrives with its runtime flags cleared,
         // and the flags are derived rather than stored, so nothing else would
@@ -9105,14 +9380,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         AppearanceSettings.ApplyCatalog(snapshot);
         BrowserProfileSettingsEditor.ApplyCatalog(snapshot);
         NetworkSettings.ApplyCatalog(snapshot);
+        SecretSettings.ApplyCatalog();
         WorkspaceSettings.ApplyCatalog(snapshot);
         RefreshOpenWorkspaceNetworkPolicies(snapshot);
         RefreshBrowserPanelProfileOptions(snapshot);
-        OnPropertyChanged(nameof(PanelConnectionOptions));
-        OnPropertyChanged(nameof(BrowserConnectionOptions));
-        OnPropertyChanged(nameof(DatabasePanelConnectionOptions));
-        OnPropertyChanged(nameof(KubernetesPanelConnectionOptions));
-        OnPropertyChanged(nameof(FileConnectionOptions));
+        NotifyConnectionOptionsChanged();
         RefreshOpenTerminalRenderProfiles();
         OnPropertyChanged(nameof(ActiveTerminalProfile));
         // The mark on the menu stands in for the rail, so turning the rail on
@@ -9186,7 +9458,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     private IReadOnlyList<SavedConnectionShortcutViewModel> BuildSavedConnectionShortcuts()
     {
         var connectionItems = Connections.ToDictionary(item => item.Id);
-        var shortcuts = _catalog.Snapshot.Connections
+        var visible = VisibleCatalog;
+        var shortcuts = visible.Connections
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
             .Select(item =>
             {
@@ -9204,7 +9477,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var liveFileProfiles = _filePanelClient.Profiles
             .Select(profile => profile.Id)
             .ToHashSet(StringComparer.Ordinal);
-        shortcuts.AddRange(_catalog.Snapshot.FileProviderProfiles
+        shortcuts.AddRange(visible.FileProviderProfiles
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
             .Select(item => CreateSavedConnectionShortcut(
                 new PanelConnectionOptionViewModel.Target.FileProvider(item.Value.Id),
@@ -9213,7 +9486,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 FileProviderEndpoint(item.Value.Configuration),
                 liveFileProfiles.Contains(item.Value.Id.Value),
                 item.Value.Configuration.PanelLaunchCapabilities)));
-        shortcuts.AddRange(_catalog.Snapshot.KubernetesConnections.Select(item => CreateSavedConnectionShortcut(
+        shortcuts.AddRange(visible.KubernetesConnections.Select(item => CreateSavedConnectionShortcut(
             new PanelConnectionOptionViewModel.Target.Kubernetes(item.Value.Id), item.Value.Name, "Kubernetes",
             item.Value.ContextName, item.Value.IsEnabled, item.Value.PanelLaunchCapabilities)));
         return [.. shortcuts
@@ -9272,12 +9545,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _ => throw new ArgumentOutOfRangeException(nameof(panel), panel, null),
     };
 
-    private IReadOnlyList<PanelConnectionOptionViewModel> BuildFileConnectionOptions()
+    private IReadOnlyList<PanelConnectionOptionViewModel> BuildFileConnectionOptions(
+        DefinitionCatalogSnapshot visible)
     {
         var liveProfiles = _filePanelClient.Profiles.ToDictionary(
             profile => profile.Id,
             StringComparer.Ordinal);
-        var options = _catalog.Snapshot.FileProviderProfiles
+        var catalog = _catalog.Snapshot;
+        var options = visible.FileProviderProfiles
             .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
             .Select(item => new PanelConnectionOptionViewModel(
                 new PanelConnectionOptionViewModel.Target.FileProvider(item.Value.Id),
@@ -9286,11 +9561,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 FileProviderEndpoint(item.Value.Configuration),
                 liveProfiles.ContainsKey(item.Value.Id.Value)))
             .ToList();
-        var durableIds = _catalog.Snapshot.FileProviderProfiles
+        // The running providers cover every workspace. The rest of the list
+        // is what is running and not saved: Home, and the files of each SSH
+        // connection — but not of one another workspace keeps to itself.
+        var saved = catalog.FileProviderProfiles
             .Select(item => item.Value.Id.Value)
             .ToHashSet(StringComparer.Ordinal);
+        var elsewhere = FileProvidersListedElsewhere(catalog, visible);
         options.AddRange(liveProfiles.Values
-            .Where(profile => !durableIds.Contains(profile.Id))
+            .Where(profile => !saved.Contains(profile.Id) && !elsewhere.Contains(profile.Id))
             .Select(profile => new PanelConnectionOptionViewModel(
                 new PanelConnectionOptionViewModel.Target.FileProvider(
                     new FileProviderProfileId(profile.Id)),
@@ -9301,6 +9580,27 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         return [.. options
             .OrderBy(option => option.Name, StringComparer.OrdinalIgnoreCase)
             .ThenBy(option => option.Kind, StringComparer.OrdinalIgnoreCase)];
+    }
+
+    /// <summary>
+    /// The running file providers a workspace does not list, given the
+    /// catalog as that workspace sees it: a provider saved for another
+    /// workspace, and the files of an SSH connection another workspace keeps
+    /// to itself.
+    /// </summary>
+    internal static IReadOnlySet<string> FileProvidersListedElsewhere(
+        DefinitionCatalogSnapshot catalog,
+        DefinitionCatalogSnapshot visible)
+    {
+        var listedProviders = visible.FileProviderProfiles.Select(item => item.Value.Id).ToHashSet();
+        var listedConnections = visible.Connections.Select(item => item.Value.Id).ToHashSet();
+        return catalog.FileProviderProfiles
+            .Where(item => !listedProviders.Contains(item.Value.Id))
+            .Select(item => item.Value.Id.Value)
+            .Concat(catalog.Connections
+                .Where(item => !listedConnections.Contains(item.Value.Id))
+                .Select(item => ConnectionFileProviderProfiles.Id(item.Value.Id).Value))
+            .ToHashSet(StringComparer.Ordinal);
     }
 
     private void RefreshMcpServerDefinitions(DefinitionCatalogSnapshot snapshot)
@@ -9877,7 +10177,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             IsAvailable: true,
             UnavailableReason: null,
             ["workspace", workspace.Id.Value, workspace.Description])));
-        candidates.AddRange(HistorySessions.Select(recent => new LauncherSearchResultViewModel(
+        candidates.AddRange(HistorySessions.Where(recent => recent.IsListed).Select(recent => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.RecentSession(recent.SessionId),
             Symbol.History,
             $"Recent Session · {recent.SourceKind}",
@@ -10346,7 +10646,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             runtimeId,
             recovered.Name,
             recovered.Accent,
-            [.. Connections.Where(item => connectionIds.Contains(item.Id))],
+            [.. EveryTerminalConnection.Where(item => connectionIds.Contains(item.Id))],
             recovered.AgentPolicy?.ToProvenance()
                 ?? RuntimeAgentPolicyProvenance.Unconfigured,
             isolationBinding is null
@@ -10491,7 +10791,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } statisticsConnectionId
                 ? FindConnection(new ConnectionId(statisticsConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             return connection is null
                 ? new UnavailableRuntimePanelViewModel(
                     PanelInstanceId.New(),
@@ -10536,7 +10836,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } browserConnectionId
                 ? FindConnection(new ConnectionId(browserConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (connection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -10601,7 +10901,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } dockerConnectionId
                 ? FindConnection(new ConnectionId(dockerConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             return connection is null
                 ? new UnavailableRuntimePanelViewModel(
                     PanelInstanceId.New(),
@@ -10620,7 +10920,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } gitConnectionId
                 ? FindConnection(new ConnectionId(gitConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             return connection is null
                 ? new UnavailableRuntimePanelViewModel(
                     PanelInstanceId.New(),
@@ -10640,7 +10940,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var connection = recovered.ConnectionId is { } processConnectionId
                 ? FindConnection(new ConnectionId(processConnectionId))
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (connection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -10832,7 +11132,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
             var browserRoute = panel.ConnectionId is { } browserConnectionId
                 ? FindConnection(browserConnectionId)
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (browserRoute is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -10906,7 +11206,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var dockerConnection = panel.ConnectionId is { } dockerConnectionId
                 ? FindConnection(dockerConnectionId)
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (dockerConnection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -10928,7 +11228,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var gitConnection = panel.ConnectionId is { } gitConnectionId
                 ? FindConnection(gitConnectionId)
-                : LocalConnection();
+                : LocalConnection(workspaceId);
             if (gitConnection is null)
             {
                 return new UnavailableRuntimePanelViewModel(
@@ -10959,9 +11259,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var connection = panel.ConnectionId is { } connectionId
             ? FindConnection(connectionId)
-            : _catalog.Snapshot.Connections
-                .Select(item => item.Value)
-                .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
+            : LocalConnection(workspaceId);
         if (connection is null)
         {
             return new UnavailableRuntimePanelViewModel(
@@ -11093,7 +11391,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     StringComparison.Ordinal)
                     ? initialLocation
                     : selectedProfile.StartLocation;
-            connection ??= ConnectionForFileProfile(selectedProfileId)
+            connection ??= ConnectionForFileProfile(selectedProfileId, workspaceId)
                 ?? BuiltInConnections.Local;
             return new FileRuntimePanelViewModel(
                 panelId,
@@ -11116,7 +11414,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new FileProviderProfileId(workspaceProfile.Id));
         }
 
-        connection ??= ConnectionForFileProfile(initialProfileId) ?? LocalConnection();
+        connection ??= ConnectionForFileProfile(initialProfileId, workspaceId) ?? LocalConnection(workspaceId);
         var hostBackends = WorkspaceRuntimeServicesFor(workspaceId)?.Backends
             ?? _hostWorkspaceRuntimeServices.Backends;
         var owner = new SessionOwner(
@@ -11159,7 +11457,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             _inMemoryDatabaseRegistry,
             _filePreviewPreferences,
             FileTransferClipboard,
-            trash: FileTrash.ForThisMachine);
+            trash: FileTrash.ForThisMachine,
+            profilesListedElsewhere: () => FileProvidersListedElsewhere(
+                _catalog.Snapshot,
+                CatalogVisibleIn(workspaceId)));
     }
 
     private FileProviderProfileDescriptor? ResolveFileProfile(
@@ -11202,7 +11503,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "The embedded browser is unavailable in this build.");
         }
 
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
         {
             return new UnavailableRuntimePanelViewModel(
@@ -11406,7 +11707,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         PanelKind kind,
         ConnectionProfile? connection = null)
     {
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (WorkspaceUsesIsolation(workspaceId)
             && WorkspaceRuntimeServicesFor(workspaceId) is null)
         {
@@ -11612,7 +11913,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "Docker support is unavailable in this build.");
         }
 
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
         {
             return new UnavailableRuntimePanelViewModel(
@@ -11653,7 +11954,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "Git support is unavailable in this build.");
         }
 
-        connection ??= LocalConnection() ?? BuiltInConnections.Local;
+        connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
         if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
         {
             return new UnavailableRuntimePanelViewModel(
@@ -12260,7 +12561,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     /// <summary>Every saved database connection, for panel pickers.</summary>
     public IReadOnlyList<DatabaseConnectionProfile> DatabaseConnectionOptions =>
-        [.. _catalog.Snapshot.DatabaseConnections.Select(item => item.Value)];
+        [.. VisibleCatalog.DatabaseConnections.Select(item => item.Value)];
 
     public DatabaseConnectionProfile? FindDatabaseConnection(DatabaseConnectionProfileId id) =>
         _catalog.Snapshot.DatabaseConnections
@@ -12275,7 +12576,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ConnectionId? tunnelConnectionId,
         DatabaseInlineTunnelRequest? inlineTunnel = null,
         CancellationToken cancellationToken = default,
-        DatabaseConnectionProfileId? draftId = null)
+        DatabaseConnectionProfileId? draftId = null,
+        WorkspaceId? newOwner = null)
     {
         ClearError();
         var saved = await DatabaseConnectionSettings.SaveDatabaseConnectionAsync(
@@ -12287,7 +12589,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             tunnelConnectionId,
             inlineTunnel,
             cancellationToken,
-            draftId);
+            draftId,
+            newOwner);
         NotifyDatabaseConnectionOptionsChanged(saved);
         return saved;
     }
@@ -12671,7 +12974,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var ids = ResolveWorkspaceConnectionDefinitions(workspace)
             .Select(item => item.Id)
             .ToHashSet();
-        return [.. Connections.Where(item => ids.Contains(item.Id))];
+        return [.. EveryTerminalConnection.Where(item => ids.Contains(item.Id))];
     }
 
     private IEnumerable<ConnectionProfile> ResolveWorkspaceConnectionDefinitions(
@@ -12735,15 +13038,26 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             ? "The saved connection this Git connection references no longer exists. Edit the Git connection and choose its SSH connection again."
             : "That connection no longer exists.";
 
-    private ConnectionProfile? LocalConnection() => _catalog.Snapshot.Connections
-        .Select(item => item.Value)
-        .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
+    /// <summary>
+    /// The local connection a panel gets when it names none: the first one
+    /// its workspace lists. A panel is built for <paramref name="workspace"/>,
+    /// which while a workspace opens or is restored is not yet the one in
+    /// front, so building it reads that workspace's connections and never
+    /// the ones the workspace being left keeps to itself. Without a
+    /// workspace, the one in front.
+    /// </summary>
+    private ConnectionProfile? LocalConnection(WorkspaceInstanceId? workspace = null) =>
+        (workspace is { } id ? CatalogVisibleIn(id) : VisibleCatalog).Connections
+            .Select(item => item.Value)
+            .FirstOrDefault(item => item.Endpoint is ConnectionEndpoint.Local);
 
-    private ConnectionProfile? ConnectionForFileProfile(FileProviderProfileId? profileId)
+    private ConnectionProfile? ConnectionForFileProfile(
+        FileProviderProfileId? profileId,
+        WorkspaceInstanceId workspace)
     {
         if (profileId is null || profileId == BuiltInFileProviders.HomeId)
         {
-            return LocalConnection();
+            return LocalConnection(workspace);
         }
 
         return _catalog.Snapshot.Connections
