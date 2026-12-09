@@ -6,6 +6,7 @@ using Asura.App.Views.Components;
 using Asura.Application;
 using Asura.Application.Previews;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -78,6 +79,7 @@ internal static class Program
         "workspace-database",
         "workspace-redis",
         "settings-appearance",
+        "settings-language-region",
         "settings-workspaces",
         "settings-networking",
         "settings-networking-editor",
@@ -121,6 +123,12 @@ internal static class Program
         // machines.
         Environment.SetEnvironmentVariable("TZ", FixtureTimeZone);
         TimeZoneInfo.ClearCachedData();
+
+        // Captures must not depend on the machine's language and region:
+        // both cultures are en-US unless --culture asks for another
+        // language, such as the pseudo-language (--culture qps-Ploc), whose
+        // text then shows what is not in the vocabulary and what clips.
+        args = ApplyCulture(args);
 
         if (args is ["--compare", var sourcePath, var implementationPath, var outputPath])
         {
@@ -190,6 +198,26 @@ internal static class Program
         PdfProbePath = Path.Combine(OutputDirectory, "probe.pdf");
         JpegProbePath = Path.Combine(OutputDirectory, "probe.jpg");
         BuildAvaloniaApp().StartWithClassicDesktopLifetime(args, ShutdownMode.OnExplicitShutdown);
+    }
+
+    private static string[] ApplyCulture(string[] args)
+    {
+        var language = System.Globalization.CultureInfo.GetCultureInfo("en-US");
+        if (args is ["--culture", var name, .. var rest])
+        {
+            language = System.Globalization.CultureInfo.GetCultureInfo(name);
+            args = rest;
+        }
+
+        // Formats stay en-US for a language without a region of its own.
+        var formats = language.IsNeutralCulture || Asura.Core.Vocabulary.PseudoLocalization.IsPseudo(language)
+            ? System.Globalization.CultureInfo.GetCultureInfo("en-US")
+            : language;
+        System.Globalization.CultureInfo.DefaultThreadCurrentUICulture = language;
+        System.Globalization.CultureInfo.DefaultThreadCurrentCulture = formats;
+        System.Globalization.CultureInfo.CurrentUICulture = language;
+        System.Globalization.CultureInfo.CurrentCulture = formats;
+        return args;
     }
 
     private static void WriteSideBySideComparison(
@@ -1075,6 +1103,14 @@ internal sealed class QaApplication : Avalonia.Application
             vm => vm.ShowWorkspace(),
             Theme: AppearanceScale(2.5),
             Dialog: static _ => new DesignSystemGalleryWindow()),
+        // Language & region is the page's last group, below every other
+        // capture of it, so it is brought to the top of its own frame.
+        // Settings keeps its scroll position between routes, so this one runs
+        // last and leaves no other capture scrolled.
+        new(
+            "settings-language-region",
+            vm => vm.ShowSettings(SettingsPage.Appearance),
+            PrepareCapture: window => ScrollSettingsToGroup(window, SettingsText.LanguageRegionHeading)),
     ];
 
     /// <summary>
@@ -1287,6 +1323,17 @@ internal sealed class QaApplication : Avalonia.Application
             .First(group => string.Equals(group.Heading, "Isolation", StringComparison.Ordinal));
         var scroll = isolation.GetVisualAncestors().OfType<ScrollViewer>().First();
         scroll.Offset = new Vector(0, isolation.TranslatePoint(new Point(0, 0), scroll)!.Value.Y + scroll.Offset.Y);
+    }
+
+    /// <summary>Brings the Settings group headed <paramref name="heading"/> to the top of its page.</summary>
+    private static void ScrollSettingsToGroup(MainWindow window, string heading)
+    {
+        Window settings = SettingsWindow.Current is { } current ? current : window;
+        var group = settings.GetVisualDescendants()
+            .OfType<SettingsGroup>()
+            .First(candidate => string.Equals(candidate.Heading, heading, StringComparison.Ordinal));
+        var scroll = group.GetVisualAncestors().OfType<ScrollViewer>().First();
+        scroll.Offset = new Vector(0, group.TranslatePoint(new Point(0, 0), scroll)!.Value.Y + scroll.Offset.Y);
     }
 
     /// <summary>The Settings window showing the workspace editor, where its controls are.</summary>

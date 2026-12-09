@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+    <comment>Sample under Language &amp; region in Settings › Appearance, showing formats in the region chosen. {date} is a short date, {time} a time of day, {number} a number with decimals, {size} a file size.</comment>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Format sample</value>
+    <comment>Accessibility name of the line that shows a date, a time, a number and a size in the chosen region's formats.</comment>
+  </data>
+  <data name="FormatSampleSize" xml:space="preserve">
+    <value>{size} MB</value>
+    <comment>A file size in the format sample. {size} is a number such as 1.5, already formatted for the region; MB is megabytes.</comment>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Language</value>
+    <comment>Label of the pop-up button that chooses the language of Asura's text.</comment>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>The language Asura's text is in, and the region its dates, times, and numbers follow.</value>
+    <comment>Description of the Language &amp; region group in Settings › Appearance.</comment>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Language &amp; region</value>
+    <comment>Heading of the group in Settings › Appearance that holds Language, Region and Time format. Sentence case.</comment>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Pseudolocalized English</value>
+    <comment>Pop-up item for the test language, shown only in development builds. It makes text longer and accented to find layout problems.</comment>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Region</value>
+    <comment>Label of the pop-up button that chooses the region whose date, time and number formats Asura uses.</comment>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Changes to language and region apply after Asura restarts.</value>
+    <comment>Note under Language &amp; region when the choice differs from what Asura is running with.</comment>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>System Default</value>
+    <comment>First pop-up item for Time format: follow the operating system.</comment>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>System Default ({value})</value>
+    <comment>First pop-up item for Language and Region: follow the operating system. {value} is what that means today, such as English or German (Germany).</comment>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Time format</value>
+    <comment>Label of the pop-up button that chooses a 12-hour or 24-hour clock.</comment>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12-Hour</value>
+    <comment>Pop-up item for Time format: show times on a 12-hour clock with AM and PM.</comment>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24-Hour</value>
+    <comment>Pop-up item for Time format: show times on a 24-hour clock.</comment>
+  </data>
+</root>

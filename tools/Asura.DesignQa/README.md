@@ -69,6 +69,15 @@ Pass route names to capture a subset:
 ./.dotnet/dotnet run --project tools/Asura.DesignQa -- artifacts/design-qa/current launcher-home settings-appearance
 ```
 
+Every run uses en-US for both the language and the formats, whatever the
+machine's settings. To review layouts in the pseudo-language, put `--culture`
+first; text that stays plain English is not in the vocabulary yet, and a
+clipped bracket is a layout that does not grow with its text:
+
+```sh
+./.dotnet/dotnet run --project tools/Asura.DesignQa -- --culture qps-Ploc artifacts/design-qa/pseudo settings-appearance
+```
+
 ## Supported coherence gate
 
 The full repository check runs a native, deterministic visual gate over every

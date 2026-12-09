@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using System.Text;
 using Asura.Application;
+using Asura.Application.Localization;
 using Asura.ConnectionBackend;
 using Asura.Databases;
 using Asura.Infrastructure;
@@ -44,6 +45,7 @@ internal sealed class DatabaseDiagramWorker(SelfReentryLaunch? selfReentry = nul
         }
 
         start.ArgumentList.Add(Marker);
+        ProcessLocale.AddTo(start.Environment);
         await Admission.WaitAsync(cancellationToken).ConfigureAwait(false);
         WorkerSession session;
         try

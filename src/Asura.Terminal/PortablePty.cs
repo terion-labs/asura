@@ -82,8 +82,18 @@ internal sealed class PortaPtyFactory : IPortablePtyFactory
     }
 
     internal static Dictionary<string, string> CreateProcessEnvironment(
-        IReadOnlyDictionary<string, string> configured)
+        IReadOnlyDictionary<string, string> configured) =>
+        CreateProcessEnvironment(configured, Environment.GetEnvironmentVariable, TerminalLocale.Fallback);
+
+    /// <param name="configured">What the launch sets; Porta.Pty adds it over this process's environment.</param>
+    /// <param name="inherited">This process's environment, which the shell also receives.</param>
+    /// <param name="fallbackLang">The <c>LANG</c> to set when neither sets a locale.</param>
+    internal static Dictionary<string, string> CreateProcessEnvironment(
+        IReadOnlyDictionary<string, string> configured,
+        Func<string, string?> inherited,
+        string? fallbackLang)
     {
+        ArgumentNullException.ThrowIfNull(inherited);
         var environment = new Dictionary<string, string>(configured, StringComparer.Ordinal)
         {
             // These describe the emulator, not the app that happened to launch
@@ -102,6 +112,11 @@ internal sealed class PortaPtyFactory : IPortablePtyFactory
         // they emit, and Asura continues to treat every payload as untrusted.
         environment[TerminalInteractiveStateProtocol.CapabilityEnvironmentVariable] =
             TerminalInteractiveStateProtocol.NotificationTitle;
+        if (fallbackLang is not null && !TerminalLocale.HasLocale(configured, inherited))
+        {
+            environment["LANG"] = fallbackLang;
+        }
+
         return environment;
     }
 

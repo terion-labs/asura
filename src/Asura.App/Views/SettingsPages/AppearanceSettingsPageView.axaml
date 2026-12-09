@@ -8,6 +8,7 @@
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
+    xmlns:v="using:Asura.Core.Vocabulary"
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch">
   <!--
@@ -679,6 +680,78 @@
             IsVisible="False" />
       </Grid>
       </Border>
+    </controls:SettingsGroup>
+
+    <!-- Language & region: chosen here, read once at the start of the
+         process, so a change applies after a restart. Each choice is saved
+         as it is made; the footer shows the formats it gives. -->
+    <controls:SettingsGroup
+        Heading="{x:Static v:SettingsText.LanguageRegionHeading}"
+        Description="{x:Static v:SettingsText.LanguageRegionDescription}">
+      <controls:SettingRow Label="{x:Static v:SettingsText.LanguageLabel}">
+        <ComboBox
+            x:Name="LanguagePicker"
+            ItemsSource="{Binding LanguageRegion.LanguageChoices}"
+            SelectedItem="{Binding LanguageRegion.SelectedLanguage, Mode=TwoWay}"
+            AutomationProperties.Name="{x:Static v:SettingsText.LanguageLabel}">
+          <ComboBox.ItemTemplate>
+            <DataTemplate x:DataType="vm:LocaleChoice">
+              <TextBlock Text="{Binding DisplayName}" />
+            </DataTemplate>
+          </ComboBox.ItemTemplate>
+        </ComboBox>
+      </controls:SettingRow>
+      <controls:SettingRow Label="{x:Static v:SettingsText.RegionLabel}">
+        <!-- Several hundred regions: the menu scrolls, and typing a name
+             selects it, as in any long pop-up menu. -->
+        <ComboBox
+            x:Name="RegionPicker"
+            IsTextSearchEnabled="True"
+            TextSearch.TextBinding="{Binding DisplayName, DataType={x:Type vm:LocaleChoice}}"
+            ItemsSource="{Binding LanguageRegion.RegionChoices}"
+            SelectedItem="{Binding LanguageRegion.SelectedRegion, Mode=TwoWay}"
+            AutomationProperties.Name="{x:Static v:SettingsText.RegionLabel}">
+          <ComboBox.ItemTemplate>
+            <DataTemplate x:DataType="vm:LocaleChoice">
+              <TextBlock Text="{Binding DisplayName}" />
+            </DataTemplate>
+          </ComboBox.ItemTemplate>
+        </ComboBox>
+      </controls:SettingRow>
+      <controls:SettingRow Label="{x:Static v:SettingsText.TimeFormatLabel}">
+        <ComboBox
+            x:Name="ClockPicker"
+            ItemsSource="{Binding LanguageRegion.ClockChoices}"
+            SelectedItem="{Binding LanguageRegion.SelectedClock, Mode=TwoWay}"
+            AutomationProperties.Name="{x:Static v:SettingsText.TimeFormatLabel}">
+          <ComboBox.ItemTemplate>
+            <DataTemplate x:DataType="vm:ClockChoice">
+              <TextBlock Text="{Binding DisplayName}" />
+            </DataTemplate>
+          </ComboBox.ItemTemplate>
+        </ComboBox>
+      </controls:SettingRow>
+      <!-- The note and its action are the plate's last row, shown while the
+           choice differs from what Asura runs with. A development run that
+           cannot start itself again shows the note without the button. -->
+      <controls:SettingRow
+          Label="{x:Static v:SettingsText.RestartNote}"
+          IsVisible="{Binding LanguageRegion.RequiresRestart}">
+        <Button
+            Classes="SecondaryButton"
+            Command="{Binding LanguageRegion.RestartNow}"
+            Content="{x:Static v:CommonText.RestartNow}"
+            IsVisible="{Binding LanguageRegion.CanRestartNow}" />
+      </controls:SettingRow>
+      <controls:SettingsGroup.Footer>
+        <controls:LiveRegionTextBlock
+            Classes="Muted"
+            FontSize="{DynamicResource ShellSecondaryFontSize}"
+            AutomationProperties.Name="{x:Static v:SettingsText.FormatSampleName}"
+            AutomationProperties.LiveSetting="Polite"
+            Text="{Binding LanguageRegion.Sample}"
+            TextWrapping="Wrap" />
+      </controls:SettingsGroup.Footer>
     </controls:SettingsGroup>
   </StackPanel>
 </UserControl>

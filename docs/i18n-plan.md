@@ -198,6 +198,18 @@ Startup order:
    (session host, connection backend, database workers), so text composed
    there matches.
 
+   As built: `DesktopLocaleStartup.Apply` is the first statement of
+   `Program.Main`. The session host is in-process. A helper started from
+   Asura's executable (connection backend, database operation and diagram
+   workers, the credential session helper) receives `ASURA_LOCALE` on its own
+   start information, applies it and removes it from its environment. The
+   variable is never set in the desktop's own environment, because a shell
+   inherits that environment and Porta.Pty cannot take a variable out of it.
+   Every other process (a restarted desktop, the recovery window, the askpass
+   and Git SSH helpers OpenSSH and Git start, a Windows CEF subprocess)
+   resolves again from the same inputs: the preference file of the profile
+   its command line selects, and the system.
+
 Settings gets a **Language & Region** group on the Appearance page (there is
 no General page today):
 
@@ -226,8 +238,29 @@ Per-platform work:
   Asura should also read `LANGUAGE` for the ordered list and `LC_TIME` /
   `LC_NUMERIC` for formats.
 
-What .NET reports on macOS and Linux is from my memory of the runtime, not
-from a test. The phase 0 spike measures it on each system.
+Measured on macOS 27.2 (Apple silicon, .NET 10.0.14), with the system
+language English, the region Ukraine (`AppleLocale` is `en_US@rg=uazzzz`) and
+`AppleLanguages` `en-US, uk-UA, ru-UA`: a process started with an empty
+environment (`env -i`, as Finder starts an app) reports `en-UA` for both
+`CurrentCulture` and `CurrentUICulture`, under the JIT and under NativeAOT
+alike. .NET takes the language and the region from the current locale, and
+the region override (`rg=`) is honoured, so formats are right without help.
+It does not read `AppleLanguages`: the UI culture is the locale's language,
+not the first preferred language, so Asura reads the ordered list itself.
+`LANG` in the environment wins over the system setting (`LANG=de_DE.UTF-8`
+gives `de-DE` for both), and `LC_ALL=C` is ignored. .NET also does not read
+the separate 24-hour switch (`AppleICUForce24HourTime` and
+`AppleICUForce12HourTime` in the global defaults); Asura reads those too.
+Linux and Windows have not been measured: their probes are written against
+pure, tested parsing and are unverified on a real system.
+
+Deferred to the first translation:
+
+- `CFBundleLocalizations` in `Info.plist`, so System Settings lists Asura
+  under per-app languages.
+- Writing the app's `AppleLanguages` when the Language override is set, so
+  the open and save panels and AppKit's own menu items match.
+- CEF locale files (`locales/*.pak`) and starting CEF with the language.
 
 ### 2.6 Formats and other locale-sensitive behavior
 
@@ -255,13 +288,15 @@ Other items the survey turned up:
   shipped language adds its `.pak`, and CEF is started with that locale. The
   `Accept-Language` header should follow the system's language list, not the
   UI override.
-- **Terminal environment.** I found no code that sets `LANG` or `LC_*` for a
-  shell (`PortablePty.CreateProcessEnvironment` sets only the `TERM` family).
-  If shells inherit Asura's own environment, those variables are missing when
-  the app is opened from Finder, which affects UTF-8 handling in shell tools
-  today. Phase 0 checks it. The fix, if needed, is to derive `LANG` from the
-  system region with `.UTF-8`, as Terminal.app does, and never from the UI
-  override.
+- **Terminal environment.** Checked: a shell inherits Asura's own
+  environment (Porta.Pty adds the launch's variables over the process's and
+  cannot remove one), and nothing set `LANG` or `LC_*`, so a shell under an
+  Asura opened from the Finder ran in the C locale. When neither the launch
+  nor Asura's environment has `LANG`, `LC_ALL` or `LC_CTYPE`, the terminal
+  now sets `LANG` from the system region with `.UTF-8`, as Terminal.app does,
+  and never from the UI override: the region's own locale when the system has
+  it installed, otherwise the language's usual one (English in Ukraine gets
+  `en_US.UTF-8`), otherwise `C.UTF-8`. macOS only; Linux sessions set `LANG`.
 - **Fonts.** Inter covers Latin, Cyrillic and Greek. Other scripts fall back
   to whatever Avalonia finds; no fallback list is configured. CJK needs one.
 - **Right-to-left.** Avalonia supports `FlowDirection`. I would leave RTL out

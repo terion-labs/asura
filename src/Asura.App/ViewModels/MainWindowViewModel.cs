@@ -12,6 +12,7 @@ using Asura.App;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
+using Asura.Application.Localization;
 using Asura.Application.Previews;
 using Asura.Core;
 using Asura.Docker;
@@ -189,7 +190,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IBrowserStartupRecovery? browserStartupRecovery = null,
         IBrowserHistory? browserHistory = null,
         IKubernetesPanelSessionFactory? kubernetesPanelSessionFactory = null,
-        IAgentDesktopSessionHost? agentDesktopSessionHost = null)
+        IAgentDesktopSessionHost? agentDesktopSessionHost = null,
+        LocaleSettings? localeSettings = null)
     {
         SessionClient = sessionClient ?? throw new ArgumentNullException(nameof(sessionClient));
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy
@@ -205,6 +207,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             agentDesktopSessionHost,
             _uiThreadDispatcher);
         BrowserStartupRecovery = new(browserStartupRecovery, _uiThreadDispatcher);
+        LanguageRegion = new(localeSettings);
         _workspaceNetworkRuntime = workspaceNetworkRuntime;
         _inactiveWorkspaceNetwork = new WorkspaceNetworkControlViewModel(
             new WorkspaceNetworkPolicyUpdate(NetworkPolicy.Direct, []),
@@ -1026,6 +1029,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
 
     public ApplicationUpdateViewModel ApplicationUpdates { get; }
+
+    /// <summary>Settings › Appearance › Language &amp; region.</summary>
+    public LanguageRegionSettingsViewModel LanguageRegion { get; }
 
     public IReadOnlyList<ProductComponentViewModel> ProductComponents { get; }
 

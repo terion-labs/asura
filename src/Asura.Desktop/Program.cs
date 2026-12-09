@@ -3,6 +3,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
+using Asura.Application.Localization;
 using Asura.Browser;
 using Asura.ConnectionBackend;
 using Asura.Infrastructure;
@@ -24,6 +25,10 @@ internal static class Program
     [STAThread]
     public static void Main(string[] args)
     {
+        // Before anything else, every helper branch included: text and
+        // formats are fixed for the life of the process.
+        DesktopLocaleStartup.Apply(args);
+
         if (args.Length > 0 && string.Equals(args[0], ConnectionBackendCommand.Marker, StringComparison.Ordinal))
         {
             Environment.ExitCode = args.Length == 3
@@ -254,6 +259,14 @@ internal static class Program
                     restartArguments = originalArguments;
                     updateShutdown.Request();
                 });
+                // Language & Region apply at the next start: the same normal
+                // shutdown, then this run's own arguments once the profile
+                // and the single-instance claim are released.
+                services.GetRequiredService<LocaleSettings>().Restart = () =>
+                {
+                    restartArguments = originalArguments;
+                    updateShutdown.Request();
+                };
                 var encryption = services.GetRequiredService<ApplicationEncryptionRuntime>();
                 // Restored views can request CEF during framework setup or as
                 // soon as PIN unlock completes. Options need no unlocked keys;
