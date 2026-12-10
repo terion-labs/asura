@@ -1,6 +1,7 @@
 <UserControl x:Class="Asura.App.Views.Components.ErrorNoticesView"
              x:DataType="vm:ErrorNoticeCollection"
              xmlns="https://github.com/avaloniaui"
+             xmlns:v="using:Asura.Core.Vocabulary"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:vm="using:Asura.App.ViewModels"
              xmlns:controls="using:Asura.App.Controls"
@@ -13,7 +14,7 @@
           <controls:Callout Tone="Danger" Glyph="ErrorCircle" Title="{Binding Title}" Text="{Binding Message}"
                             Margin="{controls:Inset Bottom=Xs}" AutomationProperties.Name="{Binding Message}" AutomationProperties.LiveSetting="Assertive">
             <controls:Callout.Action>
-              <Button Classes="IconButton" Click="OnDismissClick" ToolTip.Tip="Dismiss error" AutomationProperties.Name="Dismiss error">
+              <Button Classes="IconButton" Click="OnDismissClick" ToolTip.Tip="{x:Static v:ShellText.ErrorNoticeDismiss}" AutomationProperties.Name="{x:Static v:ShellText.ErrorNoticeDismiss}">
                 <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Button>
             </controls:Callout.Action>

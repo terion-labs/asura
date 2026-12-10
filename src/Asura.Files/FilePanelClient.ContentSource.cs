@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -42,7 +43,7 @@ public sealed partial class FilePanelClient : IFileContentSource
             return Failure<FilePreviewContent>(
                 FilePanelErrorCode.LimitExceeded,
                 "file_content_limit_exceeded",
-                $"This file is {size} bytes; opening it here is limited to {maximumBytes} bytes.");
+                FilesText.PanelClientFileTooLargeToOpen(size.ToString(System.Globalization.CultureInfo.InvariantCulture), maximumBytes.ToString(System.Globalization.CultureInfo.InvariantCulture)));
         }
 
         var key = ResolveContentKey(location, entry);
@@ -119,7 +120,7 @@ public sealed partial class FilePanelClient : IFileContentSource
             return Failure<FilePreviewContent>(
                 FilePanelErrorCode.IoFailure,
                 "file_content_store_failed",
-                "The file could not be kept in the preview cache.");
+                FilesText.PanelClientPreviewCacheFailed);
         }
 
         await using var bufferedLifetime = buffered;
@@ -140,7 +141,7 @@ public sealed partial class FilePanelClient : IFileContentSource
                 return Failure<FilePreviewContent>(
                     FilePanelErrorCode.LimitExceeded,
                     "file_content_limit_exceeded",
-                    $"Opening this file here is limited to {maximumBytes} bytes.");
+                    FilesText.PanelClientOpenLimit(maximumBytes.ToString(System.Globalization.CultureInfo.InvariantCulture)));
             }
 
             var read = await registration.Provider
@@ -178,7 +179,7 @@ public sealed partial class FilePanelClient : IFileContentSource
             return Failure<FilePreviewContent>(
                 FilePanelErrorCode.IoFailure,
                 "file_content_store_failed",
-                "The file could not be kept in the preview cache.");
+                FilesText.PanelClientPreviewCacheFailed);
         }
     }
 

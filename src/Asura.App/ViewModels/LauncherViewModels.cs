@@ -188,9 +188,9 @@ public sealed record LauncherConnectionViewModel(
         SavedConnectionFamily.Database => Symbol.Database,
         SavedConnectionFamily.Kubernetes => Symbol.Cloud,
         _ when Kind.StartsWith("Git", StringComparison.Ordinal) => Symbol.Branch,
+        _ when string.Equals(Kind, KindBadges.Connection(ConnectionKind.Local), StringComparison.Ordinal) => Symbol.Laptop,
         _ => Kind switch
         {
-            "Local" => Symbol.Laptop,
             "Docker" => Symbol.Box,
             "WSL" => Symbol.WindowConsole,
             _ => Symbol.Server,

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -213,8 +214,7 @@ public abstract partial class RemoteHierarchicalFileProvider : IFileProvider
                 {
                     return Failure<FileAccessControl>(
                         FileProviderErrorCode.UnsupportedCapability,
-                        $"A {_protocolName} filesystem is described by its permission "
-                        + "bits, not by a list of grants.");
+                        FilesText.RemoteProviderPermissionBitsOnly(_protocolName));
                 }
 
                 var resolved = Resolve(request.Location);
@@ -272,7 +272,7 @@ public abstract partial class RemoteHierarchicalFileProvider : IFileProvider
                 new FileAccessControl(new FilePanelPosixMode(value & 0xFFF)))
             : Failure<FileAccessControl>(
                 FileProviderErrorCode.NotFound,
-                $"The {_protocolName} server did not report permissions for this item.");
+                FilesText.RemoteProviderNoPermissions(_protocolName));
     }
 
     private async ValueTask<FileProviderResult<T>> ExecuteAsync<T>(
@@ -296,7 +296,7 @@ public abstract partial class RemoteHierarchicalFileProvider : IFileProvider
             {
                 return Failure<T>(
                     FileProviderErrorCode.Cancelled,
-                    $"The {_protocolName} operation was canceled.");
+                    FilesText.RemoteProviderCanceled(_protocolName));
             }
             catch (RemoteFileSessionException exception)
                 when (attempt + 1 < attempts && exception.Retryable)
@@ -312,13 +312,13 @@ public abstract partial class RemoteHierarchicalFileProvider : IFileProvider
             {
                 return Failure<T>(
                     FileProviderErrorCode.UnexpectedEndOfStream,
-                    $"The {_protocolName} stream ended before the declared byte count.");
+                    FilesText.RemoteProviderStreamEnded(_protocolName));
             }
             catch (IOException)
             {
                 return Failure<T>(
                     FileProviderErrorCode.IoFailure,
-                    $"The {_protocolName} transport failed.",
+                    FilesText.RemoteProviderTransportFailed(_protocolName),
                     retryable: true);
             }
         }
@@ -417,7 +417,7 @@ public abstract partial class RemoteHierarchicalFileProvider : IFileProvider
         {
             return Failure<ResolvedRemotePath>(
                 FileProviderErrorCode.InvalidLocation,
-                $"The location does not belong to this {_protocolName} provider.");
+                FilesText.RemoteProviderOtherLocation(_protocolName));
         }
 
         foreach (var segment in hierarchical.Path.Segments)
@@ -430,7 +430,7 @@ public abstract partial class RemoteHierarchicalFileProvider : IFileProvider
             {
                 return Failure<ResolvedRemotePath>(
                     FileProviderErrorCode.InvalidName,
-                    $"The path contains a name unsupported by this {_protocolName} provider.");
+                    FilesText.RemoteProviderUnsupportedName(_protocolName));
             }
         }
 

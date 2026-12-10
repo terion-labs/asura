@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -14,7 +15,7 @@ public sealed partial class GitRepositoryClient
     {
         if (!Supports(connection))
         {
-            return Failure<GitRepositoryHandle>(GitErrorCode.Unsupported, "Git repositories require a local or SSH connection.");
+            return Failure<GitRepositoryHandle>(GitErrorCode.Unsupported, GitText.ClientRepositoryConnectionUnsupported);
         }
         _ = ValidateGitExecutable(executable);
         if (!Uri.TryCreate(url, UriKind.Absolute, out var remote) || !string.Equals(remote.Scheme, "https", StringComparison.Ordinal))
@@ -27,7 +28,7 @@ public sealed partial class GitRepositoryClient
         if (!string.Equals(remote.Host, expectedHost, StringComparison.OrdinalIgnoreCase)
             || remote.UserInfo.Length > 0 || secretVault is null || !account.Reference.Value.StartsWith(HostingAccountPrefix(), StringComparison.Ordinal))
         {
-            return Failure<GitRepositoryHandle>(GitErrorCode.AuthenticationRequired, "The clone address does not belong to the selected hosting account.");
+            return Failure<GitRepositoryHandle>(GitErrorCode.AuthenticationRequired, GitText.ClientHostingCloneMismatch);
         }
 
         var stored = await secretVault.ResolveAsync(new(account.Reference,
@@ -57,7 +58,7 @@ public sealed partial class GitRepositoryClient
         var result = await secretVault.ListMetadataAsync(new(scope, purpose), cancellationToken).ConfigureAwait(false);
         if (result is SecretVaultResult<IReadOnlyList<SecretMetadata>>.Failure)
         {
-            return Failure<IReadOnlyList<GitHostingAccount>>(GitErrorCode.CommandFailed, $"Asura couldn't read your hosting accounts from {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.");
+            return Failure<IReadOnlyList<GitHostingAccount>>(GitErrorCode.CommandFailed, GitText.ClientHostingAccountsUnreadable(PlatformTerms.SecretStore));
         }
 
         var accounts = new List<GitHostingAccount>();
@@ -86,13 +87,13 @@ public sealed partial class GitRepositoryClient
     {
         if (secretVault is null || !account.Reference.Value.StartsWith(HostingAccountPrefix(), StringComparison.Ordinal))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "This account is unavailable in this workspace.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientHostingAccountUnavailable);
         }
 
         var result = await secretVault.DeleteAsync(new(account.Reference, new(SecretScopeKind.Connection, connection.Id.Value),
             new(SecretUseKind.ConnectionAuthentication, connection.Id.Value)), cancellationToken).ConfigureAwait(false);
         return result is SecretVaultResult<Unit>.Success ? new GitResult<GitUnit>.Success(GitUnit.Value)
-            : Failure<GitUnit>(GitErrorCode.CommandFailed, "Could not remove hosting credentials.");
+            : Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientHostingRemoveFailed);
     }
 
     public async ValueTask<GitResult<GitHostedRepositoryPage>> ReadHostedRepositoriesAsync(ConnectionProfile connection,
@@ -101,12 +102,12 @@ public sealed partial class GitRepositoryClient
     {
         if (hostingHttpHandlerFactory is null || credentialPrompt is null)
         {
-            return Failure<GitHostedRepositoryPage>(GitErrorCode.Unsupported, "Hosting access is unavailable on this connection.");
+            return Failure<GitHostedRepositoryPage>(GitErrorCode.Unsupported, GitText.ClientHostingUnavailable);
         }
 
         if (!string.Equals(apiBase.Scheme, "https", StringComparison.Ordinal) || apiBase.UserInfo.Length > 0 || apiBase.Query.Length > 0 || apiBase.Fragment.Length > 0 || page < 1)
         {
-            return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, "Use an HTTPS API base URL without credentials, query, or fragment.");
+            return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, GitText.ClientHostingApiAddress);
         }
 
         var scope = new SecretScope(SecretScopeKind.Connection, connection.Id.Value);
@@ -122,7 +123,7 @@ public sealed partial class GitRepositoryClient
             var material = attempt == 0 && saved is not null ? saved : credentials?.Material;
             if (material is null)
             {
-                return Failure<GitHostedRepositoryPage>(GitErrorCode.Cancelled, "Hosting sign-in was canceled.");
+                return Failure<GitHostedRepositoryPage>(GitErrorCode.Cancelled, GitText.ClientHostingSignInCanceled);
             }
 
             var buffer = new byte[material.Length];
@@ -133,7 +134,7 @@ public sealed partial class GitRepositoryClient
                 var separator = text.IndexOf('\n', StringComparison.Ordinal);
                 if (separator < 1)
                 {
-                    return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, "Stored account credentials are invalid.");
+                    return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, GitText.ClientHostingCredentialsInvalid);
                 }
 
                 var username = text[..separator];
@@ -162,12 +163,12 @@ public sealed partial class GitRepositoryClient
                         continue;
                     }
 
-                    return Failure<GitHostedRepositoryPage>(GitErrorCode.AuthenticationRequired, "The hosting provider rejected this token. Check its repository read permissions.");
+                    return Failure<GitHostedRepositoryPage>(GitErrorCode.AuthenticationRequired, GitText.ClientHostingTokenRejected);
                 }
 
                 if (!response.IsSuccessStatusCode)
                 {
-                    return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, $"The hosting provider returned HTTP {(int)response.StatusCode}.");
+                    return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, GitText.ClientHostingHttpStatus(((int)response.StatusCode).ToString(System.Globalization.CultureInfo.InvariantCulture)));
                 }
 
                 await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
@@ -178,7 +179,7 @@ public sealed partial class GitRepositoryClient
                 {
                     if (content.Length + length > 4 * 1024 * 1024)
                     {
-                        return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, "The provider response exceeds the repository browser limit.");
+                        return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, GitText.ClientHostingResponseTooLarge);
                     }
 
                     content.Write(chunk, 0, length);
@@ -203,7 +204,7 @@ public sealed partial class GitRepositoryClient
                         : await secretVault.CreateAsync(new(reference, $"Git account|{provider}|{apiBase}|{username}", SecretKind.Token, scope, purpose), material, cancellationToken).ConfigureAwait(false);
                     if (persistence is SecretVaultResult<SecretMetadata>.Failure)
                     {
-                        return Failure<GitHostedRepositoryPage>(GitErrorCode.CredentialStorageFailed, "Sign-in succeeded, but the account could not be saved.");
+                        return Failure<GitHostedRepositoryPage>(GitErrorCode.CredentialStorageFailed, GitText.ClientHostingAccountNotSaved);
                     }
                     authenticatedAccount = new(provider, apiBase, username, reference);
                 }
@@ -212,7 +213,7 @@ public sealed partial class GitRepositoryClient
             }
             catch (Exception exception) when (exception is HttpRequestException or IOException or JsonException or InvalidOperationException or KeyNotFoundException or ArgumentException or NotSupportedException)
             {
-                return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, "Could not read the hosting repository list. Check the connection and API address.");
+                return Failure<GitHostedRepositoryPage>(GitErrorCode.CommandFailed, GitText.ClientHostingListUnreadable);
             }
             finally
             {
@@ -220,7 +221,7 @@ public sealed partial class GitRepositoryClient
             }
         }
 
-        return Failure<GitHostedRepositoryPage>(GitErrorCode.AuthenticationRequired, "Hosting sign-in failed.");
+        return Failure<GitHostedRepositoryPage>(GitErrorCode.AuthenticationRequired, GitText.ClientHostingSignInFailed);
     }
 
     private string HostingAccountPrefix() => "git-hosting-" + Convert.ToHexString(SHA256.HashData(

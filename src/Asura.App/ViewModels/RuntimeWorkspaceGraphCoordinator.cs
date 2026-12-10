@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
-
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -185,7 +185,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         catch (ArgumentException)
         {
             _setError(
-                $"A workspace can contain at most {WorkspaceInstance.MaximumPanelCount} panels.");
+                WorkspacesText.TooManyPanels(WorkspaceInstance.MaximumPanelCount));
             return false;
         }
 
@@ -220,14 +220,14 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         catch (Exception exception) when (
             exception is ArgumentException or InvalidOperationException)
         {
-            _setError("Asura couldn't open the workspace. Try again.");
+            _setError(WorkspacesText.OpenFailed);
             return false;
         }
 
         if (result is HostResult<WorkspaceGraphSnapshot>.Failure failure)
         {
             _setError(
-                $"Asura couldn't open the workspace. {ShellFailureText.HostReason(failure.Error)}");
+                WorkspacesText.OpenFailedBecause(ShellFailureText.HostReason(failure.Error)));
             return false;
         }
 
@@ -238,11 +238,11 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 runtime.HostRevision,
                 runtime.HostSequence))
         {
-            _setError("Asura couldn't confirm that the workspace opened. Try again.");
+            _setError(WorkspacesText.OpenNotConfirmed);
             return false;
         }
 
-        return TryApplyValidatedReceipt(runtime, success, "workspace registration");
+        return TryApplyValidatedReceipt(runtime, success, RuntimeGraphOperation.WorkspaceRegistration);
     }
 
     public async Task<bool> ActivateTabAsync(
@@ -285,7 +285,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
             return TryApplyResult(
                 runtime,
                 result,
-                "tab activation",
+                RuntimeGraphOperation.TabActivation,
                 projection => projection.ActiveTabId == tabId);
         }
 
@@ -337,7 +337,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
             return TryApplyResult(
                 runtime,
                 result,
-                "panel activation",
+                RuntimeGraphOperation.PanelActivation,
                 projection =>
                     projection.ActiveTabId == tab.Id
                     && projection.Tabs.SingleOrDefault(
@@ -374,7 +374,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     idempotencyKey: IdempotencyKey.New()),
                 cancellationToken),
             commit,
-            "tab transfer");
+            RuntimeGraphOperation.TabTransfer);
     }
 
     /// <summary>
@@ -418,7 +418,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     idempotencyKey: IdempotencyKey.New()),
                 cancellationToken),
             commit,
-            "tab transfer");
+            RuntimeGraphOperation.TabTransfer);
     }
 
     public async Task<bool> TransferPanelUnderGateAsync(
@@ -447,7 +447,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     idempotencyKey: IdempotencyKey.New()),
                 cancellationToken),
             commit,
-            "panel transfer");
+            RuntimeGraphOperation.PanelTransfer);
     }
 
     private async Task<bool> TransferUnderGateAsync(
@@ -460,7 +460,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         PanelInstanceId? panelId,
         Func<ValueTask<HostResult<WorkspaceGraphTransferReceipt>>> submit,
         Action commit,
-        string operation)
+        RuntimeGraphOperation operation)
     {
         var crossesWindows = !ReferenceEquals(destinationGraph, this);
         if (!ReferenceEquals(_currentWorkspace(), source)
@@ -480,14 +480,16 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         catch (Exception exception) when (
             exception is ArgumentException or InvalidOperationException)
         {
-            _setError($"Asura couldn't finish the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationFailed(operation.DisplayName));
             return false;
         }
 
         if (result is HostResult<WorkspaceGraphTransferReceipt>.Failure failure)
         {
             _setError(
-                $"Asura couldn't finish the {operation}. {ShellFailureText.HostReason(failure.Error)}");
+                WorkspacesText.GraphOperationFailedWithReason(
+                    operation.DisplayName,
+                    ShellFailureText.HostReason(failure.Error)));
             return false;
         }
 
@@ -526,7 +528,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 tabId,
                 panelId))
         {
-            _setError($"Asura couldn't confirm the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -553,7 +555,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         catch (InvalidOperationException exception)
         {
             throw new InvalidOperationException(
-                $"Asura finished the {operation} but couldn't show the result. Close the workspace and open it again.",
+                WorkspacesText.GraphOperationResultNotShown(operation.DisplayName),
                 exception);
         }
 
@@ -716,7 +718,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
 
     public async Task<bool> ReplaceAsync(
         RuntimeWorkspaceViewModel runtime,
-        string operation,
+        RuntimeGraphOperation operation,
         Func<RuntimeWorkspaceViewModel, WorkspaceInstance?> buildProposal,
         Action commit,
         CancellationToken cancellationToken,
@@ -724,7 +726,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
             RuntimeGraphStaleProposalHandling.RefreshAndRetry)
     {
         ArgumentNullException.ThrowIfNull(runtime);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
         ArgumentNullException.ThrowIfNull(buildProposal);
         ArgumentNullException.ThrowIfNull(commit);
         using var lease = await EnterAsync(cancellationToken);
@@ -741,13 +743,13 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         catch (Exception exception) when (
             exception is ArgumentException or InvalidOperationException)
         {
-            _setError($"The workspace changed before the {operation} could start. Try again.");
+            _setError(WorkspacesText.GraphOperationChangedBeforeStart(operation.DisplayName));
             return false;
         }
 
         if (proposal is null)
         {
-            _setError($"The workspace changed before the {operation} could start. Try again.");
+            _setError(WorkspacesText.GraphOperationChangedBeforeStart(operation.DisplayName));
             return false;
         }
 
@@ -764,7 +766,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
     public async Task<bool> ReplaceUnderGateAsync(
         RuntimeWorkspaceViewModel runtime,
         WorkspaceInstance proposal,
-        string operation,
+        RuntimeGraphOperation operation,
         Action commit,
         RuntimeGraphStaleProposalHandling staleProposalHandling,
         CancellationToken cancellationToken,
@@ -772,7 +774,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
     {
         ArgumentNullException.ThrowIfNull(runtime);
         ArgumentNullException.ThrowIfNull(proposal);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
         ArgumentNullException.ThrowIfNull(commit);
         if (!ReferenceEquals(_currentWorkspace(), runtime))
         {
@@ -810,7 +812,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     if (rebuildProposal?.Invoke(runtime) is not { } rebuiltProposal)
                     {
                         _setError(
-                            $"The workspace changed before the {operation} could be retried. Try again.");
+                            WorkspacesText.GraphOperationChangedBeforeRetry(operation.DisplayName));
                         return false;
                     }
 
@@ -835,7 +837,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
             catch (Exception exception) when (
                 exception is ArgumentException or InvalidOperationException)
             {
-                _setError($"Asura couldn't finish the {operation}. Try again.");
+                _setError(WorkspacesText.GraphOperationFailed(operation.DisplayName));
                 return false;
             }
 
@@ -850,7 +852,9 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         if (result is HostResult<WorkspaceGraphSnapshot>.Failure failure)
         {
             _setError(
-                $"Asura couldn't finish the {operation}. {ShellFailureText.HostReason(failure.Error)}");
+                WorkspacesText.GraphOperationFailedWithReason(
+                    operation.DisplayName,
+                    ShellFailureText.HostReason(failure.Error)));
             return false;
         }
 
@@ -868,7 +872,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 runtime.HostSequence);
         if (!receiptIsExpected)
         {
-            _setError($"Asura couldn't confirm the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -881,12 +885,12 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 success.Value.Workspace,
                 success.Value.Revision,
                 success.Value.LastSequence,
-                $"{operation} reconciliation")
+                operation.Reconciliation)
             : TryApplyValidatedReceipt(runtime, success, operation);
         if (!applied)
         {
             throw new InvalidOperationException(
-                $"Asura finished the {operation} but couldn't show the result. Close the workspace and open it again.");
+                WorkspacesText.GraphOperationResultNotShown(operation.DisplayName));
         }
 
         if (!reconciledAfterAmbiguousReceipt)
@@ -899,12 +903,12 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
 
     public async Task<bool> UnregisterUnderGateAsync(
         RuntimeWorkspaceViewModel runtime,
-        string operation,
+        RuntimeGraphOperation operation,
         Action commit,
         CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(runtime);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
         ArgumentNullException.ThrowIfNull(commit);
         if (!ReferenceEquals(_currentWorkspace(), runtime))
         {
@@ -954,7 +958,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
             catch (Exception exception) when (
                 exception is ArgumentException or InvalidOperationException)
             {
-                _setError($"Asura couldn't finish the {operation}. Try again.");
+                _setError(WorkspacesText.GraphOperationFailed(operation.DisplayName));
                 return false;
             }
 
@@ -975,14 +979,16 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         if (result is HostResult<Unit>.Failure failure)
         {
             _setError(
-                $"Asura couldn't finish the {operation}. {ShellFailureText.HostReason(failure.Error)}");
+                WorkspacesText.GraphOperationFailedWithReason(
+                    operation.DisplayName,
+                    ShellFailureText.HostReason(failure.Error)));
             return false;
         }
 
         var success = (HostResult<Unit>.Success)result;
         if (success.ResultingRevision <= runtime.HostRevision)
         {
-            _setError($"Asura couldn't confirm the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -1043,10 +1049,10 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
     public bool TryApplyValidatedReceipt(
         RuntimeWorkspaceViewModel runtime,
         HostResult<WorkspaceGraphSnapshot>.Success success,
-        string operation)
+        RuntimeGraphOperation operation)
     {
         ArgumentNullException.ThrowIfNull(runtime);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
         var receipt = success.Value;
         var currentIsAtLeastAsNew =
             runtime.HostRevision >= receipt.Revision
@@ -1060,14 +1066,14 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 return true;
             }
 
-            _setError($"The workspace changed during the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationChangedDuring(operation.DisplayName));
             return false;
         }
 
         if (receipt.Revision <= runtime.HostRevision
             || receipt.LastSequence <= runtime.HostSequence)
         {
-            _setError($"Asura couldn't confirm the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -1081,7 +1087,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         }
         catch (InvalidOperationException)
         {
-            _setError($"Asura couldn't confirm the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
     }
@@ -1089,11 +1095,11 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
     public bool TryApplyResult(
         RuntimeWorkspaceViewModel expectedWorkspace,
         HostResult<WorkspaceGraphSnapshot> result,
-        string operation,
+        RuntimeGraphOperation operation,
         Func<WorkspaceInstance, bool> requestedFocusMatches)
     {
         ArgumentNullException.ThrowIfNull(expectedWorkspace);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
         ArgumentNullException.ThrowIfNull(requestedFocusMatches);
         if (!ReferenceEquals(_currentWorkspace(), expectedWorkspace))
         {
@@ -1103,7 +1109,9 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         if (result is HostResult<WorkspaceGraphSnapshot>.Failure failure)
         {
             _setError(
-                $"Asura couldn't finish the {operation}. {ShellFailureText.HostReason(failure.Error)}");
+                WorkspacesText.GraphOperationFailedWithReason(
+                    operation.DisplayName,
+                    ShellFailureText.HostReason(failure.Error)));
             return false;
         }
 
@@ -1125,7 +1133,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 currentProjection,
                 success.Value.Workspace))
         {
-            _setError($"Asura couldn't confirm the {operation}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -1138,7 +1146,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         }
         catch (InvalidOperationException)
         {
-            _setError("Asura lost track of the panels in this workspace. Close the workspace and open it again.");
+            _setError(WorkspacesText.LostTrackOfPanels);
             return false;
         }
 
@@ -1152,11 +1160,11 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         WorkspaceInstance projection,
         long revision,
         long sequence,
-        string source)
+        RuntimeGraphOperation operation)
     {
         ArgumentNullException.ThrowIfNull(runtime);
         ArgumentNullException.ThrowIfNull(projection);
-        ArgumentException.ThrowIfNullOrWhiteSpace(source);
+        ArgumentNullException.ThrowIfNull(operation);
         if (!ReferenceEquals(_currentWorkspace(), runtime))
         {
             return false;
@@ -1170,7 +1178,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 RuntimeWorkspaceGraphProjection.Capture(runtime),
                 projection))
         {
-            _setError($"Asura couldn't confirm the {source}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -1180,7 +1188,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
         }
         catch (InvalidOperationException)
         {
-            _setError($"Asura couldn't confirm the {source}. Try again.");
+            _setError(WorkspacesText.GraphOperationNotConfirmed(operation.DisplayName));
             return false;
         }
 
@@ -1251,21 +1259,21 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 or IOException
                 or NotSupportedException)
         {
-            _setError("Asura couldn't refresh the workspace. Try again.");
+            _setError(WorkspacesText.RefreshFailed);
             return false;
         }
 
         if (result is HostResult<WorkspaceGraphSnapshot>.Failure failure)
         {
             _setError(
-                $"Asura couldn't refresh the workspace. {ShellFailureText.HostReason(failure.Error)}");
+                WorkspacesText.RefreshFailedBecause(ShellFailureText.HostReason(failure.Error)));
             return false;
         }
 
         var success = (HostResult<WorkspaceGraphSnapshot>.Success)result;
         if (success.ResultingRevision != success.Value.Revision)
         {
-            _setError("Asura couldn't confirm the workspace refresh. Try again.");
+            _setError(WorkspacesText.RefreshNotConfirmed);
             return false;
         }
 
@@ -1275,7 +1283,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
             success.Value.Workspace,
             success.Value.Revision,
             success.Value.LastSequence,
-            "workspace refresh");
+            RuntimeGraphOperation.WorkspaceRefresh);
     }
 
     private ISessionHostClient RequireSessionClient() =>
@@ -1364,7 +1372,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 {
                     if (ReferenceEquals(_currentWorkspace(), runtime))
                     {
-                        _setError("Live workspace updates are temporarily unavailable.");
+                        _setError(WorkspacesText.LiveUpdatesUnavailable);
                     }
                 }, cancellationToken);
             }
@@ -1398,7 +1406,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     || workspaceEvent.WorkspaceId != runtime.Id
                     || workspaceEvent.Revision < runtime.HostRevision)
                 {
-                    _setError("Asura couldn't update the window after a workspace closed. Close the window and open it again.");
+                    _setError(WorkspacesText.RemovalUpdateFailed);
                     return false;
                 }
 
@@ -1413,7 +1421,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     workspaceEvent.Workspace,
                     workspaceEvent.Revision,
                     workspaceEvent.Sequence,
-                    "workspace event");
+                    RuntimeGraphOperation.WorkspaceEvent);
             case WorkspaceGraphStreamItem.ResynchronizationRequired
             {
                 Snapshot: var snapshot,
@@ -1422,7 +1430,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                 if (resumeAfterSequence != snapshot.LastSequence)
                 {
                     _setError(
-                        "Asura couldn't catch up with changes to the workspace. Close the window and open it again.");
+                        WorkspacesText.CatchUpFailed);
                     return false;
                 }
 
@@ -1437,7 +1445,7 @@ public sealed class RuntimeWorkspaceGraphCoordinator : IDisposable
                     snapshot.Workspace,
                     snapshot.Revision,
                     resumeAfterSequence,
-                    "workspace resynchronization");
+                    RuntimeGraphOperation.WorkspaceResynchronization);
             default:
                 throw new ArgumentOutOfRangeException(nameof(item));
         }

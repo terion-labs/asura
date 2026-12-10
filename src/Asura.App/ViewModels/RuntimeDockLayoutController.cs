@@ -1,6 +1,7 @@
 using System.Runtime.InteropServices;
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docking;
 using Dock.Model;
 using Dock.Model.Controls;
@@ -588,7 +589,7 @@ internal sealed partial class RuntimeDockLayoutController
             var document = new Document
             {
                 Id = slot.Id.Value,
-                Title = "Empty Panel",
+                Title = WorkspacesText.DockEmptyPanelTitle,
                 CanClose = false,
                 CanFloat = false,
                 CanDrag = true,
@@ -637,7 +638,7 @@ internal sealed partial class RuntimeDockLayoutController
     {
         var root = (IRootDock)Factory.CreateRootDock();
         root.Id = RootId;
-        root.Title = "Asura Workspace";
+        root.Title = WorkspacesText.DockRootTitle;
         root.IsCollapsable = false;
         root.VisibleDockables = Factory.CreateList<IDockable>();
         root.Windows = Factory.CreateList<IDockWindow>();

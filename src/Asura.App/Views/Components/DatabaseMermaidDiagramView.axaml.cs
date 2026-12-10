@@ -169,7 +169,7 @@ public sealed partial class DatabaseMermaidDiagramView : UserControl
 
             RenderedSvg = string.Empty;
             ReplaceSvgSource(null);
-            _errorNotices.Report($"Asura couldn’t draw the ER diagram. {FailureReason.Report("database.er-diagram.render.failed", exception)}");
+            _errorNotices.Report(DatabaseText.DiagramRenderFailed(FailureReason.Report("database.er-diagram.render.failed", exception)));
         }
     }
 
@@ -366,7 +366,7 @@ public sealed partial class DatabaseMermaidDiagramView : UserControl
         _zoom = 1;
         _pan = default;
         ApplyDiagramTransform();
-        ZoomLevelText.Text = "Fit";
+        ZoomLevelText.Text = DatabaseText.DiagramFit;
     }
 
     /// <summary>

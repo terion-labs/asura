@@ -56,19 +56,17 @@ public sealed class FileTransferViewModel : ObservableObject, IDisposable
             {
                 return ActiveCount == 1
                     ? active.HasKnownProgress
-                        ? $"Transfer · {PercentText.Format(active.ProgressPercent)}"
-                        : "Transfer in progress"
+                        ? FilesText.TransferProgress(PercentText.Format(active.ProgressPercent))
+                        : FilesText.TransferInProgress
                     : FilesText.TransferCount(ActiveCount);
             }
 
             if (FailedCount > 0)
             {
-                return FailedCount == 1
-                    ? "1 transfer failed"
-                    : $"{FailedCount} transfers failed";
+                return FilesText.TransfersFailed(FailedCount);
             }
 
-            return "Transfers complete";
+            return FilesText.TransfersComplete;
         }
     }
 
@@ -156,6 +154,7 @@ public sealed class FileTransferViewModel : ObservableObject, IDisposable
                 FileLocationPresentation.Display(snapshot.EffectiveDestination),
                 FileTransferText.Operation(snapshot.Request.Operation),
                 StateText(snapshot.State),
+                snapshot.State,
                 snapshot.Stage,
                 FormatProgress(snapshot),
                 snapshot.Error?.Message,

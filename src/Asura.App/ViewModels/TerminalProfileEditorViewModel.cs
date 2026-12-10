@@ -1,3 +1,4 @@
+using System.Globalization;
 using Asura.App.Controls;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -51,7 +52,7 @@ public sealed record TerminalKeymapOption(
     string Name,
     bool IsAvailable)
 {
-    public string Label => IsAvailable ? Name : $"{Name} (missing)";
+    public string Label => IsAvailable ? Name : TerminalText.KeymapMissing(Name);
 
     public override string ToString() => Label;
 }
@@ -117,8 +118,17 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
 
     private const int NormalAnsiColorCount = 8;
 
-    private static readonly string[] AnsiNames =
-        ["Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White"];
+    private static string[] AnsiNames =>
+    [
+        TerminalText.AnsiBlack,
+        TerminalText.AnsiRed,
+        TerminalText.AnsiGreen,
+        TerminalText.AnsiYellow,
+        TerminalText.AnsiBlue,
+        TerminalText.AnsiMagenta,
+        TerminalText.AnsiCyan,
+        TerminalText.AnsiWhite,
+    ];
 
     /// <summary>
     /// Fixed-pitch families available to the renderer, with the bundled family
@@ -225,7 +235,7 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
             ? PalettePresets.FirstOrDefault(option => option.Palette.Matches(current))
             : null;
 
-    public string PaletteName => SelectedPalettePreset?.Name ?? "Custom";
+    public string PaletteName => SelectedPalettePreset?.Name ?? CommonText.Custom;
 
     public string ContrastWarning
     {
@@ -233,7 +243,7 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
         {
             if (!TryBuildCurrentPalette(out var palette))
             {
-                return "Enter valid six-digit RGB values before this palette can be saved.";
+                return TerminalText.PaletteInvalid;
             }
 
             var foreground = AppearanceContrast.TerminalForeground(palette);
@@ -246,37 +256,34 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
             var warnings = new List<string>();
             if (!foreground.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"text is {foreground.Ratio:0.00}:1; 4.5:1 is recommended"));
+                warnings.Add(TerminalText.ContrastText(Ratio(foreground.Ratio)));
             }
 
             if (!cursor.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"cursor is {cursor.Ratio:0.00}:1; 3:1 is recommended"));
+                warnings.Add(TerminalText.ContrastCursor(Ratio(cursor.Ratio)));
             }
 
             if (!selectionBackground.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"selection edge is {selectionBackground.Ratio:0.00}:1; 3:1 is recommended"));
+                warnings.Add(TerminalText.ContrastSelectionEdge(Ratio(selectionBackground.Ratio)));
             }
 
             if (!selectionText.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"selected text is {selectionText.Ratio:0.00}:1; 4.5:1 is recommended"));
+                warnings.Add(TerminalText.ContrastSelectedText(Ratio(selectionText.Ratio)));
             }
 
             if (failingAnsi > 0)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"{failingAnsi} ANSI colors are below 4.5:1 against the background"));
+                warnings.Add(TerminalText.ContrastAnsi(failingAnsi));
             }
 
             return warnings.Count == 0
                 ? string.Empty
-                : "Contrast warning: " + string.Join("; ", warnings) + ".";
+                : TerminalText.ContrastWarning(string.Join("; ", warnings));
+
+            static string Ratio(double ratio) => ratio.ToString("0.00", CultureInfo.InvariantCulture);
         }
     }
 
@@ -536,42 +543,40 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
     {
         if (string.IsNullOrWhiteSpace(FontFamily))
         {
-            throw InvalidField.Exception(nameof(FontFamily), "Choose a font.");
+            throw InvalidField.Exception(nameof(FontFamily), TerminalText.ChooseFont);
         }
 
         if (FontFamily.AsSpan().IndexOfAny('\r', '\n', '\0') >= 0)
         {
-            throw InvalidField.Exception(nameof(FontFamily), "A font name must fit on one line. Choose the font again.");
+            throw InvalidField.Exception(nameof(FontFamily), TerminalText.FontNameOneLine);
         }
 
         if (!double.IsFinite(FontSize) || FontSize is < 6 or > 96)
         {
-            throw InvalidField.Exception(nameof(FontSize), "Choose a font size from 6 to 96 points.");
+            throw InvalidField.Exception(nameof(FontSize), TerminalText.FontSizeRange);
         }
 
         if (!double.IsFinite(LineHeight) || LineHeight is < 0.8 or > 3)
         {
-            throw InvalidField.Exception(nameof(LineHeight), "Choose a line height from 0.8 to 3.");
+            throw InvalidField.Exception(nameof(LineHeight), TerminalText.LineHeightRange);
         }
 
         if (ScrollbackLines is < 0 or > 10_000_000)
         {
-            throw InvalidField.Exception(nameof(ScrollbackLines), "Choose a scrollback length from 0 to 10,000,000 lines.");
+            throw InvalidField.Exception(nameof(ScrollbackLines), TerminalText.ScrollbackRange);
         }
 
-        RequireColor(Foreground, nameof(Foreground), "text");
-        RequireColor(Background, nameof(Background), "background");
-        RequireColor(Cursor, nameof(Cursor), "cursor");
-        RequireColor(Selection, nameof(Selection), "selection");
+        RequireColor(Foreground, nameof(Foreground), TerminalText.TextColorInvalid);
+        RequireColor(Background, nameof(Background), TerminalText.BackgroundColorInvalid);
+        RequireColor(Cursor, nameof(Cursor), TerminalText.CursorColorInvalid);
+        RequireColor(Selection, nameof(Selection), TerminalText.SelectionColorInvalid);
     }
 
-    private static void RequireColor(string value, string field, string name)
+    private static void RequireColor(string value, string field, string invalidMessage)
     {
         if (!RgbColor.TryParse(value, out _))
         {
-            throw InvalidField.Exception(
-                field,
-                $"Enter the {name} color as six hexadecimal digits, such as #1E1E2E.");
+            throw InvalidField.Exception(field, invalidMessage);
         }
     }
 

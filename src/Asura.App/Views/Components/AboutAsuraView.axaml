@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.AboutAsuraView"
     x:DataType="vm:MainWindowViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls">
@@ -28,14 +29,14 @@
     </StackPanel>
 
     <StackPanel HorizontalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-      <controls:LiveRegionTextBlock HorizontalAlignment="Center" TextAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ApplicationUpdates.Status}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="Application update status" />
-      <ProgressBar Minimum="0" Maximum="100" Value="{Binding ApplicationUpdates.DownloadProgress}" IsVisible="{Binding ApplicationUpdates.IsDownloading}" AutomationProperties.Name="Update download progress" />
-      <ProgressBar IsIndeterminate="True" IsVisible="{Binding ApplicationUpdates.IsPreparingToRestart}" AutomationProperties.Name="Preparing update restart" />
+      <controls:LiveRegionTextBlock HorizontalAlignment="Center" TextAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ApplicationUpdates.Status}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="{x:Static v:SettingsText.AboutApplicationUpdateStatusAccessibleName}" />
+      <ProgressBar Minimum="0" Maximum="100" Value="{Binding ApplicationUpdates.DownloadProgress}" IsVisible="{Binding ApplicationUpdates.IsDownloading}" AutomationProperties.Name="{x:Static v:SettingsText.AboutUpdateDownloadProgressAccessibleName}" />
+      <ProgressBar IsIndeterminate="True" IsVisible="{Binding ApplicationUpdates.IsPreparingToRestart}" AutomationProperties.Name="{x:Static v:SettingsText.AboutPreparingUpdateRestartAccessibleName}" />
       <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button Classes="SecondaryButton" Click="OnCheckForUpdatesClick" Content="Check for Updates" IsEnabled="{Binding ApplicationUpdates.CanCheck}" IsVisible="{Binding ApplicationUpdates.CanCheck}" AutomationProperties.Name="Check for application updates" />
-        <Button Classes="PrimaryButton" Click="OnDownloadUpdateClick" Content="Download Update" IsEnabled="{Binding ApplicationUpdates.CanDownload}" IsVisible="{Binding ApplicationUpdates.CanDownload}" AutomationProperties.Name="Download application update" />
-        <Button Classes="PrimaryButton" Click="OnRestartToApplyUpdateClick" Content="Restart to Update" IsEnabled="{Binding ApplicationUpdates.CanRestartToApply}" IsVisible="{Binding ApplicationUpdates.CanRestartToApply}" AutomationProperties.Name="Restart to apply application update" />
-        <Button Classes="SecondaryButton" Click="OnOpenThirdPartyNoticesClick" Content="Acknowledgments…" AutomationProperties.Name="Acknowledgments…" />
+        <Button Classes="SecondaryButton" Click="OnCheckForUpdatesClick" Content="{x:Static v:SettingsText.AboutCheckUpdatesButton}" IsEnabled="{Binding ApplicationUpdates.CanCheck}" IsVisible="{Binding ApplicationUpdates.CanCheck}" AutomationProperties.Name="{x:Static v:SettingsText.AboutCheckApplicationUpdatesAccessibleName}" />
+        <Button Classes="PrimaryButton" Click="OnDownloadUpdateClick" Content="{x:Static v:SettingsText.AboutDownloadUpdateButton}" IsEnabled="{Binding ApplicationUpdates.CanDownload}" IsVisible="{Binding ApplicationUpdates.CanDownload}" AutomationProperties.Name="{x:Static v:SettingsText.AboutDownloadApplicationUpdateAccessibleName}" />
+        <Button Classes="PrimaryButton" Click="OnRestartToApplyUpdateClick" Content="{x:Static v:SettingsText.AboutRestartUpdateButton}" IsEnabled="{Binding ApplicationUpdates.CanRestartToApply}" IsVisible="{Binding ApplicationUpdates.CanRestartToApply}" AutomationProperties.Name="{x:Static v:SettingsText.AboutRestartApplyApplicationUpdateAccessibleName}" />
+        <Button Classes="SecondaryButton" Click="OnOpenThirdPartyNoticesClick" Content="{x:Static v:SettingsText.AboutAcknowledgmentsButton}" AutomationProperties.Name="{x:Static v:SettingsText.AboutAcknowledgmentsButton}" />
       </StackPanel>
     </StackPanel>
 
@@ -46,7 +47,7 @@
     <StackPanel
         x:Name="ProductComponentList"
         IsVisible="False">
-      <controls:SettingsGroup Heading="Open-source components">
+      <controls:SettingsGroup Heading="{x:Static v:SettingsText.AboutOpenSourceComponentsHeading}">
         <ItemsControl Classes="Separated StretchItems" ItemsSource="{Binding ProductComponents}">
           <ItemsControl.ItemTemplate>
             <DataTemplate>
@@ -62,7 +63,7 @@
                       <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding License}" TextWrapping="Wrap" />
                     </WrapPanel>
                   </StackPanel>
-                  <TextBlock Grid.Column="1" VerticalAlignment="Top" Classes="Eyebrow" Text="Bundled" />
+                  <TextBlock Grid.Column="1" VerticalAlignment="Top" Classes="Eyebrow" Text="{x:Static v:SettingsText.AboutBundledText}" />
                 </Grid>
               </Border>
             </DataTemplate>

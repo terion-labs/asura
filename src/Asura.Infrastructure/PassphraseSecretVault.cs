@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -71,7 +72,7 @@ public sealed class PassphraseSecretVault(string directory, LocalVaultKey key, I
 
     public override SecretVaultAvailability Availability { get; } = new(
         SecretVaultAvailabilityState.Available, SecretVaultPersistenceKind.PassphraseProtectedPersistent,
-        SecretVaultCapabilities.All, "local-vault", "passphrase_protected", "Credentials are encrypted with your vault passphrase.");
+        SecretVaultCapabilities.All, "local-vault", "passphrase_protected", SettingsText.VaultPassphraseStatus);
 
     private protected override bool IsUnlocked => Key.IsUnlocked;
 

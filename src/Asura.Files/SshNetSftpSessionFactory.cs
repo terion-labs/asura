@@ -3,6 +3,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Renci.SshNet;
 using Renci.SshNet.Common;
 
@@ -30,7 +31,7 @@ internal sealed class SshNetSftpSessionFactory(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.InvalidConfiguration,
-                "The SSH profile requires an explicit username for SFTP.");
+                FilesText.SftpSessionUsernameRequired);
         }
 
         var ownedBuffers = new List<byte[]>();
@@ -83,15 +84,15 @@ internal sealed class SshNetSftpSessionFactory(
                 {
                     RemoteFileSessionErrorCode.HostKeyChanged => new RemoteFileSessionException(
                         failure,
-                        "The SFTP server host key changed. Review the SFTP provider before reconnecting.",
+                        FilesText.SftpSessionHostKeyChanged,
                         innerException: exception),
                     RemoteFileSessionErrorCode.HostKeyStoreInvalid => new RemoteFileSessionException(
                         failure,
-                        "The trusted SSH host-key store is unavailable or malformed.",
+                        FilesText.SftpSessionHostKeyStoreInvalid,
                         innerException: exception),
                     _ => new RemoteFileSessionException(
                         failure,
-                        "The SFTP server host key is not trusted. Review the SFTP provider before reconnecting.",
+                        FilesText.SftpSessionHostKeyUntrusted,
                         innerException: exception),
                 };
             }
@@ -132,7 +133,7 @@ internal sealed class SshNetSftpSessionFactory(
                     {
                         throw new RemoteFileSessionException(
                             RemoteFileSessionErrorCode.AuthenticationFailed,
-                            "No SSH identity is available to the shared connection transport.");
+                            FilesText.SftpSessionNoIdentity);
                     }
 
                     return new PrivateKeyAuthenticationMethod(username, identities);
@@ -194,7 +195,7 @@ internal sealed class SshNetSftpSessionFactory(
                 ? new OperationCanceledException(cancellationToken)
                 : new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.AuthenticationFailed,
-                    "The SFTP credential could not be resolved.");
+                    FilesText.SftpSessionCredentialUnresolved);
         }
 
         using var material = ((SecretVaultResult<SecretMaterial>.Success)result).Value;
@@ -431,12 +432,12 @@ internal sealed class SshNetSftpSessionFactory(
             {
                 var entry = await FindExactEntryAsync(path, cancellationToken).ConfigureAwait(false) ?? throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.NotFound,
-                        "The SFTP path was not found.");
+                        FilesText.SftpSessionPathNotFound);
                 if (entry.IsDirectory)
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.IsDirectory,
-                        "That item is a folder.");
+                        FilesText.SftpSessionIsFolder);
                 }
 
                 await entry.DeleteAsync(cancellationToken).ConfigureAwait(false);
@@ -455,12 +456,12 @@ internal sealed class SshNetSftpSessionFactory(
             {
                 var entry = await FindExactEntryAsync(path, cancellationToken).ConfigureAwait(false) ?? throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.NotFound,
-                        "The SFTP path was not found.");
+                        FilesText.SftpSessionPathNotFound);
                 if (!entry.IsDirectory)
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.NotDirectory,
-                        "That item isn't a folder.");
+                        FilesText.SftpSessionNotFolder);
                 }
 
                 await entry.DeleteAsync(cancellationToken).ConfigureAwait(false);
@@ -512,16 +513,16 @@ internal sealed class SshNetSftpSessionFactory(
 
         internal static RemoteFileSessionException MapException(Exception exception) => exception switch
         {
-            SftpPathNotFoundException => Error(RemoteFileSessionErrorCode.NotFound, "The SFTP path was not found."),
-            SftpPermissionDeniedException => Error(RemoteFileSessionErrorCode.AccessDenied, "The SFTP server denied the operation."),
-            SshAuthenticationException => Error(RemoteFileSessionErrorCode.AuthenticationFailed, "SFTP authentication failed."),
-            SshOperationTimeoutException => Error(RemoteFileSessionErrorCode.Transient, "The SFTP operation timed out.", true),
-            SshConnectionException => Error(RemoteFileSessionErrorCode.Transient, "The SFTP connection failed.", true),
-            SocketException => Error(RemoteFileSessionErrorCode.Transient, "The SFTP network connection failed.", true),
-            IOException => Error(RemoteFileSessionErrorCode.Transient, "The SFTP stream failed.", true),
-            NotSupportedException => Error(RemoteFileSessionErrorCode.Unsupported, "The SFTP server does not support the operation."),
-            SftpException => Error(RemoteFileSessionErrorCode.IoFailure, "The SFTP server rejected the operation."),
-            _ => Error(RemoteFileSessionErrorCode.IoFailure, "The SFTP adapter failed."),
+            SftpPathNotFoundException => Error(RemoteFileSessionErrorCode.NotFound, FilesText.SftpSessionPathNotFound),
+            SftpPermissionDeniedException => Error(RemoteFileSessionErrorCode.AccessDenied, FilesText.SftpSessionDenied),
+            SshAuthenticationException => Error(RemoteFileSessionErrorCode.AuthenticationFailed, FilesText.SftpSessionAuthenticationFailed),
+            SshOperationTimeoutException => Error(RemoteFileSessionErrorCode.Transient, FilesText.SftpSessionTimedOut, true),
+            SshConnectionException => Error(RemoteFileSessionErrorCode.Transient, FilesText.SftpSessionConnectionFailed, true),
+            SocketException => Error(RemoteFileSessionErrorCode.Transient, FilesText.SftpSessionNetworkFailed, true),
+            IOException => Error(RemoteFileSessionErrorCode.Transient, FilesText.SftpSessionStreamFailed, true),
+            NotSupportedException => Error(RemoteFileSessionErrorCode.Unsupported, FilesText.SftpSessionUnsupported),
+            SftpException => Error(RemoteFileSessionErrorCode.IoFailure, FilesText.SftpSessionRejected),
+            _ => Error(RemoteFileSessionErrorCode.IoFailure, FilesText.SftpSessionAdapterFailed),
         };
 
         private static RemoteFileEntry ToRemoteEntry(
@@ -579,7 +580,7 @@ internal sealed class SshNetSftpSessionFactory(
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.LimitExceeded,
-                        "The folder has too many items for Asura to check.");
+                        FilesText.SftpSessionTooManyItems);
                 }
 
                 if (string.Equals(entry.Name, name, StringComparison.Ordinal))

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -63,7 +64,7 @@ public sealed class IsolatedVpnConnectionProvider : INetworkConnectionProvider
             return ValueTask.FromResult(Fail(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "vpn_configuration_kind_mismatch",
-                $"The selected connection does not contain a {Kind} configuration.",
+                ConnectionsText.NetworkVpnConfigurationMissing(Kind.ToString()),
                 retryable: false));
         }
 
@@ -72,7 +73,7 @@ public sealed class IsolatedVpnConnectionProvider : INetworkConnectionProvider
             return ValueTask.FromResult(Fail(
                 NetworkConnectionErrorCode.RouteUnavailable,
                 "workspace_packet_gateway_required",
-                "Isolated workspace connections must use the host packet gateway. No VPN software is required inside the workspace image.",
+                ConnectionsText.NetworkVpnIsolatedNeedsGateway,
                 retryable: false));
         }
 

@@ -1,4 +1,5 @@
 using System.Collections.Immutable;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Core;
 
@@ -60,7 +61,7 @@ public static class KeymapConflictValidator
                     KeymapIssueKind.UnknownCommand,
                     index,
                     null,
-                    $"This version of Asura doesn't have the command “{binding.CommandId}”. Its shortcut is kept for later versions."));
+                    SettingsText.KeymapIssueUnknownCommand(binding.CommandId.ToString())));
             }
 
             if (profile.Layer == KeymapLayer.Terminal && binding.Sequence.Count != 1)
@@ -70,7 +71,7 @@ public static class KeymapConflictValidator
                     KeymapIssueKind.TerminalSequence,
                     index,
                     null,
-                    $"Terminal shortcut {Quote(binding.Sequence, host)} must contain exactly one key stroke. Multi-stroke sequences are available in application keymaps."));
+                    SettingsText.KeymapIssueTerminalSequence(Format(binding.Sequence, host))));
             }
             else if (profile.Layer == KeymapLayer.Terminal
                 && !TerminalKeyBindingRules.IsSupported(binding.Sequence[0]))
@@ -80,7 +81,7 @@ public static class KeymapConflictValidator
                     KeymapIssueKind.UnsupportedTerminalKey,
                     index,
                     null,
-                    $"Terminal key {Quote(KeySequence.Of(new KeyStroke(binding.Sequence[0].Key)), host)} is not supported by every desktop renderer."));
+                    SettingsText.KeymapIssueUnsupportedTerminalKey(Format(KeySequence.Of(new KeyStroke(binding.Sequence[0].Key)), host))));
             }
 
             if (host == HostOperatingSystem.MacOS)
@@ -119,7 +120,7 @@ public static class KeymapConflictValidator
                 KeymapIssueKind.SystemShortcut,
                 index,
                 null,
-                $"{Quote(KeySequence.Of(first), host)} is reserved by macOS for {system.Owner}, so this shortcut never reaches Asura."));
+                SettingsText.KeymapIssueSystemShortcut(Format(KeySequence.Of(first), host), system.Owner)));
             return;
         }
 
@@ -131,12 +132,12 @@ public static class KeymapConflictValidator
                 KeymapIssueKind.MenuShortcut,
                 index,
                 null,
-                $"{Quote(KeySequence.Of(first), host)} is the menu shortcut for {menu.Owner}, so the menu runs instead of this command."));
+                SettingsText.KeymapIssueMenuShortcut(Format(KeySequence.Of(first), host), menu.Owner)));
         }
     }
 
-    private static string Quote(KeySequence sequence, HostOperatingSystem host) =>
-        $"“{ShortcutText.Format(sequence, host)}”";
+    private static string Format(KeySequence sequence, HostOperatingSystem host) =>
+        ShortcutText.Format(sequence, host);
 
     private static void ValidatePair(
         IReadOnlyList<CommandBinding> bindings,
@@ -166,7 +167,7 @@ public static class KeymapConflictValidator
                 KeymapIssueKind.PrefixCollision,
                 leftIndex,
                 rightIndex,
-                $"{Quote(left.Sequence, host)} and {Quote(right.Sequence, host)} cannot both resolve while their contexts overlap."));
+                SettingsText.KeymapIssuePrefixCollision(Format(left.Sequence, host), Format(right.Sequence, host))));
         }
     }
 
@@ -186,7 +187,7 @@ public static class KeymapConflictValidator
                 KeymapIssueKind.ExactBinding,
                 leftIndex,
                 rightIndex,
-                $"{Quote(left.Sequence, host)} is assigned more than once in {left.Contexts}."));
+                SettingsText.KeymapIssueExactBinding(Format(left.Sequence, host), CommandContextText.Describe(left.Contexts))));
             return;
         }
 
@@ -197,7 +198,7 @@ public static class KeymapConflictValidator
                 KeymapIssueKind.OverlappingContexts,
                 leftIndex,
                 rightIndex,
-                $"{Quote(left.Sequence, host)} is ambiguous in contexts that can be active together."));
+                SettingsText.KeymapIssueOverlappingContexts(Format(left.Sequence, host))));
             return;
         }
 
@@ -206,7 +207,7 @@ public static class KeymapConflictValidator
             KeymapIssueKind.ShadowedBinding,
             leftIndex,
             rightIndex,
-            $"{Quote(left.Sequence, host)} in the lower-priority context is shadowed whenever both contexts are active."));
+            SettingsText.KeymapIssueShadowedBinding(Format(left.Sequence, host))));
     }
 
     private static ContextRelationship GetContextRelationship(CommandContext left, CommandContext right)

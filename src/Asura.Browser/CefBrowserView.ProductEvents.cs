@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 using Avalonia.Threading;
@@ -128,7 +129,7 @@ internal sealed partial class CefBrowserView
             case Cef.FileDialogMode.Save when storage.CanSave:
                 var file = await storage.SaveFilePickerAsync(new FilePickerSaveOptions
                 {
-                    Title = title ?? "Save",
+                    Title = title ?? CommonText.Save,
                     SuggestedFileName = Path.GetFileName(args.DefaultPath),
                     SuggestedStartLocation = await storage
                         .TryGetWellKnownFolderAsync(WellKnownFolder.Downloads)

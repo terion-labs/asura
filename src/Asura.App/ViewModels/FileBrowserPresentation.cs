@@ -85,10 +85,10 @@ public sealed record FileBrowserContentPresentation(
         {
             return new FileBrowserContentPresentation(
                 FileBrowserContentState.Loading,
-                "Loading files",
-                "Reading this location from the selected provider.",
+                FilesText.LoadingFilesHeading,
+                FilesText.LoadingFilesBody,
                 string.Empty,
-                "Files panel loading",
+                FilesText.PanelLoadingName,
                 CanRetry: false);
         }
 
@@ -105,10 +105,10 @@ public sealed record FileBrowserContentPresentation(
             };
             var accessibleName = state switch
             {
-                FileBrowserContentState.AccessRequired => "Files panel access required",
-                FileBrowserContentState.Unsupported => "Files panel location unsupported",
-                FileBrowserContentState.RecoverableError => "Files panel recoverable error",
-                _ => "Files panel unavailable",
+                FileBrowserContentState.AccessRequired => FilesText.PanelAccessRequiredName,
+                FileBrowserContentState.Unsupported => FilesText.PanelUnsupportedName,
+                FileBrowserContentState.RecoverableError => FilesText.PanelRecoverableErrorName,
+                _ => FilesText.PanelUnavailableName,
             };
             return new FileBrowserContentPresentation(
                 state,
@@ -123,12 +123,12 @@ public sealed record FileBrowserContentPresentation(
         {
             return new FileBrowserContentPresentation(
                 FileBrowserContentState.EmptyLocation,
-                "This location is empty",
-                "No files or folders are stored here.",
+                FilesText.LocationEmpty,
+                FilesText.EmptyLocationBody,
                 canCreateFolder
-                    ? "Create a folder here, or choose another location."
-                    : "Choose another location.",
-                "Files panel empty location",
+                    ? FilesText.EmptyLocationCreateAction
+                    : FilesText.ChooseAnotherLocation,
+                FilesText.PanelEmptyLocationName,
                 CanRetry: false);
         }
 
@@ -136,10 +136,10 @@ public sealed record FileBrowserContentPresentation(
         {
             return new FileBrowserContentPresentation(
                 FileBrowserContentState.SearchNoResults,
-                "No matching items",
-                $"No files or folders match “{filter.Trim()}”.",
-                "Clear or change the filter to see this location's items.",
-                "Files panel search has no results",
+                FilesText.NoMatchingItems,
+                FilesText.NoMatchesForFilter(filter.Trim()),
+                FilesText.ClearFilterAction,
+                FilesText.PanelNoSearchResultsName,
                 CanRetry: false);
         }
 
@@ -148,7 +148,7 @@ public sealed record FileBrowserContentPresentation(
             string.Empty,
             string.Empty,
             string.Empty,
-            "Files panel contents",
+            FilesText.PanelContentsName,
             CanRetry: false);
     }
 }
@@ -209,14 +209,14 @@ public sealed record FileOperationIssue(
         {
             FilePanelErrorCode.AccessDenied => Create(
                 FileOperationIssueKind.PermissionDenied,
-                "Permission denied",
+                FilesText.IssuePermissionDenied,
                 error,
-                "Check the item's permissions, or choose another location."),
+                FilesText.IssuePermissionDeniedAction),
             FilePanelErrorCode.AuthenticationRequired => Create(
                     FileOperationIssueKind.AuthenticationRequired,
-                    "Authentication failed",
+                    FilesText.IssueAuthenticationFailed,
                     error,
-                    "Check how this connection signs in, then try again.",
+                    FilesText.IssueAuthenticationFailedAction,
                     canRetry: true),
             FilePanelErrorCode.CertificateRejected
                 or FilePanelErrorCode.HostKeyRejected
@@ -224,135 +224,135 @@ public sealed record FileOperationIssue(
                 or FilePanelErrorCode.HostKeyChanged
                 or FilePanelErrorCode.HostKeyStoreInvalid => Create(
                     FileOperationIssueKind.AuthenticationRequired,
-                    "Trust required",
+                    FilesText.IssueTrustRequired,
                     error,
-                    "Review the connection's certificate or host key, then try again.",
+                    FilesText.IssueTrustRequiredAction,
                     canRetry: true),
             FilePanelErrorCode.Offline => Create(
                 FileOperationIssueKind.Offline,
-                "Connection offline",
+                FilesText.IssueOffline,
                 error,
-                "Check the connection, then try again.",
+                FilesText.IssueOfflineAction,
                 canRetry: true),
             FilePanelErrorCode.QuotaExceeded => Create(
                 FileOperationIssueKind.QuotaExceeded,
-                "Storage limit reached",
+                FilesText.IssueQuotaExceeded,
                 error,
-                "Free up space, or choose another destination."),
+                FilesText.IssueQuotaExceededAction),
             FilePanelErrorCode.AlreadyExists => Create(
                 FileOperationIssueKind.Conflict,
-                "Destination already exists",
+                FilesText.IssueAlreadyExists,
                 error,
-                "Choose Skip, Replace, or Keep Both, then try again.",
+                FilesText.IssueAlreadyExistsAction,
                 canRetry: true),
             FilePanelErrorCode.SharingViolation => Create(
                 FileOperationIssueKind.Conflict,
-                "File is in use",
+                FilesText.IssueInUse,
                 error,
-                "Quit the app or stop the process that's using the item, then try again.",
+                FilesText.IssueInUseAction,
                 canRetry: true),
             FilePanelErrorCode.DirectoryNotEmpty => Create(
                 FileOperationIssueKind.Conflict,
-                "Folder isn't empty",
+                FilesText.IssueFolderNotEmpty,
                 error,
-                "Remove what's in the folder first, or choose a recursive delete that removes its contents too.",
+                FilesText.IssueFolderNotEmptyAction,
                 canRetry: true),
             FilePanelErrorCode.Conflict => Create(
                 FileOperationIssueKind.Conflict,
-                "File conflict",
+                FilesText.IssueConflict,
                 error,
-                "Refresh, then choose whether to replace, rename, or skip.",
+                FilesText.IssueConflictAction,
                 canRetry: true),
             FilePanelErrorCode.PreconditionFailed => Create(
                 FileOperationIssueKind.Stale,
-                "Item changed",
+                FilesText.IssueChanged,
                 error,
-                "Refresh, then try again.",
+                FilesText.IssueChangedAction,
                 canRetry: true),
             FilePanelErrorCode.UnsupportedCapability
                 or FilePanelErrorCode.LinkNotAllowed
                 or FilePanelErrorCode.RangeNotSatisfiable => Create(
                     FileOperationIssueKind.Unsupported,
-                    "Not supported here",
+                    FilesText.IssueUnsupported,
                     error,
                     // The message already says what the location doesn't support.
-                    "Try another action or location."),
+                    FilesText.IssueUnsupportedAction),
             FilePanelErrorCode.PartialTransfer
                 or FilePanelErrorCode.UnexpectedEndOfStream => Create(
                     FileOperationIssueKind.Partial,
-                    "Not finished",
+                    FilesText.IssuePartial,
                     error,
-                    "Try again, then check the destination before you continue.",
+                    FilesText.IssuePartialAction,
                     canRetry: true),
             FilePanelErrorCode.NotFound => Create(
                 FileOperationIssueKind.Stale,
-                "Item not found",
+                FilesText.IssueNotFound,
                 error,
-                "It may have been moved or deleted. Refresh to see what's in the folder now.",
+                FilesText.IssueNotFoundAction,
                 canRetry: true),
             FilePanelErrorCode.InvalidName => Create(
                 FileOperationIssueKind.Validation,
-                "Name not allowed",
+                FilesText.IssueInvalidName,
                 error,
-                "Choose a shorter name without slashes or characters this location doesn't accept."),
+                FilesText.IssueInvalidNameAction),
             FilePanelErrorCode.NotDirectory
                 or FilePanelErrorCode.IsDirectory
                 or FilePanelErrorCode.InvalidLocation => Create(
                     FileOperationIssueKind.Validation,
-                    "Location not available",
+                    FilesText.IssueInvalidLocation,
                     error,
-                    "Check the path, or go up to the enclosing folder and choose the item there."),
+                    FilesText.IssueInvalidLocationAction),
             FilePanelErrorCode.OutsideRoot
                 or FilePanelErrorCode.RootMutationNotAllowed => Create(
                     FileOperationIssueKind.Configuration,
-                    "Outside this connection",
+                    FilesText.IssueOutsideRoot,
                     error,
-                    "Choose a location inside the connection's root folder, or edit the connection's root."),
+                    FilesText.IssueOutsideRootAction),
             FilePanelErrorCode.LimitExceeded => Create(
                 FileOperationIssueKind.QuotaExceeded,
-                "Too large",
+                FilesText.IssueTooLarge,
                 error,
-                "Choose fewer or smaller items, then try again."),
+                FilesText.IssueTooLargeAction),
             FilePanelErrorCode.UnknownProfile => Create(
                 FileOperationIssueKind.Configuration,
-                "File location not found",
+                FilesText.IssueUnknownProfile,
                 error,
-                "Choose another file location, or set one up in Settings."),
+                FilesText.IssueUnknownProfileAction),
             FilePanelErrorCode.Cancelled => Create(
                 FileOperationIssueKind.Cancelled,
-                "Canceled",
+                CommonText.Canceled,
                 error,
-                "Try again when you're ready.",
+                FilesText.IssueCanceledAction,
                 canRetry: true),
             _ => Create(
                 FileOperationIssueKind.Unexpected,
-                "File operation failed",
+                FilesText.FileOperationFailedTitle,
                 error,
                 error.Retryable
-                    ? "Try again. If it keeps failing, check the connection in Settings."
-                    : "Check the connection in Settings, then try again."),
+                    ? FilesText.IssueUnexpectedRetryAction
+                    : FilesText.IssueUnexpectedAction),
         };
     }
 
     public static FileOperationIssue Validation(string message) => new(
         FileOperationIssueKind.Validation,
-        "Check the file details",
+        FilesText.IssueValidation,
         message,
-        "Correct the highlighted value, then try again.",
+        FilesText.IssueValidationAction,
         CanRetry: true);
 
     public static FileOperationIssue Configuration(string message) => new(
         FileOperationIssueKind.Configuration,
-        "File location unavailable",
+        FilesText.IssueConfiguration,
         message,
-        "Choose a file location, or set one up in Settings.",
+        FilesText.IssueConfigurationAction,
         CanRetry: false);
 
     public static FileOperationIssue Unexpected(string message) => new(
         FileOperationIssueKind.Unexpected,
-        "File operation failed",
+        FilesText.FileOperationFailedTitle,
         message,
-        "Try again. If it keeps failing, check the connection in Settings.",
+        FilesText.IssueUnexpectedRetryAction,
         CanRetry: true);
 
     private static FileOperationIssue Create(
@@ -401,16 +401,16 @@ public sealed class FileEntryMetadataViewModel
     /// </summary>
     public string Kind => Entry.Kind switch
     {
-        FilePanelEntryKind.Directory => "Folder",
-        FilePanelEntryKind.Link => "Alias",
+        FilePanelEntryKind.Directory => CommonText.Folder,
+        FilePanelEntryKind.Link => FilesText.KindAlias,
         _ => FileTypeIcons.KindDescription(Entry.Name),
     };
 
     public string Size => Entry.Kind == FilePanelEntryKind.Directory
-        ? "Folder"
+        ? CommonText.Folder
         : FileEntryViewModel.FormatSize(Entry.Size);
 
-    public string Modified => DateText.Format(Entry.LastModifiedAt, "Unknown");
+    public string Modified => DateText.Format(Entry.LastModifiedAt, CommonText.Unknown);
 
     public string Location => FileLocationPresentation.Display(Entry.Location);
 

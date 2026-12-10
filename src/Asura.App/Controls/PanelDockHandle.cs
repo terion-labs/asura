@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -25,8 +26,8 @@ public sealed class PanelDockHandle : ContentControl
         Background = Brushes.Transparent;
         SetValue(DockProperties.IsDragAreaProperty, true);
         SetValue(DockProperties.IsDragEnabledProperty, true);
-        AutomationProperties.SetName(this, "Rearrange panel");
-        ToolTip.SetTip(this, "Drag to rearrange");
+        AutomationProperties.SetName(this, ShellText.PanelDockHandleName);
+        ToolTip.SetTip(this, ShellText.PanelDockHandleTooltip);
         Loaded += OnLoaded;
     }
 

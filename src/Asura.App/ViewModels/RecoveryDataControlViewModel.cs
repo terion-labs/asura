@@ -15,16 +15,19 @@ public sealed record RecoveryRunItemViewModel
     {
         var displayNumber = displayIndex.ToString(CultureInfo.InvariantCulture);
         RunId = runId;
-        Title = $"Saved Recovery {displayNumber}";
-        ClearAutomationName = $"Clear saved recovery {displayNumber}";
+        SnapshotCount = snapshotCount;
+        Title = ShellText.RecoveryRunTitle(displayNumber);
+        ClearAutomationName = ShellText.RecoveryRunClearName(displayNumber);
         SnapshotLabel = SettingsText.SnapshotCount(snapshotCount);
         // Sizes and moments read as they do everywhere else in the app: the
         // shared byte units, and local time in the reader's own convention.
         SizeLabel = ByteSize.Format(payloadBytes);
-        UpdatedLabel = $"Last saved {DateText.Format(lastUpdatedAt)}";
+        UpdatedLabel = ShellText.RecoveryRunLastSaved(DateText.Format(lastUpdatedAt));
     }
 
     internal string RunId { get; }
+
+    public long SnapshotCount { get; }
 
     public string Title { get; }
 
@@ -53,7 +56,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
     private bool _started;
     private bool _isBusy;
     private bool _hasError;
-    private string _statusMessage = "Loading saved recovery metadata…";
+    private string _statusMessage = ShellText.RecoveryLoadingMetadata;
     private int _listedRunCount;
     private long _listedSnapshotCount;
     private long _listedPayloadBytes;
@@ -141,7 +144,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
         }
     }
 
-    public string StatusAutomationName => $"Crash recovery data status: {StatusMessage}";
+    public string StatusAutomationName => ShellText.RecoveryStatusName(StatusMessage);
 
     public int ListedRunCount => _listedRunCount;
 
@@ -180,7 +183,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
                 {
                     IsBusy = true;
                     HasError = false;
-                    StatusMessage = "Loading saved recovery metadata…";
+                    StatusMessage = ShellText.RecoveryLoadingMetadata;
                 }, token).ConfigureAwait(false);
                 var result = await _dataControl.ListAsync(token).ConfigureAwait(false);
                 await PublishAsync(
@@ -197,7 +200,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
         return RunExclusiveAsync(
             token => DiscardAsync(
                 () => _dataControl.DiscardRunAsync(item.RunId, token),
-                "saved recovery",
+                "run",
                 token),
             cancellationToken);
     }
@@ -206,7 +209,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
         RunExclusiveAsync(
             token => DiscardAsync(
                 () => _dataControl.DiscardAllAsync(token),
-                "saved recovery data",
+                "all",
                 token),
             cancellationToken);
 
@@ -231,13 +234,13 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
         {
             IsBusy = true;
             HasError = false;
-            StatusMessage = $"Clearing {subject}…";
+            StatusMessage = ShellText.RecoveryClearing(subject);
         }, cancellationToken).ConfigureAwait(false);
         var discarded = await discard().ConfigureAwait(false);
         if (!discarded.IsSuccess)
         {
             await PublishAsync(
-                () => ApplyFailure(discarded.Error!, $"Asura couldn't clear the {subject}. Try again."),
+                () => ApplyFailure(discarded.Error!, ShellText.RecoveryClearFailed(subject)),
                 cancellationToken).ConfigureAwait(false);
             return;
         }
@@ -246,7 +249,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
         await PublishAsync(() =>
         {
             ClearInventory();
-            StatusMessage = $"{discardStatus} Loading the remaining recovery metadata…";
+            StatusMessage = ShellText.RecoveryClearedReloading(discardStatus);
         }, CancellationToken.None).ConfigureAwait(false);
 
         ApplicationRunResult<RuntimeRecoveryInventory> inventory;
@@ -309,7 +312,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
                 await PublishAsync(() =>
                 {
                     HasError = false;
-                    StatusMessage = "The recovery data operation was canceled.";
+                    StatusMessage = ShellText.RecoveryOperationCanceled;
                 }, CancellationToken.None).ConfigureAwait(false);
             }
             catch (ObjectDisposedException)
@@ -324,7 +327,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
                 {
                     HasError = true;
                     StatusMessage =
-                        "Crash recovery metadata is unavailable. No recovery data was changed.";
+                        ShellText.RecoveryMetadataUnavailable;
                 }, CancellationToken.None).ConfigureAwait(false);
             }
             catch (ObjectDisposedException)
@@ -355,7 +358,7 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
         {
             ApplyFailure(
                 result.Error!,
-                "Asura couldn't load details about its crash recovery data. Try again.");
+                ShellText.RecoveryLoadFailed);
             return;
         }
 
@@ -403,35 +406,32 @@ public sealed class RecoveryDataControlViewModel : ObservableObject, IDisposable
     {
         HasError = true;
         StatusMessage =
-            $"{discardStatus} Asura couldn't load details about the remaining recovery data. Refresh to try again.";
+            ShellText.RecoveryClearedReloadFailed(discardStatus);
     }
 
     private void ApplyFailure(ApplicationRunError error, string fallback)
     {
         HasError = error.Code != ApplicationRunErrorCode.Cancelled;
         StatusMessage = error.Code == ApplicationRunErrorCode.Cancelled
-            ? "The recovery data operation was canceled."
+            ? ShellText.RecoveryOperationCanceled
             : fallback;
     }
 
     private static string DiscardStatus(long deleted, string subject) =>
         deleted == 0
-            ? $"The {subject} had already been removed."
+            ? ShellText.RecoveryAlreadyRemoved(subject)
             : SettingsText.ClearedSnapshots(deleted);
 
     private static string InventoryStatus(RuntimeRecoveryInventory inventory)
     {
         if (inventory.ListedRunCount == 0)
         {
-            return "No saved crash recovery data from previous runs.";
+            return ShellText.RecoveryNoData;
         }
 
-        var snapshots = SettingsText.SnapshotCount(inventory.ListedSnapshotCount);
-        var runs = SettingsText.PreviousRunCount(inventory.ListedRunCount);
         return inventory.HasAdditionalRuns
-            ? $"Showing {snapshots} from the newest {runs}. "
-                + "Older recovery runs are also stored."
-            : $"{snapshots} from {runs}.";
+            ? ShellText.RecoveryInventoryPartial(inventory.ListedSnapshotCount, inventory.ListedRunCount)
+            : ShellText.RecoveryInventory(inventory.ListedSnapshotCount, inventory.ListedRunCount);
     }
 
     private Task PublishAsync(Action action, CancellationToken cancellationToken)

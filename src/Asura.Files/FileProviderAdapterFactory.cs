@@ -7,6 +7,7 @@ using Amazon.Runtime;
 using Amazon.S3;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using RuntimeProfileId = Asura.Core.FileProviderProfileId;
 
 namespace Asura.Files;
@@ -44,7 +45,7 @@ internal sealed class FileProviderAdapterFactory(
             FileProviderConfiguration.Ftp ftp => CreateFtp(profile, providerId, ftp),
             FileProviderConfiguration.Smb smb => CreateSmb(profile, providerId, smb),
             FileProviderConfiguration.WebDav webDav => CreateWebDav(profile, providerId, webDav),
-            _ => throw InvalidConfiguration("The file-provider kind is not supported."),
+            _ => throw InvalidConfiguration(FilesText.ProviderConfigKindUnsupported),
         };
         return ValueTask.FromResult(registration);
     }
@@ -56,7 +57,7 @@ internal sealed class FileProviderAdapterFactory(
     {
         if (!Path.IsPathFullyQualified(configuration.RootPath))
         {
-            throw InvalidConfiguration("The local provider root must be an absolute path.");
+            throw InvalidConfiguration(FilesText.ProviderConfigLocalRootAbsolute);
         }
 
         var provider = LocalFileProvider.CreateForCurrentPlatform(new LocalFileProviderOptions(
@@ -174,7 +175,7 @@ internal sealed class FileProviderAdapterFactory(
             || connection.Endpoint is not ConnectionEndpoint.Ssh)
         {
             throw InvalidConfiguration(
-                "The SFTP provider references an unavailable or non-SSH connection profile.");
+                FilesText.ProviderConfigSftpConnection);
         }
 
         var options = new SftpFileProviderOptions(
@@ -206,14 +207,14 @@ internal sealed class FileProviderAdapterFactory(
             FtpSecurityMode.Plaintext => FtpTransportSecurity.Plaintext,
             FtpSecurityMode.ExplicitTls => FtpTransportSecurity.ExplicitTls,
             FtpSecurityMode.ImplicitTls => FtpTransportSecurity.ImplicitTls,
-            _ => throw InvalidConfiguration("The FTP transport-security mode is invalid."),
+            _ => throw InvalidConfiguration(FilesText.ProviderConfigFtpSecurity),
         };
         var connectionMode = configuration.ConnectionMode switch
         {
             FtpConnectionMode.AutoPassive or FtpConnectionMode.Passive =>
                 FtpDataConnectionMode.Passive,
             FtpConnectionMode.Active => FtpDataConnectionMode.Active,
-            _ => throw InvalidConfiguration("The FTP data-connection mode is invalid."),
+            _ => throw InvalidConfiguration(FilesText.ProviderConfigFtpDataMode),
         };
         var options = new FtpFileProviderOptions(
             providerId,
@@ -246,7 +247,7 @@ internal sealed class FileProviderAdapterFactory(
                 configuration.Domain ?? string.Empty,
                 configuration.Username!,
                 configuration.PasswordSecret!.Value),
-            _ => throw InvalidConfiguration("The SMB authentication mode is invalid."),
+            _ => throw InvalidConfiguration(FilesText.ProviderConfigSmbAuthentication),
         };
         var options = new SmbFileProviderOptions(
             providerId,
@@ -357,7 +358,7 @@ internal sealed class FileProviderAdapterFactory(
         catch (JsonException)
         {
             throw InvalidConfiguration(
-                "The S3 credential must be a JSON object containing accessKeyId and secretAccessKey.");
+                FilesText.ProviderConfigS3CredentialShape);
         }
         finally
         {
@@ -378,7 +379,7 @@ internal sealed class FileProviderAdapterFactory(
         }
         catch (DecoderFallbackException)
         {
-            throw InvalidConfiguration("The provider credential must contain valid UTF-8 text.");
+            throw InvalidConfiguration(FilesText.ProviderConfigCredentialEncoding);
         }
         finally
         {
@@ -406,7 +407,7 @@ internal sealed class FileProviderAdapterFactory(
                 throw new OperationCanceledException(cancellationToken);
             }
 
-            throw InvalidConfiguration($"Asura couldn't read the provider's credential from {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.");
+            throw InvalidConfiguration(FilesText.ProviderConfigCredentialReadFailed(PlatformTerms.SecretStore));
         }
 
         using var material = ((SecretVaultResult<SecretMaterial>.Success)result).Value;
@@ -417,7 +418,7 @@ internal sealed class FileProviderAdapterFactory(
 
     private static string RequiredJsonString(JsonElement root, string propertyName) =>
         OptionalJsonString(root, propertyName)
-        ?? throw InvalidConfiguration($"The S3 credential is missing '{propertyName}'.");
+        ?? throw InvalidConfiguration(FilesText.ProviderConfigS3CredentialMissing(propertyName));
 
     private static string? OptionalJsonString(JsonElement root, string propertyName)
     {
@@ -444,14 +445,14 @@ internal sealed class FileProviderAdapterFactory(
         if (configuredPrefix.StartsWith('/'))
         {
             throw InvalidConfiguration(
-                "An S3 initial prefix cannot start with '/'; exact leading-slash keys are not hierarchical browser roots.");
+                FilesText.ProviderConfigS3PrefixSlash);
         }
 
         var normalized = configuredPrefix.TrimEnd('/');
         if (normalized.Contains("//", StringComparison.Ordinal))
         {
             throw InvalidConfiguration(
-                "An S3 initial prefix cannot contain empty hierarchical segments.");
+                FilesText.ProviderConfigS3PrefixEmptySegment);
         }
 
         var segments = normalized

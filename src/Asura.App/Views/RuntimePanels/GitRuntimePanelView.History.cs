@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -150,9 +151,9 @@ public sealed partial class GitRuntimePanelView
         if (control == GitOperationControl.Abort && OwnerWindow is { } window
             && !await new ConfirmationDialog(new ConfirmationDialogOptions
             {
-                Heading = $"Abort {OperationTitle(viewModel.Operation.Kind)}?",
-                Detail = "Git will restore the state from before this operation. Resolution edits may be lost.",
-                ConfirmLabel = "Abort Operation",
+                Heading = GitText.AbortOperationHeading(viewModel.Operation.Kind.ToString()),
+                Detail = GitText.AbortOperationDetail,
+                ConfirmLabel = GitText.AbortOperationConfirm,
                 Intent = ConfirmationIntent.Destructive,
             }).ShowDialog<bool>(window))
         {
@@ -290,12 +291,12 @@ public sealed partial class GitRuntimePanelView
                 var parentCount = items.Min(item => item.Commit.ParentShas.Count);
                 if (parentCount == 0)
                 {
-                    await Confirmations.Problem("Choose a different commit sequence", "A root commit and merge commits can’t share a mainline choice. Apply the root commit separately.").ShowDialog(window);
+                    await Confirmations.Problem(GitText.MainlineRootCommitTitle, GitText.MainlineRootCommitDetail).ShowDialog(window);
                     return;
                 }
-                var mainline = await ShowGitFormAsync("Choose Merge Parent", "Use Parent",
-                    "Changes are calculated against this parent of each selected merge commit. Parent 1 follows the branch that received the merge. The selected commits run as one sequence and stop on conflicts.",
-                    new GitWorkflowField("parent", "Mainline parent", "1", Choices: [.. Enumerable.Range(1, parentCount).Select(index => index.ToString(CultureInfo.InvariantCulture))]));
+                var mainline = await ShowGitFormAsync(GitText.MainlineFormTitle, GitText.MainlineAction,
+                    GitText.MainlineFormDetail,
+                    new GitWorkflowField("parent", GitText.MainlineField, "1", Choices: [.. Enumerable.Range(1, parentCount).Select(index => index.ToString(CultureInfo.InvariantCulture))]));
                 if (mainline is null)
                 {
                     return;
@@ -310,20 +311,15 @@ public sealed partial class GitRuntimePanelView
 
         if (request.Action is GitHistoryAction.Reset or GitHistoryAction.Revert or GitHistoryAction.CherryPick or GitHistoryAction.Checkout)
         {
-            var verb = request.Action switch
-            {
-                GitHistoryAction.Reset => $"{mode} Reset",
-                GitHistoryAction.CherryPick => "Cherry-Pick",
-                GitHistoryAction.Checkout => "Check Out",
-                _ => request.Action.ToString(),
-            };
+            var actionKey = request.Action == GitHistoryAction.Reset ? $"{mode}Reset" : request.Action.ToString();
+            var verb = GitText.HistoryConfirmVerb(actionKey);
             if (!await new ConfirmationDialog(new ConfirmationDialogOptions
             {
-                Heading = $"{verb} {(request.Revisions.Count == 1 ? selected.Commit.ShortSha : request.Revisions.Count + " commits")}?",
+                Heading = GitText.HistoryConfirmHeading(actionKey, request.Revisions.Count, selected.Commit.ShortSha),
                 Detail = request.Revisions.Count == 1 ? selected.Commit.Subject : string.Join("\n", items.Select(item => item.ShortSha + " " + item.Subject)),
                 Notice = request.Action == GitHistoryAction.Reset
-                    ? $"{mode} reset moves {viewModel.BranchName}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push."
-                    : $"This action applies to the current checkout, {viewModel.BranchName}. Conflicts remain available in the panel for resolution.",
+                    ? GitText.ResetNotice(mode.ToString(), viewModel.BranchName)
+                    : GitText.HistoryActionNotice(viewModel.BranchName),
                 ConfirmLabel = verb,
                 // Only a hard reset throws work away; the rest move refs or
                 // add commits that the reflog and history keep.
@@ -345,15 +341,4 @@ public sealed partial class GitRuntimePanelView
             await viewModel.CommitAndPushAsync();
         }
     }
-
-    // "Abort CherryPick?" named the enum; the heading names the operation.
-    private static string OperationTitle(GitOperationKind kind) => kind switch
-    {
-        GitOperationKind.Merge => "Merge",
-        GitOperationKind.Rebase => "Rebase",
-        GitOperationKind.CherryPick => "Cherry-Pick",
-        GitOperationKind.Revert => "Revert",
-        GitOperationKind.Bisect => "Bisect",
-        _ => "Operation",
-    };
 }

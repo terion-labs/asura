@@ -2,6 +2,7 @@ using System.Collections.Specialized;
 using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -49,7 +50,7 @@ public sealed partial class App : IApplicationCommandService
         {
             if (string.Equals(item.Header, "Quit", StringComparison.Ordinal))
             {
-                item.Header = $"Quit {ProductName}";
+                item.Header = ShellText.AppMenuQuit(ProductName);
             }
             else if (string.Equals(item.Header, "Hide Others", StringComparison.Ordinal))
             {
@@ -231,7 +232,7 @@ public sealed partial class App : IApplicationCommandService
     {
         var problem = InstallCommandLineTool is { } install
             ? await install(CancellationToken.None)
-            : "The command line tool can be installed only from the Asura app on a Mac.";
+            : ShellText.CliInstallMacOnly;
         if (ShowFrontMainWindow() is not { } window)
         {
             return;
@@ -239,9 +240,9 @@ public sealed partial class App : IApplicationCommandService
 
         var dialog = problem is null
             ? Confirmations.Problem(
-                "Command Line Tool Installed",
-                "Run “asura open PATH” in a terminal to open a folder in Asura as a terminal there, or add “--as files” or “--as git”.")
-            : Confirmations.Problem("Couldn’t Install the Command Line Tool", problem);
+                ShellText.CliInstalledTitle,
+                ShellText.CliInstalledDetail("asura open PATH", "--as files", "--as git"))
+            : Confirmations.Problem(ShellText.CliInstallFailedTitle, problem);
         _ = await dialog.ShowDialog<bool>(window);
     }
 

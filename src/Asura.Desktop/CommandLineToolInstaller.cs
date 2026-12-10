@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using System.Text;
+using Asura.Core.Vocabulary;
 using Asura.Processes;
 
 namespace Asura.Desktop;
@@ -36,7 +37,7 @@ internal static class CommandLineToolInstaller
     {
         if (!IsAvailable || Environment.ProcessPath is not { } executable)
         {
-            return "The command line tool can be installed only from the Asura app on a Mac.";
+            return ShellText.CliInstallMacOnly;
         }
 
         var script = Script(executable);
@@ -73,11 +74,11 @@ internal static class CommandLineToolInstaller
             await process.WaitForExitAsync(cancellationToken).ConfigureAwait(false);
             return process.ExitCode == 0
                 ? null
-                : "The command line tool was not installed. An administrator's permission is needed to write to /usr/local/bin.";
+                : ShellText.CliInstallNeedsAdministrator;
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or InvalidOperationException or System.ComponentModel.Win32Exception)
         {
-            return "The command line tool could not be installed: " + exception.Message;
+            return ShellText.CliInstallFailedReason(exception.Message);
         }
         finally
         {

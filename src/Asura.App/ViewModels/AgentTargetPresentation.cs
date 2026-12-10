@@ -1,6 +1,7 @@
 using System.Globalization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -24,22 +25,26 @@ internal static class AgentTargetPresentation
             ["Kubernetes mutation"] = "Kubernetes",
             ["Kubernetes observation"] = "Kubernetes",
             ["Docker observation"] = "Docker",
-            ["Database read"] = "Database",
-            ["Git repository change"] = "Git repository",
-            ["Git repository observation"] = "Git repository",
-            ["Fetch HTTP resource"] = "Web",
-            ["Read web page"] = "Web",
+            ["Database read"] = AgentText.TargetNounDatabase,
+            ["Git repository change"] = AgentText.TargetNounGitRepository,
+            ["Git repository observation"] = AgentText.TargetNounGitRepository,
+            ["Fetch HTTP resource"] = AgentText.TargetNounWeb,
+            ["Read web page"] = AgentText.TargetNounWeb,
             ["Google search"] = "Google Search",
         };
 
     // HumanTitle's stand-ins for a place the run's context does not name.
     // They read well after "In" on a card's primary line; under a "Panel" or
     // "Workspace" label in Details they only repeat the label.
-    private const string ThisWorkspace = "this workspace";
-    private const string ThisTab = "this tab";
-    private const string ThisPanel = "this panel";
-    private const string ThisConnection = "this connection";
-    private const string SelectedPanels = "selected panels";
+    private static string ThisWorkspace => AgentText.TargetThisWorkspace;
+
+    private static string ThisTab => AgentText.TargetThisTab;
+
+    private static string ThisPanel => AgentText.TargetThisPanel;
+
+    private static string ThisConnection => AgentText.TargetThisConnection;
+
+    private static string SelectedPanels => AgentText.TargetSelectedPanels;
 
     private static readonly HashSet<string> PlaceholderTitles =
         new([ThisWorkspace, ThisTab, ThisPanel, ThisConnection, SelectedPanels], StringComparer.Ordinal);
@@ -145,7 +150,7 @@ internal static class AgentTargetPresentation
             case AgentTarget.Panel panel:
                 if ((PanelTitle(context, panel.PanelId, null) ?? fallback) is { } panelTitle)
                 {
-                    facts.Add(new("Panel", panelTitle));
+                    facts.Add(new(AgentText.PlacePanel, panelTitle));
                 }
 
                 AddTab(panel.TabId);
@@ -154,11 +159,11 @@ internal static class AgentTargetPresentation
                 break;
             case AgentTarget.SelectedPanels selected:
                 facts.Add(new(
-                    "Panels",
+                    AgentText.PlacePanels,
                     string.Join(
                         ", ",
                         selected.Panels.Select(item =>
-                            PanelTitle(context, item.PanelId, null) ?? "Untitled panel"))));
+                            PanelTitle(context, item.PanelId, null) ?? AgentText.PlaceUntitledPanel))));
                 AddWorkspace(selected.Panels[0].WorkspaceId);
                 AddWindow(selected.Panels[0].WindowId);
                 break;
@@ -175,7 +180,7 @@ internal static class AgentTargetPresentation
                 var item = context.FirstOrDefault(candidate => candidate.SessionId == session.SessionId);
                 if ((item?.PanelTitle is { Length: > 0 } title ? title : fallback) is { } connection)
                 {
-                    facts.Add(new("Connection", connection));
+                    facts.Add(new(CommonText.Connection, connection));
                 }
 
                 if (item is not null)
@@ -192,7 +197,7 @@ internal static class AgentTargetPresentation
         if (facts.Count == 0)
         {
             facts.Add(new(
-                "Target",
+                AgentText.ApprovalTargetFact,
                 fallback ?? string.Concat(
                     displayTitle[..1].ToUpperInvariant(),
                     displayTitle.AsSpan(1))));
@@ -204,11 +209,11 @@ internal static class AgentTargetPresentation
         {
             if (context.FirstOrDefault(item => item.TabId == id)?.TabTitle is { Length: > 0 } title)
             {
-                facts.Add(new("Tab", title));
+                facts.Add(new(AgentText.PlaceTab, title));
             }
             else if (orElse is not null)
             {
-                facts.Add(new("Tab", orElse));
+                facts.Add(new(AgentText.PlaceTab, orElse));
             }
         }
 
@@ -216,11 +221,11 @@ internal static class AgentTargetPresentation
         {
             if (WorkspaceTitle(context, id.Value) is { } title)
             {
-                facts.Add(new("Workspace", title));
+                facts.Add(new(CommonText.Workspace, title));
             }
             else if (orElse is not null)
             {
-                facts.Add(new("Workspace", orElse));
+                facts.Add(new(CommonText.Workspace, orElse));
             }
         }
 
@@ -233,8 +238,8 @@ internal static class AgentTargetPresentation
             if (context.Count > 0)
             {
                 facts.Add(new(
-                    "Window",
-                    context.Any(item => item.WindowId == id) ? "This window" : "Another window"));
+                    AgentText.PlaceWindow,
+                    context.Any(item => item.WindowId == id) ? AgentText.PlaceThisWindow : AgentText.PlaceAnotherWindow));
             }
         }
     }
@@ -247,7 +252,7 @@ internal static class AgentTargetPresentation
         {
             ScopeKind.Workspace => WorkspaceTitle(context, identifier) ?? ThisWorkspace,
             ScopeKind.SelectedPanels => WorkspaceTitle(context, identifier) is { } workspace
-                ? $"selected panels in {workspace}"
+                ? AgentText.TargetSelectedPanelsIn(workspace)
                 : SelectedPanels,
             ScopeKind.Tab => context
                 .FirstOrDefault(item => Same(item.TabId.Value, identifier))?.TabTitle

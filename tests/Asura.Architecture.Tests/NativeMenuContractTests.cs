@@ -1,4 +1,5 @@
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.Architecture.Tests;
@@ -49,7 +50,8 @@ public sealed class NativeMenuContractTests
     {
         var menus = Read("App.Menus.cs");
 
-        Assert.Contains("item.Header = $\"Quit {ProductName}\";", menus, StringComparison.Ordinal);
+        Assert.Contains("item.Header = ShellText.AppMenuQuit(ProductName);", menus, StringComparison.Ordinal);
+        Assert.Equal("Quit Asura", ShellText.AppMenuQuit("Asura"));
         Assert.Contains("NativeMenu.SetMenu(this, menu);", menus, StringComparison.Ordinal);
     }
 

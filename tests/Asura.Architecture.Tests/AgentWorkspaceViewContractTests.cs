@@ -1,4 +1,5 @@
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.Architecture.Tests;
@@ -819,10 +820,11 @@ public sealed class AgentWorkspaceViewContractTests
         var heading = Assert.Single(
             root.Descendants(),
             element => (AttributeValue(element, "Text") ?? string.Empty)
-                .Contains("Running in", StringComparison.Ordinal));
+                .Contains("AgentTextConverters.ActiveToolRunningIn", StringComparison.Ordinal));
         Assert.Equal(
-            "{Binding AgentChat.ActiveTool.TargetDisplayTitle, StringFormat={}Running in {0}}",
+            "{Binding AgentChat.ActiveTool.TargetDisplayTitle, Converter={x:Static ac:AgentTextConverters.ActiveToolRunningIn}}",
             AttributeValue(heading, "Text"));
+        Assert.Equal("Running in Production", AgentText.ActiveToolRunningIn("Production"));
 
         var details = FindNamedElement(root, "AgentToolActivityDetails");
         foreach (var identifier in new[] { "ActiveTool.ToolName", "ActiveTool.TargetTitle," })
@@ -944,7 +946,7 @@ public sealed class AgentWorkspaceViewContractTests
         .Contains(className, StringComparer.Ordinal);
 
     private static XDocument LoadView() =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

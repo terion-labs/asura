@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Asura.App.Views.Components.ShellLockView"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
@@ -48,8 +49,8 @@
             PasswordChar="●"
             KeyDown="OnPinKeyDown"
             Text="{CompiledBinding NewPinConfirmation}"
-            PlaceholderText="Repeat passphrase"
-            AutomationProperties.Name="Repeat vault passphrase" />
+            PlaceholderText="{x:Static v:ShellText.LockRepeatPassphraseWatermark}"
+            AutomationProperties.Name="{x:Static v:ShellText.LockRepeatPassphraseName}" />
         <TextBlock
             HorizontalAlignment="Center"
             Foreground="{DynamicResource ShellDangerBrush}"
@@ -63,7 +64,7 @@
             Classes="PrimaryButton"
             Click="OnUnlockClick"
             Content="{CompiledBinding LockAction}"
-            AutomationProperties.Name="Unlock Asura" />
+            AutomationProperties.Name="{x:Static v:ShellText.LockUnlockName}" />
         <Button
             HorizontalAlignment="Stretch"
             HorizontalContentAlignment="Center"
@@ -71,7 +72,7 @@
             Click="OnBiometricUnlockClick"
             Content="{CompiledBinding BiometricUnlockLabel}"
             IsVisible="{CompiledBinding CanUseBiometrics}"
-            AutomationProperties.Name="Unlock with biometrics" />
+            AutomationProperties.Name="{x:Static v:ShellText.LockUnlockBiometricsName}" />
       </StackPanel>
     </controls:SurfaceCard>
   </Border>

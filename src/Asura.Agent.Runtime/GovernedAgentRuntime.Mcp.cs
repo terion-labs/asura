@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -369,11 +370,8 @@ public sealed partial class GovernedAgentRuntime
             messages,
             McpAgentToolResultJson.ManifestChangedStableCode,
             revocationError is null
-                ? "The MCP manifest changed during the run. The MCP "
-                    + "session was closed, and the run was quarantined until cleared."
-                : "The MCP manifest changed during the run. The MCP "
-                    + "session was closed, but agent authority revocation "
-                    + "could not be confirmed.");
+                ? AgentText.RuntimeMcpManifestChangedQuarantined
+                : AgentText.RuntimeMcpManifestChangedRevocationUnconfirmed);
     }
 
     internal static bool AllowsMcpDiscovery(AgentPermission permission) =>

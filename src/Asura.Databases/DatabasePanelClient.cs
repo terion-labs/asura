@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.Globalization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Databases;
 
@@ -175,7 +176,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 var estimatedUtf8Bytes = 0;
                 var isPartial = descriptors.Count > MaximumSqlCatalogObjects;
                 string? limitation = isPartial
-                    ? $"Only the first {MaximumSqlCatalogObjects} of {descriptors.Count} objects were loaded."
+                    ? DatabaseText.CatalogFirstObjectsOnly(MaximumSqlCatalogObjects.ToString(System.Globalization.CultureInfo.InvariantCulture), descriptors.Count.ToString(System.Globalization.CultureInfo.InvariantCulture))
                     : null;
                 using var extractionTimeout = CancellationTokenSource
                     .CreateLinkedTokenSource(token);
@@ -202,7 +203,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         && extractionTimeout.IsCancellationRequested)
                     {
                         isPartial = true;
-                        limitation = $"Catalog extraction stopped after {SqlCatalogExtractionTimeout.TotalSeconds:0} seconds.";
+                        limitation = DatabaseText.CatalogExtractionTimedOut(SqlCatalogExtractionTimeout.TotalSeconds.ToString("0", System.Globalization.CultureInfo.CurrentCulture));
                         break;
                     }
 
@@ -221,7 +222,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         || estimatedUtf8Bytes + objectBytes > MaximumSqlCatalogMetadataUtf8Bytes)
                     {
                         isPartial = true;
-                        limitation = "The catalog reached its safe metadata size limit.";
+                        limitation = DatabaseText.CatalogSizeLimit;
                         break;
                     }
 
@@ -258,7 +259,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                             limitation = AppendCatalogLimitation(
                                 limitation,
                                 routineCatalog.Limitation
-                                    ?? "The routine catalog reached its safe metadata limit.");
+                                    ?? DatabaseText.CatalogRoutineLimit);
                         }
                     }
                     catch (OperationCanceledException) when (
@@ -269,8 +270,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         isPartial = true;
                         limitation = AppendCatalogLimitation(
                             limitation,
-                            $"Routine extraction stopped after "
-                                + $"{SqlCatalogExtractionTimeout.TotalSeconds:0} seconds.");
+                            DatabaseText.CatalogRoutineTimedOut(SqlCatalogExtractionTimeout.TotalSeconds.ToString("0", System.Globalization.CultureInfo.CurrentCulture)));
                     }
                     catch (DbException)
                     {
@@ -283,7 +283,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         isPartial = true;
                         limitation = AppendCatalogLimitation(
                             limitation,
-                            "Routine metadata was unavailable for this connection.");
+                            DatabaseText.CatalogRoutinesUnavailable);
                     }
                 }
 
@@ -310,7 +310,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                             isPartial = true;
                             limitation = AppendCatalogLimitation(
                                 limitation,
-                                "The intrinsic-symbol catalog reached its safe metadata limit.");
+                                DatabaseText.CatalogIntrinsicLimit);
                         }
                     }
                     catch (OperationCanceledException) when (
@@ -321,8 +321,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         isPartial = true;
                         limitation = AppendCatalogLimitation(
                             limitation,
-                            $"Intrinsic-symbol extraction stopped after "
-                                + $"{SqlCatalogExtractionTimeout.TotalSeconds:0} seconds.");
+                            DatabaseText.CatalogIntrinsicTimedOut(SqlCatalogExtractionTimeout.TotalSeconds.ToString("0", System.Globalization.CultureInfo.CurrentCulture)));
                     }
                     catch (DbException)
                     {
@@ -330,7 +329,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         isPartial = true;
                         limitation = AppendCatalogLimitation(
                             limitation,
-                            "Intrinsic SQL metadata was unavailable for this connection.");
+                            DatabaseText.CatalogIntrinsicUnavailable);
                     }
                 }
 
@@ -453,7 +452,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 [],
                 IsPartial: true,
                 0,
-                "The routine catalog had no remaining metadata budget.");
+                DatabaseText.CatalogRoutineBudgetSpent);
         }
 
         await using var command = connection.CreateCommand();
@@ -502,7 +501,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 if (builders.Count >= MaximumSqlCatalogRoutines)
                 {
                     isPartial = true;
-                    partialReason = "The routine catalog reached its safe routine-count limit.";
+                    partialReason = DatabaseText.CatalogRoutineCountLimit;
                     break;
                 }
 
@@ -522,7 +521,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
             if (totalParameters >= MaximumSqlCatalogRoutineParameters)
             {
                 isPartial = true;
-                partialReason = "The routine catalog reached its safe parameter-count limit.";
+                partialReason = DatabaseText.CatalogParameterCountLimit;
                 break;
             }
 
@@ -571,8 +570,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 || !HasValidRoutineParameterShape(callableParameters))
             {
                 isPartial = true;
-                partialReason ??= $"The routine list leaves out “{builder.Key.Id.DisplayName}” "
-                    + "because its parameter metadata is inconsistent.";
+                partialReason ??= DatabaseText.CatalogRoutineParametersInconsistent(builder.Key.Id.DisplayName);
                 continue;
             }
 
@@ -586,8 +584,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 && builder.Key.MinimumArgumentCount is not (>= 0))
             {
                 isPartial = true;
-                partialReason ??= $"The routine list leaves out “{builder.Key.Id.DisplayName}” "
-                    + "because its argument-count metadata is invalid.";
+                partialReason ??= DatabaseText.CatalogRoutineArityInvalid(builder.Key.Id.DisplayName);
                 continue;
             }
 
@@ -603,8 +600,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                     || maximumArgumentCount != derivedMaximumArgumentCount))
             {
                 isPartial = true;
-                partialReason ??= $"The routine list leaves out “{builder.Key.Id.DisplayName}” "
-                    + "because its argument counts contradict its parameters.";
+                partialReason ??= DatabaseText.CatalogRoutineArityContradicts(builder.Key.Id.DisplayName);
                 continue;
             }
 
@@ -615,8 +611,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                         || maximum > MaximumSqlCatalogParametersPerRoutine))
             {
                 isPartial = true;
-                partialReason ??= $"The routine list leaves out “{builder.Key.Id.DisplayName}” "
-                    + "because its argument count exceeds the safety bound.";
+                partialReason ??= DatabaseText.CatalogRoutineArityTooLarge(builder.Key.Id.DisplayName);
                 continue;
             }
 
@@ -638,7 +633,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
             if (estimatedUtf8Bytes + routineBytes > remainingUtf8Bytes)
             {
                 isPartial = true;
-                partialReason ??= "The routine catalog reached its safe metadata size limit.";
+                partialReason ??= DatabaseText.CatalogRoutineSizeLimit;
                 break;
             }
 
@@ -1857,7 +1852,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 if (affected == 0)
                 {
                     await transaction.RollbackAsync(cancellationToken).ConfigureAwait(false);
-                    return new DatabaseMutationResult(0, 0, 0, true, "The row changed since it was loaded.");
+                    return new DatabaseMutationResult(0, 0, 0, true, DatabaseText.EditingRowChanged);
                 }
 
                 updated += affected;
@@ -1875,7 +1870,7 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                 if (affected == 0)
                 {
                     await transaction.RollbackAsync(cancellationToken).ConfigureAwait(false);
-                    return new DatabaseMutationResult(0, 0, 0, true, "The row changed since it was loaded.");
+                    return new DatabaseMutationResult(0, 0, 0, true, DatabaseText.EditingRowChanged);
                 }
 
                 deleted += affected;

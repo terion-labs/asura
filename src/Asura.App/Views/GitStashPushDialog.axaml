@@ -1,6 +1,7 @@
 <controls:DialogWindow
     x:Class="Asura.App.Views.GitStashPushDialog"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     Width="440"
@@ -8,17 +9,17 @@
     CanResize="False">
   <controls:DialogShell
       Scrolls="False"
-      Title="Stash Changes"
-      Subtitle="Working changes move onto the stash list and the working tree returns to HEAD.">
+      Title="{x:Static v:GitText.StashPushStashChangesTitle}"
+      Subtitle="{x:Static v:GitText.StashPushSubtitle}">
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button Classes="PrimaryButton" Click="OnConfirmClick" Content="Stash" IsDefault="True" />
+        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button Classes="PrimaryButton" Click="OnConfirmClick" Content="{x:Static v:GitText.StashPushStashButton}" IsDefault="True" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
-    <controls:LabeledField Label="Message (optional)">
-      <TextBox x:Name="MessageInput" AutomationProperties.Name="Stash message" />
+    <controls:LabeledField Label="{x:Static v:GitText.StashPushMessageOptionalLabel}">
+      <TextBox x:Name="MessageInput" AutomationProperties.Name="{x:Static v:GitText.StashPushStashMessageName}" />
     </controls:LabeledField>
   </controls:DialogShell>
 </controls:DialogWindow>

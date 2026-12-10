@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Microsoft.Data.Sqlite;
 
 namespace Asura.Infrastructure;
@@ -86,24 +87,24 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
         {
             return Failure<PortableDefinitionBundle>(
                 DefinitionStoreErrorCode.Cancelled,
-                "The export was canceled.");
+                ShellText.DefinitionExportCanceled);
         }
         catch (SqliteException exception)
         {
             return Failure<PortableDefinitionBundle>(
                 MapSqliteError(exception),
-                "Asura couldn't prepare the export. Try again.");
+                ShellText.DefinitionExportPrepareFailed);
         }
         catch (NotSupportedException)
         {
             return Failure<PortableDefinitionBundle>(DefinitionStoreErrorCode.InvalidDefinition,
-                "A legacy database target cannot be checked for safe export. Open and reconnect that panel before exporting; no export was created.");
+                ShellText.DefinitionBundleLegacyDatabaseTarget);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<PortableDefinitionBundle>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -178,19 +179,19 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
         {
             return Failure<DefinitionImportPreflight>(
                 DefinitionStoreErrorCode.Cancelled,
-                "The import was canceled.");
+                ShellText.DefinitionImportCanceled);
         }
         catch (SqliteException exception)
         {
             return Failure<DefinitionImportPreflight>(
                 MapSqliteError(exception),
-                "Asura couldn't check this import. Try again.");
+                ShellText.DefinitionBundleCheckFailed);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<DefinitionImportPreflight>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -231,7 +232,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 {
                     await transaction.RollbackAsync(CancellationToken.None).ConfigureAwait(false);
                     return Failure<DefinitionImportResult>(DefinitionStoreErrorCode.InvalidDefinition,
-                        "Review and explicitly approve this import's executable content and connection authority before applying it.");
+                        ShellText.DefinitionBundleApprovalRequired);
                 }
                 var existing = await ReadExistingKeysAsync(
                         connection,
@@ -244,7 +245,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                     await transaction.RollbackAsync(CancellationToken.None).ConfigureAwait(false);
                     return Failure<DefinitionImportResult>(
                         DefinitionStoreErrorCode.RevisionConflict,
-                        "Some items already exist, so nothing was imported.");
+                        ShellText.DefinitionBundleItemsExist);
                 }
 
                 var validator = new SqliteDefinitionGraphValidator(
@@ -264,7 +265,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 {
                     await transaction.RollbackAsync(CancellationToken.None).ConfigureAwait(false);
                     return Failure<DefinitionImportResult>(DefinitionStoreErrorCode.RevisionConflict,
-                        "Your setup changed after you reviewed the import. Import the file again to review the changes.");
+                        ShellText.DefinitionBundleSetupChanged);
                 }
 
                 var inserted = 0;
@@ -314,19 +315,19 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
         {
             return Failure<DefinitionImportResult>(
                 DefinitionStoreErrorCode.Cancelled,
-                "The import was canceled. Nothing was changed.");
+                ShellText.DefinitionImportCanceledUnchanged);
         }
         catch (SqliteException exception)
         {
             return Failure<DefinitionImportResult>(
                 MapSqliteError(exception),
-                "Asura couldn't finish the import, so nothing was changed. Try again.");
+                ShellText.DefinitionBundleImportFailed);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<DefinitionImportResult>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -340,7 +341,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
             parsed.Issues.Add(new(
                 DefinitionImportIssueCode.InvalidBundle,
                 null,
-                "The file uses a format this version of Asura can't read.",
+                ShellText.DefinitionBundleUnknownFormat,
                 true));
         }
 
@@ -349,7 +350,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
             parsed.Issues.Add(new(
                 DefinitionImportIssueCode.InvalidBundle,
                 null,
-                "Asura can't import the file that way.",
+                ShellText.DefinitionBundleModeRefused,
                 true));
         }
 
@@ -358,7 +359,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
             parsed.Issues.Add(new(
                 DefinitionImportIssueCode.InvalidBundle,
                 null,
-                "The selected file isn't an Asura setup export.",
+                ShellText.DefinitionImportNotAnExport,
                 true));
             return parsed;
         }
@@ -371,14 +372,14 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
         catch (Exception exception) when (IsBundleCollectionException(exception))
         {
             parsed.Issues.Add(InvalidBundle(
-                "Asura couldn't read the file. It may be damaged."));
+                ShellText.DefinitionBundleUnreadable));
             return parsed;
         }
 
         if (declaredCount is < 0 or > MaximumDefinitionCount)
         {
             parsed.Issues.Add(InvalidBundle(
-                "The file has no items, or more items than Asura can import at once."));
+                ShellText.DefinitionBundleItemCount));
             return parsed;
         }
 
@@ -390,14 +391,14 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
         catch (Exception exception) when (IsBundleCollectionException(exception))
         {
             parsed.Issues.Add(InvalidBundle(
-                "The file changed while Asura was reading it. Try again."));
+                ShellText.DefinitionBundleFileChanged));
             return parsed;
         }
 
         if (documents.Length != declaredCount)
         {
             parsed.Issues.Add(InvalidBundle(
-                "The file changed while Asura was reading it. Try again."));
+                ShellText.DefinitionBundleFileChanged));
             return parsed;
         }
 
@@ -410,7 +411,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.InvalidBundle,
                     null,
-                    "The file contains an empty item.",
+                    ShellText.DefinitionBundleEmptyItem,
                     true));
                 continue;
             }
@@ -449,7 +450,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.ImportedAiProviderProfileDisabled,
                     disabledProfile.Key,
-                    "The imported AI provider was disabled and its API-key or OAuth binding was detached. Review its endpoint, model, capabilities, and authentication in Settings before enabling it.",
+                    ShellText.DefinitionBundleAiProviderDetached,
                     false));
             }
             else if (definition is McpServerProfile profile)
@@ -475,7 +476,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.ImportedMcpProfileDisabled,
                     disabledProfile.Key,
-                    "The imported MCP server was disabled. Review its program, arguments, secrets, and allowed tools in Settings before turning it on.",
+                    ShellText.DefinitionBundleMcpServerDisabled,
                     false));
             }
             else if (definition is BrowserProfileDefinition browserProfile)
@@ -498,7 +499,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.ImportedBrowserProfileDisabled,
                     disabledProfile.Key,
-                    "The imported browser profile was disabled and its machine-local credential binding was detached. Web content is never included in a setup export.",
+                    ShellText.DefinitionBundleBrowserProfileDetached,
                     false));
             }
             else if (definition is KubernetesConnectionProfile kubernetes)
@@ -508,7 +509,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 importedDocument = document with { PayloadJson = DefinitionJson.Serialize(detached) };
                 parsed.Issues.Add(new(DefinitionImportIssueCode.ImportedKubernetesProfileDisabled,
                     detached.Key,
-                    "The imported Kubernetes profile was disabled; managed credentials and executable trust were detached. Review the linked file, explicit context and credential helper before connecting.",
+                    ShellText.DefinitionBundleKubernetesDetached,
                     false));
             }
             else if (definition is NetworkConnectionProfile networkConnection)
@@ -524,7 +525,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                     parsed.Issues.Add(new(
                         DefinitionImportIssueCode.ImportedNetworkCredentialsDetached,
                         detached.Key,
-                        "The imported route's machine-local credential bindings were detached. Add its credentials in Settings before using it.",
+                        ShellText.DefinitionBundleRouteDetached,
                         false));
                 }
             }
@@ -544,7 +545,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.ImportedNetworkPolicyDisabled,
                     disabled.Key,
-                    "Imported application networking was disabled. Review the selected connection and credentials in Settings before enabling it.",
+                    ShellText.DefinitionBundleAppNetworkingDisabled,
                     false));
             }
             else if (definition is WorkspaceDefinition workspace
@@ -559,7 +560,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.ImportedNetworkPolicyDisabled,
                     disabled.Key,
-                    "Imported workspace networking was disabled. Review the selected connection and credentials in Settings before enabling it.",
+                    ShellText.DefinitionBundleWorkspaceNetworkingDisabled,
                     false));
             }
 
@@ -570,7 +571,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 importedDocument = importedDocument with { PayloadJson = DefinitionJson.Serialize(detachedRecovery) };
                 parsed.Issues.Add(new(DefinitionImportIssueCode.ImportedDatabaseRecoveryDetached,
                     detachedRecovery.Key,
-                    "This workspace contains device-local database sessions. Their confidential targets and credentials are not imported; choose those database connections again after opening it.", false));
+                    ShellText.DefinitionBundleDatabaseSessionsLocal, false));
             }
 
             if (!parsed.Definitions.TryAdd(definition!.Key, definition))
@@ -578,7 +579,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                 parsed.Issues.Add(new(
                     DefinitionImportIssueCode.DuplicateIdentity,
                     definition.Key,
-                    "The file contains the same item more than once.",
+                    ShellText.DefinitionBundleDuplicateItem,
                     true));
                 continue;
             }
@@ -712,7 +713,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                     {
                         if (parsed.Documents.Count >= MaximumDefinitionCount)
                         {
-                            parsed.Issues.Add(InvalidBundle("The import would create more screens than Asura can hold. Import fewer workspaces at once."));
+                            parsed.Issues.Add(InvalidBundle(ShellText.DefinitionBundleTooManyScreens));
                             continue;
                         }
                         ScreenId copyId;
@@ -741,10 +742,10 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
                         source.LayoutId, detached.Panels);
                 }
                 changed = true;
-                review.Add(new($"Local screen snapshot — {workspace.Name} / {reference.Alias ?? source.Name}",
+                review.Add(new(ShellText.DefinitionReviewScreenSnapshotHeading(workspace.Name, reference.Alias ?? source.Name),
                     source.AgentPolicyOverride is null
-                        ? "This imported entry becomes a workspace-local snapshot, detached from future updates to the linked saved screen. Its device-local database sessions require reconnection; the original saved screen is unchanged."
-                        : "This imported entry uses a separate saved-screen copy, detached from future updates to the original screen. The copy retains its screen-specific agent policy and layout, but its device-local database sessions require reconnection; the original saved screen is unchanged."));
+                        ? ShellText.DefinitionReviewScreenSnapshotDetails
+                        : ShellText.DefinitionReviewScreenCopyDetails));
             }
             if (!changed)
             {
@@ -761,7 +762,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
             parsed.SourceDocuments = Array.AsReadOnly(parsed.SourceDocuments.Select(source => source.Kind == document.Kind
                 && string.Equals(source.Id, document.Id, StringComparison.Ordinal) ? document : source).ToArray());
             parsed.Issues.Add(new(DefinitionImportIssueCode.ImportedDatabaseRecoveryDetached, workspace.Key,
-                "A linked local screen was captured as a separate snapshot. Its database sessions require reconnection and it no longer follows updates to the original saved screen.", false));
+                ShellText.DefinitionBundleLinkedScreenCaptured, false));
         }
         return review;
     }
@@ -840,7 +841,7 @@ public sealed partial class SqliteDefinitionBundleStore : IDefinitionBundleStore
             parsed.Issues.Add(new(
                 DefinitionImportIssueCode.ExistingIdentity,
                 key,
-                "It already exists. Reopen it and try again.",
+                ShellText.DefinitionStoreAlreadyExists,
                 true));
         }
     }

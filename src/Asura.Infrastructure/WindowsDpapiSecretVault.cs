@@ -2,6 +2,7 @@ using System.Runtime.Versioning;
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -28,14 +29,14 @@ public sealed class WindowsDpapiSecretVault : FileSecretVault
                 SecretVaultCapabilities.All,
                 "windows-dpapi",
                 "windows_dpapi_current_user",
-                "Credentials are encrypted for your Windows user account.")
+                SettingsText.VaultDpapiStatus)
             : new SecretVaultAvailability(
                 SecretVaultAvailabilityState.Unavailable,
                 SecretVaultPersistenceKind.None,
                 SecretVaultCapabilities.None,
                 "windows-dpapi",
                 "windows_dpapi_wrong_platform",
-                "The Windows DPAPI vault is available only on Windows.");
+                SettingsText.VaultDpapiUnavailable);
     }
 
     public override SecretVaultAvailability Availability { get; }

@@ -146,12 +146,12 @@ audited dependency set; the tool can become one later without touching a call
 site.
 
 ```csharp
-GitText.StashTitle                  // string
-FilesText.ItemExists(service)       // string, one named argument
-DatabaseText.RowCount(count)        // picks the plural form for the language
+GitText.StashKeepStagedOption       // string
+FilesText.MoveToTrashFailed(name)   // string, one named argument
+DatabaseText.ObjectCount(count)     // picks the plural form for the language
 ```
 
-XAML uses `{x:Static t:GitText.StashTitle}`, which the XAML compiler checks. A misspelled key or a
+XAML uses `{x:Static v:GitText.StashKeepStagedOption}`, which the XAML compiler checks. A misspelled key or a
 missing argument is a compile error in both XAML and C#. There is no runtime
 "key not found" path to handle or test.
 
@@ -361,20 +361,65 @@ enum labels and sort order go through the new helpers. `CountText` and
 works. Visible result: a person with a German region sees German dates and
 numbers with English text. Includes the terminal `LANG` fix if phase 0 shows it is needed.
 
-**Phase 2. Extraction.** Mechanical and the bulk of the work. A script built
-on the copy checker's extractor proposes keys and rewrites the call sites;
-I review each area. The order:
+**Phase 2. Extraction.** Done. Every sentence, label, tooltip and accessible
+name the app draws comes from a vocabulary message: about 8,900 messages in
+16 areas, from the views down through the panel libraries, file providers,
+Git, the agent runtime, the browser, networking and workspace isolation.
+`scripts/check-ui-literals.py` fails on a literal in a view or in the app's
+C#; the exceptions, each with its reason, are in
+`scripts/ui-literal-allowlist.txt`. The copy check reads the vocabulary, so
+the writing guide applies to every message. The command line stays English.
 
-1. shared controls, shell, native menus, command palette
-2. Settings (all pages)
-3. Terminal, Files, Git, Database, Docker, Kubernetes, Redis, Browser,
-   Statistics and Processes, one panel at a time
-4. agent chat and its policy text
-5. connection, credential and workspace editors; confirmations
-6. readable failures and progress text from the lower layers
-7. notifications, startup-failure window, command line
+What phase 2 left for later, because each needs a design change and not a
+move:
 
-The "no literal left" baseline shrinks with each area and ends at zero.
+- Names created on first run ("Default terminal", "Single panel") and
+  conversation titles ("Untitled conversation") are saved, so they keep the
+  language they were created in. Built-in keymap, palette and browser
+  profile names ("macOS Native", "Asura Dark", "Default browser") are stored
+  and compared as written.
+- Text that both the model and a person read stays English: tool titles,
+  the interrupted-turn notice, hidden-content markers, terminal boundary
+  labels such as "Local: {name}", and the agent target titles the app
+  parses ("Current tab · 2").
+- A few values are still shown as their identifier: the Git operation in
+  progress ("CherryPick"), Git and history error codes, route type names
+  inside network messages, and the status words Kubernetes and Helm report
+  ("Running", "Available", "Deployed"). Kubernetes ages are written as
+  kubectl writes them ("75d").
+- An approval card labels an argument the app has no name for by tidying
+  the tool's own key ("maximum_matches" becomes "Maximum matches").
+- SMB failures are built from operation fragments in English.
+- Icon and command search keywords are matched in English only.
+- The failure details behind "Details" in the database connection test show
+  the driver's own message.
+
+The literal check reads views and the places in the app's C# where the copy
+check already looks for text (assignments to labels, titles and messages,
+readable failures). A literal returned from a `switch` or an enum drawn
+through `ToString()` passes it, so the check is paired with a
+pseudo-language capture: `tools/Asura.DesignQa -- --culture qps-Ploc <dir>`
+draws every message with accents and brackets, and anything still in plain
+English did not come from the vocabulary.
+
+That capture also shows where longer text does not fit yet. These are left
+for phase 3, when a real language shows the true lengths:
+
+- agent chat: the capability and approval buttons, the panel title beside
+  the capability badge, the "AI Settings…" button on a failed turn, the
+  usage line under a reasoning block
+- Docker: the section list beside its count chips, two inspect labels
+- Kubernetes: the detail tabs, the Age column and the metrics provider
+  placeholder at narrow widths
+- Database: "Rows per page" runs under Save in the one-row pager
+- Files: the Preview and Source toggle, the Size column and the Modified
+  header in a narrow pane
+- Processes: the Memory column; Git: the Commits header in Statistics
+- Settings: sidebar items at 200% and 250% scale, the workspace editor's
+  row of Add buttons and its delivery-failure picker, the credential picker
+  in the network editor, the keep-alive interval label
+- the layout designer's hint line, and the filter placeholders in Git and
+  Kubernetes
 
 **Phase 3. First language.** Translate, review in the app, ship the CEF
 locale file, `Info.plist`, `.desktop` and AppStream entries. Design QA

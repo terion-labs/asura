@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Microsoft.Data.Sqlite;
 
 namespace Asura.Infrastructure;
@@ -73,7 +74,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 problems.Add(new(
                     DefinitionProblemKind.StorageFailure,
-                    $"Asura couldn't find {DefinitionText.WithArticle(ownerKey.Kind)} that uses this item. Try again. If it keeps happening, restart Asura.",
+                    ShellText.DefinitionGraphOwnerMissing(DefinitionText.WithArticle(ownerKey.Kind)),
                     ownerKey));
                 continue;
             }
@@ -84,7 +85,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 problems.Add(new(
                     DefinitionProblemKind.DependencyConflict,
-                    $"This change would break {DefinitionText.Named(resolved.Definition)}, which uses it. {problem.Message}",
+                    ShellText.DefinitionGraphWouldBreak(DefinitionText.Named(resolved.Definition), problem.Message),
                     ownerKey));
             }
         }
@@ -120,7 +121,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.StorageFailure,
-                    "A saved AI provider is damaged and can't be read. Remove it in Settings › AI Providers, then add it again.",
+                    ShellText.DefinitionGraphAiProviderDamaged,
                     key);
             }
 
@@ -149,7 +150,7 @@ internal sealed class SqliteDefinitionGraphValidator
         var other = conflict.First(profile => profile.Key != owner.Key);
         return new(
             DefinitionProblemKind.InvalidDefinition,
-            $"The AI providers {DefinitionText.Quoted(owner.Name)} and {DefinitionText.Quoted(other.Name)} have the same place in the list. Move one of them, then save again.",
+            ShellText.DefinitionGraphAiProviderOrder(owner.Name, other.Name),
             owner.Key);
     }
 
@@ -169,7 +170,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.DependencyConflict,
-                    $"{DefinitionText.NamedAtStart(definition)} can't use itself.",
+                    ShellText.DefinitionGraphUsesItself(DefinitionText.NamedAtStart(definition)),
                     definition.Key);
             }
 
@@ -183,7 +184,10 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.MissingDependency,
-                    $"{DefinitionText.NamedAtStart(definition)} uses {DefinitionText.WithArticle(reference.Target.Kind)} that no longer exists. Choose another {DefinitionText.Noun(reference.Target.Kind)}, then save again.",
+                    ShellText.DefinitionGraphMissingReference(
+                        DefinitionText.NamedAtStart(definition),
+                        DefinitionText.WithArticle(reference.Target.Kind),
+                        DefinitionText.Noun(reference.Target.Kind)),
                     definition.Key);
             }
         }
@@ -211,7 +215,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.DependencyConflict,
-                    $"The agent settings for {DefinitionText.Named(definition)} use the AI provider {DefinitionText.Quoted(disabledProvider.Name)}, which is turned off. Turn it on, or choose another AI provider.",
+                    ShellText.DefinitionGraphAgentProviderOff(DefinitionText.Named(definition), disabledProvider.Name),
                     definition.Key);
             }
 
@@ -219,7 +223,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.DependencyConflict,
-                    $"The agent settings for {DefinitionText.Named(definition)} use an AI provider that no longer exists. Choose another AI provider, then save again.",
+                    ShellText.DefinitionGraphAgentProviderMissing(DefinitionText.Named(definition)),
                     definition.Key);
             }
         }
@@ -275,7 +279,7 @@ internal sealed class SqliteDefinitionGraphValidator
             ? null
             : new(
                 DefinitionProblemKind.DependencyConflict,
-                $"{DefinitionText.NamedAtStart(connection)} goes through {DescribeHop(resolved.Definition)}. Choose an SSH connection that connects directly as the host.",
+                ShellText.DefinitionGraphHostHop(DefinitionText.NamedAtStart(connection), DescribeHop(resolved.Definition)),
                 connection.Key);
     }
 
@@ -296,7 +300,7 @@ internal sealed class SqliteDefinitionGraphValidator
         return resolved.Definition is ConnectionProfile { Endpoint: ConnectionEndpoint.Ssh, HostConnectionId: null }
             ? null
             : new(DefinitionProblemKind.DependencyConflict,
-                $"{DefinitionText.NamedAtStart(profile)} tunnels through {DescribeHop(resolved.Definition)}. Choose an SSH connection that connects directly as the tunnel.", profile.Key);
+                ShellText.DefinitionGraphTunnelHop(DefinitionText.NamedAtStart(profile), DescribeHop(resolved.Definition)), profile.Key);
     }
 
     private async Task<DefinitionProblem?> ValidateFileProviderAsync(
@@ -324,7 +328,7 @@ internal sealed class SqliteDefinitionGraphValidator
             ? null
             : new(
                 DefinitionProblemKind.DependencyConflict,
-                $"{DefinitionText.NamedAtStart(fileProvider)} needs an SSH connection, but it uses {DescribeConnection(resolved.Definition)}. Choose an SSH connection, then save again.",
+                ShellText.DefinitionGraphFileProviderNeedsSsh(DefinitionText.NamedAtStart(fileProvider), DescribeConnection(resolved.Definition)),
                 fileProvider.Key);
     }
 
@@ -345,7 +349,7 @@ internal sealed class SqliteDefinitionGraphValidator
             ? null
             : new(
                 DefinitionProblemKind.DependencyConflict,
-                $"{DefinitionText.NamedAtStart(terminal)} needs a terminal keymap. Choose one, then save again.",
+                ShellText.DefinitionGraphTerminalNeedsKeymap(DefinitionText.NamedAtStart(terminal)),
                 terminal.Key);
     }
 
@@ -362,7 +366,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.DependencyConflict,
-                    $"{DefinitionText.NamedAtStart(keymap)} can't be based on itself, directly or through another keymap. Choose another base keymap.",
+                    ShellText.DefinitionGraphKeymapCycle(DefinitionText.NamedAtStart(keymap)),
                     keymap.Key);
             }
 
@@ -376,7 +380,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.MissingDependency,
-                    $"{DefinitionText.NamedAtStart(keymap)} is based on a keymap that no longer exists. Choose another base keymap.",
+                    ShellText.DefinitionGraphKeymapBaseMissing(DefinitionText.NamedAtStart(keymap)),
                     keymap.Key);
             }
 
@@ -384,7 +388,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.DependencyConflict,
-                    $"{DefinitionText.NamedAtStart(keymap)} can only be based on a keymap of the same kind, and {DefinitionText.Quoted(baseKeymap.Name)} isn't. Choose another base keymap.",
+                    ShellText.DefinitionGraphKeymapBaseKind(DefinitionText.NamedAtStart(keymap), baseKeymap.Name),
                     keymap.Key);
             }
 
@@ -411,7 +415,7 @@ internal sealed class SqliteDefinitionGraphValidator
         {
             return new(
                 DefinitionProblemKind.MissingDependency,
-                $"{DefinitionText.NamedAtStart(screen)} uses a layout that no longer exists. Choose another layout.",
+                ShellText.DefinitionGraphScreenLayoutMissing(DefinitionText.NamedAtStart(screen)),
                 screen.Key);
         }
 
@@ -437,7 +441,7 @@ internal sealed class SqliteDefinitionGraphValidator
             {
                 return new(
                     DefinitionProblemKind.MissingDependency,
-                    $"The tab {DefinitionText.Quoted(tab.Name)} in {DefinitionText.Named(workspace)} uses a layout that no longer exists. Choose another layout.",
+                    ShellText.DefinitionGraphTabLayoutMissing(tab.Name, DefinitionText.Named(workspace)),
                     workspace.Key);
             }
 
@@ -463,13 +467,13 @@ internal sealed class SqliteDefinitionGraphValidator
     // The connection a hop points at, for a message that says why it can't be used.
     private static string DescribeHop(IDurableDefinition? hop) => hop switch
     {
-        null => "a connection that no longer exists",
-        ConnectionProfile { Endpoint: ConnectionEndpoint.Ssh } => $"{DefinitionText.Named(hop)}, which goes through another host itself",
-        _ => $"{DefinitionText.Named(hop)}, which isn't an SSH connection",
+        null => ShellText.DefinitionGraphMissingConnection,
+        ConnectionProfile { Endpoint: ConnectionEndpoint.Ssh } => ShellText.DefinitionGraphHopNested(DefinitionText.Named(hop)),
+        _ => ShellText.DefinitionGraphHopNotSsh(DefinitionText.Named(hop)),
     };
 
     private static string DescribeConnection(IDurableDefinition? connection) =>
-        connection is null ? "a connection that no longer exists" : DefinitionText.Named(connection);
+        connection is null ? ShellText.DefinitionGraphMissingConnection : DefinitionText.Named(connection);
 
     private async Task<ResolvedDefinition> ResolveAsync(
         DefinitionKey key,
@@ -512,7 +516,7 @@ internal sealed class SqliteDefinitionGraphValidator
                 null,
                 new(
                     DefinitionProblemKind.StorageFailure,
-                    "A saved item is damaged and can't be read.",
+                    ShellText.DefinitionStoreItemDamaged,
                     key));
         }
 

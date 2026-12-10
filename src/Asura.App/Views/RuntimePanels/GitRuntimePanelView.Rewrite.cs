@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia;
 using Avalonia.Controls;
@@ -114,8 +115,8 @@ public sealed partial class GitRuntimePanelView
             return;
         }
 
-        var values = await ShowGitFormAsync("Choose Rebase Range", "Edit Rebase Plan…", "Commits after this base, through HEAD, open in the rebase plan editor.",
-            new GitWorkflowField("base", "Base revision", viewModel.SelectedCommit?.Commit.Sha ?? "HEAD~1"));
+        var values = await ShowGitFormAsync(GitText.RebaseRangeTitle, GitText.RebaseRangeAction, GitText.RebaseRangeDetail,
+            new GitWorkflowField("base", GitText.BaseRevisionField, viewModel.SelectedCommit?.Commit.Sha ?? "HEAD~1"));
         if (values is null)
         {
             return;
@@ -131,8 +132,8 @@ public sealed partial class GitRuntimePanelView
             return;
         }
 
-        var values = await ShowGitFormAsync("Compare Revisions", "Compare", "The changes view will show target against base.",
-            new GitWorkflowField("base", "Base revision", "HEAD"), new("target", "Target revision", viewModel.SelectedCommit?.Commit.Sha ?? "HEAD"));
+        var values = await ShowGitFormAsync(GitText.CompareFormTitle, GitText.CompareAction, GitText.CompareFormDetail,
+            new GitWorkflowField("base", GitText.BaseRevisionField, "HEAD"), new("target", GitText.TargetRevisionField, viewModel.SelectedCommit?.Commit.Sha ?? "HEAD"));
         if (values is not null)
         {
             await viewModel.CompareAsync(values["base"], values["target"]);
@@ -146,9 +147,9 @@ public sealed partial class GitRuntimePanelView
             return;
         }
 
-        var values = await ShowGitFormAsync("Create Branch at Revision", "Create Branch", "Create a branch at the selected revision, with optional checkout.",
-            new("name", "Branch name"), new("revision", "Starting revision", viewModel.SelectedCommit?.Commit.Sha ?? "HEAD"),
-            GitWorkflowField.CheckBox("checkout", "Switch to the new branch", false));
+        var values = await ShowGitFormAsync(GitText.CreateBranchFormTitle, GitText.CreateBranchAction, GitText.CreateBranchFormDetail,
+            new("name", GitText.BranchNameField), new("revision", GitText.StartingRevisionField, viewModel.SelectedCommit?.Commit.Sha ?? "HEAD"),
+            GitWorkflowField.CheckBox("checkout", GitText.SwitchToNewBranchOption, false));
         if (values is not null)
         {
             await viewModel.HistoryActionAsync(new(GitHistoryAction.CreateBranch,
@@ -165,12 +166,12 @@ public sealed partial class GitRuntimePanelView
 
         // Replacing the working file drops whatever is in it now.
         var values = await ShowGitFormAsync(new GitWorkflowForm(
-            "Restore File from Revision",
-            "This replaces the file in your working tree with its recorded version. The index remains as it is.",
-            new GitWorkflowAction("Restore File", IsDestructive: true),
+            GitText.RestoreFileFormTitle,
+            GitText.RestoreFileFormDetail,
+            new GitWorkflowAction(GitText.RestoreFileAction, IsDestructive: true),
             [
-                new("path", "File path", viewModel.SelectedChange?.Path ?? viewModel.SelectedCommitChange?.Path ?? ""),
-                new("revision", "Source revision", viewModel.SelectedCommit?.Commit.Sha ?? "HEAD"),
+                new("path", GitText.FilePathField, viewModel.SelectedChange?.Path ?? viewModel.SelectedCommitChange?.Path ?? ""),
+                new("revision", GitText.SourceRevisionField, viewModel.SelectedCommit?.Commit.Sha ?? "HEAD"),
             ]));
         if (values is not null)
         {
@@ -209,20 +210,29 @@ public sealed partial class GitRuntimePanelView
         }
 
         // Every Git Flow action is reviewed step by step before it runs.
-        var values = await ShowGitFormAsync("Git Flow · " + ActionTitle(action), "Review Steps…",
-            "Finish merges feature branches into develop. Release/hotfix finish also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before proceeding.",
-            new("kind", "Branch kind", "Feature", Choices: ["Feature", "Release", "Hotfix"]),
-            new("name", "Name / version", Required: action is not (GitFlowAction.Initialize or GitFlowAction.CancelFinish)),
-            new("main", "Main branch", settings.MainBranch), new("develop", "Development branch", settings.DevelopBranch),
-            new("feature", "Feature prefix", settings.FeaturePrefix, Required: false), new("release", "Release prefix", settings.ReleasePrefix, Required: false),
-            new("hotfix", "Hotfix prefix", settings.HotfixPrefix, Required: false), GitWorkflowField.ChoiceOrText("remote", "Publish remote", RemoteNames(viewModel), "origin"));
+        var values = await ShowGitFormAsync(GitText.GitFlowFormTitle(action.ToString()), GitText.GitFlowReviewAction,
+            GitText.GitFlowFormDetail,
+            new("kind", GitText.GitFlowBranchKindField, BranchKindLabel(GitFlowBranchKind.Feature), Choices: [.. Enum.GetValues<GitFlowBranchKind>().Select(BranchKindLabel)]),
+            new("name", GitText.GitFlowNameField, Required: action is not (GitFlowAction.Initialize or GitFlowAction.CancelFinish)),
+            new("main", GitText.GitFlowMainBranchField, settings.MainBranch), new("develop", GitText.GitFlowDevelopBranchField, settings.DevelopBranch),
+            new("feature", GitText.GitFlowFeaturePrefixField, settings.FeaturePrefix, Required: false), new("release", GitText.GitFlowReleasePrefixField, settings.ReleasePrefix, Required: false),
+            new("hotfix", GitText.GitFlowHotfixPrefixField, settings.HotfixPrefix, Required: false), GitWorkflowField.ChoiceOrText("remote", GitText.GitFlowRemoteField, RemoteNames(viewModel), "origin"));
         if (values is null)
         {
             return;
         }
 
-        var request = new GitFlowRequest(action, Enum.Parse<GitFlowBranchKind>(values["kind"]), values["name"],
+        var request = new GitFlowRequest(action, Enum.GetValues<GitFlowBranchKind>().Single(kind => string.Equals(BranchKindLabel(kind), values["kind"], StringComparison.Ordinal)), values["name"],
             values["main"], values["develop"], values["feature"], values["release"], values["hotfix"], values["remote"]);
         if (await ShowGitFlowPreviewAsync(request)) { await viewModel.GitFlowAsync(request); }
     }
+
+    /// <summary>What the Git Flow branch kind pop-up shows for each kind.</summary>
+    private static string BranchKindLabel(GitFlowBranchKind kind) => kind switch
+    {
+        GitFlowBranchKind.Feature => GitText.GitFlowKindFeature,
+        GitFlowBranchKind.Release => GitText.GitFlowKindRelease,
+        GitFlowBranchKind.Hotfix => GitText.GitFlowKindHotfix,
+        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
+    };
 }

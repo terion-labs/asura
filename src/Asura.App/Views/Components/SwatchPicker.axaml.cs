@@ -6,6 +6,13 @@ using Avalonia.Media;
 
 namespace Asura.App.Views.Components;
 
+/// <summary>What a <see cref="SwatchPicker"/> fills in; its controls are named after it.</summary>
+public enum SwatchPickerPurpose
+{
+    Color,
+    WorkspaceColor,
+}
+
 /// <summary>
 /// A row of colour presets, a picker for anything else, and — where the colour
 /// is allowed to be absent — a way to give it back.
@@ -31,12 +38,11 @@ public sealed partial class SwatchPicker : UserControl
             defaultBindingMode: Avalonia.Data.BindingMode.TwoWay);
 
     /// <summary>
-    /// What the picker fills in, in the words an action would use: "workspace
-    /// colour", "accent". It names the controls for assistive technology, which
-    /// otherwise announce three unlabelled buttons.
+    /// What the picker fills in. It names the controls for assistive
+    /// technology, which otherwise announce three unlabelled buttons.
     /// </summary>
-    public static readonly StyledProperty<string> PurposeProperty =
-        AvaloniaProperty.Register<SwatchPicker, string>(nameof(Purpose), "color");
+    public static readonly StyledProperty<SwatchPickerPurpose> PurposeProperty =
+        AvaloniaProperty.Register<SwatchPicker, SwatchPickerPurpose>(nameof(Purpose));
 
     public static readonly StyledProperty<bool> CanSampleProperty =
         AvaloniaProperty.Register<SwatchPicker, bool>(nameof(CanSample));
@@ -91,7 +97,7 @@ public sealed partial class SwatchPicker : UserControl
         set => SetValue(ValueProperty, value);
     }
 
-    public string Purpose
+    public SwatchPickerPurpose Purpose
     {
         get => GetValue(PurposeProperty);
         set => SetValue(PurposeProperty, value);

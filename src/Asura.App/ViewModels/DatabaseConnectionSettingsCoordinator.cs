@@ -1,6 +1,7 @@
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -55,7 +56,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
     {
         if (_databaseConnectionCatalog is null || string.IsNullOrWhiteSpace(name))
         {
-            _setError("A saved database connection needs a name.");
+            _setError(DatabaseText.SettingsConnectionNameRequired);
             return null;
         }
 
@@ -65,7 +66,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
             : null;
         if (existingId is not null && existing is null)
         {
-            _setError("That database connection no longer exists.");
+            _setError(DatabaseText.SettingsConnectionGone);
             return null;
         }
         // Draft identity is distinct from edit intent: a create still uses a
@@ -73,7 +74,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
         var profileId = existing?.Value.Id ?? draftId ?? DatabaseConnectionProfileId.New();
         if (existingId is null && _catalog.Snapshot.DatabaseConnections.Any(item => item.Value.Id == profileId))
         {
-            _setError("That database draft was already saved. Reopen it before editing.");
+            _setError(DatabaseText.SettingsDraftAlreadySaved);
             return null;
         }
         var secret = existing?.Value.PasswordSecret;
@@ -162,7 +163,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
 
         if (string.IsNullOrEmpty(password))
         {
-            _setError("Enter a password before saving it.");
+            _setError(DatabaseText.SettingsEnterPasswordFirst);
             return null;
         }
 
@@ -170,7 +171,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
             .SingleOrDefault(item => item.Value.Id == profileId);
         if (stored is null)
         {
-            _setError("That database connection no longer exists.");
+            _setError(DatabaseText.SettingsConnectionGone);
             return null;
         }
 
@@ -248,7 +249,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
         if (deleted is SecretVaultResult<Unit>.Failure)
         {
             _setVaultStatus(
-                $"An unused database password couldn't be removed from {PlatformTerms.SecretStore}. Delete it in Settings › Security & Secrets.");
+                DatabaseText.SettingsUnusedPasswordNotRemoved(PlatformTerms.SecretStore));
         }
     }
 
@@ -301,7 +302,7 @@ public sealed class DatabaseConnectionSettingsCoordinator
         }
         else
         {
-            _setError("The SSH tunnel needs a password, or switch it to the SSH agent.");
+            _setError(DatabaseText.TunnelPasswordRequired);
             return null;
         }
 

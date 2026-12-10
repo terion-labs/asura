@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Terminal;
 
@@ -19,17 +20,17 @@ internal static class TerminalProcessExitDescription
         ArgumentNullException.ThrowIfNull(launch);
         if (!IsSsh(launch))
         {
-            return ExitCode("terminal", exitCode);
+            return ExitCode(ssh: false, exitCode);
         }
 
         if (exitCode is null or 0)
         {
             return exitCode == 0
-                ? "The SSH session ended normally."
-                : "The SSH session ended.";
+                ? TerminalText.SessionSshEndedNormally
+                : TerminalText.SessionSshEnded;
         }
 
-        return ExitCode("OpenSSH", exitCode);
+        return ExitCode(ssh: true, exitCode);
     }
 
     private static bool IsSsh(TerminalLaunchRequest launch) =>
@@ -37,8 +38,10 @@ internal static class TerminalProcessExitDescription
             "SSH:",
             StringComparison.OrdinalIgnoreCase) == true;
 
-    private static string ExitCode(string process, int? exitCode) =>
+    private static string ExitCode(bool ssh, int? exitCode) =>
         exitCode is { } known
-            ? $"The {process} process exited with code {known}."
-            : $"The {process} process exited.";
+            ? ssh
+                ? TerminalText.SessionSshExitedWithCode(known.ToString(System.Globalization.CultureInfo.CurrentCulture))
+                : TerminalText.SessionTerminalExitedWithCode(known.ToString(System.Globalization.CultureInfo.CurrentCulture))
+            : ssh ? TerminalText.SessionSshExited : TerminalText.SessionTerminalExited;
 }

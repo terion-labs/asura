@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -51,7 +52,7 @@ internal static class KnownDefinitionRegistry
         {
             problem = new(
                 DefinitionProblemKind.InvalidDefinition,
-                "An item is damaged and can't be read.");
+                ShellText.DefinitionItemDamaged);
             return false;
         }
 
@@ -59,7 +60,7 @@ internal static class KnownDefinitionRegistry
         {
             problem = new(
                 DefinitionProblemKind.UnsupportedKind,
-                "This version of Asura can't read one of the items. Update Asura, then try again.",
+                ShellText.DefinitionItemNeedsUpdate,
                 key);
             return false;
         }
@@ -69,7 +70,7 @@ internal static class KnownDefinitionRegistry
         {
             problem = new(
                 DefinitionProblemKind.UnsupportedSchema,
-                "This version of Asura can't read one of the items. Update Asura, then try again.",
+                ShellText.DefinitionItemNeedsUpdate,
                 key);
             return false;
         }
@@ -78,7 +79,7 @@ internal static class KnownDefinitionRegistry
         {
             problem = new(
                 DefinitionProblemKind.InvalidDefinition,
-                "Enter a name.",
+                ShellText.DefinitionItemEnterName,
                 key);
             return false;
         }
@@ -87,7 +88,7 @@ internal static class KnownDefinitionRegistry
         {
             problem = new(
                 DefinitionProblemKind.InvalidDefinition,
-                "An item is damaged and can't be read.",
+                ShellText.DefinitionItemDamaged,
                 key);
             return false;
         }
@@ -106,7 +107,7 @@ internal static class KnownDefinitionRegistry
         {
             problem = new(
                 DefinitionProblemKind.InvalidDefinition,
-                "An item is damaged and can't be read.",
+                ShellText.DefinitionItemDamaged,
                 key);
             return false;
         }
@@ -118,7 +119,7 @@ internal static class KnownDefinitionRegistry
             {
                 problem = new(
                     DefinitionProblemKind.InvalidDefinition,
-                    "An item is damaged and can't be read.",
+                    ShellText.DefinitionItemDamaged,
                     key);
                 definition = null;
                 return false;
@@ -130,7 +131,7 @@ internal static class KnownDefinitionRegistry
             {
                 problem = new(
                     DefinitionProblemKind.InvalidDefinition,
-                    "An item is damaged and can't be read.",
+                    ShellText.DefinitionItemDamaged,
                     key);
                 definition = null;
                 return false;
@@ -150,7 +151,7 @@ internal static class KnownDefinitionRegistry
             definition = null;
             problem = new(
                 DefinitionProblemKind.InvalidDefinition,
-                "This version of Asura can't read one of the items. Update Asura, then try again.",
+                ShellText.DefinitionItemNeedsUpdate,
                 key);
             return false;
         }
@@ -169,7 +170,7 @@ internal static class KnownDefinitionRegistry
         {
             return new(
                 DefinitionProblemKind.InvalidDefinition,
-                "An item is damaged and can't be read.");
+                ShellText.DefinitionItemDamaged);
         }
 
         if (!IsKnownKind(key.Kind)
@@ -177,7 +178,7 @@ internal static class KnownDefinitionRegistry
         {
             return new(
                 DefinitionProblemKind.UnsupportedKind,
-                "Asura can't store this kind of item.",
+                ShellText.DefinitionStoreUnsupportedKind,
                 key);
         }
 
@@ -185,7 +186,7 @@ internal static class KnownDefinitionRegistry
         {
             return new(
                 DefinitionProblemKind.UnsupportedSchema,
-                "This version of Asura can't read one of the items. Update Asura, then try again.",
+                ShellText.DefinitionItemNeedsUpdate,
                 key);
         }
 
@@ -193,7 +194,7 @@ internal static class KnownDefinitionRegistry
         {
             return new(
                 DefinitionProblemKind.InvalidDefinition,
-                "Enter a name.",
+                ShellText.DefinitionItemEnterName,
                 key);
         }
 
@@ -275,7 +276,7 @@ internal static class KnownDefinitionRegistry
             {
                 return Invalid(
                     key,
-                    "The default browser profile has settings this version of Asura can't use.");
+                    ShellText.DefinitionItemBrowserDefaultUnusable);
             }
 
             if (definition is ApplicationNetworkSettings applicationNetworkSettings
@@ -283,7 +284,7 @@ internal static class KnownDefinitionRegistry
             {
                 return Invalid(
                     key,
-                    "Asura's network settings are damaged and can't be read.");
+                    ConnectionsText.CatalogNetworkSettingsDamaged);
             }
 
             if (definition is ScreenDefinition screen
@@ -297,13 +298,13 @@ internal static class KnownDefinitionRegistry
             {
                 return Invalid(
                     key,
-                    "The screen uses a layout, panel, or connection that isn't available.");
+                    ShellText.DefinitionItemScreenIncomplete);
             }
 
             if (definition is TerminalProfile terminalDefinition
                 && string.IsNullOrWhiteSpace(terminalDefinition.KeymapId.Value))
             {
-                return Invalid(key, "The terminal profile needs a keymap. Choose one, then save again.");
+                return Invalid(key, ShellText.DefinitionItemTerminalNeedsKeymap);
             }
 
             if (definition is KeymapProfile keymapDefinition)
@@ -320,7 +321,7 @@ internal static class KnownDefinitionRegistry
                 {
                     return Invalid(
                         key,
-                        "The keymap has a shortcut or base keymap this version of Asura can't use.");
+                        ShellText.DefinitionItemKeymapUnusable);
                 }
 
                 var conflict = KeymapConflictValidator
@@ -350,7 +351,7 @@ internal static class KnownDefinitionRegistry
         {
             return new(
                 DefinitionProblemKind.InvalidDefinition,
-                "Some of its settings don't fit together. Check them, then save again.",
+                ShellText.DefinitionItemSettingsConflict,
                 key);
         }
     }
@@ -418,7 +419,7 @@ internal static class KnownDefinitionRegistry
         };
 
     private static DefinitionProblem InvalidEnum(DefinitionKey key) =>
-        Invalid(key, "It uses a setting this version of Asura doesn't recognize.");
+        Invalid(key, ShellText.DefinitionItemUnknownSetting);
 
     private static DefinitionProblem Invalid(DefinitionKey key, string message) =>
         new(DefinitionProblemKind.InvalidDefinition, message, key);
@@ -436,14 +437,14 @@ internal static class KnownDefinitionRegistry
         {
             return Invalid(
                 key,
-                "The agent settings use permissions this version of Asura doesn't recognize.");
+                ShellText.DefinitionItemAgentPermissionsUnknown);
         }
 
         if (!policy.IsValidForDurableStorage())
         {
             return Invalid(
                 key,
-                "YOLO is run-local and cannot be persisted in a saved agent policy.");
+                ShellText.DefinitionItemYoloNotSaved);
         }
 
         return null;

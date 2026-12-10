@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -101,7 +102,7 @@ public sealed partial class MainWindowViewModel
             CancellationToken.None);
         if (!result.IsSuccess)
         {
-            SetError("Asura couldn't save that setting, so it will keep asking before closing.");
+            SetError(ShellText.CloseConfirmationSaveFailed);
         }
     }
 

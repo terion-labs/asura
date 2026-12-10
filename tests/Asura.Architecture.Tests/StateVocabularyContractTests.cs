@@ -1,4 +1,5 @@
 using System.Text.RegularExpressions;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.Architecture.Tests;
@@ -117,9 +118,13 @@ public sealed class StateVocabularyContractTests
         var catalog = ReadView("Confirmations.cs");
 
         Assert.Contains("StateOverlayKind.DestructiveAction", dialog, StringComparison.Ordinal);
-        Assert.Contains("Active sessions stay open", catalog, StringComparison.Ordinal);
-        Assert.Contains("Saved connections", catalog, StringComparison.Ordinal);
-        Assert.Contains("can’t be restored", catalog, StringComparison.OrdinalIgnoreCase);
+        // The notices now live in the vocabulary: the catalog names them, and
+        // their English still states what is kept and what is lost for good.
+        Assert.Contains("Notice = ShellText.ConfirmHistoryRetentionNotice,", catalog, StringComparison.Ordinal);
+        Assert.Contains("Notice = ShellText.ConfirmRecoveryClearNotice,", catalog, StringComparison.Ordinal);
+        Assert.Contains("Active sessions stay open", ShellText.ConfirmHistoryRetentionNotice, StringComparison.Ordinal);
+        Assert.Contains("can’t be restored", ShellText.ConfirmHistoryRetentionNotice, StringComparison.OrdinalIgnoreCase);
+        Assert.StartsWith("Saved connections", ShellText.ConfirmRecoveryClearNotice, StringComparison.Ordinal);
     }
 
     private static void AssertArea(string source, params string[] required)
@@ -139,7 +144,7 @@ public sealed class StateVocabularyContractTests
         "Controls",
         fileName));
 
-    private static string ReadView(params string[] path) => File.ReadAllText(Path.Combine(
+    private static string ReadView(params string[] path) => XamlVocabulary.ReadAllText(Path.Combine(
         ApplicationViews.RepositoryRoot,
         "src",
         "Asura.App",

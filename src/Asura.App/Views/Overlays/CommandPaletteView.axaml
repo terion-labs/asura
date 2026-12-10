@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Overlays.CommandPaletteView"
     x:DataType="vm:MainWindowViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -43,10 +44,10 @@
             VerticalAlignment="Center"
             VerticalContentAlignment="Center"
             KeyDown="OnSearchKeyDown"
-            PlaceholderText="Search commands, connections, screens, workspaces, and sessions"
-            AutomationProperties.Name="Search commands and launch targets"
+            PlaceholderText="{x:Static v:ShellText.PaletteSearchWatermark}"
+            AutomationProperties.Name="{x:Static v:ShellText.PaletteSearchName}"
             Text="{Binding LauncherSearchQuery}" />
-        <Button Grid.Column="1" Padding="0" MinHeight="0" Background="Transparent" BorderThickness="0" VerticalAlignment="Center" Click="OnCloseClick" AutomationProperties.Name="Close command palette">
+        <Button Grid.Column="1" Padding="0" MinHeight="0" Background="Transparent" BorderThickness="0" VerticalAlignment="Center" Click="OnCloseClick" AutomationProperties.Name="{x:Static v:ShellText.PaletteCloseName}">
           <Border Classes="Keycap">
             <TextBlock Text="{x:Static overlays:CommandPaletteView.CloseKeyText}" />
           </Border>
@@ -62,7 +63,7 @@
           Background="Transparent"
           BorderThickness="0"
           Classes="CommandPaletteResults"
-          AutomationProperties.Name="Commands and launch targets"
+          AutomationProperties.Name="{x:Static v:ShellText.PaletteListName}"
           ItemsSource="{Binding LauncherSearchResults}"
           SelectedItem="{Binding SelectedLauncherSearchResult, Mode=TwoWay}">
         <ListBox.Styles>
@@ -102,14 +103,14 @@
           Spacing="{DynamicResource ShellSpaceSm}"
           IsVisible="{Binding HasNoLauncherSearchResults}"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Launcher search has no results">
+          AutomationProperties.Name="{x:Static v:ShellText.PaletteNoResultsName}">
         <icons:SymbolIcon HorizontalAlignment="Center" Symbol="Search" FontSize="{controls:TextScaled 24}" />
-        <TextBlock HorizontalAlignment="Center" FontWeight="SemiBold" Text="No results" />
+        <TextBlock HorizontalAlignment="Center" FontWeight="SemiBold" Text="{x:Static v:ShellText.PaletteNoResults}" />
         <TextBlock MaxWidth="420" HorizontalAlignment="Center" Classes="Muted" TextAlignment="Center" Text="{Binding LauncherSearchEmptyState}" TextWrapping="Wrap" />
       </StackPanel>
       <Border Grid.Row="2" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
         <Grid Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="*,Auto">
-          <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Dimmed results can't be used right now." />
+          <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:ShellText.PaletteDimmedResultsHint}" />
           <TextBlock Grid.Column="1" VerticalAlignment="Center" Classes="Muted Shortcut" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static overlays:CommandPaletteView.KeyHintText}" />
         </Grid>
       </Border>

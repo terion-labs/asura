@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.App.ViewModels;
 
 /// <summary>
@@ -16,13 +18,13 @@ internal static class WorkspaceAccents
 {
     public static IReadOnlyList<WorkspaceAccentOption> All { get; } =
     [
-        new("Bronze", "#B8793A"),
-        new("Amber", "#E08C2B"),
-        new("Green", "#5FA97A"),
-        new("Blue", "#5B8FD1"),
-        new("Violet", "#8F7BD4"),
-        new("Rose", "#C87BA4"),
-        new("Teal", "#4FA9A2"),
-        new("Slate", "#7E8794"),
+        new(WorkspacesText.AccentBronze, "#B8793A"),
+        new(WorkspacesText.AccentAmber, "#E08C2B"),
+        new(WorkspacesText.AccentGreen, "#5FA97A"),
+        new(WorkspacesText.AccentBlue, "#5B8FD1"),
+        new(WorkspacesText.AccentViolet, "#8F7BD4"),
+        new(WorkspacesText.AccentRose, "#C87BA4"),
+        new(WorkspacesText.AccentTeal, "#4FA9A2"),
+        new(WorkspacesText.AccentSlate, "#7E8794"),
     ];
 }

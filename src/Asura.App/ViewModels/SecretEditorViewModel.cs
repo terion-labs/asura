@@ -1,5 +1,6 @@
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -62,7 +63,7 @@ public sealed class SecretEditorViewModel : ObservableObject
         {
             throw InvalidField.Exception(
                 nameof(ReplacementValue),
-                "Enter a replacement value before you rotate the credential.");
+                ConnectionsText.ReplacementValueRequired);
         }
 
         var bytes = Encoding.UTF8.GetBytes(ReplacementValue);
@@ -80,7 +81,7 @@ public sealed class SecretEditorViewModel : ObservableObject
         var label = Label.Trim();
         if (string.IsNullOrWhiteSpace(label))
         {
-            throw InvalidField.Exception(nameof(Label), "Enter a label for the credential.");
+            throw InvalidField.Exception(nameof(Label), ConnectionsText.CredentialLabelRequired);
         }
 
         return label;

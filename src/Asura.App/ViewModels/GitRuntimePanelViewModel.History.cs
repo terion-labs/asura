@@ -72,9 +72,9 @@ public sealed partial class GitRuntimePanelViewModel
 
     public bool IsBisecting => Operation.Kind == GitOperationKind.Bisect;
 
-    public string OperationLabel => Operation.FirstBadRevision is { } firstBad ? $"Bisect found first bad commit: {firstBad}"
-        : Operation.Kind == GitOperationKind.Bisect ? $"Bisect candidate: {Operation.CurrentRevision}"
-        : $"{Operation.Kind} in progress · {GitText.UnresolvedFileCount(_snapshot?.UnstagedChanges.Count(change => change.Kind == GitChangeKind.Conflicted) ?? 0)}";
+    public string OperationLabel => Operation.FirstBadRevision is { } firstBad ? GitText.BisectFirstBad(firstBad)
+        : Operation.Kind == GitOperationKind.Bisect ? GitText.BisectCandidate(Operation.CurrentRevision ?? "")
+        : GitText.OperationInProgress(Operation.Kind.ToString(), GitText.UnresolvedFileCount(_snapshot?.UnstagedChanges.Count(change => change.Kind == GitChangeKind.Conflicted) ?? 0));
 
     public string HistorySearch { get => _historySearch; set => SetProperty(ref _historySearch, value); }
     public string HistoryAuthor { get => _historyAuthor; set => SetProperty(ref _historyAuthor, value); }
@@ -132,7 +132,7 @@ public sealed partial class GitRuntimePanelViewModel
             }
             if (result is GitResult<GitCommitDetail>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't find commit");
+                PresentFailure(failure.Error, GitText.IssueFindCommit);
                 return;
             }
 
@@ -148,7 +148,7 @@ public sealed partial class GitRuntimePanelViewModel
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
         catch (ArgumentException exception)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Commit), "Couldn't find commit");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Commit), GitText.IssueFindCommit);
         }
     }
 
@@ -171,7 +171,7 @@ public sealed partial class GitRuntimePanelViewModel
             return success.Value;
         }
 
-        PresentFailure(((GitResult<GitConflictContent>.Failure)result).Error, "Couldn't read conflict");
+        PresentFailure(((GitResult<GitConflictContent>.Failure)result).Error, GitText.IssueReadConflict);
         return null;
     }
 
@@ -191,7 +191,7 @@ public sealed partial class GitRuntimePanelViewModel
             return success.Value;
         }
 
-        PresentFailure(((GitResult<IReadOnlyList<GitReflogEntry>>.Failure)result).Error, "Couldn't read reflog");
+        PresentFailure(((GitResult<IReadOnlyList<GitReflogEntry>>.Failure)result).Error, GitText.IssueReadReflog);
         return [];
     }
 
@@ -211,7 +211,7 @@ public sealed partial class GitRuntimePanelViewModel
         var pushed = await MutateAsync(repository => _client.PushAsync(repository, ActionToken));
         if (!pushed)
         {
-            IssueTitle = "Commit saved; push failed";
+            IssueTitle = GitText.IssueCommitSavedPushFailed;
         }
     }
 }

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -75,17 +76,18 @@ public sealed partial class MainWindowViewModel
 
     public string WorkspaceIsolationStartingHeading =>
         _workspaceIsolationStartingStatus
-        ?? $"Starting {WorkspaceIsolationRuntimeDisplayName}…";
+        ?? (WorkspaceIsolationRuntimeDisplayName is { } runtime
+            ? WorkspacesText.IsolationStartingRuntime(runtime)
+            : WorkspacesText.IsolationStartingDefaultRuntime);
 
     public string WorkspaceIsolationStartingBody =>
         _workspaceIsolationStartingWorkspaceName is { } name
-            ? $"Preparing the isolated environment for “{name}”."
-            : "Preparing the workspace's isolated environment.";
+            ? WorkspacesText.IsolationPreparingNamed(name)
+            : WorkspacesText.IsolationPreparing;
 
-    private string WorkspaceIsolationRuntimeDisplayName =>
+    private string? WorkspaceIsolationRuntimeDisplayName =>
         _workspaceIsolationRuntimeInstaller?.RuntimeDisplayName
-        ?? _workspaceIsolationProvider?.Descriptor.DisplayName
-        ?? "workspace isolation runtime";
+        ?? _workspaceIsolationProvider?.Descriptor.DisplayName;
 
     public bool CanInstallWorkspaceIsolationRuntime =>
         _workspaceIsolationProvider is null
@@ -153,7 +155,7 @@ public sealed partial class MainWindowViewModel
         if (!CanInstallWorkspaceIsolationRuntime)
         {
             var unavailable = WorkspaceIsolationRuntimeInstallResult.Failure(
-                "No workspace isolation runtime installer is available on this host.");
+                WorkspacesText.IsolationNoInstaller);
             SetError(unavailable.Error!);
             return unavailable;
         }
@@ -349,7 +351,7 @@ public sealed partial class MainWindowViewModel
     {
         if (_shutdownStarted || _runtimeGraphLifetime.IsCancellationRequested)
         {
-            SetError("This window is closing, so the workspace can't open here. Open it in another window.");
+            SetError(WorkspacesText.WindowClosingCannotOpen);
             return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
         }
 
@@ -360,7 +362,7 @@ public sealed partial class MainWindowViewModel
 
         if (_workspaceIsolationProvider is null)
         {
-            SetError("Workspace isolation isn't available on this platform.");
+            SetError(WorkspacesText.IsolationUnavailableOnPlatform);
             return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
         }
 
@@ -369,7 +371,7 @@ public sealed partial class MainWindowViewModel
                 out var preparationId,
                 out var completion))
         {
-            SetError("This window is closing, so the workspace can't open here. Open it in another window.");
+            SetError(WorkspacesText.WindowClosingCannotOpen);
             return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
         }
 
@@ -417,7 +419,7 @@ public sealed partial class MainWindowViewModel
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            SetError("Opening the isolated workspace was canceled.");
+            SetError(WorkspacesText.IsolationOpenCanceled);
             return WorkspaceIsolationPreparation.Failed;
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
@@ -425,7 +427,7 @@ public sealed partial class MainWindowViewModel
             SecretSafeDiagnostics.WriteTraceAndStandardError(
                 "workspace-isolation.prepare.failed",
                 exception);
-            SetError("Asura couldn't set up the isolated workspace. Check the workspace's isolation settings, then try again.");
+            SetError(WorkspacesText.IsolationSetupFailed);
             return WorkspaceIsolationPreparation.Failed;
         }
         finally
@@ -485,7 +487,7 @@ public sealed partial class MainWindowViewModel
             var cleanupError = await ReleasePreparedWorkspaceIsolationAsync(
                 binding,
                 CancellationToken.None);
-            SetError("Asura couldn't start the isolated workspace. Close the workspace and open it again.");
+            SetError(WorkspacesText.IsolationStartFailed);
             if (cleanupError is not null)
             {
                 SecretSafeDiagnosticProjection.WriteStandardError(
@@ -512,8 +514,7 @@ public sealed partial class MainWindowViewModel
             if (recovered.IsIsolated)
             {
                 SetError(
-                    "The recovered isolated workspace has no saved workspace identity. "
-                    + "Recovery was stopped to prevent host execution.");
+                    WorkspacesText.RecoveryIsolationNoIdentity);
                 return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
             }
 
@@ -528,8 +529,7 @@ public sealed partial class MainWindowViewModel
             if (recovered.IsIsolated)
             {
                 SetError(
-                    "Asura couldn't find the saved settings for this isolated workspace, so it didn't restore it. "
-                    + "Restoring it without them would run its commands outside the isolated environment.");
+                    WorkspacesText.RecoveryIsolationSettingsMissing);
                 return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
             }
 
@@ -539,8 +539,7 @@ public sealed partial class MainWindowViewModel
         if (workspace.IsIsolated != recovered.IsIsolated)
         {
             SetError(
-                "Workspace isolation changed since this recovery snapshot was written. "
-                + "Discard the snapshot and reopen the workspace.");
+                WorkspacesText.RecoveryIsolationChanged);
             return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
         }
 
@@ -549,8 +548,7 @@ public sealed partial class MainWindowViewModel
                 recovered.IsolationMounts?.Select(mount => mount.ToMount()) ?? []))
         {
             SetError(
-                "Workspace mounts changed since this recovery snapshot was written. "
-                + "Discard the snapshot and reopen the workspace.");
+                WorkspacesText.RecoveryMountsChanged);
             return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
         }
 
@@ -561,8 +559,7 @@ public sealed partial class MainWindowViewModel
                 StringComparison.Ordinal))
         {
             SetError(
-                "The workspace runtime image changed since this recovery snapshot was written. "
-                + "Discard the snapshot and reopen the workspace.");
+                WorkspacesText.RecoveryImageChanged);
             return ValueTask.FromResult(WorkspaceIsolationPreparation.Failed);
         }
 

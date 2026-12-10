@@ -12,13 +12,916 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Abort Operation</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git will restore the state from before this operation. Resolution edits may be lost.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Abort Merge?} Rebase {Abort Rebase?} CherryPick {Abort Cherry-Pick?} Revert {Abort Revert?} Bisect {Abort Bisect?} other {Abort Operation?}}</value>
+    <comment>The keys are Git operations in progress; translate the text in braces.</comment>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <comment>Outcome of a failed Git operation in the activity log. The keys and the text are error code identifiers shown as they are; {identifier} is the code for any other value.</comment>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>No operations in this panel yet.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git Activity</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Repository state refreshed.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Succeeded</value>
+    <comment>Outcome of a Git operation in the activity log.</comment>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Add Remote</value>
+    <comment>Verb: dialog button.</comment>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Add Remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Add Worktree</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git creates a linked worktree at this path and checks out the starting revision there.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Add Worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Author email</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Author name</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Base revision</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Known bad revision</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Bisect candidate: {sha}</value>
+    <comment>{sha} is the commit being tested.</comment>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect found first bad commit: {sha}</value>
+    <comment>{sha} is a commit hash.</comment>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Known good revision</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Branch name</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Modified {path}} Added {Added {path}} Deleted {Deleted {path}} Renamed {Renamed {path}} Copied {Copied {path}} TypeChanged {Type changed {path}} Untracked {Untracked {path}} Conflicted {Conflicted {path}} other {Changed {path}}}</value>
+    <comment>Accessible name of a changed file row. {path} is the file. The keys are change kinds; translate the text in braces.</comment>
+  </data>
   <data name="ChangeCount" xml:space="preserve">
     <value>{count, plural, =0 {No changes} one {# change} other {# changes}}</value>
     <comment>How many changes the working tree has, in the Git panel's status line. # is the number.</comment>
   </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Added</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Changed</value>
+    <comment>State of a changed file of another kind.</comment>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Conflicted</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Copied</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Deleted</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Modified</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Renamed</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Type changed</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Untracked</value>
+    <comment>State of a changed file.</comment>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>from {path}</value>
+    <comment>Under a renamed or copied file: {path} is where it came from.</comment>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Create Worktree</value>
+    <comment>Verb: dialog button.</comment>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}” is checked out into a new linked worktree at this path.</value>
+    <comment>{branch} is a branch name.</comment>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Check Out as Worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git could not complete the authenticated operation. Check your credentials and repository access.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>The operation was canceled.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git returned an invalid comparison commit.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>The conflict changed after the resolver was opened. Reopen it before saving a resolution.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>This file no longer has an unresolved conflict.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>This resolution exceeds the 1 MiB editable content limit. Use an external merge tool.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>The conflict index entries could not be read.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>The connection failed.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>The Git operation succeeded, but the credentials could not be saved.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git exited with code {code}.</value>
+    <comment>code: the process exit code number.</comment>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Another Git Flow finish is pending in this worktree. Resume that finish or discard its finish plan first.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow finish stopped after {count, plural, other {# completed steps}}. Resume the same finish after resolving the problem. {reason}</value>
+    <comment>count: how many steps finished; reason: the sentence saying why the next step failed.</comment>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>The saved Git Flow finish plan is invalid.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>The saved Git Flow finish plan could not be read.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>The saved Git Flow finish request is invalid.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Resolve and continue or abort the current Git operation before resuming this Git Flow finish.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>The saved Git Flow source commit is invalid.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>The Git Flow source branch moved after finish started. It was preserved.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow stopped after {count, plural, other {# completed steps}}. {reason}</value>
+    <comment>count: how many steps finished; reason: the sentence saying why the next step failed.</comment>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>The version tag already points to a different commit. It was preserved.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>The saved Git Flow target commit is invalid.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>The Git Flow target branch moved outside the pending merge. Discard the finish plan and review a new finish before continuing.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>A Git Flow topic branch must differ from the main and development branches.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>The saved Git Flow version target is invalid.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>That folder can't be opened on this connection.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura couldn't read that folder. Try again.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Choose a destination branch for a force push.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>A force push requires a destination branch and its reviewed remote commit. Refresh and review the destination first.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Sign-in succeeded, but the account could not be saved.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>This account is unavailable in this workspace.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura couldn't read your hosting accounts from {store}. Check that it is unlocked, then try again.</value>
+    <comment>store: the system's secret store, such as Keychain, or “the local vault”.</comment>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Use an HTTPS API base URL without credentials, query, or fragment.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>The clone address does not belong to the selected hosting account.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Stored account credentials are invalid.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>The hosting provider returned HTTP {status}.</value>
+    <comment>status: the HTTP status number, such as 500.</comment>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Could not read the hosting repository list. Check the connection and API address.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Could not remove hosting credentials.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>The provider response exceeds the repository browser limit.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Hosting sign-in was canceled.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Hosting sign-in failed.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>The hosting provider rejected this token. Check its repository read permissions.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Hosting access is unavailable on this connection.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Could not save {setting}; earlier fields may have been saved. {reason}</value>
+    <comment>setting: the Git configuration key, such as user.email; reason: Git's own error.</comment>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Name and email are required.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+    <comment>Label for the staged (index) side of an image comparison.</comment>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Image exceeds the 16 MiB preview limit.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Working tree</value>
+    <comment>Label for the working-tree side of an image comparison.</comment>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Force applies only to unlocking a reviewed lock.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>The reviewed lock changed. Refresh the locks before unlocking it.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>The lock belongs to {owner}. Review a force unlock to remove it.</value>
+    <comment>owner: the name of the person holding the lock.</comment>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS returned an invalid lock listing.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>No Git remote is configured for LFS. Add a remote before downloading objects or managing locks.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>The LFS remote is ambiguous. Select a remote or configure remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>The selected LFS remote no longer exists.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Select and review the current lock before unlocking it.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS returned an invalid status listing.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Unknown owner</value>
+    <comment>Shown for an LFS lock whose owner the server didn't name.</comment>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Not signed</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>The Git operation changed. Refresh before continuing.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Git operation state could not be read.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git produced more output than the panel can read.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git answered with output Asura couldn't read. Refresh, then try again.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git panels support local and SSH connections.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>The diff changed or cannot be applied partially. Refresh and select the lines again.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Partial actions require the canonical working diff. Show whitespace changes first.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>The selected patch exceeds the 1 MiB input limit. Use whole-file actions for this change.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>This action does not apply to the selected side of the diff.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD changed after the rebase plan was opened. Reopen the plan before applying it.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>The rebase range changed after the plan was opened. Reopen the plan before applying it.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Malformed reflog entry.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git repositories require a local or SSH connection.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Git sign-in was canceled.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Signature expired</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Signature invalid</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Signature status unavailable</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Signature valid; key trust unknown</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Signature could not be verified</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Signature valid</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Signing key expired</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Signing key revoked</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>The selected path is no longer a recorded submodule.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git returned an invalid submodule index entry.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>The submodule index exceeded its output limit.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Initialize the submodule before opening or comparing its revisions.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>The submodule folder was replaced or is a symbolic link. Refresh before opening it.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git completed the authenticated operation.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Enter one ignore pattern.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Paste a patch first.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>This patch exceeds the 1 MiB input limit.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Status read: {milliseconds} ms</value>
+    <comment>milliseconds: the time taken, with one decimal place.</comment>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git did not answer in time.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Malformed tree entry.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Git could not be started on this connection.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Clone</value>
+    <comment>Verb: button that clones a repository.</comment>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Choose a Folder for the Clone</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Destination path</value>
+    <comment>Form field: the folder a new repository goes in.</comment>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>This folder isn’t empty. Choose an empty folder or a new folder name.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>This folder isn’t empty. To clone into a new folder inside it, use {path}.</value>
+    <comment>{path} is the full path of a new folder inside the chosen one.</comment>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Clone Repository</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protocol</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} by {author}, {date}, {sha}</value>
+    <comment>Accessible name of a commit row. {date} is when it was authored, {sha} its short hash.</comment>
+  </data>
   <data name="CommitCountInSentence" xml:space="preserve">
     <value>{count, plural, =0 {no commits} one {# commit} other {# commits}}</value>
     <comment>How many commits a contributor made, read aloud after their name. # is the number.</comment>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(no subject)</value>
+    <comment>Shown in place of an empty commit subject.</comment>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Commit Spelling</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} characters · guide only</value>
+    <comment>Under the commit subject. {length} is the subject’s length, {guide} the suggested maximum.</comment>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Compare</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>The changes view will show target against base.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Compare Revisions</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Comparing {baseRevision} → {target}</value>
+    <comment>{baseRevision} and {target} are revisions, or “local changes”.</comment>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>local changes</value>
+    <comment>Target of a comparison: the working tree.</comment>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Accept Current Deletion</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Accept Incoming Deletion</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Common ancestor file object, stage 1: {fileObject}</value>
+    <comment>{fileObject} is a Git object hash, “absent” or “not available”.</comment>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>This file did not exist in the common ancestor.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Base</value>
+    <comment>Noun: the common ancestor version of a conflicted file.</comment>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Base</value>
+    <comment>Noun: the common ancestor version of a conflicted file.</comment>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Base</value>
+    <comment>Noun: the common ancestor version of a conflicted file.</comment>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · binary file; keep one version or delete it</value>
+    <comment>{path} is the conflicted file.</comment>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Combine Current and Incoming</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Replace the result with the current version followed by the incoming one</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Common ancestor file object</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Common ancestor</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Conflict version</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>This file was deleted in the current version.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revision: {revision}
+File object, stage 2: {fileObject}</value>
+    <comment>{revision} is a commit hash or “not available”; {fileObject} is a Git object hash, “absent” or “not available”.</comment>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Current</value>
+    <comment>Noun: the version of a conflicted file on the current branch.</comment>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>The branch “{branch}” is being rebased onto</value>
+    <comment>Tooltip of the Current segment during a rebase. {branch} is the checked-out branch.</comment>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>The branch the checked-out branch is being rebased onto</value>
+    <comment>Tooltip of the Current segment during a rebase, when the branch has no name.</comment>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Current revision and file object</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Current</value>
+    <comment>Noun: the version of a conflicted file on the current branch.</comment>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Current</value>
+    <comment>Noun: the version of a conflicted file on the current branch.</comment>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>The version on “{branch}”</value>
+    <comment>Tooltip of the Current segment. {branch} is the checked-out branch.</comment>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>The version on the checked-out branch</value>
+    <comment>Tooltip of the Current segment, when the branch has no name.</comment>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Current version</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Delete File</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>The file is removed from the working tree and the deletion is marked as the resolution.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Delete File…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Delete “{name}”?</value>
+    <comment>{name} is the conflicted file’s name.</comment>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Both versions stay in the repository’s history.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>This file was deleted in the incoming version.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revision: {revision}
+File object, stage 3: {fileObject}</value>
+    <comment>{revision} is a commit hash or a note that there is none; {fileObject} is a Git object hash, “absent” or “not available”.</comment>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Incoming</value>
+    <comment>Noun: the version of a conflicted file being merged in.</comment>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>The commit being replayed</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Incoming revision and file object</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Incoming</value>
+    <comment>Noun: the version of a conflicted file being merged in.</comment>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Incoming</value>
+    <comment>Noun: the version of a conflicted file being merged in.</comment>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>The version from the other side of the conflict</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Incoming version</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Keep Current</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Keep Incoming</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>not associated with a known incoming commit</value>
+    <comment>Value after “Revision:”.</comment>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>not available</value>
+    <comment>Value after a label, when a revision or object is not known.</comment>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>absent</value>
+    <comment>Value after “File object”: the file does not exist on that side.</comment>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Resolve Conflict</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Resolved file content</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Result</value>
+    <comment>Noun: the merged result of a conflicted file.</comment>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Result</value>
+    <comment>Noun: the merged result of a conflicted file.</comment>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Result</value>
+    <comment>Noun: the merged result of a conflicted file.</comment>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Save and Mark Resolved</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>The file as it was where the two sides split</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Create Branch</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Create a branch at the selected revision, with optional checkout.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Create Branch at Revision</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Connection: {name}</value>
+    <comment>Detail of the clone and initialize forms. {name} is the connection the repository goes on.</comment>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git password or access token</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git username</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Enter a password or token.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Enter a password or token without line breaks.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Password or access token</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>The saved credentials for {host} did not work. Enter a username and password or access token to retry.</value>
+    <comment>{host} is the remote’s scheme and host, such as https://github.com.</comment>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Sign In</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Sign In to Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Enter your username and password or personal access token for {host} to continue.</value>
+    <comment>{host} is the remote’s scheme and host, such as https://github.com.</comment>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Enter a username.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Enter a username without line breaks.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Current revision</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Arguments, one per line</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Delete Command</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Delete Saved Command</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Executable</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Command</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Connection: {name}. Repository: {path}. Each argument is a separate line. Placeholders: '{repository}', '{path}', '{revision}'. Runs directly in the repository folder. Review before running.</value>
+    <comment>{name} is the connection, {path} the repository folder. Keep {repository}, {path} and {revision} in the sentence as they are: they are what a person types.</comment>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Run Repository Command</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>New Command</value>
+    <comment>Choice: configure a new command instead of a saved one.</comment>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Repository Command Output</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Continue…</value>
+    <comment>Verb: form button that goes on to the command form.</comment>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Choose a saved command or configure a new one.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Repository Commands</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Run</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Run</value>
+    <comment>Choice: run the command.</comment>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Save as (optional)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Save Without Running</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>When done</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Added line {line}: {text}</value>
+    <comment>Accessible name of a diff line. {line} is the line number, {text} the line.</comment>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>This change has no line-by-line comparison.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Binary file</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Context, old line {oldLine}, new line {newLine}: {text}</value>
+    <comment>Accessible name of an unchanged diff line.</comment>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Diff lines</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Discard Selection</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>The selected edits in “{name}” return to their last staged or committed content.</value>
+    <comment>{name} is the file’s name.</comment>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>The selected edits in “this file” return to their last staged or committed content.</value>
+    <comment>Used when the file has no name to show.</comment>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Discard Selected Lines?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>You can’t undo this action.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Discard Selection…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Find in diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Find in diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Highlight Word Changes</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>How the comparison is drawn</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Hunk header: {text}</value>
+    <comment>Accessible name of a diff hunk header.</comment>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+    <comment>Accessible name of a diff hunk header. {text} is the header.</comment>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Ignore whitespace changes</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Ignore whitespace changes</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Next Change</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Next File</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Next Match</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Choose a change to compare its versions.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>No diff selected</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Previous Change</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Previous File</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Previous Match</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Reading diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Removed line {line}: {text}</value>
+    <comment>Accessible name of a diff line. {line} is the line number, {text} the line.</comment>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Show Invisible Characters</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Show Whole File</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Added new line {line}: {text}</value>
+    <comment>Accessible name of the right half of a side-by-side diff row.</comment>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Side-by-side comparison</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Side-by-side comparison</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Side-by-side diff lines</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Context new line {line}: {text}</value>
+    <comment>Accessible name of the right half of a side-by-side diff row.</comment>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Context old line {line}: {text}</value>
+    <comment>Accessible name of the left half of a side-by-side diff row.</comment>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Removed old line {line}: {text}</value>
+    <comment>Accessible name of the left half of a side-by-side diff row.</comment>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Stage Selection</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Truncated</value>
+    <comment>State chip: the diff shown is cut short because the file is large.</comment>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Unstage Selection</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>View</value>
+    <comment>Noun: the menu button with options for how a diff is drawn.</comment>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>View</value>
+    <comment>Noun: the menu button with options for how a diff is drawn.</comment>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Wrap Lines</value>
   </data>
   <data name="DiscardChangesButton" xml:space="preserve">
     <value>{count, plural, one {Discard Change} other {Discard Changes}}</value>
@@ -31,6 +934,306 @@
   <data name="DiscardChangesHeading" xml:space="preserve">
     <value>{count, plural, one {Discard This Change?} other {Discard # Changes?}}</value>
     <comment>Title of the dialog that confirms discarding working-tree changes. # is the number.</comment>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura couldn't restore the commit message you were writing.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Your commit message is still in this panel, but Asura couldn't save a copy of it. Commit or copy it before you close the panel.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Edit Remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Enter a command name, such as git, or a full path.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Enter a command name or path. It can't start with a hyphen.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Enter a command name or path on one line.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Prune deleted remote branches</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Show History</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Binary file. Use image comparison or save this revision.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+    <comment>Noun: the view that shows which commit last changed each line.</comment>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+    <comment>Noun: the view that shows which commit last changed each line.</comment>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+    <comment>Noun: the view that shows which commit last changed each line.</comment>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Changes</value>
+    <comment>Noun: the view of what a revision changed.</comment>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Changes</value>
+    <comment>Noun: the view of what a revision changed.</comment>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Changes</value>
+    <comment>Noun: the view of what a revision changed.</comment>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Copy Patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>File History</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>File</value>
+    <comment>Noun: the view of the whole file at a revision.</comment>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>File revisions</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>File</value>
+    <comment>Noun: the view of the whole file at a revision.</comment>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>File</value>
+    <comment>Noun: the view of the whole file at a revision.</comment>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Folder history. Select a file in the Git tree to inspect its recorded content or blame.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Follow one tracked file through renames.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>File History</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>History of Selected Lines…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Line attribution</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Load More Revisions</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Open responsible commit</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Revision view</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Save Revision…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Show Commit in Panel</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>File history starting revision</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Follow revisions, compare changes, and trace lines to their commits.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>First line</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Choose</value>
+    <comment>Verb: button that picks the folder shown.</comment>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Folder {path}, collapsed</value>
+    <comment>Accessible name of a folder row. {path} is the folder.</comment>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Folder {path}, expanded</value>
+    <comment>Accessible name of a folder row. {path} is the folder.</comment>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Force Push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} replaces the remote branch. Commits on the remote that aren’t in it are dropped from the branch.</value>
+    <comment>{source} is the local branch or revision pushed, or HEAD.</comment>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Force Push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Expected remote revision: {sha}. Git rejects the push if that revision changes.</value>
+    <comment>{sha} is a commit hash.</comment>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Force Push to “{remote}/{branch}”?</value>
+    <comment>{remote} is the remote name, {branch} the branch on it.</comment>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease needs a destination branch, so the remote revision it expects can be reviewed.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>The branch doesn’t exist on the remote yet. Git rejects the push if it appears before then.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Continue</value>
+    <comment>Verb: button.</comment>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Discard Finish</value>
+    <comment>Verb: button.</comment>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Finish</value>
+    <comment>Verb: button that runs a Git Flow plan.</comment>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Initialize {topic}?} Start {Start {topic}?} Finish {Finish {topic}?} Publish {Publish {topic}?} CancelFinish {Discard Finish {topic}?} other {Continue {topic}?}}</value>
+    <comment>{topic} is the branch, or “Git Flow” when there is none. The keys are Git Flow actions; translate the text in braces.</comment>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Initialize</value>
+    <comment>Verb: button that runs a Git Flow plan.</comment>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Publish</value>
+    <comment>Verb: button that runs a Git Flow plan.</comment>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Start</value>
+    <comment>Verb: button that runs a Git Flow plan.</comment>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Branch kind</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {{completed, number} of # steps have already completed.}}</value>
+    <comment>{completed} is the number of steps done, # the number of steps in the plan.</comment>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Development branch</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Discard the pending finish of feature “{name}”?} Release {Discard the pending finish of release “{name}”?} Hotfix {Discard the pending finish of hotfix “{name}”?} other {Discard the pending finish of branch “{name}”?}}</value>
+    <comment>{name} is the branch name without its prefix. The keys are Git Flow branch kinds; translate the text in braces.</comment>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>This discards the saved finish plan. Completed merges and tags remain. Abort any active Git operation separately.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Discard Plan</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Feature prefix</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Finish merges feature branches into develop. Release/hotfix finish also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before proceeding.</value>
+    <comment>“develop” and “main” are the default branch names; keep them as they are.</comment>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Initialize} Start {Git Flow · Start} Finish {Git Flow · Finish} Publish {Git Flow · Publish} CancelFinish {Git Flow · Discard Finish} other {Git Flow · Continue}}</value>
+    <comment>The keys are Git Flow actions; translate the text in braces.</comment>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Hotfix prefix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+    <comment>Git Flow branch kind.</comment>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+    <comment>Git Flow branch kind.</comment>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+    <comment>Git Flow branch kind.</comment>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Main branch</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Name / version</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow finish · Feature {name} · {completed}/{total} steps complete} Release {Git Flow finish · Release {name} · {completed}/{total} steps complete} Hotfix {Git Flow finish · Hotfix {name} · {completed}/{total} steps complete} other {Git Flow finish · {identifier} {name} · {completed}/{total} steps complete}}</value>
+    <comment>Shown while a Git Flow finish is saved but not done. {name} is the branch name, {completed} and {total} count steps. The kind keys and the kind names in the text are identifiers shown as they are; {identifier} is the kind for any other value.</comment>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>The Git Flow finish couldn’t be read</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Repository: {path}
+Git Flow stops on failure. Resolve and continue an active merge before resuming this saved plan.</value>
+    <comment>{path} is the repository folder.</comment>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Release prefix</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Publish remote</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Resume Finish</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Resume finishing feature “{name}”?} Release {Resume finishing release “{name}”?} Hotfix {Resume finishing hotfix “{name}”?} other {Resume finishing branch “{name}”?}}</value>
+    <comment>{name} is the branch name without its prefix. The keys are Git Flow branch kinds; translate the text in braces.</comment>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Review Steps…</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Reviewed source: {revision}</value>
+    <comment>{revision} is a commit hash.</comment>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Check out {branch}</value>
+    <comment>A step of a Git Flow plan. {branch} is a branch name.</comment>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Completed · {step}</value>
+    <comment>A step of a Git Flow plan that already ran. {step} is the step’s text.</comment>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Configure Git Flow: main {main}, development {develop}</value>
+    <comment>A step of a Git Flow plan. {main} and {develop} are branch names.</comment>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Create {develop} from {main} if absent</value>
+    <comment>A step of a Git Flow plan. {develop} and {main} are branch names.</comment>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Create and check out {topic} from {start}</value>
+    <comment>A step of a Git Flow plan. {topic} is the new branch, {start} the branch it starts from.</comment>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Delete local branch {topic}</value>
+    <comment>A step of a Git Flow plan. {topic} is a branch name.</comment>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Merge {topic} into {branch} with a merge commit</value>
+    <comment>A step of a Git Flow plan. {topic} and {branch} are branch names.</comment>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Push {topic} to {remote} and set its upstream</value>
+    <comment>A step of a Git Flow plan. {topic} is a branch, {remote} a remote name.</comment>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Create annotated tag {name} at the completed main merge</value>
+    <comment>A step of a Git Flow plan. {name} is the version tag.</comment>
   </data>
   <data name="GitHostingProviderGitHub" xml:space="preserve">
     <value>GitHub</value>
@@ -64,16 +1267,2253 @@
     <value>Squash</value>
     <comment>An item of a pop-up menu: the GitRebaseAction value Squash. Title case, as menu items are.</comment>
   </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>This action applies to the current checkout, {branch}. Conflicts remain available in the panel for resolution.</value>
+    <comment>{branch} is the current branch.</comment>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commits?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commits?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commits?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commits?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commits?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commits?}}}}</value>
+    <comment>Heading of the confirmation before a history action. {sha} is a short commit hash, # the number of commits. The action keys are fixed; translate the text in braces.</comment>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft Reset} MixedReset {Mixed Reset} HardReset {Hard Reset} CherryPick {Cherry-Pick} Checkout {Check Out} other {Revert}}</value>
+    <comment>Confirm button of a history action. The keys are fixed; translate the text in braces.</comment>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Account removed from Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Clone Repository…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Clone {name}</value>
+    <comment>Title of the clone form. {name} is the hosted repository, such as owner/project.</comment>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Enter the provider's HTTPS API base URL.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Filter hosting repositories</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Filter repositories</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Hosting account</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Hosting provider</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Hosting repositories</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Choose Load Repositories to list this account’s repositories.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Load More</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Load Repositories</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Choose Load Repositories to list this account’s starred repositories.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>No repositories match “{filter}”.</value>
+    <comment>{filter} is the text typed in the filter field.</comment>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>This account has no repositories.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>This account hasn’t starred any repositories.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Private</value>
+    <comment>Badge on a hosted repository that is private.</comment>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Provider API base URL</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Remove Account…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Remove Account</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura forgets this {provider} account and deletes its token from {store}.</value>
+    <comment>{provider} is GitHub or GitLab; {store} names where secrets are kept, such as “the macOS Keychain”.</comment>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Remove “{username}” from Asura?</value>
+    <comment>{username} is the hosting account.</comment>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>The account on the host isn’t changed. Sign in again to add it back.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · more available</value>
+    <comment>{repositories} is a count such as “30 repositories”.</comment>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Repository request canceled or timed out.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Saved hosting account</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Sign In…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Sign in to a hosting account to list its repositories.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Starred only</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Browse your account’s repositories and starred projects. Credentials stay in {store}, and requests use the connection’s network route.</value>
+    <comment>Subtitle of the hosting accounts dialog. {store} names where secrets are kept, such as “the macOS Keychain”.</comment>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Hosting Accounts and Repositories</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>These are the Git settings in effect, including global values. Repository overrides apply only to this repository. If signing fails, your commit message is kept.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Repository Identity and Signing</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Inherit Global Settings</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Repository Overrides</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Settings source</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Add to .gitignore</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Append this pattern to .gitignore. Already tracked files remain tracked.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Ignore Working Files</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Ignore pattern</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Changed pixels in the displayed preview, including transparency</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Comparing preview pixels…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Pixel comparison requires matching dimensions and at most four million pixels.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, other {# bytes}} · {format}</value>
+    <comment>Describes one side of an image comparison. {width} and {height} are pixels, # the file size in bytes, {format} the image format such as PNG.</comment>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Download LFS Objects</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>image</value>
+    <comment>Used in place of the image format when it is not known.</comment>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Image comparison mode</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Image overlay opacity</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Image zoom</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Before: {before} · After: {after}</value>
+    <comment>{before} and {after} describe each image, such as “640 × 480, 12,034 bytes · PNG”.</comment>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>in Git LFS, not downloaded</value>
+    <comment>Describes one side of an image comparison.</comment>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Onion Skin</value>
+    <comment>Image comparison mode: one image over the other, partly transparent.</comment>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Pixel Difference</value>
+    <comment>Image comparison mode.</comment>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Side by Side</value>
+    <comment>Image comparison mode.</comment>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Swipe</value>
+    <comment>Image comparison mode: a divider reveals one image over the other.</comment>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>too large to preview, or not a supported image</value>
+    <comment>Describes one side of an image comparison.</comment>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>none</value>
+    <comment>Describes one side of an image comparison that has no image.</comment>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>This file can’t be shown as an image. If it’s stored in Git LFS, download it with Tools › Git LFS › Download Checkout Objects.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Incoming revision</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Initialize</value>
+    <comment>Verb: button that creates a new repository.</comment>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Choose a Folder to Initialize</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Initialize Repository</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Initial branch</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git action not started</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Couldn't browse repositories</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Choose lines</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Repository cloned, but the credentials couldn't be saved</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Couldn't clone repository</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit saved; push failed</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Couldn't compare revisions</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Couldn't create repository</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Draft storage unavailable</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Couldn't export stash</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Couldn't find commit</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git unavailable</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Couldn't initialize repository</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Couldn't inspect stash</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Couldn't open repository</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git operation canceled</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Operation canceled. The repository has been refreshed; inspect its state before retrying.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git operation failed</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Patch is incomplete</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Couldn't plan rebase</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Can't prepare rebase</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Couldn't read commit</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Couldn't read conflict</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Couldn't read diff</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Couldn't read file</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Couldn't read Git Flow settings</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Couldn't read history</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Couldn't read Git identity</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Couldn't read operation state</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Couldn't read patch</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Couldn't read rebase HEAD</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Couldn't read rebase commit message</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Couldn't read rebase range</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Couldn't read reflog</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Couldn't read staged changes</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Couldn't read statistics</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Couldn't read tree</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Recent repositories unavailable</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Repository creation canceled</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Couldn't search history</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Staged diff is too large</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>This stash has no new-file revision</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Couldn't trust repository</value>
+    <comment>Title of a problem shown in the Git panel.</comment>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Last line</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Changed Files</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Changed LFS files</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Changed LFS Files</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Enter the file path to lock.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>File path to lock</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>File path to lock</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Force Unlock</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Owner: {owner}
+Lock ID: {id}
+Remote: {remote}</value>
+    <comment>{owner} is the account holding the lock, {id} the lock’s ID, {remote} the remote name.</comment>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Force Unlock “{path}”?</value>
+    <comment>{path} is the locked file.</comment>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>This removes the lock even when another account owns it, and that person's work on the file is no longer protected.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Force Unlock Selected…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS remote</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS status and pending uploads</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS view</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>The lock couldn’t be changed. Refresh, then try again.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Lock File</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>Lock ID {id}</value>
+    <comment>{id} is the lock’s ID on the server.</comment>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Another account’s lock</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Owner unknown</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Your lock</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Locks</value>
+    <comment>Noun: file locks held on the LFS server.</comment>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Locks</value>
+    <comment>Noun: file locks held on the LFS server.</comment>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Locks</value>
+    <comment>Noun: file locks held on the LFS server.</comment>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>No locks on this remote.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Pending uploads and summary</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Pending Uploads and Summary</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Locks are verified against the remote. Ordinary unlock is available only for locks owned by your account.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Summary</value>
+    <comment>Noun.</comment>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Unlock Selected</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Verified LFS locks</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Trace these lines in {path} from the selected revision.</value>
+    <comment>{path} is the file.</comment>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Line History</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Enter a line number of 1 or more.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Enter the path of a file in the repository.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Enter the file’s path inside the repository, such as src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Enter a last line at or after the first line.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Select changed lines or a hunk header first.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Local branch</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Local</value>
+    <comment>Name of the connection to this computer.</comment>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Use Parent</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Mainline parent</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Changes are calculated against this parent of each selected merge commit. Parent 1 follows the branch that received the merge. The selected commits run as one sequence and stop on conflicts.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Choose Merge Parent</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>A root commit and merge commits can’t share a mainline choice. Apply the root commit separately.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Choose a different commit sequence</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Merge</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Branch to merge</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>The merge commits into the current branch and rewrites the working tree. Conflicting files stay in the working set marked as conflicts until they are resolved and committed.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Merge into “{branch}”</value>
+    <comment>{branch} is the current branch.</comment>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Message</value>
+    <comment>Form field: an optional message.</comment>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+    <comment>Title and button of the fetch, pull and push form. The keys are the Git operations; translate the text in braces.</comment>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Repository: {path}. Review the source and destination before continuing.</value>
+    <comment>{path} is the repository folder.</comment>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Include tags</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>The branch is created at HEAD and checked out. Git validates the name.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>New branch name (optional)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>New Branch</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>This repository has only its main worktree, which Git doesn’t lock or remove. Add a worktree first.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>No Linked Worktrees</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>The selected file isn't present in the current working tree.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Open a Git repository before opening its files or terminal.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Open Repository</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {CherryPick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</value>
+    <comment>{files} is a count such as “2 unresolved files”. The keys and the operation names inside the braces are Git operation identifiers shown as they are.</comment>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git operation output</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Save…</value>
+    <comment>Verb: saves the output to a file.</comment>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Save Git Output</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Abort…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Accounts and Repositories…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Accounts and Repositories…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Activity Log…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Add Ignore Pattern…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Add remote</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Add remote…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Add Submodule…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Add Worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>All Commits</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>All Commits</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>All Commits</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+    <comment>Verb: check box that makes the commit replace the previous one.</comment>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Apply Patch…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Author</value>
+    <comment>Commit field label.</comment>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Bad</value>
+    <comment>Bisect: marks the current commit as bad.</comment>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>This file has no text preview.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Binary file</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Branch</value>
+    <comment>Noun: menu button with branch commands.</comment>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Branch, history and worktree commands</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Branch</value>
+    <comment>Noun: menu button with branch commands.</comment>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Branches</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Branches</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Cancel Operation</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Changes</value>
+    <comment>Noun: the view of a commit's changed files.</comment>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Choose repository folder</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Clone…</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Close Git panel</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+    <comment>Verb: records the staged changes.</comment>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Commit changes</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Commit description</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Commit detail view</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Commit file tree</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Commit history</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+    <comment>Noun: the view of a commit's details.</comment>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Commit Signature…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Commit subject</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Commit subject</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Compare Revisions…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Copy Selected Patch</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Create tag</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Create tag…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Current branch</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Description (optional)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Diff Tool…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Compare the selection in the configured diff tool</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Discard Pending Finish…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Discard Pending Plan…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Discard selected changes</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Discard selected changes</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Download Checkout Objects</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Expand folder</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Export Patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Fetch Objects</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>File History and Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>File Tree</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Files</value>
+    <comment>Noun: opens the repository in a Files panel.</comment>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Filter branches and tags</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Filter branches and tags</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Finish…</value>
+    <comment>Verb: finishes a Git Flow branch.</comment>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Connection · {name}</value>
+    <comment>Git panel footer. {name} is the connection the repository is on.</comment>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git as {user}</value>
+    <comment>Git panel footer, after the connection. {user} is the account Git runs as when it is not the signed-in user.</comment>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git panel</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git Settings…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Choices every Git panel shares, in Settings</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Good</value>
+    <comment>Bisect: marks the current commit as good.</comment>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Initialize…</value>
+    <comment>Verb: creates a new repository in the folder.</comment>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Initialize…</value>
+    <comment>Verb: sets up Git Flow in the repository.</comment>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Initialize Submodules…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Interactive Rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Investigate</value>
+    <comment>Verb: submenu with investigation commands.</comment>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Line History…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Load More Commits</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Local Changes</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Local Changes</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Local Changes</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Lock File…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Lock Worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Measure Status Read Time…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Merge Tool…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Resolve the selected conflict in the configured merge tool</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>New Branch at Revision…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Next conflict</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Next conflict</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Choose a file to read it as this commit recorded it.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>No file selected</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Open a recently used repository</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Open a repository</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Open Current Branch on Host</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Open In</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Open Notifications</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Open Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Open Recent</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Open Recent</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Open Repository</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Choose a repository folder on this connection. Asura uses the Git installed there.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Open Repository on Host</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Open Selected Commit on Host</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Parents</value>
+    <comment>Commit field label: the parent commits.</comment>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patches</value>
+    <comment>Noun: submenu.</comment>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Preview Merge Conflicts…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Previous conflict</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Previous conflict</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Prune Stale Remote Branches…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Publish…</value>
+    <comment>Verb: publishes a Git Flow branch.</comment>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+    <comment>Verb: toolbar button.</comment>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull, then push</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull, then push</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+    <comment>Verb: toolbar button.</comment>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+    <comment>Verb: toolbar button.</comment>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+    <comment>Verb: toolbar button.</comment>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Reading file…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Recover from Reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Refresh repository state</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Refresh repository state</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Refs</value>
+    <comment>Commit field label: branches and tags pointing at the commit.</comment>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Remote</value>
+    <comment>Noun: menu button with remote commands.</comment>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Remote and hosting commands</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Remote</value>
+    <comment>Noun: menu button with remote commands.</comment>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Remotes</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Remotes</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Remove Submodule…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Remove Upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Remove Worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Repository Identity and Signing…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Repository</value>
+    <comment>Noun: submenu.</comment>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Repository path</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Repository path</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/path/to/repository</value>
+    <comment>Placeholder of the repository path field: an example path; translate the words, keep the slashes.</comment>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Repository section</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Repository sections</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Repository Statistics…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Reset Bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Resize commit details</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Resize commit diff</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Resize diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Resize repository sidebar</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Resolve Conflict…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Restore File from Revision…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Resume Pending Finish…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Review and Resume Finish…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Review Selection with Agent</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Run Custom Command…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+    <comment>Commit field label: the commit hash.</comment>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Save Selected Patch…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Selected File</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Set Up for Repository</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Set Upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Show or hide this folder's changes</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Show or hide this folder's files</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Show or hide this folder's refs</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Skip</value>
+    <comment>Verb: skips the current commit during a rebase or merge.</comment>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Skip Candidate</value>
+    <comment>Bisect: skips the commit being tested.</comment>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Stage All</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Stage All</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Stage</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Stage every unstaged change</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Stage selected changes</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Stage selected changes</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Staged changes</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Staged changes tree</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Staged</value>
+    <comment>Heading of the list of staged changes.</comment>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Start Bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Start…</value>
+    <comment>Verb: starts a Git Flow branch.</comment>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Stash Selected Files…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Stash working changes</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Stash working changes</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashes</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashes</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Status and Locks…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Open a repository</value>
+    <comment>Status line of a Git panel before a repository is open.</comment>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submodules</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submodules</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submodules</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Sync Submodules…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Tags</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+    <comment>Noun: opens the repository in a Terminal panel.</comment>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Tools</value>
+    <comment>Noun: menu button with tools.</comment>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Inspection, patch and repository tools</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Tools</value>
+    <comment>Noun: menu button with tools.</comment>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Track Pattern…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Tracking</value>
+    <comment>Noun: submenu about the upstream branch a branch tracks.</comment>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Trust Repository…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Unlock File…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Unlock Worktree…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Unstage All</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Unstage All</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Unstage</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Unstage every staged change</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Unstage selected changes</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Unstage selected changes</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Unstaged changes</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Unstaged changes tree</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Unstaged</value>
+    <comment>Heading of the list of changes not yet staged.</comment>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Untrack Pattern…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Update Submodules…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktrees</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Patch content</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>This patch exceeds the preview limit. Export the commit range instead.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Path pattern</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Browsing “{name}”.</value>
+    <comment>{name} is the connection.</comment>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Browsing this computer.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Browsing this Mac.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Folder {name}</value>
+    <comment>Accessible name of a folder row.</comment>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>A new folder named “{name}” is made inside the folder you choose.</value>
+    <comment>{name} is the folder that will be made.</comment>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Folders that hold a repository are marked.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Repository {name}</value>
+    <comment>Accessible name of a folder row that holds a repository.</comment>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Stash local edits first and restore them afterward</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Open Pull Request</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>The hosting site opens with these branches. Review and submit the pull request there.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Open Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Source branch</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Target branch</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Remote branch (optional)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Fast-Forward Only</value>
+    <comment>Pull strategy choice.</comment>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Pull strategy</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Merge</value>
+    <comment>Pull strategy choice.</comment>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+    <comment>Pull strategy choice.</comment>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Destination branch (optional)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+    <comment>Check box: push with git push --force-with-lease.</comment>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Source branch or revision (optional)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Stash local edits and restore afterward</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase onto {revision}</value>
+    <comment>{revision} is the base commit.</comment>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Commit message</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Drag this commit to reorder it. The arrow buttons offer the same action.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Move “{subject}” to “{target}”. Release to update the plan.</value>
+    <comment>{subject} is the dragged commit’s subject, {target} the subject of the commit it is dropped on.</comment>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Interactive Rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash/fixup need a preceding commit. Reword needs a message.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Move earlier</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Move later</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Rebase action</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+    <comment>Verb: starts the interactive rebase.</comment>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Rebase steps</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commits run from top to bottom. This rewrites history; published commits may require a force-with-lease push.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Update affected branches</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>The commits unique to “{branch}” are replayed on top of the chosen branch, rewriting their identities. A rebase that hits conflicts is aborted, leaving the branch as it was.</value>
+    <comment>{branch} is the current branch.</comment>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase “{branch}”</value>
+    <comment>{branch} is the current branch.</comment>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Move “{subject}” earlier</value>
+    <comment>{subject} is the commit’s subject.</comment>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Move “{subject}” later</value>
+    <comment>{subject} is the commit’s subject.</comment>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Onto branch</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Edit Rebase Plan…</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Commits after this base, through HEAD, open in the rebase plan editor.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Choose Rebase Range</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Choose up to 1,000 commits with no merge commits among them. To rebase merge commits, run the rebase in Terminal.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Recovery branch name</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Current branch</value>
+    <comment>Accessible state of the checked-out branch’s row.</comment>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Create Branch</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog entry</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Choose an entry to preserve as a new branch.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Recover from Reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura can’t find that commit. Check its ID, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura can’t compare those revisions. Choose them again, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura can’t read the history of this file at that revision. Choose another revision, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura can’t search the history with that filter. Check the branch, author, path, and text, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura couldn’t list the repositories for this account. Check the HTTPS API address and the account, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura can’t open a repository at that path. Choose the repository’s folder, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura didn’t start that Git action because part of it no longer fits the repository. Refresh, check the branches, commits, or files you chose, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura can’t plan a rebase for those commits. Choose the commits again, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura couldn’t read the list of recent repositories. Open a repository by choosing its folder instead.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura can’t create a repository there. Choose an empty folder you can write to, and a valid branch name, then try again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura can’t load this view for the current selection. Refresh, then choose it again.</value>
+    <comment>Shown when Asura refuses a Git request before running it.</comment>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Enter a name for the remote.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Remote name</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>Remote URL</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>The remote's Git decides whether the URL is reachable when it is next used.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Enter the remote's URL.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Remote</value>
+    <comment>Form field: the remote to fetch from or push to.</comment>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Rename</value>
+    <comment>Verb: dialog button.</comment>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Only the branch's own name changes; its upstream keeps pointing where it did.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Rename Branch</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Open this folder as the repository, or go up a level.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Folder path</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Folders</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Go to parent folder</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>No folders here</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Parent folder</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Reading folder…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Repository</value>
+    <comment>Chip marking a folder that is a Git repository.</comment>
+  </data>
   <data name="RepositoryCount" xml:space="preserve">
     <value>{count, plural, =0 {No repositories} one {# repository} other {# repositories}}</value>
     <comment>How many repositories a hosting account lists. # is the number.</comment>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Repository creation was canceled. Inspect the destination before retrying.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Repository files</value>
+    <comment>Title of a tab and panel opened from the Git panel.</comment>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Open Git Repository</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Repository status: {status}</value>
+    <comment>{status} is the repository state, such as “Repository ready”.</comment>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Unresolved conflicts</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>No repository open</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Opening repository</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Repository ready</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Running a Git operation</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Repository unavailable</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Repository terminal</value>
+    <comment>Title of a tab and panel opened from the Git panel.</comment>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>Repository URL</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} Mixed {Mixed reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} other {Hard reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.}}</value>
+    <comment>{branch} is the current branch. The keys are reset modes; translate the text in braces.</comment>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Restore File</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>This replaces the file in your working tree with its recorded version. The index remains as it is.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Restore File from Revision</value>
   </data>
   <data name="RevisionCount" xml:space="preserve">
     <value>{count, plural, =0 {No revisions} one {# revision} other {# revisions}}</value>
     <comment>How many revisions of a file the history lists. # is the number.</comment>
   </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revision</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Revision range</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · more available</value>
+    <comment>{revisions} is a count such as “30 revisions”.</comment>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>The patch couldn’t be saved</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Save Patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Couldn’t Save the Revision</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Save Revision</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Save Stash</value>
+    <comment>Verb: button that saves the stash.</comment>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Stash all working changes.} one {Stash # selected file.} other {Stash # selected files.}}</value>
+    <comment># is the number of selected files; zero means every working change.</comment>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Save Stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Fetches from every remote every five minutes while a repository is open.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>characters</value>
+    <comment>Unit shown after a number box, such as “72 characters”.</comment>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Choose spelling dictionary file</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Commit messages</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Delete command</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Delete selected command</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>How Git panels show changes. A panel's View menu changes the same choices.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffs</value>
+    <comment>Noun: settings group about how diffs are shown.</comment>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch in the background</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch in the background</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Choices here apply to every Git panel. A repository's identity and signing are set in its panel, from Tools ▸ Repository.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git command</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>The program each Git panel runs, on that panel's own connection: a command name such as git, or a full path.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git executable</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git executable</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Highlight changed words in diffs</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Highlight changed words</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Ignore whitespace changes in diffs</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Ignore whitespace changes</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>No saved commands.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Choices that apply to every Git panel. A repository's identity and signing are set in its panel, from Tools ▸ Repository.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Commands saved from Run Custom Command… in a Git panel. Every Git panel offers them.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Saved commands</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Saved commands</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Show diffs side by side</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Show side by side</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Show whitespace characters in diffs</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Show whitespace characters</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>A UTF-8 text file on this computer with one word per line. Check Spelling looks up a commit message's words in it.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Spelling dictionary file</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Spelling dictionary</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>The count shown as you type a subject. A guide only; it never blocks a commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Subject length guide in characters</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Subject length guide</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Wrap long lines in diffs</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Wrap long lines</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Sign commits</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Signature verification unavailable</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Signing key fingerprint or identifier</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Enter a Key Below</value>
+    <comment>Choice in the signing key pop-up: type a key in the field below instead.</comment>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Available signing keys</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Source revision</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Loading canceled.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>The repository changed while loading. Refresh this view.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>The repository is no longer open.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Every word was found in this dictionary.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>No file was found at this path. Choose a UTF-8 text file with one word per line.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Choose Spelling Dictionary</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Choose a spelling dictionary smaller than 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Choose a spelling dictionary in Settings ▸ Git. Use a UTF-8 file with one word per line.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura couldn't read the spelling dictionary. Check that the dictionary file still exists, then try again.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Words to review (proper names and code identifiers may be intentional):
+
+{words}</value>
+    <comment>{words} is a list of words, one per line.</comment>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Staged changes exceed the assistance limit. Select a smaller commit.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>View staged as list</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>View staged as tree</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Starting branch or revision</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Starting revision</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Include new files</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Keep staged changes</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Stash Patch · {reference}</value>
+    <comment>{reference} is the stash, such as stash@{0}.</comment>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Message (optional)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stash</value>
+    <comment>Verb: moves the working changes onto the stash list.</comment>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Stash Changes</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Stash message</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Working changes move onto the stash list and the working tree returns to HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commits</value>
+    <comment>Noun: column header for a number of commits.</comment>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Contributor</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Contributors by commit count</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>No commits yet.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Repository size treemap</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Repository Statistics</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Tracked blob sizes at HEAD. Each rectangle represents a top-level folder; submodule contents are counted in their own repository.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Enter a whole number from {minimum} to {maximum}.</value>
+    <comment>{minimum} and {maximum} are numbers.</comment>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Add} Initialize {Initialize} Update {Update} Sync {Sync} other {Remove}}</value>
+    <comment>Verb on the submodule form button. The keys are actions; translate the text in braces.</comment>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>The submodule action couldn’t finish. Refresh, then try again.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Actions</value>
+    <comment>Noun: menu button with submodule commands.</comment>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Actions</value>
+    <comment>Noun: menu button with submodule commands.</comment>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Refresh, update or compare this submodule</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Checked-out revision</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Submodule checked-out revision</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Choose Compare Recorded and Checkout from Actions to list the files that differ.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Compare Recorded and Checkout</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Showing checked-out revision against recorded revision. Local uncommitted edits are shown in the opened submodule panel.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Add Submodule “{path}”?} Initialize {Initialize Submodule “{path}”?} Update {Update Submodule “{path}”?} Sync {Sync Submodule “{path}”?} other {Remove Submodule “{path}”?}}</value>
+    <comment>{path} is the submodule. The keys are actions; translate the text in braces.</comment>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Submodule {path}</value>
+    <comment>{path} is the submodule’s path in the repository.</comment>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>This submodule has local edits. Git may refuse to move the checkout until they are saved.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Update and initialize operate recursively. Removal stages deletion in the parent repository.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Add Submodule} Initialize {Initialize Submodule} Update {Update Submodule} Sync {Sync Submodule} other {Remove Submodule}}</value>
+    <comment>Title of the submodule form. The keys are actions; translate the text in braces.</comment>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Initialize…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>This submodule is no longer recorded in the repository.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Not checked out</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>The submodule couldn’t be opened</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Open Submodule</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Submodule path</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Recorded revision: {revision}</value>
+    <comment>{revision} is a commit hash.</comment>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Recorded revision</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Submodule revision recorded in parent index</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>The action applies recursively to this submodule.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>The recorded and checked-out revisions contain the same files.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Select a file to see how it changed.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Selected submodule file patch</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Initialized · clean</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Initialized · clean · checkout differs from recorded revision</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Initialized · local changes present</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Initialized · local changes present · checkout differs from recorded revision</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Not initialized</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Submodule revision changes</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Sync Configured URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Update Checkout…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Switch to the new branch</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Create Tag</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Create Tag</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Message (optional)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Enter a name for the tag.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>The tag marks the current HEAD commit. A message makes it an annotated tag.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Tag message</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Tag name</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Also delete the tag on remotes</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Confirm delete tag</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Delete Tag</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>The tag is removed from this repository; commits it pointed at are unaffected.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Also delete on remotes ({remotes})</value>
+    <comment>{remotes} is a list of remote names.</comment>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Delete Tag “{name}”?</value>
+    <comment>{name} is the tag.</comment>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Target revision</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Add Pattern</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Apply Patch</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Apply a unified patch to the working tree. Git checks its context before writing files.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Apply Patch</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Status Read Time</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Start Bisect</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git checks out candidates between these revisions. Mark each good, bad, or skipped in the operation controls.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Start Bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Show Blame</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>File Blame</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Compute a trial merge without moving branches or changing the index and working tree.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Preview Merge Conflicts</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Review the scope of this operation before running it.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Export Patch</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Export Patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Open Diff Tool</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>External Diff Tool</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Open Merge Tool</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>External Merge Tool</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Append one pattern to .gitignore. Tracked files remain tracked.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Add Ignore Pattern</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Lock</value>
+    <comment>Verb: form button that locks a file with Git LFS.</comment>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Install} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Track} LfsUntrack {Git LFS · Untrack} LfsLock {Git LFS · Lock} LfsUnlock {Git LFS · Unlock} other {Git LFS · Status}}</value>
+    <comment>Title of a Git LFS task form or its output. The keys are task names; translate the text in braces.</comment>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Track</value>
+    <comment>Verb: form button that tracks a path pattern with Git LFS.</comment>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Unlock</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Untrack</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Preview</value>
+    <comment>Verb: form button that computes a trial merge.</comment>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Prune</value>
+    <comment>Verb: form button that deletes stale remote branches.</comment>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Prune Remote Branches</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Show History</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Line History</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Run</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Set Tracking Branch</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Set Tracking Branch</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Verify Signature</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Commit Signature</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Repository Statistics</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Remove Tracking Branch</value>
+    <comment>Verb: form button.</comment>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Remove Tracking Branch</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Tracking branch</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (no commits)</value>
+    <comment>Status line part for a branch with no commits yet. {branch} is its name.</comment>
+  </data>
   <data name="UnresolvedFileCount" xml:space="preserve">
     <value>{count, plural, =0 {No unresolved files} one {# unresolved file} other {# unresolved files}}</value>
     <comment>How many conflicted files a merge or rebase still has. # is the number.</comment>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>View unstaged as list</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>View unstaged as tree</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Choose {field}</value>
+    <comment>Accessible name of the Choose… button beside a form field. {field} is the field’s label.</comment>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Enter a value to continue.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Choose a Folder for “{branch}”</value>
+    <comment>{branch} is the branch to check out as a worktree.</comment>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Choose a Folder for the Worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Lock Worktree} Unlock {Unlock Worktree} other {Remove Worktree}}</value>
+    <comment>Title of the worktree form. The keys are actions; translate the text in braces.</comment>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Lock</value>
+    <comment>Verb: button that locks a worktree.</comment>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>A locked worktree stays registered even when its folder is on a drive that isn’t connected.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Worktree path</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Remove Worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git removes only a clean worktree. It keeps a worktree with local edits or a lock.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Remove</value>
+    <comment>Verb.</comment>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Unlock</value>
+    <comment>Verb: button that unlocks a worktree.</comment>
   </data>
 </root>

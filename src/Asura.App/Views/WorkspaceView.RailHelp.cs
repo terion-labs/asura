@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Views;
 
@@ -11,9 +12,10 @@ public sealed partial class WorkspaceView
     public static string RailTileHelpText { get; } = RailTileHelp(HostPlatform.Current);
 
     internal static string RailTileHelp(HostOperatingSystem host) =>
-        $"Drag to reorder workspaces. {Keys(host, "Up", Asura.Core.KeyModifiers.Alt)} or "
-        + $"{Keys(host, "Down", Asura.Core.KeyModifiers.Alt)} moves the focused workspace. "
-        + $"{Keys(host, "F10", Asura.Core.KeyModifiers.Shift)} opens its menu.";
+        WorkspacesText.RailTileHelp(
+            Keys(host, "Up", Asura.Core.KeyModifiers.Alt),
+            Keys(host, "Down", Asura.Core.KeyModifiers.Alt),
+            Keys(host, "F10", Asura.Core.KeyModifiers.Shift));
 
     private static string Keys(HostOperatingSystem host, string key, Asura.Core.KeyModifiers modifiers) =>
         ShortcutText.Format(new KeyStroke(key, modifiers), host);

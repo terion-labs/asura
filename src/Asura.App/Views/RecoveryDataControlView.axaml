@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.RecoveryDataControlView"
     x:DataType="vm:RecoveryDataControlViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -15,8 +16,8 @@
     <components:ErrorNoticesView DataContext="{Binding ErrorNotices}" />
     <controls:SettingsGroup
         x:Name="RecoveryRunGroup"
-        Heading="Crash recovery data"
-        Description="Review recovery snapshots from previous runs.">
+        Heading="{x:Static v:ShellText.RecoveryHeading}"
+        Description="{x:Static v:ShellText.RecoveryDescription}">
       <!-- One state at a time: loading, nothing to show, couldn't load, or
            the list. A refresh with snapshots already listed keeps the list;
            the summary row says it is reloading. Every state sits in the
@@ -33,22 +34,22 @@
           <controls:StateOverlay
               Margin="{controls:Inset Xl}"
               Kind="Loading"
-              Heading="Loading recovery snapshots…"
-              Body="This run’s own snapshot stays protected while earlier ones load." />
+              Heading="{x:Static v:ShellText.RecoveryLoadingHeading}"
+              Body="{x:Static v:ShellText.RecoveryLoadingBody}" />
         </Panel>
         <controls:StateOverlay
             Margin="{controls:Inset Xl}"
             IsVisible="{Binding HasNoRuns, FallbackValue=False}"
             Kind="Empty"
-            Heading="No snapshots from earlier runs"
-            Body="This run’s own snapshot is protected, so it isn’t listed." />
+            Heading="{x:Static v:ShellText.RecoveryEmptyHeading}"
+            Body="{x:Static v:ShellText.RecoveryEmptyBody}" />
         <controls:StateOverlay
             Margin="{controls:Inset Xl}"
             IsVisible="{Binding HasError, FallbackValue=False}"
             Kind="Retry"
-            Heading="Recovery snapshots couldn’t be loaded"
-            Body="Nothing was removed. Click Refresh to try again."
-            ActionLabel="Refresh"
+            Heading="{x:Static v:ShellText.RecoveryLoadFailedHeading}"
+            Body="{x:Static v:ShellText.RecoveryLoadFailedBody}"
+            ActionLabel="{x:Static v:CommonText.Refresh}"
             ActionRequested="OnRefreshClick"
             FocusTarget="PrimaryAction" />
         <ItemsControl
@@ -79,7 +80,7 @@
                       VerticalAlignment="Center"
                       Classes="DestructiveButton"
                       Click="OnClearRunClick"
-                      Content="Clear…"
+                      Content="{x:Static v:ShellText.RecoveryClearSnapshotButton}"
                       AutomationProperties.Name="{Binding ClearAutomationName}" />
                 </Grid>
               </Border>
@@ -106,24 +107,24 @@
               VerticalAlignment="Center"
               Classes="SecondaryButton"
               Click="OnRefreshClick"
-              Content="Refresh"
+              Content="{x:Static v:CommonText.Refresh}"
               IsEnabled="{Binding CanRefresh, FallbackValue=False}"
-              AutomationProperties.Name="Refresh crash recovery data" />
+              AutomationProperties.Name="{x:Static v:ShellText.RecoveryRefreshName}" />
           <Button
               Grid.Column="2"
               VerticalAlignment="Center"
               Classes="DestructiveButton"
               Click="OnClearAllClick"
-              Content="Clear All…"
+              Content="{x:Static v:ShellText.RecoveryClearAllButton}"
               IsEnabled="{Binding CanClearAll, FallbackValue=False}"
-              AutomationProperties.Name="Clear all previous crash recovery data" />
+              AutomationProperties.Name="{x:Static v:ShellText.RecoveryClearAllName}" />
         </Grid>
       </Border>
       <controls:SettingsGroup.Footer>
         <TextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="Asura keeps these to reopen your work after a crash. This run’s own snapshot isn’t listed."
+            Text="{x:Static v:ShellText.RecoveryFootnote}"
             TextWrapping="Wrap" />
       </controls:SettingsGroup.Footer>
     </controls:SettingsGroup>

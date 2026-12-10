@@ -2,13 +2,14 @@
     x:Class="Asura.App.Views.RuntimePanels.PanelPlaceholderView"
     x:DataType="vm:PanelPlaceholderViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:dock="clr-namespace:Dock.Avalonia.Controls;assembly=Dock.Avalonia"
     xmlns:icons="using:FluentIcons.Avalonia"
-    AutomationProperties.Name="New panel"
+    AutomationProperties.Name="{x:Static v:ShellText.PlaceholderPanelName}"
     Classes="RuntimePanelFocusTarget"
     Focusable="True"
     HorizontalContentAlignment="Stretch"
@@ -20,7 +21,7 @@
     made it the one panel whose header answered a different set of questions.
   -->
   <controls:PanelChrome
-      CloseLabel="Close new panel"
+      CloseLabel="{x:Static v:ShellText.PlaceholderPanelCloseName}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"

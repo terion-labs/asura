@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -26,12 +27,12 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
     private bool _isVisible;
     private bool _isBusy;
     private bool _hasFailure;
-    private string _statusMessage = "Checking your setup…";
-    private string _localTerminalState = "Checking";
-    private string _localTerminalDetail = "Checking that your default shell is available.";
-    private string _credentialVaultState = "Checking";
+    private string _statusMessage = SettingsText.OnboardingCheckingSetup;
+    private string _localTerminalState = SettingsText.OnboardingCheckingState;
+    private string _localTerminalDetail = SettingsText.OnboardingCheckingShell;
+    private string _credentialVaultState = SettingsText.OnboardingCheckingState;
     private string _credentialVaultDetail =
-        "Checking that secure password storage is available.";
+        SettingsText.OnboardingCheckingVault;
     private bool _disposed;
 
     public OnboardingViewModel(
@@ -126,11 +127,11 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
 
     public bool CanFinish => IsVisible && _progress is not null && !IsBusy;
 
-    public string Title => _reviewRequested ? "Check Your Setup" : "Welcome to Asura";
+    public string Title => _reviewRequested ? SettingsText.OnboardingReviewTitle : SettingsText.OnboardingWelcomeTitle;
 
     public string Introduction => _reviewRequested
-        ? "Make sure your terminal and secure password storage are ready to use."
-        : "Asura checked the basics you need to get started.";
+        ? SettingsText.OnboardingReviewIntroduction
+        : SettingsText.OnboardingWelcomeIntroduction;
 
     public string StatusMessage
     {
@@ -212,7 +213,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
             {
                 IsBusy = true;
                 HasFailure = false;
-                StatusMessage = "Checking your setup…";
+                StatusMessage = SettingsText.OnboardingCheckingSetup;
             }, operation.Token).ConfigureAwait(false);
 
             var progress = await _progressStore.ReadAsync(operation.Token).ConfigureAwait(false);
@@ -230,7 +231,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
                     _progress = null;
                     IsVisible = true;
                     HasFailure = true;
-                    StatusMessage = "We couldn't load your setup status. Try again.";
+                    StatusMessage = SettingsText.OnboardingLoadFailed;
                     OnPropertyChanged(nameof(CanFinish));
                     return;
                 }
@@ -240,10 +241,10 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
                     || _progress.CompletedVersion < CurrentVersion;
                 HasFailure = localTerminal.HasFailure || vault.HasFailure;
                 StatusMessage = HasFailure
-                    ? "Something below needs attention, but you can still use the launcher."
+                    ? SettingsText.OnboardingNeedsAttention
                     : _progress.CompletedVersion >= CurrentVersion
-                        ? "Your setup is ready."
-                        : "No terminal was opened and no passwords were accessed during these checks.";
+                        ? SettingsText.OnboardingSetupReady
+                        : SettingsText.OnboardingNothingAccessed;
                 OnPropertyChanged(nameof(CanInteract));
                 OnPropertyChanged(nameof(CanFinish));
             }, operation.Token).ConfigureAwait(false);
@@ -260,7 +261,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
                     _progress = null;
                     IsVisible = true;
                     HasFailure = true;
-                    StatusMessage = "We couldn't check your setup. Nothing was changed.";
+                    StatusMessage = SettingsText.OnboardingCheckFailed;
                     OnPropertyChanged(nameof(CanFinish));
                 }, operation.Token).ConfigureAwait(false);
             }
@@ -304,7 +305,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
                 await PublishAsync(() =>
                 {
                     HasFailure = true;
-                    StatusMessage = "Your setup status is still loading. Try again in a moment.";
+                    StatusMessage = SettingsText.OnboardingStillLoading;
                 }, operation.Token).ConfigureAwait(false);
                 return;
             }
@@ -313,7 +314,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
             {
                 IsBusy = true;
                 HasFailure = false;
-                StatusMessage = "Saving…";
+                StatusMessage = SettingsText.OnboardingSaving;
             }, operation.Token).ConfigureAwait(false);
             var result = await _progressStore.CompleteAsync(
                     CurrentVersion,
@@ -325,14 +326,14 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
                 if (!result.IsSuccess)
                 {
                     HasFailure = true;
-                    StatusMessage = "We couldn't save this step. Try again.";
+                    StatusMessage = SettingsText.OnboardingSaveStepFailed;
                     return;
                 }
 
                 _progress = result.Value!;
                 _reviewRequested = false;
                 IsVisible = false;
-                StatusMessage = "Your setup is ready.";
+                StatusMessage = SettingsText.OnboardingSetupReady;
                 OnPropertyChanged(nameof(Title));
                 OnPropertyChanged(nameof(Introduction));
                 OnPropertyChanged(nameof(CanInteract));
@@ -349,7 +350,7 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
                 await PublishAsync(() =>
                 {
                     HasFailure = true;
-                    StatusMessage = "We couldn't save this step. Nothing else was changed.";
+                    StatusMessage = SettingsText.OnboardingSaveStepFailedNothingChanged;
                 }, operation.Token).ConfigureAwait(false);
             }
             catch (OperationCanceledException) when (operation.IsCancellationRequested)
@@ -389,8 +390,8 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
         if (local is null)
         {
             return new(
-                "Needs attention",
-                "No local terminal is set up. Add one in Connections.",
+                CommonText.NeedsAttention,
+                SettingsText.OnboardingNoLocalTerminal,
                 HasFailure: true);
         }
 
@@ -403,13 +404,13 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
         {
             ConnectionRuntimeResult<ConnectionTestReport>.Success =>
                 new(
-                    "Ready",
-                    "Your default shell is available.",
+                    CommonText.Ready,
+                    SettingsText.OnboardingShellAvailable,
                     HasFailure: false),
             ConnectionRuntimeResult<ConnectionTestReport>.Failure failure =>
                 new(
-                    "Needs attention",
-                    $"{failure.Error.Message} Open Connections to fix it.",
+                    CommonText.NeedsAttention,
+                    SettingsText.OnboardingShellFailed(failure.Error.Message),
                     HasFailure: true),
             _ => throw new InvalidOperationException(
                 "The local terminal check returned an invalid result."),
@@ -421,21 +422,21 @@ public sealed class OnboardingViewModel : ObservableObject, IDisposable
         if (_vaultAvailability.CanPersist)
         {
             return new(
-                "Ready",
+                CommonText.Ready,
                 _vaultAvailability.Persistence == SecretVaultPersistenceKind.PassphraseProtectedPersistent
-                    ? "Your passphrase protects passwords saved in this workspace."
-                    : "Passwords can be stored securely by your operating system.",
+                    ? SettingsText.OnboardingVaultPassphrase
+                    : SettingsText.OnboardingVaultSystem,
                 HasFailure: false);
         }
 
         return _vaultAvailability.Persistence == SecretVaultPersistenceKind.MemoryOnly
             ? new(
-                "Memory only",
-                "Passwords will be kept only until Asura closes.",
+                SettingsText.OnboardingVaultMemoryOnly,
+                SettingsText.OnboardingVaultMemoryOnlyDetail,
                 HasFailure: true)
             : new(
-                "Unavailable",
-                "Asura can't save passwords securely. Terminals that don't need a saved password will still work.",
+                CommonText.Unavailable,
+                SettingsText.OnboardingVaultUnavailableDetail,
                 HasFailure: true);
     }
 

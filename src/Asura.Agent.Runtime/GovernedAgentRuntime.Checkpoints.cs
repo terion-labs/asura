@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -292,7 +293,8 @@ public sealed partial class GovernedAgentRuntime
                 _snapshot = _snapshot with
                 {
                     PersistenceError = originalsSaved ? null
-                    : $"The conversation was saved with hidden content, but some originals couldn't be stored in {PlatformTerms.SecretStore}. They won't be available after Asura restarts."
+                    : AgentText.RuntimeHiddenOriginalsNotStored(PlatformTerms.SecretStore),
+                    HiddenContentNotSaved = !originalsSaved,
                 };
             }
         }
@@ -584,7 +586,7 @@ public sealed partial class GovernedAgentRuntime
                 StringSplitOptions.RemoveEmptyEntries));
         var title = normalized.Length switch
         {
-            0 => "Image conversation",
+            0 => AgentText.RuntimeConversationTitleImage,
             <= 72 => normalized,
             _ => string.Concat(normalized.AsSpan(0, 71), "…"),
         };
@@ -677,7 +679,7 @@ public sealed partial class GovernedAgentRuntime
                 null,
                 new GovernedAgentConversationSummary(
                     item.RunId,
-                    "Unavailable conversation",
+                    AgentText.RuntimeConversationTitleUnavailable,
                     null,
                     null,
                     0,
@@ -695,7 +697,7 @@ public sealed partial class GovernedAgentRuntime
                 null,
                 new GovernedAgentConversationSummary(
                     item.RunId,
-                    "Corrupt conversation",
+                    AgentText.RuntimeConversationTitleCorrupt,
                     null,
                     null,
                     0,
@@ -718,7 +720,7 @@ public sealed partial class GovernedAgentRuntime
                     item.RunId,
                     history.Error?.Code ==
                         AgentSessionCheckpointStoreErrorCode.CorruptData
-                            ? "Corrupt conversation metadata"
+                            ? AgentText.RuntimeConversationTitleCorruptMetadata
                             : descriptor.Title,
                     descriptor.ProviderId,
                     descriptor.Model,
@@ -923,10 +925,10 @@ public sealed partial class GovernedAgentRuntime
         ReportCheckpointSaveFailure(code switch
         {
             AgentCheckpointCaptureErrorCode.UnsafeContent =>
-                "The credential filter blocked saving part of this conversation.",
+                AgentText.RuntimeSaveBlockedByCredentialFilter,
             AgentCheckpointCaptureErrorCode.SessionNotIdle =>
-                "The conversation was not ready to be saved.",
-            _ => "The conversation could not be prepared within the local save limits.",
+                AgentText.RuntimeSaveNotReady,
+            _ => AgentText.RuntimeSaveOverLimits,
         });
     }
 
@@ -938,11 +940,11 @@ public sealed partial class GovernedAgentRuntime
         ReportCheckpointSaveFailure(code switch
         {
             AgentSessionCheckpointStoreErrorCode.RevisionConflict =>
-                "A conflicting saved version prevented this conversation from being updated.",
-            AgentSessionCheckpointStoreErrorCode.Cancelled => "Saving the conversation was interrupted.",
+                AgentText.RuntimeSaveRevisionConflict,
+            AgentSessionCheckpointStoreErrorCode.Cancelled => AgentText.RuntimeSaveInterrupted,
             AgentSessionCheckpointStoreErrorCode.InvalidCheckpoint or AgentSessionCheckpointStoreErrorCode.CorruptData =>
-                "The local conversation data could not be validated.",
-            _ => "The local database could not save this conversation.",
+                AgentText.RuntimeSaveDataInvalid,
+            _ => AgentText.RuntimeSaveDatabaseFailed,
         });
     }
 
@@ -955,14 +957,16 @@ public sealed partial class GovernedAgentRuntime
                 return;
             }
 
+            var keepsExisting = reason is null && _snapshot.PersistenceError is not null;
             _snapshot = _snapshot with
             {
                 Status = _snapshot.State == GovernedAgentState.Ready
-                    ? "This conversation could not be saved locally."
+                    ? AgentText.RuntimeSaveFailedStatus
                     : _snapshot.Status,
-                PersistenceError = reason is null && _snapshot.PersistenceError is { } existing
-                    ? existing
-                    : $"{reason ?? "Recent messages could not be saved."} Keep this workspace open and copy any messages you need before restarting.",
+                PersistenceError = keepsExisting
+                    ? _snapshot.PersistenceError
+                    : AgentText.RuntimeSaveFailedKeepOpen(reason ?? AgentText.RuntimeRecentMessagesNotSaved),
+                HiddenContentNotSaved = keepsExisting && _snapshot.HiddenContentNotSaved,
             };
         }
 

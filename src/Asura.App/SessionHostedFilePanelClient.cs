@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -91,7 +92,7 @@ public sealed class SessionHostedFilePanelClient :
                 new FilePanelError(
                     FilePanelErrorCode.UnsupportedCapability,
                     "file_content_unsupported",
-                    "Whole files can't be opened from this location.",
+                    FilesText.WholeFileUnsupported,
                     false)));
 
     public IReadOnlyList<FileProviderProfileDescriptor> Profiles
@@ -732,18 +733,18 @@ public sealed class SessionHostedFilePanelClient :
     /// </summary>
     internal static string HostFailureMessage(HostErrorCode code) => code switch
     {
-        HostErrorCode.Cancelled => "The file operation was canceled.",
+        HostErrorCode.Cancelled => FilesText.HostCanceled,
         HostErrorCode.RevisionConflict or HostErrorCode.IdempotencyKeyReused =>
-            "The files changed while Asura was working with them.",
-        HostErrorCode.CapabilityNotSupported => "This location doesn’t support that action.",
+            FilesText.HostFilesChanged,
+        HostErrorCode.CapabilityNotSupported => FilesText.HostActionUnsupported,
         HostErrorCode.LeaseDenied or HostErrorCode.ConfirmationRequired =>
-            "Asura isn’t allowed to change these files right now.",
+            FilesText.HostNotAllowed,
         HostErrorCode.NotFound
             or HostErrorCode.SessionClosed
-            or HostErrorCode.ResynchronizationRequired => "The connection to these files closed.",
-        HostErrorCode.InvalidRequest => "Asura can’t open that location on this connection.",
-        HostErrorCode.DeadlineExceeded => "The file operation didn’t finish in time.",
-        _ => "Asura couldn’t finish working with the files.",
+            or HostErrorCode.ResynchronizationRequired => FilesText.HostConnectionClosed,
+        HostErrorCode.InvalidRequest => FilesText.HostInvalidLocation,
+        HostErrorCode.DeadlineExceeded => FilesText.HostTimedOut,
+        _ => FilesText.HostFailed,
     };
 
     private static FilePanelErrorCode MapHostErrorCode(HostErrorCode code) => code switch

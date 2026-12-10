@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -46,11 +47,11 @@ public sealed partial class AgentChatImagePreview : UserControl
         if (change.Property == AttachmentProperty)
         {
             ReleaseImages();
-            var name = Attachment?.FileName ?? "Image";
-            Fallback.Text = "Image · " + name;
+            var name = Attachment?.FileName ?? AgentText.ImageDefaultName;
+            Fallback.Text = AgentText.ImageFallback(name);
             PreviewTitle.Text = name;
             ToolTip.SetTip(OpenPreview, name);
-            AutomationProperties.SetName(OpenPreview, "Open image preview " + name);
+            AutomationProperties.SetName(OpenPreview, AgentText.OpenImagePreviewName(name));
             LoadWhenVisible();
         }
         else if (change.Property == BoundsProperty)
@@ -122,7 +123,7 @@ public sealed partial class AgentChatImagePreview : UserControl
         Thumbnail.Source = image;
         Thumbnail.IsVisible = image is not null;
         Fallback.IsVisible = image is null;
-        Fallback.Text = "Image preview unavailable · " + Attachment?.FileName;
+        Fallback.Text = AgentText.ImagePreviewUnavailableNamed(Attachment?.FileName ?? string.Empty);
         OpenPreview.IsEnabled = image is not null;
     }
 
@@ -139,7 +140,7 @@ public sealed partial class AgentChatImagePreview : UserControl
         var size = TopLevel.GetTopLevel(this)?.Bounds.Size ?? new Size(800, 600);
         PreviewSurface.Width = Math.Max(160, Math.Min(720, size.Width - 64));
         PreviewSurface.Height = Math.Max(160, Math.Min(520, size.Height - 96));
-        PreviewStatus.Text = "Loading image…";
+        PreviewStatus.Text = AgentText.ImageLoading;
         PreviewStatus.IsVisible = true;
         var image = await DecodeAsync(Attachment, OrdinaryImagePreviewDecoder.PreferredMaximumWidth);
         if (generation != _previewGeneration)
@@ -148,7 +149,7 @@ public sealed partial class AgentChatImagePreview : UserControl
             return;
         }
         EnlargedImage.Source = image;
-        PreviewStatus.Text = "Image preview unavailable";
+        PreviewStatus.Text = AgentText.ImagePreviewUnavailable;
         PreviewStatus.IsVisible = image is null;
     }
 

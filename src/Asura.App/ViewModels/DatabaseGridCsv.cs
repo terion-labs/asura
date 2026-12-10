@@ -27,8 +27,7 @@ internal static class DatabaseGridCsv
         if ((long)rowCount * tableColumnCount > MaximumStagedCells)
         {
             throw Refused(
-                $"The import would change more than {MaximumStagedCells.ToString("N0", CultureInfo.InvariantCulture)} cells. "
-                + "Import fewer rows at a time.");
+                DatabaseText.CsvTooManyCells(MaximumStagedCells.ToString("N0", CultureInfo.InvariantCulture)));
         }
     }
 
@@ -46,13 +45,13 @@ internal static class DatabaseGridCsv
 
         if (text.Length > MaximumCharacters)
         {
-            throw Refused("The CSV file is too large to import. Import a file of up to 16 MB, or split it into smaller files.");
+            throw Refused(DatabaseText.CsvFileTooLarge);
         }
 
         var rows = ParseRows(text.TrimStart('\uFEFF'), maximumColumns);
         if (rows.Count == 0)
         {
-            throw Refused("The CSV file is empty. Choose a file whose first row names the columns.");
+            throw Refused(DatabaseText.CsvEmpty);
         }
 
         if (rows.Count > MaximumRows + 1)
@@ -63,7 +62,7 @@ internal static class DatabaseGridCsv
         var headers = rows[0].ToArray();
         if (headers.Length == 0 || headers.Any(header => header.Length == 0))
         {
-            throw Refused("Every column needs a name in the first row of the CSV file. Add the missing names, then import again.");
+            throw Refused(DatabaseText.CsvMissingColumnName);
         }
 
         var duplicates = headers
@@ -131,7 +130,7 @@ internal static class DatabaseGridCsv
             if (rows.Count == 0 && field.Length > MaximumHeaderCharacters)
             {
                 throw Refused(
-                    $"A column name in the first row of the CSV file is longer than {MaximumHeaderCharacters.ToString("N0", CultureInfo.InvariantCulture)} characters. Shorten it, then import again.");
+                    DatabaseText.CsvColumnNameTooLong(MaximumHeaderCharacters.ToString("N0", CultureInfo.InvariantCulture)));
             }
 
             fields.Add(field.ToString());
@@ -178,7 +177,7 @@ internal static class DatabaseGridCsv
             if (afterQuote && character is not (',' or '\r' or '\n'))
             {
                 throw Refused(
-                    $"The CSV file has text after a closing quotation mark, at character {index + 1:N0}. Fix the quoting, then import again.");
+                    DatabaseText.CsvTextAfterQuote(index + 1));
             }
 
             switch (character)
@@ -190,7 +189,7 @@ internal static class DatabaseGridCsv
                     break;
                 case '"':
                     throw Refused(
-                        $"The CSV file has a quotation mark inside an unquoted value, at character {index + 1:N0}. Put the value in quotation marks and double the one inside it, then import again.");
+                        DatabaseText.CsvQuoteInsideValue(index + 1));
                 case ',':
                     EndField();
                     rowStarted = true;
@@ -216,7 +215,7 @@ internal static class DatabaseGridCsv
 
         if (inQuotes)
         {
-            throw Refused("The CSV file ends inside a quoted value. Add the missing closing quotation mark, then import again.");
+            throw Refused(DatabaseText.CsvUnclosedQuote);
         }
 
         if (rowStarted || fieldStarted || afterQuote || fields.Count > 0)
@@ -228,8 +227,7 @@ internal static class DatabaseGridCsv
     }
 
     private static InvalidDataException TooManyRows() => Refused(
-        $"The CSV file has more than {MaximumRows.ToString("N0", CultureInfo.InvariantCulture)} rows. "
-        + "Split it into files of up to that many rows, then import each one.");
+        DatabaseText.CsvTooManyRows(MaximumRows.ToString("N0", CultureInfo.InvariantCulture)));
 
     private static InvalidDataException Refused(string message) =>
         FailureReason.Readable(new InvalidDataException(message));

@@ -1,4 +1,5 @@
 using System.Text;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -21,11 +22,11 @@ public sealed partial class GitRuntimePanelViewModel
         foreach (var item in StagedItems)
         {
             var result = await _client.ReadDiffAsync(repository, new(GitDiffArea.Index, item.Path, item.Change.OriginalPath), _lifetime.Token);
-            if (result is GitResult<GitDiffDocument>.Failure failure) { PresentFailure(failure.Error, "Couldn't read staged changes"); return null; }
+            if (result is GitResult<GitDiffDocument>.Failure failure) { PresentFailure(failure.Error, GitText.IssueReadStagedChanges); return null; }
             var diff = ((GitResult<GitDiffDocument>.Success)result).Value;
             if (diff.IsTruncated || prompt.Length + diff.RawPatch.Length > 200000)
             {
-                PresentFailure(new GitError(GitErrorCode.Unsupported, "Staged changes exceed the assistance limit. Select a smaller commit.", Retryable: false), "Staged diff is too large");
+                PresentFailure(new GitError(GitErrorCode.Unsupported, GitText.StagedDiffTooLargeDetail, Retryable: false), GitText.IssueStagedDiffTooLarge);
                 return null;
             }
             prompt.Append("File: ").Append(item.Path).Append('\n').Append(diff.RawPatch).Append('\n');

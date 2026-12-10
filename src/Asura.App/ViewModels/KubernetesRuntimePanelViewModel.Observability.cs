@@ -13,7 +13,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private IReadOnlyList<KubernetesHelmRelease> _releases = [];
     private IReadOnlyList<KubernetesHelmRevisionRow> _helmHistory = [];
     private KubernetesHelmRelease? _selectedRelease;
-    private string _metricsStatus = "Load current usage from the cluster metrics API.";
+    private string _metricsStatus = KubernetesText.MetricsStatusInitial;
     private bool _nodeMetrics;
     private int? _helmOffset;
     private bool _hasLoadedHelm;
@@ -34,7 +34,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
         private set { if (SetProperty(ref _hasLoadedHelm, value)) { OnPropertyChanged(nameof(HelmLoadLabel)); } }
     }
 
-    public string HelmLoadLabel => HasLoadedHelm ? "Refresh" : "Load Releases";
+    public string HelmLoadLabel => HasLoadedHelm ? CommonText.Refresh : KubernetesText.LoadReleases;
     public Task HelmHistoryLoading { get; private set; } = Task.CompletedTask;
     public KubernetesHelmRelease? SelectedRelease
     {
@@ -47,7 +47,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     public string SelectedCpuUsage => FormatSelectedUsage(false);
     public string SelectedMemoryUsage => FormatSelectedUsage(true);
     public string SelectedDiskUsage => (_inspection ?? SelectedResource) is { } selected
-        ? KubernetesResourceRow.Create(selected, Usage.Select(item => item.Entry)).DiskDetail : "N/A";
+        ? KubernetesResourceRow.Create(selected, Usage.Select(item => item.Entry)).DiskDetail : KubernetesText.NotAvailable;
     public Task LoadMetricsAsync() => RefreshResourceUsageAsync();
     public async Task RefreshResourceUsageAsync()
     {
@@ -61,7 +61,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
         string? ns = nodes ? null : EffectiveNamespace;
         IsMetricsLoading = true;
         ClearResourceUsage();
-        MetricsStatus = "Loading current usage…";
+        MetricsStatus = KubernetesText.MetricsLoading;
         try
         {
             var kind = nodes ? KubernetesMetricsKind.Nodes : KubernetesMetricsKind.Pods;
@@ -69,7 +69,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             string? apiFailure = null;
             try { snapshot = await _session.ReadMetricsAsync(new(kind, ns), cancellationToken); }
             catch (KubernetesRequestException exception) { apiFailure = KubernetesErrorText.Describe(exception, KubernetesActivity.Metrics); }
-            catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested) { apiFailure = "The cluster didn’t report usage in time. Refresh to try again."; }
+            catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested) { apiFailure = KubernetesText.MetricsTimedOut; }
             if (_disposed || generation != _generation || version != _metricsVersion) { return; }
             await DiscoverMetricsProvidersAsync();
             if (_disposed || generation != _generation || version != _metricsVersion) { return; }
@@ -95,14 +95,14 @@ public sealed partial class KubernetesRuntimePanelViewModel
             Usage = [.. snapshot.Entries.Select(entry => new KubernetesUsageRow(entry))];
             MetricsStatus = snapshot.Availability switch
             {
-                KubernetesDataAvailability.Available when snapshot.Entries.Count > 0 => $"{source} · {DateText.FormatTime(snapshot.Entries.Max(entry => entry.Timestamp), "Time unknown")}",
-                KubernetesDataAvailability.Forbidden => "Metrics access denied. Resource browsing remains available.",
-                _ => nodes && provider is not null ? "Node usage unavailable. The metrics service needs node-exporter samples linked to Kubernetes nodes."
-                    : "Current usage unavailable. " + (apiFailure ?? MetricsProviderStatus),
+                KubernetesDataAvailability.Available when snapshot.Entries.Count > 0 => $"{source} · {DateText.FormatTime(snapshot.Entries.Max(entry => entry.Timestamp), KubernetesText.MetricsTimeUnknown)}",
+                KubernetesDataAvailability.Forbidden => KubernetesText.MetricsForbidden,
+                _ => nodes && provider is not null ? KubernetesText.NodeUsageUnavailable
+                    : KubernetesText.CurrentUsageUnavailable(apiFailure ?? MetricsProviderStatus),
             };
             PublishUsage();
         }
-        catch (OperationCanceledException) { if (!_disposed && version == _metricsVersion) { MetricsStatus = "Metrics request canceled or timed out."; } }
+        catch (OperationCanceledException) { if (!_disposed && version == _metricsVersion) { MetricsStatus = KubernetesText.MetricsCanceled; } }
         catch (KubernetesRequestException exception) { if (!_disposed && generation == _generation && version == _metricsVersion) { MetricsStatus = KubernetesErrorText.Describe(exception, KubernetesActivity.Metrics); } }
         finally { if (!_disposed && version == _metricsVersion) { IsMetricsLoading = false; } }
     }
@@ -117,11 +117,11 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private string FormatSelectedUsage(bool memory)
     {
         var selected = _inspection ?? SelectedResource;
-        if (selected is null) { return "N/A"; }
+        if (selected is null) { return KubernetesText.NotAvailable; }
         var row = KubernetesResourceRow.Create(selected, Usage.Select(item => item.Entry));
         // The inspector writes CPU the way its history chart does; the fixed
         // three decimals belong to the table's right-aligned column.
-        return memory ? row.Memory : row.CpuValue is { } cores ? TimeSeriesChart.Format((double)cores, TimeSeriesUnit.Cores) : "N/A";
+        return memory ? row.Memory : row.CpuValue is { } cores ? TimeSeriesChart.Format((double)cores, TimeSeriesUnit.Cores) : KubernetesText.NotAvailable;
     }
     public async Task LoadHelmAsync(bool nextPage = false)
     {
@@ -165,9 +165,9 @@ public sealed partial class KubernetesRuntimePanelViewModel
 public sealed record KubernetesUsageRow(KubernetesUsageEntry Entry)
 {
     public string Identity => $"{Entry.Namespace}/{Entry.Name}{(Entry.Container is null ? "" : $" · {Entry.Container}")}";
-    public string Usage => $"CPU {Format(Entry.CpuCores)} · Memory {(Entry.MemoryBytes is { } bytes ? KubernetesResourceRow.FormatBytes(bytes) : "unavailable")}";
-    public string Sample => $"{DateText.Format(Entry.Timestamp, "Timestamp unavailable")} · Window {Entry.Window}";
-    private static string Format(decimal? value) => value is { } cores ? TimeSeriesChart.Format((double)cores, TimeSeriesUnit.Cores) : "unavailable";
+    public string Usage => KubernetesText.UsageLine(Format(Entry.CpuCores), Entry.MemoryBytes is { } bytes ? KubernetesResourceRow.FormatBytes(bytes) : KubernetesText.UsageValueUnavailable);
+    public string Sample => KubernetesText.SampleLine(DateText.Format(Entry.Timestamp, KubernetesText.TimestampUnavailable), Entry.Window);
+    private static string Format(decimal? value) => value is { } cores ? TimeSeriesChart.Format((double)cores, TimeSeriesUnit.Cores) : KubernetesText.UsageValueUnavailable;
 }
 
 /// <summary>
@@ -208,7 +208,7 @@ public static class KubernetesHelmText
 
     public static string Status(string? status)
     {
-        if (string.IsNullOrWhiteSpace(status)) { return "Unknown"; }
+        if (string.IsNullOrWhiteSpace(status)) { return CommonText.Unknown; }
         var words = status.Trim().Replace('-', ' ').Replace('_', ' ').ToLowerInvariant();
         return char.ToUpperInvariant(words[0]) + words[1..];
     }

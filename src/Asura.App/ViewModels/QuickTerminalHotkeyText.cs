@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -34,19 +35,19 @@ internal static class QuickTerminalHotkeyText
         if (string.IsNullOrWhiteSpace(text))
         {
             throw FailureReason.Readable(new FormatException(
-                $"Enter a shortcut for Quick Terminal, for example {Example}."));
+                TerminalText.ShortcutEmpty(Example)));
         }
 
         if (!ShortcutText.TryParseStroke(text, out var stroke))
         {
             throw FailureReason.Readable(new FormatException(
-                $"Enter one key with at least one modifier, for example {Example}."));
+                TerminalText.ShortcutUnreadable(Example)));
         }
 
         if (stroke.Modifiers == KeyModifiers.None)
         {
             throw FailureReason.Readable(new FormatException(
-                $"Use at least one modifier with the key, for example {Example}."));
+                TerminalText.ShortcutNeedsModifier(Example)));
         }
 
         return stroke;
@@ -70,13 +71,11 @@ internal static class QuickTerminalHotkeyText
 
         if (MacOsStandardShortcuts.TryFindSystem(stroke, out var system))
         {
-            return $"{Format(stroke, host)} is reserved by macOS for {system.Owner}. "
-                + "A global shortcut takes it from every app, so choose another shortcut.";
+            return TerminalText.ShortcutReservedBySystem(Format(stroke, host), system.Owner);
         }
 
         return MacOsStandardShortcuts.TryFindMenu(stroke, out var menu)
-            ? $"{Format(stroke, host)} is Asura's menu shortcut for {menu.Owner}. "
-                + "A global shortcut takes it from the menu, so choose another shortcut."
+            ? TerminalText.ShortcutReservedByMenu(Format(stroke, host), menu.Owner)
             : null;
     }
 }

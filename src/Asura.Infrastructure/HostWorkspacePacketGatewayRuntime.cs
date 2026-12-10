@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -48,7 +49,7 @@ internal sealed class HostWorkspacePacketGatewayRuntime : IWorkspacePacketGatewa
                 Error(
                     NetworkConnectionErrorCode.InvalidConfiguration,
                     "workspace_packet_gateway_host_only_network_missing",
-                    "The workspace environment has no host-only network for its packet gateway.",
+                    ConnectionsText.NetworkGatewayHostOnlyMissing,
                     retryable: false));
         }
 
@@ -61,14 +62,14 @@ internal sealed class HostWorkspacePacketGatewayRuntime : IWorkspacePacketGatewa
                     Error(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "workspace_packet_gateway_already_active",
-                        "This workspace environment already has an active host packet gateway.",
+                        ConnectionsText.NetworkGatewayAlreadyActive,
                         retryable: true));
             }
         }
 
         try
         {
-            progress?.Report(new NetworkConnectionProgress("Starting host packet gateway…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkGatewayStartingProgress));
             var opened = await _backend.OpenAsync(request, progress, cancellationToken)
                 .ConfigureAwait(false);
             if (opened is NetworkConnectionResult<IHostWorkspacePacketGatewayBackendSession>.Failure
@@ -89,7 +90,7 @@ internal sealed class HostWorkspacePacketGatewayRuntime : IWorkspacePacketGatewa
                     Error(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "workspace_packet_gateway_route_incomplete",
-                        "The host route must carry TCP traffic for every negotiated workspace address family.",
+                        ConnectionsText.NetworkGatewayRouteIncomplete,
                         retryable: false));
             }
 
@@ -115,7 +116,7 @@ internal sealed class HostWorkspacePacketGatewayRuntime : IWorkspacePacketGatewa
                 Error(
                     NetworkConnectionErrorCode.Cancelled,
                     "workspace_packet_gateway_cancelled",
-                    "Starting the host packet gateway was canceled.",
+                    ConnectionsText.NetworkGatewayStartCanceled,
                     retryable: false));
         }
         catch (Exception exception)
@@ -128,7 +129,7 @@ internal sealed class HostWorkspacePacketGatewayRuntime : IWorkspacePacketGatewa
                 Error(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "workspace_packet_gateway_start_failed",
-                    "The host packet gateway could not be started. No packet route was opened.",
+                    ConnectionsText.NetworkGatewayStartFailed,
                     retryable: true));
         }
     }

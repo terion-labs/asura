@@ -21,7 +21,7 @@ public sealed record AiProviderSecretOption(
         ? Label
         : IsAvailable
             ? $"{Label} · {Kind}"
-            : $"Missing · {Reference.Value.Value}";
+            : AgentText.ProviderCredentialMissing(Reference.Value.Value);
 }
 
 public sealed record AiProviderIdentityOption(
@@ -32,7 +32,7 @@ public sealed record AiProviderIdentityOption(
 {
     public string Availability => IsRuntimeSupported
         ? Category
-        : $"{Category} · Coming soon";
+        : AgentText.ProviderComingSoon(Category);
 
     public string Summary => $"{DisplayName} · {Availability}";
 }
@@ -76,13 +76,12 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
     private SecretRef? _oauthSessionReference;
     private CancellationTokenSource? _authenticationAttempt;
     private bool _isAuthenticating;
-    private string _authenticationStatus = "Choose how Asura authenticates this provider.";
+    private string _authenticationStatus = AgentText.ProviderAuthenticationPrompt;
     private string _deviceCode = string.Empty;
     private string _authenticationUri = string.Empty;
     private bool _isTesting;
-    private string _testStatus = "Not tested";
-    private string _testDetail =
-        "Tests use the saved credential to load the provider's model list.";
+    private string _testStatus = CommonText.NotTested;
+    private string _testDetail = AgentText.ProviderTestDetailInitial;
     private IReadOnlyList<AiProviderModelDescriptor> _models = [];
     private AiProviderProfile? _modelCatalogProfile;
     private readonly Func<CreateSecretRequest, SecretMaterial, CancellationToken, ValueTask<SecretVaultResult<SecretMetadata>>>? _storeCredential;
@@ -111,7 +110,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             .Select(definition => new AiProviderIdentityOption(
                 definition.Identity,
                 definition.DisplayName,
-                definition.Category.ToString(),
+                CategoryName(definition.Category),
                 definition.IsRuntimeSupported))];
         SecretOptions = BuildSecretOptions(secrets, existing);
         _selectedCredential = SecretOptions[0];
@@ -163,7 +162,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         if (existing.Authentication is AiProviderAuthentication.OAuth oauth)
         {
             _oauthSessionReference = oauth.Session;
-            _authenticationStatus = $"The OAuth session is stored in {PlatformTerms.SecretStore}.";
+            _authenticationStatus = AgentText.ProviderOAuthSessionStored(PlatformTerms.SecretStore);
         }
 
         RebuildAuthenticationOptions(existingMode);
@@ -173,7 +172,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
 
     public bool IsEditing => ExpectedRevision is not null;
 
-    public string EditorTitle => IsEditing ? "Edit AI Provider" : "New AI Provider";
+    public string EditorTitle => IsEditing ? AgentText.ProviderEditTitle : AgentText.ProviderNewTitle;
 
     public string ProfileId => _id.Value;
 
@@ -231,15 +230,15 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
     /// the same API, which is what makes the line worth showing.
     /// </summary>
     public string ProviderProtocol =>
-        $"Uses the {ProtocolDisplayName(AiProviderCatalog.Get(Kind).Protocol)}.";
+        AgentText.ProviderUsesProtocol(ProtocolDisplayName(AiProviderCatalog.Get(Kind).Protocol));
 
     public string ProviderCategory => AiProviderCatalog.Get(Kind).Category.ToString();
 
     public bool IsProviderRuntimeSupported => AiProviderCatalog.Get(Kind).IsRuntimeSupported;
 
     public string ProviderAvailability => IsProviderRuntimeSupported
-        ? "This provider is available."
-        : "Asura doesn't support this AI provider yet, so you can't save or test it.";
+        ? AgentText.ProviderAvailable
+        : AgentText.ProviderNotSupported;
 
     public string Endpoint
     {
@@ -334,8 +333,8 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
     public bool IsEndpointEditable => !UsesInteractiveAuthentication;
 
     public string EndpointPolicy => UsesInteractiveAuthentication
-        ? "OAuth request destinations are pinned to the provider's official endpoint."
-        : "HTTPS is required except for an exact loopback endpoint. Redirects, embedded credentials, queries, and fragments are rejected.";
+        ? AgentText.ProviderEndpointPolicyOAuth
+        : AgentText.ProviderEndpointPolicy;
 
     public bool IsInteractiveAuthenticationAvailable =>
         UsesInteractiveAuthentication
@@ -349,8 +348,8 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
 
     public string AuthenticationButtonLabel => SelectedAuthentication?.Mode
         == AiProviderEditorAuthenticationMode.OAuthBrowser
-            ? "Connect in Browser"
-            : "Connect with Device Code";
+            ? AgentText.ProviderConnectInBrowser
+            : AgentText.ProviderConnectWithDeviceCode;
 
     public bool IsAuthenticating
     {
@@ -441,14 +440,14 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
     {
         if (!UsesCredential || !CanStoreCredential)
         {
-            CredentialStatus = "Enter an API key before storing it.";
+            CredentialStatus = AgentText.ProviderEnterApiKeyFirst;
             return false;
         }
 
         IsStoringCredential = true;
         try
         {
-            var request = new CreateSecretRequest(SecretRef.New(), $"{Required(Name, "Provider name")} API key",
+            var request = new CreateSecretRequest(SecretRef.New(), $"{Required(Name, AgentText.ProviderNameRequired)} API key",
                 SecretKind.ApiKey, new SecretScope(SecretScopeKind.AiProvider, _id.Value),
                 new SecretUsePurpose(SecretUseKind.UserManagement, _id.Value));
             using var material = SecretMaterial.TakeOwnership(Encoding.UTF8.GetBytes(ApiKeyValue));
@@ -456,30 +455,30 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             var result = await _storeCredential!(request, material, cancellationToken);
             if (result is not SecretVaultResult<SecretMetadata>.Success success)
             {
-                CredentialStatus = $"Asura couldn't store the API key. Check that {PlatformTerms.SecretStore} is unlocked, then try again.";
+                CredentialStatus = AgentText.ProviderStoreKeyFailedLocked(PlatformTerms.SecretStore);
                 ReportError(CredentialStatus);
                 return false;
             }
 
             // Create a fresh entry, never overwrite a key another saved profile may still use.
-            var option = new AiProviderSecretOption(success.Value.Reference, success.Value.Label, "API key", true);
+            var option = new AiProviderSecretOption(success.Value.Reference, success.Value.Label, AgentText.ProviderSecretKindApiKey, true);
             SecretOptions = [.. SecretOptions, option];
             _selectedCredential = option;
             OnPropertyChanged(nameof(SecretOptions));
             OnPropertyChanged(nameof(SelectedCredential));
             OnPropertyChanged(nameof(HasSingleCredentialOption));
             OnPropertyChanged(nameof(HasMultipleCredentialOptions));
-            CredentialStatus = $"The API key is stored in {PlatformTerms.SecretStore} and selected for this provider.";
+            CredentialStatus = AgentText.ProviderKeyStored(PlatformTerms.SecretStore);
             return true;
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            CredentialStatus = "Storing the API key was canceled.";
+            CredentialStatus = AgentText.ProviderStoreKeyCanceled;
             return false;
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
-            CredentialStatus = "Asura couldn't store the API key. Enter a provider name and key, then try again.";
+            CredentialStatus = AgentText.ProviderStoreKeyFailed;
             ReportError(CredentialStatus);
             return false;
         }
@@ -537,7 +536,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         {
             throw InvalidField.Exception(
                 nameof(ApiKeyValue),
-                "Store the entered API key before saving the provider.");
+                AgentText.ProviderStoreKeyBeforeSaving);
         }
 
         return new(BuildProfile(), ExpectedRevision);
@@ -581,7 +580,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         IsAuthenticating = true;
         DeviceCode = string.Empty;
         AuthenticationUri = string.Empty;
-        AuthenticationStatus = "Starting authentication…";
+        AuthenticationStatus = AgentText.ProviderStartingAuthentication;
         try
         {
             if (SelectedAuthentication!.Mode
@@ -597,7 +596,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
                 }
 
                 AuthenticationUri = authorization.AuthorizationUri.AbsoluteUri;
-                AuthenticationStatus = "Complete authentication in the browser.";
+                AuthenticationStatus = AgentText.ProviderCompleteInBrowser;
                 return new AiProviderAuthenticationLaunch(
                     authorization.AuthorizationUri,
                     ObserveAuthenticationAsync(authorization.Completion, attempt));
@@ -616,7 +615,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             DeviceCode = device.UserCode;
             AuthenticationUri = device.VerificationUri.AbsoluteUri;
             AuthenticationStatus =
-                "Enter the device code in the browser, then return here.";
+                AgentText.ProviderEnterDeviceCode;
             return new AiProviderAuthenticationLaunch(
                 device.VerificationUri,
                 ObserveAuthenticationAsync(device.Completion, attempt));
@@ -625,14 +624,14 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         {
             CompleteAuthenticationAttempt(
                 attempt,
-                "Authentication was canceled.");
+                AgentText.ProviderAuthenticationCanceled);
             return null;
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             CompleteAuthenticationAttempt(
                 attempt,
-                "Asura couldn't start signing in. Try again.");
+                AgentText.ProviderSignInStartFailed);
             ReportError(AuthenticationStatus);
             return null;
         }
@@ -647,7 +646,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
 
         if (!IsProviderRuntimeSupported)
         {
-            TestStatus = "Provider unavailable";
+            TestStatus = AgentText.ProviderUnavailableStatus;
             TestDetail = ProviderAvailability;
             return;
         }
@@ -666,17 +665,17 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         }
         catch (Exception exception) when (exception is ArgumentException or UriFormatException)
         {
-            TestStatus = "Validation failed";
+            TestStatus = CommonText.ValidationFailed;
             TestDetail = DescribeRefusal(
                 exception,
-                "Asura can't test the provider with these settings. Check the endpoint and authentication, then test again.");
+                AgentText.ProviderTestCannotStart);
             ReportError(TestDetail, TestStatus);
             return;
         }
 
         IsTesting = true;
-        TestStatus = "Testing provider";
-        TestDetail = "Loading the provider's model list…";
+        TestStatus = AgentText.ProviderTesting;
+        TestDetail = AgentText.ProviderLoadingModels;
         try
         {
             var result = await _runtime.TestAsync(profile, cancellationToken);
@@ -695,19 +694,17 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
                         {
                             IsSuccess = true,
                             Code = "ai_provider_test_succeeded",
-                            Message = result.Models.Count == 1
-                                ? $"Connected to {Name}. 1 model is available."
-                                : $"Connected to {Name}. {result.Models.Count:N0} models are available.",
+                            Message = AgentText.ProviderConnectedModels(Name, result.Models.Count),
                             ErrorCode = null,
                         };
                     }
                 }
             }
             TestStatus = !result.IsSuccess
-                ? "Test failed"
+                ? AgentText.ProviderTestFailed
                 : string.Equals(result.Code, "ai_provider_test_configuration_valid"
-, StringComparison.Ordinal) ? "Configuration valid"
-                    : "Provider connected";
+, StringComparison.Ordinal) ? AgentText.ProviderConfigurationValid
+                    : AgentText.ProviderConnected;
             TestDetail = result.Message;
             if (!result.IsSuccess)
             {
@@ -716,13 +713,13 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            TestStatus = "Test canceled";
-            TestDetail = "The provider test was canceled.";
+            TestStatus = AgentText.ProviderTestCanceledStatus;
+            TestDetail = AgentText.ProviderTestCanceledDetail;
         }
         catch (Exception)
         {
-            TestStatus = "Test failed";
-            TestDetail = "Asura couldn't finish testing the AI provider. Try again.";
+            TestStatus = AgentText.ProviderTestFailed;
+            TestDetail = AgentText.ProviderTestUnfinished;
             ReportError(TestDetail, TestStatus);
         }
         finally
@@ -746,15 +743,15 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             throw FailureReason.Readable(new ArgumentException(ProviderAvailability));
         }
 
-        if (!Uri.TryCreate(Required(Endpoint, "Endpoint"), UriKind.Absolute, out var endpoint))
+        if (!Uri.TryCreate(Required(Endpoint, AgentText.ProviderEndpointRequired), UriKind.Absolute, out var endpoint))
         {
-            throw InvalidField.Exception(nameof(Endpoint), "Endpoint must be an absolute HTTP(S) URI.");
+            throw InvalidField.Exception(nameof(Endpoint), AgentText.ProviderEndpointInvalid);
         }
 
         if (UseNoAuthentication && !CanDisableAuthentication)
         {
             throw FailureReason.Readable(new ArgumentException(
-                "Only an OpenAI-compatible provider running on this computer can work without authentication. Choose an authentication method."));
+                AgentText.ProviderNoAuthenticationNotAllowed));
         }
 
         var authentication = SelectedAuthentication?.Mode switch
@@ -774,7 +771,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
                     AiProviderOAuthFlow.Device),
             AiProviderEditorAuthenticationMode.AwsCredentialChain =>
                 new AiProviderAuthentication.AwsCredentialChain(),
-            _ => throw FailureReason.Readable(new ArgumentException("Choose an authentication method.")),
+            _ => throw FailureReason.Readable(new ArgumentException(AgentText.ProviderChooseAuthentication)),
         };
         var keepModelMetadata = _modelCatalogProfile is { } tested
                 && tested.ProviderKind == Kind
@@ -785,11 +782,11 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         return new AiProviderProfile(
             _id,
             _schemaVersion,
-            Required(Name, "Provider name"),
+            Required(Name, AgentText.ProviderNameRequired),
             Kind,
             endpoint,
             authentication,
-            discoveryModel ?? Required(DefaultModel, "Default model"),
+            discoveryModel ?? Required(DefaultModel, AgentText.ProviderDefaultModelRequired),
             Order,
             IsEnabled,
             discoveredModelIds: keepModelMetadata ? Models.Select(model => model.Id).ToArray() : [],
@@ -817,7 +814,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             if (result.Succeeded && result.Session is { } session)
             {
                 _oauthSessionReference = session;
-                AuthenticationStatus = $"Connected. The sign-in session is stored in {PlatformTerms.SecretStore}.";
+                AuthenticationStatus = AgentText.ProviderSignInSessionStored(PlatformTerms.SecretStore);
             }
             else
             {
@@ -829,14 +826,14 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         {
             if (ReferenceEquals(_authenticationAttempt, attempt))
             {
-                AuthenticationStatus = "Authentication was canceled.";
+                AuthenticationStatus = AgentText.ProviderAuthenticationCanceled;
             }
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             if (ReferenceEquals(_authenticationAttempt, attempt))
             {
-                AuthenticationStatus = "Authentication failed.";
+                AuthenticationStatus = AgentText.ProviderAuthenticationFailed;
                 ReportError(AuthenticationStatus);
             }
         }
@@ -882,24 +879,24 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
     private static string SafeAuthenticationMessage(
         AiProviderAuthenticationResult result) => result.StableCode switch
         {
-            "ai_provider_authentication_cancelled" => "Authentication was canceled.",
-            "ai_provider_authentication_denied" => "Authentication was denied.",
-            "ai_provider_device_code_expired" => "The device code expired.",
+            "ai_provider_authentication_cancelled" => AgentText.ProviderAuthenticationCanceled,
+            "ai_provider_authentication_denied" => AgentText.ProviderAuthenticationDenied,
+            "ai_provider_device_code_expired" => AgentText.ProviderDeviceCodeExpired,
             "ai_provider_oauth_token_exchange_rejected" =>
-                "OpenAI rejected the OAuth token exchange. Start authentication again.",
+                AgentText.ProviderOAuthExchangeRejected,
             "ai_provider_oauth_token_exchange_unavailable" =>
-                "OpenAI's OAuth token exchange is temporarily unavailable.",
+                AgentText.ProviderOAuthExchangeUnavailable,
             "ai_provider_oauth_token_exchange_invalid_response" =>
-                "OpenAI returned an invalid OAuth token response.",
+                AgentText.ProviderOAuthInvalidResponse,
             "ai_provider_oauth_token_response_missing_access_token" =>
-                "OpenAI's OAuth response didn't include a valid access token.",
+                AgentText.ProviderOAuthMissingAccessToken,
             "ai_provider_oauth_token_response_missing_refresh_token" =>
-                "OpenAI's OAuth response didn't include a refresh token.",
+                AgentText.ProviderOAuthMissingRefreshToken,
             "ai_provider_oauth_token_response_invalid_expiry" =>
-                "OpenAI's OAuth response included an invalid token expiry.",
+                AgentText.ProviderOAuthInvalidExpiry,
             "ai_provider_oauth_session_store_failed" =>
-                $"Asura couldn't store the OAuth session in {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.",
-            _ => "Authentication failed.",
+                AgentText.ProviderOAuthStoreFailed(PlatformTerms.SecretStore),
+            _ => AgentText.ProviderAuthenticationFailed,
         };
 
     private AiProviderAuthenticationAvailability ResolveAuthenticationAvailability()
@@ -914,7 +911,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             return new AiProviderAuthenticationAvailability(
                 false,
                 "ai_provider_authentication_runtime_unavailable",
-                "Interactive authentication is unavailable in this build.");
+                AgentText.ProviderInteractiveUnavailableBuild);
         }
 
         var flow = SelectedAuthentication!.Mode
@@ -933,14 +930,14 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
 
         var availability = ResolveAuthenticationAvailability();
         AuthenticationStatus = availability.IsAvailable
-            ? "Ready to start interactive authentication."
+            ? AgentText.ProviderReadyToAuthenticate
             : availability.Message;
     }
 
     private SecretRef RequireOAuthSession() =>
         _oauthSessionReference
         ?? throw FailureReason.Readable(new ArgumentException(
-            "Connect this provider before saving its OAuth authentication method."));
+            AgentText.ProviderConnectBeforeSaving));
 
     private void RebuildAuthenticationOptions(
         AiProviderEditorAuthenticationMode preferred)
@@ -952,36 +949,36 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             methods,
             AiProviderAuthenticationMethod.ApiKey,
             AiProviderEditorAuthenticationMode.ApiKey,
-            "API key",
-            $"Use an API key stored in {PlatformTerms.SecretStore}.");
+            AgentText.ProviderAuthApiKey,
+            AgentText.ProviderAuthApiKeyDetail(PlatformTerms.SecretStore));
         AddAuthenticationOption(
             options,
             methods,
             AiProviderAuthenticationMethod.OAuthBrowser,
             AiProviderEditorAuthenticationMode.OAuthBrowser,
-            "Browser OAuth",
-            $"Sign in through your browser. Asura keeps the session in {PlatformTerms.SecretStore}.");
+            AgentText.ProviderAuthBrowser,
+            AgentText.ProviderAuthBrowserDetail(PlatformTerms.SecretStore));
         AddAuthenticationOption(
             options,
             methods,
             AiProviderAuthenticationMethod.OAuthDevice,
             AiProviderEditorAuthenticationMode.OAuthDevice,
-            "Device authorization",
-            "Enter a short code in the provider browser flow.");
+            AgentText.ProviderAuthDevice,
+            AgentText.ProviderAuthDeviceDetail);
         AddAuthenticationOption(
             options,
             methods,
             AiProviderAuthenticationMethod.NoAuthentication,
             AiProviderEditorAuthenticationMode.NoAuthentication,
-            "No authentication",
-            "Allowed only for exact loopback endpoints.");
+            AgentText.ProviderAuthNone,
+            AgentText.ProviderAuthNoneDetail);
         AddAuthenticationOption(
             options,
             methods,
             AiProviderAuthenticationMethod.AwsCredentialChain,
             AiProviderEditorAuthenticationMode.AwsCredentialChain,
-            "AWS credential chain",
-            "Typed configuration only; Bedrock requests fail closed until SigV4 is available.");
+            AgentText.ProviderAuthAws,
+            AgentText.ProviderAuthAwsDetail);
         AuthenticationOptions = options.AsReadOnly();
         SelectedAuthentication = options.FirstOrDefault(option => option.Mode == preferred)
             ?? options.FirstOrDefault();
@@ -1050,9 +1047,9 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
             new(
                 null,
                 existing is null
-                    ? "Add an API key below"
-                    : "Add a new API key below",
-                "API key",
+                    ? AgentText.ProviderAddApiKeyBelow
+                    : AgentText.ProviderAddNewApiKeyBelow,
+                AgentText.ProviderSecretKindApiKey,
                 true),
         };
         options.AddRange(secrets
@@ -1069,8 +1066,8 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         {
             options.Add(new AiProviderSecretOption(
                 apiKey.Secret,
-                "Missing credential",
-                "Unavailable",
+                AgentText.ProviderMissingCredential,
+                CommonText.Unavailable,
                 false));
         }
 
@@ -1083,14 +1080,23 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
     /// </summary>
     private static string Required(
         string value,
-        string label,
+        string message,
         [CallerArgumentExpression(nameof(value))] string field = "")
     {
         if (string.IsNullOrWhiteSpace(value))
         {
-            throw InvalidField.Exception(field, $"{label} is required.");
+            throw InvalidField.Exception(field, message);
         }
 
         return value.Trim();
     }
+
+    private static string CategoryName(AiProviderCategory category) => category switch
+    {
+        AiProviderCategory.Direct => AgentText.ProviderCategoryDirect,
+        AiProviderCategory.Gateway => AgentText.ProviderCategoryGateway,
+        AiProviderCategory.Local => AgentText.ProviderCategoryLocal,
+        AiProviderCategory.Custom => CommonText.Custom,
+        _ => category.ToString(),
+    };
 }

@@ -2,6 +2,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -124,7 +125,7 @@ internal sealed class RuntimePanelDragController
         }
         catch (Exception exception) when (exception is InvalidOperationException or IOException)
         {
-            viewModel.SetError("The panel couldn’t be moved to that tab. Try again.");
+            viewModel.SetError(ShellText.PanelMoveToTabFailed);
         }
     }
 

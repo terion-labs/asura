@@ -12,20 +12,511 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="ContainerCount" xml:space="preserve">
-    <value>{count, plural, one {# container} other {# containers}}</value>
-    <comment>How many containers of a Compose stack an action reached. # is the number.</comment>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Block I/O</value>
+    <comment>Container metric: disk input and output.</comment>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Choose a view</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Close Docker panel</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Collapse {name}</value>
+    <comment>Disclosure button; name is a Compose project name or the standalone group.</comment>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Connection · {name}</value>
+    <comment>Panel header; name is the saved connection the panel uses.</comment>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Local</value>
+    <comment>Name of the connection to this computer.</comment>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Container started} stop {Container stopped} restart {Container restarted} pause {Container paused} resume {Container resumed} other {Container updated}}</value>
+    <comment>action is the container action.</comment>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Couldn't start container} stop {Couldn't stop container} restart {Couldn't restart container} pause {Couldn't pause container} resume {Couldn't resume container} other {Couldn't update container}}</value>
+    <comment>action is the container action.</comment>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Containers, {count, number}</value>
+    <comment>Accessibility name of the Containers section; count is how many there are.</comment>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Containers</value>
+    <comment>Section of the Docker panel.</comment>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Download all container logs</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Select a container before downloading logs.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Choose another resource type or refresh the engine.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>No resources in this section</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>The Docker operation was canceled.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker could not complete this operation.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura could not connect to this target.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker engine connected · {name}</value>
+    <comment>name is the connection name.</comment>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Connecting to the Docker engine · {name}</value>
+    <comment>name is the connection name.</comment>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker panels support local and SSH connections.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>The container filesystem probe returned an invalid response.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Engine</value>
+    <comment>Heading of the Docker engine summary (version and running containers).</comment>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>The selected log slice exceeds the 16 MB display limit. Narrow the search or download the complete log.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker networks do not have a filesystem.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>This Docker resource has no supported POSIX shell for shallow filesystem browsing.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>The container has none of the supported interactive shells: {shells}.</value>
+    <comment>shells: a comma-separated list of shell paths, such as /bin/bash, /bin/sh.</comment>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker engine not connected · {name}</value>
+    <comment>name is the connection name.</comment>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker returned more than {megabytes} MB of data.</value>
+    <comment>megabytes: a whole number.</comment>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker engine</value>
+    <comment>Shown in place of the engine platform when it is not known yet.</comment>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker returned a response Asura could not read.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} running · Docker {version}</value>
+    <comment>count is how many containers run; version is the engine version.</comment>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker is not installed in this environment, or its daemon is not running. Install or start Docker, then retry.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker did not respond before the operation timed out.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker engine unavailable · {name}</value>
+    <comment>name is the connection name.</comment>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+    <comment>Heading of the Docker engine details. version: the engine version, such as 27.1.1.</comment>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Browsing a volume needs one local Docker image to mount it. Pull or build an image, then retry.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Browsing a volume needs one local image with a supported POSIX shell.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Expand {name}</value>
+    <comment>Disclosure button; name is a Compose project name or the standalone group.</comment>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>{name} files</value>
+    <comment>Title of the files view of a container; name is the container name.</comment>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>The Docker file continuation token is invalid.</value>
+    <comment>Files panel error: the request to load more entries was not valid.</comment>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>This location doesn't belong to the selected Docker resource.</value>
+    <comment>Files panel error.</comment>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Resume the container to browse its files</value>
+    <comment>Tooltip of the disabled Files view.</comment>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Start the container to browse its files</value>
+    <comment>Tooltip of the disabled Files view.</comment>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Docker resource browsing is read-only.</value>
+    <comment>Files panel error.</comment>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Files</value>
+    <comment>Detail view of a container: its files.</comment>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Follow</value>
+    <comment>Toggle: keep showing new log lines as they arrive.</comment>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Follow container logs</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Keep showing new log lines as they arrive</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Images, {count, number}</value>
+    <comment>Accessibility name of the Images section; count is how many there are.</comment>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Images</value>
+    <comment>Section of the Docker panel.</comment>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Info</value>
+    <comment>Detail view of a resource: its properties.</comment>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>This shell stays in the Docker panel. To keep it beside other work, use “Open shell in new tab” in the toolbar.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Command</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Created</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Driver</value>
+    <comment>Row label in the details of a volume or network: the Docker driver that provides it.</comment>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Entrypoint</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Couldn't inspect resource</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Host name</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Image</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Internal</value>
+    <comment>Row label in a network's details: whether the network is closed to the outside.</comment>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP address</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Labels</value>
+    <comment>Row label in the details of a volume or network: its Docker labels.</comment>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Mount point</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Name</value>
+    <comment>Row label in the details of a volume or network.</comment>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Network mode</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>OS</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Running</value>
+    <comment>Field label in the Info view of a Docker resource. Whether the container is running.</comment>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Scope</value>
+    <comment>Row label in the details of a volume or network: local or swarm.</comment>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Started</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>State</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Subnets</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Never</value>
+    <comment>Info view value: the engine never set this time.</comment>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Working directory</value>
+    <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Install Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Open the Docker installation guide</value>
   </data>
   <data name="LoadedRowCount" xml:space="preserve">
     <value>{count, plural, =0 {No loaded rows} one {# loaded row} other {# loaded rows}}</value>
     <comment>How many log lines are loaded. # is the number.</comment>
   </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Loading Docker resources</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Container logs</value>
+    <comment>File type name in the save dialog for downloaded logs.</comment>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Context</value>
+    <comment>Label of the number of lines shown around each log search match.</comment>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Search context lines</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Search this container’s logs on the Docker host. Press Return to search.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Search this container’s logs</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker logs</value>
+    <comment>Title of an error notice about container logs.</comment>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Logs</value>
+    <comment>Detail view of a container: its logs.</comment>
+  </data>
   <data name="MatchingRowCount" xml:space="preserve">
     <value>{count, plural, =0 {No matching rows} one {# matching row} other {# matching rows}}</value>
     <comment>How many log lines match a search. # is the number.</comment>
   </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Network I/O</value>
+    <comment>Container metric: network input and output.</comment>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Networks, {count, number}</value>
+    <comment>Accessibility name of the Networks section; count is how many there are.</comment>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Networks</value>
+    <comment>Section of the Docker panel.</comment>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>This container has no logs for the current view.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>No log rows</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Open shell in new tab</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker panel</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Pause container</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Pause {stack}</value>
+    <comment>Accessibility name; stack is a Compose project name.</comment>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Pause the running containers in {stack}</value>
+    <comment>stack is a Compose project name.</comment>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker works the same way on this computer and over a saved SSH connection.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Reading Docker resources…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Refresh Docker resources</value>
+  </data>
   <data name="ResourceCount" xml:space="preserve">
     <value>{count, plural, =0 {No resources} one {# resource} other {# resources}}</value>
     <comment>How many containers, images, volumes or networks the Docker panel lists. # is the number.</comment>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {No resources} one {# resource} other {# resources}} · Loading sizes…</value>
+    <comment>Volume list summary while sizes are calculated; count is how many volumes are listed.</comment>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Docker resource types</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Resource view</value>
+    <comment>Accessibility name of the control that picks the detail view of a resource.</comment>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Restart container</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Restart {stack}</value>
+    <comment>Accessibility name; stack is a Compose project name.</comment>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Restart the running containers in {stack}</value>
+    <comment>stack is a Compose project name.</comment>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Resume container</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Resume {stack}</value>
+    <comment>Accessibility name; stack is a Compose project name.</comment>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Resume the paused containers in {stack}</value>
+    <comment>stack is a Compose project name.</comment>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} running</value>
+    <comment>Engine summary: how many containers are running.</comment>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Save Container Logs</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker Containers} Images {Docker Images} Volumes {Docker Volumes} Networks {Docker Networks} other {Docker}}</value>
+    <comment>Accessibility name of the resource list; section is the panel section.</comment>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Checking common interactive shell paths inside this container.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Finding a container shell…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Resume the container to open a shell</value>
+    <comment>Tooltip of the disabled Shell view.</comment>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Start the container to open a shell</value>
+    <comment>Tooltip of the disabled Shell view.</comment>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>No interactive shell found</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Start this container to open a shell in it.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Container isn’t running</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Opening container shell…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Container shell unavailable</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+    <comment>Detail view of a container: a shell inside it.</comment>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} started · {count, plural, one {# container} other {# containers}}} stop {{stack} stopped · {count, plural, one {# container} other {# containers}}} restart {{stack} restarted · {count, plural, one {# container} other {# containers}}} pause {{stack} paused · {count, plural, one {# container} other {# containers}}} resume {{stack} resumed · {count, plural, one {# container} other {# containers}}} other {{stack} updated · {count, plural, one {# container} other {# containers}}}}</value>
+    <comment>action is the container action; stack is a Compose project name; count is how many containers it acted on.</comment>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Couldn't start every container in {stack}} stop {Couldn't stop every container in {stack}} restart {Couldn't restart every container in {stack}} pause {Couldn't pause every container in {stack}} resume {Couldn't resume every container in {stack}} other {Couldn't update every container in {stack}}}</value>
+    <comment>action is the container action (start, stop, …); stack is a Compose project name.</comment>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} running</value>
+    <comment>Stack summary: running containers out of all containers in the stack.</comment>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Standalone containers</value>
+    <comment>Group heading for containers that aren't part of a Compose project</comment>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} stopped</value>
+    <comment>Stack summary when no container runs; count is how many containers the stack has.</comment>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Start container</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Start {stack}</value>
+    <comment>Accessibility name; stack is a Compose project name.</comment>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Start every container in {stack}</value>
+    <comment>stack is a Compose project name.</comment>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Connecting to Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Retry available</value>
+    <comment>Status line after a failure that can be retried.</comment>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Stop container</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Stop {stack}</value>
+    <comment>Accessibility name; stack is a Compose project name.</comment>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Stop every container in {stack}</value>
+    <comment>stack is a Compose project name.</comment>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Use Retry to request the current state.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker resources unavailable</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker unavailable</value>
+    <comment>Title of the error shown when the Docker engine cannot be read.</comment>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Volumes, {count, number}</value>
+    <comment>Accessibility name of the Volumes section; count is how many there are.</comment>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Volumes</value>
+    <comment>Section of the Docker panel.</comment>
   </data>
 </root>

@@ -1,6 +1,7 @@
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -23,21 +24,21 @@ public sealed partial class GovernedAgentRuntime
             {
                 return SteeringFailure(
                     "agent_steering_cancelled",
-                    "The steering update was canceled.");
+                    AgentText.RuntimeSteeringCanceled);
             }
 
             if (_snapshot.RunId != request.RunId)
             {
                 return SteeringFailure(
                     "agent_steering_run_changed",
-                    "That agent run is no longer active.");
+                    AgentText.RuntimeSteeringRunInactive);
             }
 
             if (_steeringLease is not { } available)
             {
                 return SteeringFailure(
                     "agent_steering_not_available",
-                    "Steering is available only while the initial provider response is streaming.");
+                    AgentText.RuntimeSteeringOnlyWhileStreaming);
             }
 
             if (available.AttemptInFlight)
@@ -47,12 +48,12 @@ public sealed partial class GovernedAgentRuntime
                 {
                     return SteeringFailure(
                         "agent_steering_generation_changed",
-                        "That steering update belongs to an earlier provider response.");
+                        AgentText.RuntimeSteeringEarlierResponse);
                 }
 
                 return SteeringFailure(
                     "agent_steering_in_progress",
-                    "Another steering update is already being checked.");
+                    AgentText.RuntimeSteeringAlreadyChecking);
             }
 
             if (request.ExpectedGeneration
@@ -62,14 +63,14 @@ public sealed partial class GovernedAgentRuntime
             {
                 return SteeringFailure(
                     "agent_steering_generation_changed",
-                    "That steering update belongs to an earlier provider response.");
+                    AgentText.RuntimeSteeringEarlierResponse);
             }
 
             if (!_snapshot.CanSteer)
             {
                 return SteeringFailure(
                     "agent_steering_not_available",
-                    "Steering is available only while the initial provider response is streaming.");
+                    AgentText.RuntimeSteeringOnlyWhileStreaming);
             }
 
             inspectionCancellation =
@@ -82,7 +83,7 @@ public sealed partial class GovernedAgentRuntime
             {
                 SteeringAvailable = false,
                 SteeringGeneration = null,
-                Status = "Checking the steering update against the current run…",
+                Status = AgentText.RuntimeSteeringChecking,
             };
         }
 
@@ -104,7 +105,7 @@ public sealed partial class GovernedAgentRuntime
             CloseSteeringLease(lease);
             return SteeringFailure(
                 "agent_steering_not_available",
-                "The run lifecycle changed before steering could be applied.");
+                AgentText.RuntimeSteeringLifecycleChanged);
         }
         catch (OperationCanceledException)
             when (cancellationToken.IsCancellationRequested)
@@ -112,17 +113,17 @@ public sealed partial class GovernedAgentRuntime
             RestoreSteeringAfterCancelledAttempt(lease);
             return SteeringFailure(
                 "agent_steering_cancelled",
-                "The steering update was canceled.");
+                AgentText.RuntimeSteeringCanceled);
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             _ = exception;
             CloseSteeringLease(
                 lease,
-                "The exact agent target could not be rechecked.");
+                AgentText.RuntimeSteeringTargetNotRechecked);
             return SteeringFailure(
                 "agent_steering_target_unavailable",
-                "The exact agent target could not be rechecked.");
+                AgentText.RuntimeSteeringTargetNotRechecked);
         }
 
         if (lease.TurnToken.IsCancellationRequested)
@@ -130,7 +131,7 @@ public sealed partial class GovernedAgentRuntime
             CloseSteeringLease(lease);
             return SteeringFailure(
                 "agent_steering_not_available",
-                "The run lifecycle changed before steering could be applied.");
+                AgentText.RuntimeSteeringLifecycleChanged);
         }
 
         if (cancellationToken.IsCancellationRequested)
@@ -138,27 +139,27 @@ public sealed partial class GovernedAgentRuntime
             RestoreSteeringAfterCancelledAttempt(lease);
             return SteeringFailure(
                 "agent_steering_cancelled",
-                "The steering update was canceled.");
+                AgentText.RuntimeSteeringCanceled);
         }
 
         if (contexts is null)
         {
             CloseSteeringLease(
                 lease,
-                "The exact agent target is no longer available.");
+                AgentText.RuntimeSteeringTargetUnavailable);
             return SteeringFailure(
                 "agent_steering_target_unavailable",
-                "The exact agent target is no longer available.");
+                AgentText.RuntimeSteeringTargetUnavailable);
         }
 
         if (!MatchesPinnedScope(contexts))
         {
             CloseSteeringLease(
                 lease,
-                "The agent target changed before steering could be applied.");
+                AgentText.RuntimeSteeringTargetChanged);
             return SteeringFailure(
                 "agent_steering_target_changed",
-                "The agent target changed before steering could be applied.");
+                AgentText.RuntimeSteeringTargetChanged);
         }
 
         GovernedAgentSteeringResult outcome;
@@ -169,7 +170,7 @@ public sealed partial class GovernedAgentRuntime
             {
                 return SteeringFailure(
                     "agent_steering_not_available",
-                    "The initial provider response finished before steering could be applied.");
+                    AgentText.RuntimeSteeringResponseFinished);
             }
 
             if (cancellationToken.IsCancellationRequested)
@@ -190,13 +191,13 @@ public sealed partial class GovernedAgentRuntime
                         ? lease.Generation.Generation
                         : null,
                     Status = canRetry
-                        ? "Thinking…"
+                        ? AgentText.ThinkingEllipsis
                         : _snapshot.Status,
                 };
                 changed = true;
                 outcome = SteeringFailure(
                     "agent_steering_cancelled",
-                    "The steering update was canceled.");
+                    AgentText.RuntimeSteeringCanceled);
             }
             else if (!SteeringLifecycleMatchesUnsafe(lease))
             {
@@ -206,12 +207,12 @@ public sealed partial class GovernedAgentRuntime
                     SteeringAvailable = false,
                     SteeringGeneration = null,
                     Status =
-                        "The run lifecycle changed before steering could be applied.",
+                        AgentText.RuntimeSteeringLifecycleChanged,
                 };
                 changed = true;
                 outcome = SteeringFailure(
                     "agent_steering_not_available",
-                    "The run lifecycle changed before steering could be applied.");
+                    AgentText.RuntimeSteeringLifecycleChanged);
             }
             else if (!SteeringProviderMatchesUnsafe(lease))
             {
@@ -221,12 +222,12 @@ public sealed partial class GovernedAgentRuntime
                     SteeringAvailable = false,
                     SteeringGeneration = null,
                     Status =
-                        "The pinned AI-provider profile changed before steering could be applied.",
+                        AgentText.RuntimeSteeringProviderChanged,
                 };
                 changed = true;
                 outcome = SteeringFailure(
                     "agent_steering_provider_changed",
-                    "The pinned AI-provider profile changed before steering could be applied.");
+                    AgentText.RuntimeSteeringProviderChanged);
             }
             else if (!SteeringPolicyMatchesUnsafe(lease))
             {
@@ -236,12 +237,12 @@ public sealed partial class GovernedAgentRuntime
                     SteeringAvailable = false,
                     SteeringGeneration = null,
                     Status =
-                        "The governed run policy changed before steering could be applied.",
+                        AgentText.RuntimeSteeringPolicyChanged,
                 };
                 changed = true;
                 outcome = SteeringFailure(
                     "agent_steering_policy_changed",
-                    "The governed run policy changed before steering could be applied.");
+                    AgentText.RuntimeSteeringPolicyChanged);
             }
             else
             {
@@ -387,7 +388,7 @@ public sealed partial class GovernedAgentRuntime
                 {
                     SteeringAvailable = true,
                     SteeringGeneration = lease.Generation.Generation,
-                    Status = "Thinking…",
+                    Status = AgentText.ThinkingEllipsis,
                 };
                 changed = true;
             }
@@ -455,12 +456,12 @@ public sealed partial class GovernedAgentRuntime
                 ProvisionalReasoningSummary = string.Empty,
                 SteeringAvailable = false,
                 SteeringGeneration = null,
-                Status = "Steering applied · waiting for the revised provider response…",
+                Status = AgentText.RuntimeSteeringAppliedWaiting,
             };
             return new GovernedAgentSteeringResult(
                 true,
                 "agent_steering_applied",
-                "The steering update was applied to this provider response.");
+                AgentText.RuntimeSteeringApplied);
         }
 
         _snapshot = _snapshot with
@@ -472,16 +473,16 @@ public sealed partial class GovernedAgentRuntime
         {
             AgentSteerErrorCode.LimitExceeded => SteeringFailure(
                 "agent_steering_limit_exceeded",
-                "The combined user input exceeds the provider-turn limit."),
+                AgentText.RuntimeSteeringInputTooLarge),
             AgentSteerErrorCode.ProviderOperationLimit => SteeringFailure(
                 "agent_steering_provider_busy",
-                "The provider cannot start the revised response."),
+                AgentText.RuntimeSteeringCannotRestart),
             AgentSteerErrorCode.ConversationConflict => SteeringFailure(
                 "agent_steering_transcript_changed",
-                "The run transcript changed before steering could be applied."),
+                AgentText.RuntimeSteeringTranscriptChanged),
             _ => SteeringFailure(
                 "agent_steering_not_available",
-                "The initial provider response finished before steering could be applied."),
+                AgentText.RuntimeSteeringResponseFinished),
         };
         _snapshot = _snapshot with
         {

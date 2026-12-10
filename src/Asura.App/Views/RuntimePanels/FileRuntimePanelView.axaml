@@ -3,6 +3,7 @@
     x:DataType="vm:FileRuntimePanelViewModel"
     x:Name="FileRuntimePanelRoot"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:dock="clr-namespace:Dock.Avalonia.Controls;assembly=Dock.Avalonia"
@@ -114,7 +115,7 @@
   </UserControl.Styles>
   <controls:PanelChrome
       Classes.embedded="{Binding IsEmbedded, ElementName=FileRuntimePanelRoot}"
-      CloseLabel="Close Files panel"
+      CloseLabel="{x:Static v:FilesText.ClosePanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -145,15 +146,15 @@
           <Border
               Classes="FileToolbarGroup">
             <StackPanel Orientation="Horizontal">
-              <Button Classes="SecondaryButton" Content="Previous Page"
+              <Button Classes="SecondaryButton" Content="{x:Static v:FilesText.PreviousPage}"
                   Command="{Binding PreviousPageCommand}" IsVisible="{Binding HasPreviousPage}" />
-              <Button Classes="SecondaryButton" Content="Next Page"
+              <Button Classes="SecondaryButton" Content="{x:Static v:FilesText.NextPage}"
                   Command="{Binding NextPageCommand}" IsVisible="{Binding HasNextPage}" />
-              <Button Classes="IconButton FileToolbarAction" Click="OnNavigateUpClick" IsEnabled="{Binding CanNavigateUp}" ToolTip.Tip="Parent folder" AutomationProperties.Name="Parent folder">
+              <Button Classes="IconButton FileToolbarAction" Click="OnNavigateUpClick" IsEnabled="{Binding CanNavigateUp}" ToolTip.Tip="{x:Static v:FilesText.ParentFolder}" AutomationProperties.Name="{x:Static v:FilesText.ParentFolder}">
                 <icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
               <Border Width="1" Margin="{DynamicResource ShellToolbarSeparatorMargin}" Background="{DynamicResource ShellBorderBrush}" />
-              <Button Classes="IconButton FileToolbarAction" Click="OnRefreshClick" ToolTip.Tip="Refresh location" AutomationProperties.Name="Refresh files">
+              <Button Classes="IconButton FileToolbarAction" Click="OnRefreshClick" ToolTip.Tip="{x:Static v:FilesText.RefreshLocationTooltip}" AutomationProperties.Name="{x:Static v:FilesText.RefreshFilesName}">
                 <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
             </StackPanel>
@@ -167,7 +168,7 @@
                 Text="{Binding LocationText}"
                 IsEnabled="{Binding CanEditLocation}"
                 KeyDown="OnLocationKeyDown"
-                AutomationProperties.Name="Editable file location" />
+                AutomationProperties.Name="{x:Static v:FilesText.EditableLocationName}" />
             <components:CountPill
                 x:Name="FileListingCount"
                 Grid.Column="1"
@@ -175,7 +176,7 @@
                 Value="{Binding Status}"
                 CompactValue="{Binding ShortStatus}"
                 AutomationProperties.LiveSetting="Polite"
-                AutomationProperties.Name="Files item count" />
+                AutomationProperties.Name="{x:Static v:FilesText.ItemCountName}" />
           </Grid>
           <Border
               Grid.Column="2"
@@ -183,22 +184,22 @@
             <StackPanel Orientation="Horizontal">
               <Button
                   Classes="IconButton FileToolbarAction"
-                  ToolTip.Tip="Sort and view options"
-                  AutomationProperties.Name="Open file sort and view options">
+                  ToolTip.Tip="{x:Static v:FilesText.SortAndViewOptionsTooltip}"
+                  AutomationProperties.Name="{x:Static v:FilesText.OpenSortAndViewOptionsName}">
                 <icons:SymbolIcon Symbol="Grid" FontSize="{DynamicResource ShellIconSizeMd}" />
                 <Button.Flyout>
                   <Flyout Placement="Bottom">
                     <StackPanel Width="250" Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceSm}">
-                      <TextBlock Classes="Eyebrow" Text="View options" />
+                      <TextBlock Classes="Eyebrow" Text="{x:Static v:FilesText.ViewOptionsHeading}" />
                       <Grid ColumnDefinitions="78,*" RowDefinitions="Auto,Auto,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                        <TextBlock VerticalAlignment="Center" Classes="Muted" Text="Sort by" />
-                        <ComboBox Grid.Column="1" ItemsSource="{Binding SortFields}" SelectedItem="{Binding SortField}" AutomationProperties.Name="File sort field" />
-                        <TextBlock Grid.Row="1" VerticalAlignment="Center" Classes="Muted" Text="Order" />
-                        <ComboBox Grid.Row="1" Grid.Column="1" ItemsSource="{Binding SortDirections}" SelectedItem="{Binding SortDirection}" AutomationProperties.Name="File sort direction" />
-                        <TextBlock Grid.Row="2" VerticalAlignment="Center" Classes="Muted" Text="Layout" />
-                        <ComboBox Grid.Row="2" Grid.Column="1" ItemsSource="{Binding ViewModes}" SelectedItem="{Binding ViewMode}" AutomationProperties.Name="File view mode" />
+                        <TextBlock VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:FilesText.SortByLabel}" />
+                        <ComboBox Grid.Column="1" ItemsSource="{Binding SortFields}" SelectedItem="{Binding SortField}" AutomationProperties.Name="{x:Static v:FilesText.SortFieldName}" />
+                        <TextBlock Grid.Row="1" VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:FilesText.SortOrderLabel}" />
+                        <ComboBox Grid.Row="1" Grid.Column="1" ItemsSource="{Binding SortDirections}" SelectedItem="{Binding SortDirection}" AutomationProperties.Name="{x:Static v:FilesText.SortDirectionName}" />
+                        <TextBlock Grid.Row="2" VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:FilesText.LayoutLabel}" />
+                        <ComboBox Grid.Row="2" Grid.Column="1" ItemsSource="{Binding ViewModes}" SelectedItem="{Binding ViewMode}" AutomationProperties.Name="{x:Static v:FilesText.ViewModeName}" />
                       </Grid>
-                      <CheckBox IsChecked="{Binding ShowHidden}" Content="Show hidden files" />
+                      <CheckBox IsChecked="{Binding ShowHidden}" Content="{x:Static v:FilesText.ShowHiddenFiles}" />
                     </StackPanel>
                   </Flyout>
                 </Button.Flyout>
@@ -207,8 +208,8 @@
                   Classes="IconButton FileToolbarAction InsetToggle"
                   Classes.active="{Binding IsPreviewVisible}"
                   Click="OnTogglePreviewClick"
-                  ToolTip.Tip="Show or hide preview"
-                  AutomationProperties.Name="Show or hide file preview"
+                  ToolTip.Tip="{x:Static v:FilesText.TogglePreviewTooltip}"
+                  AutomationProperties.Name="{x:Static v:FilesText.TogglePreviewName}"
                   AutomationProperties.ItemStatus="{Binding PreviewVisibilityStatus}">
                 <icons:SymbolIcon Symbol="PanelRight" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
@@ -244,7 +245,7 @@
               </ItemsControl>
               </StackPanel>
               <Border Width="1" Margin="{DynamicResource ShellToolbarSeparatorMargin}" Background="{DynamicResource ShellBorderBrush}" />
-              <Button x:Name="FileActionsOverflowButton" Classes="IconButton FileToolbarAction" ToolTip.Tip="More file actions" AutomationProperties.Name="Open more file actions">
+              <Button x:Name="FileActionsOverflowButton" Classes="IconButton FileToolbarAction" ToolTip.Tip="{x:Static v:FilesText.MoreActionsTooltip}" AutomationProperties.Name="{x:Static v:FilesText.OpenMoreActionsName}">
                 <icons:SymbolIcon Symbol="MoreCircle" FontSize="{DynamicResource ShellIconSizeMd}" />
                 <Button.Flyout>
                   <MenuFlyout Placement="Bottom">
@@ -338,10 +339,10 @@
                     VerticalContentAlignment="Center"
                     Padding="0"
                     Click="OnSortNameClick"
-                    AutomationProperties.Name="Sort files by name"
+                    AutomationProperties.Name="{x:Static v:FilesText.SortByNameName}"
                     AutomationProperties.ItemStatus="{Binding NameSortStatus}">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Name" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Name}" TextTrimming="CharacterEllipsis" />
                     <Panel Grid.Column="1" VerticalAlignment="Center" AutomationProperties.AccessibilityView="Raw">
                       <icons:SymbolIcon
                           Classes="FileSortIndicator FileSortAscending"
@@ -364,7 +365,7 @@
                     Background="Transparent"
                     ResizeDirection="Columns"
                     ResizeBehavior="PreviousAndNext"
-                    AutomationProperties.Name="Resize file name and size columns" />
+                    AutomationProperties.Name="{x:Static v:FilesText.ResizeNameSizeColumnsName}" />
                 <Button
                     Grid.Column="2"
                     Classes="FileColumnHeader"
@@ -374,10 +375,10 @@
                     VerticalContentAlignment="Center"
                     Padding="{controls:Inset Horizontal=Sm}"
                     Click="OnSortSizeClick"
-                    AutomationProperties.Name="Sort files by size"
+                    AutomationProperties.Name="{x:Static v:FilesText.SortBySizeName}"
                     AutomationProperties.ItemStatus="{Binding SizeSortStatus}">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Size" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Size}" TextTrimming="CharacterEllipsis" />
                     <Panel Grid.Column="1" VerticalAlignment="Center" AutomationProperties.AccessibilityView="Raw">
                       <icons:SymbolIcon
                           Classes="FileSortIndicator FileSortAscending"
@@ -400,7 +401,7 @@
                     Background="Transparent"
                     ResizeDirection="Columns"
                     ResizeBehavior="PreviousAndNext"
-                    AutomationProperties.Name="Resize file size and modified columns" />
+                    AutomationProperties.Name="{x:Static v:FilesText.ResizeSizeModifiedColumnsName}" />
                 <Button
                     x:Name="ModifiedColumnHeader"
                     Grid.Column="4"
@@ -411,10 +412,10 @@
                     VerticalContentAlignment="Center"
                     Padding="{controls:Inset Horizontal=Sm}"
                     Click="OnSortModifiedClick"
-                    AutomationProperties.Name="Sort files by modified date"
+                    AutomationProperties.Name="{x:Static v:FilesText.SortByModifiedName}"
                     AutomationProperties.ItemStatus="{Binding ModifiedSortStatus}">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Modified" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Modified}" TextTrimming="CharacterEllipsis" />
                     <Panel Grid.Column="1" VerticalAlignment="Center" AutomationProperties.AccessibilityView="Raw">
                       <icons:SymbolIcon
                           Classes="FileSortIndicator FileSortAscending"
@@ -442,7 +443,7 @@
                 SelectionChanged="OnEntrySelectionChanged"
                 DoubleTapped="OnEntryDoubleTapped"
                 IsVisible="{Binding IsDetailsView}"
-                AutomationProperties.Name="Files and folders">
+                AutomationProperties.Name="{x:Static v:FilesText.EntriesListName}">
               <ListBox.ItemsPanel>
                 <ItemsPanelTemplate><VirtualizingStackPanel /></ItemsPanelTemplate>
               </ListBox.ItemsPanel>
@@ -486,7 +487,7 @@
                 SelectionChanged="OnEntrySelectionChanged"
                 DoubleTapped="OnEntryDoubleTapped"
                 IsVisible="{Binding IsListView}"
-                AutomationProperties.Name="Files and folders, compact list">
+                AutomationProperties.Name="{x:Static v:FilesText.EntriesCompactListName}">
               <ListBox.ItemsPanel>
                 <ItemsPanelTemplate><VirtualizingStackPanel /></ItemsPanelTemplate>
               </ListBox.ItemsPanel>
@@ -517,7 +518,7 @@
                 SelectionChanged="OnEntrySelectionChanged"
                 DoubleTapped="OnEntryDoubleTapped"
                 IsVisible="{Binding IsGridView}"
-                AutomationProperties.Name="Files and folders, grid">
+                AutomationProperties.Name="{x:Static v:FilesText.EntriesGridName}">
               <ListBox.ItemsPanel>
                 <ItemsPanelTemplate>
                   <WrapPanel Orientation="Horizontal" />
@@ -545,7 +546,7 @@
               Background="{DynamicResource ShellSurfaceBrush}"
               IsVisible="{Binding ShowLoadingState}"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Files loading">
+              AutomationProperties.Name="{x:Static v:FilesText.LoadingName}">
             <controls:StateOverlay
                 Kind="Loading"
                 Heading="{Binding ContentPresentation.Title}"
@@ -553,14 +554,14 @@
           </Border>
           <controls:StateOverlay
               Kind="Retry"
-              Heading="Location unavailable"
-              Body="Use Retry to read this location again."
+              Heading="{x:Static v:FilesText.LocationUnavailableHeading}"
+              Body="{x:Static v:FilesText.LocationUnavailableBody}"
               IsVisible="{Binding ShowErrorState}"
               AutomationProperties.LiveSetting="Assertive"
               AutomationProperties.Name="{Binding ContentPresentation.AccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ContentPresentation.SuggestedAction}" TextWrapping="Wrap" />
-              <Button HorizontalAlignment="Left" Classes="SecondaryButton" Command="{Binding RetryCommand}" Content="Retry" IsVisible="{Binding CanRetryContentState}" AutomationProperties.Name="Retry reading this location" />
+              <Button HorizontalAlignment="Left" Classes="SecondaryButton" Command="{Binding RetryCommand}" Content="{x:Static v:CommonText.Retry}" IsVisible="{Binding CanRetryContentState}" AutomationProperties.Name="{x:Static v:FilesText.RetryLocationName}" />
             </StackPanel>
           </controls:StateOverlay>
           <controls:StateOverlay
@@ -569,7 +570,7 @@
               Body="{Binding ContentPresentation.Message}"
               IsVisible="{Binding ShowEmptyLocationState}"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Files empty location">
+              AutomationProperties.Name="{x:Static v:FilesText.EmptyLocationName}">
             <TextBlock MaxWidth="360" HorizontalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ContentPresentation.SuggestedAction}" TextAlignment="Center" TextWrapping="Wrap" />
           </controls:StateOverlay>
           <controls:StateOverlay
@@ -578,7 +579,7 @@
               Body="{Binding ContentPresentation.Message}"
               IsVisible="{Binding ShowSearchNoResultsState}"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Files search has no results">
+              AutomationProperties.Name="{x:Static v:FilesText.NoSearchResultsName}">
             <TextBlock MaxWidth="360" HorizontalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ContentPresentation.SuggestedAction}" TextAlignment="Center" TextWrapping="Wrap" />
           </controls:StateOverlay>
 
@@ -601,7 +602,7 @@
             ResizeDirection="Columns"
             ResizeBehavior="PreviousAndNext"
             IsVisible="{Binding IsPreviewVisible}"
-            AutomationProperties.Name="Resize file preview" />
+            AutomationProperties.Name="{x:Static v:FilesText.ResizePreviewName}" />
 
         <Border
             Grid.Column="2"
@@ -626,7 +627,7 @@
                 Content="{Binding AutoDownloadPreviewLabel}"
                 IsChecked="{Binding AutoDownloadPreviews, Mode=TwoWay}"
                 IsVisible="{Binding RequiresHostTransferForPreview}"
-                AutomationProperties.Name="Automatically preview files under the size threshold" />
+                AutomationProperties.Name="{x:Static v:FilesText.AutoPreviewName}" />
             <!-- The details card and the content under it share one inset:
                  the card keeps it on all four sides and the content below
                  takes none on top, so card-to-content is the same Sm as
@@ -634,15 +635,15 @@
             <controls:SurfaceCard Name="PreviewDetails" Padding="0" Grid.Row="2" Margin="{controls:Inset Sm}" IsVisible="{Binding HasSelectedMetadata}">
               <StackPanel>
                 <Grid Margin="{controls:Inset Horizontal=Md, Vertical=Sm}" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" RowSpacing="{DynamicResource ShellSpaceSm}" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                <StackPanel Spacing="{DynamicResource ShellSpaceXs}"><TextBlock Classes="Eyebrow" Text="Kind" /><TextBlock FontSize="{DynamicResource ShellBaseFontSize}" Text="{Binding SelectedMetadata.Kind}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding SelectedMetadata.Kind}" /></StackPanel>
-                <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSpaceXs}"><TextBlock Classes="Eyebrow" Text="Size" /><TextBlock FontSize="{DynamicResource ShellBaseFontSize}" Text="{Binding SelectedMetadata.Size}" TextTrimming="CharacterEllipsis" /></StackPanel>
-                <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Spacing="{DynamicResource ShellSpaceXs}"><TextBlock Classes="Eyebrow" Text="Modified" /><TextBlock FontSize="{DynamicResource ShellBaseFontSize}" Text="{Binding SelectedMetadata.Modified}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding SelectedMetadata.Modified}" /></StackPanel>
+                <StackPanel Spacing="{DynamicResource ShellSpaceXs}"><TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Kind}" /><TextBlock FontSize="{DynamicResource ShellBaseFontSize}" Text="{Binding SelectedMetadata.Kind}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding SelectedMetadata.Kind}" /></StackPanel>
+                <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSpaceXs}"><TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Size}" /><TextBlock FontSize="{DynamicResource ShellBaseFontSize}" Text="{Binding SelectedMetadata.Size}" TextTrimming="CharacterEllipsis" /></StackPanel>
+                <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Spacing="{DynamicResource ShellSpaceXs}"><TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Modified}" /><TextBlock FontSize="{DynamicResource ShellBaseFontSize}" Text="{Binding SelectedMetadata.Modified}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding SelectedMetadata.Modified}" /></StackPanel>
                 </Grid>
                 <!-- A provider's version tag is a hash to most people: kept
                      behind a disclosure, and absent when there is none. -->
                 <Expander
                     Margin="{controls:Inset Horizontal=Sm}"
-                    Header="Version"
+                    Header="{x:Static v:FilesText.VersionHeader}"
                     IsVisible="{Binding SelectedMetadata.HasVersion, FallbackValue=False}">
                   <SelectableTextBlock
                       FontFamily="{DynamicResource ShellDataFontFamily}"
@@ -778,8 +779,8 @@
                       Classes="IconButton"
                       Click="OnPdfPageBackClick"
                       IsEnabled="{Binding CanTurnPdfPageBack}"
-                      ToolTip.Tip="Previous page"
-                      AutomationProperties.Name="Previous PDF page">
+                      ToolTip.Tip="{x:Static v:FilesText.PreviousPageTooltip}"
+                      AutomationProperties.Name="{x:Static v:FilesText.PreviousPdfPageName}">
                     <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
                   <controls:LiveRegionTextBlock
@@ -792,8 +793,8 @@
                       Classes="IconButton"
                       Click="OnPdfPageForwardClick"
                       IsEnabled="{Binding CanTurnPdfPageForward}"
-                      ToolTip.Tip="Next page"
-                      AutomationProperties.Name="Next PDF page">
+                      ToolTip.Tip="{x:Static v:FilesText.NextPageTooltip}"
+                      AutomationProperties.Name="{x:Static v:FilesText.NextPdfPageName}">
                     <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
                 </StackPanel>
@@ -810,14 +811,14 @@
               <ProgressBar
                   Classes="WorkingStripe"
                   IsVisible="{Binding IsPreviewLoading}"
-                  AutomationProperties.Name="Preparing preview" />
+                  AutomationProperties.Name="{x:Static v:FilesText.PreparingPreviewName}" />
               <controls:StateOverlay
                   Kind="Loading"
-                  Heading="Reading preview…"
+                  Heading="{x:Static v:FilesText.ReadingPreviewHeading}"
                   IsVisible="{Binding ShowPreviewProgressDetail}" />
               <controls:StateOverlay
                   Kind="Empty"
-                  Body="Select a file to preview it."
+                  Body="{x:Static v:FilesText.SelectFileToPreview}"
                   IsVisible="{Binding ShowPreviewPlaceholder}" />
 
               <!-- The preview of a remote file is a download, so it is offered
@@ -838,8 +839,8 @@
                     VerticalContentAlignment="Center"
                     Padding="0"
                     Click="OnPreviewDownloadClick"
-                    ToolTip.Tip="Download and preview (Space)"
-                    AutomationProperties.Name="Download this file and preview it">
+                    ToolTip.Tip="{x:Static v:FilesText.DownloadAndPreviewTooltip}"
+                    AutomationProperties.Name="{x:Static v:FilesText.DownloadAndPreviewName}">
                   <icons:SymbolIcon HorizontalAlignment="Center" VerticalAlignment="Center" Symbol="Eye" FontSize="{DynamicResource ShellIconSizeLg}" />
                 </Button>
                 <TextBlock
@@ -853,7 +854,7 @@
                     HorizontalAlignment="Center"
                     Classes="Muted"
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
-                    Text="Press Space to preview" />
+                    Text="{x:Static v:FilesText.PressSpaceToPreview}" />
               </StackPanel>
 
             </Grid>
@@ -867,7 +868,7 @@
           Background="Transparent"
           IsVisible="{Binding ShowNavigationProgress}"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Files loading folder" />
+          AutomationProperties.Name="{x:Static v:FilesText.LoadingFolderName}" />
       <Rectangle
           x:Name="TransferDropOutline"
           Grid.RowSpan="2"
@@ -879,7 +880,7 @@
           Stroke="{DynamicResource ShellAccentBrush}"
           StrokeDashArray="4,3"
           StrokeThickness="2"
-          AutomationProperties.Name="File transfer drop target" />
+          AutomationProperties.Name="{x:Static v:FilesText.TransferDropTargetName}" />
     </Grid>
   </controls:PanelChrome>
 </UserControl>

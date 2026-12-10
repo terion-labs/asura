@@ -1,4 +1,5 @@
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Architecture.Tests;
 
@@ -17,7 +18,7 @@ public sealed class ToggleAffordanceContractTests
     /// </summary>
     private static readonly string[] ListOptionCheckBoxes =
     [
-        "{Binding Name, StringFormat=Offer {0} in this workspace}",
+        "{Binding Name, Converter={x:Static converters:WorkspacesTextConverters.OfferRoute}}",
     ];
 
     private static bool IsSettingsSurface(string file) =>
@@ -48,6 +49,10 @@ public sealed class ToggleAffordanceContractTests
             .Select(item => $"{item.File}: {item.Name ?? "<unnamed checkbox>"}")
             .ToArray();
 
+        // The one list kept as checkboxes: each route a workspace may offer.
+        Assert.Equal(
+            "Offer VPN in this workspace",
+            WorkspacesText.EditorOfferRouteAccessibleName("VPN"));
         Assert.True(
             offenders.Length == 0,
             "These Settings controls are checkboxes. A setting that is on or off is a "

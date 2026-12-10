@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -69,15 +70,15 @@ internal static class KubernetesErrorText
             KubernetesActivity.PortForward => ForwardText(exception.Code),
             _ when exception.Code == KubernetesErrorCode.InvalidConfiguration => InputText(activity),
             KubernetesActivity.Helm or KubernetesActivity.HelmChange when exception.Code == KubernetesErrorCode.Unsupported =>
-                "Helm isn’t available where this workspace runs commands. Install Helm there, then refresh.",
+                KubernetesText.HelmUnavailableError,
             KubernetesActivity.Helm when exception.Code == KubernetesErrorCode.Forbidden =>
-                "You don’t have permission to read Helm releases in this namespace. Choose another namespace, or review your Kubernetes permissions.",
+                KubernetesText.HelmForbiddenError,
             KubernetesActivity.Metrics or KubernetesActivity.MetricHistory
                 when exception.Code is KubernetesErrorCode.Unsupported or KubernetesErrorCode.NotFound =>
-                "This cluster doesn’t provide resource usage. Install a metrics server on the cluster, or choose a metrics service, then refresh.",
+                KubernetesText.MetricsUnavailableError,
             KubernetesActivity.Metrics or KubernetesActivity.MetricHistory
                 when exception.Code == KubernetesErrorCode.Forbidden =>
-                "You don’t have permission to read resource usage. Resource browsing still works.",
+                KubernetesText.MetricsForbiddenError,
             _ => RequestText(exception.Code),
         };
     }
@@ -86,21 +87,21 @@ internal static class KubernetesErrorText
     private static string InputText(KubernetesActivity activity) => activity switch
     {
         KubernetesActivity.Connect =>
-            "Asura can’t connect with this connection’s Kubernetes settings. Edit the connection to check its context, credentials, and server, then refresh.",
+            KubernetesText.ConnectSettingsError,
         KubernetesActivity.ManifestEdit =>
-            "Asura can’t apply this manifest. Check that it’s one YAML or JSON document for the selected resource, with the same kind, name, and API version. Quote values such as 0123 or yes that YAML could read as a number or true/false, then review it again.",
+            KubernetesText.ManifestInputError,
         KubernetesActivity.ResourceChange =>
-            "Asura can’t prepare this change for the selected resource. Refresh, select the resource again, then try again.",
+            KubernetesText.ResourceChangeInputError,
         KubernetesActivity.HelmChange =>
-            "Asura can’t prepare this Helm change. For an upgrade, enter an OCI chart reference pinned with @sha256 and its full digest, an exact chart version, and values as one YAML or JSON mapping. Then review the change again.",
+            KubernetesText.HelmChangeInputError,
         KubernetesActivity.NodeMaintenance =>
-            "Asura can’t prepare this node change. Refresh, select the node again, then review the change again.",
+            KubernetesText.NodeChangeInputError,
         KubernetesActivity.Helm =>
-            "Asura can’t read this Helm release. Check the namespace you entered, then refresh.",
+            KubernetesText.HelmInputError,
         KubernetesActivity.Metrics or KubernetesActivity.MetricHistory =>
-            "Asura can’t read usage from the selected metrics service. Choose another metrics service, then refresh.",
+            KubernetesText.MetricsInputError,
         _ =>
-            "Asura can’t send this request. Check the namespace and label selector you entered, then refresh.",
+            KubernetesText.RequestInputError,
     };
 
     /// <summary>
@@ -115,50 +116,50 @@ internal static class KubernetesErrorText
     private static string RequestText(KubernetesErrorCode code) => code switch
     {
         KubernetesErrorCode.Unauthorized =>
-            "The cluster didn’t accept the connection’s credentials. Sign in again with the cluster’s command-line tool where this workspace runs commands, then refresh.",
+            KubernetesText.UnauthorizedError,
         KubernetesErrorCode.Forbidden =>
-            "Access denied for this scope. Enter an allowed namespace and refresh, or review your Kubernetes permissions.",
+            KubernetesText.ForbiddenError,
         KubernetesErrorCode.NotFound =>
-            "The resource no longer exists on the cluster. Refresh to see what’s there now.",
+            KubernetesText.NotFoundError,
         KubernetesErrorCode.Conflict =>
-            "The resource changed on the cluster after you loaded it. Refresh, review it again, then try again.",
+            KubernetesText.ConflictError,
         KubernetesErrorCode.ResourceExpired =>
-            "The list is out of date. Refresh to load it again.",
+            KubernetesText.ResourceExpiredError,
         KubernetesErrorCode.TooManyRequests =>
-            "The cluster is busy and asked Asura to slow down. Wait a moment, then refresh.",
+            KubernetesText.TooManyRequestsError,
         KubernetesErrorCode.ServerUnavailable =>
-            "The cluster’s API server didn’t respond. Check that the cluster is running, then refresh.",
+            KubernetesText.ServerUnavailableError,
         KubernetesErrorCode.InvalidResponse =>
-            "The cluster sent a response Asura couldn’t read. Refresh to try again.",
+            KubernetesText.InvalidResponseError,
         KubernetesErrorCode.ResponseTooLarge =>
-            "The cluster’s response is too large to show. Narrow it with a namespace or label selector, then refresh.",
+            KubernetesText.ResponseTooLargeError,
         KubernetesErrorCode.TargetChanged =>
-            "The resource was replaced on the cluster. Select it again before you continue.",
+            KubernetesText.TargetChangedError,
         KubernetesErrorCode.ConnectionFailed =>
-            "Asura couldn’t reach the cluster. Check the workspace’s network connection and the cluster’s address, then refresh.",
+            KubernetesText.ConnectionFailedError,
         KubernetesErrorCode.Unsupported =>
-            "This cluster or connection doesn’t support that action.",
-        _ => "The cluster request didn’t finish. Refresh to try again.",
+            KubernetesText.UnsupportedError,
+        _ => KubernetesText.RequestFailedError,
     };
 
     private static string ForwardText(KubernetesErrorCode code) => code switch
     {
         KubernetesErrorCode.ConnectionFailed or KubernetesErrorCode.ServerUnavailable =>
-            "The forward stopped because the connection to the cluster was lost. Start it again.",
+            KubernetesText.ForwardConnectionLostError,
         KubernetesErrorCode.Forbidden =>
-            "The forward stopped because the cluster denied access to the pod. Check your permissions, then start it again.",
+            KubernetesText.ForwardForbiddenError,
         KubernetesErrorCode.NotFound or KubernetesErrorCode.TargetChanged =>
-            "The forward stopped because its pod was replaced or removed. Start a new forward.",
-        _ => "The forward stopped. Start it again.",
+            KubernetesText.ForwardTargetGoneError,
+        _ => KubernetesText.ForwardStoppedError,
     };
 
     private static string ReviewText(KubernetesErrorCode code) => code switch
     {
         KubernetesErrorCode.InvalidConfiguration =>
-            "Asura couldn’t read that kubeconfig file. Check that the path points to a readable kubeconfig file, then review it again.",
+            KubernetesText.KubeconfigUnreadableError,
         KubernetesErrorCode.Unsupported =>
-            "Reviewing a kubeconfig file isn’t available where this workspace runs commands.",
-        _ => "Asura couldn’t review that kubeconfig file. Try again.",
+            KubernetesText.KubeconfigReviewUnsupportedError,
+        _ => KubernetesText.KubeconfigReviewFailedError,
     };
 
     private static string DiagnosticCode(KubernetesActivity activity) => activity switch

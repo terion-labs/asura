@@ -1,6 +1,7 @@
 using System.Globalization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 
 namespace Asura.App;
@@ -90,7 +91,7 @@ public sealed class DockerFilePanelClient : IFilePanelClient
             .ToArray();
         if (!TryOffset(request.ContinuationToken, entries.Length, out var offset))
         {
-            return Invalid<FilePanelPage>("The Docker file continuation token is invalid.");
+            return Invalid<FilePanelPage>(DockerText.FilesContinuationInvalid);
         }
 
         var pageSize = Math.Min(request.PageSize, _profile.MaximumPageSize);
@@ -239,7 +240,7 @@ public sealed class DockerFilePanelClient : IFilePanelClient
             error = new FilePanelError(
                 FilePanelErrorCode.InvalidLocation,
                 "docker_file_location_invalid",
-                "This location doesn't belong to the selected Docker resource.",
+                DockerText.FilesLocationOutside,
                 false);
             return false;
         }
@@ -295,6 +296,6 @@ public sealed class DockerFilePanelClient : IFilePanelClient
         ValueTask.FromResult(FilePanelResult<T>.Failure(new FilePanelError(
             FilePanelErrorCode.UnsupportedCapability,
             "docker_file_mutation_unsupported",
-            "Docker resource browsing is read-only.",
+            DockerText.FilesReadOnly,
             false)));
 }

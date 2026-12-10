@@ -1,5 +1,6 @@
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -12,11 +13,11 @@ public sealed partial class GitRepositoryClient
         if ((request.Action == GitPatchAction.Unstage && request.Diff.Area != GitDiffArea.Index)
             || (request.Action != GitPatchAction.Unstage && request.Diff.Area != GitDiffArea.Worktree))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "This action does not apply to the selected side of the diff.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientPatchWrongSide);
         }
         if (request.Diff.Area == GitDiffArea.Commit || request.Diff.IgnoreWhitespace)
         {
-            return Failure<GitUnit>(GitErrorCode.Unsupported, "Partial actions require the canonical working diff. Show whitespace changes first.");
+            return Failure<GitUnit>(GitErrorCode.Unsupported, GitText.ClientPatchNeedsCanonicalDiff);
         }
 
         var current = await ReadDiffAsync(repository, request.Diff with { ContextLines = 3 }, cancellationToken).ConfigureAwait(false);
@@ -28,7 +29,7 @@ public sealed partial class GitRepositoryClient
         var document = ((GitResult<GitDiffDocument>.Success)current).Value;
         if (document.IsBinary || document.IsTruncated || !string.Equals(document.RawPatch, request.ExpectedPatch, StringComparison.Ordinal))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "The diff changed or cannot be applied partially. Refresh and select the lines again.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientPatchDiffChanged);
         }
 
         string text;
@@ -37,7 +38,7 @@ public sealed partial class GitRepositoryClient
         var bytes = Encoding.UTF8.GetBytes(text);
         if (bytes.Length > SecretMaterial.MaximumLength)
         {
-            return Failure<GitUnit>(GitErrorCode.Unsupported, "The selected patch exceeds the 1 MiB input limit. Use whole-file actions for this change.");
+            return Failure<GitUnit>(GitErrorCode.Unsupported, GitText.ClientPatchTooLarge);
         }
 
         using var input = SecretMaterial.TakeOwnership(bytes);

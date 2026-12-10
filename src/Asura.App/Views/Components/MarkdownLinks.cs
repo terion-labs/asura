@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Documents;
@@ -88,12 +89,12 @@ internal static class MarkdownLinks
         var items = new List<MenuItem>();
         if (OpensOnClick(target))
         {
-            var open = new MenuItem { Header = "Open Link" };
+            var open = new MenuItem { Header = ShellText.MarkdownOpenLink };
             open.Click += (_, _) => Open(owner, target);
             items.Add(open);
         }
 
-        var copy = new MenuItem { Header = "Copy Link" };
+        var copy = new MenuItem { Header = ShellText.MarkdownCopyLink };
         copy.Click += (_, _) => _ = CopyAsync(owner, target);
         items.Add(copy);
         return items;

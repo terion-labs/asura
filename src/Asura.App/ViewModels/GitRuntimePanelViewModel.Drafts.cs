@@ -1,5 +1,6 @@
 using System.Data.Common;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -38,7 +39,7 @@ public sealed partial class GitRuntimePanelViewModel
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
         catch (Exception exception) when (exception is IOException or InvalidOperationException or DbException)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RecentRepositories, retryable: true), "Recent repositories unavailable");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RecentRepositories, retryable: true), GitText.IssueRecentRepositories);
         }
     }
 
@@ -94,7 +95,7 @@ public sealed partial class GitRuntimePanelViewModel
         catch (Exception exception) when (exception is IOException or InvalidOperationException or DbException)
         {
             SecretSafeDiagnostics.WriteTrace("git.commit-draft.restore.failed", exception);
-            PresentFailure(new Git.GitError(Git.GitErrorCode.CommandFailed, "Asura couldn't restore the commit message you were writing.", Retryable: true), "Draft storage unavailable");
+            PresentFailure(new Git.GitError(Git.GitErrorCode.CommandFailed, GitText.DraftRestoreFailed, Retryable: true), GitText.IssueDraftStorage);
         }
     }
 
@@ -121,7 +122,7 @@ public sealed partial class GitRuntimePanelViewModel
             if (!_disposed)
             {
                 SecretSafeDiagnostics.WriteTrace("git.commit-draft.save.failed", exception);
-                PresentFailure(new Git.GitError(Git.GitErrorCode.CommandFailed, "Your commit message is still in this panel, but Asura couldn't save a copy of it. Commit or copy it before you close the panel.", Retryable: true), "Draft storage unavailable");
+                PresentFailure(new Git.GitError(Git.GitErrorCode.CommandFailed, GitText.DraftSaveFailed, Retryable: true), GitText.IssueDraftStorage);
             }
         }
     }

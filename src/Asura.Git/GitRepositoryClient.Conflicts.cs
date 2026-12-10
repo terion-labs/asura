@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -97,7 +98,7 @@ public sealed partial class GitRepositoryClient
         var observed = ((GitResult<ConflictStages>.Success)stages).Value;
         if (request.ExpectedFingerprint is null || !string.Equals(request.ExpectedFingerprint, observed.Fingerprint, StringComparison.Ordinal))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "The conflict changed after the resolver was opened. Reopen it before saving a resolution.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientConflictChanged);
         }
 
         var deletion = request.Resolution == GitConflictResolution.Delete
@@ -119,7 +120,7 @@ public sealed partial class GitRepositoryClient
             var bytes = Encoding.UTF8.GetBytes(request.Text);
             if (bytes.Length > SecretMaterial.MaximumLength)
             {
-                return Failure<GitUnit>(GitErrorCode.Unsupported, "This resolution exceeds the 1 MiB editable content limit. Use an external merge tool.");
+                return Failure<GitUnit>(GitErrorCode.Unsupported, GitText.ClientConflictTooLarge);
             }
 
             using var input = bytes.Length == 0 ? null : SecretMaterial.TakeOwnership(bytes);
@@ -160,13 +161,13 @@ public sealed partial class GitRepositoryClient
             if (fields.Length != 3 || !int.TryParse(fields[2], NumberStyles.None, CultureInfo.InvariantCulture, out var stage)
                 || stage is < 1 or > 3 || !objects.TryAdd(stage, fields[1]))
             {
-                return Failure<ConflictStages>(GitErrorCode.InvalidResponse, "The conflict index entries could not be read.");
+                return Failure<ConflictStages>(GitErrorCode.InvalidResponse, GitText.ClientConflictUnreadable);
             }
         }
 
         if (objects.Count == 0)
         {
-            return Failure<ConflictStages>(GitErrorCode.CommandFailed, "This file no longer has an unresolved conflict.");
+            return Failure<ConflictStages>(GitErrorCode.CommandFailed, GitText.ClientConflictResolved);
         }
 
         var probeScript = CheckedConflictPath + "\n"

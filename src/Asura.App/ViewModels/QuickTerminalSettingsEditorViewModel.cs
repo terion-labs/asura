@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -25,7 +26,7 @@ public sealed class QuickTerminalSettingsEditorViewModel : ObservableObject
     private bool _restoreOnStart;
     private bool _hideOnFocusLoss;
     private bool _hideOnEscape;
-    private string _registrationStatus = "Shortcut registration hasn't been checked yet.";
+    private string _registrationStatus = TerminalText.ShortcutNotChecked;
     private StatusTone _registrationStatusTone = StatusTone.Neutral;
 
     public QuickTerminalSettingsEditorViewModel(
@@ -67,9 +68,9 @@ public sealed class QuickTerminalSettingsEditorViewModel : ObservableObject
 
     public IReadOnlyList<QuickTerminalMonitorOption> MonitorOptions { get; } =
     [
-        new(QuickTerminalMonitorPolicy.ActiveWindow, "Active window"),
-        new(QuickTerminalMonitorPolicy.MainWindow, "Asura window"),
-        new(QuickTerminalMonitorPolicy.Primary, "Primary display"),
+        new(QuickTerminalMonitorPolicy.ActiveWindow, TerminalText.DisplayActiveWindow),
+        new(QuickTerminalMonitorPolicy.MainWindow, TerminalText.DisplayAsuraWindow),
+        new(QuickTerminalMonitorPolicy.Primary, TerminalText.DisplayPrimary),
     ];
 
     public QuickTerminalMonitorOption? SelectedMonitorOption
@@ -208,8 +209,8 @@ public sealed class QuickTerminalSettingsEditorViewModel : ObservableObject
         {
             var close = QuickTerminalHotkeyText.FormatApplicationCommand("W");
             return HideOnEscape
-                ? $"Hide the panel with its global shortcut, {close}, or Escape."
-                : $"Hide the panel with its global shortcut or {close}. Escape goes to the terminal.";
+                ? TerminalText.DismissWithEscape(close)
+                : TerminalText.DismissWithoutEscape(close);
         }
     }
 
@@ -262,16 +263,14 @@ public sealed class QuickTerminalSettingsEditorViewModel : ObservableObject
         var configured = QuickTerminalHotkeyText.Format(configuredGesture);
         if (result is GlobalHotkeyRegistrationResult.Success)
         {
-            RegistrationStatus = $"{configured} is registered globally.";
+            RegistrationStatus = TerminalText.ShortcutRegistered(configured);
             RegistrationStatusTone = StatusTone.Success;
             return;
         }
 
         var error = ((GlobalHotkeyRegistrationResult.Failure)result).Error;
         RegistrationStatus =
-            $"Asura couldn't set {configured} as the global shortcut. {error.Message} "
-            + "Quick Terminal has no global shortcut until you choose another one. "
-            + "Meanwhile, show it from the View menu.";
+            TerminalText.ShortcutRegistrationFailed(configured, error.Message);
         RegistrationStatusTone = StatusTone.Warning;
     }
 }

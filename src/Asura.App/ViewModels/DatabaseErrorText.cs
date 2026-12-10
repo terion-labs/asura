@@ -39,8 +39,7 @@ internal static class DatabaseErrorText
 
     // A script can fail part way through: the statements before the failing
     // one may already have committed, so "run it again" could repeat them.
-    private const string StatementsMayHaveRun =
-        "Statements before it may already have run. Check the database before you run it again.";
+    private static string StatementsMayHaveRun => DatabaseText.ErrorStatementsMayHaveRun;
 
     public static string Describe(DatabaseOperation operation, Exception exception)
     {
@@ -53,8 +52,7 @@ internal static class DatabaseErrorText
 
         if (Find<DatabaseMutationOutcomeUnknownException>(exception) is not null)
         {
-            return "Asura lost contact with the database before it confirmed the result, so the change may or may not "
-                + "have been made. Reload the data and check it before you try again.";
+            return DatabaseText.ErrorOutcomeUnknown;
         }
 
         if (Find<WorkspaceNetworkBlockedException>(exception) is not null)
@@ -77,27 +75,27 @@ internal static class DatabaseErrorText
         // server's reason, so the transport failures are named first.
         if (Find<TimeoutException>(exception) is not null || provider?.Kind == DatabaseProviderFailureKind.TimedOut)
         {
-            return $"{WhatHappened(operation)} The database didn’t answer in time. "
-                + (partlyRun ? StatementsMayHaveRun : "Check the connection, then try again.");
+            return $"{WhatHappened(operation)} {DatabaseText.ErrorTimedOut} "
+                + (partlyRun ? StatementsMayHaveRun : DatabaseText.ErrorTimedOutNextStep);
         }
 
         if (Find<AuthenticationException>(exception) is not null
             || provider?.Kind == DatabaseProviderFailureKind.SecureConnection)
         {
-            return $"{WhatHappened(operation)} Asura couldn’t set up a secure connection. Check the connection’s TLS settings, then try again.";
+            return $"{WhatHappened(operation)} {DatabaseText.ErrorSecureConnection}";
         }
 
         if (Find<SocketException>(exception) is not null || provider?.Kind == DatabaseProviderFailureKind.Unreachable)
         {
             return operation == DatabaseOperation.Connect
-                ? "Asura couldn’t reach the database server. Check the host and port and that the server is running, then connect again."
-                : $"{WhatHappened(operation)} The connection to the database was lost. "
-                    + (partlyRun ? StatementsMayHaveRun : "Reconnect, then try again.");
+                ? DatabaseText.ErrorServerUnreachable
+                : $"{WhatHappened(operation)} {DatabaseText.ErrorConnectionLost} "
+                    + (partlyRun ? StatementsMayHaveRun : DatabaseText.ErrorReconnectNextStep);
         }
 
         if (provider is not null && ServerReason(provider) is { } reason)
         {
-            return $"{WhatHappened(operation)} The database said: {reason} "
+            return $"{WhatHappened(operation)} {DatabaseText.ErrorServerSaid(reason)} "
                 + (partlyRun ? StatementsMayHaveRun : NextStepForServerReason(operation));
         }
 
@@ -105,9 +103,7 @@ internal static class DatabaseErrorText
     }
 
     /// <summary>Why the workspace's network refused the connection, and how to lift it.</summary>
-    internal const string KillSwitchBlocking =
-        "The workspace’s route is down, and its kill switch is blocking traffic until it’s back. "
-        + "Reconnect the workspace’s network, or turn off its kill switch in Workspace Settings, then try again.";
+    internal static string KillSwitchBlocking => DatabaseText.KillSwitchBlocking;
 
     /// <summary>Names the URL parameters the driver can't use, and what to do instead.</summary>
     internal static string DescribeUnsupportedParameters(UnsupportedConnectionParameterException refusal)
@@ -120,46 +116,43 @@ internal static class DatabaseErrorText
             .ToList();
         if (names.Count == 0)
         {
-            return $"{refusal.Engine} can’t use one of the connection URL’s parameters. "
-                + "Write the connection as keyword=value pairs instead.";
+            return DatabaseText.UnsupportedParameterUnnamed(refusal.Engine);
         }
 
-        var list = names.Count == refusal.Parameters.Count
-            ? ListText.Join(names)
-            : ListText.Join(names) + ", and others";
-        return names.Count == 1 && refusal.Parameters.Count == 1
-            ? $"{refusal.Engine} can’t use the connection URL’s {list} parameter. Remove it from the URL, "
-                + "or write the connection as keyword=value pairs instead."
-            : $"{refusal.Engine} can’t use the connection URL’s {list} parameters. Remove them from the URL, "
-                + "or write the connection as keyword=value pairs instead.";
+        var list = ListText.Join(names);
+        return names.Count != refusal.Parameters.Count
+            ? DatabaseText.UnsupportedParametersAndOthers(refusal.Engine, list)
+            : names.Count == 1
+                ? DatabaseText.UnsupportedParameter(refusal.Engine, list)
+                : DatabaseText.UnsupportedParameters(refusal.Engine, list);
     }
 
     private static string WhatHappened(DatabaseOperation operation) => operation switch
     {
-        DatabaseOperation.Connect => "Asura couldn’t connect to the database.",
-        DatabaseOperation.RunStatement => "Asura couldn’t run the statement.",
-        DatabaseOperation.LoadRows => "Asura couldn’t load the rows.",
-        DatabaseOperation.SaveChanges => "Asura couldn’t save the changes.",
-        DatabaseOperation.ReloadAfterSave => "The changes were saved, but Asura couldn’t reload the rows.",
-        DatabaseOperation.OpenDiagram => "Asura couldn’t open the diagram.",
-        DatabaseOperation.OpenValue => "Asura couldn’t open the full value.",
+        DatabaseOperation.Connect => DatabaseText.FailedConnect,
+        DatabaseOperation.RunStatement => DatabaseText.FailedRunStatement,
+        DatabaseOperation.LoadRows => DatabaseText.FailedLoadRows,
+        DatabaseOperation.SaveChanges => DatabaseText.FailedSaveChanges,
+        DatabaseOperation.ReloadAfterSave => DatabaseText.FailedReloadAfterSave,
+        DatabaseOperation.OpenDiagram => DatabaseText.FailedOpenDiagram,
+        DatabaseOperation.OpenValue => DatabaseText.FailedOpenValue,
         _ => throw new ArgumentOutOfRangeException(nameof(operation), operation, null),
     };
 
     private static string NextStepForServerReason(DatabaseOperation operation) => operation switch
     {
-        DatabaseOperation.Connect => "Check the connection’s settings, then connect again.",
-        DatabaseOperation.LoadRows => "Check the filters and sorting, then try again.",
-        DatabaseOperation.SaveChanges => "Your edits are kept. Correct the values, then save again.",
+        DatabaseOperation.Connect => DatabaseText.NextStepCheckConnection,
+        DatabaseOperation.LoadRows => DatabaseText.NextStepCheckFilters,
+        DatabaseOperation.SaveChanges => DatabaseText.NextStepCorrectValues,
         _ => NextStep(operation),
     };
 
     private static string NextStep(DatabaseOperation operation) => operation switch
     {
-        DatabaseOperation.Connect => "Check the connection’s settings, then connect again.",
-        DatabaseOperation.SaveChanges => "Your edits are kept. Save again; if it keeps failing, reconnect.",
-        DatabaseOperation.ReloadAfterSave => "Reload the table to see them.",
-        _ => "Try again; if it keeps failing, reconnect.",
+        DatabaseOperation.Connect => DatabaseText.NextStepCheckConnection,
+        DatabaseOperation.SaveChanges => DatabaseText.NextStepSaveAgain,
+        DatabaseOperation.ReloadAfterSave => DatabaseText.NextStepReloadTable,
+        _ => DatabaseText.NextStepTryAgain,
     };
 
     private static string DiagnosticCode(DatabaseOperation operation) => operation switch
@@ -195,12 +188,12 @@ internal static class DatabaseErrorText
         var location = new List<string>(2);
         if (failure.Line is { } line && line > 0)
         {
-            location.Add("line " + line.ToString(CultureInfo.InvariantCulture));
+            location.Add(DatabaseText.ServerReasonLine(line.ToString(CultureInfo.InvariantCulture)));
         }
 
         if (failure.Position is { } position && position > 0)
         {
-            location.Add("position " + position.ToString(CultureInfo.InvariantCulture));
+            location.Add(DatabaseText.ServerReasonPosition(position.ToString(CultureInfo.InvariantCulture)));
         }
 
         if (location.Count > 0)

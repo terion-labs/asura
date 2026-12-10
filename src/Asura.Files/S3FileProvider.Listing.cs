@@ -1,5 +1,6 @@
 using System.Collections.Immutable;
 using System.Net;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -29,7 +30,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested S3 list page is too large.");
+                FilesText.S3ProviderPageTooLarge);
         }
 
         var prefixResult = ResolvePrefix(request.Location);
@@ -48,7 +49,7 @@ public sealed partial class S3FileProvider
             {
                 return Failure<FilePage>(
                     FileProviderErrorCode.InvalidLocation,
-                    "The S3 continuation token is invalid for this prefix.");
+                    FilesText.S3ProviderContinuationInvalid);
             }
 
             remoteToken = cursor.RemoteToken;
@@ -65,7 +66,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.IoFailure,
-                "The S3 service returned more entries than requested.");
+                FilesText.S3ProviderTooManyEntries);
         }
 
         var entries = new List<FileEntry>(page.Objects.Count + page.CommonPrefixes.Count);
@@ -94,13 +95,13 @@ public sealed partial class S3FileProvider
             {
                 return Failure<FilePage>(
                     FileProviderErrorCode.IoFailure,
-                    "The S3 service truncated a list response without a continuation token.");
+                    FilesText.S3ProviderTruncatedList);
             }
 
             if (seenTokens.Contains(page.NextContinuationToken))
             {
                 return Failure<FilePage>(FileProviderErrorCode.IoFailure,
-                    "The S3 service repeated a continuation token while listing this prefix.");
+                    FilesText.S3ProviderRepeatedToken);
             }
 
             next = _pageCursors.Add(new S3PageCursor(scope, page.NextContinuationToken,
@@ -154,7 +155,7 @@ public sealed partial class S3FileProvider
             {
                 return Failure<FileEntry>(
                     FileProviderErrorCode.PreconditionFailed,
-                    "The requested S3 object version is stale.");
+                    FilesText.S3ProviderVersionStale);
             }
 
             return FileProviderResult<FileEntry>.Success(entry);
@@ -195,7 +196,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.NotFound,
-                "The S3 prefix does not contain any objects.");
+                FilesText.S3ProviderPrefixEmpty);
         }
 
         return FileProviderResult<FileEntry>.Success(PrefixEntry(prefix.Location, prefix.Prefix));

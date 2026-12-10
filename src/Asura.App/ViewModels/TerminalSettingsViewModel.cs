@@ -120,7 +120,7 @@ public sealed class TerminalSettingsViewModel : ObservableObject, IDisposable
         if (TerminalEditor is null)
         {
             return Fail<StoredDefinition<TerminalProfile>>(
-                "No terminal profile is available to edit.");
+                TerminalText.NoProfileToEdit);
         }
 
         TerminalProfileEditorSaveRequest request;
@@ -133,7 +133,7 @@ public sealed class TerminalSettingsViewModel : ObservableObject, IDisposable
             return Fail<StoredDefinition<TerminalProfile>>(FailureReason.Refusal(
                 "terminal.profile.save.refused",
                 exception,
-                "Asura couldn't save the terminal profile with these settings. Check the font, sizes, and colors, then try again."));
+                TerminalText.ProfileSaveRefused));
         }
 
         // A no-op save must not publish a catalog change. Rebinding the editor
@@ -178,7 +178,7 @@ public sealed class TerminalSettingsViewModel : ObservableObject, IDisposable
         if (QuickTerminalEditor is null)
         {
             return Fail<StoredDefinition<QuickTerminalSettings>>(
-                "Quick Terminal settings are unavailable.");
+                TerminalText.QuickTerminalSettingsUnavailable);
         }
 
         QuickTerminalSettingsSaveRequest request;
@@ -191,7 +191,7 @@ public sealed class TerminalSettingsViewModel : ObservableObject, IDisposable
             return Fail<StoredDefinition<QuickTerminalSettings>>(FailureReason.Refusal(
                 "terminal.quick-terminal.save.refused",
                 exception,
-                "Asura couldn't save the Quick Terminal settings. Check the shortcut, height, and opacity, then try again."));
+                TerminalText.QuickTerminalSaveRefused));
         }
 
         var editor = QuickTerminalEditor;

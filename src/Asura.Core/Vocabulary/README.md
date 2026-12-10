@@ -19,18 +19,39 @@ the design.
    ```
 
    This writes `<Area>Text.g.cs` beside each `.resx`. Check both in.
-3. Use the member: `GitText.StashTitle` in C#,
-   `{x:Static v:GitText.StashTitle}` in XAML
+3. Use the member: `GitText.StashKeepStagedOption` in C#,
+   `{x:Static v:GitText.StashKeepStagedOption}` in XAML
    (`xmlns:v="using:Asura.Core.Vocabulary"`).
 
 A string shared on purpose ("Cancel") goes in `Common.resx`. Two strings that
 only look alike in English get separate keys, because a translation may need
 different words for them.
 
-`./.dotnet/dotnet run --project tools/Asura.Vocabulary -- --check` and the
-architecture tests fail when a generated file is out of date, when a message
-does not parse, or when a translation uses a key or placeholder that English
-does not have. A key missing from a translation is fine: it shows in English.
+## What the checks hold
+
+- `./.dotnet/dotnet run --project tools/Asura.Vocabulary -- --check` and the
+  architecture tests fail when a generated file is out of date, when a
+  message does not parse, or when a translation uses a key or placeholder
+  that English does not have. A key missing from a translation is fine: it
+  shows in English.
+- `scripts/check-ui-literals.py` fails when text a person reads is written as
+  a literal in AXAML or in the desktop app's C# instead of coming from here.
+  A literal that should stay (a product name in a place of its own, sample
+  content, an identifier that is also drawn) goes in
+  `scripts/ui-literal-allowlist.txt` with its reason.
+- `scripts/check-ui-copy.py` checks the English messages against
+  `docs/ui-writing-guide.md`: every message here, each plural and select
+  branch on its own, and each reference in the place it is used, so a button
+  label is still held to title case.
+
+Both scripts run in `./scripts/check.sh`.
+
+In XAML, a binding that formatted a value into a sentence
+(`StringFormat='{}{0} icons'`) becomes a view-model property or a converter
+that calls the message; see `src/Asura.App/Converters/*TextConverters.cs`.
+A test that reads a view's XAML reads it through
+`Asura.Testing.XamlVocabulary` (`tests/XamlVocabulary.cs`), which puts the
+English text back in place of each reference.
 
 ## Message syntax
 
@@ -48,12 +69,12 @@ placeholders, and further plurals or selects. `#` stands for the count only
 directly inside a plural branch, not inside a select nested in it.
 
 ```
-RowCount        {count, plural, =0 {No rows} one {# row} other {# rows}}
+ObjectCount     {count, plural, =0 {No objects} one {# object} other {# objects}}
 DeleteItemTitle {kind, select, file {Delete File} folder {Delete Folder} other {Delete Item}}
 ```
 
 The generated members take the placeholders in order of first appearance:
-`DatabaseText.RowCount(long count)`, `CommonText.DeleteItemTitle(string kind)`.
+`DatabaseText.ObjectCount(long count)`, `CommonText.DeleteItemTitle(string kind)`.
 
 Apostrophes: "didn't" needs nothing. To show a brace, quote it: `'{'` or
 `'{name}'`. `''` is always one apostrophe.

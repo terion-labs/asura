@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -99,7 +100,7 @@ internal sealed class WorkspaceIsolatedConnectionRuntime :
             new ConnectionRuntimeError(
                 ConnectionRuntimeErrorCode.UnsupportedPlatform,
                 "workspace_isolation_test_unavailable",
-                "Connection tests are unavailable until they can run inside the workspace isolate.",
+                ConnectionsText.IsolatedConnectionTestUnavailable,
                 Retryable: false,
                 ConnectionRecoveryAction.None)));
     }
@@ -203,7 +204,7 @@ internal sealed class WorkspaceIsolatedConnectionRuntime :
         if (plan.Kind != ConnectionKind.Ssh)
         {
             throw new InvalidOperationException(
-                $"The {plan.Kind} connection can't run inside this isolated workspace. Open it from a workspace without isolation.");
+                ConnectionsText.IsolatedConnectionKindUnsupported(plan.Kind.ToString()));
         }
 
         // This is the App-layer counterpart to ConnectionCommandExecutor's SSH command
@@ -388,11 +389,11 @@ internal sealed class WorkspaceIsolationUnavailableConnectionRuntime :
 {
     public static WorkspaceIsolationUnavailableConnectionRuntime ScopeChanged { get; } = new(
         "workspace_isolation_scope_changed",
-        "Workspace isolation changed while this workspace was open. Close and reopen it before starting another terminal.");
+        ConnectionsText.IsolationScopeChanged);
 
     public static WorkspaceIsolationUnavailableConnectionRuntime BindingMissing { get; } = new(
         "workspace_isolation_binding_missing",
-        "The workspace isolation binding is unavailable. Close and reopen the workspace before starting another terminal.");
+        ConnectionsText.IsolationBindingMissing);
 
     private readonly ConnectionRuntimeError _error;
 

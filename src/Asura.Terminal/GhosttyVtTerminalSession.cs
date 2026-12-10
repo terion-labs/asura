@@ -4,6 +4,7 @@ using System.Runtime.InteropServices;
 using System.Threading.Channels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Terminal.GhosttyVt;
 
 namespace Asura.Terminal;
@@ -435,7 +436,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
                     SessionLifecycle.Closed,
                     SessionHealth.Ended,
                     false,
-                    "The terminal session is closed."));
+                    TerminalText.SessionIsClosed));
             }
 
             if (_processExited)
@@ -738,7 +739,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
                 PublishUnsafe(
                     SessionLifecycle.Closed,
                     SessionHealth.Ended,
-                    "Terminal session closed.");
+                    TerminalText.SessionClosedStatus);
                 _events.Writer.TryComplete(failure?.SourceException);
                 // A closed session has nothing left to ask for; a watcher
                 // blocked on this channel would otherwise hang until its own
@@ -835,8 +836,8 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
 
     internal static string FailureDetail(string stableCode) =>
         IsWriteFailure(stableCode)
-            ? "Asura couldn’t send input to this terminal. If it doesn’t reconnect, close the tab and open a new terminal."
-            : "Asura stopped receiving output from this terminal. If it doesn’t reconnect, close the tab and open a new terminal.";
+            ? TerminalText.SessionInputFailed
+            : TerminalText.SessionOutputFailed;
 
     private void PublishUnsafe(SessionLifecycle lifecycle, SessionHealth health, string detail)
     {

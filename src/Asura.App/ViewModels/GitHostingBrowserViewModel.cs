@@ -60,10 +60,10 @@ public sealed class GitHostingBrowserViewModel(IGitRepositoryClient client, Conn
 
     /// <summary>What the empty repository list says: what to do next, or that the filter matched nothing.</summary>
     public string EmptyListText =>
-        _repositories.Count > 0 ? $"No repositories match “{Filter}”."
-        : LoadedAccount is not null ? (Starred ? "This account hasn’t starred any repositories." : "This account has no repositories.")
-        : SelectedAccount is not null ? (Starred ? "Choose Load Repositories to list this account’s starred repositories." : "Choose Load Repositories to list this account’s repositories.")
-        : "Sign in to a hosting account to list its repositories.";
+        _repositories.Count > 0 ? GitText.HostingNoMatches(Filter)
+        : LoadedAccount is not null ? (Starred ? GitText.HostingNoStarred : GitText.HostingNoRepositories)
+        : SelectedAccount is not null ? (Starred ? GitText.HostingLoadStarredHint : GitText.HostingLoadHint)
+        : GitText.HostingSignInHint;
 
     /// <summary>Remove Account acts on the chosen account, so it waits for one.</summary>
     public bool CanRemoveAccount => SelectedAccount is not null && !IsBusy;
@@ -172,7 +172,7 @@ public sealed class GitHostingBrowserViewModel(IGitRepositoryClient client, Conn
 
         if (!Uri.TryCreate(ApiAddress, UriKind.Absolute, out var api))
         {
-            Status = "Enter the provider's HTTPS API base URL.";
+            Status = GitText.HostingEnterApiAddress;
             return;
         }
 
@@ -213,11 +213,11 @@ public sealed class GitHostingBrowserViewModel(IGitRepositoryClient client, Conn
             _page = page.Page;
             HasMore = page.HasMore;
             RaiseRepositoriesChanged();
-            Status = $"{GitText.RepositoryCount(_repositories.Count)}{(HasMore ? " · more available" : "")}";
+            Status = HasMore ? GitText.HostingRepositoriesMoreAvailable(GitText.RepositoryCount(_repositories.Count)) : GitText.RepositoryCount(_repositories.Count);
         }
         catch (OperationCanceledException)
         {
-            Status = "Repository request canceled or timed out.";
+            Status = GitText.HostingRequestCanceled;
         }
         catch (Exception exception) when (exception is ArgumentException or InvalidOperationException or NotSupportedException)
         {
@@ -237,7 +237,7 @@ public sealed class GitHostingBrowserViewModel(IGitRepositoryClient client, Conn
         }
 
         var result = await client.RemoveHostingAccountAsync(connection, account, _lifetime.Token);
-        Status = result is GitResult<GitUnit>.Failure failure ? failure.Error.Message : "Account removed from Asura.";
+        Status = result is GitResult<GitUnit>.Failure failure ? failure.Error.Message : GitText.HostingAccountRemoved;
         InvalidateRepositories();
         await LoadAccountsAsync();
     }

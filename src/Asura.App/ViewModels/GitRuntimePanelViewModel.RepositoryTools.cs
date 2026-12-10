@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -17,7 +18,7 @@ public sealed partial class GitRuntimePanelViewModel
             return success.Value;
         }
 
-        PresentFailure(((GitResult<GitRepositoryStatistics>.Failure)result).Error, "Couldn't read statistics");
+        PresentFailure(((GitResult<GitRepositoryStatistics>.Failure)result).Error, GitText.IssueReadStatistics);
         return null;
     }
     public async Task CreateRepositoryAsync(string path, string branch, string? cloneUrl = null, GitHostingAccount? account = null)
@@ -42,10 +43,10 @@ public sealed partial class GitRuntimePanelViewModel
                 if (cloneUrl is not null && failure.Error.Code == GitErrorCode.CredentialStorageFailed)
                 {
                     await OpenRepositoryAsync(path);
-                    PresentFailure(failure.Error, "Repository cloned, but the credentials couldn't be saved");
+                    PresentFailure(failure.Error, GitText.IssueCloneCredentialsNotSaved);
                     return;
                 }
-                PresentFailure(failure.Error, cloneUrl is null ? "Couldn't initialize repository" : "Couldn't clone repository");
+                PresentFailure(failure.Error, cloneUrl is null ? GitText.IssueInitializeRepository : GitText.IssueCloneRepository);
                 return;
             }
             await OpenRepositoryAsync(((GitResult<GitRepositoryHandle>.Success)result).Value.WorkingTreeRoot);
@@ -54,12 +55,12 @@ public sealed partial class GitRuntimePanelViewModel
         {
             if (!_disposed)
             {
-                PresentFailure(new GitError(GitErrorCode.Cancelled, "Repository creation was canceled. Inspect the destination before retrying.", Retryable: false), "Repository creation canceled");
+                PresentFailure(new GitError(GitErrorCode.Cancelled, GitText.RepositoryCreationCanceledDetail, Retryable: false), GitText.IssueRepositoryCreationCanceled);
             }
         }
         catch (ArgumentException exception)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RepositoryDestination), "Couldn't create repository");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RepositoryDestination), GitText.IssueCreateRepository);
         }
         finally
         {
@@ -128,7 +129,7 @@ public sealed partial class GitRuntimePanelViewModel
             if (result is GitResult<GitTaskOutput>.Failure failure)
             {
                 RecordActivity(started, new GitResult<GitUnit>.Failure(failure.Error));
-                PresentFailure(failure.Error, "Git operation failed");
+                PresentFailure(failure.Error, GitText.IssueOperationFailed);
                 return null;
             }
 
@@ -140,7 +141,7 @@ public sealed partial class GitRuntimePanelViewModel
         }
         catch (ArgumentException exception)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Operation), "Git action not started");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Operation), GitText.IssueActionNotStarted);
             return null;
         }
     }
@@ -158,7 +159,7 @@ public sealed partial class GitRuntimePanelViewModel
             return success.Value;
         }
 
-        PresentFailure(((GitResult<GitIdentitySettings>.Failure)result).Error, "Couldn't read Git identity");
+        PresentFailure(((GitResult<GitIdentitySettings>.Failure)result).Error, GitText.IssueReadIdentity);
         return null;
     }
 

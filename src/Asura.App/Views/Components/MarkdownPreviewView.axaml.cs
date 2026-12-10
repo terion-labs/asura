@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using System.Threading;
 using System.Threading.Tasks;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -310,7 +311,7 @@ public sealed partial class MarkdownPreviewView : UserControl
             return;
         }
 
-        var copy = new Button { Content = "Copy All Markdown", HorizontalAlignment = HorizontalAlignment.Right };
+        var copy = new Button { Content = FilesText.MarkdownCopyAll, HorizontalAlignment = HorizontalAlignment.Right };
         copy.Click += async (_, _) =>
         {
             if (TopLevel.GetTopLevel(this)?.Clipboard is { } clipboard)
@@ -328,7 +329,7 @@ public sealed partial class MarkdownPreviewView : UserControl
             Background = Brushes.Transparent,
             BorderThickness = new Thickness(0),
         };
-        AutomationProperties.SetName(list, "Markdown document, scroll to read all blocks");
+        AutomationProperties.SetName(list, FilesText.MarkdownDocumentName);
         var document = new Grid { RowDefinitions = new RowDefinitions("Auto,*"), MaxHeight = 600 };
         document.Children.Add(copy);
         Grid.SetRow(list, 1);
@@ -361,7 +362,7 @@ public sealed partial class MarkdownPreviewView : UserControl
                 Height = 320,
             };
             var surface = new StackPanel();
-            surface.Children.Add(new TextBlock { Text = "Large block shown as scrollable source. All text is retained.", TextWrapping = TextWrapping.Wrap });
+            surface.Children.Add(new TextBlock { Text = FilesText.MarkdownLargeBlock, TextWrapping = TextWrapping.Wrap });
             surface.Children.Add(source);
             return surface;
         }
@@ -385,10 +386,10 @@ public sealed partial class MarkdownPreviewView : UserControl
         var columnCount = Math.Max(block.HeaderCells.Length, block.Rows.IsEmpty ? 0 : block.Rows.Max(row => row.Length));
         var surface = new StackPanel();
         var navigation = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 6 };
-        var previousRows = new Button { Content = "Previous Rows" };
-        var nextRows = new Button { Content = "Next Rows" };
-        var previousColumns = new Button { Content = "Previous Columns" };
-        var nextColumns = new Button { Content = "Next Columns" };
+        var previousRows = new Button { Content = FilesText.MarkdownPreviousRows };
+        var nextRows = new Button { Content = FilesText.MarkdownNextRows };
+        var previousColumns = new Button { Content = FilesText.MarkdownPreviousColumns };
+        var nextColumns = new Button { Content = FilesText.MarkdownNextColumns };
         var summary = new TextBlock { TextWrapping = TextWrapping.Wrap };
         var content = new ContentControl();
         navigation.Children.Add(previousRows);
@@ -411,7 +412,13 @@ public sealed partial class MarkdownPreviewView : UserControl
             nextRows.IsEnabled = rowOffset + rowsPerPage < block.Rows.Length;
             previousColumns.IsEnabled = columnOffset > 0;
             nextColumns.IsEnabled = columnOffset + columnsPerPage < columnCount;
-            summary.Text = $"Table rows {rowOffset + 1}–{Math.Min(rowOffset + rowsPerPage, block.Rows.Length)} of {block.Rows.Length}; columns {columnOffset + 1}–{Math.Min(columnOffset + columnsPerPage, columnCount)} of {columnCount}.";
+            summary.Text = FilesText.MarkdownTableRange(
+                rowOffset + 1,
+                Math.Min(rowOffset + rowsPerPage, block.Rows.Length),
+                block.Rows.Length,
+                columnOffset + 1,
+                Math.Min(columnOffset + columnsPerPage, columnCount),
+                columnCount);
             content.Content = Table(block with
             {
                 HeaderCells = [.. block.HeaderCells.Skip(columnOffset).Take(columnsPerPage)],
@@ -654,7 +661,7 @@ public sealed partial class MarkdownPreviewView : UserControl
             MinHeight = 220,
             HorizontalAlignment = HorizontalAlignment.Stretch,
         };
-        AutomationProperties.SetName(diagram, "Rendered Mermaid diagram");
+        AutomationProperties.SetName(diagram, FilesText.MermaidDiagramName);
         var frame = new Border
         {
             BorderThickness = new Thickness(1),
@@ -883,10 +890,10 @@ public sealed partial class MarkdownPreviewView : UserControl
             BringIntoViewOnFocusChange = false,
             Content = table,
         };
-        AutomationProperties.SetName(viewport, "Scrollable Markdown table");
+        AutomationProperties.SetName(viewport, FilesText.MarkdownTableName);
         AutomationProperties.SetHelpText(
             viewport,
-            "Scroll horizontally to read every table column.");
+            FilesText.MarkdownTableHelp);
         viewport.SizeChanged += (_, e) =>
         {
             table.Width = Math.Max(table.MinWidth, e.NewSize.Width);

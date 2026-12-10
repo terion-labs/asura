@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -35,7 +36,7 @@ public sealed class FileAccessControlEditorViewModel : ObservableObject
         CanEdit = canEdit;
         Summary = accessControl.Mode is not null
             ? OwnerAndGroup(accessControl, connectionName)
-            : $"Access control list on {connectionName}";
+            : FilesText.AccessListOn(connectionName);
         Rows = accessControl.Mode is not null
             ? [.. Enum.GetValues<FilePanelPosixWho>().Select(who =>
                 new FileAccessRowViewModel(who, this))]
@@ -58,7 +59,7 @@ public sealed class FileAccessControlEditorViewModel : ObservableObject
     public bool CanEdit { get; }
 
     public string ReadOnlyReason =>
-        "This connection reports who has access but doesn't accept changes to it here.";
+        FilesText.AccessReadOnlyReason;
 
     public bool HasMode => _original.Mode is not null;
 
@@ -133,8 +134,8 @@ public sealed class FileAccessControlEditorViewModel : ObservableObject
             .Where(name => !string.IsNullOrWhiteSpace(name))
             .ToArray();
         return parties.Length == 0
-            ? $"Permission bits on {connection}"
-            : $"{string.Join(" · ", parties)} on {connection}";
+            ? FilesText.PermissionBitsOn(connection)
+            : FilesText.PartiesOn(string.Join(" · ", parties), connection);
     }
 }
 
@@ -147,19 +148,19 @@ public sealed class FileAccessRowViewModel : ObservableObject
 {
     private static readonly (string Label, FilePanelAccessRight Rights)[] PosixPrivileges =
     [
-        ("Read & Write", FilePanelAccessRight.Read | FilePanelAccessRight.Write),
-        ("Read only", FilePanelAccessRight.Read),
-        ("Write only", FilePanelAccessRight.Write),
-        ("No access", FilePanelAccessRight.None),
+        (FilesText.PrivilegeReadWrite, FilePanelAccessRight.Read | FilePanelAccessRight.Write),
+        (FilesText.PrivilegeReadOnly, FilePanelAccessRight.Read),
+        (FilesText.PrivilegeWriteOnly, FilePanelAccessRight.Write),
+        (FilesText.PrivilegeNone, FilePanelAccessRight.None),
     ];
 
     private static readonly (string Label, FilePanelAccessRight Rights)[] GrantPrivileges =
     [
-        ("Full control", FilePanelAccessRight.FullControl),
-        ("Read & Write", FilePanelAccessRight.Read | FilePanelAccessRight.Write),
-        ("Read only", FilePanelAccessRight.Read),
-        ("Write only", FilePanelAccessRight.Write),
-        ("No access", FilePanelAccessRight.None),
+        (FilesText.PrivilegeFullControl, FilePanelAccessRight.FullControl),
+        (FilesText.PrivilegeReadWrite, FilePanelAccessRight.Read | FilePanelAccessRight.Write),
+        (FilesText.PrivilegeReadOnly, FilePanelAccessRight.Read),
+        (FilesText.PrivilegeWriteOnly, FilePanelAccessRight.Write),
+        (FilesText.PrivilegeNone, FilePanelAccessRight.None),
     ];
 
     private readonly FileAccessControlEditorViewModel? _mode;
@@ -183,9 +184,9 @@ public sealed class FileAccessRowViewModel : ObservableObject
         _privilege = Nearest(_rights, _privileges);
         Name = who switch
         {
-            FilePanelPosixWho.Owner => "Owner",
-            FilePanelPosixWho.Group => "Group",
-            _ => "Everyone",
+            FilePanelPosixWho.Owner => FilesText.PartyOwner,
+            FilePanelPosixWho.Group => FilesText.PartyGroup,
+            _ => FilesText.PartyEveryone,
         };
         Detail = string.Empty;
         ShowsExecute = true;
@@ -200,7 +201,7 @@ public sealed class FileAccessRowViewModel : ObservableObject
         _rights = grant.Rights;
         _privilege = Nearest(grant.Rights, _privileges);
 
-        // The readable name — "Owner", "Everyone", an account's display name —
+        // The readable name — FilesText.PartyOwner, FilesText.PartyEveryone, an account's display name —
         // on one line, so every row has the same height. What the connection
         // calls the party underneath, a canonical account id that means
         // nothing on its own, is in the tooltip, and joins the name only when
@@ -256,7 +257,7 @@ public sealed class FileAccessRowViewModel : ObservableObject
         }
     }
 
-    public string PrivilegeLabel => $"What {Name} is allowed";
+    public string PrivilegeLabel => FilesText.PrivilegeOfParty(Name);
 
     /// <summary>
     /// Only a filesystem has one. Finder hides it and a shell cannot: the

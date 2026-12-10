@@ -89,7 +89,7 @@ public sealed record WorkspaceScreenOption(
 {
     public string DisplayName => IsAvailable
         ? $"{Name} · {LayoutName}"
-        : $"Missing · {Name}";
+        : WorkspacesText.MissingOption(Name);
 }
 
 public sealed record WorkspaceLayoutOption(
@@ -98,7 +98,7 @@ public sealed record WorkspaceLayoutOption(
     bool IsAvailable,
     LayoutDefinition? Definition)
 {
-    public string DisplayName => IsAvailable ? Name : $"Missing · {Name}";
+    public string DisplayName => IsAvailable ? Name : WorkspacesText.MissingOption(Name);
 }
 
 public sealed record WorkspaceLayoutSlotOption(
@@ -106,7 +106,7 @@ public sealed record WorkspaceLayoutSlotOption(
     string Name,
     bool IsAvailable)
 {
-    public string DisplayName => IsAvailable ? Name : $"Missing · {Name}";
+    public string DisplayName => IsAvailable ? Name : WorkspacesText.MissingOption(Name);
 }
 
 /// <summary>
@@ -119,7 +119,7 @@ public sealed record WorkspaceSettingsLink(
     WorkspaceSettingsSection Section)
 {
     public string AccessibleName =>
-        $"Open {Name}'s {WorkspaceEditorViewModel.SectionTitle(Section)} settings";
+        WorkspacesText.SettingsLinkAccessibleName(Name, WorkspaceEditorViewModel.SectionTitle(Section));
 
     /// <summary>
     /// The workspaces <paramref name="hasOwn"/> picks, in name order, each

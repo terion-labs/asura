@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -14,7 +15,7 @@ public sealed partial class GitRuntimePanelViewModel
         var result = await _client.ReadCommitDetailAsync(repository, untracked ? reference + "^3" : reference, _lifetime.Token);
         if (result is GitResult<GitCommitDetail>.Failure failure)
         {
-            PresentFailure(failure.Error, untracked ? "This stash has no new-file revision" : "Couldn't inspect stash");
+            PresentFailure(failure.Error, untracked ? GitText.IssueStashNoNewFiles : GitText.IssueInspectStash);
             return;
         }
 
@@ -31,7 +32,7 @@ public sealed partial class GitRuntimePanelViewModel
         var result = await _client.ReadStashPatchAsync(repository, reference, _lifetime.Token);
         if (result is GitResult<GitTaskOutput>.Failure failure)
         {
-            PresentFailure(failure.Error, "Couldn't export stash");
+            PresentFailure(failure.Error, GitText.IssueExportStash);
             return null;
         }
 
@@ -65,14 +66,14 @@ public sealed partial class GitRuntimePanelViewModel
         var result = await _client.ReadDiffAsync(repository, request, _lifetime.Token);
         if (result is GitResult<GitDiffDocument>.Failure failure)
         {
-            PresentFailure(failure.Error, "Couldn't read patch");
+            PresentFailure(failure.Error, GitText.IssueReadPatch);
             return null;
         }
 
         var diff = ((GitResult<GitDiffDocument>.Success)result).Value;
         if (diff.IsTruncated)
         {
-            PresentFailure(new(GitErrorCode.Unsupported, "This patch exceeds the preview limit. Export the commit range instead.", false), "Patch is incomplete");
+            PresentFailure(new(GitErrorCode.Unsupported, GitText.PatchTooLargeDetail, false), GitText.IssuePatchIncomplete);
             return null;
         }
 

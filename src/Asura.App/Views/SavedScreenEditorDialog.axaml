@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.SavedScreenEditorDialog"
     x:DataType="vm:SavedScreenEditorViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -16,40 +18,40 @@
   <controls:DialogShell
       Chrome="Editor"
       Title="{Binding EditorTitle}"
-      Subtitle="Choose a layout, then set up each of its panels."
-      FooterHint="Changes apply the next time the screen opens. Tabs already open don’t change.">
+      Subtitle="{x:Static v:WorkspacesText.ScreenEditorSubtitle}"
+      FooterHint="{x:Static v:WorkspacesText.ScreenEditorFooterHint}">
     <controls:DialogShell.HeaderContent>
       <controls:StatusChip
           Content="{Binding DirtyStatus}"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="{Binding DirtyStatus, StringFormat=Saved screen editor status: {0}}" />
+          AutomationProperties.Name="{Binding DirtyStatus, Converter={x:Static converters:WorkspacesTextConverters.ScreenEditorStatus}}" />
     </controls:DialogShell.HeaderContent>
 
     <StackPanel Spacing="{DynamicResource ShellSpaceMd}" IsEnabled="{Binding CanEdit}">
       <!-- A failure about one field is shown under that field; what is left
            is read here, at the top, where the dialog scrolls to it. -->
       <components:ErrorNoticesView x:Name="FormErrors" DataContext="{Binding ErrorNotices}" />
-      <TextBlock Classes="SectionHeading" Text="Details" />
+      <TextBlock Classes="SectionHeading" Text="{x:Static v:CommonText.Details}" />
       <controls:SurfaceCard>
         <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-          <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
-            <TextBox Text="{Binding Name}" AutomationProperties.Name="Saved screen name" />
+          <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
+            <TextBox Text="{Binding Name}" AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorNameAccessibleName}" />
           </controls:LabeledField>
-          <controls:LabeledField Grid.Column="1" Label="Description">
-            <TextBox Text="{Binding Description}" AutomationProperties.Name="Saved screen description" />
+          <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Description}">
+            <TextBox Text="{Binding Description}" AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorDescriptionAccessibleName}" />
           </controls:LabeledField>
         </Grid>
       </controls:SurfaceCard>
 
-      <TextBlock Classes="SectionHeading" Text="Layout" />
+      <TextBlock Classes="SectionHeading" Text="{x:Static v:WorkspacesText.EditorLayoutLabel}" />
       <controls:SurfaceCard>
         <Grid ColumnDefinitions="*,260" ColumnSpacing="{DynamicResource ShellSpaceLg}">
           <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-            <controls:LabeledField Label="Saved layout" controls:FieldValidation.For="SelectedLayout">
+            <controls:LabeledField Label="{x:Static v:WorkspacesText.ScreenEditorSavedLayoutLabel}" controls:FieldValidation.For="SelectedLayout">
               <ComboBox
                   ItemsSource="{Binding LayoutOptions}"
                   SelectedItem="{Binding SelectedLayout}"
-                  AutomationProperties.Name="Layout for saved screen">
+                  AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorLayoutAccessibleName}">
                 <ComboBox.ItemTemplate>
                   <DataTemplate>
                     <TextBlock Text="{Binding DisplayName}" />
@@ -57,7 +59,7 @@
                 </ComboBox.ItemTemplate>
               </ComboBox>
             </controls:LabeledField>
-            <TextBlock Classes="Eyebrow" Text="Live structure" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:WorkspacesText.ScreenEditorLiveStructure}" />
             <TextBlock Classes="Muted" Text="{Binding LayoutSummary}" TextWrapping="Wrap" />
           </StackPanel>
           <Border
@@ -91,48 +93,48 @@
           Tone="Warning"
           Glyph="Warning"
           IsVisible="{Binding HasMissingLayout}"
-          Text="The previous layout is unavailable. Choose an available layout before saving."
+          Text="{x:Static v:WorkspacesText.ScreenEditorLayoutUnavailable}"
           AutomationProperties.LiveSetting="Assertive"
-          AutomationProperties.Name="The saved screen layout is unavailable" />
+          AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorLayoutUnavailableAccessibleName}" />
 
       <controls:Callout
           Tone="Warning"
           Glyph="Warning"
           IsVisible="{Binding HasMissingDefinitions}"
-          Text="{Binding MissingDefinitionCount, Converter={x:Static views:CountLabel.Panels}, StringFormat='Before saving, choose a replacement for what’s missing in {0}.'}"
+          Text="{Binding MissingDefinitionCount, Converter={x:Static converters:WorkspacesTextConverters.ScreenMissingDefinitions}}"
           AutomationProperties.LiveSetting="Assertive"
-          AutomationProperties.Name="{Binding MissingDefinitionCount, Converter={x:Static views:CountLabel.Panels}, StringFormat='Choose a replacement for what’s missing in {0}'}" />
+          AutomationProperties.Name="{Binding MissingDefinitionCount, Converter={x:Static converters:WorkspacesTextConverters.ScreenMissingDefinitionsName}}" />
 
       <controls:Callout
           Tone="Warning"
           Glyph="Warning"
           IsVisible="{Binding HasInvalidBrowserAddresses}"
-          Text="Enter each browser startup address as a complete HTTP or HTTPS URL, like https://example.com."
+          Text="{x:Static v:WorkspacesText.ScreenEditorBrowserAddresses}"
           AutomationProperties.LiveSetting="Assertive"
-          AutomationProperties.Name="Enter each browser startup address as a complete HTTP or HTTPS URL" />
+          AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorBrowserAddressesAccessibleName}" />
 
-      <TextBlock Classes="SectionHeading" Text="Agent policy" />
+      <TextBlock Classes="SectionHeading" Text="{x:Static v:WorkspacesText.ScreenEditorAgentPolicyHeading}" />
       <controls:SurfaceCard>
         <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
           <CheckBox
               x:Name="ScreenAgentPolicyOverrideCheckBox"
-              Content="Override the agent policy for this saved screen"
+              Content="{x:Static v:WorkspacesText.ScreenEditorOverridePolicy}"
               IsChecked="{Binding AgentPolicy.IsEnabled, Mode=TwoWay}"
-              AutomationProperties.Name="Override the AI agent policy for this saved screen" />
+              AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorOverridePolicyAccessibleName}" />
           <TextBlock
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
-              Text="Off, Ask, and Auto are saved with this screen. Full access can be changed from the agent."
+              Text="{x:Static v:WorkspacesText.ScreenEditorPolicyNote}"
               TextWrapping="Wrap" />
           <Grid
               ColumnDefinitions="*,*"
               ColumnSpacing="{DynamicResource ShellSpaceSm}"
               IsVisible="{Binding AgentPolicy.IsEnabled}">
-            <controls:LabeledField Label="Provider profile">
+            <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorProviderProfileLabel}">
               <ComboBox
                   ItemsSource="{Binding AgentPolicy.ProviderOptions}"
                   SelectedItem="{Binding AgentPolicy.SelectedProvider, Mode=TwoWay}"
-                  AutomationProperties.Name="Saved screen agent policy provider profile">
+                  AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorProviderProfileAccessibleName}">
                 <ComboBox.ItemTemplate>
                   <DataTemplate>
                     <TextBlock Text="{Binding DisplayName}" />
@@ -140,15 +142,15 @@
                 </ComboBox.ItemTemplate>
               </ComboBox>
             </controls:LabeledField>
-            <controls:LabeledField Grid.Column="1" Label="Policy model">
+            <controls:LabeledField Grid.Column="1" Label="{x:Static v:WorkspacesText.ScreenEditorPolicyModelLabel}">
               <TextBox
                   MaxLength="256"
                   Text="{Binding AgentPolicy.Model, Mode=TwoWay}"
-                  AutomationProperties.Name="Saved screen agent policy model" />
+                  AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorPolicyModelAccessibleName}" />
             </controls:LabeledField>
           </Grid>
           <controls:LabeledField
-              Label="System prompt override"
+              Label="{x:Static v:WorkspacesText.ScreenEditorSystemPromptLabel}"
               IsVisible="{Binding AgentPolicy.IsEnabled}">
             <TextBox
                 MinHeight="120"
@@ -157,30 +159,30 @@
                 TextWrapping="Wrap"
                 VerticalContentAlignment="Top"
                 Text="{Binding AgentPolicy.SystemPrompt, Mode=TwoWay}"
-                PlaceholderText="Leave empty to inherit workspace or global instructions."
-                AutomationProperties.Name="Saved screen agent system prompt" />
+                PlaceholderText="{x:Static v:WorkspacesText.ScreenEditorSystemPromptWatermark}"
+                AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorSystemPromptAccessibleName}" />
           </controls:LabeledField>
           <Grid
               ColumnDefinitions="*,*"
               ColumnSpacing="{DynamicResource ShellSpaceSm}"
               IsVisible="{Binding AgentPolicy.IsEnabled}">
-            <controls:LabeledField Label="Compaction model">
+            <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorCompactionModelLabel}">
               <ComboBox
                   ItemsSource="{Binding AgentPolicy.AgentTaskModelOptions}"
                   SelectedItem="{Binding AgentPolicy.SelectedCompactionModel, Mode=TwoWay}"
-                  AutomationProperties.Name="Saved screen conversation compaction model">
+                  AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorCompactionModelAccessibleName}">
                 <ComboBox.ItemTemplate>
                   <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                 </ComboBox.ItemTemplate>
               </ComboBox>
             </controls:LabeledField>
-            <controls:LabeledField Grid.Column="1" Label="Title model">
+            <controls:LabeledField Grid.Column="1" Label="{x:Static v:WorkspacesText.EditorTitleModelLabel}">
               <Grid MinHeight="{DynamicResource ShellControlMinHeight}">
                 <ComboBox
                     IsVisible="{Binding AgentPolicy.HasMultipleTitleModelOptions}"
                     ItemsSource="{Binding AgentPolicy.TitleModelOptions}"
                     SelectedItem="{Binding AgentPolicy.SelectedTitleModel, Mode=TwoWay}"
-                    AutomationProperties.Name="Saved screen conversation title model">
+                    AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorTitleModelAccessibleName}">
                   <ComboBox.ItemTemplate>
                     <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                   </ComboBox.ItemTemplate>
@@ -197,10 +199,10 @@
               Foreground="{DynamicResource ShellDangerBrush}"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               IsVisible="{Binding !AgentPolicy.IsValid}"
-              Text="Choose an AI provider that’s available and turned on, and enter a model name."
+              Text="{x:Static v:WorkspacesText.EditorAiIncomplete}"
               TextWrapping="Wrap"
               AutomationProperties.LiveSetting="Assertive"
-              AutomationProperties.Name="Choose an AI provider that’s available and turned on, and enter a model name" />
+              AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAiIncompleteAccessibleName}" />
           <ItemsControl
               ItemsSource="{Binding AgentPolicy.Capabilities}"
               IsVisible="{Binding AgentPolicy.IsEnabled}">
@@ -215,12 +217,12 @@
                       Grid.Column="1"
                       MinWidth="{controls:TextScaled 180}"
                       SelectedIndex="{Binding SelectedOptionIndex, Mode=TwoWay}"
-                      AutomationProperties.Name="{Binding DisplayName, StringFormat={}{0} permission}">
-                    <RadioButton Content="Off" />
-                    <RadioButton Content="Ask" />
+                      AutomationProperties.Name="{Binding DisplayName, Converter={x:Static converters:SettingsTextConverters.CapabilityPermission}}">
+                    <RadioButton Content="{x:Static v:CommonText.Off}" />
+                    <RadioButton Content="{x:Static v:SettingsText.AiAskButton}" />
                     <!-- Disabled, not removed, for a capability that always needs
                          approval, so the segments of every row line up. -->
-                    <RadioButton Content="Auto" IsEnabled="{Binding OffersAuto}" />
+                    <RadioButton Content="{x:Static v:CommonText.Auto}" IsEnabled="{Binding OffersAuto}" />
                   </controls:SegmentedControl>
                 </Grid>
               </DataTemplate>
@@ -230,7 +232,7 @@
       </controls:SurfaceCard>
 
       <Grid ColumnDefinitions="*,Auto">
-        <TextBlock Classes="SectionHeading" Text="Panels &amp; connections" />
+        <TextBlock Classes="SectionHeading" Text="{x:Static v:WorkspacesText.ScreenEditorPanelsHeading}" />
         <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Panels.Count, Converter={x:Static views:CountLabel.Panels}}" />
       </Grid>
 
@@ -246,11 +248,11 @@
                     <icons:SymbolIcon HorizontalAlignment="Center" VerticalAlignment="Center" Symbol="{Binding Icon}" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Border>
                   <TextBlock Grid.Column="1" VerticalAlignment="Center" Classes="Headline" Text="{Binding PanelLabel}" TextWrapping="Wrap" />
-                  <controls:LabeledField Grid.Column="2" Label="Panel type">
+                  <controls:LabeledField Grid.Column="2" Label="{x:Static v:WorkspacesText.ScreenEditorPanelTypeLabel}">
                     <ComboBox
                         ItemsSource="{Binding KindOptions}"
                         SelectedItem="{Binding SelectedKind}"
-                        AutomationProperties.Name="{Binding PanelLabel, StringFormat=Panel type for {0}}">
+                        AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenPanelType}}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate>
                           <TextBlock Text="{Binding DisplayName}" />
@@ -261,11 +263,11 @@
                 </Grid>
 
                 <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                  <controls:LabeledField Label="Panel title">
-                    <TextBox Text="{Binding Title}" AutomationProperties.Name="{Binding PanelLabel, StringFormat=Title for {0}}" />
+                  <controls:LabeledField Label="{x:Static v:WorkspacesText.ScreenEditorPanelTitleLabel}">
+                    <TextBox Text="{Binding Title}" AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenPanelTitle}}" />
                   </controls:LabeledField>
-                  <controls:LabeledField Grid.Column="1" Label="Connection" IsVisible="{Binding SupportsConnection}">
-                    <ComboBox ItemsSource="{Binding ApplicableConnectionOptions}" SelectedItem="{Binding SelectedConnection}" AutomationProperties.Name="{Binding PanelLabel, StringFormat=Connection for {0}}">
+                  <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Connection}" IsVisible="{Binding SupportsConnection}">
+                    <ComboBox ItemsSource="{Binding ApplicableConnectionOptions}" SelectedItem="{Binding SelectedConnection}" AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenConnection}}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate>
                           <TextBlock Text="{Binding DisplayName}" />
@@ -273,8 +275,8 @@
                       </ComboBox.ItemTemplate>
                     </ComboBox>
                   </controls:LabeledField>
-                  <controls:LabeledField Grid.Column="1" Label="File provider" IsVisible="{Binding IsFileViewer}">
-                    <ComboBox ItemsSource="{Binding FileProviderOptions}" SelectedItem="{Binding SelectedFileProvider}" AutomationProperties.Name="{Binding PanelLabel, StringFormat=File provider for {0}}">
+                  <controls:LabeledField Grid.Column="1" Label="{x:Static v:WorkspacesText.EditorFileProviderLabel}" IsVisible="{Binding IsFileViewer}">
+                    <ComboBox ItemsSource="{Binding FileProviderOptions}" SelectedItem="{Binding SelectedFileProvider}" AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenFileProvider}}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate>
                           <TextBlock Text="{Binding DisplayName}" />
@@ -284,26 +286,26 @@
                   </controls:LabeledField>
                 </Grid>
 
-                <controls:LabeledField Label="Kubernetes connection" IsVisible="{Binding IsKubernetes}">
-                  <ComboBox ItemsSource="{Binding KubernetesOptions}" SelectedItem="{Binding SelectedKubernetes}" AutomationProperties.Name="Kubernetes connection">
+                <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorKubernetesConnectionLabel}" IsVisible="{Binding IsKubernetes}">
+                  <ComboBox ItemsSource="{Binding KubernetesOptions}" SelectedItem="{Binding SelectedKubernetes}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorKubernetesConnectionLabel}">
                     <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:LabeledField>
-                <controls:LabeledField Label="Namespace" IsVisible="{Binding IsKubernetes}">
-                  <TextBox Text="{Binding KubernetesNamespace}" PlaceholderText="All permitted namespaces" AutomationProperties.Name="Kubernetes namespace" />
+                <controls:LabeledField Label="{x:Static v:CommonText.Namespace}" IsVisible="{Binding IsKubernetes}">
+                  <TextBox Text="{Binding KubernetesNamespace}" PlaceholderText="{x:Static v:WorkspacesText.EditorNamespaceWatermark}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorKubernetesNamespaceAccessibleName}" />
                 </controls:LabeledField>
 
-                <controls:LabeledField Label="Startup location" IsVisible="{Binding SupportsLocation}">
+                <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorStartupLocationLabel}" IsVisible="{Binding SupportsLocation}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                     <TextBox
                         Text="{Binding StartupLocation}"
-                        PlaceholderText="Working directory, URL, or provider path"
-                        AutomationProperties.Name="{Binding PanelLabel, StringFormat=Startup location for {0}}" />
+                        PlaceholderText="{x:Static v:WorkspacesText.ScreenEditorStartupLocationWatermark}"
+                        AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenStartupLocation}}" />
                     <controls:LiveRegionTextBlock
                         Foreground="{DynamicResource ShellDangerBrush}"
                         FontSize="{DynamicResource ShellSecondaryFontSize}"
                         IsVisible="{Binding HasInvalidBrowserAddress}"
-                        Text="Enter a complete HTTP or HTTPS URL, or leave this empty for about:blank."
+                        Text="{x:Static v:WorkspacesText.ScreenEditorBrowserAddress}"
                         TextWrapping="Wrap"
                         AutomationProperties.LiveSetting="Assertive" />
                   </StackPanel>
@@ -315,25 +317,25 @@
                     ColumnDefinitions="*,*"
                     ColumnSpacing="{DynamicResource ShellSpaceMd}"
                     IsVisible="{Binding IsTerminal}">
-                  <controls:LabeledField Label="Startup commands">
+                  <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorStartupCommandsLabel}">
                     <TextBox
                         MinHeight="82"
                         AcceptsReturn="True"
                         Text="{Binding StartupCommands}"
                         TextWrapping="NoWrap"
-                        PlaceholderText="One command per line"
-                        AutomationProperties.Name="{Binding PanelLabel, StringFormat=Startup commands for {0}}" />
+                        PlaceholderText="{x:Static v:WorkspacesText.EditorStartupCommandsWatermark}"
+                        AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenStartupCommands}}" />
                   </controls:LabeledField>
                   <controls:LabeledField
                       Grid.Column="1"
-                      Label="On delivery failure"
-                      Hint="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
+                      Label="{x:Static v:WorkspacesText.EditorDeliveryFailureLabel}"
+                      Hint="{x:Static v:WorkspacesText.EditorDeliveryFailureHint}">
                     <ComboBox
                         HorizontalAlignment="Stretch"
                         ItemsSource="{Binding DeliveryFailurePolicyOptions}"
                         SelectedItem="{Binding SelectedDeliveryFailurePolicy, Mode=TwoWay}"
-                        AutomationProperties.Name="{Binding PanelLabel, StringFormat=On delivery failure for {0}}"
-                        AutomationProperties.HelpText="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
+                        AutomationProperties.Name="{Binding PanelLabel, Converter={x:Static converters:WorkspacesTextConverters.ScreenDeliveryFailure}}"
+                        AutomationProperties.HelpText="{x:Static v:WorkspacesText.EditorDeliveryFailureHint}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate>
                           <TextBlock Text="{Binding DisplayName}" />
@@ -358,14 +360,14 @@
           MinWidth="88"
           Classes="SecondaryButton"
           Click="OnDuplicateClick"
-          Content="Duplicate"
+          Content="{x:Static v:CommonText.Duplicate}"
           IsEnabled="{Binding CanSave}"
           IsVisible="{Binding CanDuplicate}"
-          AutomationProperties.Name="Duplicate saved screen" />
+          AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorDuplicateAccessibleName}" />
     </controls:DialogShell.FooterLeading>
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" IsEnabled="{Binding CanEdit}" AutomationProperties.Name="Cancel saved screen editing" />
+        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" IsEnabled="{Binding CanEdit}" AutomationProperties.Name="{x:Static v:WorkspacesText.ScreenEditorCancelAccessibleName}" />
         <Button
             MinWidth="88"
             Classes="PrimaryButton"

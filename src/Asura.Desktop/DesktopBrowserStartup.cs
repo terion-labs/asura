@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Browser;
+using Asura.Core.Vocabulary;
 using Asura.Files;
 using Asura.Infrastructure;
 using Avalonia.Threading;
@@ -64,7 +65,7 @@ internal sealed class DesktopBrowserStartup(
                 if (TryRecover(recoveryPaths))
                 {
                     _usingRecoveryBrowser = true;
-                    SetError(alreadyExists ? null : "Saved website data could not be restored. You may need to sign in again.");
+                    SetError(alreadyExists ? null : BrowserText.StartupWebsiteDataNotRestored);
                     return true;
                 }
                 if (!alreadyExists)
@@ -72,7 +73,7 @@ internal sealed class DesktopBrowserStartup(
                     break;
                 }
             }
-            SetError("The browser is unavailable. You can use the other tools and retry after checking available disk space.");
+            SetError(BrowserText.StartupUnavailableRetry);
             return false;
         }
     }
@@ -153,16 +154,16 @@ internal sealed class DesktopBrowserStartup(
         try
         {
             ObjectDisposedException.ThrowIf(_disposed, this);
-            if (_stopping) { throw new InvalidOperationException("The browser is closing."); }
+            if (_stopping) { throw new InvalidOperationException(BrowserText.StartupClosing); }
             if (IsRunning) { return; }
             if (!await Task.Run(RecoverProfile, CancellationToken.None).ConfigureAwait(false))
             {
-                throw new InvalidOperationException(Error ?? "Saved browser data is unavailable.");
+                throw new InvalidOperationException(Error ?? BrowserText.StartupSavedDataUnavailable);
             }
             var options = _options ?? throw new InvalidOperationException("Browser startup is not configured.");
             if (!await Dispatcher.UIThread.InvokeAsync(() => Start(options)))
             {
-                throw new InvalidOperationException(Error ?? "The browser could not start.");
+                throw new InvalidOperationException(Error ?? BrowserText.StartupCouldNotStart);
             }
         }
         finally { _retryGate.Release(); }
@@ -190,7 +191,7 @@ internal sealed class DesktopBrowserStartup(
             }
             if (_profiles is null)
             {
-                SetError(Error ?? "Saved browser sessions need recovery. Retry the browser when this workspace has finished opening.");
+                SetError(Error ?? BrowserText.StartupSessionsNeedRecovery);
                 return false;
             }
             try
@@ -215,7 +216,7 @@ internal sealed class DesktopBrowserStartup(
                 SecretSafeDiagnosticProjection.WriteStandardError("desktop.cef-initialize.failed", error);
                 _initializationFailed = true;
                 RequiresRestart = true;
-                SetError("The browser could not start. You can use the other tools and restart Asura to try the browser again.");
+                SetError(BrowserText.StartupCouldNotStartRestart);
                 return false;
             }
         }
@@ -244,7 +245,7 @@ internal sealed class DesktopBrowserStartup(
         catch (Exception error) when (error is not OutOfMemoryException)
         {
             SecretSafeDiagnosticProjection.WriteStandardError("desktop.browser-retry.failed", error);
-            SetError("The browser is still unavailable. You can use the other tools and try again.");
+            SetError(BrowserText.StartupStillUnavailable);
         }
         finally
         {
@@ -254,12 +255,12 @@ internal sealed class DesktopBrowserStartup(
 
     public CefBrowserProfileStore RequireRunningProfile() => IsRunning && _profiles is not null
         ? _profiles
-        : throw new InvalidOperationException(Error ?? "The browser is starting. Try opening this panel again.");
+        : throw new InvalidOperationException(Error ?? BrowserText.StartupStarting);
 
     public BrowserProfileDataState ReadState(BrowserProfileSelection selection, long expectedRevision) =>
         !_disposed && _profiles is not null
             ? _profiles.ReadState(selection, expectedRevision)
-            : throw new InvalidOperationException(Error ?? "Browser profile recovery has not finished.");
+            : throw new InvalidOperationException(Error ?? BrowserText.StartupProfileRecoveryUnfinished);
 
     public async ValueTask<BrowserProfileDataState> ReadStateAsync(
         BrowserProfileSelection selection, long expectedRevision, CancellationToken cancellationToken)
@@ -276,13 +277,13 @@ internal sealed class DesktopBrowserStartup(
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            return new BrowserProfileClearResult(BrowserProfileClearStatus.Cancelled, 0, "Clearing browser data was canceled.");
+            return new BrowserProfileClearResult(BrowserProfileClearStatus.Cancelled, 0, BrowserText.ClearDataCanceled);
         }
         catch (Exception error) when (error is not OutOfMemoryException)
         {
             SecretSafeDiagnosticProjection.WriteTrace("browser.clear-startup.failed", error);
             return new BrowserProfileClearResult(BrowserProfileClearStatus.Failed, 0,
-                "Saved browser data is kept while recovery is pending. Retry recovery before clearing it.");
+                BrowserText.ClearDataKeptWhileRecoveryPending);
         }
         var result = await Task.Run(async () =>
             await RequireRunningProfile().ClearAsync(request, cancellationToken).ConfigureAwait(false),
@@ -297,13 +298,13 @@ internal sealed class DesktopBrowserStartup(
             catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
             {
                 return new BrowserProfileClearResult(BrowserProfileClearStatus.Cancelled, result.ClearedBytes,
-                    "Browser data was cleared; clearing browsing history was canceled.");
+                    BrowserText.ClearHistoryCanceled);
             }
             catch (Exception exception)
             {
                 SecretSafeDiagnosticProjection.WriteTrace("browser.history-clear.failed", exception);
                 return new BrowserProfileClearResult(BrowserProfileClearStatus.Failed, result.ClearedBytes,
-                    "Browser data was cleared, but Asura couldn't clear the browsing history. Try clearing it again.");
+                    BrowserText.ClearHistoryFailed);
             }
         }
         return result;

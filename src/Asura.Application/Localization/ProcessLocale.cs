@@ -99,6 +99,33 @@ public static class ProcessLocale
             : new ResolvedLocale(language, region, clock.Value);
     }
 
+    /// <summary>
+    /// The first thing a helper with an entry point of its own does (the
+    /// connection backend that runs inside an isolated workspace): applies
+    /// the cultures its parent handed down and records them, so the helpers
+    /// it starts receive them in turn, and removes the variable so nothing
+    /// else it starts inherits it. Without a usable value .NET's cultures stay.
+    /// </summary>
+    public static void ApplyHandedDown()
+    {
+        var inherited = Environment.GetEnvironmentVariable(EnvironmentVariable);
+        if (inherited is null)
+        {
+            return;
+        }
+
+        Environment.SetEnvironmentVariable(EnvironmentVariable, null);
+        var shipped = LocaleResolution.ShippedLanguagesOfThisBuild;
+        if (Decode(inherited, shipped) is not { } handedDown)
+        {
+            return;
+        }
+
+        var (language, formats) = LocaleResolution.CreateCultures(handedDown);
+        Apply(language, formats);
+        Record(new LocaleStartup(LocalePreferences.Default, SystemLocale.Unknown, shipped, handedDown));
+    }
+
     /// <summary>Sets the process's default cultures and the calling thread's.</summary>
     public static void Apply(CultureInfo language, CultureInfo formats)
     {

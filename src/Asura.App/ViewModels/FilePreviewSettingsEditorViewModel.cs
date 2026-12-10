@@ -87,8 +87,8 @@ public sealed class FilePreviewSettingsEditorViewModel : ObservableObject
     public void RefreshCacheUsage()
     {
         CacheUsageText = _cache is null
-            ? "Previews aren’t cached."
-            : $"{ByteSize.Format(_cache.CachedBytes)} on disk right now.";
+            ? FilesText.PreviewsNotCached
+            : FilesText.PreviewCacheOnDisk(ByteSize.Format(_cache.CachedBytes));
         OnPropertyChanged(nameof(CacheUsageText));
     }
 

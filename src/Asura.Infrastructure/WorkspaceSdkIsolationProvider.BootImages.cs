@@ -1,20 +1,18 @@
 using System.Security.Cryptography;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
 public sealed partial class WorkspaceSdkIsolationProvider
 {
     // These refusals are shown as written, so each ends with the step that gets past it.
-    private const string MissingDisk = "The persistent workspace disk is missing. "
-        + "Restore it from a backup, or choose Recreate Environment in the workspace's settings.";
+    private static string MissingDisk => WorkspacesText.IsolationRefusalDiskMissing;
 
-    private const string IncompleteBootSettings = "This workspace's saved boot settings are incomplete. "
-        + "Restore them from a backup, or choose Recreate Environment in the workspace's settings.";
+    private static string IncompleteBootSettings => WorkspacesText.IsolationRefusalBootSettingsIncomplete;
 
-    private const string InvalidBootIdentity = "This workspace's saved boot image identity is invalid. "
-        + "Restore it from a backup, or choose Recreate Environment in the workspace's settings.";
+    private static string InvalidBootIdentity => WorkspacesText.IsolationRefusalBootIdentityInvalid;
 
     // Boot files belong to the environment, just like its writable root disk.
     // Only initial creation can consult the app's current descriptor or download.
@@ -28,9 +26,8 @@ public sealed partial class WorkspaceSdkIsolationProvider
             {
                 var pinned = JsonSerializer.Deserialize(await File.ReadAllTextAsync(pinPath, cancellationToken).ConfigureAwait(false),
                     WorkspaceSdkJsonContext.Default.WorkspaceSdkBootImages)
-                    ?? throw new WorkspaceEnvironmentRefusalException("This workspace's saved boot image identity is missing. "
-                        + "Restore it from a backup, or choose Recreate Environment in the workspace's settings.");
-                progress?.Report(new WorkspaceIsolationProgress("Verifying this workspace's saved boot images…"));
+                    ?? throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootIdentityMissing);
+                progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressVerifyingSavedBootImages));
                 await VerifyWorkspaceBootImagesAsync(pinned, cancellationToken).ConfigureAwait(false);
                 return pinned.Directory;
             }
@@ -58,8 +55,7 @@ public sealed partial class WorkspaceSdkIsolationProvider
                     || !(string.Equals(config.GetProperty("rootfsPath").GetString(), Path.Combine(directory, "rootfs.ext4"), StringComparison.Ordinal)
                         || string.Equals(config.GetProperty("rootfsPath").GetString(), Path.Combine(directory, "preparing.ext4"), StringComparison.Ordinal)))
                 {
-                    throw new WorkspaceEnvironmentRefusalException("This workspace's saved boot settings don't match its environment. "
-                        + "Restore them from a backup, or choose Recreate Environment in the workspace's settings.");
+                    throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootSettingsMismatch);
                 }
                 if (string.Equals(config.GetProperty("initialArguments")[0].GetString(), "/sbin/init", StringComparison.Ordinal)
                     && !File.Exists(Path.Combine(directory, "rootfs.ext4")))
@@ -71,8 +67,7 @@ public sealed partial class WorkspaceSdkIsolationProvider
                 || File.Exists(Path.Combine(directory, "preparing.ext4"))
                 || File.Exists(Path.Combine(directory, "disk.ready")))
             {
-                throw new WorkspaceEnvironmentRefusalException("The existing workspace's boot image identity is missing. "
-                    + "Restore its saved boot files from a backup, or choose Recreate Environment in the workspace's settings.");
+                throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalExistingBootIdentityMissing);
             }
             else
             {
@@ -112,8 +107,7 @@ public sealed partial class WorkspaceSdkIsolationProvider
         var initfs = await ReadBootImagePinAsync(Path.Combine(images.Directory, "initfs.ext4"), cancellationToken).ConfigureAwait(false);
         if (images.Kernel != kernel || images.Initfs != initfs)
         {
-            throw new WorkspaceEnvironmentRefusalException("This workspace's saved boot images have changed. "
-                + "Restore them from a backup, or choose Recreate Environment in the workspace's settings.");
+            throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootImagesChanged);
         }
     }
 
@@ -122,8 +116,7 @@ public sealed partial class WorkspaceSdkIsolationProvider
         var file = new FileInfo(path);
         if (!file.Exists || file.LinkTarget is not null || file.Length is <= 0 or > 1024L * 1024 * 1024)
         {
-            throw new WorkspaceEnvironmentRefusalException("This workspace's saved boot images are missing or invalid. "
-                + "Restore them from a backup, or choose Recreate Environment in the workspace's settings.");
+            throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootImagesInvalid);
         }
         await using var stream = File.OpenRead(path);
         return new(Convert.ToHexStringLower(await SHA256.HashDataAsync(stream, cancellationToken).ConfigureAwait(false)), file.Length);

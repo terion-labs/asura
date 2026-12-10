@@ -1,5 +1,6 @@
 using Asura.Agent;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Providers;
 
@@ -36,7 +37,7 @@ internal sealed class AiProviderClientException : AgentProviderException
         new(
             AiProviderRuntimeErrorCode.ProviderUnavailable,
             "ai_provider_connection_lost",
-            "The connection to the AI provider dropped before the response finished. Send the message again.",
+            AgentText.ProviderConnectionDropped,
             innerException: innerException);
 
     /// <summary>No connection to the provider could be made at all.</summary>
@@ -44,7 +45,7 @@ internal sealed class AiProviderClientException : AgentProviderException
         new(
             AiProviderRuntimeErrorCode.ProviderUnavailable,
             "ai_provider_unreachable",
-            "Asura couldn't reach the AI provider. Check the network connection, then send again.",
+            AgentText.ProviderUnreachable,
             innerException: innerException);
 
     /// <summary>
@@ -72,7 +73,7 @@ internal sealed class AiProviderClientException : AgentProviderException
             null => new(
                 AiProviderRuntimeErrorCode.ProviderUnavailable,
                 "ai_provider_unavailable",
-                "The AI provider ended the response with an error and gave no reason. Send the message again."),
+                AgentText.ProviderEndedWithoutReason),
             "rate_limit_exceeded" or "rate_limit_error" or "rate_limited" =>
                 Create(AiProviderRuntimeErrorCode.RateLimited),
             "insufficient_quota" or "quota_exceeded" or "billing_hard_limit_reached" =>
@@ -81,7 +82,7 @@ internal sealed class AiProviderClientException : AgentProviderException
                 or "service_unavailable" or "timeout" => new(
                     AiProviderRuntimeErrorCode.ProviderUnavailable,
                     "ai_provider_unavailable",
-                    $"The AI provider is unavailable ({code}). Send the message again."),
+                    AgentText.ProviderUnavailableWithCode(code)),
             _ => Rejected(code),
         };
     }
@@ -90,12 +91,13 @@ internal sealed class AiProviderClientException : AgentProviderException
         new(
             AiProviderRuntimeErrorCode.RequestRejected,
             "ai_provider_request_rejected",
-            $"The AI provider rejected the request ({providerCode}).");
+            AgentText.ProviderRejectedWithCode(providerCode));
 
     /// <summary>
     /// The provider sent something this version doesn't understand — a new
     /// kind of output, say — named so the failure says what changed. Only a
-    /// short protocol identifier is kept.
+    /// short protocol identifier is kept. <paramref name="kind"/> is
+    /// <c>output</c> or <c>stop</c>, the branch of the message to show.
     /// </summary>
     public static AiProviderClientException Unsupported(string kind, string identifier)
     {
@@ -106,7 +108,7 @@ internal sealed class AiProviderClientException : AgentProviderException
         return new(
             AiProviderRuntimeErrorCode.ProtocolError,
             "ai_provider_protocol_error",
-            $"The AI provider sent a {kind} Asura can’t read yet (“{safe}”). Update Asura, or choose another model.");
+            AgentText.ProviderUnsupportedResponsePart(kind, safe));
     }
 
     /// <summary>
@@ -118,7 +120,7 @@ internal sealed class AiProviderClientException : AgentProviderException
         new(
             AiProviderRuntimeErrorCode.ProtocolError,
             "ai_provider_protocol_error",
-            $"The AI provider returned a response Asura couldn’t read ({site}).",
+            AgentText.ProviderMalformedResponse(site),
             innerException: innerException);
 
     public static AiProviderClientException Create(
@@ -130,85 +132,85 @@ internal sealed class AiProviderClientException : AgentProviderException
             AiProviderRuntimeErrorCode.InvalidConfiguration => new(
                 code,
                 "ai_provider_configuration_invalid",
-                "The AI-provider configuration is invalid.",
+                AgentText.ProviderConfigurationInvalid,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.CredentialUnavailable => new(
                 code,
                 "ai_provider_credential_unavailable",
-                "The AI-provider credential is unavailable.",
+                AgentText.ProviderCredentialUnavailable,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.AuthenticationFailed => new(
                 code,
                 "ai_provider_authentication_failed",
-                "The AI provider rejected its credential.",
+                AgentText.ProviderCredentialRejected,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.AccessDenied => new(
                 code,
                 "ai_provider_access_denied",
-                "The AI provider denied access to this operation.",
+                AgentText.ProviderAccessDenied,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.ModelUnavailable => new(
                 code,
                 "ai_provider_model_unavailable",
-                "The configured AI model is unavailable.",
+                AgentText.ProviderModelUnavailable,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.RateLimited => new(
                 code,
                 "ai_provider_rate_limited",
-                "The AI provider temporarily rate-limited the request.",
+                AgentText.ProviderRateLimited,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.QuotaExceeded => new(
                 code,
                 "ai_provider_quota_exceeded",
-                "The AI-provider account has no available quota.",
+                AgentText.ProviderQuotaExceeded,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.ProviderUnavailable => new(
                 code,
                 "ai_provider_unavailable",
-                "The AI provider is unavailable.",
+                AgentText.ProviderUnavailable,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.ProtocolError => new(
                 code,
                 "ai_provider_protocol_error",
-                "The AI provider returned an unsupported or invalid response.",
+                AgentText.ProviderInvalidResponse,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.RequestRejected => new(
                 code,
                 "ai_provider_request_rejected",
-                "The AI provider rejected the request.",
+                AgentText.ProviderRequestRejected,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.RequestTooLarge => new(
                 code,
                 "ai_provider_request_too_large",
-                "The conversation and attachments are too large to send. Start a new chat or use smaller attachments.",
+                AgentText.ProviderRequestTooLarge,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.ResponseTooLarge => new(
                 code,
                 "ai_provider_response_too_large",
-                "The AI-provider response exceeded its safety limit.",
+                AgentText.ProviderResponseTooLarge,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.Timeout => new(
                 code,
                 "ai_provider_timeout",
-                "The AI-provider request timed out.",
+                AgentText.ProviderRequestTimedOut,
                 retryAfter,
                 innerException),
             AiProviderRuntimeErrorCode.Cancelled => new(
                 code,
                 "ai_provider_cancelled",
-                "The AI-provider request was canceled.",
+                AgentText.ProviderRequestCanceled,
                 retryAfter,
                 innerException),
             _ => throw new ArgumentOutOfRangeException(nameof(code), code, null),

@@ -11,8 +11,8 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
 {
     public string Name => Document.Reference.Name;
     public string Namespace => Document.Reference.Namespace ?? "—";
-    public string Cpu { get; init; } = "N/A";
-    public string Memory { get; init; } = "N/A";
+    public string Cpu { get; init; } = KubernetesText.NotAvailable;
+    public string Memory { get; init; } = KubernetesText.NotAvailable;
     public decimal? CpuValue { get; init; }
     public decimal? MemoryValue { get; init; }
     public string Ready { get; init; } = "—";
@@ -29,15 +29,15 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
     public bool CanNavigateOwner => ControlledByCommand is not null;
     public bool CanNavigateNode => NodeCommand is not null;
     public string Qos { get; init; } = "—";
-    public string Status { get; init; } = "Unknown";
+    public string Status { get; init; } = CommonText.Unknown;
     public string Age { get; init; } = "—";
     public double AgeSeconds { get; init; }
     public string Roles { get; init; } = "—";
     public string Version { get; init; } = "—";
     public string Taints { get; init; } = "—";
-    public string Disk { get; init; } = "N/A";
+    public string Disk { get; init; } = KubernetesText.NotAvailable;
     public decimal? DiskPercentValue { get; init; }
-    public string DiskDetail { get; init; } = "Root filesystem (/) usage unavailable";
+    public string DiskDetail { get; init; } = KubernetesText.DiskUsageUnavailable;
     public string Type { get; init; } = "—";
     public string Detail => Document.Summary;
     public StatusTone StatusTone { get; init; } = StatusTone.Neutral;
@@ -58,8 +58,8 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
             CpuValue = cpu,
             MemoryValue = memory,
             // Cores to a fixed three places, so a column of them lines up.
-            Cpu = cpu?.ToString("0.000", CultureInfo.InvariantCulture) ?? "N/A",
-            Memory = memory is { } bytes ? FormatBytes(bytes) : "N/A",
+            Cpu = cpu?.ToString("0.000", CultureInfo.InvariantCulture) ?? KubernetesText.NotAvailable,
+            Memory = memory is { } bytes ? FormatBytes(bytes) : KubernetesText.NotAvailable,
             Type = document.Kind,
         };
         if (document.Reference is { Group: "", Resource: "nodes" } && measurements is [var measurement]
@@ -72,7 +72,7 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
                 DiskPercentValue = percent,
                 // Rounded as decimal rounds, then written for the region.
                 Disk = PercentText.Format((double)decimal.Round(percent, 1, MidpointRounding.AwayFromZero), "0.#"),
-                DiskDetail = $"{FormatBytes(used)} / {FormatBytes(capacity)} used · Root filesystem (/)",
+                DiskDetail = KubernetesText.DiskUsageDetail(FormatBytes(used), FormatBytes(capacity)),
             };
         }
         try
@@ -99,7 +99,7 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
                 if (declaredContainers.Any(container => !measurements.Any(measurement =>
                     string.Equals(measurement.Container, Text(container, "name"), StringComparison.Ordinal))))
                 {
-                    row = row with { CpuValue = null, MemoryValue = null, Cpu = "N/A", Memory = "N/A" };
+                    row = row with { CpuValue = null, MemoryValue = null, Cpu = KubernetesText.NotAvailable, Memory = KubernetesText.NotAvailable };
                 }
                 var statuses = Elements(Property(state, "containerStatuses"));
                 var initStatuses = Elements(Property(state, "initContainerStatuses"));
@@ -112,7 +112,7 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
                 var failed = terminated.ValueKind == JsonValueKind.Undefined ? null : Text(terminated, "reason", "Error");
                 var readyCount = statuses.Count(item => Boolean(item, "ready"));
                 var status = Text(meta, "deletionTimestamp").Length > 0 ? "Terminating" : waiting ?? failed
-                    ?? (phase is "Running" && readyCount < containerCount ? "Running / Not ready" : phase);
+                    ?? (phase is "Running" && readyCount < containerCount ? KubernetesText.PodRunningNotReady : phase);
                 return row with
                 {
                     Ready = $"{readyCount}/{containerCount}",
@@ -122,7 +122,7 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
                         ? new("", "v1", "nodes", null, node, "", "") : null,
                     Qos = Text(state, "qosClass", "—"),
                     Status = status,
-                    StatusTone = status is "Running" or "Succeeded" ? StatusTone.Success : status is "Pending" or "ContainerCreating" or "PodInitializing" or "Terminating" or "Running / Not ready" ? StatusTone.Warning : StatusTone.Danger,
+                    StatusTone = status is "Running" or "Succeeded" ? StatusTone.Success : status is "Pending" or "ContainerCreating" or "PodInitializing" or "Terminating" ? StatusTone.Warning : string.Equals(status, KubernetesText.PodRunningNotReady, StringComparison.Ordinal) ? StatusTone.Warning : StatusTone.Danger,
                 };
             }
             if (document.Reference.Resource is "nodes" && document.Reference.Group.Length == 0)
@@ -138,26 +138,26 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
                 var cordoned = Boolean(spec, "unschedulable");
                 return row with
                 {
-                    Status = unknown ? "Unknown" : healthy ? cordoned ? "Ready / Cordoned" : "Ready" : "Not ready",
+                    Status = unknown ? CommonText.Unknown : healthy ? cordoned ? KubernetesText.NodeReadyCordoned : KubernetesText.NodeReady : KubernetesText.NotReadyStatus,
                     StatusTone = unknown ? StatusTone.Warning : healthy ? cordoned ? StatusTone.Warning : StatusTone.Success : StatusTone.Danger,
                     Roles = roles.Length == 0 ? "node" : string.Join(", ", roles),
                     Version = Text(Property(state, "nodeInfo"), "kubeletVersion", "—"),
                     Taints = Elements(Property(spec, "taints")).Length.ToString(CultureInfo.InvariantCulture),
-                    Ready = unknown ? "Unknown" : healthy ? "Ready" : "Not ready",
+                    Ready = unknown ? CommonText.Unknown : healthy ? KubernetesText.NodeReady : KubernetesText.NotReadyStatus,
                 };
             }
             var conditions = Elements(Property(state, "conditions"));
             var available = conditions.FirstOrDefault(item => Text(item, "type") is "Available" or "Ready" or "Complete");
             var resourceStatus = Text(state, "phase");
             if (resourceStatus.Length == 0 && available.ValueKind != JsonValueKind.Undefined)
-            { resourceStatus = Text(available, "status") is "True" ? Text(available, "type") : "Not ready"; }
+            { resourceStatus = Text(available, "status") is "True" ? Text(available, "type") : KubernetesText.NotReadyStatus; }
             if (resourceStatus.Length == 0) { resourceStatus = document.Reference.Resource is "services" ? Text(spec, "type", "ClusterIP") : "—"; }
             var replicas = Number(spec, "replicas");
             return row with
             {
                 Ready = replicas > 0 ? $"{Number(state, "readyReplicas")}/{replicas}" : "—",
                 Status = resourceStatus,
-                StatusTone = resourceStatus is "Active" or "Bound" or "Available" or "Ready" or "Complete" ? StatusTone.Success : resourceStatus is "Failed" or "Not ready" ? StatusTone.Danger : StatusTone.Neutral,
+                StatusTone = resourceStatus is "Active" or "Bound" or "Available" or "Ready" or "Complete" ? StatusTone.Success : resourceStatus is "Failed" || string.Equals(resourceStatus, KubernetesText.NotReadyStatus, StringComparison.Ordinal) ? StatusTone.Danger : StatusTone.Neutral,
             };
         }
         catch (JsonException) { return row; }

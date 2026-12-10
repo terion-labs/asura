@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Asura.App.Views.Components.ZoomableImageView"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
@@ -43,16 +44,16 @@
         <Button
             Classes="IconButton"
             Click="OnZoomOutClick"
-            ToolTip.Tip="Zoom out"
-            AutomationProperties.Name="Zoom out">
+            ToolTip.Tip="{x:Static v:ShellText.ImageZoomOut}"
+            AutomationProperties.Name="{x:Static v:ShellText.ImageZoomOut}">
           <icons:SymbolIcon Symbol="ZoomOut" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <Button
             x:Name="ZoomLevelButton"
             Classes="IconButton"
             Click="OnFitClick"
-            ToolTip.Tip="Fit to the preview area"
-            AutomationProperties.Name="Fit image to the preview area">
+            ToolTip.Tip="{x:Static v:ShellText.ImageFitTooltip}"
+            AutomationProperties.Name="{x:Static v:ShellText.ImageFitName}">
           <controls:LiveRegionTextBlock
               x:Name="ZoomLevelText"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -63,23 +64,23 @@
         <Button
             Classes="IconButton"
             Click="OnZoomInClick"
-            ToolTip.Tip="Zoom in"
-            AutomationProperties.Name="Zoom in">
+            ToolTip.Tip="{x:Static v:ShellText.ImageZoomIn}"
+            AutomationProperties.Name="{x:Static v:ShellText.ImageZoomIn}">
           <icons:SymbolIcon Symbol="ZoomIn" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <Border Width="1" Margin="{DynamicResource ShellHairlineInset}" Background="{DynamicResource ShellBorderBrush}" />
         <Button
             Classes="IconButton"
             Click="OnRotateLeftClick"
-            ToolTip.Tip="Rotate left"
-            AutomationProperties.Name="Rotate left">
+            ToolTip.Tip="{x:Static v:ShellText.ImageRotateLeft}"
+            AutomationProperties.Name="{x:Static v:ShellText.ImageRotateLeft}">
           <icons:SymbolIcon Symbol="ArrowRotateCounterclockwise" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <Button
             Classes="IconButton"
             Click="OnRotateRightClick"
-            ToolTip.Tip="Rotate right"
-            AutomationProperties.Name="Rotate right">
+            ToolTip.Tip="{x:Static v:ShellText.ImageRotateRight}"
+            AutomationProperties.Name="{x:Static v:ShellText.ImageRotateRight}">
           <icons:SymbolIcon Symbol="ArrowRotateClockwise" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
       </StackPanel>

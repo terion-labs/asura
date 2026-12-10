@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -11,44 +12,66 @@ namespace Asura.App.ViewModels;
 /// the palette grouped "Create · files" beside "Create · Docker"; Settings
 /// offered "File viewer". Each screen had written its own copy. The launcher,
 /// the chooser, the palette and Settings read them from here instead. The
-/// nouns themselves live in <see cref="PanelTypeNames"/>, so the agent runtime
-/// names a panel type the same way.
+/// words come from the vocabulary; <see cref="PanelTypeNames"/> keeps the
+/// English nouns the agent runtime uses.
 /// </summary>
 public static class PanelTypes
 {
-    public const string Terminal = PanelTypeNames.Terminal;
-    public const string TerminalDescription = "Your default shell on this computer";
+    public static string Terminal => ShellText.PanelTypeTerminal;
+    public static string TerminalDescription => ShellText.PanelTypeTerminalDescription;
 
-    public const string Browser = PanelTypeNames.Browser;
-    public const string BrowserDescription = "Web pages in a panel beside your work";
+    public static string Browser => ShellText.PanelTypeBrowser;
+    public static string BrowserDescription => ShellText.PanelTypeBrowserDescription;
 
-    public const string Files = PanelTypeNames.Files;
-    public const string FilesDescription = "Browse files here or on a saved connection";
+    public static string Files => ShellText.PanelTypeFiles;
+    public static string FilesDescription => ShellText.PanelTypeFilesDescription;
 
-    public const string Processes = PanelTypeNames.Processes;
-    public const string ProcessesDescription = "Watch the processes running on this computer";
+    public static string Processes => ShellText.PanelTypeProcesses;
+    public static string ProcessesDescription => ShellText.PanelTypeProcessesDescription;
 
-    public const string Statistics = PanelTypeNames.Statistics;
-    public const string StatisticsDescription = "Live CPU, memory, disk, and network use";
+    public static string Statistics => ShellText.PanelTypeStatistics;
+    public static string StatisticsDescription => ShellText.PanelTypeStatisticsDescription;
 
-    public const string Database = PanelTypeNames.Database;
-    public const string DatabaseDescription = "Query SQLite, PostgreSQL, or MySQL";
+    public static string Database => ShellText.PanelTypeDatabase;
+    public static string DatabaseDescription => ShellText.PanelTypeDatabaseDescription;
 
     public const string Docker = PanelTypeNames.Docker;
-    public const string DockerDescription = "Containers, images, volumes, and networks";
+    public static string DockerDescription => ShellText.PanelTypeDockerDescription;
 
     public const string Kubernetes = PanelTypeNames.Kubernetes;
-    public const string KubernetesDescription = "Cluster resources, manifests, and pod logs";
+    public static string KubernetesDescription => ShellText.PanelTypeKubernetesDescription;
 
     public const string Git = PanelTypeNames.Git;
-    public const string GitDescription = "Stage, commit, and browse history";
+    public static string GitDescription => ShellText.PanelTypeGitDescription;
 
     /// <summary>The noun for a panel type, as every screen names it.</summary>
-    public static string Name(PanelKind kind) => kind == PanelKind.Placeholder
-        ? throw new ArgumentOutOfRangeException(nameof(kind), kind, null)
-        : PanelTypeNames.Name(kind);
+    public static string Name(PanelKind kind) => kind switch
+    {
+        PanelKind.Terminal => Terminal,
+        PanelKind.Browser => Browser,
+        PanelKind.FileViewer => Files,
+        PanelKind.Statistics => Statistics,
+        PanelKind.ProcessMonitor => Processes,
+        PanelKind.DatabaseViewer => Database,
+        PanelKind.Docker => Docker,
+        PanelKind.Kubernetes => Kubernetes,
+        PanelKind.Git => Git,
+        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
+    };
 
-    public static string Name(ScreenPanelKind kind) => PanelTypeNames.Name(kind);
+    public static string Name(ScreenPanelKind kind) => kind switch
+    {
+        ScreenPanelKind.Terminal => Terminal,
+        ScreenPanelKind.Browser => Browser,
+        ScreenPanelKind.FileViewer => Files,
+        ScreenPanelKind.Statistics => Statistics,
+        ScreenPanelKind.ProcessMonitor => Processes,
+        ScreenPanelKind.DatabaseViewer => Database,
+        ScreenPanelKind.Docker => Docker,
+        ScreenPanelKind.Kubernetes => Kubernetes,
+        ScreenPanelKind.Git => Git,
+        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
+    };
 
     public static string Description(PanelKind kind) => kind switch
     {

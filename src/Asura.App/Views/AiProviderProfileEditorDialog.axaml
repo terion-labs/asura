@@ -2,10 +2,11 @@
     x:Class="Asura.App.Views.AiProviderProfileEditorDialog"
     x:DataType="vm:AiProviderProfileEditorViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:ac="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
-    xmlns:core="using:Asura.Core"
     xmlns:controls="using:Asura.App.Controls"
     Width="780"
     Height="720"
@@ -15,16 +16,16 @@
   <controls:DialogShell
       Chrome="Editor"
       Title="{Binding EditorTitle}"
-      FooterHint="Tests load the provider's model list.">
+      FooterHint="{x:Static v:AgentText.ProviderEditorFooterHint}">
     <!-- Test is an auxiliary action: on the leading edge, the same width as
          Cancel and Save, and away from them. -->
     <controls:DialogShell.FooterLeading>
-      <Button x:Name="TestButton" MinWidth="88" Classes="SecondaryButton" Click="OnTestClick" Content="Test" IsEnabled="{Binding CanTest}" />
+      <Button x:Name="TestButton" MinWidth="88" Classes="SecondaryButton" Click="OnTestClick" Content="{x:Static v:AgentText.ProviderTestButton}" IsEnabled="{Binding CanTest}" />
     </controls:DialogShell.FooterLeading>
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button MinWidth="88" Classes="PrimaryButton" Click="OnSaveClick" Content="Save Provider" IsDefault="True" IsEnabled="{Binding CanTest}" />
+        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button MinWidth="88" Classes="PrimaryButton" Click="OnSaveClick" Content="{x:Static v:AgentText.ProviderSaveButton}" IsDefault="True" IsEnabled="{Binding CanTest}" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
@@ -38,10 +39,10 @@
               x:Name="IdentityFields"
               ColumnDefinitions="*,*"
               ColumnSpacing="{DynamicResource ShellSpaceSm}">
-            <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
-              <TextBox Text="{Binding Name}" PlaceholderText="Production OpenAI" />
+            <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
+              <TextBox Text="{Binding Name}" PlaceholderText="{x:Static v:AgentText.ProviderNameWatermark}" />
             </controls:LabeledField>
-            <controls:LabeledField Grid.Column="1" Label="Provider">
+            <controls:LabeledField Grid.Column="1" Label="{x:Static v:AgentText.ProviderFieldLabel}">
               <ComboBox
                   x:Name="ProviderSelector"
                   ItemsSource="{Binding ProviderOptions}"
@@ -65,7 +66,7 @@
               Text="{Binding ProviderAvailability}"
               TextWrapping="Wrap" />
           <controls:LabeledField
-              Label="API base endpoint"
+              Label="{x:Static v:AgentText.ProviderEndpointLabel}"
               Hint="{Binding EndpointPolicy}"
               controls:FieldValidation.For="Endpoint">
             <TextBox IsEnabled="{Binding IsEndpointEditable}" Text="{Binding Endpoint}" PlaceholderText="https://api.example.com/v1/" />
@@ -74,16 +75,16 @@
               x:Name="ModelFields"
               ColumnDefinitions="*,*"
               ColumnSpacing="{DynamicResource ShellSpaceSm}">
-            <controls:LabeledField Label="Default model">
-              <TextBox Text="{Binding DefaultModel}" PlaceholderText="Run Test to discover models, or enter a model ID" />
+            <controls:LabeledField Label="{x:Static v:AgentText.ProviderDefaultModelLabel}">
+              <TextBox Text="{Binding DefaultModel}" PlaceholderText="{x:Static v:AgentText.ProviderDefaultModelWatermark}" />
             </controls:LabeledField>
-            <controls:LabeledField Grid.Column="1" Label="Display order">
+            <controls:LabeledField Grid.Column="1" Label="{x:Static v:AgentText.ProviderDisplayOrderLabel}">
               <NumericUpDown Minimum="0" Maximum="10000" Value="{Binding Order}" />
             </controls:LabeledField>
           </Grid>
           <CheckBox
               x:Name="EnabledCheckBox"
-              Content="Enable this provider for future agent selection"
+              Content="{x:Static v:AgentText.ProviderEnableCheckBox}"
               IsChecked="{Binding IsEnabled}" />
         </StackPanel>
       </controls:SurfaceCard>
@@ -92,11 +93,11 @@
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
           <!-- Authentication is a field like any other, labelled the way the
                connection editor labels it, with its explanation as the hint. -->
-          <controls:LabeledField Label="Authentication" Hint="{Binding SelectedAuthentication.Detail}">
+          <controls:LabeledField Label="{x:Static v:AgentText.ProviderAuthenticationLabel}" Hint="{Binding SelectedAuthentication.Detail}">
             <Grid>
               <ComboBox
                   x:Name="AuthenticationSelector"
-                  AutomationProperties.Name="Authentication"
+                  AutomationProperties.Name="{x:Static v:AgentText.ProviderAuthenticationLabel}"
                   IsVisible="{Binding HasMultipleAuthenticationOptions}"
                   ItemsSource="{Binding AuthenticationOptions}"
                   SelectedItem="{Binding SelectedAuthentication}">
@@ -115,7 +116,7 @@
             </Grid>
           </controls:LabeledField>
           <StackPanel IsVisible="{Binding UsesCredential}" Spacing="{DynamicResource ShellSpaceSm}">
-            <controls:LabeledField Label="Credential">
+            <controls:LabeledField Label="{x:Static v:AgentText.ProviderCredentialLabel}">
               <Grid>
                 <ComboBox
                     x:Name="CredentialSelector"
@@ -138,27 +139,27 @@
                       VerticalAlignment="Center"
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="None" />
+                      Text="{x:Static v:CommonText.None}" />
                 </Grid>
               </Grid>
             </controls:LabeledField>
-            <controls:LabeledField Label="New API key" controls:FieldValidation.For="ApiKeyValue">
+            <controls:LabeledField Label="{x:Static v:AgentText.ProviderNewApiKeyLabel}" controls:FieldValidation.For="ApiKeyValue">
               <TextBox
                   x:Name="ApiKeyInput"
                   Text="{Binding ApiKeyValue, Mode=TwoWay}"
                   PasswordChar="●"
                   MaxLength="65536"
-                  PlaceholderText="Paste an API key"
-                  AutomationProperties.Name="New provider API key" />
+                  PlaceholderText="{x:Static v:AgentText.ProviderApiKeyWatermark}"
+                  AutomationProperties.Name="{x:Static v:AgentText.ProviderNewApiKeyName}" />
             </controls:LabeledField>
             <Button
                 Classes="SecondaryButton"
                 HorizontalAlignment="Left"
                 Click="OnStoreApiKeyClick"
-                Content="Store API Key"
+                Content="{x:Static v:AgentText.ProviderStoreApiKeyButton}"
                 IsEnabled="{Binding CanStoreCredential}"
-                AutomationProperties.Name="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}Store the API key in {0}}" />
-            <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Store, Test, or Save writes the entered key to {0} and selects it here. A stored key stays in {0} if you cancel; existing keys are not overwritten.'}" TextWrapping="Wrap" />
+                AutomationProperties.Name="{x:Static ac:AgentTextConverters.ProviderStoreApiKeyName}" />
+            <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static ac:AgentTextConverters.ProviderStoreApiKeyNote}" TextWrapping="Wrap" />
             <controls:LiveRegionTextBlock Text="{Binding CredentialStatus}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
           </StackPanel>
           <StackPanel
@@ -180,7 +181,7 @@
                 Background="{DynamicResource ShellSurfaceElevatedBrush}"
                 CornerRadius="{DynamicResource ShellRadiusSm}">
               <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Device code" />
+                <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:AgentText.ProviderDeviceCodeLabel}" />
                 <SelectableTextBlock FontFamily="{DynamicResource ShellDataFontFamily}" FontSize="{DynamicResource ShellFontSize16}" Text="{Binding DeviceCode}" />
                 <SelectableTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding AuthenticationUri}" />
               </StackPanel>
@@ -194,7 +195,7 @@
           <TextBlock FontWeight="SemiBold" Text="{Binding TestStatus}" />
           <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding TestDetail}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
           <StackPanel IsVisible="{Binding HasModels}" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock x:Name="ModelCatalogHeading" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Last discovered models" />
+            <TextBlock x:Name="ModelCatalogHeading" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:AgentText.ProviderLastModelsLabel}" />
             <ItemsControl ItemsSource="{Binding Models}">
               <ItemsControl.ItemTemplate>
                 <DataTemplate>

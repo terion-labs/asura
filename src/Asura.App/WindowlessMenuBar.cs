@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 
@@ -23,12 +24,12 @@ internal sealed class WindowlessMenuBar
         ArgumentNullException.ThrowIfNull(newWindow);
         ArgumentNullException.ThrowIfNull(newTerminalTab);
 
-        var newWindowItem = new NativeMenuItem("New Window")
+        var newWindowItem = new NativeMenuItem(CommonText.NewWindow)
         {
             Gesture = new KeyGesture(Key.N, KeyModifiers.Meta),
         };
         newWindowItem.Click += (_, _) => newWindow();
-        var newTerminalTabItem = new NativeMenuItem("New Terminal Tab")
+        var newTerminalTabItem = new NativeMenuItem(WorkspacesText.MenuNewTerminalTab)
         {
             Gesture = new KeyGesture(Key.T, KeyModifiers.Meta),
         };
@@ -39,18 +40,18 @@ internal sealed class WindowlessMenuBar
         _menus =
         [
             Menu(
-                "File",
+                WorkspacesText.MenuFileMenu,
                 newWindowItem,
                 newTerminalTabItem,
                 new NativeMenuItemSeparator(),
-                Unavailable("Close Tab", new KeyGesture(Key.W, KeyModifiers.Meta)),
-                Unavailable("Close Window", new KeyGesture(Key.W, KeyModifiers.Meta | KeyModifiers.Shift))),
+                Unavailable(WorkspacesText.MenuCloseTab, new KeyGesture(Key.W, KeyModifiers.Meta)),
+                Unavailable(WorkspacesText.MenuCloseWindow, new KeyGesture(Key.W, KeyModifiers.Meta | KeyModifiers.Shift))),
             Menu(
-                "Window",
-                Unavailable("Minimize", new KeyGesture(Key.M, KeyModifiers.Meta)),
-                Unavailable("Zoom", null),
+                WorkspacesText.MenuWindowMenu,
+                Unavailable(WorkspacesText.MenuMinimize, new KeyGesture(Key.M, KeyModifiers.Meta)),
+                Unavailable(WorkspacesText.MenuZoom, null),
                 new NativeMenuItemSeparator(),
-                Unavailable("Bring All to Front", null)),
+                Unavailable(WorkspacesText.MenuBringAllToFront, null)),
         ];
         SetWindowless(false);
     }

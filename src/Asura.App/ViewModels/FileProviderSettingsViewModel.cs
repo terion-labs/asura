@@ -67,7 +67,7 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
         ThrowIfDisposed();
         var runtime = _runtime
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "File connections aren’t available in this version of Asura."));
+                FilesText.ConnectionsUnavailable));
         var catalog = _catalog.Snapshot;
         var existing = profileId is { } id
             ? catalog.FileProviderProfiles.SingleOrDefault(item => item.Value.Id == id)
@@ -85,7 +85,7 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
 
         var stored = existing
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "That file connection no longer exists."));
+                FilesText.ConnectionGone));
         return new FileProviderProfileEditorViewModel(
             runtime,
             connections,
@@ -182,12 +182,12 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
             item.Value.Name,
             KindLabel(item.Value.ProviderKind),
             Endpoint(item.Value.Configuration),
-            error is not null ? "Unavailable" : isLive ? "Ready" : "Loading",
+            error is not null ? CommonText.Unavailable : isLive ? CommonText.Ready : CommonText.Loading,
             error?.Message
                 ?? warning?.Message
                 ?? (isLive
-                    ? "Adapter loaded; credentials resolve only when the provider is used."
-                    : "Opening the saved connection…"),
+                    ? FilesText.AdapterLoaded
+                    : FilesText.OpeningSavedConnection),
             error is not null,
             warning is not null);
     }
@@ -216,18 +216,18 @@ public sealed class FileProviderSettingsViewModel : ObservableObject, IDisposabl
                 ? $"s3://{value.BucketName} · {value.Region ?? "us-east-1"}"
                 : $"{value.ServiceUri.Host} · {value.BucketName}",
             FileProviderConfiguration.Sftp value =>
-                $"SSH connection {value.ConnectionId.Value} · {value.RemoteRoot}",
+                FilesText.SftpEndpoint(value.ConnectionId.Value, value.RemoteRoot),
             FileProviderConfiguration.Ftp value =>
                 $"{value.Security} · {value.Host}:{value.Port}{value.RemoteRoot}",
             FileProviderConfiguration.Smb value =>
                 $"smb://{value.Server}/{value.Share}{value.RemoteRoot}",
             FileProviderConfiguration.WebDav value => value.BaseUri.AbsoluteUri,
-            _ => "Unsupported provider",
+            _ => FilesText.UnsupportedProvider,
         };
 
     private static string KindLabel(FileProviderKind kind) => kind switch
     {
-        FileProviderKind.Local => "Local",
+        FileProviderKind.Local => CommonText.Local,
         FileProviderKind.S3 => "S3",
         FileProviderKind.Sftp => "SFTP",
         FileProviderKind.Ftp => "FTP/FTPS",

@@ -1,6 +1,7 @@
 <Window
     x:Class="Asura.App.Views.MainWindow"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
@@ -413,7 +414,7 @@
         Padding="{controls:Inset Horizontal=Md, Vertical=Sm}"
         Tone="Notice"
         AutomationProperties.LiveSetting="Polite"
-        AutomationProperties.Name="Browser recovery">
+        AutomationProperties.Name="{x:Static v:ShellText.BrowserRecoveryName}">
       <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
         <components:ErrorNoticesView DataContext="{CompiledBinding BrowserStartupRecovery.ErrorNotices}" />
         <Button Grid.Column="1"
@@ -535,7 +536,7 @@
         MaxWidth="620"
         IsVisible="{Binding HasApplicationKeySequenceHint}"
         AutomationProperties.LiveSetting="Polite"
-        AutomationProperties.Name="Application key sequence status">
+        AutomationProperties.Name="{x:Static v:ShellText.KeySequenceStatusName}">
       <TextBlock Text="{Binding ApplicationKeySequenceHint}" TextWrapping="Wrap" />
     </controls:SurfaceCard>
 
@@ -580,7 +581,7 @@
           Tone="Raised"
           Opacity="0"
           KeyboardNavigation.TabNavigation="Cycle"
-          AutomationProperties.Name="Dragged item">
+          AutomationProperties.Name="{x:Static v:ShellText.DraggedItemName}">
         <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
           <!-- What is dragged, not an accent mark: a file's own Finder icon,
                or a muted glyph where the system has none. The accent stays
@@ -669,10 +670,10 @@
         <Button
             Margin="{controls:Inset Top=Sm}"
             HorizontalAlignment="Center"
-            Content="Cancel"
+            Content="{x:Static v:CommonText.Cancel}"
             Command="{Binding CancelWorkspaceIsolationStartupCommand}"
             IsVisible="{Binding CanCancelWorkspaceIsolationStartup}"
-            AutomationProperties.Name="Cancel starting the workspace" />
+            AutomationProperties.Name="{x:Static v:ShellText.WorkspaceStartCancelName}" />
       </StackPanel>
     </controls:SurfaceCard>
     </Grid>

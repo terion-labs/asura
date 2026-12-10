@@ -11,7 +11,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private KubernetesMutationRequest? _reviewedOperation;
     private string _replicas = "1";
     private string _operationDescription = string.Empty;
-    private string _confirmOperationLabel = "Confirm";
+    private string _confirmOperationLabel = KubernetesText.ConfirmOperationButton;
     private bool _isDeleteReview;
     public string Replicas { get => _replicas; set { if (SetProperty(ref _replicas, value)) { ClearOperationReview(); } } }
     public string OperationDescription { get => _operationDescription; private set => SetProperty(ref _operationDescription, value); }
@@ -52,12 +52,12 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private bool CanMutateSelection => !IsBusy && !HasUnsavedChanges && _inspection is not null
         && _session?.Features.HasFlag(KubernetesSessionFeatures.Mutations) == true;
 
-    public Task ReviewDeleteAsync() => CanDelete ? ReviewOperationAsync(KubernetesMutationKind.Delete, null, "Delete", "Delete") : Task.CompletedTask;
+    public Task ReviewDeleteAsync() => CanDelete ? ReviewOperationAsync(KubernetesMutationKind.Delete, null, KubernetesText.DeleteDescription, CommonText.Delete) : Task.CompletedTask;
     public Task ReviewScaleAsync()
     {
         if (!CanScale) { return Task.CompletedTask; }
         if (!int.TryParse(Replicas, NumberStyles.None, CultureInfo.InvariantCulture, out var count) || count < 0)
-        { Issue = "Enter a non-negative replica count."; return Task.CompletedTask; }
+        { Issue = KubernetesText.ReplicaCountInvalid; return Task.CompletedTask; }
         var patch = new JsonArray(new JsonObject { ["op"] = "add", ["path"] = "/spec/replicas", ["value"] = count });
         return ReviewOperationAsync(
             KubernetesMutationKind.JsonPatch,
@@ -80,7 +80,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             ["path"] = "/spec/template/metadata/annotations/kubectl.kubernetes.io~1restartedAt",
             ["value"] = DateTimeOffset.UtcNow.ToString("O", CultureInfo.InvariantCulture)
         });
-        return ReviewOperationAsync(KubernetesMutationKind.JsonPatch, patch.ToJsonString(), "Restart rollout", "Restart Rollout");
+        return ReviewOperationAsync(KubernetesMutationKind.JsonPatch, patch.ToJsonString(), KubernetesText.RestartRolloutDescription, KubernetesText.RestartRolloutButton);
     }
     private async Task ReviewOperationAsync(KubernetesMutationKind kind, string? body, string description, string confirmLabel)
     {
@@ -99,10 +99,10 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 ConfirmOperationLabel = confirmLabel;
                 IsDeleteReview = kind == KubernetesMutationKind.Delete;
                 OnPropertyChanged(nameof(HasOperationReview)); OnPropertyChanged(nameof(CanConfirmOperation));
-                OperationDescription = $"{description}: {ContextName} · {request.Resource.Namespace}/{request.Resource.Name}. Server dry run succeeded.";
+                OperationDescription = KubernetesText.OperationReviewed(description, $"{ContextName} · {request.Resource.Namespace}/{request.Resource.Name}");
                 PreviewManifest = result.Resource?.Json ?? Manifest;
             }
-            else { OperationDescription = "Asura couldn't prepare a review of this change, so it can't be confirmed. Try again."; }
+            else { OperationDescription = KubernetesText.OperationReviewFailed; }
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
         catch (KubernetesRequestException exception) { PresentError(exception, KubernetesActivity.ResourceChange); }
@@ -118,9 +118,9 @@ public sealed partial class KubernetesRuntimePanelViewModel
             var result = await _session.MutateAsync(request with { DryRun = false }, _lifetime.Token);
             OperationDescription = result.Outcome switch
             {
-                KubernetesMutationOutcome.Applied => "Operation completed. Refresh to inspect the current resource.",
-                KubernetesMutationOutcome.OutcomeUnknown => "Connection ended after dispatch. Inspect the resource before trying another operation.",
-                _ => "The operation wasn't dispatched.",
+                KubernetesMutationOutcome.Applied => KubernetesText.OperationCompleted,
+                KubernetesMutationOutcome.OutcomeUnknown => KubernetesText.OperationOutcomeUnknown,
+                _ => KubernetesText.OperationNotDispatched,
             };
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }

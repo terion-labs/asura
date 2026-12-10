@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Views;
 
@@ -33,7 +34,7 @@ public sealed partial class MainWindow
                 // No workspace is open: the folder opens in the first one.
                 if (ViewModel.Workspaces.FirstOrDefault() is not { } first)
                 {
-                    ViewModel.SetError("Create a workspace before opening a folder.");
+                    ViewModel.SetError(ShellText.OpenFolderCreateWorkspace);
                     return;
                 }
 

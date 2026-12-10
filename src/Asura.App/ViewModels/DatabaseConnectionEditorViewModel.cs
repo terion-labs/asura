@@ -39,7 +39,7 @@ public sealed record DatabaseTunnelOption(
     string Name,
     bool IsInline = false)
 {
-    public string DisplayName => Id is null && !IsInline ? "No tunnel" : Name;
+    public string DisplayName => Id is null && !IsInline ? DatabaseText.TunnelNone : Name;
 }
 
 /// <summary>
@@ -50,8 +50,8 @@ public sealed record DatabaseTunnelOption(
 /// </summary>
 public sealed class DatabaseConnectionEditorViewModel : ObservableObject
 {
-    public const string AgentAuthentication = "SSH agent";
-    public const string PasswordAuthentication = "Password";
+    public static string AgentAuthentication => ConnectionsText.TunnelAuthenticationChoiceSshAgent;
+    public static string PasswordAuthentication => ConnectionsText.TunnelAuthenticationChoicePassword;
 
     private readonly IDatabaseConnectionCatalog _client;
     private readonly IReadOnlyList<ConnectionProfile> _connections;
@@ -80,8 +80,8 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
     private string _tunnelUsername = string.Empty;
     private string _tunnelPassword = string.Empty;
     private string _tunnelAuthentication = AgentAuthentication;
-    private string _testStatus = "Not tested";
-    private string _testDetail = "You can save without testing.";
+    private string _testStatus = DatabaseText.TestNotTested;
+    private string _testDetail = DatabaseText.TestSaveWithoutTesting;
     private string _testFailureDetails = string.Empty;
     private bool _isTesting;
 
@@ -385,7 +385,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
     {
         if (string.IsNullOrWhiteSpace(Name))
         {
-            throw InvalidField.Exception(nameof(Name), "Connection name is required.");
+            throw InvalidField.Exception(nameof(Name), DatabaseText.ConnectionNameRequired);
         }
 
         var details = ResolveDetails();
@@ -421,8 +421,8 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
 
         IsTesting = true;
         TestFailureDetails = string.Empty;
-        TestStatus = "Testing connection";
-        TestDetail = "Validating connection parameters…";
+        TestStatus = DatabaseText.TestTesting;
+        TestDetail = DatabaseText.TestValidating;
         try
         {
             await TestConnectionAsync(cancellationToken);
@@ -442,11 +442,11 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         }
         catch (Exception exception) when (exception is ArgumentException or FormatException)
         {
-            TestStatus = "Validation failed";
+            TestStatus = CommonText.ValidationFailed;
             TestDetail = FailureReason.Refusal(
                 "database.connection-editor.test.refused",
                 exception,
-                "Asura can't test the connection with these settings. Check each value, then test again.");
+                DatabaseText.TestCantTestSettings);
             ReportError(TestDetail, TestStatus);
             return;
         }
@@ -458,11 +458,11 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         }
         catch (InvalidOperationException exception)
         {
-            TestStatus = "Test unavailable";
+            TestStatus = DatabaseText.TestUnavailable;
             TestDetail = FailureReason.Refusal(
                 "database.connection-editor.tunnel.refused",
                 exception,
-                "Asura can't open the SSH tunnel for this test. Check the tunnel's settings, then test again.");
+                DatabaseText.TestCantOpenTunnel);
             ReportError(TestDetail, TestStatus);
             return;
         }
@@ -473,7 +473,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
             var prepared = await _securityRuntime.PrepareSshHostKeyAsync(tunnel, null, cancellationToken);
             if (prepared is ConnectionRuntimeResult<SshHostKeyReview>.Failure failure)
             {
-                TestStatus = "Host key unavailable";
+                TestStatus = DatabaseText.TestHostKeyUnavailable;
                 TestDetail = failure.Error.Message;
                 ReportError(TestDetail, TestStatus);
                 return;
@@ -483,8 +483,8 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
             OnPropertyChanged(nameof(HasHostKeyReview));
             if (HasHostKeyReview)
             {
-                TestStatus = "Review SSH host key";
-                TestDetail = "Verify the fingerprint through a trusted channel before connecting.";
+                TestStatus = DatabaseText.TestReviewHostKey;
+                TestDetail = DatabaseText.TestVerifyFingerprint;
                 return;
             }
         }
@@ -496,8 +496,8 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         var connectionString = _client.BuildConnectionString(
             request.DriverId,
             request.Details with { Password = password });
-        TestStatus = "Testing connection";
-        TestDetail = "Opening a connection and reading the server's session facts…";
+        TestStatus = DatabaseText.TestTesting;
+        TestDetail = DatabaseText.TestOpening;
         try
         {
             var info = await _client.DescribeSessionAsync(
@@ -505,17 +505,17 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
                 connectionString,
                 tunnel,
                 cancellationToken);
-            TestStatus = "Connected";
+            TestStatus = DatabaseText.TestConnected;
             var facts = new List<string> { SelectedDriver.DisplayName };
             if (info.ServerVersion is { } version)
             {
                 facts[0] = $"{SelectedDriver.DisplayName} {version}";
             }
 
-            facts.Add(info.TlsProtocol ?? "no TLS");
+            facts.Add(info.TlsProtocol ?? DatabaseText.TestFactNoTls);
             if (tunnel is not null)
             {
-                facts.Add($"via SSH ({tunnel.Name})");
+                facts.Add(DatabaseText.TestFactViaSsh(tunnel.Name));
             }
 
             TestDetail = string.Join(" · ", facts);
@@ -527,7 +527,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         catch (Exception exception)
         {
             SecretSafeDiagnostics.WriteTrace("database.connection-editor.test.failed", exception);
-            TestStatus = "Test failed";
+            TestStatus = CommonText.TestFailed;
             TestDetail = DescribeTestFailure(exception, SelectedDriver.IsFileBased);
             TestFailureDetails = exception.Message;
             ReportError(TestDetail, TestStatus);
@@ -554,25 +554,25 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
                     return DatabaseErrorText.DescribeUnsupportedParameters(unsupported);
                 case TimeoutException:
                 case DatabaseProviderFailureException { Kind: DatabaseProviderFailureKind.TimedOut }:
-                    return "The server didn’t answer in time. Check the host and port, then test again.";
+                    return DatabaseText.TestServerTimedOut;
                 case System.Net.Sockets.SocketException:
                 case DatabaseProviderFailureException { Kind: DatabaseProviderFailureKind.Unreachable }:
-                    return "Asura couldn’t reach the server. Check the host and port and that the server is running, then test again.";
+                    return DatabaseText.TestServerUnreachable;
                 case System.Security.Authentication.AuthenticationException:
                 case DatabaseProviderFailureException { Kind: DatabaseProviderFailureKind.SecureConnection }:
-                    return "Asura couldn’t set up a secure connection. Check the server’s TLS settings, then test again.";
+                    return DatabaseText.TestSecureConnection;
             }
         }
 
         if (isFileBased)
         {
-            return "Asura couldn’t open the database file. Check its path and permissions, then test again.";
+            return DatabaseText.TestFileUnavailable;
         }
 
         return exception is System.Data.Common.DbException
             or DatabaseProviderFailureException { Kind: DatabaseProviderFailureKind.Server }
-            ? "The server refused the connection. Check the username, password, and database, then test again."
-            : "Asura couldn’t connect to the database. Check the connection’s settings, then test again.";
+            ? DatabaseText.TestRefused
+            : DatabaseText.TestConnectFailed;
     }
 
     /// <summary>
@@ -608,7 +608,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
             new SshHostKeyTrustRequest(review.Id, review.ConnectionId, action), cancellationToken);
         if (result is ConnectionRuntimeResult<SshHostKeyReview>.Failure failure)
         {
-            TestStatus = "Host key not trusted";
+            TestStatus = DatabaseText.TestHostKeyNotTrusted;
             TestDetail = failure.Error.Message;
             ReportError(TestDetail, TestStatus);
             return;
@@ -625,7 +625,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         {
             if (string.IsNullOrWhiteSpace(ConnectionStringInput))
             {
-                throw InvalidField.Exception(nameof(ConnectionStringInput), "Enter a connection string or URL first.");
+                throw InvalidField.Exception(nameof(ConnectionStringInput), DatabaseText.EnterConnectionStringOrUrl);
             }
 
             try
@@ -650,7 +650,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
                 SecretSafeDiagnostics.WriteTrace("database.connection-editor.parse.refused", exception);
                 throw InvalidField.Exception(
                     nameof(ConnectionStringInput),
-                    $"Asura can't read this connection string for {SelectedDriver.DisplayName}. Check its format, or choose Parameters and fill in the fields instead.");
+                    DatabaseText.ConnectionStringUnreadable(SelectedDriver.DisplayName));
             }
         }
 
@@ -658,7 +658,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         {
             if (string.IsNullOrWhiteSpace(FilePath))
             {
-                throw InvalidField.Exception(nameof(FilePath), "Database file path is required.");
+                throw InvalidField.Exception(nameof(FilePath), DatabaseText.FilePathRequired);
             }
 
             return new DatabaseConnectionDetails(
@@ -668,7 +668,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
 
         return new DatabaseConnectionDetails(
             Optional(Host),
-            ParsePort(Port, "Port"),
+            ParsePort(Port, DatabaseText.PortOutOfRange),
             Optional(DatabaseName),
             Optional(Username),
             string.IsNullOrEmpty(Password) ? null : Password,
@@ -679,7 +679,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
     {
         if (string.IsNullOrWhiteSpace(TunnelHost))
         {
-            throw InvalidField.Exception(nameof(TunnelHost), "The SSH tunnel needs a host.");
+            throw InvalidField.Exception(nameof(TunnelHost), DatabaseText.TunnelHostRequired);
         }
 
         var useAgent = !TunnelUsesPassword;
@@ -688,12 +688,12 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         {
             throw InvalidField.Exception(
                 nameof(TunnelPassword),
-                "The SSH tunnel needs a password, or switch it to the SSH agent.");
+                DatabaseText.TunnelPasswordRequired);
         }
 
         return new DatabaseInlineTunnelRequest(
             TunnelHost.Trim(),
-            ParsePort(TunnelPort, "Tunnel port") ?? 22,
+            ParsePort(TunnelPort, DatabaseText.TunnelPortOutOfRange) ?? 22,
             Optional(TunnelUsername),
             useAgent,
             useAgent ? null : password,
@@ -706,7 +706,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         {
             return _connections.FirstOrDefault(item => item.Id == savedId)
                 ?? throw FailureReason.Readable(new InvalidOperationException(
-                    "The SSH connection chosen for the tunnel no longer exists. Choose another one, then test again."));
+                    DatabaseText.TunnelConnectionGone));
         }
 
         if (request.InlineTunnel is not { } inline)
@@ -724,8 +724,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
             // A freshly typed tunnel password reaches the secret store on save;
             // until then the tunnel opener has nothing to resolve.
             throw FailureReason.Readable(new InvalidOperationException(
-                $"The tunnel password is stored in {PlatformTerms.SecretStore} when you save. "
-                + "Save the connection, then test it."));
+                DatabaseText.TunnelPasswordSavedOnSave(PlatformTerms.SecretStore)));
         }
         else if (_existingInlineTunnel?.Authentication
             is ConnectionAuthentication.Password stored)
@@ -735,7 +734,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         else
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "The SSH tunnel has no stored password to test with. Enter its password, save the connection, then test it."));
+                DatabaseText.TunnelNoStoredPassword));
         }
 
         return BuildInlineTunnelProfile(
@@ -797,7 +796,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
                     Options: Optional(Options))
                 : new DatabaseConnectionDetails(
                     Optional(Host),
-                    ParsePort(Port, "Port"),
+                    ParsePort(Port, DatabaseText.PortOutOfRange),
                     Optional(DatabaseName),
                     Optional(Username),
                     Options: Optional(Options));
@@ -814,7 +813,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
 
     private static int? ParsePort(
         string value,
-        string label,
+        string outOfRange,
         [CallerArgumentExpression(nameof(value))] string field = "")
     {
         if (string.IsNullOrWhiteSpace(value))
@@ -829,7 +828,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
                 out var parsed)
             || parsed is < 1 or > 65_535)
         {
-            throw InvalidField.Exception(field, $"{label} must be a number between 1 and 65535.");
+            throw InvalidField.Exception(field, outOfRange);
         }
 
         return parsed;
@@ -841,7 +840,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
     {
         var options = new List<DatabaseTunnelOption>
         {
-            new(null, "No tunnel"),
+            new(null, DatabaseText.TunnelNone),
         };
         options.AddRange(connections
             .Where(item => item.Endpoint is ConnectionEndpoint.Ssh)
@@ -850,10 +849,10 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         if (existing?.TunnelConnectionId is { } tunnelId
             && options.All(item => item.Id != tunnelId))
         {
-            options.Add(new DatabaseTunnelOption(tunnelId, $"Missing · {tunnelId.Value}"));
+            options.Add(new DatabaseTunnelOption(tunnelId, DatabaseText.TunnelMissing(tunnelId.Value)));
         }
 
-        options.Add(new DatabaseTunnelOption(null, "Custom — this connection only", IsInline: true));
+        options.Add(new DatabaseTunnelOption(null, DatabaseText.TunnelCustom, IsInline: true));
         return options.AsReadOnly();
     }
 

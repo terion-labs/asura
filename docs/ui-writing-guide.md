@@ -209,6 +209,15 @@ An error message says what happened, why when that is known, and what the person
 - When an action partly succeeds, say what worked and what didn't: "Saved “staging”, but the old password couldn't be removed from Keychain. Remove it in Settings › Security."
 - A field's validation message sits under that field and talks about that field only.
 
+## Where text lives
+
+Text a person reads is a message in `src/Asura.Core/Vocabulary`, never a
+literal in a view or in code; `src/Asura.Core/Vocabulary/README.md` explains
+how to add one. `python3 scripts/check-ui-literals.py` fails on a literal and
+names it. Text that stays out of the vocabulary (a protocol name, a persisted
+identifier, sample content in a preview) gets a line with its reason in
+`scripts/ui-literal-allowlist.txt`. Both checks run in `./scripts/check.sh`.
+
 ## Checking copy
 
 ```sh
@@ -230,7 +239,7 @@ It reports:
 | `preferences` | "Preferences" |
 | `plural` | "(s)" plurals |
 | `title-case` | Title style errors in button labels, menu items, tab items, segment labels, window and dialog titles, C# titles and headers, and C# label properties bound to buttons and menu items |
-| `vocabulary` | Glossary terms to avoid: "directory" (except "working directory" and "home directory"), "definition", "Keybindings", "hotkey", "Toggle", and the retired panel names "File Viewer", "Process Monitor", "Stats", and "Database Viewer". It reads AXAML and `src/Asura.App`, and skips exception messages. |
+| `vocabulary` | Glossary terms to avoid: "directory" (except "working directory" and "home directory"), "definition", "Keybindings", "hotkey", "Toggle", and the retired panel names "File Viewer", "Process Monitor", "Stats", and "Database Viewer". It reads AXAML, `src/Asura.App`, and every message in `src/Asura.Core/Vocabulary`, and skips exception messages. |
 
 When text is right as written, add a line to `scripts/ui-copy-allowlist.txt`:
 

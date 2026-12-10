@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Application;
 
 /// <summary>
@@ -13,17 +15,17 @@ public sealed record MonitorPanelError(
     public static MonitorPanelError Create(MonitorPanelErrorCode code) => code switch
     {
         MonitorPanelErrorCode.InvalidQuery =>
-            New(code, "monitor_invalid_query", "The monitoring query is invalid.", false),
+            New(code, "monitor_invalid_query", MonitorText.MonitorErrorInvalidQuery, false),
         MonitorPanelErrorCode.Unavailable =>
-            New(code, "monitor_unavailable", "System monitoring is unavailable.", true),
+            New(code, "monitor_unavailable", MonitorText.MonitorErrorUnavailable, true),
         MonitorPanelErrorCode.AccessDenied =>
-            New(code, "monitor_access_denied", "The operating system denied monitoring access.", false),
+            New(code, "monitor_access_denied", MonitorText.MonitorErrorAccessDenied, false),
         MonitorPanelErrorCode.CaptureFailed =>
-            New(code, "monitor_capture_failed", "The system snapshot could not be captured.", true),
+            New(code, "monitor_capture_failed", MonitorText.MonitorErrorCaptureFailed, true),
         MonitorPanelErrorCode.SessionClosed =>
-            New(code, "monitor_session_closed", "The monitoring session is closed.", false),
+            New(code, "monitor_session_closed", MonitorText.MonitorErrorSessionClosed, false),
         MonitorPanelErrorCode.Cancelled =>
-            New(code, "monitor_cancelled", "The monitoring operation was canceled.", false),
+            New(code, "monitor_cancelled", MonitorText.MonitorErrorCancelled, false),
         _ => throw new ArgumentOutOfRangeException(nameof(code), code, null),
     };
 

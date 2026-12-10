@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Kubernetes;
 
@@ -129,7 +130,7 @@ public sealed partial class KubernetesClientSession
             if (!entries.TryGetValue(key, out KubernetesUsageEntry? entry))
             {
                 if (entries.Count >= 10000) { throw MetricsLimit(); }
-                entry = new(name, ns.Length == 0 ? null : ns, container.Length == 0 ? null : container, null, "CPU rate over 5m; current memory", null, null);
+                entry = new(name, ns.Length == 0 ? null : ns, container.Length == 0 ? null : container, null, KubernetesText.PrometheusUsageWindow, null, null);
             }
 
             entries[key] = entry with

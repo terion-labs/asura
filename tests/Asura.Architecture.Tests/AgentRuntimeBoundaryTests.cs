@@ -244,6 +244,10 @@ public sealed class AgentRuntimeBoundaryTests
                     "Asura.Core.ChatHiddenReference",
                     "Asura.Core.IChatTextProtection",
                     "Asura.Core.ProtectedChatText",
+                    // Read-only English text for what a person sees, such as an
+                    // untitled conversation's name; it reaches nothing but the
+                    // vocabulary's embedded resources.
+                    "Asura.Core.Vocabulary.AgentText",
                 ], StringComparer.Ordinal));
         var environmentMembers = metadata.MemberReferences
             .Select(handle => metadata.GetMemberReference(handle))

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 
 namespace Asura.App.Views;
@@ -15,16 +16,16 @@ internal sealed record ShellClosePresentation(
     public ShellClosePresentation WithPrivacyGuard(Func<bool> isLocked) => this with
     {
         ConfirmLayoutDiscardAsync = () => isLocked()
-            ? ConfirmDiscardAsync("Discard Unsaved Changes?", "Unsaved changes will be lost.")
+            ? ConfirmDiscardAsync(ShellText.LockedDiscardTitle, ShellText.LockedDiscardMessage)
             : ConfirmLayoutDiscardAsync(),
         ConfirmDiscardAsync = (title, detail) => isLocked()
-            ? ConfirmDiscardAsync("Discard Unsaved Changes?", "Unsaved changes will be lost.")
+            ? ConfirmDiscardAsync(ShellText.LockedDiscardTitle, ShellText.LockedDiscardMessage)
             : ConfirmDiscardAsync(title, detail),
         ConfirmScopeAsync = confirmation => ConfirmScopeAsync(isLocked()
             ? confirmation with { TargetId = string.Empty, Sessions = [] }
             : confirmation),
         ShowErrorAsync = message => ShowErrorAsync(isLocked()
-            ? "Unlock Asura to see why."
+            ? ShellText.LockedErrorHidden
             : message),
     };
 

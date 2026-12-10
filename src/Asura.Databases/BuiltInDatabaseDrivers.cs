@@ -1,5 +1,6 @@
 using System.Data.Common;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using ClickHouse.Client.ADO;
 using DuckDB.NET.Data;
 using FirebirdSql.Data.FirebirdClient;
@@ -714,7 +715,7 @@ internal sealed class OracleDatabaseDriver : IDatabaseDriver
         DefaultPort: 1521,
         // Oracle connects to a service, and enumerating other services is a
         // listener question SQL cannot ask.
-        DatabaseLabel: "Service");
+        DatabaseLabel: DatabaseText.DriverServiceLabel);
 
     public DbConnection CreateConnection(string connectionString) =>
         new OracleConnection(connectionString);
@@ -894,7 +895,7 @@ internal sealed class FirebirdDatabaseDriver : IDatabaseDriver
         DefaultPort: 3050,
         // A Firebird database is a server-side file path; there is nothing to
         // enumerate over the wire.
-        DatabaseLabel: "Database path");
+        DatabaseLabel: DatabaseText.DriverDatabasePathLabel);
 
     public DbConnection CreateConnection(string connectionString) =>
         new FbConnection(connectionString);

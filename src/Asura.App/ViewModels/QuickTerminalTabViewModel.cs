@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -128,8 +129,8 @@ public sealed class QuickTerminalTabViewModel : ObservableObject, IRuntimeTabStr
     public bool ShowTerminalPlaceholder => !IsTerminalAvailable;
 
     public string TerminalPlaceholderTitle => IsInitializing
-        ? "Preparing Quick Terminal"
-        : "Quick Terminal unavailable";
+        ? TerminalText.PreparingQuickTerminal
+        : TerminalText.QuickTerminalUnavailable;
 
     public string TerminalUnavailableMessage
     {
@@ -145,7 +146,7 @@ public sealed class QuickTerminalTabViewModel : ObservableObject, IRuntimeTabStr
             Title = title;
         }
         TerminalRequest = null;
-        TerminalUnavailableMessage = "Preparing the connection…";
+        TerminalUnavailableMessage = TerminalText.PreparingConnection;
         IsInitializing = true;
         return ++_initializationGeneration;
     }

@@ -4,6 +4,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using Avalonia;
 using Avalonia.Controls;
@@ -22,7 +23,7 @@ public sealed partial class DockerRuntimePanelView : UserControl, IPanelCommandT
     private const double CompactDetailHeaderMinimumWidth = 640;
     private const double LogPagingThreshold = 80;
     private const int LogScrollSettlePasses = 3;
-    private static readonly FilePickerFileType LogFileType = new("Container logs")
+    private static readonly FilePickerFileType LogFileType = new(DockerText.LogFileTypeName)
     {
         Patterns = ["*.log", "*.txt"],
         MimeTypes = ["text/plain"],
@@ -450,7 +451,7 @@ public sealed partial class DockerRuntimePanelView : UserControl, IPanelCommandT
 
         var destination = await storage.SaveFilePickerAsync(new FilePickerSaveOptions
         {
-            Title = "Save Container Logs",
+            Title = DockerText.SaveLogsDialogTitle,
             SuggestedFileName = panel.LogDownloadFileName,
             DefaultExtension = "log",
             FileTypeChoices = [LogFileType],

@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -24,7 +25,7 @@ public sealed partial class FileAccessControlDialog : DialogWindow
         DataContext = editor;
         // The header names what is being changed; the window is titled with
         // the same words.
-        this.FindControl<DialogShell>("Shell")!.Title = $"Permissions for “{editor.ItemName}”";
+        this.FindControl<DialogShell>("Shell")!.Title = FilesText.PermissionsTitle(editor.ItemName);
     }
 
     private void OnCancelClick(object? sender, RoutedEventArgs e)

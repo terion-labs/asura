@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia;
 using Avalonia.Controls;
@@ -111,7 +112,7 @@ public sealed partial class GitRuntimePanelView
         if (ViewModel is not { } panel || OwnerWindow is not { } window || sender is not MenuItem { DataContext: GitSubmoduleItem item }) { return; }
         var result = await panel.OpenSubmoduleAsync(item.Path);
         if (result is GitResult<GitRepositoryHandle>.Success success) { await panel.OpenRepositoryAsync(success.Value.WorkingTreeRoot); }
-        else { await Confirmations.Problem("The submodule couldn’t be opened", ((GitResult<GitRepositoryHandle>.Failure)result).Error.Message).ShowDialog(window); }
+        else { await Confirmations.Problem(GitText.SubmoduleOpenFailed, ((GitResult<GitRepositoryHandle>.Failure)result).Error.Message).ShowDialog(window); }
     }
 
     private async void OnGitFlowPending(object? sender, RoutedEventArgs e)
@@ -120,7 +121,7 @@ public sealed partial class GitRuntimePanelView
         var result = await panel.ReadGitFlowPendingFinishAsync();
         if (result is GitResult<GitFlowPendingFinish?>.Failure failure)
         {
-            await Confirmations.Problem("The Git Flow finish couldn’t be read", failure.Error.Message).ShowDialog(window);
+            await Confirmations.Problem(GitText.GitFlowPendingReadFailed, failure.Error.Message).ShowDialog(window);
             return;
         }
         if (result is not GitResult<GitFlowPendingFinish?>.Success { Value: { } pending }) { return; }
@@ -128,10 +129,10 @@ public sealed partial class GitRuntimePanelView
         {
             if (await new ConfirmationDialog(new ConfirmationDialogOptions
             {
-                Heading = $"Discard the pending finish of {BranchKindName(pending.Request.Kind)} “{pending.Request.Name}”?",
-                Detail = $"{pending.CompletedSteps} of {pending.TotalSteps} steps have already completed.",
-                Notice = "This discards the saved finish plan. Completed merges and tags remain. Abort any active Git operation separately.",
-                ConfirmLabel = "Discard Plan",
+                Heading = GitText.GitFlowDiscardPendingHeading(pending.Request.Kind.ToString(), pending.Request.Name),
+                Detail = GitText.GitFlowCompletedSteps(pending.TotalSteps, pending.CompletedSteps),
+                Notice = GitText.GitFlowDiscardPendingNotice,
+                ConfirmLabel = GitText.GitFlowDiscardPlanConfirm,
                 Intent = ConfirmationIntent.Destructive,
             }).ShowDialog<bool>(window))
             {
@@ -158,45 +159,37 @@ public sealed partial class GitRuntimePanelView
         var topic = prefix + request.Name;
         string[] steps = request.Action switch
         {
-            GitFlowAction.Initialize => [$"Configure Git Flow: main {request.MainBranch}, development {request.DevelopBranch}", $"Create {request.DevelopBranch} from {request.MainBranch} if absent"],
-            GitFlowAction.Start => [$"Create and check out {topic} from {(request.Kind == GitFlowBranchKind.Hotfix ? request.MainBranch : request.DevelopBranch)}"],
-            GitFlowAction.Publish => [$"Push {topic} to {request.Remote} and set its upstream"],
-            GitFlowAction.Finish when request.Kind == GitFlowBranchKind.Feature => [$"Check out {request.DevelopBranch}", $"Merge {topic} into {request.DevelopBranch} with a merge commit", $"Delete local branch {topic}"],
-            GitFlowAction.Finish => [$"Check out {request.MainBranch}", $"Merge {topic} into {request.MainBranch} with a merge commit", $"Create annotated tag {request.Name} at the completed main merge", $"Check out {request.DevelopBranch}", $"Merge {topic} into {request.DevelopBranch} with a merge commit", $"Delete local branch {topic}"],
+            GitFlowAction.Initialize => [GitText.GitFlowStepConfigure(request.MainBranch, request.DevelopBranch), GitText.GitFlowStepCreateDevelop(request.DevelopBranch, request.MainBranch)],
+            GitFlowAction.Start => [GitText.GitFlowStepCreateTopic(topic, request.Kind == GitFlowBranchKind.Hotfix ? request.MainBranch : request.DevelopBranch)],
+            GitFlowAction.Publish => [GitText.GitFlowStepPublish(topic, request.Remote)],
+            GitFlowAction.Finish when request.Kind == GitFlowBranchKind.Feature => [GitText.GitFlowStepCheckOut(request.DevelopBranch), GitText.GitFlowStepMerge(topic, request.DevelopBranch), GitText.GitFlowStepDeleteBranch(topic)],
+            GitFlowAction.Finish => [GitText.GitFlowStepCheckOut(request.MainBranch), GitText.GitFlowStepMerge(topic, request.MainBranch), GitText.GitFlowStepTag(request.Name), GitText.GitFlowStepCheckOut(request.DevelopBranch), GitText.GitFlowStepMerge(topic, request.DevelopBranch), GitText.GitFlowStepDeleteBranch(topic)],
             _ => [],
         };
-        var detail = string.Join("\n", steps.Select((step, index) => $"{index + 1}. {(index < completedSteps ? "Completed · " : "")}{step}"));
-        if (sourceRevision is not null) { detail += "\n\nReviewed source: " + sourceRevision; }
+        var detail = string.Join("\n", steps.Select((step, index) => $"{index + 1}. {(index < completedSteps ? GitText.GitFlowStepCompleted(step) : step)}"));
+        if (sourceRevision is not null) { detail += "\n\n" + GitText.GitFlowReviewedSource(sourceRevision); }
         return await new ConfirmationDialog(new ConfirmationDialogOptions
         {
             Heading = completedSteps > 0
-                ? $"Resume finishing {BranchKindName(request.Kind)} “{request.Name}”?"
-                : $"{ActionTitle(request.Action)} {(request.Name.Length == 0 ? "Git Flow" : topic)}?",
+                ? GitText.GitFlowResumeHeading(request.Kind.ToString(), request.Name)
+                : GitText.GitFlowActionHeading(request.Action.ToString(), request.Name.Length == 0 ? "Git Flow" : topic),
             Detail = detail,
-            Notice = $"Repository: {panel.RepositoryRoot}\nGit Flow stops on failure. Resolve and continue an active merge before resuming this saved plan.",
-            ConfirmLabel = completedSteps > 0 ? "Resume Finish" : ActionTitle(request.Action),
+            Notice = GitText.GitFlowPreviewNotice(panel.RepositoryRoot),
+            ConfirmLabel = completedSteps > 0 ? GitText.GitFlowResumeFinishConfirm : ActionTitle(request.Action),
             // Each step merges, tags or pushes; none of it throws work away.
             Intent = ConfirmationIntent.Confirm,
         }).ShowDialog<bool>(window);
     }
 
-    // Enum names are code: "Hotfix" mid-sentence and "CancelFinish" as a
-    // button read as identifiers, so each value has its words here.
-    private static string BranchKindName(GitFlowBranchKind kind) => kind switch
-    {
-        GitFlowBranchKind.Feature => "feature",
-        GitFlowBranchKind.Release => "release",
-        GitFlowBranchKind.Hotfix => "hotfix",
-        _ => "branch",
-    };
-
+    // Enum names are code: "CancelFinish" as a button reads as an
+    // identifier, so each value has its words here.
     private static string ActionTitle(GitFlowAction action) => action switch
     {
-        GitFlowAction.Initialize => "Initialize",
-        GitFlowAction.Start => "Start",
-        GitFlowAction.Finish => "Finish",
-        GitFlowAction.Publish => "Publish",
-        GitFlowAction.CancelFinish => "Discard Finish",
-        _ => "Continue",
+        GitFlowAction.Initialize => GitText.GitFlowActionInitialize,
+        GitFlowAction.Start => GitText.GitFlowActionStart,
+        GitFlowAction.Finish => GitText.GitFlowActionFinish,
+        GitFlowAction.Publish => GitText.GitFlowActionPublish,
+        GitFlowAction.CancelFinish => GitText.GitFlowActionDiscardFinish,
+        _ => GitText.GitFlowActionContinue,
     };
 }

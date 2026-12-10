@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -44,7 +45,7 @@ public sealed partial class GovernedAgentRuntime
                     result = new GovernedAgentFollowUpResult(
                         false,
                         "agent_follow_up_queue_full",
-                        "The bounded follow-up queue is full.",
+                        AgentText.RuntimeFollowUpQueueFull,
                         _queuedFollowUps.Count);
                 }
                 else
@@ -76,8 +77,8 @@ public sealed partial class GovernedAgentRuntime
                             ? "agent_steering_queued"
                             : "agent_follow_up_queued",
                         request.Delivery == GovernedAgentFollowUpDelivery.Steering
-                            ? "The message will be sent at the next safe agent boundary."
-                            : "The follow-up will run when the agent would otherwise stop.",
+                            ? AgentText.RuntimeFollowUpSteeringQueued
+                            : AgentText.RuntimeFollowUpQueued,
                         _queuedFollowUps.Count,
                         queued.Id);
                 }
@@ -116,7 +117,7 @@ public sealed partial class GovernedAgentRuntime
                     result = new GovernedAgentFollowUpResult(
                         false,
                         "agent_follow_up_queue_full",
-                        "The edited message exceeds the bounded queue size.",
+                        AgentText.RuntimeFollowUpEditTooLarge,
                         _queuedFollowUps.Count,
                         id);
                 }
@@ -133,7 +134,7 @@ public sealed partial class GovernedAgentRuntime
                     result = AcceptedQueueMutation(
                         id,
                         "agent_follow_up_updated",
-                        "The queued message was updated.");
+                        AgentText.RuntimeFollowUpUpdated);
                 }
             }
         }
@@ -163,7 +164,7 @@ public sealed partial class GovernedAgentRuntime
                 result = AcceptedQueueMutation(
                     id,
                     "agent_follow_up_removed",
-                    "The queued message was removed.");
+                    AgentText.RuntimeFollowUpRemoved);
             }
         }
 
@@ -191,7 +192,7 @@ public sealed partial class GovernedAgentRuntime
                 result = new GovernedAgentFollowUpResult(
                     false,
                     "agent_follow_up_position_invalid",
-                    "The requested queue position is no longer available.",
+                    AgentText.RuntimeFollowUpPositionUnavailable,
                     _queuedFollowUps.Count,
                     id);
             }
@@ -202,7 +203,7 @@ public sealed partial class GovernedAgentRuntime
                 result = new GovernedAgentFollowUpResult(
                     false,
                     "agent_follow_up_position_invalid",
-                    "Steering messages remain ahead of ordinary follow-ups.",
+                    AgentText.RuntimeFollowUpSteeringAhead,
                     _queuedFollowUps.Count,
                     id);
             }
@@ -215,7 +216,7 @@ public sealed partial class GovernedAgentRuntime
                 result = AcceptedQueueMutation(
                     id,
                     "agent_follow_up_moved",
-                    "The queued message was moved.");
+                    AgentText.RuntimeFollowUpMoved);
             }
         }
 
@@ -249,7 +250,7 @@ public sealed partial class GovernedAgentRuntime
                 result = AcceptedQueueMutation(
                     id,
                     "agent_steering_queued",
-                    "The message will be sent at the next safe agent boundary.");
+                    AgentText.RuntimeFollowUpSteeringQueued);
             }
         }
 
@@ -342,8 +343,8 @@ public sealed partial class GovernedAgentRuntime
                 ProvisionalAssistantText = string.Empty,
                 ProvisionalReasoningSummary = string.Empty,
                 Status = queued.Delivery == GovernedAgentFollowUpDelivery.Steering
-                    ? "Applying steering…"
-                    : "Preparing the queued follow-up…",
+                    ? AgentText.RuntimeApplyingSteering
+                    : AgentText.RuntimePreparingFollowUp,
             };
             return FollowUpTurnTransition.Start(followUp);
         }
@@ -432,14 +433,14 @@ public sealed partial class GovernedAgentRuntime
         new(
             false,
             "agent_follow_up_not_found",
-            "The queued message is no longer available.",
+            AgentText.RuntimeFollowUpNotFound,
             _queuedFollowUps.Count);
 
     private GovernedAgentFollowUpResult UnavailableFollowUpResultUnsafe() =>
         new(
             false,
             "agent_follow_up_unavailable",
-            "Messages can be queued only while a governed turn is active.",
+            AgentText.RuntimeFollowUpUnavailable,
             _queuedFollowUps.Count);
 
     private static GovernedAgentFollowUp ToFollowUp(

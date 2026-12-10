@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.RuntimePanels.BrowserRuntimePanelView"
     x:DataType="vm:BrowserRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:tc="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:converters="using:Avalonia.Data.Converters"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -22,7 +24,7 @@
   <controls:PanelChrome
       x:Name="BrowserChrome"
       MinimumHeaderContentWidth="220"
-      CloseLabel="Close Browser panel"
+      CloseLabel="{x:Static v:BrowserText.ClosePanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -38,7 +40,7 @@
           x:Name="BrowserStatusMark"
           AutomationProperties.AccessibilityView="Content"
           Tone="{Binding StatusTone, ElementName=RuntimeBrowser}"
-          Description="{Binding StatusText, ElementName=RuntimeBrowser, StringFormat='Browser: {0}'}" />
+          Description="{Binding StatusText, ElementName=RuntimeBrowser, Converter={x:Static tc:FilesEtcTextConverters.BrowserStatusDescription}}" />
     </controls:PanelChrome.Status>
 
     <controls:PanelChrome.Leading>
@@ -69,21 +71,21 @@
         </Grid.Styles>
         <Button
             x:Name="BrowserBackButton"
-            AutomationProperties.Name="Go back"
+            AutomationProperties.Name="{x:Static v:BrowserText.GoBackName}"
             Classes="IconButton"
             Click="OnBackClick"
             IsEnabled="{Binding CanGoBack, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Back">
+            ToolTip.Tip="{x:Static v:CommonText.Back}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="ArrowLeft" />
         </Button>
         <Button
             Grid.Column="1"
             x:Name="BrowserForwardButton"
-            AutomationProperties.Name="Go forward"
+            AutomationProperties.Name="{x:Static v:BrowserText.GoForwardName}"
             Classes="IconButton"
             Click="OnForwardClick"
             IsEnabled="{Binding CanGoForward, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Forward">
+            ToolTip.Tip="{x:Static v:BrowserText.ForwardTooltip}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="ArrowRight" />
         </Button>
         <Grid Grid.Column="2">
@@ -93,7 +95,7 @@
               x:Name="AddressBox"
               Classes="BrowserAddress"
               VerticalAlignment="Center"
-              AutomationProperties.Name="Browser address"
+              AutomationProperties.Name="{x:Static v:BrowserText.AddressName}"
               FontSize="{DynamicResource ShellBaseFontSize}"
               GotFocus="OnAddressGotFocus"
               IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
@@ -135,17 +137,17 @@
                 CornerRadius="{DynamicResource ShellControlCornerRadius}">
               <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                 <Grid Margin="{controls:Inset Horizontal=Sm, Vertical=Xs}" ColumnDefinitions="*,Auto">
-                  <TextBlock Text="History" Classes="Muted" VerticalAlignment="Center"
+                  <TextBlock Text="{x:Static v:CommonText.History}" Classes="Muted" VerticalAlignment="Center"
                       FontSize="{DynamicResource ShellSecondaryFontSize}" />
                   <Button Grid.Column="1" Classes="IconButton" Click="OnClearHistoryClick"
-                      AutomationProperties.Name="Clear browsing history" ToolTip.Tip="Clear browsing history">
+                      AutomationProperties.Name="{x:Static v:BrowserText.ClearHistory}" ToolTip.Tip="{x:Static v:BrowserText.ClearHistory}">
                     <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Delete" />
                   </Button>
                 </Grid>
                 <ListBox x:Name="HistoryList" Classes="Rows" ItemsSource="{Binding HistorySuggestions}"
                     KeyDown="OnAddressKeyDown" MaxHeight="288"
                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                    AutomationProperties.Name="Browser address suggestions">
+                    AutomationProperties.Name="{x:Static v:BrowserText.AddressSuggestionsName}">
                   <ListBox.Styles>
                     <Style Selector="ListBoxItem">
                       <Setter Property="Margin" Value="0" />
@@ -179,11 +181,11 @@
              start: then reloading is the way to try again. -->
         <Button
             Grid.Column="3"
-            AutomationProperties.Name="Reload page"
+            AutomationProperties.Name="{x:Static v:BrowserText.ReloadPageName}"
             Classes="IconButton"
             Click="OnReloadClick"
             IsVisible="{Binding !IsLoading, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Reload">
+            ToolTip.Tip="{x:Static v:BrowserText.ReloadTooltip}">
           <Button.IsEnabled>
             <MultiBinding Converter="{x:Static BoolConverters.Or}">
               <Binding Path="IsLive" ElementName="RuntimeBrowser" />
@@ -194,49 +196,49 @@
         </Button>
         <Button
             Grid.Column="3"
-            AutomationProperties.Name="Stop loading page"
+            AutomationProperties.Name="{x:Static v:BrowserText.StopLoadingPageName}"
             Classes="IconButton"
             Click="OnStopClick"
             IsVisible="{Binding IsLoading, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Stop loading">
+            ToolTip.Tip="{x:Static v:BrowserText.StopLoadingTooltip}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Dismiss" />
         </Button>
         <Button
             Grid.Column="4"
             x:Name="BrowserFindButton"
-            AutomationProperties.Name="Find in page"
+            AutomationProperties.Name="{x:Static v:BrowserText.FindInPage}"
             Classes="IconButton"
             Click="OnFindClick"
             IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Find in page"
-            controls:PanelChrome.OverflowHeader="Find in Page…">
+            ToolTip.Tip="{x:Static v:BrowserText.FindInPage}"
+            controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.OverflowFindInPage}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Search" />
         </Button>
         <Button
             Grid.Column="5"
             x:Name="BrowserExternalButton"
-            AutomationProperties.Name="Open current page in system browser"
+            AutomationProperties.Name="{x:Static v:BrowserText.OpenInSystemBrowserName}"
             Classes="IconButton"
             Click="OnOpenInSystemBrowserClick"
             IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Open in system browser for sign-in"
-            controls:PanelChrome.OverflowHeader="Open in System Browser">
+            ToolTip.Tip="{x:Static v:BrowserText.OpenInSystemBrowserTooltip}"
+            controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.OverflowOpenInSystemBrowser}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Open" />
         </Button>
         <Button
             Grid.Column="6"
             x:Name="BrowserToolsButton"
-            AutomationProperties.Name="Open browser developer tools"
+            AutomationProperties.Name="{x:Static v:BrowserText.OpenDevToolsName}"
             Classes="IconButton"
             Click="OnDeveloperToolsClick"
             IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
-            ToolTip.Tip="Developer tools"
-            controls:PanelChrome.OverflowHeader="Developer Tools">
+            ToolTip.Tip="{x:Static v:BrowserText.DevToolsTooltip}"
+            controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.ContextDeveloperTools}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Code" />
         </Button>
         <Button x:Name="BrowserOverflowButton" Grid.Column="7"
             Classes="IconButton" IsVisible="False" Click="OnBrowserOverflowClick"
-            AutomationProperties.Name="Browser actions" ToolTip.Tip="Browser actions">
+            AutomationProperties.Name="{x:Static v:BrowserText.ActionsMenu}" ToolTip.Tip="{x:Static v:BrowserText.ActionsMenu}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="MoreHorizontal" />
         </Button>
       </Grid>
@@ -254,7 +256,7 @@
         <controls:LiveRegionTextBlock
             VerticalAlignment="Center"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Browser session status"
+            AutomationProperties.Name="{x:Static v:BrowserText.SessionStatusName}"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding StatusText, ElementName=RuntimeBrowser}" />
@@ -270,10 +272,10 @@
         <TextBlock
             Grid.Column="2"
             VerticalAlignment="Center"
-            AutomationProperties.Name="Pinned browser profile"
+            AutomationProperties.Name="{x:Static v:BrowserText.PinnedProfileName}"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding BrowserProfileDisplayName, StringFormat=Profile: {0}}" />
+            Text="{Binding BrowserProfileDisplayName, Converter={x:Static tc:FilesEtcTextConverters.BrowserPinnedProfile}}" />
       </Grid>
     </controls:PanelChrome.Footer>
 
@@ -304,9 +306,9 @@
         <controls:StateOverlay
             Kind="TerminalError"
             Glyph="ErrorCircle"
-            Heading="Browser unavailable"
+            Heading="{x:Static v:BrowserText.UnavailableHeading}"
             Body="{Binding RouteErrorMessage}"
-            ActionLabel="Try Again"
+            ActionLabel="{x:Static v:CommonText.TryAgain}"
             ActionRequested="OnRetryBrowserClick" />
       </Border>
 
@@ -316,7 +318,7 @@
           HorizontalAlignment="Stretch"
           VerticalAlignment="Top"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Browser event notice"
+          AutomationProperties.Name="{x:Static v:BrowserText.EventNoticeName}"
           Background="{DynamicResource ShellPopupSurfaceBrush}"
           BorderBrush="{DynamicResource ShellWarningBorderBrush}"
           BorderThickness="{DynamicResource ShellHairline}"
@@ -336,7 +338,7 @@
           <Button
               Grid.Column="1"
               VerticalAlignment="Center"
-              AutomationProperties.Name="Run browser recovery action"
+              AutomationProperties.Name="{x:Static v:BrowserText.RunRecoveryActionName}"
               Classes="SecondaryButton"
               Click="OnProductActionClick"
               Content="{Binding ProductActionLabel, ElementName=RuntimeBrowser}"
@@ -344,10 +346,10 @@
           <Button
               Grid.Column="2"
               VerticalAlignment="Center"
-              AutomationProperties.Name="Dismiss browser event notice"
+              AutomationProperties.Name="{x:Static v:BrowserText.DismissEventNoticeName}"
               Classes="IconButton"
               Click="OnDismissProductNoticeClick"
-              ToolTip.Tip="Dismiss">
+              ToolTip.Tip="{x:Static v:CommonText.Dismiss}">
             <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Dismiss" />
           </Button>
           <ProgressBar
@@ -355,7 +357,7 @@
               Grid.ColumnSpan="3"
               Margin="{controls:Inset Top=Sm}"
               Height="2"
-              AutomationProperties.Name="Download progress"
+              AutomationProperties.Name="{x:Static v:BrowserText.DownloadProgressName}"
               IsIndeterminate="{Binding IsDownloadProgressIndeterminate, ElementName=RuntimeBrowser}"
               IsVisible="{Binding HasDownloadProgress, ElementName=RuntimeBrowser}"
               Maximum="100"
@@ -376,27 +378,27 @@
         <Grid ColumnDefinitions="220,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
           <controls:SearchField
               x:Name="FindBox"
-              AutomationProperties.Name="Find text in page"
+              AutomationProperties.Name="{x:Static v:BrowserText.FindTextInPageName}"
               KeyDown="OnFindBoxKeyDown"
               Text="{Binding FindText, ElementName=RuntimeBrowser, Mode=TwoWay}"
               TextChanged="OnFindTextChanged"
-              PlaceholderText="Find in page" />
+              PlaceholderText="{x:Static v:BrowserText.FindInPageWatermark}" />
           <controls:LiveRegionTextBlock
               Grid.Column="1"
               MinWidth="56"
               VerticalAlignment="Center"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Find result count"
+              AutomationProperties.Name="{x:Static v:BrowserText.FindResultCountName}"
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               Text="{Binding FindResultText, ElementName=RuntimeBrowser}" />
-          <Button Grid.Column="2" AutomationProperties.Name="Previous find match" Classes="IconButton" Click="OnFindPreviousClick" ToolTip.Tip="Previous match">
+          <Button Grid.Column="2" AutomationProperties.Name="{x:Static v:BrowserText.PreviousFindMatchName}" Classes="IconButton" Click="OnFindPreviousClick" ToolTip.Tip="{x:Static v:BrowserText.PreviousMatchTooltip}">
             <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="ChevronUp" />
           </Button>
-          <Button Grid.Column="3" AutomationProperties.Name="Next find match" Classes="IconButton" Click="OnFindNextClick" ToolTip.Tip="Next match">
+          <Button Grid.Column="3" AutomationProperties.Name="{x:Static v:BrowserText.NextFindMatchName}" Classes="IconButton" Click="OnFindNextClick" ToolTip.Tip="{x:Static v:BrowserText.NextMatchTooltip}">
             <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="ChevronDown" />
           </Button>
-          <Button Grid.Column="4" AutomationProperties.Name="Close find in page" Classes="IconButton" Click="OnCloseFindClick" ToolTip.Tip="Close find">
+          <Button Grid.Column="4" AutomationProperties.Name="{x:Static v:BrowserText.CloseFindName}" Classes="IconButton" Click="OnCloseFindClick" ToolTip.Tip="{x:Static v:BrowserText.CloseFindTooltip}">
             <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Dismiss" />
           </Button>
         </Grid>

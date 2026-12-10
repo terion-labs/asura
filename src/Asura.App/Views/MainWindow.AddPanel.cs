@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.VisualTree;
 
@@ -23,7 +24,7 @@ public sealed partial class MainWindow
         ViewModel.CloseOverlay();
         if (ViewModel.RuntimeWorkspace?.ActiveTab is null)
         {
-            ViewModel.SetError("Open a workspace tab before adding a panel.");
+            ViewModel.SetError(ShellText.AddPanelNoTab);
             return Task.CompletedTask;
         }
 
@@ -89,7 +90,7 @@ public sealed partial class MainWindow
 
         if (ViewModel.RuntimeWorkspace?.ActiveTab is not { } tab)
         {
-            ViewModel.SetError("Open a workspace tab before adding a panel.");
+            ViewModel.SetError(ShellText.AddPanelNoTab);
             return false;
         }
 

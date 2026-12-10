@@ -97,12 +97,12 @@ public sealed class WorkspaceAgentOverlayHeadlessTests
     [InlineData("Running", "Default")]
     [InlineData("Completed", "Success")]
     [InlineData("Failed", "Danger")]
-    [InlineData("Canceled", "Default")]
+    [InlineData("Cancelled", "Default")]
     public void Transfer_chips_take_the_tone_of_their_state(string state, string tone)
     {
         Assert.Equal(
             Enum.Parse<SurfaceTone>(tone),
-            WorkspaceView.TransferStateTone.Convert(state, typeof(SurfaceTone), null, System.Globalization.CultureInfo.InvariantCulture));
+            WorkspaceView.TransferStateTone.Convert(Enum.Parse<Asura.Application.FilePanelTransferState>(state), typeof(SurfaceTone), null, System.Globalization.CultureInfo.InvariantCulture));
     }
 
     [Fact]

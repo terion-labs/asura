@@ -2,6 +2,7 @@ using System.Collections;
 using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -171,7 +172,7 @@ public sealed partial class RuntimeTabStripView
             .ToArray();
         if (targets.Length == 0)
         {
-            move.Items.Add(new MenuItem { Header = "No Other Open Workspaces", IsEnabled = false });
+            move.Items.Add(new MenuItem { Header = ShellText.TabMenuNoOtherWorkspaces, IsEnabled = false });
             return;
         }
 
@@ -202,8 +203,8 @@ public sealed partial class RuntimeTabStripView
 
     // The same fact in two places: a disabled menu item, which is title
     // style, and a tooltip, which is sentence style.
-    private const string LastTabHint = "A Workspace Keeps Its Last Tab";
-    private const string LastTabTip = "A workspace keeps its last tab";
+    private static string LastTabHint => ShellText.TabMenuLastTabHint;
+    private static string LastTabTip => ShellText.TabMenuLastTabTooltip;
 
     /// <summary>
     /// Raised as a Move to Workspace request whose destination is

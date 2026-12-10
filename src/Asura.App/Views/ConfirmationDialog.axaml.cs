@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -59,7 +60,7 @@ internal sealed record ConfirmationDialogOptions
 
     public required string ConfirmLabel { get; init; }
 
-    public string CancelLabel { get; init; } = "Cancel";
+    public string CancelLabel { get; init; } = CommonText.Cancel;
 
     /// <summary>
     /// A third answer on the leading edge, apart from Cancel and the confirm
@@ -93,9 +94,9 @@ public sealed partial class ConfirmationDialog : DialogWindow
     public ConfirmationDialog()
         : this(new ConfirmationDialogOptions
         {
-            Heading = "Are You Sure?",
-            Detail = "This action needs a second look before it runs.",
-            ConfirmLabel = "Confirm",
+            Heading = ShellText.ConfirmationDefaultHeading,
+            Detail = ShellText.ConfirmationDefaultDetail,
+            ConfirmLabel = CommonText.Confirm,
             Intent = ConfirmationIntent.Confirm,
         })
     {

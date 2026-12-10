@@ -102,9 +102,9 @@ public sealed record AgentChatMessageViewModel(
     }
 
     public string SecretDisclosureExplanation => (ExposeSecretsOnNextRequest
-        ? $"This message's secrets will be sent to {NextDisclosureDestination} on the next request. Click to keep them hidden."
-        : "This message's secrets will stay hidden on the next request. Click to send them once.")
-        + (HasDisclosureReceipt ? $" Previously sent raw secrets to {DisclosureDestination}." : string.Empty);
+        ? AgentText.SecretsWillBeSent(NextDisclosureDestination)
+        : AgentText.SecretsWillStayHidden)
+        + (HasDisclosureReceipt ? " " + AgentText.SecretsPreviouslySent(DisclosureDestination ?? string.Empty) : string.Empty);
 
     public bool IsUser => Role == AgentChatMessageRole.User;
 
@@ -118,9 +118,11 @@ public sealed record AgentChatMessageViewModel(
 
     public bool IsQuestionOrAnswer => Kind is AgentChatMessageKind.Question or AgentChatMessageKind.Answer;
 
-    public string QuestionAnswerLabel => Kind == AgentChatMessageKind.Question ? "Question" : "Your answer";
+    public string QuestionAnswerLabel => Kind == AgentChatMessageKind.Question ? AgentText.QuestionLabel : AgentText.YourAnswerLabel;
 
-    public string Author => IsUser ? "You" : "Asura";
+    public string QuestionAnswerCopyName => Kind == AgentChatMessageKind.Question ? AgentText.CopyQuestionName : AgentText.CopyYourAnswerName;
+
+    public string Author => IsUser ? AgentText.AuthorYou : "Asura";
 
     public bool HasReasoningSummary =>
         IsAssistant && !string.IsNullOrWhiteSpace(ReasoningSummary);
@@ -146,20 +148,18 @@ public sealed record AgentChatMessageViewModel(
 
     public bool HasFiles => IsUser && Files is { Count: > 0 };
 
-    public string FilesLabel => Files is null ? string.Empty : "Files · " + ListText.Join(Files);
+    public string FilesLabel => Files is null ? string.Empty : AgentText.MessageFiles(ListText.Join(Files));
 
     public bool HasImages => IsUser && Images is { Count: > 0 };
 
     public string UsageLabel => Usage is not { } usage
         ? string.Empty
-        : $"{AgentText.TokenCount(usage.TotalTokens)} · "
-            + $"{Tokens(usage.InputTokens)} in / "
-            + $"{Tokens(usage.OutputTokens)} out"
+        : AgentText.UsageTotals(AgentText.TokenCount(usage.TotalTokens), Tokens(usage.InputTokens), Tokens(usage.OutputTokens))
             + (usage.CachedInputTokens > 0
-                ? $" · {Tokens(usage.CachedInputTokens)} cached"
+                ? " · " + AgentText.UsageCached(Tokens(usage.CachedInputTokens))
                 : string.Empty)
             + (usage.ReasoningTokens > 0
-                ? $" · {Tokens(usage.ReasoningTokens)} reasoning"
+                ? " · " + AgentText.UsageReasoning(Tokens(usage.ReasoningTokens))
                 : string.Empty);
 
     public string ReasoningRequestLabel
@@ -168,49 +168,48 @@ public sealed record AgentChatMessageViewModel(
         {
             if (RequestedReasoningEffort == AgentReasoningEffort.Off)
             {
-                return "Reasoning off";
+                return AgentText.ReasoningOff;
             }
 
             var effort = RequestedReasoningEffort ?? AgentReasoningEffort.Automatic;
-            var label = effort switch
+            var key = effort switch
             {
-                AgentReasoningEffort.Automatic => "Automatic",
-                AgentReasoningEffort.Minimal => "Minimal",
-                AgentReasoningEffort.Low => "Low",
-                AgentReasoningEffort.Medium => "Medium",
-                AgentReasoningEffort.High => "High",
-                AgentReasoningEffort.ExtraHigh => "Extra high",
-                AgentReasoningEffort.Max => "Max",
-                _ => string.Empty,
+                AgentReasoningEffort.Automatic => "automatic",
+                AgentReasoningEffort.Minimal => "minimal",
+                AgentReasoningEffort.Low => "low",
+                AgentReasoningEffort.Medium => "medium",
+                AgentReasoningEffort.High => "high",
+                AgentReasoningEffort.ExtraHigh => "extraHigh",
+                AgentReasoningEffort.Max => "max",
+                _ => "other",
             };
             if (Usage is not { } usage)
             {
-                return $"{label} reasoning requested";
+                return AgentText.ReasoningRequested(key);
             }
 
-            return $"{label} reasoning requested · provider reported "
-                + $"{Tokens(usage.ReasoningTokens)} reasoning tokens";
+            return AgentText.ReasoningRequestedReported(key, Tokens(usage.ReasoningTokens));
         }
     }
 
     public string ReasoningTitle => Usage?.ReasoningTokens > 0
-        ? $"Reasoned · {Tokens(Usage.ReasoningTokens)} tokens"
+        ? AgentText.ReasonedTokens(Tokens(Usage.ReasoningTokens))
         : RequestedReasoningEffort is { } effort
             && effort is not AgentReasoningEffort.Automatic
-            ? $"Reasoned · {ReasoningEffortLabel(effort)}"
-            : "Reasoning";
+            ? AgentText.ReasonedEffort(ReasoningEffortLabel(effort))
+            : AgentText.ReasoningTitle;
 
     private static string ReasoningEffortLabel(AgentReasoningEffort effort) => effort switch
     {
-        AgentReasoningEffort.Off => "Off",
-        AgentReasoningEffort.Automatic => "Automatic",
-        AgentReasoningEffort.Minimal => "Minimal",
-        AgentReasoningEffort.Low => "Low",
-        AgentReasoningEffort.Medium => "Medium",
-        AgentReasoningEffort.High => "High",
-        AgentReasoningEffort.ExtraHigh => "Extra high",
-        AgentReasoningEffort.Max => "Max",
-        _ => "Reasoning",
+        AgentReasoningEffort.Off => CommonText.Off,
+        AgentReasoningEffort.Automatic => AgentText.ReasoningEffortAutomatic,
+        AgentReasoningEffort.Minimal => AgentText.ReasoningEffortMinimal,
+        AgentReasoningEffort.Low => AgentText.ReasoningEffortLow,
+        AgentReasoningEffort.Medium => AgentText.ReasoningEffortMedium,
+        AgentReasoningEffort.High => AgentText.ReasoningEffortHigh,
+        AgentReasoningEffort.ExtraHigh => AgentText.ReasoningEffortExtraHigh,
+        AgentReasoningEffort.Max => AgentText.ReasoningEffortMax,
+        _ => AgentText.ReasoningTitle,
     };
 }
 
@@ -242,14 +241,14 @@ public sealed record AgentModelPickerItemViewModel(
     /// name and the item status both say which model is in use.
     /// </summary>
     public string AccessibleName => IsCurrent
-        ? $"{DisplayName}, {ProviderName}, current model"
+        ? AgentText.ModelRowCurrentName(DisplayName, ProviderName)
         : $"{DisplayName}, {ProviderName}";
 
-    public string AccessibleStatus => IsCurrent ? "Current model" : string.Empty;
+    public string AccessibleStatus => IsCurrent ? AgentText.CurrentModelStatus : string.Empty;
 
     public string FavoriteAccessibleName => IsFavorite
-        ? $"Remove {DisplayName} from favorite models"
-        : $"Add {DisplayName} to favorite models";
+        ? AgentText.FavoriteRemoveName(DisplayName)
+        : AgentText.FavoriteAddName(DisplayName);
 }
 
 public sealed record AgentConversationItemViewModel(
@@ -268,12 +267,12 @@ public sealed record AgentConversationItemViewModel(
     {
         GovernedAgentConversationAvailability.Available => $"{Model} · {UpdatedAt}",
         GovernedAgentConversationAvailability.Partial =>
-            $"Partial metadata · {UpdatedAt}",
+            AgentText.ConversationPartial(UpdatedAt),
         GovernedAgentConversationAvailability.Corrupt =>
-            $"Damaged — can't open or export · {UpdatedAt}",
+            AgentText.ConversationDamaged(UpdatedAt),
         GovernedAgentConversationAvailability.Unavailable =>
-            $"Temporarily unavailable · {UpdatedAt}",
-        _ => $"Unavailable · {UpdatedAt}",
+            AgentText.ConversationTemporarilyUnavailable(UpdatedAt),
+        _ => AgentText.ConversationUnavailable(UpdatedAt),
     };
 
     /// <summary>
@@ -281,7 +280,7 @@ public sealed record AgentConversationItemViewModel(
     /// with its state; it is in the list only to be deleted.
     /// </summary>
     public string AccessibleName => IsAvailable
-        ? $"Open conversation {Title}"
+        ? AgentText.OpenConversationName(Title)
         : $"{Title}, {Details}";
 }
 
@@ -291,7 +290,10 @@ public sealed record AgentHistoryRetentionOption(
     TimeSpan MaximumAge)
 {
     public string Description =>
-        $"{MaximumRuns} runs · {MaximumAge.TotalDays:N0} days";
+        AgentText.HistoryRetentionDescription(MaximumRuns, WholeDays(MaximumAge));
+
+    internal static long WholeDays(TimeSpan age) =>
+        (long)Math.Round(age.TotalDays, MidpointRounding.AwayFromZero);
 }
 
 public sealed record AgentApprovalArgumentViewModel(
@@ -301,18 +303,21 @@ public sealed record AgentApprovalArgumentViewModel(
 {
     public string DisplayName => Name switch
     {
-        "address" => "Destination",
-        "session_id" => "Session",
-        "window_id" => "Window",
-        "workspace_id" => "Workspace",
-        "tab_id" => "Tab",
-        "panel_id" => "Panel",
-        "kind" => "Type",
-        "operation_detail" => "Description",
-        "orientation" => "Split",
-        "offset" => "Starting at",
-        "reviewed_json" => "Reviewed change (JSON)",
-        "url_pattern" => "URL pattern",
+        "address" => AgentText.ApprovalArgumentDestination,
+        "session_id" => AgentText.ApprovalArgumentSession,
+        "window_id" => AgentText.ApprovalArgumentWindow,
+        "workspace_id" => CommonText.Workspace,
+        "tab_id" => AgentText.ApprovalArgumentTab,
+        "panel_id" => AgentText.ApprovalArgumentPanel,
+        "kind" => CommonText.Type,
+        "operation_detail" => CommonText.Description,
+        "orientation" => AgentText.ApprovalArgumentSplit,
+        "offset" => AgentText.ApprovalArgumentStartingAt,
+        "reviewed_json" => AgentText.ApprovalArgumentReviewedJson,
+        "url_pattern" => AgentText.ApprovalArgumentUrlPattern,
+        "resource" => AgentText.ApprovalArgumentResource,
+        "change" => AgentText.ApprovalArgumentChange,
+        "preview" => AgentText.ApprovalArgumentPreview,
         _ => Humanize(Name),
     };
 
@@ -390,10 +395,10 @@ public sealed record AgentApprovalCardViewModel(
     public IReadOnlyList<AgentApprovalFactViewModel> TargetPlace { get; init; } = [];
 
     public IReadOnlyList<AgentApprovalFactViewModel> TargetFacts =>
-        TargetPlace.Count > 0 ? TargetPlace : [new("Target", TargetDisplayTitle)];
+        TargetPlace.Count > 0 ? TargetPlace : [new(AgentText.ApprovalTargetFact, TargetDisplayTitle)];
 
     public string AccessibleName =>
-        $"Approval required · {ToolTitle} · in {TargetDisplayTitle} · {Risk}";
+        AgentText.ApprovalCardName(ToolTitle, TargetDisplayTitle, Risk);
 
     public IReadOnlyList<AgentApprovalArgumentViewModel> ActionArguments =>
         [.. Arguments.Where(argument => !argument.IsRoutingIdentifier)];
@@ -409,15 +414,14 @@ public sealed record AgentApprovalCardViewModel(
 
     public bool HasActionArguments => Arguments.Any(argument => !argument.IsRoutingIdentifier);
 
-    public bool HasHost => !string.Equals(Host, "Not reported", StringComparison.Ordinal);
+    public bool HasHost => !string.Equals(Host, AgentText.NotReported, StringComparison.Ordinal);
 
-    public bool HasWorkingDirectory => !string.Equals(WorkingDirectory, "Not reported", StringComparison.Ordinal);
+    public bool HasWorkingDirectory => !string.Equals(WorkingDirectory, AgentText.NotReported, StringComparison.Ordinal);
 
     public bool IsHighRisk => RiskLevel is AgentActionRisk.Destructive or AgentActionRisk.Privileged;
 
     public string InputYieldWarning =>
-        "Approving temporarily yields terminal input to the agent for this one action. "
-        + "Your next physical input preempts it.";
+        AgentText.InputYieldWarning;
 }
 
 public sealed record AgentToolActivityViewModel(
@@ -466,9 +470,8 @@ public sealed record AgentProgressViewModel
         : string.Empty;
 
     public string AccessibleName => Percent is { } percent
-        ? $"AI agent progress · {Message} · "
-            + PercentText.Spoken(percent)
-        : $"AI agent progress · {Message} · in progress";
+        ? AgentText.ProgressNamePercent(Message, PercentText.Spoken(percent))
+        : AgentText.ProgressNameInProgress(Message);
 }
 
 /// <summary>
@@ -495,7 +498,7 @@ public sealed record AgentQuestionCardViewModel
     public string ContentOrigin { get; }
 
     public string AccessibleName =>
-        $"AI agent question · {Question} · expires {ExpiresAt}";
+        AgentText.QuestionCardName(Question, ExpiresAt);
 }
 
 /// <summary>
@@ -513,12 +516,10 @@ public sealed record AgentCapabilityRequestCardViewModel(
     string ExpiresAt)
 {
     public string GrantWarning =>
-        "Enabling Ask grants no action. Every later terminal, file, browser, "
-        + "or process operation still needs its ordinary exact approval.";
+        AgentText.CapabilityGrantWarning;
 
     public string AccessibleName =>
-        $"AI agent capability request · {DisplayTitle} · Off to Ask for this run · "
-        + $"target {TargetTitle} · expires {ExpiresAt}";
+        AgentText.CapabilityRequestName(DisplayTitle, TargetTitle, ExpiresAt);
 }
 
 /// <summary>
@@ -534,18 +535,16 @@ public sealed record AgentDesktopAccessCardViewModel(
     string SettingsList,
     bool OffersSystemSettings)
 {
-    public string Heading => "Let Asura operate other apps";
+    public string Heading => AgentText.DesktopAccessTitle;
 
     public string Instructions => OffersSystemSettings
-        ? $"The agent needs to use another app. Turn on Asura in System Settings › Privacy & Security › {SettingsList}. "
-            + "The agent goes on as soon as it’s on."
-        : "The agent needs to use another app, but the system doesn’t let Asura operate other apps yet. "
-            + "Turn on your desktop’s accessibility support, and the agent goes on as soon as it’s available.";
+        ? AgentText.DesktopAccessInstructionsMac(SettingsList)
+        : AgentText.DesktopAccessInstructionsOther;
 
     public string Reassurance =>
-        "This lets Asura see and use other apps. The agent still asks before each action that changes anything.";
+        AgentText.DesktopAccessReassurance;
 
-    public string OpenSystemSettingsName => $"Open {SettingsList} in System Settings";
+    public string OpenSystemSettingsName => AgentText.DesktopAccessOpenListName(SettingsList);
 
     public string AccessibleName => $"{Heading}. {Instructions}";
 }
@@ -607,7 +606,7 @@ public sealed record AgentPolicyComparisonViewModel(
         || !string.Equals(Run, Effective, StringComparison.Ordinal);
 
     public string AccessibleName =>
-        $"{Capability} · baseline {Baseline} · run {Run} · effective {Effective}";
+        AgentText.PolicyComparisonName(Capability, Baseline, Run, Effective);
 }
 
 public sealed record AgentYoloAuthorityViewModel(
@@ -616,44 +615,44 @@ public sealed record AgentYoloAuthorityViewModel(
     string ExpiresAt)
 {
     public string Warning =>
-        "Agent actions can run without per-action approval. The selected run "
-        + "scope, typed host guards, human preemption, stop, and audit remain active.";
+        AgentText.YoloWarning;
 }
 
 public sealed class AgentChatViewModel : ObservableObject, IDisposable
 {
-    internal const string AskForApprovalModeTitle = "Ask for Approval";
-    internal const string FullAccessModeTitle = "Full Access";
+    internal static string AskForApprovalModeTitle => AgentText.ApprovalModeAskMenu;
+
+    internal static string FullAccessModeTitle => AgentText.ApprovalModeFullAccessMenu;
+
     private static readonly TimeSpan MinimumStreamingRefreshInterval =
         TimeSpan.FromMilliseconds(33);
-    private const string PendingCapabilityNotice =
-        "Capabilities are verified against the selected panel scope when you send.";
+    private static string PendingCapabilityNotice => AgentText.PendingCapabilityNotice;
     private static readonly IReadOnlyList<AgentReasoningEffortOption>
         AllReasoningEffortOptions = Array.AsReadOnly<AgentReasoningEffortOption>(
         [
-            new(AgentReasoningEffort.Automatic, "Auto"),
-            new(AgentReasoningEffort.Off, "Off"),
-            new(AgentReasoningEffort.Minimal, "Minimal"),
-            new(AgentReasoningEffort.Low, "Low"),
-            new(AgentReasoningEffort.Medium, "Medium"),
-            new(AgentReasoningEffort.High, "High"),
-            new(AgentReasoningEffort.ExtraHigh, "Extra High"),
-            new(AgentReasoningEffort.Max, "Max"),
+            new(AgentReasoningEffort.Automatic, CommonText.Auto),
+            new(AgentReasoningEffort.Off, CommonText.Off),
+            new(AgentReasoningEffort.Minimal, AgentText.ReasoningEffortMinimal),
+            new(AgentReasoningEffort.Low, AgentText.ReasoningEffortLow),
+            new(AgentReasoningEffort.Medium, AgentText.ReasoningEffortMedium),
+            new(AgentReasoningEffort.High, AgentText.ReasoningEffortHigh),
+            new(AgentReasoningEffort.ExtraHigh, AgentText.ReasoningEffortOptionExtraHigh),
+            new(AgentReasoningEffort.Max, AgentText.ReasoningEffortMax),
         ]);
     private static readonly IReadOnlyList<AgentServiceTierOption>
         AllServiceTierOptions = Array.AsReadOnly<AgentServiceTierOption>(
         [
-            new(AgentServiceTier.Automatic, "Auto"),
-            new(AgentServiceTier.Default, "Standard"),
-            new(AgentServiceTier.Flex, "Flex"),
-            new(AgentServiceTier.Priority, "Priority"),
+            new(AgentServiceTier.Automatic, CommonText.Auto),
+            new(AgentServiceTier.Default, AgentText.ServiceTierStandard),
+            new(AgentServiceTier.Flex, AgentText.ServiceTierFlex),
+            new(AgentServiceTier.Priority, AgentText.ServiceTierPriority),
         ]);
     private static readonly IReadOnlyList<AgentHistoryRetentionOption>
         AllHistoryRetentionOptions = Array.AsReadOnly<AgentHistoryRetentionOption>(
         [
-            new("Compact", 10, TimeSpan.FromDays(30)),
-            new("Balanced", 50, TimeSpan.FromDays(90)),
-            new("Extended", 200, TimeSpan.FromDays(365)),
+            new(AgentText.HistoryRetentionCompact, 10, TimeSpan.FromDays(30)),
+            new(AgentText.HistoryRetentionBalanced, 50, TimeSpan.FromDays(90)),
+            new(AgentText.HistoryRetentionExtended, 200, TimeSpan.FromDays(365)),
         ]);
 
     private readonly IGovernedAgentRuntime _runtime;
@@ -687,7 +686,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     private string _provisionalAssistantText = string.Empty;
     private string _provisionalReasoningSummary = string.Empty;
     private string _questionResponseDraft = string.Empty;
-    private string _targetTitle = "No panel selected";
+    private string _targetTitle = AgentText.NoPanelSelected;
     private string _exactTarget = string.Empty;
     private string _connectionBoundary = string.Empty;
     private string _workingDirectory = string.Empty;
@@ -714,8 +713,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     private AgentRunId? _auditRunId;
     private AgentRunAuditCursor? _nextAuditCursor;
     private CancellationTokenSource? _auditCancellation;
-    private string _auditStatus =
-        "Expand to load recorded actions for this conversation.";
+    private string _auditStatus = AgentText.AuditExpandToLoad;
     private AgentPermission _terminalMutationPermission = AgentPermission.Ask;
     private bool _terminalMutationAvailable;
     private bool _runtimeCanSend = true;
@@ -748,7 +746,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     private bool _isHistoryRetentionLoading;
     private bool _isHistoryRetentionSaving;
     private bool _isHistoryExporting;
-    private string _agentHistoryStatus = "Loading agent history controls…";
+    private string _agentHistoryStatus = AgentText.AgentHistoryLoading;
 
     /// <summary>
     /// Raised once when an active turn reaches a terminal presentation state.
@@ -764,11 +762,12 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         IAgentRunAuditReader? auditReader = null,
         IAgentModelFavoriteStore? favoriteStore = null,
         Func<Uri, Task<bool>>? openMacSystemSettings = null,
-        string macSystemSettingsList = AgentDesktopAccessSettingsViewModel.MacAccessibilityList)
+        string? macSystemSettingsList = null)
     {
         _runtime = runtime ?? throw new ArgumentNullException(nameof(runtime));
         _openMacSystemSettings = openMacSystemSettings;
-        _macSystemSettingsList = macSystemSettingsList;
+        _macSystemSettingsList = macSystemSettingsList
+            ?? AgentDesktopAccessSettingsViewModel.MacAccessibilityList;
         _profiles = profiles ?? throw new ArgumentNullException(nameof(profiles));
         _dispatcher = dispatcher ?? throw new ArgumentNullException(nameof(dispatcher));
         _auditReader = auditReader;
@@ -819,7 +818,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     }
 
     public string SendRawSecretsExplanation =>
-        $"Send secrets in this new message to {SelectedProvider?.Name ?? "the selected provider"} / {SelectedModelName}. Turns off after sending. Use a message's lock button to send its secrets on the next request. Revealing a secret only shows it locally.";
+        AgentText.SendRawSecretsExplanation(SelectedProvider?.Name ?? AgentText.SelectedProviderFallback, SelectedModelName);
 
     /// <summary>
     /// The one line under the checkbox: what happens to secrets in the next
@@ -827,8 +826,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     /// checkbox's help text for assistive technology.
     /// </summary>
     public string SendRawSecretsHelp => SendRawSecrets
-        ? $"Secrets in this message go to {SelectedProvider?.Name ?? "the selected provider"} / {SelectedModelName}. Turns off after sending."
-        : "Secrets in this message stay hidden from the model.";
+        ? AgentText.SendRawSecretsHelpOn(SelectedProvider?.Name ?? AgentText.SelectedProviderFallback, SelectedModelName)
+        : AgentText.SendRawSecretsHelpOff;
 
     private string? DisclosureDestinationLabel(string? destination)
     {
@@ -846,7 +845,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         foreach (var message in Messages)
         {
             message.ExposeSecretsOnNextRequest = false;
-            message.NextDisclosureDestination = $"{SelectedProvider?.Name ?? "the selected provider"} / {SelectedModelName}";
+            message.NextDisclosureDestination = $"{SelectedProvider?.Name ?? AgentText.SelectedProviderFallback} / {SelectedModelName}";
         }
         OnPropertyChanged(nameof(SendRawSecretsExplanation));
         OnPropertyChanged(nameof(SendRawSecretsHelp));
@@ -914,7 +913,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     {
         if (!CanAttachFiles || _runtime is not IAgentAttachmentRuntime { SupportsFileAttachments: true } attachments)
         {
-            throw FailureReason.Readable(new InvalidOperationException("File attachments are unavailable in this workspace."));
+            throw FailureReason.Readable(new InvalidOperationException(AgentText.FileAttachmentsUnavailable));
         }
         return attachments.ImportAttachmentAsync(name, bytes, token);
     }
@@ -924,7 +923,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         var batch = AgentFileAttachment.CopyBatch(PendingFiles.Concat(files));
         if (batch.Length + PendingImages.Count > AgentFileAttachment.MaximumPerMessage)
         {
-            throw FailureReason.Readable(new InvalidOperationException("At most eight attachments can be added to one prompt."));
+            throw FailureReason.Readable(new InvalidOperationException(AgentText.AttachmentLimit));
         }
         PendingFiles.Clear();
         foreach (var file in batch)
@@ -970,10 +969,9 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     }
 
     public string HistoryRetentionEffect =>
-        $"Applying this setting immediately removes older saved conversations "
-        + $"outside {SelectedHistoryRetentionOption.MaximumRuns} runs or "
-        + $"{SelectedHistoryRetentionOption.MaximumAge.TotalDays:N0} days. "
-        + "The current active run is protected.";
+        AgentText.HistoryRetentionEffect(
+            SelectedHistoryRetentionOption.MaximumRuns,
+            AgentHistoryRetentionOption.WholeDays(SelectedHistoryRetentionOption.MaximumAge));
 
     public string AgentHistoryStatus
     {
@@ -1066,7 +1064,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         }
     }
 
-    public string SelectedModelName => SelectedModel?.DisplayName ?? "No model";
+    public string SelectedModelName => SelectedModel?.DisplayName ?? AgentText.NoModel;
 
     public bool HasContextWindow => SelectedModel is not null;
 
@@ -1076,7 +1074,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public bool IsCompacting => _compactInFlight;
 
-    public string CompactLabel => IsCompacting ? "Compacting…" : "Compact Now";
+    public string CompactLabel => IsCompacting ? AgentText.CompactingLabel : AgentText.CompactNowLabel;
 
     public string CompactionStatus
     {
@@ -1103,7 +1101,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(IsCompacting));
         OnPropertyChanged(nameof(CompactLabel));
         NotifyAvailabilityChanged();
-        CompactionStatus = "Summarizing older context. Your chat history stays available.";
+        CompactionStatus = AgentText.CompactionSummarizing;
         try
         {
             var result = await _runtime.CompactAsync(cancellationToken);
@@ -1112,11 +1110,11 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            CompactionStatus = "Compaction canceled.";
+            CompactionStatus = AgentText.CompactionCanceled;
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
-            CompactionStatus = "Asura couldn't shorten the conversation. Try again.";
+            CompactionStatus = AgentText.CompactionFailed;
         }
         finally
         {
@@ -1147,7 +1145,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         PercentText.Format(ContextWindowPercent);
 
     /// <summary>The context ring's name: "Context: 12% used".</summary>
-    public string ContextWindowAccessibleName => $"Context: {ContextWindowPercentLabel} used";
+    public string ContextWindowAccessibleName => AgentText.ContextWindowName(ContextWindowPercentLabel);
 
     /// <summary>
     /// Why Compact Now is dimmed, when it is: a disabled button that does not
@@ -1157,18 +1155,18 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         CanCompact || IsCompacting
             ? string.Empty
             : IsBusy
-                ? "You can compact once the agent finishes this run."
-                : "There isn't enough conversation to compact yet.";
+                ? AgentText.CompactUnavailableBusy
+                : AgentText.CompactUnavailableTooShort;
 
     public bool HasCompactUnavailableReason => CompactUnavailableReason.Length > 0;
 
     public string ContextWindowUsageLabel => !HasContextWindow
         ? string.Empty
         : ContextUsedTokens > ContextEffectiveLimit
-            ? $"{FormatTokenCount(ContextUsedTokens)} tokens used. The working budget is {FormatTokenCount(ContextEffectiveLimit)}."
-            : $"{FormatTokenCount(ContextUsedTokens)} / {FormatTokenCount(ContextEffectiveLimit)} tokens used"
-                + (SelectedModel?.ContextWindowTokens is null ? " · Local working budget; model limit unavailable" : string.Empty)
-                + ". Older context compacts automatically.";
+            ? AgentText.ContextOverBudget(FormatTokenCount(ContextUsedTokens), FormatTokenCount(ContextEffectiveLimit))
+            : SelectedModel?.ContextWindowTokens is null
+                ? AgentText.ContextUsageLocalBudget(FormatTokenCount(ContextUsedTokens), FormatTokenCount(ContextEffectiveLimit))
+                : AgentText.ContextUsage(FormatTokenCount(ContextUsedTokens), FormatTokenCount(ContextEffectiveLimit));
 
     public string ModelSearch
     {
@@ -1282,7 +1280,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public string PendingImagesLabel => PendingImages.Count == 1
         ? PendingImages[0].FileName
-        : $"{PendingImages.Count.ToString(CultureInfo.InvariantCulture)} images attached";
+        : AgentText.PendingImagesCount(PendingImages.Count);
 
     public void AddPendingImage(AgentImageAttachment image)
     {
@@ -1295,19 +1293,19 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         ArgumentNullException.ThrowIfNull(images);
         if (PendingImages.Count + images.Count > AgentImageAttachment.MaximumPerMessage)
         {
-            throw FailureReason.Readable(new InvalidOperationException("At most four images can be attached to one prompt."));
+            throw FailureReason.Readable(new InvalidOperationException(AgentText.ImageLimit));
         }
 
         if (PendingFiles.Count + PendingImages.Count + images.Count > AgentFileAttachment.MaximumPerMessage)
         {
-            throw FailureReason.Readable(new InvalidOperationException("At most eight attachments can be added to one prompt."));
+            throw FailureReason.Readable(new InvalidOperationException(AgentText.AttachmentLimit));
         }
 
         var totalBytes = PendingImages.Sum(item => (long)item.Content.Length)
             + images.Sum(image => (long)image.Content.Length);
         if (totalBytes > AgentImageAttachment.MaximumTotalBytesPerMessage)
         {
-            throw FailureReason.Readable(new InvalidOperationException("The images attached to one prompt exceed the 8 MiB limit."));
+            throw FailureReason.Readable(new InvalidOperationException(AgentText.ImageSizeLimit));
         }
 
         foreach (var image in images)
@@ -1489,8 +1487,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool ExpandProvisionalReasoning => !HasProvisionalAssistantText;
 
     public string ProvisionalReasoningTitle => HasProvisionalAssistantText
-        ? "Thought"
-        : "Thinking…";
+        ? AgentText.ProvisionalThought
+        : AgentText.ThinkingEllipsis;
 
     /// <summary>
     /// Between sending and the first streamed word the transcript says what
@@ -1501,7 +1499,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         State == GovernedAgentState.StreamingProvider
         && !HasProvisionalAgentContent;
 
-    public string WorkingStatus => Status.Length > 0 ? Status : "Thinking…";
+    public string WorkingStatus => Status.Length > 0 ? Status : AgentText.ThinkingEllipsis;
 
     public bool HasProvisionalAgentContent =>
         HasProvisionalAssistantText || HasProvisionalReasoningSummary;
@@ -1528,16 +1526,16 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public string StateLabel => State switch
     {
-        GovernedAgentState.Ready => "Ready",
-        GovernedAgentState.StreamingProvider => "Thinking",
-        GovernedAgentState.AwaitingUserInput => "Input needed",
-        GovernedAgentState.AwaitingCapabilityDecision => "Capability request",
-        GovernedAgentState.AwaitingApproval => "Approval",
-        GovernedAgentState.RunningTool => "Tool active",
-        GovernedAgentState.Cancelling => "Stopping",
-        GovernedAgentState.Failed => "Failed",
-        GovernedAgentState.Cancelled => "Stopped",
-        _ => "Unknown",
+        GovernedAgentState.Ready => CommonText.Ready,
+        GovernedAgentState.StreamingProvider => AgentText.StateThinking,
+        GovernedAgentState.AwaitingUserInput => AgentText.StateInputNeeded,
+        GovernedAgentState.AwaitingCapabilityDecision => AgentText.StateCapabilityRequest,
+        GovernedAgentState.AwaitingApproval => AgentText.StateApproval,
+        GovernedAgentState.RunningTool => AgentText.StateToolActive,
+        GovernedAgentState.Cancelling => AgentText.StateStopping,
+        GovernedAgentState.Failed => AgentText.StateFailed,
+        GovernedAgentState.Cancelled => AgentText.StateStopped,
+        _ => CommonText.Unknown,
     };
 
     public bool IsBusy => State is
@@ -1579,8 +1577,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool HasExactTarget => ExactTarget.Length > 0;
 
     public string ScopeLabel => HasExactTarget
-        ? $"acting in · {TargetTitle}"
-        : "Select an active panel";
+        ? AgentText.ScopeActingIn(TargetTitle)
+        : AgentText.ScopeSelectPanel;
 
     public string ConnectionBoundary
     {
@@ -1630,7 +1628,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         PanelTypeNames.DisplayCount([.. ContextItems.Select(item => item.Kind)]);
 
     public string ContextInspectorAccessibleName =>
-        $"Inspect agent context · {ContextInspectorSummary}";
+        AgentText.ContextInspectorName(ContextInspectorSummary);
 
     public bool IsContextInspectorExpanded
     {
@@ -1693,7 +1691,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     }
 
     public string AuditSummary => IsAuditLoading
-        ? "Loading"
+        ? CommonText.Loading
         : AgentText.AuditEntryCount(AuditEntries.Count);
 
     public bool CanRefreshAudit =>
@@ -1739,8 +1737,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     }
 
     public string CapabilityLabel => TerminalMutationAvailable
-        ? "Terminal access"
-        : "Capability check";
+        ? AgentText.CapabilityTerminalAccess
+        : AgentText.CapabilityCheck;
 
     public string EffectivePolicyProvider
     {
@@ -1782,7 +1780,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     }
 
     public string PolicyComparisonSummary =>
-        $"Baseline → run → effective · generation {PolicyGeneration}";
+        AgentText.PolicyComparisonSummary(PolicyGeneration.ToString(CultureInfo.InvariantCulture));
 
     public AgentApprovalCardViewModel? PendingApproval
     {
@@ -1960,8 +1958,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public string ActiveActionCancellationLabel =>
         _actionCancellationInFlight
         || ActiveTool is { CancellationRequested: true }
-            ? "Canceling Action…"
-            : "Cancel Action";
+            ? AgentText.CancelingAction
+            : AgentText.CancelAction;
 
     public AgentYoloAuthorityViewModel? YoloAuthority
     {
@@ -1992,7 +1990,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool CanDisableYolo => _fullAccessSelected;
 
     public string PolicyModeLabel => _fullAccessSelected
-        ? "Full access"
+        ? AgentText.PolicyModeFullAccess
         : AgentPolicyPresentation.PermissionName(_terminalMutationPermission);
 
     /// <summary>
@@ -2038,8 +2036,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         && State != GovernedAgentState.StreamingProvider;
 
     public string FailureHeading => SelectedModel is null
-        ? "The response failed"
-        : $"{SelectedModel.DisplayName} couldn't respond";
+        ? AgentText.FailureHeadingGeneric
+        : AgentText.FailureHeadingModel(SelectedModel.DisplayName);
 
     public bool CanStartConversation =>
         SelectedProvider is not null
@@ -2068,9 +2066,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public int QueuedFollowUpCount => _queuedFollowUpCount;
 
-    public string QueuedFollowUpLabel => QueuedFollowUpCount == 1
-        ? "1 follow-up queued"
-        : $"{QueuedFollowUpCount.ToString(CultureInfo.InvariantCulture)} follow-ups queued";
+    public string QueuedFollowUpLabel => AgentText.QueuedFollowUps(QueuedFollowUpCount);
 
     public bool HasQueuedFollowUps => QueuedFollowUpCount > 0;
 
@@ -2086,21 +2082,21 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool ShowStopAction => CanStop;
 
     public string PrimaryActionLabel => CanOfferFollowUpQueue
-        ? "Queue Message"
-        : "Send";
+        ? AgentText.QueueMessageButton
+        : AgentText.SendButton;
 
     public string PrimaryActionAccessibleName =>
         CanOfferFollowUpQueue
-            ? "Queue a message for the AI agent"
-            : "Send AI agent prompt";
+            ? AgentText.QueueMessageName
+            : AgentText.SendPromptName;
 
     /// <summary>
     /// After a failed first turn the field stays in place, dimmed, and says
     /// what unlocks it, rather than leaving an empty frame under the error.
     /// </summary>
     public string PromptPlaceholder => HasFailedTurn
-        ? "Clear the failed run to write a new message"
-        : "Ask Asura…";
+        ? AgentText.PromptPlaceholderFailed
+        : AgentText.PromptPlaceholder;
 
     // Preserved as an alias for callers that still use the old chat naming.
     public bool CanCancel => CanStop;
@@ -2131,8 +2127,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool ClearDeletesConversation => ConversationDeletedByClear is not null;
 
     public string ClearFailedRunAccessibleName => ConversationDeletedByClear is { } saved
-        ? $"Delete the conversation “{saved.Title}” with its failed run"
-        : "Clear the failed AI agent run";
+        ? AgentText.DeleteConversationWithFailedRunName(saved.Title)
+        : AgentText.ClearFailedRunName;
 
     public bool CanClear =>
         !IsBusy
@@ -2198,8 +2194,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public string ConnectionStatus => SelectedProvider is null
         ? HasProvider
-            ? "Choose a provider"
-            : "Not connected"
+            ? AgentText.ChooseProviderStatus
+            : CommonText.NotConnected
         : StateLabel;
 
     public Task QueueFollowUpAsync(CancellationToken cancellationToken) =>
@@ -2223,7 +2219,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
         if (SendRawSecrets || Messages.Any(message => message.ExposeSecretsOnNextRequest))
         {
-            ReportTargetUnavailable("Lock message secrets and turn off Send raw secrets to queue, or wait for the agent to finish before sending.");
+            ReportTargetUnavailable(AgentText.QueueBlockedBySecrets);
             return;
         }
 
@@ -2357,7 +2353,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         if (provider is null)
         {
             ReportTargetUnavailable(
-                "The AI provider is unavailable. Choose an enabled provider in the model picker, then send again.");
+                AgentText.ProviderUnavailableSend);
             return Task.CompletedTask;
         }
 
@@ -2370,7 +2366,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         if (HasPendingImages && !provider.SupportsImageInput)
         {
             ReportTargetUnavailable(
-                "The selected AI provider doesn't support image input.");
+                AgentText.ProviderNoImageInput);
             return Task.CompletedTask;
         }
 
@@ -2474,9 +2470,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         }
         catch (ArgumentException)
         {
-            Status =
-                "Enter a printable single-line answer without passwords, tokens, "
-                + "private keys, or other credentials.";
+            Status = AgentText.QuestionAnswerInvalid;
             return Task.CompletedTask;
         }
 
@@ -2678,7 +2672,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             if (!await _runtime.ClearAsync(cancellationToken))
             {
-                Status = "The agent run can't be cleared while the agent is working. Stop it first.";
+                Status = AgentText.ClearWhileWorking;
             }
         }
         finally
@@ -2701,7 +2695,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             if (!await _runtime.StartNewConversationAsync(cancellationToken))
             {
-                Status = "A new conversation can't start while the agent is working. Stop it first.";
+                Status = AgentText.NewConversationWhileWorking;
             }
         }
         finally
@@ -2762,7 +2756,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         SetFavorite(favorite, !shouldFavorite);
         RefreshFilteredModels();
         ModelDiscoveryStatus = result.Error?.Message
-            ?? "Asura couldn't save the favorite model. Try again.";
+            ?? AgentText.FavoriteSaveFailed;
     }
 
     public async Task OpenConversationAsync(
@@ -2780,7 +2774,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             if (!await _runtime.OpenConversationAsync(runId, cancellationToken))
             {
-                Status = "Asura couldn't open the saved conversation. Try again.";
+                Status = AgentText.OpenConversationFailed;
             }
         }
         finally
@@ -2805,7 +2799,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             if (!await _runtime.ForkConversationAsync(forkPoint, cancellationToken))
             {
-                Status = "Asura couldn't copy the conversation. Try again.";
+                Status = AgentText.CopyConversationFailed;
             }
         }
         finally
@@ -2830,11 +2824,11 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             if (!await _runtime.DeleteConversationAsync(runId, cancellationToken))
             {
-                Status = "Asura couldn't delete the saved conversation. Try again.";
+                Status = AgentText.DeleteConversationFailed;
             }
             else
             {
-                Status = "Conversation and its retained audit history were deleted.";
+                Status = AgentText.ConversationDeleted;
             }
         }
         finally
@@ -2859,8 +2853,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             {
                 AgentHistoryStatus = result.Error?.Code
                     == AgentSessionCheckpointStoreErrorCode.CorruptData
-                        ? "Agent history controls are unavailable because retained metadata is corrupt."
-                        : "Agent history controls are temporarily unavailable.";
+                        ? AgentText.HistoryControlsCorrupt
+                        : AgentText.HistoryControlsUnavailable;
                 return;
             }
 
@@ -2870,12 +2864,12 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                     option.MaximumRuns == retention.MaximumRuns
                     && option.MaximumAge == retention.MaximumAge)
                 ?? new AgentHistoryRetentionOption(
-                    "Custom",
+                    CommonText.Custom,
                     retention.MaximumRuns,
                     retention.MaximumAge);
-            AgentHistoryStatus =
-                $"Keeping up to {retention.MaximumRuns} runs for "
-                + $"{retention.MaximumAge.TotalDays:N0} days.";
+            AgentHistoryStatus = AgentText.HistoryRetentionKeeping(
+                retention.MaximumRuns,
+                AgentHistoryRetentionOption.WholeDays(retention.MaximumAge));
         }
         finally
         {
@@ -2904,17 +2898,16 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                 AgentHistoryStatus = result.Error?.Code switch
                 {
                     AgentSessionCheckpointStoreErrorCode.RevisionConflict =>
-                        "Agent history retention changed elsewhere. Reload and try again.",
+                        AgentText.HistoryRetentionConflict,
                     AgentSessionCheckpointStoreErrorCode.CorruptData =>
-                        "Agent history retention is corrupt and wasn't changed.",
-                    _ => "Asura couldn't change how long agent history is kept. Try again.",
+                        AgentText.HistoryRetentionCorrupt,
+                    _ => AgentText.HistoryRetentionFailed,
                 };
                 return;
             }
 
             _historyRetention = updated;
-            AgentHistoryStatus =
-                "Retention applied and older runs removed.";
+            AgentHistoryStatus = AgentText.HistoryRetentionApplied;
         }
         finally
         {
@@ -2930,7 +2923,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             return AgentSessionCheckpointStoreResult<AgentRunHistoryExportReceipt>.Failure(
                 new AgentSessionCheckpointStoreError(
                     AgentSessionCheckpointStoreErrorCode.StorageUnavailable,
-                    "Another agent history operation is active."));
+                    AgentText.HistoryOperationActive));
         }
 
         IsHistoryExporting = true;
@@ -2938,10 +2931,10 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             var result = await _runtime.ExportHistoryAsync(destination, cancellationToken);
             AgentHistoryStatus = result.IsSuccess && result.Value is { } receipt
-                ? $"Exported {receipt.RunCount} metadata-only agent runs."
+                ? AgentText.HistoryExported(receipt.RunCount)
                 : result.Error?.Code == AgentSessionCheckpointStoreErrorCode.CorruptData
-                    ? "Export stopped: a retained audit trail is incomplete or corrupt."
-                    : "Agent history export failed; no destination file was published.";
+                    ? AgentText.HistoryExportStoppedCorrupt
+                    : AgentText.HistoryExportFailedNoFile;
             return result;
         }
         finally
@@ -2953,8 +2946,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public void ReportHistoryExportPublicationFailure(bool cleanupUncertain = false)
     {
         AgentHistoryStatus = cleanupUncertain
-            ? "Asura couldn't export the agent history, and couldn't remove its temporary file. Try again."
-            : "Agent history export failed; the existing destination was preserved.";
+            ? AgentText.HistoryExportCleanupFailed
+            : AgentText.HistoryExportFailedPreserved;
     }
 
     public async Task RefreshModelsAsync(CancellationToken cancellationToken)
@@ -3052,7 +3045,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                 result = new GovernedAgentSendResult(
                     false,
                     "agent_send_failed",
-                    "Asura couldn't send this message. Try again.");
+                    AgentText.SendFailed);
             }
 
             if (!result.IsSuccess)
@@ -3309,7 +3302,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                     message.ChatMessageId)
                 {
                     ExposeSecretsOnNextRequest = selectedSecretMessages.Contains(message.ChatMessageId),
-                    NextDisclosureDestination = $"{SelectedProvider?.Name ?? "the selected provider"} / {SelectedModelName}",
+                    NextDisclosureDestination = $"{SelectedProvider?.Name ?? AgentText.SelectedProviderFallback} / {SelectedModelName}",
                 };
                 if (index < Messages.Count && Messages[index].HasSamePresentation(projected))
                 {
@@ -3332,7 +3325,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                 .Select(item => new AgentConversationItemViewModel(
                     item.RunId,
                     item.Title,
-                    item.Model ?? "Model unavailable",
+                    item.Model ?? AgentText.ModelUnavailable,
                     DateText.Format(item.UpdatedAt),
                     item.RunId == (snapshot.SelectedConversationRunId
                         ?? snapshot.RunId)
@@ -3463,10 +3456,10 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         _runtimeCanStop = snapshot.CanStop;
         _isRunBound = isRunBound;
         Status = boundProviderMissing
-            ? "This conversation's provider is no longer enabled. Choose another provider to continue."
+            ? AgentText.ConversationProviderDisabled
             : snapshot.Status;
-        ReportError(snapshot.PersistenceError, snapshot.PersistenceError?.StartsWith("Conversation saved", StringComparison.Ordinal) == true
-            ? "Hidden content not saved" : "Conversation not saved");
+        ReportError(snapshot.PersistenceError, snapshot.HiddenContentNotSaved
+            ? AgentText.PersistenceHiddenNotSaved : AgentText.PersistenceConversationNotSaved);
         NotifyAvailabilityChanged();
         NotifyContentChanged();
         Announce(
@@ -3511,16 +3504,16 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         if (PendingApproval is { } approval && approval.Id != previousApprovalId)
         {
             AnnounceDecision(
-                $"Approval required: {approval.ToolTitle} in {approval.TargetDisplayTitle}");
+                AgentText.AnnounceApproval(approval.ToolTitle, approval.TargetDisplayTitle));
         }
         else if (PendingQuestion is { } question && question.Id != previousQuestionId)
         {
-            AnnounceDecision($"The agent asks: {question.Question}");
+            AnnounceDecision(AgentText.AnnounceQuestion(question.Question));
         }
         else if (PendingCapabilityRequest is { } request
             && request.Id != previousCapabilityRequestId)
         {
-            AnnounceDecision($"Permission requested: {request.DisplayTitle}");
+            AnnounceDecision(AgentText.AnnouncePermission(request.DisplayTitle));
         }
         else if (_compactInFlight)
         {
@@ -3536,11 +3529,11 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             Announcement = State switch
             {
-                GovernedAgentState.Ready => "Response complete",
+                GovernedAgentState.Ready => AgentText.AnnounceResponseComplete,
                 GovernedAgentState.Failed => Status.Length > 0
                     ? $"{FailureHeading}. {Status}"
                     : FailureHeading,
-                _ => "Run stopped",
+                _ => AgentText.AnnounceRunStopped,
             };
         }
         else if (State != previousState
@@ -3569,7 +3562,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         _hasAnnouncedState = true;
     }
 
-    internal const string RunStartedAnnouncement = "Agent run started";
+    internal static string RunStartedAnnouncement => AgentText.AnnounceRunStarted;
 
     private bool _hasAnnouncedState;
 
@@ -3615,8 +3608,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         var cursor = replace ? null : _nextAuditCursor;
         IsAuditLoading = true;
         AuditStatus = replace
-            ? "Loading recorded actions…"
-            : "Loading older actions…";
+            ? AgentText.AuditLoading
+            : AgentText.AuditLoadingOlder;
 
         AuditStoreResult<AgentRunAuditPage>? result = null;
         try
@@ -3634,7 +3627,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             _ = exception;
             if (_auditRunId == runId)
             {
-                AuditStatus = "Recorded actions are temporarily unavailable.";
+                AuditStatus = AgentText.AuditUnavailable;
             }
         }
         finally
@@ -3676,10 +3669,10 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         _nextAuditCursor = page.Next;
         NotifyAuditContentChanged();
         AuditStatus = AuditEntries.Count == 0
-            ? "No recorded actions in this conversation yet."
+            ? AgentText.AuditEmpty
             : _nextAuditCursor is null
-                ? "Showing all recorded actions."
-                : "Showing the newest actions. Older entries are available.";
+                ? AgentText.AuditShowingAll
+                : AgentText.AuditShowingNewest;
     }
 
     private void ResetAudit(AgentRunId? runId)
@@ -3697,8 +3690,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         }
 
         AuditStatus = runId is null
-            ? "Send a message to record agent actions."
-            : "Expand to load recorded actions for this conversation.";
+            ? AgentText.AuditSendToRecord
+            : AgentText.AuditExpandToLoad;
         OnPropertyChanged(nameof(CanShowAudit));
         OnPropertyChanged(nameof(HasAuditActivity));
         NotifyAuditContentChanged();
@@ -3744,29 +3737,29 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
         var details = new List<AgentApprovalFactViewModel>(6)
         {
-            new("Tool ID", action.ToolName),
-            new("Permission", AgentPolicyPresentation.PermissionName(action.Permission)),
+            new(AgentText.ApprovalToolIdLabel, action.ToolName),
+            new(AgentText.ApprovalPermissionLabel, AgentPolicyPresentation.PermissionName(action.Permission)),
         };
         if (action.PolicyGeneration is { } generation)
         {
             details.Add(new(
-                "Policy generation",
+                AgentText.AuditPolicyGeneration,
                 generation.ToString(CultureInfo.InvariantCulture)));
         }
 
-        details.Add(new("Verified target", ShortDigest(action.TargetIdentity)));
+        details.Add(new(AgentText.AuditVerifiedTarget, ShortDigest(action.TargetIdentity)));
         if (action.ResultCode is { } resultCode)
         {
-            details.Add(new("Result code", resultCode));
+            details.Add(new(AgentText.AuditResultCode, resultCode));
         }
 
         if (action.ErrorCode is { } errorCode)
         {
-            details.Add(new("Error code", errorCode.ToString()));
+            details.Add(new(AgentText.AuditErrorCode, errorCode.ToString()));
         }
 
         return new AgentAuditEntryViewModel(
-            "Action",
+            AgentText.AuditKindAction,
             title,
             AgentPolicyPresentation.OutcomeName(action.LatestOutcome),
             string.Join(" · ", summary),
@@ -3782,10 +3775,10 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         AgentRunAuditPolicyEntry policy)
     {
         var result = policy.YoloExpiresAtUtc is { } expiry
-            ? $"Access ends {DateText.Format(expiry)}"
+            ? AgentText.AuditAccessEnds(DateText.Format(expiry))
             : string.Empty;
         return new AgentAuditEntryViewModel(
-            "Permissions",
+            AgentText.AuditKindPermissions,
             AgentPolicyPresentation.PolicyTransitionName(policy.Transition),
             AgentPolicyPresentation.OutcomeName(AuditOutcome.Succeeded),
             string.Empty,
@@ -3794,9 +3787,9 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             DateText.FormatWithSeconds(policy.OccurredAtUtc),
             [
                 new(
-                    "Policy generation",
+                    AgentText.AuditPolicyGeneration,
                     policy.PolicyGeneration.ToString(CultureInfo.InvariantCulture)),
-                new("Verified target", ShortDigest(policy.TargetIdentity)),
+                new(AgentText.AuditVerifiedTarget, ShortDigest(policy.TargetIdentity)),
             ]);
     }
 
@@ -3809,7 +3802,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         // code and a zero duration, which would read as "Took 0 ms").
         if (action.ErrorCode is { } errorCode)
         {
-            return $"Not run · {AgentPolicyPresentation.ErrorName(errorCode)}";
+            return AgentText.AuditNotRun(AgentPolicyPresentation.ErrorName(errorCode));
         }
 
         // Recovery closes an action left open when Asura stopped; its
@@ -3819,13 +3812,13 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                 AgentAuditRecovery.RecoveryResultCode,
                 StringComparison.Ordinal))
         {
-            return "Result unknown · Asura quit before the action finished";
+            return AgentText.AuditResultUnknown;
         }
 
         var values = new List<string>(2);
         if (action.ExecutionDurationMilliseconds is { } duration)
         {
-            values.Add($"Took {DurationText.Elapsed(duration)}");
+            values.Add(AgentText.AuditTook(DurationText.Elapsed(duration)));
         }
 
         if (action.ResultCount is { } count)
@@ -3843,12 +3836,12 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         code switch
         {
             AuditStoreErrorCode.Cancelled =>
-                "Loading recorded actions was canceled.",
+                AgentText.AuditLoadCanceled,
             AuditStoreErrorCode.InvalidQuery =>
-                "Recorded actions changed. Refresh to see the latest.",
+                AgentText.AuditChanged,
             AuditStoreErrorCode.StorageFailure =>
-                "Asura couldn't read this run's recorded actions, so they're hidden.",
-            _ => "Recorded actions are temporarily unavailable.",
+                AgentText.AuditReadFailed,
+            _ => AgentText.AuditUnavailable,
         };
 
     private static bool IsStaleQuestionResponse(string code) =>
@@ -3897,8 +3890,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     {
         ArgumentNullException.ThrowIfNull(item);
         var panelKind = PanelTypeNames.Name(item.Kind);
-        var title = item.PanelTitle ?? $"Untitled {panelKind} Panel";
-        var tabTitle = item.TabTitle ?? "Untitled Tab";
+        var title = item.PanelTitle ?? AgentText.UntitledPanel(panelKind);
+        var tabTitle = item.TabTitle ?? AgentText.UntitledTab;
         var exactIdentity =
             $"{panelKind} · window/{item.WindowId.Value} · "
             + $"workspace/{item.WorkspaceId.Value} · "
@@ -3907,37 +3900,37 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         var context = item.Kind switch
         {
             PanelKind.Browser =>
-                "Browser tools are available",
+                AgentText.ContextBrowserAvailable,
             PanelKind.FileViewer
                 when item.FileProviderProfileId is { } providerProfile
                      && item.FileRootDisplay is { } trustedRoot =>
-                $"{providerProfile} · trusted root {trustedRoot}",
+                AgentText.ContextFilesRoot(providerProfile.ToString(), trustedRoot),
             PanelKind.FileViewer =>
-                "No Files panel is available",
+                AgentText.ContextNoFiles,
             PanelKind.Statistics =>
-                "Local resource statistics are available",
+                AgentText.ContextStatisticsAvailable,
             PanelKind.ProcessMonitor =>
-                "Local processes are available",
+                AgentText.ContextProcessesAvailable,
             _ => (item.ConnectionBoundary, item.WorkingDirectory) switch
             {
                 (not null, not null) =>
                     $"{item.ConnectionBoundary} · {item.WorkingDirectory}",
                 (not null, null) => item.ConnectionBoundary,
                 (null, not null) => item.WorkingDirectory,
-                _ => "Connection and working directory not reported",
+                _ => AgentText.ContextNotReported,
             },
         };
         var presence = item.IsFocused
-            ? "Focused"
+            ? AgentText.PresenceFocused
             : item.IsVisible
-                ? "Visible"
-                : "Background";
-        var activeWork = item.HasActiveWork ? " · active work" : string.Empty;
+                ? AgentText.PresenceVisible
+                : AgentText.PresenceBackground;
+        var activeWork = item.HasActiveWork ? " · " + AgentText.ContextActiveWork : string.Empty;
         var state =
             $"{presence} · {SessionLifecycleName(item.Lifecycle)} · "
             + $"{SessionHealthName(item.Health)}{activeWork}";
         var operations = item.SupportedOperations.Length == 0
-            ? $"No {panelKind} panel operations"
+            ? AgentText.ContextNoOperations(panelKind)
             : string.Join(" · ", item.SupportedOperations);
 
         return new AgentContextItemViewModel(
@@ -3948,8 +3941,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             context,
             state,
             operations,
-            $"{title}; tab {tabTitle}; {state}; exact identity {exactIdentity}; "
-            + $"context {context}; operations {operations}");
+            AgentText.ContextItemName(title, tabTitle, state, exactIdentity, context, operations));
     }
 
     private static string ResolveCapabilityNotice(GovernedAgentSnapshot snapshot)
@@ -3969,23 +3961,23 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         var statisticsNotice =
             snapshot.EffectivePolicy.GetPermission(
                 AgentCapability.SystemData) == AgentPermission.Off
-                ? "Local resource statistics are disabled in this workspace."
-                : "Local resource statistics are available.";
+                ? AgentText.StatisticsDisabledNotice
+                : AgentText.StatisticsAvailableNotice;
         var processNotice =
             snapshot.EffectivePolicy.GetPermission(
                 AgentCapability.ProcessData) == AgentPermission.Off
-                ? "Process tools are disabled in this workspace."
-                : "Local process information is available.";
+                ? AgentText.ProcessDisabledNotice
+                : AgentText.ProcessAvailableNotice;
         var capabilityNotice = !string.IsNullOrWhiteSpace(snapshot.CapabilityNotice)
             ? snapshot.CapabilityNotice
             : hasTerminal && snapshot.TerminalMutationAvailable
-                ? "Terminal tools are available."
+                ? AgentText.TerminalToolsAvailableNotice
                 : hasTerminal
                     ? PendingCapabilityNotice
                     : hasBrowser
-                        ? "Browser tools are available."
+                        ? AgentText.BrowserToolsAvailableNotice
                         : hasFiles
-                            ? "File tools can reach only the folder open in the selected Files panel."
+                            ? AgentText.FileToolsScopeNotice
                             : hasStatistics
                                 ? statisticsNotice
                                 : hasProcesses
@@ -3993,13 +3985,12 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                                     : PendingCapabilityNotice;
         if (hasBrowser && hasTerminal)
         {
-            capabilityNotice += " Browser tools are available.";
+            capabilityNotice += " " + AgentText.BrowserToolsAvailableNotice;
         }
 
         if (hasFiles && (hasTerminal || hasBrowser))
         {
-            capabilityNotice +=
-                " File tools can reach only the folder open in the selected Files panel.";
+            capabilityNotice += " " + AgentText.FileToolsScopeNotice;
         }
 
         if (hasStatistics && (hasTerminal || hasBrowser || hasFiles))
@@ -4037,8 +4028,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             AgentPolicyPresentation.PermissionName(approval.Permission),
             approval.Presentation.TargetTitle,
             FormatTarget(approval.Target),
-            approval.Presentation.Host ?? "Not reported",
-            approval.Presentation.WorkingDirectory ?? "Not reported",
+            approval.Presentation.Host ?? AgentText.NotReported,
+            approval.Presentation.WorkingDirectory ?? AgentText.NotReported,
             [.. approval.Presentation.Arguments
                 .Select(argument => new AgentApprovalArgumentViewModel(
                     argument.Name,
@@ -4082,14 +4073,14 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         {
             return new AgentYoloAuthorityViewModel(
                 FormatTarget(authority.Target),
-                "Until changed or the run ends",
+                AgentText.YoloUntilChanged,
                 string.Empty);
         }
 
         var duration = authority.ExpiresAtUtc - authority.ConfirmedAtUtc;
         return new AgentYoloAuthorityViewModel(
             FormatTarget(authority.Target),
-            $"{duration.TotalMinutes:0} min window",
+            AgentText.YoloMinutesWindow(duration.TotalMinutes.ToString("0", CultureInfo.CurrentCulture)),
             DateText.Format(authority.ExpiresAtUtc));
     }
 
@@ -4124,23 +4115,23 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     private static string SessionLifecycleName(SessionLifecycle lifecycle) =>
         lifecycle switch
         {
-            SessionLifecycle.Starting => "Starting",
-            SessionLifecycle.Active => "Running",
-            SessionLifecycle.Closing => "Closing",
-            SessionLifecycle.Closed => "Closed",
-            SessionLifecycle.Failed => "Failed",
+            SessionLifecycle.Starting => AgentText.SessionStarting,
+            SessionLifecycle.Active => AgentText.SessionRunning,
+            SessionLifecycle.Closing => AgentText.SessionClosing,
+            SessionLifecycle.Closed => AgentText.SessionClosed,
+            SessionLifecycle.Failed => AgentText.SessionFailed,
             _ => throw new ArgumentOutOfRangeException(nameof(lifecycle)),
         };
 
     private static string SessionHealthName(SessionHealth health) =>
         health switch
         {
-            SessionHealth.Starting => "Connecting",
-            SessionHealth.Healthy => "Healthy",
-            SessionHealth.Degraded => "Degraded",
-            SessionHealth.Unavailable => "Unavailable",
-            SessionHealth.Failed => "Not responding",
-            SessionHealth.Ended => "Ended",
+            SessionHealth.Starting => AgentText.SessionConnecting,
+            SessionHealth.Healthy => AgentText.SessionHealthy,
+            SessionHealth.Degraded => AgentText.SessionDegraded,
+            SessionHealth.Unavailable => CommonText.Unavailable,
+            SessionHealth.Failed => AgentText.SessionNotResponding,
+            SessionHealth.Ended => AgentText.SessionEnded,
             _ => throw new ArgumentOutOfRangeException(nameof(health)),
         };
 
@@ -4369,7 +4360,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     {
         var query = ModelSearch.Trim();
         var provider = SelectedProvider;
-        var providerName = provider?.Name ?? "Provider unavailable";
+        var providerName = provider?.Name ?? AgentText.ProviderUnavailableName;
         Replace(
             FilteredModels,
             Models
@@ -4612,7 +4603,7 @@ public sealed class AgentQueuedFollowUpViewModel : ObservableObject
 
     public bool IsSteering => Delivery == GovernedAgentFollowUpDelivery.Steering;
 
-    public string SteerLabel => IsSteering ? "Next" : "Steer";
+    public string SteerLabel => IsSteering ? AgentText.QueuedNextLabel : AgentText.QueuedSteerLabel;
 
     public bool IsEditing
     {

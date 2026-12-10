@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input.Platform;
 using Avalonia.Interactivity;
@@ -30,7 +31,7 @@ public sealed partial class GitOutputDialog : DialogWindow
     {
         try
         {
-            var destination = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions { Title = "Save Git Output", SuggestedFileName = "git-output.txt" });
+            var destination = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions { Title = GitText.OutputSavePickerTitle, SuggestedFileName = "git-output.txt" });
             if (destination is null)
             {
                 return;

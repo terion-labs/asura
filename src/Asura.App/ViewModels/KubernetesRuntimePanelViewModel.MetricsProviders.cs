@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -7,7 +8,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
 {
     private IReadOnlyList<KubernetesMetricsProviderOption> _prometheusProviders = [];
     private KubernetesMetricsProviderOption? _selectedPrometheusProvider;
-    private string _metricsProviderStatus = "Looking for an in-cluster metrics service.";
+    private string _metricsProviderStatus = KubernetesText.ProviderLooking;
     private Task? _providerDiscovery;
     private bool _providerDiscoverySucceeded;
     public IReadOnlyList<KubernetesMetricsProviderOption> PrometheusProviders
@@ -71,18 +72,18 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 {
                     SetProperty(ref _selectedPrometheusProvider, null, nameof(SelectedPrometheusProvider));
                     OnPropertyChanged(nameof(HasSelectedMetricsProvider));
-                    MetricsProviderStatus = "Choose a metrics service to allow usage and history queries.";
+                    MetricsProviderStatus = KubernetesText.ProviderChoose;
                 }
             }
             else
             {
                 SetProperty(ref _selectedPrometheusProvider, null, nameof(SelectedPrometheusProvider));
                 OnPropertyChanged(nameof(HasSelectedMetricsProvider));
-                MetricsProviderStatus = "No Prometheus or VictoriaMetrics query service found.";
+                MetricsProviderStatus = KubernetesText.ProviderNoneFound;
             }
         }
-        catch (OperationCanceledException) { if (!_disposed) { MetricsProviderStatus = "Metrics provider discovery canceled or timed out."; } }
-        catch (KubernetesRequestException exception) { if (!_disposed) { MetricsProviderStatus = exception.Code == KubernetesErrorCode.Forbidden ? "Metrics discovery requires service list and proxy access." : "Metrics service discovery is unavailable. Refresh to retry."; } }
+        catch (OperationCanceledException) { if (!_disposed) { MetricsProviderStatus = KubernetesText.ProviderDiscoveryCanceled; } }
+        catch (KubernetesRequestException exception) { if (!_disposed) { MetricsProviderStatus = exception.Code == KubernetesErrorCode.Forbidden ? KubernetesText.ProviderDiscoveryForbidden : KubernetesText.ProviderDiscoveryUnavailable; } }
     }
     internal static IReadOnlyList<KubernetesMetricsProviderOption> FindMetricsProviders(KubernetesResourceDocument service)
     {
@@ -118,6 +119,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
 
 public sealed record KubernetesMetricsProviderOption(KubernetesPrometheusService Service, bool Preferred, string Product = "Prometheus", string? ServiceUid = null)
 {
-    public string DisplayName => $"{Service.Namespace}/{Service.Service}:{Service.Port}"
-        + (Service.VictoriaMetricsTenant is { } tenant ? $" · tenant {tenant}" : "");
+    public string DisplayName => Service.VictoriaMetricsTenant is { } tenant
+        ? KubernetesText.ProviderWithTenant($"{Service.Namespace}/{Service.Service}:{Service.Port}", tenant)
+        : $"{Service.Namespace}/{Service.Service}:{Service.Port}";
 }

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -69,24 +70,24 @@ public sealed class NotificationSettingsViewModel : ObservableObject, IDisposabl
 
     public string AuthorizationLabel => Authorization switch
     {
-        NotificationAuthorization.Authorized => "Allowed",
-        NotificationAuthorization.Denied => "Turned off",
-        NotificationAuthorization.NotDetermined => "Not yet asked",
-        NotificationAuthorization.Unavailable => "Unavailable",
-        _ => "Unknown",
+        NotificationAuthorization.Authorized => SettingsText.NotificationsAllowed,
+        NotificationAuthorization.Denied => SettingsText.NotificationsTurnedOff,
+        NotificationAuthorization.NotDetermined => SettingsText.NotificationsNotYetAsked,
+        NotificationAuthorization.Unavailable => CommonText.Unavailable,
+        _ => CommonText.Unknown,
     };
 
     public string AuthorizationDetail => Authorization switch
     {
         NotificationAuthorization.Authorized =>
-            "The system shows Asura's notifications. How they look is set in System Settings.",
+            SettingsText.NotificationsAuthorizedDetail,
         NotificationAuthorization.Denied =>
-            "Notifications for Asura are turned off in System Settings, so none of the sources below can post. Attention marks inside Asura still appear.",
+            SettingsText.NotificationsDeniedDetail,
         NotificationAuthorization.NotDetermined =>
-            "The system asks for permission the first time Asura has something to tell you.",
+            SettingsText.NotificationsNotDeterminedDetail,
         NotificationAuthorization.Unavailable =>
-            "This system has no notification center Asura can post to. Attention marks inside Asura still appear.",
-        _ => "The system didn't say whether Asura may post notifications.",
+            SettingsText.NotificationsUnavailableDetail,
+        _ => SettingsText.NotificationsUnknownDetail,
     };
 
     public StatusTone AuthorizationTone => Authorization switch

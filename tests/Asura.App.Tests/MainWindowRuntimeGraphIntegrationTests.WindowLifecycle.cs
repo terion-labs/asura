@@ -69,7 +69,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
                 () => closes++),
             CancellationToken.None);
 
-        Assert.True(await coordinator.ConfirmDiscardPendingEditsAsync("Asura quits"));
+        Assert.True(await coordinator.ConfirmDiscardPendingEditsAsync(isQuitting: true));
         Assert.True(await coordinator.CloseForQuitAsync());
         Assert.True(await coordinator.CloseForQuitAsync());
 
@@ -115,17 +115,17 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
                 () => { }),
             CancellationToken.None);
 
-        Assert.False(await coordinator.ConfirmDiscardPendingEditsAsync("this window closes"));
+        Assert.False(await coordinator.ConfirmDiscardPendingEditsAsync(isQuitting: false));
         Assert.Equal(["Discard HTTP Authentication Changes?"], questions);
         Assert.True(editor.HasUnsavedAuthentication);
 
         answer = true;
-        Assert.True(await coordinator.ConfirmDiscardPendingEditsAsync("Asura quits"));
+        Assert.True(await coordinator.ConfirmDiscardPendingEditsAsync(isQuitting: true));
         Assert.Equal(2, questions.Count);
 
         // Once Settings is closed nothing on it is asked about.
         viewModel.HideSettings();
-        Assert.True(await coordinator.ConfirmDiscardPendingEditsAsync("Asura quits"));
+        Assert.True(await coordinator.ConfirmDiscardPendingEditsAsync(isQuitting: true));
         Assert.Equal(2, questions.Count);
     }
 

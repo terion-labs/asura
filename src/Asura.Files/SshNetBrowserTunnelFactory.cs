@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Renci.SshNet;
 
 namespace Asura.Files;
@@ -31,13 +32,13 @@ public sealed class SshNetBrowserTunnelFactory(
         if (connection.Endpoint is not ConnectionEndpoint.Ssh endpoint)
         {
             throw new InvalidOperationException(
-                $"“{connection.Name}” isn't an SSH connection, so the browser can't go through it.");
+                ConnectionsText.SshTunnelBrowserNotSsh(connection.Name));
         }
 
         if (string.IsNullOrWhiteSpace(endpoint.Username))
         {
             throw new InvalidOperationException(
-                "The SSH profile requires an explicit username to route a browser.");
+                ConnectionsText.SshTunnelBrowserUsernameRequired);
         }
 
         var ownedBuffers = new List<byte[]>();
@@ -82,10 +83,10 @@ public sealed class SshNetBrowserTunnelFactory(
                 {
                     null => null,
                     RemoteFileSessionErrorCode.HostKeyChanged =>
-                        "The SSH server host key changed. Review the connection before routing the browser.",
+                        ConnectionsText.SshTunnelBrowserHostKeyChanged,
                     RemoteFileSessionErrorCode.HostKeyStoreInvalid =>
-                        "The trusted SSH host-key store is unavailable or malformed.",
-                    _ => "The SSH server host key is not trusted. Review the connection before routing the browser.",
+                        ConnectionsText.SshTunnelHostKeyStoreInvalid,
+                    _ => ConnectionsText.SshTunnelBrowserHostKeyUntrusted,
                 };
                 eventArgs.CanTrust = decision.Trusted;
                 acceptedHostKey = decision.Trusted ? candidate.Identity : null;
@@ -101,7 +102,7 @@ public sealed class SshNetBrowserTunnelFactory(
             }
 
             var profileRouteIdentity = CreateProfileRouteIdentity(connection.Id, endpoint, acceptedHostKey
-                ?? throw new InvalidOperationException("The SSH server identity was not verified."));
+                ?? throw new InvalidOperationException(ConnectionsText.SshTunnelBrowserIdentityUnverified));
             var proxyCredentials = new WorkspaceNetworkProxyCredentials(
                 RandomNumberGenerator.GetHexString(16),
                 RandomNumberGenerator.GetHexString(64));
@@ -125,7 +126,7 @@ public sealed class SshNetBrowserTunnelFactory(
             TryDispose(client);
             DisposeAuthentication(ownedBuffers, ownedDisposables);
             throw new InvalidOperationException(
-                SshTunnelFailureText.Describe("the browser route", connection, exception),
+                SshTunnelFailureText.Describe(SshTunnelFailureText.BrowserRoute, connection, exception),
                 exception);
         }
         catch
@@ -178,7 +179,7 @@ public sealed class SshNetBrowserTunnelFactory(
                 if (identities.Length == 0)
                 {
                     throw new InvalidOperationException(
-                        "No SSH identity is available to route the browser.");
+                        ConnectionsText.SshTunnelBrowserNoIdentity);
                 }
 
                 return new PrivateKeyAuthenticationMethod(username, identities);
@@ -238,7 +239,7 @@ public sealed class SshNetBrowserTunnelFactory(
                 or SecretVaultErrorCode.UserCancelled
                 ? new OperationCanceledException(cancellationToken)
                 : new InvalidOperationException(
-                    $"Asura couldn't read the SSH credential from {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.");
+                    ConnectionsText.SshTunnelCredentialReadFailed(PlatformTerms.SecretStore));
         }
 
         using var material = ((SecretVaultResult<SecretMaterial>.Success)result).Value;

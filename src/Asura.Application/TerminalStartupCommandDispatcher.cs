@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -98,7 +99,7 @@ public sealed class TerminalStartupCommandDispatcher
                     correlationId,
                     batch.Count,
                     TerminalStartupCommandDispatchErrorCode.WriteOutcomeUnknown,
-                    "The terminal did not acknowledge the saved startup commands. Asura will retry the same idempotent batch.",
+                    TerminalText.StartupCommandsNotAcknowledged,
                     retryable: true)
                 .ConfigureAwait(false);
         }
@@ -121,7 +122,7 @@ public sealed class TerminalStartupCommandDispatcher
                     correlationId,
                     batch.Count,
                     TerminalStartupCommandDispatchErrorCode.WriteRejected,
-                    "The live terminal rejected the saved startup commands.",
+                    TerminalText.StartupCommandsRejected,
                     failure.Error.Retryable)
                 .ConfigureAwait(false);
         }
@@ -183,7 +184,7 @@ public sealed class TerminalStartupCommandDispatcher
             ? TerminalStartupCommandDispatchResult.Failure(
                 new TerminalStartupCommandDispatchError(
                     TerminalStartupCommandDispatchErrorCode.Cancelled,
-                    "Sending the saved startup commands was canceled.",
+                    TerminalText.StartupCommandsCanceled,
                     Retryable: true))
             : AuditFailure(commandsDelivered: false);
     }
@@ -231,8 +232,8 @@ public sealed class TerminalStartupCommandDispatcher
             new TerminalStartupCommandDispatchError(
                 TerminalStartupCommandDispatchErrorCode.AuditPersistenceFailure,
                 commandsDelivered
-                    ? "The startup commands were sent, but their audit outcome could not be persisted. They will not be sent again."
-                    : "The startup commands were not sent because the audit trail is unavailable.",
+                    ? TerminalText.StartupCommandsSentAuditFailed
+                    : TerminalText.StartupCommandsAuditUnavailable,
                 Retryable: !commandsDelivered),
             commandsDelivered);
 

@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using Asura.App.Controls;
+using Asura.App.Converters;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -41,30 +42,30 @@ public sealed record NetworkCredentialOption(
 {
     public string DisplayName => State switch
     {
-        NetworkCredentialOptionState.None => "No stored credential",
-        NetworkCredentialOptionState.Prompt => "Prompt on each connection",
+        NetworkCredentialOptionState.None => ConnectionsText.NoStoredCredentialOption,
+        NetworkCredentialOptionState.Prompt => ConnectionsText.PromptOnEachConnectionOption,
         NetworkCredentialOptionState.Available => $"{Label} · {KindLabel}",
-        NetworkCredentialOptionState.Pending => $"{Label} · Ready to store",
-        NetworkCredentialOptionState.Unavailable => "Credential unavailable",
+        NetworkCredentialOptionState.Pending => ConnectionsText.CredentialOptionPending(Label),
+        NetworkCredentialOptionState.Unavailable => ConnectionsText.CredentialUnavailableOption,
         NetworkCredentialOptionState.MetadataUnavailable =>
-            "Credential metadata unavailable",
-        NetworkCredentialOptionState.Loading => "Checking stored credential…",
+            ConnectionsText.CredentialMetadataUnavailableOption,
+        NetworkCredentialOptionState.Loading => ConnectionsText.CheckingStoredCredentialOption,
         _ => throw new ArgumentOutOfRangeException(nameof(State), State, null),
     };
 
     public string Detail => State switch
     {
-        NetworkCredentialOptionState.None => "Don't use a credential for this field.",
+        NetworkCredentialOptionState.None => ConnectionsText.NoCredentialDetail,
         NetworkCredentialOptionState.Prompt =>
-            "The password is used for that connection only and isn't stored.",
+            ConnectionsText.PromptCredentialDetail,
         NetworkCredentialOptionState.Available =>
-            $"{KindLabel} · {PersistenceLabel} · Updated {UpdatedLabel}",
+            ConnectionsText.CredentialAvailableDetail(KindLabel, PersistenceLabel, UpdatedLabel),
         NetworkCredentialOptionState.Pending =>
-            $"{KindLabel} · Stored when the route is saved",
-        NetworkCredentialOptionState.Unavailable => "Missing",
-        NetworkCredentialOptionState.MetadataUnavailable => "Details unavailable",
+            ConnectionsText.CredentialPendingDetail(KindLabel),
+        NetworkCredentialOptionState.Unavailable => ConnectionsText.CredentialMissingDetail,
+        NetworkCredentialOptionState.MetadataUnavailable => ConnectionsText.CredentialDetailsUnavailableDetail,
         NetworkCredentialOptionState.Loading =>
-            $"Reading this route's credentials from {PlatformTerms.SecretStore}…",
+            ConnectionsText.ReadingRouteCredentialsDetail(PlatformTerms.SecretStore),
         _ => throw new ArgumentOutOfRangeException(nameof(State), State, null),
     };
 
@@ -76,9 +77,9 @@ public sealed record NetworkCredentialOption(
     public string? Problem => State switch
     {
         NetworkCredentialOptionState.Unavailable =>
-            $"This credential is no longer in {PlatformTerms.SecretStore}. Choose another one or add a new one.",
+            ConnectionsText.CredentialNoLongerInStore(PlatformTerms.SecretStore),
         NetworkCredentialOptionState.MetadataUnavailable =>
-            $"{PlatformTerms.SecretStore} couldn't provide details for this credential.",
+            ConnectionsText.CredentialDetailsUnavailableProblem(PlatformTerms.SecretStore),
         _ => null,
     };
 
@@ -89,22 +90,22 @@ public sealed record NetworkCredentialOption(
 
     private string KindLabel => Kind switch
     {
-        SecretKind.ApiKey => "API key",
-        SecretKind.PrivateKey => "Private key",
-        SecretKind.Other => "Configuration",
-        null => "Credential",
-        _ => Kind.Value.ToString(),
+        SecretKind.ApiKey => ConnectionsText.CredentialKindApiKey,
+        SecretKind.PrivateKey => ConnectionsText.CredentialKindPrivateKey,
+        SecretKind.Other => ConnectionsText.CredentialKindConfiguration,
+        null => ConnectionsText.CredentialKindCredential,
+        _ => EnumLabels.For(Kind.Value) ?? Kind.Value.ToString(),
     };
 
     private string PersistenceLabel => Persistence switch
     {
-        SecretVaultPersistenceKind.PassphraseProtectedPersistent => "Passphrase-protected vault",
+        SecretVaultPersistenceKind.PassphraseProtectedPersistent => ConnectionsText.CredentialStoragePassphraseVault,
         SecretVaultPersistenceKind.OsProtectedPersistent => PlatformTerms.SecretStore,
-        SecretVaultPersistenceKind.MemoryOnly => "This session",
-        _ => "Storage unavailable",
+        SecretVaultPersistenceKind.MemoryOnly => ConnectionsText.CredentialStorageThisSession,
+        _ => ConnectionsText.CredentialStorageUnavailable,
     };
 
-    private string UpdatedLabel => DateText.Format(UpdatedAt, "unknown");
+    private string UpdatedLabel => DateText.Format(UpdatedAt, ConnectionsText.CredentialUpdatedUnknown);
 }
 
 /// <summary>
@@ -151,11 +152,11 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
     {
         KindOptions =
         [
-            new(NetworkConnectionKind.Proxy, "Proxy", "SOCKS5, HTTP, or HTTPS proxy."),
-            new(NetworkConnectionKind.WireGuard, "WireGuard", $"WireGuard client configuration stored in {PlatformTerms.SecretStore}."),
-            new(NetworkConnectionKind.OpenVpn, "OpenVPN", $"OpenVPN client profile stored in {PlatformTerms.SecretStore}."),
-            new(NetworkConnectionKind.AnyConnect, "AnyConnect", "Cisco AnyConnect-compatible gateway through OpenConnect."),
-            new(NetworkConnectionKind.Tailscale, "Tailscale", "Tailscale exit node for workspace traffic."),
+            new(NetworkConnectionKind.Proxy, ConnectionsText.RouteKindProxy, ConnectionsText.RouteKindProxyDescription),
+            new(NetworkConnectionKind.WireGuard, "WireGuard", ConnectionsText.RouteKindWireGuardDescription(PlatformTerms.SecretStore)),
+            new(NetworkConnectionKind.OpenVpn, "OpenVPN", ConnectionsText.RouteKindOpenVpnDescription(PlatformTerms.SecretStore)),
+            new(NetworkConnectionKind.AnyConnect, "AnyConnect", ConnectionsText.RouteKindAnyConnectDescription),
+            new(NetworkConnectionKind.Tailscale, "Tailscale", ConnectionsText.RouteKindTailscaleDescription),
         ];
         ProxyProtocolOptions =
         [
@@ -166,7 +167,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
         _id = profile?.Id ?? NetworkConnectionId.New();
         _expectedRevision = expectedRevision;
-        _name = profile?.Name ?? "New route";
+        _name = profile?.Name ?? ConnectionsText.NewRouteDefaultName;
         _selectedKind = KindOptions.Single(option =>
             option.Kind == (profile?.ConnectionKind ?? NetworkConnectionKind.Proxy));
         _selectedProxyProtocol = ProxyProtocolOptions[0];
@@ -192,7 +193,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
     public bool IsNew => ExpectedRevision is null;
 
-    public string EditorTitle => IsNew ? "New Route" : "Edit Route";
+    public string EditorTitle => IsNew ? ConnectionsText.NewRouteTitle : ConnectionsText.EditRouteTitle;
 
     /// <summary>
     /// Whether the draft for one credential slot is open. It opens from the
@@ -352,8 +353,8 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
     public bool IsTailscale => SelectedKind.Kind == NetworkConnectionKind.Tailscale;
 
     public string ConfigurationSecretLabel => IsWireGuard
-        ? "WireGuard configuration credential"
-        : "OpenVPN profile credential";
+        ? ConnectionsText.WireGuardConfigurationCredentialLabel
+        : ConnectionsText.OpenVpnProfileCredentialLabel;
 
     public IReadOnlyList<NetworkCredentialOption> PasswordCredentialOptions =>
         _passwordCredentialOptions;
@@ -427,12 +428,12 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
     public bool CanSave => IsDirty && IsValid;
 
-    public string StatusLabel => IsValid ? "Valid" : "Needs attention";
+    public string StatusLabel => IsValid ? ConnectionsText.RouteStatusValid : CommonText.NeedsAttention;
 
     public bool HasValidationError => !IsValid;
 
     public string ValidationMessage => TryBuild(out _, out var error)
-        ? "The route’s settings are valid."
+        ? ConnectionsText.RouteSettingsValid
         : error;
 
     /// <summary>
@@ -609,24 +610,22 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
         return (exception as ArgumentException)?.ParamName switch
         {
-            "name" => (nameof(Name), "Enter a name for this route."),
-            "port" => (nameof(Port), "Enter a proxy port between 1 and 65535."),
+            "name" => (nameof(Name), ConnectionsText.RouteNameRequired),
+            "port" => (nameof(Port), ConnectionsText.ProxyPortInvalid),
             "gateway" => (nameof(Gateway), GatewayMessage),
             "controlServer" => (nameof(ControlServer), ControlServerMessage),
-            "exitNode" => (nameof(ExitNode), "Enter the exit node’s name or address."),
-            "passwordSecret" => (nameof(Username), "A password needs a username. Enter the username, or remove the password."),
+            "exitNode" => (nameof(ExitNode), ConnectionsText.ExitNodeRequired),
+            "passwordSecret" => (nameof(Username), ConnectionsText.PasswordNeedsUsername),
             "value" when SelectedKind.Kind == NetworkConnectionKind.Proxy && !IsUsableHost(Host) =>
-                (nameof(Host), "Enter the proxy’s host name or IP address, without spaces, slashes, or a scheme such as http://."),
-            "value" => (null, "Remove line breaks and other control characters from the route’s settings."),
-            _ => (null, "Asura can’t use these route settings. Check each field, then try again."),
+                (nameof(Host), ConnectionsText.ProxyHostInvalid),
+            "value" => (null, ConnectionsText.RouteSettingsControlCharacters),
+            _ => (null, ConnectionsText.RouteSettingsUnusable),
         };
     }
 
-    private const string GatewayMessage =
-        "Enter the gateway as a complete HTTPS address, such as https://vpn.example.com.";
+    private static string GatewayMessage => ConnectionsText.GatewayInvalid;
 
-    private const string ControlServerMessage =
-        "Enter the control server as a complete HTTPS address, such as https://login.example.com, or leave it empty.";
+    private static string ControlServerMessage => ConnectionsText.ControlServerInvalid;
 
     /// <summary>Mirrors Core's proxy host check, so its refusal can name the field.</summary>
     private static bool IsUsableHost(string host)
@@ -646,9 +645,9 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
             Optional(Username),
             OptionalSecret(PasswordSecretReference)),
         NetworkConnectionKind.WireGuard => new NetworkConnectionConfiguration.WireGuard(
-            RequiredSecret(ConfigurationSecretReference, "WireGuard configuration credential")),
+            RequiredSecret(ConfigurationSecretReference, ConnectionsText.WireGuardConfigurationReferenceRequired)),
         NetworkConnectionKind.OpenVpn => new NetworkConnectionConfiguration.OpenVpn(
-            RequiredSecret(ConfigurationSecretReference, "OpenVPN profile credential"),
+            RequiredSecret(ConfigurationSecretReference, ConnectionsText.OpenVpnProfileReferenceRequired),
             Optional(Username),
             OptionalSecret(PasswordSecretReference)),
         NetworkConnectionKind.AnyConnect => new NetworkConnectionConfiguration.AnyConnect(
@@ -672,7 +671,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
             System.Globalization.CultureInfo.InvariantCulture,
             out var port))
         {
-            throw InvalidField.Exception(nameof(Port), "Enter a proxy port between 1 and 65535.");
+            throw InvalidField.Exception(nameof(Port), ConnectionsText.ProxyPortInvalid);
         }
 
         return port;
@@ -770,9 +769,9 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
     private static SecretRef? OptionalSecret(string value) =>
         Optional(value) is { } reference ? new SecretRef(reference) : null;
 
-    private static SecretRef RequiredSecret(string value, string label) =>
+    private static SecretRef RequiredSecret(string value, string requiredMessage) =>
         new(string.IsNullOrWhiteSpace(value)
-            ? throw InvalidField.Exception(nameof(ConfigurationSecretReference), $"Enter the {label} reference.")
+            ? throw InvalidField.Exception(nameof(ConfigurationSecretReference), requiredMessage)
             : value.Trim());
 
     private static Uri? OptionalUri(string value) =>
@@ -872,7 +871,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
     private static NetworkCredentialOption NoCredential() => new(
         null,
-        "No stored credential",
+        ConnectionsText.NoStoredCredentialOption,
         null,
         SecretVaultPersistenceKind.None,
         null,
@@ -880,7 +879,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
 
     private static NetworkCredentialOption PromptForPassword() => new(
         null,
-        "Prompt on each connection",
+        ConnectionsText.PromptOnEachConnectionOption,
         SecretKind.Password,
         SecretVaultPersistenceKind.None,
         null,

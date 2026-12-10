@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.EmbeddedTerminalSessionView"
     x:DataType="vm:TerminalRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -9,7 +10,7 @@
     xmlns:icons="using:FluentIcons.Avalonia"
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
-    AutomationProperties.Name="Container shell">
+    AutomationProperties.Name="{x:Static v:TerminalText.ContainerShellName}">
   <!-- The panel material behind this view is the chrome's translucent surface;
        painting the shell background here made every embedded terminal opaque
        regardless of the appearance settings. -->
@@ -70,8 +71,8 @@
         </controls:SurfaceCard>
         <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ReconnectStatus}" IsVisible="{Binding IsReconnecting}" />
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-          <Button Classes="PrimaryButton" Click="OnProceedWithoutContinuityClick" Content="Proceed Without Continuity" IsVisible="{Binding CanProceedWithoutContinuity}" />
-          <Button Classes="SecondaryButton" Click="OnRetryConnectionClick" Content="Retry Connection" IsVisible="{Binding CanRetry}" />
+          <Button Classes="PrimaryButton" Click="OnProceedWithoutContinuityClick" Content="{x:Static v:TerminalText.ProceedWithoutContinuity}" IsVisible="{Binding CanProceedWithoutContinuity}" />
+          <Button Classes="SecondaryButton" Click="OnRetryConnectionClick" Content="{x:Static v:TerminalText.RetryConnection}" IsVisible="{Binding CanRetry}" />
           <Button Classes="TextButton" Click="OnCancelReconnectClick" Content="{Binding CancelConnectionLabel}" IsVisible="{Binding CanCancelConnection}" />
         </StackPanel>
       </StackPanel>

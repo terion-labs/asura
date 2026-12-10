@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.McpServerTrustConfirmationDialog"
     x:DataType="vm:McpServerTrustReview"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:ac="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -16,31 +18,31 @@
        cannot trust a server nobody reviewed. -->
   <controls:DialogShell
       Chrome="Utility"
-      Title="Trust These MCP Server Changes?"
-      Subtitle="{Binding ServerName, StringFormat={}Review the changes to “{0}” before saving.}">
+      Title="{x:Static v:AgentText.McpTrustTitle}"
+      Subtitle="{Binding ServerName, Converter={x:Static ac:AgentTextConverters.McpTrustSubtitle}}">
     <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
 
       <controls:Callout
           Tone="Warning"
           Glyph="Warning"
           IsVisible="{Binding IsStdio}"
-          Title="Run a local server"
-          Text="Asura will run this executable and pass the selected environment variables."
-          Footnote="Review the executable, arguments, and variable names before allowing it." />
+          Title="{x:Static v:AgentText.McpTrustLocalTitle}"
+          Text="{x:Static v:AgentText.McpTrustLocalText}"
+          Footnote="{x:Static v:AgentText.McpTrustLocalFootnote}" />
 
       <controls:Callout
           Tone="Warning"
           Glyph="Warning"
           IsVisible="{Binding IsStreamableHttp}"
-          Title="Connect to a remote server"
-          Text="Asura will connect to this address and send the selected HTTP headers."
-          Footnote="Review the address and header names before allowing it." />
+          Title="{x:Static v:AgentText.McpTrustRemoteTitle}"
+          Text="{x:Static v:AgentText.McpTrustRemoteText}"
+          Footnote="{x:Static v:AgentText.McpTrustRemoteFootnote}" />
 
       <controls:SurfaceCard
           Padding="{DynamicResource ShellCardPaddingCompact}"
           IsVisible="{Binding IsStdio}">
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-          <TextBlock Classes="Headline" Text="Changes" />
+          <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpTrustChangesHeading}" />
           <ItemsControl ItemsSource="{Binding Changes}">
             <ItemsControl.ItemTemplate>
               <DataTemplate>
@@ -53,27 +55,27 @@
 
       <controls:SurfaceCard Padding="{DynamicResource ShellCardPaddingCompact}">
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-          <TextBlock Classes="Headline" Text="Direct launch" />
+          <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpTrustDirectLaunch}" />
           <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Eyebrow" Text="Executable" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:AgentText.McpExecutableLabel}" />
             <TextBox
                 IsReadOnly="True"
                 Text="{Binding Executable}"
-                AutomationProperties.Name="Trusted MCP executable" />
+                AutomationProperties.Name="{x:Static v:AgentText.McpTrustExecutableName}" />
           </StackPanel>
           <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Eyebrow" Text="Working directory" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:AgentText.McpWorkingDirectoryLabel}" />
             <TextBox
                 IsReadOnly="True"
                 Text="{Binding WorkingDirectory}"
-                AutomationProperties.Name="Trusted MCP working directory" />
+                AutomationProperties.Name="{x:Static v:AgentText.McpTrustWorkingDirectoryName}" />
           </StackPanel>
-          <TextBlock Classes="Eyebrow" Margin="{controls:Inset Top=Xs}" Text="Ordered arguments" />
+          <TextBlock Classes="Eyebrow" Margin="{controls:Inset Top=Xs}" Text="{x:Static v:AgentText.McpArgumentsHeading}" />
           <TextBlock
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               IsVisible="{Binding HasNoArguments}"
-              Text="No arguments" />
+              Text="{x:Static v:AgentText.McpTrustNoArguments}" />
           <ItemsControl ItemsSource="{Binding Arguments}" IsVisible="{Binding HasArguments}">
             <ItemsControl.ItemTemplate>
               <DataTemplate>
@@ -91,20 +93,20 @@
           Padding="{DynamicResource ShellCardPaddingCompact}"
           IsVisible="{Binding IsStreamableHttp}">
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-          <TextBlock Classes="Headline" Text="Remote endpoint" />
+          <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpTrustRemoteEndpoint}" />
           <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Eyebrow" Text="Endpoint" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:AgentText.McpTrustEndpointLabel}" />
             <TextBox
                 IsReadOnly="True"
                 Text="{Binding Endpoint}"
-                AutomationProperties.Name="Trusted MCP Streamable HTTP endpoint" />
+                AutomationProperties.Name="{x:Static v:AgentText.McpTrustEndpointName}" />
           </StackPanel>
           <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Eyebrow" Text="Transport security" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:AgentText.McpTrustTransportSecurityLabel}" />
             <TextBlock
                 Text="{Binding TransportSecurity}"
                 TextWrapping="Wrap"
-                AutomationProperties.Name="Trusted MCP transport security" />
+                AutomationProperties.Name="{x:Static v:AgentText.McpTrustTransportSecurityName}" />
           </StackPanel>
         </StackPanel>
       </controls:SurfaceCard>
@@ -112,17 +114,17 @@
       <controls:SurfaceCard Padding="{DynamicResource ShellCardPaddingCompact}">
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
           <StackPanel IsVisible="{Binding IsStdio}" Spacing="{DynamicResource ShellSpaceSm}">
-            <TextBlock Classes="Headline" Text="Environment credentials" />
+            <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpTrustEnvironmentCredentials}" />
             <TextBlock
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding HasNoEnvironment}"
-                Text="No environment bindings" />
+                Text="{x:Static v:AgentText.McpTrustNoEnvironmentBindings}" />
             <TextBlock
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding HasEnvironment}"
-                Text="Credential values are never shown."
+                Text="{x:Static v:AgentText.McpTrustCredentialValuesHidden}"
                 TextWrapping="Wrap" />
             <ItemsControl ItemsSource="{Binding Environment}" IsVisible="{Binding HasEnvironment}">
               <ItemsControl.ItemTemplate>
@@ -142,7 +144,7 @@
                         <TextBlock
                             Classes="Muted"
                             FontSize="{DynamicResource ShellSecondaryFontSize}"
-                            Text="{Binding ReferenceValue, StringFormat={}Credential · {0}}"
+                            Text="{Binding ReferenceValue, Converter={x:Static ac:AgentTextConverters.McpTrustCredentialReference}}"
                             TextWrapping="Wrap" />
                         <TextBlock
                             Text="{Binding MetadataSummary}"
@@ -160,17 +162,17 @@
             </ItemsControl>
           </StackPanel>
           <StackPanel IsVisible="{Binding IsStreamableHttp}" Spacing="{DynamicResource ShellSpaceSm}">
-            <TextBlock Classes="Headline" Text="HTTP header credentials" />
+            <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpTrustHeaderCredentials}" />
             <TextBlock
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding HasNoHttpHeaders}"
-                Text="No secret HTTP headers" />
+                Text="{x:Static v:AgentText.McpTrustNoHeaders}" />
             <TextBlock
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding HasHttpHeaders}"
-                Text="Header values are never shown."
+                Text="{x:Static v:AgentText.McpTrustHeaderValuesHidden}"
                 TextWrapping="Wrap" />
             <ItemsControl ItemsSource="{Binding HttpHeaders}" IsVisible="{Binding HasHttpHeaders}">
               <ItemsControl.ItemTemplate>
@@ -190,7 +192,7 @@
                         <TextBlock
                             Classes="Muted"
                             FontSize="{DynamicResource ShellSecondaryFontSize}"
-                            Text="{Binding ReferenceValue, StringFormat={}Credential · {0}}"
+                            Text="{Binding ReferenceValue, Converter={x:Static ac:AgentTextConverters.McpTrustCredentialReference}}"
                             TextWrapping="Wrap" />
                         <TextBlock
                             Text="{Binding MetadataSummary}"
@@ -207,12 +209,12 @@
               </ItemsControl.ItemTemplate>
             </ItemsControl>
           </StackPanel>
-          <TextBlock Classes="Headline" Margin="{controls:Inset Top=Xs}" Text="Enabled tools" />
+          <TextBlock Classes="Headline" Margin="{controls:Inset Top=Xs}" Text="{x:Static v:AgentText.McpEnabledToolsHeading}" />
           <TextBlock
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               IsVisible="{Binding HasNoEnabledTools}"
-              Text="No tools enabled" />
+              Text="{x:Static v:AgentText.McpTrustNoToolsEnabled}" />
           <ItemsControl ItemsSource="{Binding EnabledTools}" IsVisible="{Binding HasEnabledTools}">
             <ItemsControl.ItemTemplate>
               <DataTemplate>
@@ -226,10 +228,10 @@
       <CheckBox
           x:Name="Acknowledgement"
           Click="OnAcknowledgementChanged"
-          AutomationProperties.Name="I reviewed this MCP server, its credentials, and enabled tools"
-          AutomationProperties.HelpText="Required before saving these MCP server changes">
+          AutomationProperties.Name="{x:Static v:AgentText.McpTrustAcknowledgeName}"
+          AutomationProperties.HelpText="{x:Static v:AgentText.McpTrustAcknowledgeHelp}">
         <TextBlock
-            Text="I reviewed this server, its credentials, and enabled tools."
+            Text="{x:Static v:AgentText.McpTrustAcknowledgeText}"
             TextWrapping="Wrap" />
       </CheckBox>
     </StackPanel>
@@ -239,16 +241,16 @@
         <Button
             Classes="SecondaryButton"
             Click="OnCancelClick"
-            Content="Cancel"
+            Content="{x:Static v:CommonText.Cancel}"
             IsCancel="True"
-            AutomationProperties.Name="Cancel MCP trust confirmation" />
+            AutomationProperties.Name="{x:Static v:AgentText.McpTrustCancelName}" />
         <Button
             x:Name="ConfirmButton"
             Classes="PrimaryButton"
             Click="OnConfirmClick"
-            Content="Trust and Save"
+            Content="{x:Static v:AgentText.McpTrustSaveButton}"
             IsEnabled="False"
-            AutomationProperties.Name="Trust and save MCP server changes" />
+            AutomationProperties.Name="{x:Static v:AgentText.McpTrustSaveName}" />
       </StackPanel>
     </controls:DialogShell.Footer>
   </controls:DialogShell>

@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Runtime.InteropServices;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Desktop;
 
@@ -94,7 +95,7 @@ internal sealed class LinuxX11GlobalHotkeyService : IGlobalHotkeyService
                 return Failure(
                     GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                     "global_hotkey_invalid_gesture",
-                    "The window system can't use this shortcut as a global shortcut. Choose another one.");
+                    TerminalText.ShortcutX11NotGlobal);
             }
 
             var loopResult = TryGetLoop();
@@ -295,11 +296,11 @@ internal sealed class LinuxX11GlobalHotkeyService : IGlobalHotkeyService
             BadAccess => Failure(
                 GlobalHotkeyRegistrationErrorCode.Conflict,
                 "global_hotkey_conflict",
-                "Another app already uses this shortcut."),
+                TerminalText.ShortcutInUse),
             BadValue => Failure(
                 GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                 "global_hotkey_invalid_gesture",
-                "The window system didn't accept this shortcut. Choose another one."),
+                TerminalText.ShortcutX11Rejected),
             _ => UnexpectedRegistrationFailure(errorCode),
         };
 
@@ -319,7 +320,7 @@ internal sealed class LinuxX11GlobalHotkeyService : IGlobalHotkeyService
     private static GlobalHotkeyRegistrationResult NativeFailure() => Failure(
         GlobalHotkeyRegistrationErrorCode.NativeFailure,
         "global_hotkey_native_failure",
-        "The window system didn't accept this shortcut. Try again, or choose another one.");
+        TerminalText.ShortcutX11RejectedRetry);
 
     private static GlobalHotkeyRegistrationResult Failure(
         GlobalHotkeyRegistrationErrorCode code,

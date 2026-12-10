@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Git;
 
 public sealed partial class GitRepositoryClient
@@ -20,15 +22,15 @@ public sealed partial class GitRepositoryClient
         var fields = Value(result).Text.Split('\n');
         var status = fields[0] switch
         {
-            "G" => "Signature valid",
-            "U" => "Signature valid; key trust unknown",
-            "B" => "Signature invalid",
-            "X" => "Signature expired",
-            "Y" => "Signing key expired",
-            "R" => "Signing key revoked",
-            "E" => "Signature could not be verified",
-            "N" => "Not signed",
-            _ => "Signature status unavailable",
+            "G" => GitText.ClientSignatureValid,
+            "U" => GitText.ClientSignatureUntrusted,
+            "B" => GitText.ClientSignatureInvalid,
+            "X" => GitText.ClientSignatureExpired,
+            "Y" => GitText.ClientSigningKeyExpired,
+            "R" => GitText.ClientSigningKeyRevoked,
+            "E" => GitText.ClientSignatureUnverified,
+            "N" => GitText.ClientNotSigned,
+            _ => GitText.ClientSignatureUnavailable,
         };
         return new GitResult<GitSignature>.Success(new(status, fields.ElementAtOrDefault(1) ?? "",
             fields.ElementAtOrDefault(2) ?? "", fields.ElementAtOrDefault(3) ?? ""));

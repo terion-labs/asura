@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -88,7 +89,7 @@ public sealed partial class MainWindowViewModel
         if (source.IsolationBinding is not null)
         {
             SetError(
-                "Open tabs and panels can't move between workspaces that are isolated differently. Open the item again in the other workspace.");
+                WorkspacesText.TransferIsolationMismatch);
             return false;
         }
 
@@ -98,7 +99,7 @@ public sealed partial class MainWindowViewModel
         if (destination?.ActiveTab is not { } launcher)
         {
             SetError(window.OperationError
-                ?? "The new window couldn't open a workspace for the tab. Try again.");
+                ?? WorkspacesText.NewWindowWorkspaceFailed);
             return false;
         }
 
@@ -167,7 +168,7 @@ public sealed partial class MainWindowViewModel
             || source.Tabs.Count <= 1
             || !ReferenceEquals(window.RuntimeWorkspace, destination))
         {
-            SetError("The workspace changed before the tab could move to the new window.");
+            SetError(WorkspacesText.TabWindowWorkspaceChanged);
             return false;
         }
 
@@ -190,7 +191,7 @@ public sealed partial class MainWindowViewModel
             || sourceBefore.Workspace.Tabs.SingleOrDefault(
                 tab => tab.Id == movedTab.Id) is not { } movedGraph)
         {
-            SetError("The workspaces changed while the tab was moving, so it stayed where it was. Try moving it again.");
+            SetError(WorkspacesText.TabStayedWorkspacesChanged);
             return false;
         }
 
@@ -266,7 +267,7 @@ public sealed partial class MainWindowViewModel
 
                 window.TrackRecentSessions(movedTab.Panels);
                 WorkspaceTransferStatus =
-                    $"Moved tab “{movedTab.Title}” from “{source.Name}” to a new window.";
+                    WorkspacesText.TabMovedToNewWindow(movedTab.Title, source.Name);
                 Launcher.RefreshSearchResults();
                 window.Launcher.RefreshSearchResults();
             },

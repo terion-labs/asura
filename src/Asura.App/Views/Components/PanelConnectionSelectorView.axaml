@@ -3,7 +3,9 @@
     x:DataType="components:PanelConnectionSelectorView"
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
     xmlns:components="using:Asura.App.Views.Components"
@@ -20,7 +22,7 @@
       BorderBrush="{DynamicResource ShellBorderBrush}"
       BorderThickness="1"
       CornerRadius="{DynamicResource ShellControlCornerRadius}"
-      AutomationProperties.Name="{Binding SelectedLabel, ElementName=Root, StringFormat={}Connection: {0}}">
+      AutomationProperties.Name="{Binding SelectedLabel, ElementName=Root, Converter={x:Static converters:ConnectionsTextConverters.PanelConnectionSelector}}">
     <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
       <TextBlock
           VerticalAlignment="Center"
@@ -42,8 +44,8 @@
           <controls:SearchField
               x:Name="FilterBox"
               TextChanged="OnFilterTextChanged"
-              PlaceholderText="Filter connections"
-              AutomationProperties.Name="Filter saved connections" />
+              PlaceholderText="{x:Static v:ConnectionsText.PanelConnectionFilterPlaceholder}"
+              AutomationProperties.Name="{x:Static v:ConnectionsText.PanelConnectionFilterName}" />
           <ScrollViewer
               Grid.Row="1"
               MaxHeight="260"
@@ -62,7 +64,7 @@
                         BorderThickness="0"
                         Click="OnConnectionClick"
                         IsEnabled="{Binding CanOpen}"
-                        AutomationProperties.Name="{Binding Name, StringFormat={}Use connection {0}}">
+                        AutomationProperties.Name="{Binding Name, Converter={x:Static converters:ConnectionsTextConverters.UseConnection}}">
                       <controls:ListItem
                           Classes="MiddleTruncatedDetail"
                           Title="{Binding Name}"
@@ -83,7 +85,7 @@
                   Classes="Muted"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
                   IsVisible="{Binding HasNoMatches, ElementName=Root}"
-                  Text="No matching saved connections." />
+                  Text="{x:Static v:ConnectionsText.PanelConnectionNoMatches}" />
             </StackPanel>
           </ScrollViewer>
           <Border
@@ -96,10 +98,10 @@
                 HorizontalContentAlignment="Left"
                 Classes="TextButton"
                 Click="OnNewConnectionClick"
-                AutomationProperties.Name="Create and connect a new connection">
+                AutomationProperties.Name="{x:Static v:ConnectionsText.PanelConnectionNewButtonName}">
               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                 <icons:SymbolIcon VerticalAlignment="Center" FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Add" />
-                <TextBlock VerticalAlignment="Center" Text="New Connection…" />
+                <TextBlock VerticalAlignment="Center" Text="{x:Static v:ConnectionsText.NewConnectionEllipsis}" />
               </StackPanel>
             </Button>
           </Border>

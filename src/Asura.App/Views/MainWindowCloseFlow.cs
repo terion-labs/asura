@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Views;
 
@@ -50,7 +51,7 @@ internal static class MainWindowCloseFlow
 
             if (result is not CloseScopeResult.Completed completed)
             {
-                await showError("A session still needs your confirmation before it can close.");
+                await showError(ShellText.CloseNeedsConfirmation);
                 return false;
             }
 

@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -10,22 +11,39 @@ namespace Asura.App.ViewModels;
 /// </summary>
 internal static class LayoutPosition
 {
+    private enum Third
+    {
+        Before,
+        Middle,
+        After,
+    }
+
     public static string Describe(LayoutGrid grid, LayoutGridBounds bounds)
     {
         ArgumentNullException.ThrowIfNull(grid);
         ArgumentNullException.ThrowIfNull(bounds);
 
-        var horizontal = Third(bounds.Column, bounds.ColumnSpan, grid.Columns, "left", "right");
-        var vertical = Third(bounds.Row, bounds.RowSpan, grid.Rows, "top", "bottom");
-        var words = (vertical, horizontal) switch
+        var across = ThirdOf(bounds.Column, bounds.ColumnSpan, grid.Columns);
+        var down = ThirdOf(bounds.Row, bounds.RowSpan, grid.Rows);
+        return (down, across) switch
         {
-            (null, null) => "whole screen",
-            (null, { } across) => across,
-            ({ } down, null) => down,
-            ("middle", "middle") => "center",
-            ({ } down, { } across) => $"{down} {across}",
+            (null, null) => WorkspacesText.LayoutPositionWholeScreen,
+            (null, Third.Before) => WorkspacesText.LayoutPositionLeft,
+            (null, Third.Middle) => WorkspacesText.LayoutPositionMiddleColumn,
+            (null, _) => WorkspacesText.LayoutPositionRight,
+            (Third.Before, null) => WorkspacesText.LayoutPositionTop,
+            (Third.Middle, null) => WorkspacesText.LayoutPositionMiddleRow,
+            (_, null) => WorkspacesText.LayoutPositionBottom,
+            (Third.Before, Third.Before) => WorkspacesText.LayoutPositionTopLeft,
+            (Third.Before, Third.Middle) => WorkspacesText.LayoutPositionTopMiddle,
+            (Third.Before, _) => WorkspacesText.LayoutPositionTopRight,
+            (Third.Middle, Third.Before) => WorkspacesText.LayoutPositionMiddleLeft,
+            (Third.Middle, Third.Middle) => WorkspacesText.LayoutPositionCenter,
+            (Third.Middle, _) => WorkspacesText.LayoutPositionMiddleRight,
+            (_, Third.Before) => WorkspacesText.LayoutPositionBottomLeft,
+            (_, Third.Middle) => WorkspacesText.LayoutPositionBottomMiddle,
+            _ => WorkspacesText.LayoutPositionBottomRight,
         };
-        return string.Concat(char.ToUpperInvariant(words[0]).ToString(), words[1..]);
     }
 
     /// <summary>
@@ -33,7 +51,7 @@ internal static class LayoutPosition
     /// edge, or — touching neither — by which third its middle falls in.
     /// Null when the span covers the whole axis and so says nothing.
     /// </summary>
-    private static string? Third(int start, int span, int length, string before, string after)
+    private static Third? ThirdOf(int start, int span, int length)
     {
         var touchesStart = start <= 0;
         var touchesEnd = start + span >= length;
@@ -44,7 +62,7 @@ internal static class LayoutPosition
 
         if (touchesStart || touchesEnd)
         {
-            return touchesStart ? before : after;
+            return touchesStart ? Third.Before : Third.After;
         }
 
         // Compare in sixths to stay in integers: the middle of the span is
@@ -52,9 +70,9 @@ internal static class LayoutPosition
         var middle = (2 * start + span) * 3;
         if (middle < 2 * length)
         {
-            return before;
+            return Third.Before;
         }
 
-        return middle > 4 * length ? after : "middle";
+        return middle > 4 * length ? Third.After : Third.Middle;
     }
 }

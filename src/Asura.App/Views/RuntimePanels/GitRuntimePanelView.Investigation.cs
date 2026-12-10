@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Input.Platform;
@@ -40,8 +41,8 @@ public sealed partial class GitRuntimePanelView
         }
         var pattern = string.Equals(menu.Tag as string, "Extension", StringComparison.Ordinal) && System.IO.Path.GetExtension(path) is { Length: > 0 } extension
             ? "*" + extension : "/" + path;
-        var values = await ShowGitFormAsync("Ignore Working Files", "Add to .gitignore", "Append this pattern to .gitignore. Already tracked files remain tracked.",
-            new GitWorkflowField("pattern", "Ignore pattern", pattern));
+        var values = await ShowGitFormAsync(GitText.IgnoreFilesFormTitle, GitText.IgnoreFilesAction, GitText.IgnoreFilesFormDetail,
+            new GitWorkflowField("pattern", GitText.IgnorePatternField, pattern));
         if (values is not null)
         {
             await viewModel.RunRepositoryTaskAsync(new(GitRepositoryTask.IgnorePattern, values["pattern"]));
@@ -60,7 +61,7 @@ public sealed partial class GitRuntimePanelView
         if (ViewModel is { } viewModel && OwnerWindow is { } window && sender is MenuItem { DataContext: GitStashItem stash }
             && await viewModel.ReadStashPatchAsync(stash.Reference) is { } patch)
         {
-            await new GitOutputDialog("Stash Patch · " + stash.Reference, patch).ShowDialog(window);
+            await new GitOutputDialog(GitText.StashPatchTitle(stash.Reference), patch).ShowDialog(window);
         }
     }
 
@@ -81,7 +82,7 @@ public sealed partial class GitRuntimePanelView
         };
         if (path is null)
         {
-            var fields = await ShowGitFormAsync("File History", "Show History", "Follow one tracked file through renames.", new GitWorkflowField("path", "File path"));
+            var fields = await ShowGitFormAsync(GitText.FileHistoryFormTitle, GitText.FileHistoryAction, GitText.FileHistoryFormDetail, new GitWorkflowField("path", GitText.FilePathField));
             path = fields?.GetValueOrDefault("path");
         }
 
@@ -145,7 +146,7 @@ public sealed partial class GitRuntimePanelView
         {
             var destination = await window.StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
             {
-                Title = "Save Patch",
+                Title = GitText.SavePatchPickerTitle,
                 SuggestedFileName = fileName,
             });
             if (destination is null)
@@ -161,7 +162,7 @@ public sealed partial class GitRuntimePanelView
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or NotSupportedException)
         {
-            await Confirmations.Problem("The patch couldn’t be saved", FailureReason.Report("git.patch.save.failed", exception)).ShowDialog(window);
+            await Confirmations.Problem(GitText.SavePatchFailed, FailureReason.Report("git.patch.save.failed", exception)).ShowDialog(window);
         }
     }
 }

@@ -1,6 +1,7 @@
 using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -677,7 +678,7 @@ public sealed partial class DatabaseWorkspaceView : UserControl
             catch (Exception exception)
             {
                 panel.ReportInteractionError(
-                    $"Asura couldn’t copy the selected row. {FailureReason.Report("database.row.copy.failed", exception)}");
+                    DatabaseText.CopyRowFailed(FailureReason.Report("database.row.copy.failed", exception)));
             }
         }
     }

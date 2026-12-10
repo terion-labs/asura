@@ -27,13 +27,13 @@ public sealed record BrowserProfileItemViewModel(
     public string PersistenceLabel => Persistence switch
     {
         BrowserProfilePersistence.DurableMetadata =>
-            "Encrypted session, restored between runs",
+            BrowserText.PersistenceDurable,
         BrowserProfilePersistence.PrivateSession =>
-            "Private session, discarded when the panel closes",
-        _ => "Unsupported policy",
+            BrowserText.PersistencePrivate,
+        _ => BrowserText.PersistenceUnsupported,
     };
 
-    public string StateLabel => IsEnabled ? "Enabled" : "Disabled";
+    public string StateLabel => IsEnabled ? CommonText.Enabled : CommonText.Disabled;
 }
 
 /// <summary>
@@ -64,7 +64,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
     private bool _hasAuthentication;
     private bool _isSavingAuthentication;
     private string _stateText =
-        "Durable browser session data is encrypted between app runs.";
+        BrowserText.DurableDataEncrypted;
     private string? _operationStatus;
     private CancellationTokenSource? _clearCancellation;
 
@@ -83,12 +83,12 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         [
             new(
                 BrowserProfileSharing.Shared,
-                "Shared Across Workspaces",
-                "Legacy default panels share one encrypted browser session."),
+                BrowserText.SharingShared,
+                BrowserText.SharingSharedDescription),
             new(
                 BrowserProfileSharing.PerWorkspace,
-                "Separate by Workspace",
-                "Legacy default panels keep a separate encrypted browser session for each workspace."),
+                BrowserText.SharingPerWorkspace,
+                BrowserText.SharingPerWorkspaceDescription),
         ];
         CreateDurableCommand = new AsyncActionCommand(
             () => CreateProfileAsync(BrowserProfilePersistence.DurableMetadata),
@@ -469,7 +469,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             CreationError = FailureReason.Refusal(
                 "browser-profile.create.refused",
                 exception,
-                $"Enter a profile name of up to {BrowserProfileDefinition.MaximumNameLength} characters without line breaks, then create it again.");
+                BrowserText.ProfileNameInvalid(BrowserProfileDefinition.MaximumNameLength));
             return false;
         }
 
@@ -484,8 +484,8 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         }
 
         OperationStatus = persistence == BrowserProfilePersistence.PrivateSession
-            ? "Private browser profile created. Its session is discarded when its panel closes."
-            : "Browser profile created. Its session will be restored from encrypted storage.";
+            ? BrowserText.PrivateProfileCreated
+            : BrowserText.ProfileCreated;
         ApplyCatalog(_catalog.Snapshot);
         SelectedProfile = Profiles.Single(item => item.Id == definition.Id);
         NewProfileName = string.Empty;
@@ -504,7 +504,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             .SingleOrDefault(item => item.Value.Id == selected.Id);
         if (stored is null)
         {
-            OperationStatus = "That browser profile no longer exists.";
+            OperationStatus = BrowserText.ProfileGone;
             return;
         }
 
@@ -522,8 +522,8 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             CancellationToken.None);
         OperationStatus = result.IsSuccess
             ? profile.IsEnabled
-                ? "Browser profile disabled. Open panels keep their pinned revision."
-                : "Browser profile enabled for new panels."
+                ? BrowserText.ProfileDisabled
+                : BrowserText.ProfileEnabled
             : result.Error!.Message;
         if (result.IsSuccess)
         {
@@ -546,7 +546,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             selected.Revision,
             CancellationToken.None);
         OperationStatus = result.IsSuccess
-            ? "Browser profile metadata deleted. Open panels keep their pinned revision until they close."
+            ? BrowserText.ProfileDeleted
             : result.Error!.Message;
         if (result.IsSuccess)
         {
@@ -557,7 +557,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
                     authentication.PasswordSecret);
                 if (!removed)
                 {
-                    OperationStatus = $"The browser profile was deleted, but its old password couldn't be removed from {PlatformTerms.SecretStore}. Delete it in Settings › Security & Secrets.";
+                    OperationStatus = BrowserText.ProfileDeletedSecretKept(PlatformTerms.SecretStore);
                 }
             }
 
@@ -574,7 +574,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
 
         if (!TryParseAuthenticationPort(out var port))
         {
-            OperationStatus = "HTTP authentication port must be empty or a number from 1 to 65535.";
+            OperationStatus = BrowserText.AuthenticationPortInvalid;
             return;
         }
 
@@ -583,7 +583,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         var replacesPassword = !string.IsNullOrEmpty(password);
         if (current is null && !replacesPassword)
         {
-            OperationStatus = "Enter a password before attaching HTTP authentication.";
+            OperationStatus = BrowserText.AuthenticationPasswordRequired;
             return;
         }
 
@@ -591,7 +591,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         if (replacesPassword
             && passwordByteCount > BrowserHttpAuthentication.MaximumPasswordByteLength)
         {
-            OperationStatus = $"HTTP authentication passwords can't be longer than {BrowserHttpAuthentication.MaximumPasswordByteLength} UTF-8 bytes.";
+            OperationStatus = BrowserText.AuthenticationPasswordTooLong(BrowserHttpAuthentication.MaximumPasswordByteLength);
             return;
         }
 
@@ -601,7 +601,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         BrowserHttpAuthentication authentication;
         if (AuthenticationRoute is null)
         {
-            OperationStatus = "Select the network route authorized to use this password.";
+            OperationStatus = BrowserText.AuthenticationRouteRequired;
             return;
         }
         try
@@ -621,7 +621,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             OperationStatus = FailureReason.Refusal(
                 "browser-profile.authentication.refused",
                 exception,
-                "Asura can’t save the sign-in with these values. Check the host, port, realm, and user name, then save again.");
+                BrowserText.AuthenticationRefused);
             return;
         }
 
@@ -662,15 +662,15 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
 
             AuthenticationPassword = string.Empty;
             OperationStatus = current is null
-                ? $"HTTP authentication added. The password is stored only in {PlatformTerms.SecretStore}."
-                : "HTTP authentication updated. Open browser panels keep their pinned profile revision.";
+                ? BrowserText.AuthenticationAdded(PlatformTerms.SecretStore)
+                : BrowserText.AuthenticationUpdated;
             if (replacesPassword
                 && current is not null
                 && !await DeleteAuthenticationSecretAsync(
                     profile.Id,
                     current.PasswordSecret))
             {
-                OperationStatus = $"HTTP authentication was updated, but the previous password couldn't be removed from {PlatformTerms.SecretStore}. Delete it in Settings › Security & Secrets.";
+                OperationStatus = BrowserText.AuthenticationUpdatedSecretKept(PlatformTerms.SecretStore);
             }
 
             ApplyCatalog(_catalog.Snapshot);
@@ -711,13 +711,13 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             }
 
             AuthenticationPassword = string.Empty;
-            OperationStatus = "HTTP authentication detached from this profile.";
+            OperationStatus = BrowserText.AuthenticationDetached;
             if (_secretVault is not null
                 && !await DeleteAuthenticationSecretAsync(
                     profile.Id,
                     authentication.PasswordSecret))
             {
-                OperationStatus = $"HTTP authentication was removed, but its password couldn't be removed from {PlatformTerms.SecretStore}. Delete it in Settings › Security & Secrets.";
+                OperationStatus = BrowserText.AuthenticationRemovedSecretKept(PlatformTerms.SecretStore);
             }
 
             ApplyCatalog(_catalog.Snapshot);
@@ -747,7 +747,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         }
 
         stored = null!;
-        OperationStatus = "That browser profile no longer exists.";
+        OperationStatus = BrowserText.ProfileGone;
         return false;
     }
 
@@ -830,7 +830,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         AuthenticationHost = authentication?.Host ?? string.Empty;
         AuthenticationOriginScheme = authentication?.OriginScheme ?? "https";
         AuthenticationRoutes.Clear();
-        AuthenticationRoutes.Add(new("local", "Direct"));
+        AuthenticationRoutes.Add(new("local", BrowserText.RouteDirect));
         if (_catalog is not null)
         {
             // A browser profile is shared, so it can only sign in through a
@@ -841,12 +841,12 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
                     .SingleOrDefault(candidate => candidate.Value.Id == id)?.Value);
                 if (connection?.Endpoint is ConnectionEndpoint.Ssh)
                 {
-                    AuthenticationRoutes.Add(new(BrowserHttpAuthentication.SshRouteIdentity(connection), $"SSH · {connection.Name}"));
+                    AuthenticationRoutes.Add(new(BrowserHttpAuthentication.SshRouteIdentity(connection), BrowserText.RouteSsh(connection.Name)));
                 }
             }
             foreach (var stored in _catalog.Snapshot.VisibleIn(workspace: null).NetworkConnections)
             {
-                AuthenticationRoutes.Add(new(BrowserHttpAuthentication.NetworkRouteIdentity(stored.Value), $"Workspace network · {stored.Value.Name}"));
+                AuthenticationRoutes.Add(new(BrowserHttpAuthentication.NetworkRouteIdentity(stored.Value), BrowserText.RouteWorkspaceNetwork(stored.Value.Name)));
             }
         }
         var routeIdentity = authentication?.RouteIdentity ?? "local";
@@ -944,7 +944,7 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         var generation = ++_stateGeneration;
         if (_dataControl is null)
         {
-            StateText = "Clearing browser data isn’t available in this version of Asura.";
+            StateText = BrowserText.ClearDataUnavailable;
             return;
         }
 
@@ -952,8 +952,8 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
         {
             StateText = SelectedProfile?.Persistence
                 == BrowserProfilePersistence.PrivateSession
-                ? "Each private panel owns a different in-memory context. Close that panel to destroy its cookies, cache, and site data."
-                : "The built-in profile has one encrypted browser session per workspace. Settings won't issue a broad cross-workspace clear.";
+                ? BrowserText.PrivatePanelsOwnContext
+                : BrowserText.BuiltInProfilePerWorkspace;
             return;
         }
 
@@ -966,12 +966,12 @@ public sealed class BrowserProfileSettingsEditorViewModel : ObservableObject
             if (generation != _stateGeneration) { return; }
             StateText = state.HasData
                 ? BrowserText.ProfileDataState(state.ActiveContexts, state.ActiveLeases, state.StoredBytes)
-                : "No saved or active web data for this profile.";
+                : BrowserText.NoWebData;
         }
         catch (Exception error) when (error is InvalidOperationException or IOException or UnauthorizedAccessException)
         {
             if (generation != _stateGeneration) { return; }
-            StateText = "Saved browser data is kept while the browser is unavailable. Use Retry browser to recover it.";
+            StateText = BrowserText.DataKeptWhileUnavailable;
         }
     }
 

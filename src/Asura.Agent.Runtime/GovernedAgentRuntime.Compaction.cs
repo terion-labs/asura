@@ -1,6 +1,7 @@
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -24,7 +25,7 @@ public sealed partial class GovernedAgentRuntime
             if (!CanCompactConversationUnsafe() || !TryResumeStoppedConversationUnsafe())
             {
                 return new(false, "agent_compaction_unavailable",
-                    "Compaction needs an idle conversation with history to summarize.");
+                    AgentText.RuntimeCompactionNeedsIdle);
             }
 
             session = (_session ?? _restoredSession)!;
@@ -38,13 +39,13 @@ public sealed partial class GovernedAgentRuntime
             _snapshot = _snapshot with
             {
                 State = GovernedAgentState.StreamingProvider,
-                Status = "Compacting the conversation…",
+                Status = AgentText.RuntimeCompactingStatus,
             };
         }
 
         NotifyChanged();
         var outcome = new GovernedAgentCompactionResult(
-            false, "agent_compaction_failed", "The conversation could not be compacted. Try again.");
+            false, "agent_compaction_failed", AgentText.RuntimeCompactionFailedTryAgain);
         try
         {
             var result = await session.CompactManuallyAsync(compactor, operation.Token).ConfigureAwait(false);
@@ -62,11 +63,11 @@ public sealed partial class GovernedAgentRuntime
                 outcome = new(false,
                     result.ErrorCode is { } code ? StableCompactionCode(code) : "agent_compaction_failed",
                     result.ErrorCode == AgentCompactionErrorCode.Cancelled
-                        ? "Compaction canceled. Your conversation is unchanged."
+                        ? AgentText.RuntimeCompactionCanceledUnchanged
                         : CompactionFailureMessage(
-                            "The conversation could not be compacted.",
                             compactor,
-                            "Your conversation is unchanged."));
+                            AgentText.RuntimeCompactionFailedReasonUnchanged,
+                            AgentText.RuntimeCompactionFailedUnchanged));
                 return outcome;
             }
 
@@ -84,8 +85,8 @@ public sealed partial class GovernedAgentRuntime
             var saved = await SaveCheckpointCaptureAsync(
                 session.CaptureCheckpoint(), CancellationToken.None).ConfigureAwait(false);
             outcome = saved
-                ? new(true, "agent_compaction_completed", "Context compacted. Your chat history is preserved.")
-                : new(false, "agent_compaction_save_failed", "Context compacted, but the updated conversation could not be saved.");
+                ? new(true, "agent_compaction_completed", AgentText.RuntimeCompactionCompleted)
+                : new(false, "agent_compaction_save_failed", AgentText.RuntimeCompactionSaveFailed);
             return outcome;
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)

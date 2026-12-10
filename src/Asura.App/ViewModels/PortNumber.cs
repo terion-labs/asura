@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -10,7 +11,7 @@ namespace Asura.App.ViewModels;
 /// </summary>
 internal static class PortNumber
 {
-    public const string Requirement = "The port must be a number from 1 to 65535.";
+    public static string Requirement => ShellText.PortRequirement;
 
     public static bool TryParse(string? text, out int port) =>
         int.TryParse(text?.Trim(), NumberStyles.None, CultureInfo.InvariantCulture, out port)

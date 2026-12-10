@@ -1,5 +1,7 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -247,7 +249,7 @@ public sealed class WorkspaceTabPanelEditorViewModel : ObservableObject
         var options = layout.Definition?.Slots
             .Select((slot, index) => new WorkspaceLayoutSlotOption(
                 slot.Id,
-                $"Panel {index + 1} · {slot.Id.Value}",
+                WorkspacesText.LayoutSlotOption((index + 1).ToString(CultureInfo.CurrentCulture), slot.Id.Value),
                 true))
             .ToList()
             ?? [];

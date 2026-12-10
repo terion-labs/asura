@@ -12,6 +12,26 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Apply</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Auto" xml:space="preserve">
+    <value>Auto</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
   <data name="BlockingIssueCountOrNone" xml:space="preserve">
     <value>{count, plural, =0 {No blocking issues} one {# blocking issue} other {# blocking issues}}</value>
     <comment>A number of problems that stop an import, shown on its own. # is the number.</comment>
@@ -24,25 +44,177 @@
     <value>Cancel</value>
     <comment>Button that closes a dialog or sheet without doing anything.</comment>
   </data>
+  <data name="Canceled" xml:space="preserve">
+    <value>Canceled</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Choose" xml:space="preserve">
+    <value>Choose</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="ChooseEllipsis" xml:space="preserve">
+    <value>Choose…</value>
+    <comment>A button that opens a chooser.</comment>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Clear</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Confirm</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
   <data name="ConflictCountOrNone" xml:space="preserve">
     <value>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</value>
     <comment>A number of conflicts, shown on its own. # is the number.</comment>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>Connect</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
   </data>
   <data name="ConnectingTo" xml:space="preserve">
     <value>Connecting to {name}…</value>
     <comment>Progress text. {name} is the connection's name, such as production-api.</comment>
   </data>
+  <data name="Connection" xml:space="preserve">
+    <value>Connection</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Continue</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copy</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="CopyName" xml:space="preserve">
+    <value>Copy Name</value>
+    <comment>A menu item that copies the name of the selected item.</comment>
+  </data>
   <data name="CouldNotConnect" xml:space="preserve">
     <value>Couldn't connect to {name}.</value>
     <comment>Status line after a failed connection. {name} is the connection's name.</comment>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Created</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Custom</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>Cut</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Default</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
   </data>
   <data name="DeleteItemTitle" xml:space="preserve">
     <value>{kind, select, file {Delete File} folder {Delete Folder} other {Delete Item}}</value>
     <comment>Title of the dialog that confirms a deletion. Translate each branch; keep the keys file, folder and other.</comment>
   </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Disabled</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="DiscardChanges" xml:space="preserve">
+    <value>Discard Changes</value>
+    <comment>A button that throws away unsaved edits.</comment>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Disconnect</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>Dismiss</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
   <data name="Done" xml:space="preserve">
     <value>Done</value>
     <comment>Button that closes a sheet after its changes are applied.</comment>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>Duplicate</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="EditEllipsis" xml:space="preserve">
+    <value>Edit…</value>
+    <comment>A button or menu item that opens an editor.</comment>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Enabled</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Error</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Export</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="ExportEllipsis" xml:space="preserve">
+    <value>Export…</value>
+    <comment>A button or menu item that opens an export dialog.</comment>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>File</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Folder</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Forget" xml:space="preserve">
+    <value>Forget</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>History</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>Host</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Import</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="ImportEllipsis" xml:space="preserve">
+    <value>Import…</value>
+    <comment>A button or menu item that opens an import dialog.</comment>
   </data>
   <data name="ItemCount" xml:space="preserve">
     <value>{count, plural, =0 {No items} one {# item} other {# items}}</value>
@@ -56,13 +228,101 @@
     <value>{count, plural, one {# item} other {# items}}</value>
     <comment>A number of items, where zero reads “0 items”. # is the number.</comment>
   </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Kind</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Label" xml:space="preserve">
+    <value>Label</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
   <data name="LineNumber" xml:space="preserve">
     <value>Line {line, number}</value>
     <comment>Position in a text file, shown in a status bar.</comment>
   </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Loading</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="LoadingEllipsis" xml:space="preserve">
+    <value>Loading…</value>
+    <comment>Shown while content is loading.</comment>
+  </data>
+  <data name="Local" xml:space="preserve">
+    <value>Local</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Memory</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Message</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Modified" xml:space="preserve">
+    <value>Modified</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Namespace" xml:space="preserve">
+    <value>Namespace</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="NeedsAttention" xml:space="preserve">
+    <value>Needs attention</value>
+    <comment>State of an item that needs the person to act.</comment>
+  </data>
   <data name="NewItemCountInSentence" xml:space="preserve">
     <value>{count, plural, =0 {no new items} one {# new item} other {# new items}}</value>
     <comment>A number of items added by an import, inside a sentence. # is the number.</comment>
+  </data>
+  <data name="NewTab" xml:space="preserve">
+    <value>New Tab</value>
+    <comment>Button and menu item.</comment>
+  </data>
+  <data name="NewWindow" xml:space="preserve">
+    <value>New Window</value>
+    <comment>Menu item.</comment>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Next</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>None</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="NotConnected" xml:space="preserve">
+    <value>Not connected</value>
+    <comment>Connection state.</comment>
+  </data>
+  <data name="NotTested" xml:space="preserve">
+    <value>Not tested</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Off</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>OK</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
   </data>
   <data name="PanelCount" xml:space="preserve">
     <value>{count, plural, one {# panel} other {# panels}}</value>
@@ -80,9 +340,45 @@
     <value>{count, plural, =0 {No panels} one {# panel} other {# panels}}</value>
     <comment>A number of panels shown on its own, such as a caption. # is the number.</comment>
   </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>Paste</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>Path</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Ready</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
   <data name="Refresh" xml:space="preserve">
     <value>Refresh</value>
     <comment>Button or menu item that reloads what a panel shows.</comment>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Remove</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Rename</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Restart</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
   </data>
   <data name="RestartNow" xml:space="preserve">
     <value>Restart Now</value>
@@ -91,5 +387,109 @@
   <data name="Retry" xml:space="preserve">
     <value>Retry</value>
     <comment>Button that repeats an action that failed.</comment>
+  </data>
+  <data name="Run" xml:space="preserve">
+    <value>Run</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Saved</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="SavingEllipsis" xml:space="preserve">
+    <value>Saving…</value>
+    <comment>Shown while a save is in progress.</comment>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Select All</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Size</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>Start</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="TestCanceled" xml:space="preserve">
+    <value>Test canceled</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestFailed" xml:space="preserve">
+    <value>Test failed</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TryAgain" xml:space="preserve">
+    <value>Try Again</value>
+    <comment>A button that repeats a failed action.</comment>
+  </data>
+  <data name="TryAgainSentence" xml:space="preserve">
+    <value>Try again.</value>
+    <comment>A closing sentence of an error message.</comment>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>Turn Off</value>
+    <comment>A button that turns a feature off.</comment>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>Turn On</value>
+    <comment>A button that turns a feature on.</comment>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Unavailable</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>Undo</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Unknown</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Username</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="ValidationFailed" xml:space="preserve">
+    <value>Validation failed</value>
+    <comment>State after a form did not validate.</comment>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Value</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Workspace" xml:space="preserve">
+    <value>Workspace</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>A shared word, used as a label, button or value wherever its plain meaning fits.</comment>
   </data>
 </root>

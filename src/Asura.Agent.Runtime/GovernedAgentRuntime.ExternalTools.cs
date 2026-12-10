@@ -4,6 +4,7 @@ using System.Text.Json;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -142,12 +143,12 @@ public sealed partial class GovernedAgentRuntime
             {
                 _ = await CancelRegisteredRunBestEffortAsync(result.StableCode, CancellationToken.None).ConfigureAwait(false);
                 _ = FinishFailure(cancellation, Snapshot.Messages, result.StableCode,
-                    "An external action has an uncertain outcome. Inspect the workspace and clear the run before continuing.");
+                    AgentText.RuntimeExternalOutcomeUncertain);
             }
             else
             {
                 _ = FinishRecoverableSetupFailure(cancellation, Snapshot.Messages, result.StableCode,
-                    "External MCP action finished.");
+                    AgentText.RuntimeExternalActionFinished);
             }
 
             return result;
@@ -207,7 +208,7 @@ public sealed partial class GovernedAgentRuntime
             "The external action policy update could not be confirmed.", cancellationToken).ConfigureAwait(false);
         if (error is not null)
         {
-            _ = PausePolicyChangeForRetry(update, error, "The external action policy could not be refreshed. Retry the action.");
+            _ = PausePolicyChangeForRetry(update, error, AgentText.RuntimeExternalPolicyRetry);
             return error;
         }
         lock (_gate)

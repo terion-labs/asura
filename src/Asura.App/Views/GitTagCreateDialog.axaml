@@ -1,6 +1,7 @@
 <controls:DialogWindow
     x:Class="Asura.App.Views.GitTagCreateDialog"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     Width="440"
@@ -9,27 +10,27 @@
   <controls:DialogShell
       x:Name="Shell"
       Scrolls="False"
-      Title="Create Tag"
-      Subtitle="The tag marks the current HEAD commit. A message makes it an annotated tag.">
+      Title="{x:Static v:GitText.TagCreateCreateTagTitle}"
+      Subtitle="{x:Static v:GitText.TagCreateSubtitle}">
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button Classes="PrimaryButton" Click="OnConfirmClick" Content="Create Tag" IsDefault="True" />
+        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button Classes="PrimaryButton" Click="OnConfirmClick" Content="{x:Static v:GitText.TagCreateCreateTagButton}" IsDefault="True" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
     <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-      <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
-        <TextBox x:Name="NameInput" AutomationProperties.Name="Tag name" />
+      <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
+        <TextBox x:Name="NameInput" AutomationProperties.Name="{x:Static v:GitText.TagCreateTagNameName}" />
       </controls:LabeledField>
       <!-- The message box keeps Return for new lines. -->
-      <controls:LabeledField Label="Message (optional)">
+      <controls:LabeledField Label="{x:Static v:GitText.TagCreateMessageOptionalLabel}">
         <TextBox
             x:Name="MessageInput"
             MinHeight="52"
             AcceptsReturn="True"
             TextWrapping="Wrap"
-            AutomationProperties.Name="Tag message" />
+            AutomationProperties.Name="{x:Static v:GitText.TagCreateTagMessageName}" />
       </controls:LabeledField>
     </StackPanel>
   </controls:DialogShell>

@@ -12,10 +12,10 @@ public sealed record BrowserProfileLaunchOption(
     public string Detail => Persistence switch
     {
         BrowserProfilePersistence.DurableMetadata =>
-            "Encrypted session restored between runs",
+            BrowserText.ProfileChoiceDurable,
         BrowserProfilePersistence.PrivateSession =>
-            "Private to this new browser panel",
-        _ => "Unsupported browser policy",
+            BrowserText.ProfileChoicePrivate,
+        _ => BrowserText.ProfileChoiceUnsupported,
     };
 }
 

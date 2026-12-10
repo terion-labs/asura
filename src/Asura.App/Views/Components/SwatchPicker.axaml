@@ -3,6 +3,8 @@
     x:DataType="components:SwatchPicker"
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
@@ -37,16 +39,16 @@
         x:Name="CustomPicker"
         Classes="Swatch Round"
         ColorChanged="OnCustomColorChanged"
-        ToolTip.Tip="Any other color"
-        AutomationProperties.Name="{Binding Purpose, ElementName=Root, StringFormat=Any other {0}}" />
+        ToolTip.Tip="{x:Static v:ShellText.SwatchPickerOtherColorTooltip}"
+        AutomationProperties.Name="{Binding Purpose, ElementName=Root, Converter={x:Static converters:ShellTextConverters.SwatchOtherColor}}" />
 
     <Button
         x:Name="Sampler"
         Classes="IconButton"
         Click="OnSampleClick"
-        ToolTip.Tip="Sample a color from the screen"
+        ToolTip.Tip="{x:Static v:ShellText.SwatchPickerSampleColorTooltip}"
         IsVisible="{Binding CanSample, ElementName=Root}"
-        AutomationProperties.Name="{Binding Purpose, ElementName=Root, StringFormat=Sample the {0} from the screen}">
+        AutomationProperties.Name="{Binding Purpose, ElementName=Root, Converter={x:Static converters:ShellTextConverters.SwatchSampleColor}}">
       <icons:SymbolIcon Symbol="Eyedropper" FontSize="{DynamicResource ShellIconSizeSm}" />
     </Button>
 

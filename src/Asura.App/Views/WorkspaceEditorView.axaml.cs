@@ -3,6 +3,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -369,7 +370,7 @@ public sealed partial class WorkspaceEditorView : UserControl
 
         var picked = await storage.OpenFolderPickerAsync(new FolderPickerOpenOptions
         {
-            Title = "Choose a Host Folder",
+            Title = WorkspacesText.HostFolderPickerTitle,
             AllowMultiple = false,
         });
         if (picked.Count > 0 && picked[0].TryGetLocalPath() is { } path)
@@ -520,7 +521,7 @@ public sealed partial class WorkspaceEditorView : UserControl
     {
         if (!result.IsSuccess || result.EntryId is not { } entryId || Editor is not { } editor)
         {
-            ShowInteractionError(result.Error ?? "The item couldn’t be added to the workspace.");
+            ShowInteractionError(result.Error ?? WorkspacesText.EntryAddFailed);
             return;
         }
         EntryListControl.SelectedItem = editor.Entries.Single(entry => entry.Id == entryId);
@@ -540,7 +541,7 @@ public sealed partial class WorkspaceEditorView : UserControl
         var result = editor.RemoveEntry(entry.Id);
         if (!result.IsSuccess)
         {
-            ShowInteractionError(result.Error ?? "The item couldn’t be removed from the workspace.");
+            ShowInteractionError(result.Error ?? WorkspacesText.EntryRemoveFailed);
             return;
         }
         EntryListControl.SelectedIndex = Math.Min(index, editor.Entries.Count - 1);
@@ -584,7 +585,7 @@ public sealed partial class WorkspaceEditorView : UserControl
 
         if (!tab.AddPanel(kind))
         {
-            ShowInteractionError("The selected layout has no unused slot for another panel.");
+            ShowInteractionError(WorkspacesText.PanelNoFreeSlot);
             return;
         }
     }
@@ -608,8 +609,8 @@ public sealed partial class WorkspaceEditorView : UserControl
         if (!tab.MovePanel(panel.Id, destination))
         {
             ShowInteractionError(offset < 0
-                ? "The panel is already first."
-                : "The panel is already last.");
+                ? WorkspacesText.PanelAlreadyFirst
+                : WorkspacesText.PanelAlreadyLast);
             return;
         }
     }
@@ -625,7 +626,7 @@ public sealed partial class WorkspaceEditorView : UserControl
 
         if (!tab.RemovePanel(panel.Id))
         {
-            ShowInteractionError("The panel is no longer part of this tab.");
+            ShowInteractionError(WorkspacesText.PanelGoneFromTab);
             return;
         }
     }

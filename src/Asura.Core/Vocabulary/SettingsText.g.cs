@@ -10,14 +10,1334 @@ public static partial class SettingsText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Settings", typeof(SettingsText).Assembly);
 
+    /// <summary>About Asura</summary>
+    public static string AboutAboutAsuraTitle => Catalog.Get(nameof(AboutAboutAsuraTitle));
+
+    /// <summary>Acknowledgments…</summary>
+    public static string AboutAcknowledgmentsButton => Catalog.Get(nameof(AboutAcknowledgmentsButton));
+
+    /// <summary>Asura couldn’t find its acknowledgments file. Reinstall Asura to restore it.</summary>
+    public static string AboutAcknowledgmentsMissing => Catalog.Get(nameof(AboutAcknowledgmentsMissing));
+
+    /// <summary>Asura couldn’t find an app to open the acknowledgments file.</summary>
+    public static string AboutAcknowledgmentsNoApp => Catalog.Get(nameof(AboutAcknowledgmentsNoApp));
+
+    /// <summary>Application update status</summary>
+    public static string AboutApplicationUpdateStatusAccessibleName => Catalog.Get(nameof(AboutApplicationUpdateStatusAccessibleName));
+
+    /// <summary>Bundled</summary>
+    public static string AboutBundledText => Catalog.Get(nameof(AboutBundledText));
+
+    /// <summary>Development build</summary>
+    public static string AboutChannelDevelopment => Catalog.Get(nameof(AboutChannelDevelopment));
+
+    /// <summary>Direct · GitHub · {channel}</summary>
+    public static string AboutChannelGitHub(string channel) => Catalog.Format(nameof(AboutChannelGitHub), MessageArgument.Of(channel));
+
+    /// <summary>Linux package manager</summary>
+    public static string AboutChannelLinuxPackageManager => Catalog.Get(nameof(AboutChannelLinuxPackageManager));
+
+    /// <summary>Mac App Store</summary>
+    public static string AboutChannelMacAppStore => Catalog.Get(nameof(AboutChannelMacAppStore));
+
+    /// <summary>Microsoft Store</summary>
+    public static string AboutChannelMicrosoftStore => Catalog.Get(nameof(AboutChannelMicrosoftStore));
+
+    /// <summary>Check for application updates</summary>
+    public static string AboutCheckApplicationUpdatesAccessibleName => Catalog.Get(nameof(AboutCheckApplicationUpdatesAccessibleName));
+
+    /// <summary>Check for Updates</summary>
+    public static string AboutCheckUpdatesButton => Catalog.Get(nameof(AboutCheckUpdatesButton));
+
+    /// <summary>Download application update</summary>
+    public static string AboutDownloadApplicationUpdateAccessibleName => Catalog.Get(nameof(AboutDownloadApplicationUpdateAccessibleName));
+
+    /// <summary>Download Update</summary>
+    public static string AboutDownloadUpdateButton => Catalog.Get(nameof(AboutDownloadUpdateButton));
+
+    /// <summary>Open-source components</summary>
+    public static string AboutOpenSourceComponentsHeading => Catalog.Get(nameof(AboutOpenSourceComponentsHeading));
+
+    /// <summary>Preparing update restart</summary>
+    public static string AboutPreparingUpdateRestartAccessibleName => Catalog.Get(nameof(AboutPreparingUpdateRestartAccessibleName));
+
+    /// <summary>Restart to apply application update</summary>
+    public static string AboutRestartApplyApplicationUpdateAccessibleName => Catalog.Get(nameof(AboutRestartApplyApplicationUpdateAccessibleName));
+
+    /// <summary>Restart to Update</summary>
+    public static string AboutRestartUpdateButton => Catalog.Get(nameof(AboutRestartUpdateButton));
+
+    /// <summary>Asura is up to date.</summary>
+    public static string AboutUpToDate => Catalog.Get(nameof(AboutUpToDate));
+
+    /// <summary>Asura couldn't restart to finish the update, so the update wasn't applied. Try again.</summary>
+    public static string AboutUpdateApplyFailed => Catalog.Get(nameof(AboutUpdateApplyFailed));
+
+    /// <summary>Version {version} is available.</summary>
+    public static string AboutUpdateAvailable(string version) => Catalog.Format(nameof(AboutUpdateAvailable), MessageArgument.Of(version));
+
+    /// <summary>The update check failed. Check your connection and try again.</summary>
+    public static string AboutUpdateCheckFailed => Catalog.Get(nameof(AboutUpdateCheckFailed));
+
+    /// <summary>Checking for updates…</summary>
+    public static string AboutUpdateChecking => Catalog.Get(nameof(AboutUpdateChecking));
+
+    /// <summary>The update download failed. Try the download again.</summary>
+    public static string AboutUpdateDownloadFailed => Catalog.Get(nameof(AboutUpdateDownloadFailed));
+
+    /// <summary>Update download progress</summary>
+    public static string AboutUpdateDownloadProgressAccessibleName => Catalog.Get(nameof(AboutUpdateDownloadProgressAccessibleName));
+
+    /// <summary>Downloading version {version} · {percent}</summary>
+    public static string AboutUpdateDownloading(string version, string percent) => Catalog.Format(nameof(AboutUpdateDownloading), MessageArgument.Of(version), MessageArgument.Of(percent));
+
+    /// <summary>Asura couldn't update. Try again.</summary>
+    public static string AboutUpdateFailed => Catalog.Get(nameof(AboutUpdateFailed));
+
+    /// <summary>No check has run yet. Asura checks shortly after it starts, then every few hours.</summary>
+    public static string AboutUpdateIdle => Catalog.Get(nameof(AboutUpdateIdle));
+
+    /// <summary>Your install source checks, downloads, and applies updates.</summary>
+    public static string AboutUpdateManagedExternally => Catalog.Get(nameof(AboutUpdateManagedExternally));
+
+    /// <summary>This copy of Asura wasn't installed with the Asura installer, so it can't update itself. Download the latest version instead.</summary>
+    public static string AboutUpdateNotInstalledByInstaller => Catalog.Get(nameof(AboutUpdateNotInstalledByInstaller));
+
+    /// <summary>Update to version {version} and restart</summary>
+    public static string AboutUpdateNowTooltip(string version) => Catalog.Format(nameof(AboutUpdateNowTooltip), MessageArgument.Of(version));
+
+    /// <summary>Closing sessions and saving workspace state before restarting…</summary>
+    public static string AboutUpdatePreparingRestart => Catalog.Get(nameof(AboutUpdatePreparingRestart));
+
+    /// <summary>Version {version} is ready. Restart to apply it.</summary>
+    public static string AboutUpdateReady(string version) => Catalog.Format(nameof(AboutUpdateReady), MessageArgument.Of(version));
+
+    /// <summary>Updates are unavailable for this build.</summary>
+    public static string AboutUpdateUnavailable => Catalog.Get(nameof(AboutUpdateUnavailable));
+
+    /// <summary>Version, updates, and the open-source components Asura bundles.</summary>
+    public static string AboutVersionUpdatesOpenSourceDescription => Catalog.Get(nameof(AboutVersionUpdatesOpenSourceDescription));
+
+    /// <summary>AI providers</summary>
+    public static string AiAIProvidersAccessibleName => Catalog.Get(nameof(AiAIProvidersAccessibleName));
+
+    /// <summary>API key</summary>
+    public static string AiAPIKeyLabel => Catalog.Get(nameof(AiAPIKeyLabel));
+
+    /// <summary>Add AI provider</summary>
+    public static string AiAddAIProviderAccessibleName => Catalog.Get(nameof(AiAddAIProviderAccessibleName));
+
+    /// <summary>Add first AI provider</summary>
+    public static string AiAddFirstAIProviderAccessibleName => Catalog.Get(nameof(AiAddFirstAIProviderAccessibleName));
+
+    /// <summary>Add instructions for how the agent should work…</summary>
+    public static string AiAddInstructionsHowAgentWatermark => Catalog.Get(nameof(AiAddInstructionsHowAgentWatermark));
+
+    /// <summary>Add a local or remote MCP server to make its selected tools available to the agent.</summary>
+    public static string AiAddLocalRemoteMCPDescription => Catalog.Get(nameof(AiAddLocalRemoteMCPDescription));
+
+    /// <summary>Add MCP server</summary>
+    public static string AiAddMCPServerAccessibleName => Catalog.Get(nameof(AiAddMCPServerAccessibleName));
+
+    /// <summary>Add a provider below, then choose the default provider and model here.</summary>
+    public static string AiAddProviderBelowThenText => Catalog.Get(nameof(AiAddProviderBelowThenText));
+
+    /// <summary>Add Provider…</summary>
+    public static string AiAddProviderButton => Catalog.Get(nameof(AiAddProviderButton));
+
+    /// <summary>Add a provider to start using the AI agent.</summary>
+    public static string AiAddProviderStartUsingDescription => Catalog.Get(nameof(AiAddProviderStartUsingDescription));
+
+    /// <summary>Add provider…</summary>
+    public static string AiAddProviderTooltip => Catalog.Get(nameof(AiAddProviderTooltip));
+
+    /// <summary>Add server…</summary>
+    public static string AiAddServerTooltip => Catalog.Get(nameof(AiAddServerTooltip));
+
+    /// <summary>The agent can read and operate other apps through accessibility once the system allows it and you turn on the desktop app permissions.</summary>
+    public static string AiAgentCanReadOperateDescription => Catalog.Get(nameof(AiAgentCanReadOperateDescription));
+
+    /// <summary>Agent history</summary>
+    public static string AiAgentHistoryHeading => Catalog.Get(nameof(AiAgentHistoryHeading));
+
+    /// <summary>Agent history retention</summary>
+    public static string AiAgentHistoryRetentionAccessibleName => Catalog.Get(nameof(AiAgentHistoryRetentionAccessibleName));
+
+    /// <summary>Agent history status</summary>
+    public static string AiAgentHistoryStatusAccessibleName => Catalog.Get(nameof(AiAgentHistoryStatusAccessibleName));
+
+    /// <summary>Ask</summary>
+    public static string AiAskButton => Catalog.Get(nameof(AiAskButton));
+
+    /// <summary>Base instructions added to every new agent conversation. A workspace or saved screen can override them.</summary>
+    public static string AiBaseInstructionsAddedEveryDescription => Catalog.Get(nameof(AiBaseInstructionsAddedEveryDescription));
+
+    /// <summary>{name} permission</summary>
+    public static string AiCapabilityPermissionAccessibleName(string name) => Catalog.Format(nameof(AiCapabilityPermissionAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Choose agent defaults, connect model providers, and manage MCP servers. Workspaces and saved screens can override agent defaults.</summary>
+    public static string AiChooseAgentDefaultsConnectDescription => Catalog.Get(nameof(AiChooseAgentDefaultsConnectDescription));
+
+    /// <summary>Choose an available provider and a valid model. The default is saved once it is complete.</summary>
+    public static string AiChooseAvailableProviderValidText => Catalog.Get(nameof(AiChooseAvailableProviderValidText));
+
+    /// <summary>Choose a credential binding above.</summary>
+    public static string AiChooseCredentialBindingAboveText => Catalog.Get(nameof(AiChooseCredentialBindingAboveText));
+
+    /// <summary>Choose how much agent history to keep, or export a record of past runs.</summary>
+    public static string AiChooseHowMuchAgentDescription => Catalog.Get(nameof(AiChooseHowMuchAgentDescription));
+
+    /// <summary>Choose the provider this API key is for.</summary>
+    public static string AiChooseProviderError => Catalog.Get(nameof(AiChooseProviderError));
+
+    /// <summary>Choose a provider</summary>
+    public static string AiChooseProviderWatermark => Catalog.Get(nameof(AiChooseProviderWatermark));
+
+    /// <summary>Choose the server setting this credential fills.</summary>
+    public static string AiChooseServerSettingError => Catalog.Get(nameof(AiChooseServerSettingError));
+
+    /// <summary>Choose a server and setting</summary>
+    public static string AiChooseServerSettingWatermark => Catalog.Get(nameof(AiChooseServerSettingWatermark));
+
+    /// <summary>Clear History</summary>
+    public static string AiClearHistoryButton => Catalog.Get(nameof(AiClearHistoryButton));
+
+    /// <summary>Clear MCP diagnostic history</summary>
+    public static string AiClearMCPDiagnosticHistoryAccessibleName => Catalog.Get(nameof(AiClearMCPDiagnosticHistoryAccessibleName));
+
+    /// <summary>Compaction model</summary>
+    public static string AiCompactionModelLabel => Catalog.Get(nameof(AiCompactionModelLabel));
+
+    /// <summary>Connect local or remote MCP servers and choose which tools they provide, or let another agent on this computer use Asura's tools.</summary>
+    public static string AiConnectLocalRemoteMCPText => Catalog.Get(nameof(AiConnectLocalRemoteMCPText));
+
+    /// <summary>Connected MCP servers</summary>
+    public static string AiConnectedMCPServersAccessibleName => Catalog.Get(nameof(AiConnectedMCPServersAccessibleName));
+
+    /// <summary>Connected servers</summary>
+    public static string AiConnectedServersHeading => Catalog.Get(nameof(AiConnectedServersHeading));
+
+    /// <summary>Credential binding</summary>
+    public static string AiCredentialBindingLabel => Catalog.Get(nameof(AiCredentialBindingLabel));
+
+    /// <summary>Default AI model</summary>
+    public static string AiDefaultAIModelAccessibleName => Catalog.Get(nameof(AiDefaultAIModelAccessibleName));
+
+    /// <summary>Default AI provider profile</summary>
+    public static string AiDefaultAIProviderProfileAccessibleName => Catalog.Get(nameof(AiDefaultAIProviderProfileAccessibleName));
+
+    /// <summary>Default agent configuration</summary>
+    public static string AiDefaultAgentConfigurationHeading => Catalog.Get(nameof(AiDefaultAgentConfigurationHeading));
+
+    /// <summary>Default agent system prompt</summary>
+    public static string AiDefaultAgentSystemPromptAccessibleName => Catalog.Get(nameof(AiDefaultAgentSystemPromptAccessibleName));
+
+    /// <summary>Default agent tool permissions</summary>
+    public static string AiDefaultAgentToolPermissionsAccessibleName => Catalog.Get(nameof(AiDefaultAgentToolPermissionsAccessibleName));
+
+    /// <summary>The default for every workspace. The agent uses it unless the current workspace or saved screen has its own AI settings.</summary>
+    public static string AiDefaultEveryWorkspaceAgentDescription => Catalog.Get(nameof(AiDefaultEveryWorkspaceAgentDescription));
+
+    /// <summary>Default model</summary>
+    public static string AiDefaultModelLabel => Catalog.Get(nameof(AiDefaultModelLabel));
+
+    /// <summary>Delete provider…</summary>
+    public static string AiDeleteProviderTooltip => Catalog.Get(nameof(AiDeleteProviderTooltip));
+
+    /// <summary>Delete selected AI provider</summary>
+    public static string AiDeleteSelectedAIProviderAccessibleName => Catalog.Get(nameof(AiDeleteSelectedAIProviderAccessibleName));
+
+    /// <summary>Delete selected MCP server</summary>
+    public static string AiDeleteSelectedMCPServerAccessibleName => Catalog.Get(nameof(AiDeleteSelectedMCPServerAccessibleName));
+
+    /// <summary>Delete server…</summary>
+    public static string AiDeleteServerTooltip => Catalog.Get(nameof(AiDeleteServerTooltip));
+
+    /// <summary>Desktop automation</summary>
+    public static string AiDesktopAutomationHeading => Catalog.Get(nameof(AiDesktopAutomationHeading));
+
+    /// <summary>Edit MCP server {name}</summary>
+    public static string AiEditMcpServerAccessibleName(string name) => Catalog.Format(nameof(AiEditMcpServerAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Edit AI provider {name}</summary>
+    public static string AiEditProviderAccessibleName(string name) => Catalog.Format(nameof(AiEditProviderAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Expand to edit the Off, Ask, and Auto permissions for each capability.</summary>
+    public static string AiExpandEditOffAskHelpText => Catalog.Get(nameof(AiExpandEditOffAskHelpText));
+
+    /// <summary>Export agent history</summary>
+    public static string AiExportAgentHistoryAccessibleName => Catalog.Get(nameof(AiExportAgentHistoryAccessibleName));
+
+    /// <summary>Export history</summary>
+    public static string AiExportHistoryLabel => Catalog.Get(nameof(AiExportHistoryLabel));
+
+    /// <summary>Keep history</summary>
+    public static string AiKeepHistoryLabel => Catalog.Get(nameof(AiKeepHistoryLabel));
+
+    /// <summary>Long conversations compact automatically before the provider context limit.</summary>
+    public static string AiLongConversationsCompactAutomaticallyDescription => Catalog.Get(nameof(AiLongConversationsCompactAutomaticallyDescription));
+
+    /// <summary>MCP credential binding</summary>
+    public static string AiMCPCredentialBindingAccessibleName => Catalog.Get(nameof(AiMCPCredentialBindingAccessibleName));
+
+    /// <summary>MCP credential kind</summary>
+    public static string AiMCPCredentialKindAccessibleName => Catalog.Get(nameof(AiMCPCredentialKindAccessibleName));
+
+    /// <summary>MCP credential label</summary>
+    public static string AiMCPCredentialLabelAccessibleName => Catalog.Get(nameof(AiMCPCredentialLabelAccessibleName));
+
+    /// <summary>MCP credential value</summary>
+    public static string AiMCPCredentialValueAccessibleName => Catalog.Get(nameof(AiMCPCredentialValueAccessibleName));
+
+    /// <summary>Store a credential for a saved MCP server. Values stay in {store}.</summary>
+    public static string AiMcpCredentialDescription(string store) => Catalog.Format(nameof(AiMcpCredentialDescription), MessageArgument.Of(store));
+
+    /// <summary>MCP server {name}</summary>
+    public static string AiMcpServerAccessibleName(string name) => Catalog.Format(nameof(AiMcpServerAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>MCP server status · {status}</summary>
+    public static string AiMcpServerStatusAccessibleName(string status) => Catalog.Format(nameof(AiMcpServerStatusAccessibleName), MessageArgument.Of(status));
+
+    /// <summary>Model providers, shared by all workspaces.</summary>
+    public static string AiModelProvidersSharedAllWorkspacesDescription => Catalog.Get(nameof(AiModelProvidersSharedAllWorkspacesDescription));
+
+    /// <summary>Model used to compact long AI conversations</summary>
+    public static string AiModelUsedCompactLongAccessibleName => Catalog.Get(nameof(AiModelUsedCompactLongAccessibleName));
+
+    /// <summary>Model used to generate AI conversation titles</summary>
+    public static string AiModelUsedGenerateAIAccessibleName => Catalog.Get(nameof(AiModelUsedGenerateAIAccessibleName));
+
+    /// <summary>No MCP server configured</summary>
+    public static string AiNoMCPServerConfiguredHeading => Catalog.Get(nameof(AiNoMCPServerConfiguredHeading));
+
+    /// <summary>No provider configured</summary>
+    public static string AiNoProviderConfiguredHeading => Catalog.Get(nameof(AiNoProviderConfiguredHeading));
+
+    /// <summary>Open System Settings…</summary>
+    public static string AiOpenSystemSettingsButton => Catalog.Get(nameof(AiOpenSystemSettingsButton));
+
+    /// <summary>Provider API key</summary>
+    public static string AiProviderAPIKeyHeading => Catalog.Get(nameof(AiProviderAPIKeyHeading));
+
+    /// <summary>Store an API key for a saved provider. Keys stay in {store}.</summary>
+    public static string AiProviderApiKeyDescription(string store) => Catalog.Format(nameof(AiProviderApiKeyDescription), MessageArgument.Of(store));
+
+    /// <summary>Default model: {model}</summary>
+    public static string AiProviderDefaultModel(string model) => Catalog.Format(nameof(AiProviderDefaultModel), MessageArgument.Of(model));
+
+    /// <summary>Provider</summary>
+    public static string AiProviderLabel => Catalog.Get(nameof(AiProviderLabel));
+
+    /// <summary>Order {order}</summary>
+    public static string AiProviderOrder(string order) => Catalog.Format(nameof(AiProviderOrder), MessageArgument.Of(order));
+
+    /// <summary>Provider profile</summary>
+    public static string AiProviderProfileLabel => Catalog.Get(nameof(AiProviderProfileLabel));
+
+    /// <summary>Providers</summary>
+    public static string AiProvidersHeading => Catalog.Get(nameof(AiProvidersHeading));
+
+    /// <summary>A record of past runs, as one file.</summary>
+    public static string AiRecordPastRunsOneFileDescription => Catalog.Get(nameof(AiRecordPastRunsOneFileDescription));
+
+    /// <summary>Server token</summary>
+    public static string AiServerTokenWatermark => Catalog.Get(nameof(AiServerTokenWatermark));
+
+    /// <summary>Servers the agent can call. Each one lists the tools it offers; enable only the ones you want.</summary>
+    public static string AiServersAgentCanCallDescription => Catalog.Get(nameof(AiServersAgentCanCallDescription));
+
+    /// <summary>Store AI provider credential</summary>
+    public static string AiStoreAIProviderCredentialAccessibleName => Catalog.Get(nameof(AiStoreAIProviderCredentialAccessibleName));
+
+    /// <summary>Store MCP credential</summary>
+    public static string AiStoreMCPCredentialHeading => Catalog.Get(nameof(AiStoreMCPCredentialHeading));
+
+    /// <summary>System prompt</summary>
+    public static string AiSystemPromptHeading => Catalog.Get(nameof(AiSystemPromptHeading));
+
+    /// <summary>Test MCP server {name}</summary>
+    public static string AiTestMcpServerAccessibleName(string name) => Catalog.Format(nameof(AiTestMcpServerAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>These keep AI settings of their own, so changes here don’t reach them.</summary>
+    public static string AiTheseKeepAISettingsDescription => Catalog.Get(nameof(AiTheseKeepAISettingsDescription));
+
+    /// <summary>Title model</summary>
+    public static string AiTitleModelLabel => Catalog.Get(nameof(AiTitleModelLabel));
+
+    /// <summary>Tool permissions</summary>
+    public static string AiToolPermissionsMenuItem => Catalog.Get(nameof(AiToolPermissionsMenuItem));
+
+    /// <summary>When configured, title generation runs once after the first completed response.</summary>
+    public static string AiWhenConfiguredTitleGenerationDescription => Catalog.Get(nameof(AiWhenConfiguredTitleGenerationDescription));
+
+    /// <summary>Workspaces with their own settings</summary>
+    public static string AiWorkspacesTheirOwnSettingsLabel => Catalog.Get(nameof(AiWorkspacesTheirOwnSettingsLabel));
+
+    /// <summary>Follow system accent</summary>
+    public static string AppearanceAccentFollowSystem => Catalog.Get(nameof(AppearanceAccentFollowSystem));
+
+    /// <summary>Accent</summary>
+    public static string AppearanceAccentHeading => Catalog.Get(nameof(AppearanceAccentHeading));
+
+    /// <summary>Accent mode</summary>
+    public static string AppearanceAccentModeAccessibleName => Catalog.Get(nameof(AppearanceAccentModeAccessibleName));
+
+    /// <summary>Asura brand accent</summary>
+    public static string AppearanceAccentSourceBrand => Catalog.Get(nameof(AppearanceAccentSourceBrand));
+
+    /// <summary>custom accent</summary>
+    public static string AppearanceAccentSourceCustom => Catalog.Get(nameof(AppearanceAccentSourceCustom));
+
+    /// <summary>host accent</summary>
+    public static string AppearanceAccentSourceHost => Catalog.Get(nameof(AppearanceAccentSourceHost));
+
+    /// <summary>Accent: {source}</summary>
+    public static string AppearanceAccentStatus(string source) => Catalog.Format(nameof(AppearanceAccentStatus), MessageArgument.Of(source));
+
+    /// <summary>Accent: {source} · contrast adjusted</summary>
+    public static string AppearanceAccentStatusAdjusted(string source) => Catalog.Format(nameof(AppearanceAccentStatusAdjusted), MessageArgument.Of(source));
+
+    /// <summary>Appearance validation status</summary>
+    public static string AppearanceAppearanceValidationStatusAccessibleName => Catalog.Get(nameof(AppearanceAppearanceValidationStatusAccessibleName));
+
+    /// <summary>Application appearance saves automatically.</summary>
+    public static string AppearanceApplicationSavesAutomatically => Catalog.Get(nameof(AppearanceApplicationSavesAutomatically));
+
+    /// <summary>Application text size</summary>
+    public static string AppearanceApplicationTextSizeLabel => Catalog.Get(nameof(AppearanceApplicationTextSizeLabel));
+
+    /// <summary>Applies only when the source is Custom.</summary>
+    public static string AppearanceAppliesOnlyWhenSourceCustomDescription => Catalog.Get(nameof(AppearanceAppliesOnlyWhenSourceCustomDescription));
+
+    /// <summary>Asura follows the system's appearance. Override it only when this app has to differ.</summary>
+    public static string AppearanceAsuraFollowsSystemsAppearanceDescription => Catalog.Get(nameof(AppearanceAsuraFollowsSystemsAppearanceDescription));
+
+    /// <summary>Asura Orange</summary>
+    public static string AppearanceAsuraOrangeButton => Catalog.Get(nameof(AppearanceAsuraOrangeButton));
+
+    /// <summary>Background</summary>
+    public static string AppearanceBackgroundLabel => Catalog.Get(nameof(AppearanceBackgroundLabel));
+
+    /// <summary>Background opacity</summary>
+    public static string AppearanceBackgroundOpacityLabel => Catalog.Get(nameof(AppearanceBackgroundOpacityLabel));
+
+    /// <summary>Background opacity must be from {minimum}% to {maximum}%.</summary>
+    public static string AppearanceBackgroundOpacityRange(string minimum, string maximum) => Catalog.Format(nameof(AppearanceBackgroundOpacityRange), MessageArgument.Of(minimum), MessageArgument.Of(maximum));
+
+    /// <summary>Bottom</summary>
+    public static string AppearanceBottomText => Catalog.Get(nameof(AppearanceBottomText));
+
+    /// <summary>Enter each color as six hex digits, like #FF8800.</summary>
+    public static string AppearanceColorFormatInvalid => Catalog.Get(nameof(AppearanceColorFormatInvalid));
+
+    /// <summary>Color mode Dark</summary>
+    public static string AppearanceColorModeDarkAccessibleName => Catalog.Get(nameof(AppearanceColorModeDarkAccessibleName));
+
+    /// <summary>Color mode Light</summary>
+    public static string AppearanceColorModeLightAccessibleName => Catalog.Get(nameof(AppearanceColorModeLightAccessibleName));
+
+    /// <summary>Color mode System</summary>
+    public static string AppearanceColorModeSystemAccessibleName => Catalog.Get(nameof(AppearanceColorModeSystemAccessibleName));
+
+    /// <summary>Colors</summary>
+    public static string AppearanceColorsHeading => Catalog.Get(nameof(AppearanceColorsHeading));
+
+    /// <summary>Compact</summary>
+    public static string AppearanceCompactButton => Catalog.Get(nameof(AppearanceCompactButton));
+
+    /// <summary>Compact density</summary>
+    public static string AppearanceCompactDensityAccessibleName => Catalog.Get(nameof(AppearanceCompactDensityAccessibleName));
+
+    /// <summary>content glass</summary>
+    public static string AppearanceContentGlass => Catalog.Get(nameof(AppearanceContentGlass));
+
+    /// <summary>content opaque</summary>
+    public static string AppearanceContentOpaque => Catalog.Get(nameof(AppearanceContentOpaque));
+
+    /// <summary>custom accent may be hard to distinguish in one color mode</summary>
+    public static string AppearanceContrastAccentWarning => Catalog.Get(nameof(AppearanceContrastAccentWarning));
+
+    /// <summary>{count, plural, other {# ANSI colors are below 4.5:1 against the terminal background}}</summary>
+    public static string AppearanceContrastAnsiWarning(long count) => Catalog.Format(nameof(AppearanceContrastAnsiWarning), MessageArgument.Of(count));
+
+    /// <summary>terminal cursor contrast is {ratio}:1 (3:1 recommended)</summary>
+    public static string AppearanceContrastCursorWarning(string ratio) => Catalog.Format(nameof(AppearanceContrastCursorWarning), MessageArgument.Of(ratio));
+
+    /// <summary>selected terminal text contrast is {ratio}:1 (4.5:1 recommended)</summary>
+    public static string AppearanceContrastSelectedTextWarning(string ratio) => Catalog.Format(nameof(AppearanceContrastSelectedTextWarning), MessageArgument.Of(ratio));
+
+    /// <summary>terminal selection edge contrast is {ratio}:1 (3:1 recommended)</summary>
+    public static string AppearanceContrastSelectionEdgeWarning(string ratio) => Catalog.Format(nameof(AppearanceContrastSelectionEdgeWarning), MessageArgument.Of(ratio));
+
+    /// <summary>terminal text contrast is {ratio}:1 (4.5:1 recommended)</summary>
+    public static string AppearanceContrastTextWarning(string ratio) => Catalog.Format(nameof(AppearanceContrastTextWarning), MessageArgument.Of(ratio));
+
+    /// <summary>Contrast warning: {warnings}.</summary>
+    public static string AppearanceContrastWarning(string warnings) => Catalog.Format(nameof(AppearanceContrastWarning), MessageArgument.Of(warnings));
+
+    /// <summary>Corners &amp; UI</summary>
+    public static string AppearanceCornersUIHeading => Catalog.Get(nameof(AppearanceCornersUIHeading));
+
+    /// <summary>Cursor</summary>
+    public static string AppearanceCursorLabel => Catalog.Get(nameof(AppearanceCursorLabel));
+
+    /// <summary>Custom accent color</summary>
+    public static string AppearanceCustomAccentColorAccessibleName => Catalog.Get(nameof(AppearanceCustomAccentColorAccessibleName));
+
+    /// <summary>Custom color</summary>
+    public static string AppearanceCustomColorLabel => Catalog.Get(nameof(AppearanceCustomColorLabel));
+
+    /// <summary>Customize how the app looks — color scheme, accent, and window style.</summary>
+    public static string AppearanceCustomizeHowAppLooksDescription => Catalog.Get(nameof(AppearanceCustomizeHowAppLooksDescription));
+
+    /// <summary>Dark</summary>
+    public static string AppearanceDarkText => Catalog.Get(nameof(AppearanceDarkText));
+
+    /// <summary>Density</summary>
+    public static string AppearanceDensityLabel => Catalog.Get(nameof(AppearanceDensityLabel));
+
+    /// <summary>Density or translucency has been changed from what this profile arrives with.</summary>
+    public static string AppearanceDensityTranslucencyHasBeenTooltip => Catalog.Get(nameof(AppearanceDensityTranslucencyHasBeenTooltip));
+
+    /// <summary>Discard Changes</summary>
+    public static string AppearanceDiscardChangesButton => Catalog.Get(nameof(AppearanceDiscardChangesButton));
+
+    /// <summary>Some appearance changes couldn't be saved. If you discard them, the appearance goes back to how it was last saved.</summary>
+    public static string AppearanceDiscardChangesDetail => Catalog.Get(nameof(AppearanceDiscardChangesDetail));
+
+    /// <summary>Discard Appearance Changes?</summary>
+    public static string AppearanceDiscardChangesHeading => Catalog.Get(nameof(AppearanceDiscardChangesHeading));
+
+    /// <summary>Discard unsaved appearance changes</summary>
+    public static string AppearanceDiscardUnsavedAppearanceChangesAccessibleName => Catalog.Get(nameof(AppearanceDiscardUnsavedAppearanceChangesAccessibleName));
+
+    /// <summary>Effective accent status</summary>
+    public static string AppearanceEffectiveAccentStatusAccessibleName => Catalog.Get(nameof(AppearanceEffectiveAccentStatusAccessibleName));
+
+    /// <summary>Effective appearance status</summary>
+    public static string AppearanceEffectiveAppearanceStatusAccessibleName => Catalog.Get(nameof(AppearanceEffectiveAppearanceStatusAccessibleName));
+
+    /// <summary>Effective material status</summary>
+    public static string AppearanceEffectiveMaterialStatusAccessibleName => Catalog.Get(nameof(AppearanceEffectiveMaterialStatusAccessibleName));
+
+    /// <summary>Effective: {profile} · {mode}</summary>
+    public static string AppearanceEffectiveStatus(string profile, string mode) => Catalog.Format(nameof(AppearanceEffectiveStatus), MessageArgument.Of(profile), MessageArgument.Of(mode));
+
+    /// <summary>Effective: {profile} · {mode} · High contrast</summary>
+    public static string AppearanceEffectiveStatusHighContrast(string profile, string mode) => Catalog.Format(nameof(AppearanceEffectiveStatusHighContrast), MessageArgument.Of(profile), MessageArgument.Of(mode));
+
+    /// <summary>Export Appearance</summary>
+    public static string AppearanceExportDialogTitle => Catalog.Get(nameof(AppearanceExportDialogTitle));
+
+    /// <summary>The appearance theme couldn’t be exported.</summary>
+    public static string AppearanceExportFailed => Catalog.Get(nameof(AppearanceExportFailed));
+
+    /// <summary>Wait for the appearance to finish saving, then export it.</summary>
+    public static string AppearanceExportWaitForSave => Catalog.Get(nameof(AppearanceExportWaitForSave));
+
+    /// <summary>Portable appearance theme exported.</summary>
+    public static string AppearanceExported => Catalog.Get(nameof(AppearanceExported));
+
+    /// <summary>Family</summary>
+    public static string AppearanceFamilyLabel => Catalog.Get(nameof(AppearanceFamilyLabel));
+
+    /// <summary>This file isn’t an Asura appearance theme, or it’s damaged.</summary>
+    public static string AppearanceFileInvalid => Catalog.Get(nameof(AppearanceFileInvalid));
+
+    /// <summary>Asura doesn’t have permission to open that file.</summary>
+    public static string AppearanceFileNoPermission => Catalog.Get(nameof(AppearanceFileNoPermission));
+
+    /// <summary>The appearance theme couldn’t be read. Check that the file is still there, then try again.</summary>
+    public static string AppearanceFileUnreadable => Catalog.Get(nameof(AppearanceFileUnreadable));
+
+    /// <summary>Fine-tune the terminal palette and review its ANSI colors.</summary>
+    public static string AppearanceFineTuneTerminalPaletteDescription => Catalog.Get(nameof(AppearanceFineTuneTerminalPaletteDescription));
+
+    /// <summary>Follow System</summary>
+    public static string AppearanceFollowSystemButton => Catalog.Get(nameof(AppearanceFollowSystemButton));
+
+    /// <summary>Follow System uses the system’s text size. Changes apply right away.</summary>
+    public static string AppearanceFollowSystemUsesSystemsDescription => Catalog.Get(nameof(AppearanceFollowSystemUsesSystemsDescription));
+
+    /// <summary>Enter a font family name on one line.</summary>
+    public static string AppearanceFontFamilyInvalid => Catalog.Get(nameof(AppearanceFontFamilyInvalid));
+
+    /// <summary>Font</summary>
+    public static string AppearanceFontHeading => Catalog.Get(nameof(AppearanceFontHeading));
+
+    /// <summary>The font size must be from 6 to 96 points.</summary>
+    public static string AppearanceFontSizeRange => Catalog.Get(nameof(AppearanceFontSizeRange));
+
+    /// <summary>Foreground</summary>
+    public static string AppearanceForegroundLabel => Catalog.Get(nameof(AppearanceForegroundLabel));
+
+    /// <summary>Glass panels</summary>
+    public static string AppearanceGlassPanelsLabel => Catalog.Get(nameof(AppearanceGlassPanelsLabel));
+
+    /// <summary>Import Appearance</summary>
+    public static string AppearanceImportDialogTitle => Catalog.Get(nameof(AppearanceImportDialogTitle));
+
+    /// <summary>Left</summary>
+    public static string AppearanceLeftText => Catalog.Get(nameof(AppearanceLeftText));
+
+    /// <summary>Let the desktop show through the panels too, not only the sidebars and title bar.</summary>
+    public static string AppearanceLetDesktopShowThroughDescription => Catalog.Get(nameof(AppearanceLetDesktopShowThroughDescription));
+
+    /// <summary>Light</summary>
+    public static string AppearanceLightText => Catalog.Get(nameof(AppearanceLightText));
+
+    /// <summary>Line height</summary>
+    public static string AppearanceLineHeightLabel => Catalog.Get(nameof(AppearanceLineHeightLabel));
+
+    /// <summary>Loose</summary>
+    public static string AppearanceLineHeightLoose => Catalog.Get(nameof(AppearanceLineHeightLoose));
+
+    /// <summary>The line height must be from 0.8 to 3.</summary>
+    public static string AppearanceLineHeightRange => Catalog.Get(nameof(AppearanceLineHeightRange));
+
+    /// <summary>Tight</summary>
+    public static string AppearanceLineHeightTight => Catalog.Get(nameof(AppearanceLineHeightTight));
+
+    /// <summary>Liquid Glass unavailable; using macOS Classic</summary>
+    public static string AppearanceLiquidGlassUnavailable => Catalog.Get(nameof(AppearanceLiquidGlassUnavailable));
+
+    /// <summary>Window material: active · {content}</summary>
+    public static string AppearanceMaterialActive(string content) => Catalog.Format(nameof(AppearanceMaterialActive), MessageArgument.Of(content));
+
+    /// <summary>Window material: glass sidebar and rail · {content}</summary>
+    public static string AppearanceMaterialGlassSidebar(string content) => Catalog.Format(nameof(AppearanceMaterialGlassSidebar), MessageArgument.Of(content));
+
+    /// <summary>Window material: opaque fallback (high contrast)</summary>
+    public static string AppearanceMaterialHighContrast => Catalog.Get(nameof(AppearanceMaterialHighContrast));
+
+    /// <summary>Window material: off</summary>
+    public static string AppearanceMaterialOff => Catalog.Get(nameof(AppearanceMaterialOff));
+
+    /// <summary>Window material: opaque fallback (reduced transparency)</summary>
+    public static string AppearanceMaterialReducedTransparency => Catalog.Get(nameof(AppearanceMaterialReducedTransparency));
+
+    /// <summary>Window material: opaque fallback (unsupported by this host)</summary>
+    public static string AppearanceMaterialUnsupported => Catalog.Get(nameof(AppearanceMaterialUnsupported));
+
+    /// <summary>Match system</summary>
+    public static string AppearanceModeMatchSystem => Catalog.Get(nameof(AppearanceModeMatchSystem));
+
+    /// <summary>Mode: {mode}</summary>
+    public static string AppearanceModeSummary(string mode) => Catalog.Format(nameof(AppearanceModeSummary), MessageArgument.Of(mode));
+
+    /// <summary>There’s no terminal profile to preview.</summary>
+    public static string AppearanceNoTerminalProfile => Catalog.Get(nameof(AppearanceNoTerminalProfile));
+
+    /// <summary>Normal</summary>
+    public static string AppearanceNormalButton => Catalog.Get(nameof(AppearanceNormalButton));
+
+    /// <summary>Normal density</summary>
+    public static string AppearanceNormalDensityAccessibleName => Catalog.Get(nameof(AppearanceNormalDensityAccessibleName));
+
+    /// <summary>Off leaves the material’s own translucency alone. On paints the window’s color over it: lower values let more of the desktop through; at full, it reads as a frame around the panels rather than as glass.</summary>
+    public static string AppearanceOffLeavesMaterialsOwnDescription => Catalog.Get(nameof(AppearanceOffLeavesMaterialsOwnDescription));
+
+    /// <summary>Clear</summary>
+    public static string AppearanceOpacityClear => Catalog.Get(nameof(AppearanceOpacityClear));
+
+    /// <summary>Opaque</summary>
+    public static string AppearanceOpacityOpaque => Catalog.Get(nameof(AppearanceOpacityOpaque));
+
+    /// <summary>Override background opacity</summary>
+    public static string AppearanceOverrideBackgroundOpacityAccessibleName => Catalog.Get(nameof(AppearanceOverrideBackgroundOpacityAccessibleName));
+
+    /// <summary>Override system appearance</summary>
+    public static string AppearanceOverrideSystemAppearanceAccessibleName => Catalog.Get(nameof(AppearanceOverrideSystemAppearanceAccessibleName));
+
+    /// <summary>Padding, spacing, and corner rounding across the interface.</summary>
+    public static string AppearancePaddingSpacingCornerRoundingDescription => Catalog.Get(nameof(AppearancePaddingSpacingCornerRoundingDescription));
+
+    /// <summary>Palette</summary>
+    public static string AppearancePaletteLabel => Catalog.Get(nameof(AppearancePaletteLabel));
+
+    /// <summary>Pick a custom accent color</summary>
+    public static string AppearancePickCustomAccentColorAccessibleName => Catalog.Get(nameof(AppearancePickCustomAccentColorAccessibleName));
+
+    /// <summary>Pick a preset or start from a custom palette. Every terminal shows a change as it’s made.</summary>
+    public static string AppearancePickPresetStartCustomDescription => Catalog.Get(nameof(AppearancePickPresetStartCustomDescription));
+
+    /// <summary>Pick the terminal background color</summary>
+    public static string AppearancePickTerminalBackgroundColorAccessibleName => Catalog.Get(nameof(AppearancePickTerminalBackgroundColorAccessibleName));
+
+    /// <summary>Pick the terminal cursor color</summary>
+    public static string AppearancePickTerminalCursorColorAccessibleName => Catalog.Get(nameof(AppearancePickTerminalCursorColorAccessibleName));
+
+    /// <summary>Pick the terminal foreground color</summary>
+    public static string AppearancePickTerminalForegroundColorAccessibleName => Catalog.Get(nameof(AppearancePickTerminalForegroundColorAccessibleName));
+
+    /// <summary>Pick the terminal selection color</summary>
+    public static string AppearancePickTerminalSelectionColorAccessibleName => Catalog.Get(nameof(AppearancePickTerminalSelectionColorAccessibleName));
+
+    /// <summary>Platform profile</summary>
+    public static string AppearancePlatformProfileLabel => Catalog.Get(nameof(AppearancePlatformProfileLabel));
+
+    /// <summary>Platform: {platform}</summary>
+    public static string AppearancePlatformSummary(string platform) => Catalog.Format(nameof(AppearancePlatformSummary), MessageArgument.Of(platform));
+
+    /// <summary>Can’t preview these settings. Check the values and try again.</summary>
+    public static string AppearancePreviewFailed => Catalog.Get(nameof(AppearancePreviewFailed));
+
+    /// <summary>Preview</summary>
+    public static string AppearancePreviewHeading => Catalog.Get(nameof(AppearancePreviewHeading));
+
+    /// <summary>Appearance is already being edited in another window. Apply or cancel that preview before editing here.</summary>
+    public static string AppearancePreviewInUse => Catalog.Get(nameof(AppearancePreviewInUse));
+
+    /// <summary>macOS Classic</summary>
+    public static string AppearanceProfileMacOsClassic => Catalog.Get(nameof(AppearanceProfileMacOsClassic));
+
+    /// <summary>macOS Liquid Glass</summary>
+    public static string AppearanceProfileMacOsLiquidGlass => Catalog.Get(nameof(AppearanceProfileMacOsLiquidGlass));
+
+    /// <summary>Profile settings changed</summary>
+    public static string AppearanceProfileSettingsChangedAccessibleName => Catalog.Get(nameof(AppearanceProfileSettingsChangedAccessibleName));
+
+    /// <summary>Puts back the terminal palette and font as they were when this page opened.</summary>
+    public static string AppearancePutsBackTerminalPaletteHelpText => Catalog.Get(nameof(AppearancePutsBackTerminalPaletteHelpText));
+
+    /// <summary>Reset App Defaults</summary>
+    public static string AppearanceResetAppDefaultsButton => Catalog.Get(nameof(AppearanceResetAppDefaultsButton));
+
+    /// <summary>Reset application appearance to defaults</summary>
+    public static string AppearanceResetApplicationAppearanceDefaultsAccessibleName => Catalog.Get(nameof(AppearanceResetApplicationAppearanceDefaultsAccessibleName));
+
+    /// <summary>Retry saving appearance changes</summary>
+    public static string AppearanceRetrySavingAppearanceChangesAccessibleName => Catalog.Get(nameof(AppearanceRetrySavingAppearanceChangesAccessibleName));
+
+    /// <summary>Revert</summary>
+    public static string AppearanceRevertButton => Catalog.Get(nameof(AppearanceRevertButton));
+
+    /// <summary>Revert the terminal palette and font</summary>
+    public static string AppearanceRevertTerminalPaletteFontAccessibleName => Catalog.Get(nameof(AppearanceRevertTerminalPaletteFontAccessibleName));
+
+    /// <summary>Right</summary>
+    public static string AppearanceRightText => Catalog.Get(nameof(AppearanceRightText));
+
+    /// <summary>Sample the accent color from the screen</summary>
+    public static string AppearanceSampleAccentColorScreenAccessibleName => Catalog.Get(nameof(AppearanceSampleAccentColorScreenAccessibleName));
+
+    /// <summary>Click anywhere to sample the {field} color · Esc to cancel</summary>
+    public static string AppearanceSampleColorHint(string field) => Catalog.Format(nameof(AppearanceSampleColorHint), MessageArgument.Of(field));
+
+    /// <summary>Sample a color from the screen</summary>
+    public static string AppearanceSampleColorScreenTooltip => Catalog.Get(nameof(AppearanceSampleColorScreenTooltip));
+
+    /// <summary>Sample a color from the window</summary>
+    public static string AppearanceSampleColorWindowTooltip => Catalog.Get(nameof(AppearanceSampleColorWindowTooltip));
+
+    /// <summary>Sample the terminal background color from the window</summary>
+    public static string AppearanceSampleTerminalBackgroundColorWindowAccessibleName => Catalog.Get(nameof(AppearanceSampleTerminalBackgroundColorWindowAccessibleName));
+
+    /// <summary>Sample the terminal cursor color from the window</summary>
+    public static string AppearanceSampleTerminalCursorColorWindowAccessibleName => Catalog.Get(nameof(AppearanceSampleTerminalCursorColorWindowAccessibleName));
+
+    /// <summary>Sample the terminal foreground color from the window</summary>
+    public static string AppearanceSampleTerminalForegroundColorWindowAccessibleName => Catalog.Get(nameof(AppearanceSampleTerminalForegroundColorWindowAccessibleName));
+
+    /// <summary>Sample the terminal selection color from the window</summary>
+    public static string AppearanceSampleTerminalSelectionColorWindowAccessibleName => Catalog.Get(nameof(AppearanceSampleTerminalSelectionColorWindowAccessibleName));
+
+    /// <summary>Appearance changes weren't saved because saving was canceled.</summary>
+    public static string AppearanceSaveCanceled => Catalog.Get(nameof(AppearanceSaveCanceled));
+
+    /// <summary>Asura couldn't save the appearance changes. Try again.</summary>
+    public static string AppearanceSaveChangesFailed => Catalog.Get(nameof(AppearanceSaveChangesFailed));
+
+    /// <summary>Can’t save the appearance. Check the values and try again.</summary>
+    public static string AppearanceSaveFailed => Catalog.Get(nameof(AppearanceSaveFailed));
+
+    /// <summary>Appearance saved.</summary>
+    public static string AppearanceSaved => Catalog.Get(nameof(AppearanceSaved));
+
+    /// <summary>Saved appearance</summary>
+    public static string AppearanceSavedAppearanceHeading => Catalog.Get(nameof(AppearanceSavedAppearanceHeading));
+
+    /// <summary>Saved Connections</summary>
+    public static string AppearanceSavedConnectionsText => Catalog.Get(nameof(AppearanceSavedConnectionsText));
+
+    /// <summary>The saved profile as the shell renders it right now.</summary>
+    public static string AppearanceSavedProfileShellRendersDescription => Catalog.Get(nameof(AppearanceSavedProfileShellRendersDescription));
+
+    /// <summary>Saved appearance restored.</summary>
+    public static string AppearanceSavedRestored => Catalog.Get(nameof(AppearanceSavedRestored));
+
+    /// <summary>Scale application text across every Asura window.</summary>
+    public static string AppearanceScaleApplicationTextAcrossDescription => Catalog.Get(nameof(AppearanceScaleApplicationTextAcrossDescription));
+
+    /// <summary>Screens</summary>
+    public static string AppearanceScreensText => Catalog.Get(nameof(AppearanceScreensText));
+
+    /// <summary>Scrollback must be from 0 to 10,000,000 lines.</summary>
+    public static string AppearanceScrollbackRange => Catalog.Get(nameof(AppearanceScrollbackRange));
+
+    /// <summary>Selection</summary>
+    public static string AppearanceSelectionLabel => Catalog.Get(nameof(AppearanceSelectionLabel));
+
+    /// <summary>Set background opacity</summary>
+    public static string AppearanceSetBackgroundOpacityLabel => Catalog.Get(nameof(AppearanceSetBackgroundOpacityLabel));
+
+    /// <summary>Settings</summary>
+    public static string AppearanceSettingsText => Catalog.Get(nameof(AppearanceSettingsText));
+
+    /// <summary>Show the desktop through the window’s sidebars and title bar.</summary>
+    public static string AppearanceShowDesktopThroughWindowsDescription => Catalog.Get(nameof(AppearanceShowDesktopThroughWindowsDescription));
+
+    /// <summary>Show tab bar</summary>
+    public static string AppearanceShowTabBarLabel => Catalog.Get(nameof(AppearanceShowTabBarLabel));
+
+    /// <summary>Show workspaces panel</summary>
+    public static string AppearanceShowWorkspacesPanelLabel => Catalog.Get(nameof(AppearanceShowWorkspacesPanelLabel));
+
+    /// <summary>Size</summary>
+    public static string AppearanceSizeLabel => Catalog.Get(nameof(AppearanceSizeLabel));
+
+    /// <summary>Source</summary>
+    public static string AppearanceSourceLabel => Catalog.Get(nameof(AppearanceSourceLabel));
+
+    /// <summary>Spacious</summary>
+    public static string AppearanceSpaciousButton => Catalog.Get(nameof(AppearanceSpaciousButton));
+
+    /// <summary>Spacious density</summary>
+    public static string AppearanceSpaciousDensityAccessibleName => Catalog.Get(nameof(AppearanceSpaciousDensityAccessibleName));
+
+    /// <summary>System</summary>
+    public static string AppearanceSystemText => Catalog.Get(nameof(AppearanceSystemText));
+
+    /// <summary>Tab placement</summary>
+    public static string AppearanceTabPlacementLabel => Catalog.Get(nameof(AppearanceTabPlacementLabel));
+
+    /// <summary>Tab strip at the bottom</summary>
+    public static string AppearanceTabStripBottomAccessibleName => Catalog.Get(nameof(AppearanceTabStripBottomAccessibleName));
+
+    /// <summary>Tab strip on the left</summary>
+    public static string AppearanceTabStripOnLeftAccessibleName => Catalog.Get(nameof(AppearanceTabStripOnLeftAccessibleName));
+
+    /// <summary>Tab strip on the right</summary>
+    public static string AppearanceTabStripOnRightAccessibleName => Catalog.Get(nameof(AppearanceTabStripOnRightAccessibleName));
+
+    /// <summary>Tab strip at the top</summary>
+    public static string AppearanceTabStripTopAccessibleName => Catalog.Get(nameof(AppearanceTabStripTopAccessibleName));
+
+    /// <summary>Tabs &amp; Workspaces</summary>
+    public static string AppearanceTabsWorkspacesHeading => Catalog.Get(nameof(AppearanceTabsWorkspacesHeading));
+
+    /// <summary>Terminal background color</summary>
+    public static string AppearanceTerminalBackgroundColorAccessibleName => Catalog.Get(nameof(AppearanceTerminalBackgroundColorAccessibleName));
+
+    /// <summary>Terminal contrast status</summary>
+    public static string AppearanceTerminalContrastStatusAccessibleName => Catalog.Get(nameof(AppearanceTerminalContrastStatusAccessibleName));
+
+    /// <summary>Terminal cursor color</summary>
+    public static string AppearanceTerminalCursorColorAccessibleName => Catalog.Get(nameof(AppearanceTerminalCursorColorAccessibleName));
+
+    /// <summary>Terminal font family</summary>
+    public static string AppearanceTerminalFontFamilyAccessibleName => Catalog.Get(nameof(AppearanceTerminalFontFamilyAccessibleName));
+
+    /// <summary>Terminal font size</summary>
+    public static string AppearanceTerminalFontSizeAccessibleName => Catalog.Get(nameof(AppearanceTerminalFontSizeAccessibleName));
+
+    /// <summary>Terminal foreground color</summary>
+    public static string AppearanceTerminalForegroundColorAccessibleName => Catalog.Get(nameof(AppearanceTerminalForegroundColorAccessibleName));
+
+    /// <summary>Terminal line height</summary>
+    public static string AppearanceTerminalLineHeightAccessibleName => Catalog.Get(nameof(AppearanceTerminalLineHeightAccessibleName));
+
+    /// <summary>Terminal palette</summary>
+    public static string AppearanceTerminalPaletteHeading => Catalog.Get(nameof(AppearanceTerminalPaletteHeading));
+
+    /// <summary>The terminal profile's typeface, size, and line height.</summary>
+    public static string AppearanceTerminalProfilesTypefaceSizeDescription => Catalog.Get(nameof(AppearanceTerminalProfilesTypefaceSizeDescription));
+
+    /// <summary>The terminal appearance couldn’t be saved.</summary>
+    public static string AppearanceTerminalSaveFailed => Catalog.Get(nameof(AppearanceTerminalSaveFailed));
+
+    /// <summary>Asura couldn’t save the terminal’s appearance. Check the font, sizes, and colors, then try again.</summary>
+    public static string AppearanceTerminalSaveRefused => Catalog.Get(nameof(AppearanceTerminalSaveRefused));
+
+    /// <summary>Terminal appearance saves automatically. Revert puts back the palette and font this page opened with.</summary>
+    public static string AppearanceTerminalSavesAutomatically => Catalog.Get(nameof(AppearanceTerminalSavesAutomatically));
+
+    /// <summary>Terminal selection color</summary>
+    public static string AppearanceTerminalSelectionColorAccessibleName => Catalog.Get(nameof(AppearanceTerminalSelectionColorAccessibleName));
+
+    /// <summary>Follow host</summary>
+    public static string AppearanceTextScaleFollowHost => Catalog.Get(nameof(AppearanceTextScaleFollowHost));
+
+    /// <summary>Text size must be from 50% to 400%.</summary>
+    public static string AppearanceTextSizeRange => Catalog.Get(nameof(AppearanceTextSizeRange));
+
+    /// <summary>Text size: {size}</summary>
+    public static string AppearanceTextSizeSummary(string size) => Catalog.Format(nameof(AppearanceTextSizeSummary), MessageArgument.Of(size));
+
+    /// <summary>Asura Appearance Theme</summary>
+    public static string AppearanceThemeFileType => Catalog.Get(nameof(AppearanceThemeFileType));
+
+    /// <summary>Theme</summary>
+    public static string AppearanceThemeHeading => Catalog.Get(nameof(AppearanceThemeHeading));
+
+    /// <summary>Top</summary>
+    public static string AppearanceTopText => Catalog.Get(nameof(AppearanceTopText));
+
+    /// <summary>Translucency</summary>
+    public static string AppearanceTranslucencyLabel => Catalog.Get(nameof(AppearanceTranslucencyLabel));
+
+    /// <summary>Translucent terminal background</summary>
+    public static string AppearanceTranslucentTerminalBackgroundLabel => Catalog.Get(nameof(AppearanceTranslucentTerminalBackgroundLabel));
+
+    /// <summary>Try Again</summary>
+    public static string AppearanceTryAgainButton => Catalog.Get(nameof(AppearanceTryAgainButton));
+
+    /// <summary>Typography</summary>
+    public static string AppearanceTypographyHeading => Catalog.Get(nameof(AppearanceTypographyHeading));
+
+    /// <summary>Use the {name} palette</summary>
+    public static string AppearanceUsePaletteAccessibleName(string name) => Catalog.Format(nameof(AppearanceUsePaletteAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Where the interface accent comes from.</summary>
+    public static string AppearanceWhereInterfaceAccentComesDescription => Catalog.Get(nameof(AppearanceWhereInterfaceAccentComesDescription));
+
+    /// <summary>Where the tab strip sits, plus how the workspaces panel is arranged.</summary>
+    public static string AppearanceWhereTabStripSitsDescription => Catalog.Get(nameof(AppearanceWhereTabStripSitsDescription));
+
+    /// <summary>Where the tab strip sits</summary>
+    public static string AppearanceWhereTabStripSitsDescription2 => Catalog.Get(nameof(AppearanceWhereTabStripSitsDescription2));
+
+    /// <summary>Which edge the workspaces panel sits on</summary>
+    public static string AppearanceWhichEdgeWorkspacesPanelDescription => Catalog.Get(nameof(AppearanceWhichEdgeWorkspacesPanelDescription));
+
+    /// <summary>Which system’s look to match: window controls, corner radius, and density.</summary>
+    public static string AppearanceWhichSystemsLookMatchDescription => Catalog.Get(nameof(AppearanceWhichSystemsLookMatchDescription));
+
+    /// <summary>Window corners, density, and interface behavior.</summary>
+    public static string AppearanceWindowCornersDensityInterfaceBehaviorDescription => Catalog.Get(nameof(AppearanceWindowCornersDensityInterfaceBehaviorDescription));
+
+    /// <summary>Workspaces panel on the left</summary>
+    public static string AppearanceWorkspacesPanelOnLeftAccessibleName => Catalog.Get(nameof(AppearanceWorkspacesPanelOnLeftAccessibleName));
+
+    /// <summary>Workspaces panel on the right</summary>
+    public static string AppearanceWorkspacesPanelOnRightAccessibleName => Catalog.Get(nameof(AppearanceWorkspacesPanelOnRightAccessibleName));
+
+    /// <summary>Workspaces panel placement</summary>
+    public static string AppearanceWorkspacesPanelPlacementLabel => Catalog.Get(nameof(AppearanceWorkspacesPanelPlacementLabel));
+
     /// <summary>{count, plural, one {# artifact} other {# artifacts}}</summary>
     public static string ArtifactCount(long count) => Catalog.Format(nameof(ArtifactCount), MessageArgument.Of(count));
+
+    /// <summary>Add browser profile</summary>
+    public static string BrowserAddBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserAddBrowserProfileAccessibleName));
+
+    /// <summary>Add persistent browser profile</summary>
+    public static string BrowserAddPersistentBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserAddPersistentBrowserProfileAccessibleName));
+
+    /// <summary>Add Persistent</summary>
+    public static string BrowserAddPersistentButton => Catalog.Get(nameof(BrowserAddPersistentButton));
+
+    /// <summary>Add Private</summary>
+    public static string BrowserAddPrivateButton => Catalog.Get(nameof(BrowserAddPrivateButton));
+
+    /// <summary>Add private-session browser profile</summary>
+    public static string BrowserAddPrivateSessionBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserAddPrivateSessionBrowserProfileAccessibleName));
+
+    /// <summary>Add profile…</summary>
+    public static string BrowserAddProfileTooltip => Catalog.Get(nameof(BrowserAddProfileTooltip));
+
+    /// <summary>Browser HTTP authentication host</summary>
+    public static string BrowserBrowserHTTPAuthenticationHostAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationHostAccessibleName));
+
+    /// <summary>Browser HTTP authentication network route</summary>
+    public static string BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName));
+
+    /// <summary>Browser HTTP authentication password</summary>
+    public static string BrowserBrowserHTTPAuthenticationPasswordAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationPasswordAccessibleName));
+
+    /// <summary>Browser HTTP authentication port</summary>
+    public static string BrowserBrowserHTTPAuthenticationPortAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationPortAccessibleName));
+
+    /// <summary>Browser HTTP authentication protocol</summary>
+    public static string BrowserBrowserHTTPAuthenticationProtocolAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationProtocolAccessibleName));
+
+    /// <summary>Browser HTTP authentication realm</summary>
+    public static string BrowserBrowserHTTPAuthenticationRealmAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationRealmAccessibleName));
+
+    /// <summary>Browser HTTP authentication scheme</summary>
+    public static string BrowserBrowserHTTPAuthenticationSchemeAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationSchemeAccessibleName));
+
+    /// <summary>Browser HTTP authentication username</summary>
+    public static string BrowserBrowserHTTPAuthenticationUsernameAccessibleName => Catalog.Get(nameof(BrowserBrowserHTTPAuthenticationUsernameAccessibleName));
+
+    /// <summary>Browsing data</summary>
+    public static string BrowserBrowsingDataHeading => Catalog.Get(nameof(BrowserBrowsingDataHeading));
+
+    /// <summary>Cancel browser profile clearing</summary>
+    public static string BrowserCancelBrowserProfileClearingAccessibleName => Catalog.Get(nameof(BrowserCancelBrowserProfileClearingAccessibleName));
+
+    /// <summary>Clear Cookies</summary>
+    public static string BrowserClearCookiesButton => Catalog.Get(nameof(BrowserClearCookiesButton));
+
+    /// <summary>Clear cookies or HTTP authentication for the selected profile on their own. To reset all of its data, first close every browser panel that uses it. Downloads are blocked, and clearing never touches your own files.</summary>
+    public static string BrowserClearCookiesHTTPAuthenticationDescription => Catalog.Get(nameof(BrowserClearCookiesHTTPAuthenticationDescription));
+
+    /// <summary>Clear cookies for the selected browser profile</summary>
+    public static string BrowserClearCookiesSelectedBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserClearCookiesSelectedBrowserProfileAccessibleName));
+
+    /// <summary>Clear HTTP Authentication</summary>
+    public static string BrowserClearHTTPAuthenticationButton => Catalog.Get(nameof(BrowserClearHTTPAuthenticationButton));
+
+    /// <summary>Clear HTTP authentication for the selected browser profile</summary>
+    public static string BrowserClearHTTPAuthenticationSelectedAccessibleName => Catalog.Get(nameof(BrowserClearHTTPAuthenticationSelectedAccessibleName));
+
+    /// <summary>Connect through</summary>
+    public static string BrowserConnectThroughLabel => Catalog.Get(nameof(BrowserConnectThroughLabel));
+
+    /// <summary>Default browser profile sharing</summary>
+    public static string BrowserDefaultBrowserProfileSharingAccessibleName => Catalog.Get(nameof(BrowserDefaultBrowserProfileSharingAccessibleName));
+
+    /// <summary>Default named browser profile</summary>
+    public static string BrowserDefaultNamedBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserDefaultNamedBrowserProfileAccessibleName));
+
+    /// <summary>Default named profile</summary>
+    public static string BrowserDefaultNamedProfileLabel => Catalog.Get(nameof(BrowserDefaultNamedProfileLabel));
+
+    /// <summary>Default profile sharing</summary>
+    public static string BrowserDefaultProfileSharingLabel => Catalog.Get(nameof(BrowserDefaultProfileSharingLabel));
+
+    /// <summary>Defaults</summary>
+    public static string BrowserDefaultsHeading => Catalog.Get(nameof(BrowserDefaultsHeading));
+
+    /// <summary>Delete…</summary>
+    public static string BrowserDeleteMenuItem => Catalog.Get(nameof(BrowserDeleteMenuItem));
+
+    /// <summary>Delete profile…</summary>
+    public static string BrowserDeleteProfileTooltip => Catalog.Get(nameof(BrowserDeleteProfileTooltip));
+
+    /// <summary>Delete selected browser profile</summary>
+    public static string BrowserDeleteSelectedBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserDeleteSelectedBrowserProfileAccessibleName));
+
+    /// <summary>Detach</summary>
+    public static string BrowserDetachButton => Catalog.Get(nameof(BrowserDetachButton));
+
+    /// <summary>Detach selected browser profile HTTP authentication</summary>
+    public static string BrowserDetachSelectedBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserDetachSelectedBrowserProfileAccessibleName));
+
+    /// <summary>The HTTP authentication you entered for this browser profile hasn't been saved. If you discard it, the profile keeps the authentication it had.</summary>
+    public static string BrowserDiscardAuthenticationDetail => Catalog.Get(nameof(BrowserDiscardAuthenticationDetail));
+
+    /// <summary>Discard HTTP Authentication Changes?</summary>
+    public static string BrowserDiscardAuthenticationHeading => Catalog.Get(nameof(BrowserDiscardAuthenticationHeading));
+
+    /// <summary>Discarded when its panel closes</summary>
+    public static string BrowserDiscardedWhenPanelClosesTooltip => Catalog.Get(nameof(BrowserDiscardedWhenPanelClosesTooltip));
+
+    /// <summary>Enable browser profile {name}</summary>
+    public static string BrowserEnableProfileAccessibleName(string name) => Catalog.Format(nameof(BrowserEnableProfileAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>HTTP authentication</summary>
+    public static string BrowserHTTPAuthenticationHeading => Catalog.Get(nameof(BrowserHTTPAuthenticationHeading));
+
+    /// <summary>Answers Basic or Digest sign-in requests from one site, reached one way, for the selected profile. The password stays in {store}.</summary>
+    public static string BrowserHttpAuthenticationDescription(string store) => Catalog.Format(nameof(BrowserHttpAuthenticationDescription), MessageArgument.Of(store));
+
+    /// <summary>Kept between runs, encrypted when Asura quits</summary>
+    public static string BrowserKeptBetweenRunsEncryptedTooltip => Catalog.Get(nameof(BrowserKeptBetweenRunsEncryptedTooltip));
+
+    /// <summary>Leave the password empty to keep the stored one. The built-in profile can’t store authentication. Open browser panels keep the profile settings they started with until they close.</summary>
+    public static string BrowserLeavePasswordEmptyKeepText => Catalog.Get(nameof(BrowserLeavePasswordEmptyKeepText));
+
+    /// <summary>Manage browser profiles. Persistent profiles keep cookies, site storage, cache, and history in encrypted storage between runs. Permission requests and downloads are blocked.</summary>
+    public static string BrowserManageBrowserProfilesPersistentDescription => Catalog.Get(nameof(BrowserManageBrowserProfilesPersistentDescription));
+
+    /// <summary>Named browser profiles</summary>
+    public static string BrowserNamedBrowserProfilesAccessibleName => Catalog.Get(nameof(BrowserNamedBrowserProfilesAccessibleName));
+
+    /// <summary>Named profiles</summary>
+    public static string BrowserNamedProfilesHeading => Catalog.Get(nameof(BrowserNamedProfilesHeading));
+
+    /// <summary>New browser profile name</summary>
+    public static string BrowserNewBrowserProfileNameAccessibleName => Catalog.Get(nameof(BrowserNewBrowserProfileNameAccessibleName));
+
+    /// <summary>New profile name</summary>
+    public static string BrowserNewProfileNameWatermark => Catalog.Get(nameof(BrowserNewProfileNameWatermark));
+
+    /// <summary>Operations</summary>
+    public static string BrowserOperationsWatermark => Catalog.Get(nameof(BrowserOperationsWatermark));
+
+    /// <summary>Persistent profiles are encrypted when Asura quits and restored the next time it opens. Private profiles are discarded when their panel closes. Select a profile to manage its authentication and saved data below.</summary>
+    public static string BrowserPersistentProfilesEncryptedWhenDescription => Catalog.Get(nameof(BrowserPersistentProfilesEncryptedWhenDescription));
+
+    /// <summary>Persistent profiles keep cookies, site storage, cache, and history in encrypted storage between runs. Permission requests and downloads are blocked.</summary>
+    public static string BrowserPersistentProfilesKeepCookiesDescription => Catalog.Get(nameof(BrowserPersistentProfilesKeepCookiesDescription));
+
+    /// <summary>Profile name</summary>
+    public static string BrowserProfileNameLabel => Catalog.Get(nameof(BrowserProfileNameLabel));
+
+    /// <summary>Protocol</summary>
+    public static string BrowserProtocolLabel => Catalog.Get(nameof(BrowserProtocolLabel));
+
+    /// <summary>Realm (optional)</summary>
+    public static string BrowserRealmOptionalLabel => Catalog.Get(nameof(BrowserRealmOptionalLabel));
+
+    /// <summary>Required when attaching; leave empty to keep the stored password.</summary>
+    public static string BrowserRequiredWhenAttachingLeaveHelpText => Catalog.Get(nameof(BrowserRequiredWhenAttachingLeaveHelpText));
+
+    /// <summary>Required when attaching</summary>
+    public static string BrowserRequiredWhenAttachingWatermark => Catalog.Get(nameof(BrowserRequiredWhenAttachingWatermark));
+
+    /// <summary>Reset All Data</summary>
+    public static string BrowserResetAllDataButton => Catalog.Get(nameof(BrowserResetAllDataButton));
+
+    /// <summary>Reset all data for the selected browser profile</summary>
+    public static string BrowserResetAllDataSelectedAccessibleName => Catalog.Get(nameof(BrowserResetAllDataSelectedAccessibleName));
+
+    /// <summary>Save Authentication</summary>
+    public static string BrowserSaveAuthenticationButton => Catalog.Get(nameof(BrowserSaveAuthenticationButton));
+
+    /// <summary>Save selected browser profile HTTP authentication</summary>
+    public static string BrowserSaveSelectedBrowserProfileAccessibleName => Catalog.Get(nameof(BrowserSaveSelectedBrowserProfileAccessibleName));
+
+    /// <summary>Saved data</summary>
+    public static string BrowserSavedDataLabel => Catalog.Get(nameof(BrowserSavedDataLabel));
+
+    /// <summary>Scheme</summary>
+    public static string BrowserSchemeLabel => Catalog.Get(nameof(BrowserSchemeLabel));
+
+    /// <summary>Used by new browser panels. If it’s turned off or missing, the panel says so instead of using another profile.</summary>
+    public static string BrowserUsedNewBrowserPanelsDescription => Catalog.Get(nameof(BrowserUsedNewBrowserPanelsDescription));
+
+    /// <summary>Whether browser panels that use the built-in Default profile share one session across workspaces or keep one for each workspace.</summary>
+    public static string BrowserWhetherBrowserPanelsUseDescription => Catalog.Get(nameof(BrowserWhetherBrowserPanelsUseDescription));
 
     /// <summary>{count, plural, one {Cleared # snapshot.} other {Cleared # snapshots.}}</summary>
     public static string ClearedSnapshots(long count) => Catalog.Format(nameof(ClearedSnapshots), MessageArgument.Of(count));
 
     /// <summary>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</summary>
     public static string ConflictCountOrNone(long count) => Catalog.Format(nameof(ConflictCountOrNone), MessageArgument.Of(count));
+
+    /// <summary>Add Connection…</summary>
+    public static string ConnectionsAddConnectionAccessibleName => Catalog.Get(nameof(ConnectionsAddConnectionAccessibleName));
+
+    /// <summary>Add a connection to reach a server, a cluster, a database, or remote files.</summary>
+    public static string ConnectionsAddConnectionReachServerDescription => Catalog.Get(nameof(ConnectionsAddConnectionReachServerDescription));
+
+    /// <summary>Add connection…</summary>
+    public static string ConnectionsAddConnectionTooltip => Catalog.Get(nameof(ConnectionsAddConnectionTooltip));
+
+    /// <summary>Credentials for saved connections stay in {store}.</summary>
+    public static string ConnectionsCredentialsStayIn(string store) => Catalog.Format(nameof(ConnectionsCredentialsStayIn), MessageArgument.Of(store));
+
+    /// <summary>Delete connection</summary>
+    public static string ConnectionsDeleteConnectionTooltip => Catalog.Get(nameof(ConnectionsDeleteConnectionTooltip));
+
+    /// <summary>Delete selected connection</summary>
+    public static string ConnectionsDeleteSelectedConnectionAccessibleName => Catalog.Get(nameof(ConnectionsDeleteSelectedConnectionAccessibleName));
+
+    /// <summary>Edit connection {name}</summary>
+    public static string ConnectionsEditConnectionAccessibleName(string name) => Catalog.Format(nameof(ConnectionsEditConnectionAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Filter connections</summary>
+    public static string ConnectionsFilterConnectionsWatermark => Catalog.Get(nameof(ConnectionsFilterConnectionsWatermark));
+
+    /// <summary>Filter saved connections</summary>
+    public static string ConnectionsFilterSavedConnectionsAccessibleName => Catalog.Get(nameof(ConnectionsFilterSavedConnectionsAccessibleName));
+
+    /// <summary>Manage your saved terminal, file, database, and Kubernetes connections.</summary>
+    public static string ConnectionsManageSavedTerminalFileDescription => Catalog.Get(nameof(ConnectionsManageSavedTerminalFileDescription));
+
+    /// <summary>Move to Workspace</summary>
+    public static string ConnectionsMoveWorkspaceMenuItem => Catalog.Get(nameof(ConnectionsMoveWorkspaceMenuItem));
+
+    /// <summary>No matches</summary>
+    public static string ConnectionsNoMatchesHeading => Catalog.Get(nameof(ConnectionsNoMatchesHeading));
+
+    /// <summary>No saved connection matches the filter.</summary>
+    public static string ConnectionsNoSavedConnectionMatchesFilterDescription => Catalog.Get(nameof(ConnectionsNoSavedConnectionMatchesFilterDescription));
+
+    /// <summary>No saved connections</summary>
+    public static string ConnectionsNoSavedConnectionsHeading => Catalog.Get(nameof(ConnectionsNoSavedConnectionsHeading));
+
+    /// <summary>Saved connections</summary>
+    public static string ConnectionsSavedConnectionsHeading => Catalog.Get(nameof(ConnectionsSavedConnectionsHeading));
+
+    /// <summary>Shared by all workspaces: any workspace can open one in a tab or a panel.</summary>
+    public static string ConnectionsSharedAllWorkspacesAnyDescription => Catalog.Get(nameof(ConnectionsSharedAllWorkspacesAnyDescription));
+
+    /// <summary>These keep connections only they list. Open a workspace’s settings to see them.</summary>
+    public static string ConnectionsTheseKeepConnectionsOnlyDescription => Catalog.Get(nameof(ConnectionsTheseKeepConnectionsOnlyDescription));
+
+    /// <summary>Workspaces with their own connections</summary>
+    public static string ConnectionsWorkspacesTheirOwnConnectionsLabel => Catalog.Get(nameof(ConnectionsWorkspacesTheirOwnConnectionsLabel));
+
+    /// <summary>Current session history privacy</summary>
+    public static string DataCurrentSessionHistoryPrivacyAccessibleName => Catalog.Get(nameof(DataCurrentSessionHistoryPrivacyAccessibleName));
+
+    /// <summary>Export support information without terminal content, commands, credentials, or environment values.</summary>
+    public static string DataExportSupportInformationWithoutDescription => Catalog.Get(nameof(DataExportSupportInformationWithoutDescription));
+
+    /// <summary>Getting started &amp; local privacy</summary>
+    public static string DataGettingStartedLocalPrivacyLabel => Catalog.Get(nameof(DataGettingStartedLocalPrivacyLabel));
+
+    /// <summary>Open session history privacy controls</summary>
+    public static string DataOpenSessionHistoryPrivacyControlsAccessibleName => Catalog.Get(nameof(DataOpenSessionHistoryPrivacyControlsAccessibleName));
+
+    /// <summary>Review getting started setup</summary>
+    public static string DataReviewGettingStartedSetupAccessibleName => Catalog.Get(nameof(DataReviewGettingStartedSetupAccessibleName));
+
+    /// <summary>Review Setup…</summary>
+    public static string DataReviewSetupButton => Catalog.Get(nameof(DataReviewSetupButton));
+
+    /// <summary>Review setup, import or export settings, and manage session-history retention.</summary>
+    public static string DataReviewSetupImportExportDescription => Catalog.Get(nameof(DataReviewSetupImportExportDescription));
+
+    /// <summary>Session History</summary>
+    public static string DataSessionHistoryButton => Catalog.Get(nameof(DataSessionHistoryButton));
+
+    /// <summary>Setup &amp; privacy</summary>
+    public static string DataSetupPrivacyHeading => Catalog.Get(nameof(DataSetupPrivacyHeading));
+
+    /// <summary>That isn't available on this computer.</summary>
+    public static string DiagnosticsActionUnavailable => Catalog.Get(nameof(DiagnosticsActionUnavailable));
+
+    /// <summary>The bundle action was canceled.</summary>
+    public static string DiagnosticsBundleActionCanceled => Catalog.Get(nameof(DiagnosticsBundleActionCanceled));
+
+    /// <summary>Diagnostics bundle {name} was created.</summary>
+    public static string DiagnosticsBundleCreated(string name) => Catalog.Format(nameof(DiagnosticsBundleCreated), MessageArgument.Of(name));
+
+    /// <summary>Asura diagnostics bundle</summary>
+    public static string DiagnosticsBundleFileType => Catalog.Get(nameof(DiagnosticsBundleFileType));
+
+    /// <summary>Cancel diagnostics export</summary>
+    public static string DiagnosticsCancelDiagnosticsExportAccessibleName => Catalog.Get(nameof(DiagnosticsCancelDiagnosticsExportAccessibleName));
+
+    /// <summary>Choose how much eligible diagnostic detail to include. Secret filtering is always enforced.</summary>
+    public static string DiagnosticsChooseDetailMessage => Catalog.Get(nameof(DiagnosticsChooseDetailMessage));
+
+    /// <summary>Collecting the selected diagnostics.</summary>
+    public static string DiagnosticsCollecting => Catalog.Get(nameof(DiagnosticsCollecting));
+
+    /// <summary>Complete or dismiss the system save dialog to continue.</summary>
+    public static string DiagnosticsCompleteSaveDialog => Catalog.Get(nameof(DiagnosticsCompleteSaveDialog));
+
+    /// <summary>Create Bundle…</summary>
+    public static string DiagnosticsCreateBundleButton => Catalog.Get(nameof(DiagnosticsCreateBundleButton));
+
+    /// <summary>Create diagnostics bundle</summary>
+    public static string DiagnosticsCreateDiagnosticsBundleAccessibleName => Catalog.Get(nameof(DiagnosticsCreateDiagnosticsBundleAccessibleName));
+
+    /// <summary>Asura couldn't create the diagnostics file. Try again.</summary>
+    public static string DiagnosticsCreateFailed => Catalog.Get(nameof(DiagnosticsCreateFailed));
+
+    /// <summary>Asura couldn't create the diagnostics file. No diagnostic details were shared. Try again.</summary>
+    public static string DiagnosticsCreateFailedNothingShared => Catalog.Get(nameof(DiagnosticsCreateFailedNothingShared));
+
+    /// <summary>Create a support archive after reviewing what it contains.</summary>
+    public static string DiagnosticsCreateSupportArchiveAfterDescription => Catalog.Get(nameof(DiagnosticsCreateSupportArchiveAfterDescription));
+
+    /// <summary>The selected diagnostics destination is unavailable or not writable.</summary>
+    public static string DiagnosticsDestinationUnavailable => Catalog.Get(nameof(DiagnosticsDestinationUnavailable));
+
+    /// <summary>Diagnostic detail</summary>
+    public static string DiagnosticsDiagnosticDetailLabel => Catalog.Get(nameof(DiagnosticsDiagnosticDetailLabel));
+
+    /// <summary>Diagnostics bundle</summary>
+    public static string DiagnosticsDiagnosticsBundleHeading => Catalog.Get(nameof(DiagnosticsDiagnosticsBundleHeading));
+
+    /// <summary>Diagnostics detail and redaction level</summary>
+    public static string DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName => Catalog.Get(nameof(DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName));
+
+    /// <summary>Diagnostics export progress</summary>
+    public static string DiagnosticsDiagnosticsExportProgressAccessibleName => Catalog.Get(nameof(DiagnosticsDiagnosticsExportProgressAccessibleName));
+
+    /// <summary>Diagnostics export was canceled.</summary>
+    public static string DiagnosticsExportCanceled => Catalog.Get(nameof(DiagnosticsExportCanceled));
+
+    /// <summary>Export Diagnostics</summary>
+    public static string DiagnosticsExportDialogTitle => Catalog.Get(nameof(DiagnosticsExportDialogTitle));
+
+    /// <summary>Adds eligible application logs and crash reports; mandatory secret filtering still applies.</summary>
+    public static string DiagnosticsFullDescription => Catalog.Get(nameof(DiagnosticsFullDescription));
+
+    /// <summary>Full diagnostics</summary>
+    public static string DiagnosticsFullOption => Catalog.Get(nameof(DiagnosticsFullOption));
+
+    /// <summary>The diagnostics source produced an invalid export request.</summary>
+    public static string DiagnosticsInvalidRequest => Catalog.Get(nameof(DiagnosticsInvalidRequest));
+
+    /// <summary>Last exported bundle</summary>
+    public static string DiagnosticsLastExportedBundleHeading => Catalog.Get(nameof(DiagnosticsLastExportedBundleHeading));
+
+    /// <summary>Open last diagnostics bundle</summary>
+    public static string DiagnosticsOpenLastDiagnosticsBundleAccessibleName => Catalog.Get(nameof(DiagnosticsOpenLastDiagnosticsBundleAccessibleName));
+
+    /// <summary>Opened the last diagnostics bundle.</summary>
+    public static string DiagnosticsOpenedBundle => Catalog.Get(nameof(DiagnosticsOpenedBundle));
+
+    /// <summary>{artifacts} · {size} archive</summary>
+    public static string DiagnosticsReceiptSummary(string artifacts, string size) => Catalog.Format(nameof(DiagnosticsReceiptSummary), MessageArgument.Of(artifacts), MessageArgument.Of(size));
+
+    /// <summary>Reveal last diagnostics bundle in file manager</summary>
+    public static string DiagnosticsRevealLastDiagnosticsBundleAccessibleName => Catalog.Get(nameof(DiagnosticsRevealLastDiagnosticsBundleAccessibleName));
+
+    /// <summary>Revealed the last diagnostics bundle in the file manager.</summary>
+    public static string DiagnosticsRevealedBundle => Catalog.Get(nameof(DiagnosticsRevealedBundle));
+
+    /// <summary>This installation supports safe-summary export only. Secret filtering is always enforced.</summary>
+    public static string DiagnosticsSafeOnlyMessage => Catalog.Get(nameof(DiagnosticsSafeOnlyMessage));
+
+    /// <summary>Exports component status and performance summaries with the least diagnostic detail.</summary>
+    public static string DiagnosticsSafeSummaryDescription => Catalog.Get(nameof(DiagnosticsSafeSummaryDescription));
+
+    /// <summary>Safe summary</summary>
+    public static string DiagnosticsSafeSummaryOption => Catalog.Get(nameof(DiagnosticsSafeSummaryOption));
+
+    /// <summary>Secrets are never included</summary>
+    public static string DiagnosticsSecretsNeverIncludedTitle => Catalog.Get(nameof(DiagnosticsSecretsNeverIncludedTitle));
+
+    /// <summary>Asura couldn't show the diagnostics file. Find it in the folder you chose.</summary>
+    public static string DiagnosticsShowFailed => Catalog.Get(nameof(DiagnosticsShowFailed));
+
+    /// <summary>Show in Folder</summary>
+    public static string DiagnosticsShowFolderButton => Catalog.Get(nameof(DiagnosticsShowFolderButton));
+
+    /// <summary>Diagnostics export status</summary>
+    public static string DiagnosticsStatusAccessibleName => Catalog.Get(nameof(DiagnosticsStatusAccessibleName));
+
+    /// <summary>Canceled</summary>
+    public static string DiagnosticsStatusCanceled => Catalog.Get(nameof(DiagnosticsStatusCanceled));
+
+    /// <summary>Choosing</summary>
+    public static string DiagnosticsStatusChoosing => Catalog.Get(nameof(DiagnosticsStatusChoosing));
+
+    /// <summary>Collecting</summary>
+    public static string DiagnosticsStatusCollecting => Catalog.Get(nameof(DiagnosticsStatusCollecting));
+
+    /// <summary>Created</summary>
+    public static string DiagnosticsStatusCreated => Catalog.Get(nameof(DiagnosticsStatusCreated));
+
+    /// <summary>Error</summary>
+    public static string DiagnosticsStatusError => Catalog.Get(nameof(DiagnosticsStatusError));
+
+    /// <summary>Exporting</summary>
+    public static string DiagnosticsStatusExporting => Catalog.Get(nameof(DiagnosticsStatusExporting));
+
+    /// <summary>Diagnostics export status: {message}</summary>
+    public static string DiagnosticsStatusWithMessageAccessibleName(string message) => Catalog.Format(nameof(DiagnosticsStatusWithMessageAccessibleName), MessageArgument.Of(message));
+
+    /// <summary>Terminal contents, commands, credentials, environment values, and other secrets are never added to the bundle.</summary>
+    public static string DiagnosticsTerminalContentsCommandsCredentialsFootnote => Catalog.Get(nameof(DiagnosticsTerminalContentsCommandsCredentialsFootnote));
+
+    /// <summary>The selected diagnostics exceed the safe export size limits.</summary>
+    public static string DiagnosticsTooLarge => Catalog.Get(nameof(DiagnosticsTooLarge));
+
+    /// <summary>Export stopped because the diagnostics didn't pass the mandatory safety review.</summary>
+    public static string DiagnosticsUnsafeContent => Catalog.Get(nameof(DiagnosticsUnsafeContent));
+
+    /// <summary>Reviewing and writing the diagnostics bundle.</summary>
+    public static string DiagnosticsWritingBundle => Catalog.Get(nameof(DiagnosticsWritingBundle));
 
     /// <summary>{count, plural, one {Export Session History (# Session)} other {Export Session History (# Sessions)}}</summary>
     public static string ExportSessionHistoryTitle(long count) => Catalog.Format(nameof(ExportSessionHistoryTitle), MessageArgument.Of(count));
@@ -31,11 +1351,104 @@ public static partial class SettingsText
     /// <summary>{count, plural, one {# file} other {# files}}</summary>
     public static string FileCount(long count) => Catalog.Format(nameof(FileCount), MessageArgument.Of(count));
 
+    /// <summary>Auto-load preview threshold in megabytes</summary>
+    public static string FilesAutoLoadPreviewThresholdMegabytesAccessibleName => Catalog.Get(nameof(FilesAutoLoadPreviewThresholdMegabytesAccessibleName));
+
+    /// <summary>Auto-load previews up to</summary>
+    public static string FilesAutoLoadPreviewsUpLabel => Catalog.Get(nameof(FilesAutoLoadPreviewsUpLabel));
+
+    /// <summary>Choose how remote files are previewed and cached. File connections are on the Connections page.</summary>
+    public static string FilesChooseHowRemoteFilesDescription => Catalog.Get(nameof(FilesChooseHowRemoteFilesDescription));
+
+    /// <summary>Clear Cache</summary>
+    public static string FilesClearCacheButton => Catalog.Get(nameof(FilesClearCacheButton));
+
+    /// <summary>Clear preview cache</summary>
+    public static string FilesClearPreviewCacheAccessibleName => Catalog.Get(nameof(FilesClearPreviewCacheAccessibleName));
+
+    /// <summary>Keep downloaded previews between runs</summary>
+    public static string FilesKeepDownloadedPreviewsBetweenRunsLabel => Catalog.Get(nameof(FilesKeepDownloadedPreviewsBetweenRunsLabel));
+
+    /// <summary>MB</summary>
+    public static string FilesMBText => Catalog.Get(nameof(FilesMBText));
+
+    /// <summary>The most disk the preview cache may hold. When it fills, the copies you haven't looked at longest are removed first. This bounds the cache; it never fails a preview.</summary>
+    public static string FilesMostDiskPreviewCacheDescription => Catalog.Get(nameof(FilesMostDiskPreviewCacheDescription));
+
+    /// <summary>Preview cache</summary>
+    public static string FilesPreviewCacheLabel => Catalog.Get(nameof(FilesPreviewCacheLabel));
+
+    /// <summary>Preview cache size limit</summary>
+    public static string FilesPreviewCacheSizeLimitLabel => Catalog.Get(nameof(FilesPreviewCacheSizeLimitLabel));
+
+    /// <summary>Preview cache size limit in megabytes</summary>
+    public static string FilesPreviewCacheSizeLimitMegabytesAccessibleName => Catalog.Get(nameof(FilesPreviewCacheSizeLimitMegabytesAccessibleName));
+
+    /// <summary>Remote previews</summary>
+    public static string FilesRemotePreviewsHeading => Catalog.Get(nameof(FilesRemotePreviewsHeading));
+
+    /// <summary>Selecting a remote file downloads it for preview. Files up to this size are fetched the moment they are selected; larger ones show a download action instead, so scrolling a listing never spends bandwidth you didn't ask to spend. Local files are unaffected — nothing is downloaded for them.</summary>
+    public static string FilesSelectingRemoteFileDownloadsDescription => Catalog.Get(nameof(FilesSelectingRemoteFileDownloadsDescription));
+
+    /// <summary>When on, downloaded files stay on disk so opening one again is instant, even after a restart. When off, previews are kept only while Asura runs, in memory or in an encrypted file, and are deleted when you quit. A copy left behind if Asura quits unexpectedly can't be read.</summary>
+    public static string FilesWhenOnDownloadedFilesDescription => Catalog.Get(nameof(FilesWhenOnDownloadedFilesDescription));
+
     /// <summary>{date} · {time} · {number} · {size}</summary>
     public static string FormatSample(string date, string time, string number, string size) => Catalog.Format(nameof(FormatSample), MessageArgument.Of(date), MessageArgument.Of(time), MessageArgument.Of(number), MessageArgument.Of(size));
 
     /// <summary>Format sample</summary>
     public static string FormatSampleName => Catalog.Get(nameof(FormatSampleName));
+
+    /// <summary>All</summary>
+    public static string IconPickerAllText => Catalog.Get(nameof(IconPickerAllText));
+
+    /// <summary>Filter icons</summary>
+    public static string IconPickerFilterIconsWatermark => Catalog.Get(nameof(IconPickerFilterIconsWatermark));
+
+    /// <summary>{count, plural, one {# icon} other {# icons}}</summary>
+    public static string IconPickerIconCount(long count) => Catalog.Format(nameof(IconPickerIconCount), MessageArgument.Of(count));
+
+    /// <summary>No icon matches that search.</summary>
+    public static string IconPickerNoMatches => Catalog.Get(nameof(IconPickerNoMatches));
+
+    /// <summary>Pick one, or narrow the search.</summary>
+    public static string IconPickerPickOrNarrow => Catalog.Get(nameof(IconPickerPickOrNarrow));
+
+    /// <summary>Search to reach the rest of the set.</summary>
+    public static string IconPickerSearchForMore => Catalog.Get(nameof(IconPickerSearchForMore));
+
+    /// <summary>Show every icon</summary>
+    public static string IconPickerShowEveryIconTooltip => Catalog.Get(nameof(IconPickerShowEveryIconTooltip));
+
+    /// <summary>{count, plural, one {Resolve # shortcut conflict before saving. {issues}} other {Resolve # shortcut conflicts before saving. {issues}}}</summary>
+    public static string KeybindingConflictsBeforeSave(long count, string issues) => Catalog.Format(nameof(KeybindingConflictsBeforeSave), MessageArgument.Of(count), MessageArgument.Of(issues));
+
+    /// <summary>“{shortcut}” is assigned more than once in {contexts}.</summary>
+    public static string KeymapIssueExactBinding(string shortcut, string contexts) => Catalog.Format(nameof(KeymapIssueExactBinding), MessageArgument.Of(shortcut), MessageArgument.Of(contexts));
+
+    /// <summary>“{shortcut}” is the menu shortcut for {owner}, so the menu runs instead of this command.</summary>
+    public static string KeymapIssueMenuShortcut(string shortcut, string owner) => Catalog.Format(nameof(KeymapIssueMenuShortcut), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
+
+    /// <summary>“{shortcut}” is ambiguous in contexts that can be active together.</summary>
+    public static string KeymapIssueOverlappingContexts(string shortcut) => Catalog.Format(nameof(KeymapIssueOverlappingContexts), MessageArgument.Of(shortcut));
+
+    /// <summary>“{first}” and “{second}” cannot both resolve while their contexts overlap.</summary>
+    public static string KeymapIssuePrefixCollision(string first, string second) => Catalog.Format(nameof(KeymapIssuePrefixCollision), MessageArgument.Of(first), MessageArgument.Of(second));
+
+    /// <summary>“{shortcut}” in the lower-priority context is shadowed whenever both contexts are active.</summary>
+    public static string KeymapIssueShadowedBinding(string shortcut) => Catalog.Format(nameof(KeymapIssueShadowedBinding), MessageArgument.Of(shortcut));
+
+    /// <summary>“{shortcut}” is reserved by macOS for {owner}, so this shortcut never reaches Asura.</summary>
+    public static string KeymapIssueSystemShortcut(string shortcut, string owner) => Catalog.Format(nameof(KeymapIssueSystemShortcut), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
+
+    /// <summary>Terminal shortcut “{shortcut}” must contain exactly one key stroke. Multi-stroke sequences are available in application keymaps.</summary>
+    public static string KeymapIssueTerminalSequence(string shortcut) => Catalog.Format(nameof(KeymapIssueTerminalSequence), MessageArgument.Of(shortcut));
+
+    /// <summary>This version of Asura doesn't have the command “{command}”. Its shortcut is kept for later versions.</summary>
+    public static string KeymapIssueUnknownCommand(string command) => Catalog.Format(nameof(KeymapIssueUnknownCommand), MessageArgument.Of(command));
+
+    /// <summary>Terminal key “{key}” is not supported by every desktop renderer.</summary>
+    public static string KeymapIssueUnsupportedTerminalKey(string key) => Catalog.Format(nameof(KeymapIssueUnsupportedTerminalKey), MessageArgument.Of(key));
 
     /// <summary>Language</summary>
     public static string LanguageLabel => Catalog.Get(nameof(LanguageLabel));
@@ -45,6 +1458,264 @@ public static partial class SettingsText
 
     /// <summary>Language &amp; region</summary>
     public static string LanguageRegionHeading => Catalog.Get(nameof(LanguageRegionHeading));
+
+    /// <summary>AI</summary>
+    public static string NavAILabel => Catalog.Get(nameof(NavAILabel));
+
+    /// <summary>About</summary>
+    public static string NavAboutLabel => Catalog.Get(nameof(NavAboutLabel));
+
+    /// <summary>Appearance</summary>
+    public static string NavAppearanceLabel => Catalog.Get(nameof(NavAppearanceLabel));
+
+    /// <summary>Back to {page}</summary>
+    public static string NavBackToAccessibleName(string page) => Catalog.Format(nameof(NavBackToAccessibleName), MessageArgument.Of(page));
+
+    /// <summary>Back to {page} (⌘[)</summary>
+    public static string NavBackToTooltip(string page) => Catalog.Format(nameof(NavBackToTooltip), MessageArgument.Of(page));
+
+    /// <summary>Back (⌘[)</summary>
+    public static string NavBackTooltip => Catalog.Get(nameof(NavBackTooltip));
+
+    /// <summary>Browser</summary>
+    public static string NavBrowserLabel => Catalog.Get(nameof(NavBrowserLabel));
+
+    /// <summary>Connections</summary>
+    public static string NavConnectionsLabel => Catalog.Get(nameof(NavConnectionsLabel));
+
+    /// <summary>Data &amp; Diagnostics</summary>
+    public static string NavDataDiagnosticsLabel => Catalog.Get(nameof(NavDataDiagnosticsLabel));
+
+    /// <summary>Files &amp; Transfers</summary>
+    public static string NavFilesTransfersLabel => Catalog.Get(nameof(NavFilesTransfersLabel));
+
+    /// <summary>Forward</summary>
+    public static string NavForwardAccessibleName => Catalog.Get(nameof(NavForwardAccessibleName));
+
+    /// <summary>Forward to {page} (⌘])</summary>
+    public static string NavForwardToTooltip(string page) => Catalog.Format(nameof(NavForwardToTooltip), MessageArgument.Of(page));
+
+    /// <summary>Forward (⌘])</summary>
+    public static string NavForwardTooltip => Catalog.Get(nameof(NavForwardTooltip));
+
+    /// <summary>General</summary>
+    public static string NavGeneralText => Catalog.Get(nameof(NavGeneralText));
+
+    /// <summary>Keyboard Shortcuts</summary>
+    public static string NavKeyboardShortcutsLabel => Catalog.Get(nameof(NavKeyboardShortcutsLabel));
+
+    /// <summary>Networking</summary>
+    public static string NavNetworkingLabel => Catalog.Get(nameof(NavNetworkingLabel));
+
+    /// <summary>No Results on This Page</summary>
+    public static string NavNoResultsOnPageText => Catalog.Get(nameof(NavNoResultsOnPageText));
+
+    /// <summary>No Results</summary>
+    public static string NavNoResultsText => Catalog.Get(nameof(NavNoResultsText));
+
+    /// <summary>Notifications</summary>
+    public static string NavNotificationsLabel => Catalog.Get(nameof(NavNotificationsLabel));
+
+    /// <summary>Panels</summary>
+    public static string NavPanelsText => Catalog.Get(nameof(NavPanelsText));
+
+    /// <summary>Quick Terminal</summary>
+    public static string NavQuickTerminalLabel => Catalog.Get(nameof(NavQuickTerminalLabel));
+
+    /// <summary>Search settings</summary>
+    public static string NavSearchSettingsAccessibleName => Catalog.Get(nameof(NavSearchSettingsAccessibleName));
+
+    /// <summary>Security &amp; Secrets</summary>
+    public static string NavSecuritySecretsLabel => Catalog.Get(nameof(NavSecuritySecretsLabel));
+
+    /// <summary>Settings pages</summary>
+    public static string NavSettingsPagesAccessibleName => Catalog.Get(nameof(NavSettingsPagesAccessibleName));
+
+    /// <summary>Shared by All Workspaces</summary>
+    public static string NavSharedAllWorkspacesText => Catalog.Get(nameof(NavSharedAllWorkspacesText));
+
+    /// <summary>Terminal</summary>
+    public static string NavTerminalLabel => Catalog.Get(nameof(NavTerminalLabel));
+
+    /// <summary>Workspaces &amp; Screens</summary>
+    public static string NavWorkspacesScreensLabel => Catalog.Get(nameof(NavWorkspacesScreensLabel));
+
+    /// <summary>“{connection}” now belongs to the “{workspace}” workspace.</summary>
+    public static string NetworkConnectionMovedToWorkspace(string connection, string workspace) => Catalog.Format(nameof(NetworkConnectionMovedToWorkspace), MessageArgument.Of(connection), MessageArgument.Of(workspace));
+
+    /// <summary>“{connection}” is now shared by all workspaces.</summary>
+    public static string NetworkConnectionNowShared(string connection) => Catalog.Format(nameof(NetworkConnectionNowShared), MessageArgument.Of(connection));
+
+    /// <summary>{credential} is ready. Save the route to store it in {store}.</summary>
+    public static string NetworkCredentialReady(string credential, string store) => Catalog.Format(nameof(NetworkCredentialReady), MessageArgument.Of(credential), MessageArgument.Of(store));
+
+    /// <summary>The agent finished its work.</summary>
+    public static string NotificationsAgentCompletedBody => Catalog.Get(nameof(NotificationsAgentCompletedBody));
+
+    /// <summary>The agent run failed.</summary>
+    public static string NotificationsAgentFailedBody => Catalog.Get(nameof(NotificationsAgentFailedBody));
+
+    /// <summary>An agent run that finishes or fails while its panel is out of sight.</summary>
+    public static string NotificationsAgentRunFinishesFailsDescription => Catalog.Get(nameof(NotificationsAgentRunFinishesFailsDescription));
+
+    /// <summary>Agent run notifications</summary>
+    public static string NotificationsAgentRunNotificationsAccessibleName => Catalog.Get(nameof(NotificationsAgentRunNotificationsAccessibleName));
+
+    /// <summary>Agent runs</summary>
+    public static string NotificationsAgentRunsLabel => Catalog.Get(nameof(NotificationsAgentRunsLabel));
+
+    /// <summary>Allowed</summary>
+    public static string NotificationsAllowed => Catalog.Get(nameof(NotificationsAllowed));
+
+    /// <summary>Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</summary>
+    public static string NotificationsAsuraPostsSystemsNotificationDescription => Catalog.Get(nameof(NotificationsAsuraPostsSystemsNotificationDescription));
+
+    /// <summary>The system shows Asura's notifications. How they look is set in System Settings.</summary>
+    public static string NotificationsAuthorizedDetail => Catalog.Get(nameof(NotificationsAuthorizedDetail));
+
+    /// <summary>Work in “{workspace}” finished.</summary>
+    public static string NotificationsBackgroundWorkBody(string workspace) => Catalog.Format(nameof(NotificationsBackgroundWorkBody), MessageArgument.Of(workspace));
+
+    /// <summary>Background Work Finished</summary>
+    public static string NotificationsBackgroundWorkTitle => Catalog.Get(nameof(NotificationsBackgroundWorkTitle));
+
+    /// <summary>The terminal rang its bell.</summary>
+    public static string NotificationsBellBody => Catalog.Get(nameof(NotificationsBellBody));
+
+    /// <summary>Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</summary>
+    public static string NotificationsChooseWhatAsuraPostsDescription => Catalog.Get(nameof(NotificationsChooseWhatAsuraPostsDescription));
+
+    /// <summary>New notification</summary>
+    public static string NotificationsDefaultBody => Catalog.Get(nameof(NotificationsDefaultBody));
+
+    /// <summary>Notifications for Asura are turned off in System Settings, so none of the sources below can post. Attention marks inside Asura still appear.</summary>
+    public static string NotificationsDeniedDetail => Catalog.Get(nameof(NotificationsDeniedDetail));
+
+    /// <summary>Each source posts on its own. Turning one off stops its banners; its attention marks inside Asura stay.</summary>
+    public static string NotificationsEachSourcePostsOnDescription => Catalog.Get(nameof(NotificationsEachSourcePostsOnDescription));
+
+    /// <summary>A file transfer that finishes or fails.</summary>
+    public static string NotificationsFileTransferFinishesFailsDescription => Catalog.Get(nameof(NotificationsFileTransferFinishesFailsDescription));
+
+    /// <summary>File transfer notifications</summary>
+    public static string NotificationsFileTransferNotificationsAccessibleName => Catalog.Get(nameof(NotificationsFileTransferNotificationsAccessibleName));
+
+    /// <summary>File transfers</summary>
+    public static string NotificationsFileTransfersLabel => Catalog.Get(nameof(NotificationsFileTransfersLabel));
+
+    /// <summary>The system asks for permission the first time Asura has something to tell you.</summary>
+    public static string NotificationsNotDeterminedDetail => Catalog.Get(nameof(NotificationsNotDeterminedDetail));
+
+    /// <summary>Not yet asked</summary>
+    public static string NotificationsNotYetAsked => Catalog.Get(nameof(NotificationsNotYetAsked));
+
+    /// <summary>Notifications for Asura</summary>
+    public static string NotificationsNotificationsAsuraLabel => Catalog.Get(nameof(NotificationsNotificationsAsuraLabel));
+
+    /// <summary>Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a workspace behind the one on show.</summary>
+    public static string NotificationsNotificationsProgramsSendTerminalDescription => Catalog.Get(nameof(NotificationsNotificationsProgramsSendTerminalDescription));
+
+    /// <summary>Open notification settings for Asura in System Settings</summary>
+    public static string NotificationsOpenNotificationSettingsAsuraAccessibleName => Catalog.Get(nameof(NotificationsOpenNotificationSettingsAsuraAccessibleName));
+
+    /// <summary>Sources</summary>
+    public static string NotificationsSourcesHeading => Catalog.Get(nameof(NotificationsSourcesHeading));
+
+    /// <summary>System permission</summary>
+    public static string NotificationsSystemPermissionHeading => Catalog.Get(nameof(NotificationsSystemPermissionHeading));
+
+    /// <summary>Terminal notifications</summary>
+    public static string NotificationsTerminalNotificationsAccessibleName => Catalog.Get(nameof(NotificationsTerminalNotificationsAccessibleName));
+
+    /// <summary>The file transfer completed.</summary>
+    public static string NotificationsTransferCompletedBody => Catalog.Get(nameof(NotificationsTransferCompletedBody));
+
+    /// <summary>The file transfer failed.</summary>
+    public static string NotificationsTransferFailedBody => Catalog.Get(nameof(NotificationsTransferFailedBody));
+
+    /// <summary>Turned off</summary>
+    public static string NotificationsTurnedOff => Catalog.Get(nameof(NotificationsTurnedOff));
+
+    /// <summary>This system has no notification center Asura can post to. Attention marks inside Asura still appear.</summary>
+    public static string NotificationsUnavailableDetail => Catalog.Get(nameof(NotificationsUnavailableDetail));
+
+    /// <summary>The system didn't say whether Asura may post notifications.</summary>
+    public static string NotificationsUnknownDetail => Catalog.Get(nameof(NotificationsUnknownDetail));
+
+    /// <summary>We couldn't check your setup. Nothing was changed.</summary>
+    public static string OnboardingCheckFailed => Catalog.Get(nameof(OnboardingCheckFailed));
+
+    /// <summary>Checking your setup…</summary>
+    public static string OnboardingCheckingSetup => Catalog.Get(nameof(OnboardingCheckingSetup));
+
+    /// <summary>Checking that your default shell is available.</summary>
+    public static string OnboardingCheckingShell => Catalog.Get(nameof(OnboardingCheckingShell));
+
+    /// <summary>Checking</summary>
+    public static string OnboardingCheckingState => Catalog.Get(nameof(OnboardingCheckingState));
+
+    /// <summary>Checking that secure password storage is available.</summary>
+    public static string OnboardingCheckingVault => Catalog.Get(nameof(OnboardingCheckingVault));
+
+    /// <summary>We couldn't load your setup status. Try again.</summary>
+    public static string OnboardingLoadFailed => Catalog.Get(nameof(OnboardingLoadFailed));
+
+    /// <summary>Something below needs attention, but you can still use the launcher.</summary>
+    public static string OnboardingNeedsAttention => Catalog.Get(nameof(OnboardingNeedsAttention));
+
+    /// <summary>No local terminal is set up. Add one in Connections.</summary>
+    public static string OnboardingNoLocalTerminal => Catalog.Get(nameof(OnboardingNoLocalTerminal));
+
+    /// <summary>No terminal was opened and no passwords were accessed during these checks.</summary>
+    public static string OnboardingNothingAccessed => Catalog.Get(nameof(OnboardingNothingAccessed));
+
+    /// <summary>Make sure your terminal and secure password storage are ready to use.</summary>
+    public static string OnboardingReviewIntroduction => Catalog.Get(nameof(OnboardingReviewIntroduction));
+
+    /// <summary>Check Your Setup</summary>
+    public static string OnboardingReviewTitle => Catalog.Get(nameof(OnboardingReviewTitle));
+
+    /// <summary>We couldn't save this step. Try again.</summary>
+    public static string OnboardingSaveStepFailed => Catalog.Get(nameof(OnboardingSaveStepFailed));
+
+    /// <summary>We couldn't save this step. Nothing else was changed.</summary>
+    public static string OnboardingSaveStepFailedNothingChanged => Catalog.Get(nameof(OnboardingSaveStepFailedNothingChanged));
+
+    /// <summary>Saving…</summary>
+    public static string OnboardingSaving => Catalog.Get(nameof(OnboardingSaving));
+
+    /// <summary>Your setup is ready.</summary>
+    public static string OnboardingSetupReady => Catalog.Get(nameof(OnboardingSetupReady));
+
+    /// <summary>Your default shell is available.</summary>
+    public static string OnboardingShellAvailable => Catalog.Get(nameof(OnboardingShellAvailable));
+
+    /// <summary>{error} Open Connections to fix it.</summary>
+    public static string OnboardingShellFailed(string error) => Catalog.Format(nameof(OnboardingShellFailed), MessageArgument.Of(error));
+
+    /// <summary>Your setup status is still loading. Try again in a moment.</summary>
+    public static string OnboardingStillLoading => Catalog.Get(nameof(OnboardingStillLoading));
+
+    /// <summary>Memory only</summary>
+    public static string OnboardingVaultMemoryOnly => Catalog.Get(nameof(OnboardingVaultMemoryOnly));
+
+    /// <summary>Passwords will be kept only until Asura closes.</summary>
+    public static string OnboardingVaultMemoryOnlyDetail => Catalog.Get(nameof(OnboardingVaultMemoryOnlyDetail));
+
+    /// <summary>Your passphrase protects passwords saved in this workspace.</summary>
+    public static string OnboardingVaultPassphrase => Catalog.Get(nameof(OnboardingVaultPassphrase));
+
+    /// <summary>Passwords can be stored securely by your operating system.</summary>
+    public static string OnboardingVaultSystem => Catalog.Get(nameof(OnboardingVaultSystem));
+
+    /// <summary>Asura can't save passwords securely. Terminals that don't need a saved password will still work.</summary>
+    public static string OnboardingVaultUnavailableDetail => Catalog.Get(nameof(OnboardingVaultUnavailableDetail));
+
+    /// <summary>Asura checked the basics you need to get started.</summary>
+    public static string OnboardingWelcomeIntroduction => Catalog.Get(nameof(OnboardingWelcomeIntroduction));
+
+    /// <summary>Welcome to Asura</summary>
+    public static string OnboardingWelcomeTitle => Catalog.Get(nameof(OnboardingWelcomeTitle));
 
     /// <summary>{connections, plural, =0 {{routes, plural, one {Its route is now shared by all workspaces.} other {Its # routes are now shared by all workspaces.}}} one {{routes, plural, =0 {Its connection is now shared by all workspaces.} one {Its connection and route are now shared by all workspaces.} other {Its connection and # routes are now shared by all workspaces.}}} other {{routes, plural, =0 {Its {connectionTotal, number} connections are now shared by all workspaces.} one {Its {connectionTotal, number} connections and route are now shared by all workspaces.} other {Its {connectionTotal, number} connections and # routes are now shared by all workspaces.}}}}</summary>
     public static string OwnedNowShared(long connections, long routes, long connectionTotal) => Catalog.Format(nameof(OwnedNowShared), MessageArgument.Of(connections), MessageArgument.Of(routes), MessageArgument.Of(connectionTotal));
@@ -73,14 +1744,59 @@ public static partial class SettingsText
     /// <summary>Windows11</summary>
     public static string PlatformProfileWindows11 => Catalog.Get(nameof(PlatformProfileWindows11));
 
-    /// <summary>{count, plural, one {# previous run} other {# previous runs}}</summary>
-    public static string PreviousRunCount(long count) => Catalog.Format(nameof(PreviousRunCount), MessageArgument.Of(count));
-
     /// <summary>Pseudolocalized English</summary>
     public static string PseudoLanguageName => Catalog.Get(nameof(PseudoLanguageName));
 
     /// <summary>{maximum, plural, one {Record one terminal stroke. Conflicts are checked before the profile can be saved.} other {Record up to # strokes. Conflicts are checked before the profile can be saved.}}</summary>
     public static string RecordStrokesSubtitle(long maximum) => Catalog.Format(nameof(RecordStrokesSubtitle), MessageArgument.Of(maximum));
+
+    /// <summary>Add a non-modifier key to complete the stroke.</summary>
+    public static string RecorderAddNonModifierKey => Catalog.Get(nameof(RecorderAddNonModifierKey));
+
+    /// <summary>Click here, then press the shortcut</summary>
+    public static string RecorderClickHereThenPressShortcutText => Catalog.Get(nameof(RecorderClickHereThenPressShortcutText));
+
+    /// <summary>Conflicts are checked before the profile can be saved.</summary>
+    public static string RecorderConflictsCheckedBeforeProfileSubtitle => Catalog.Get(nameof(RecorderConflictsCheckedBeforeProfileSubtitle));
+
+    /// <summary>{shortcut} is the menu shortcut for {owner}.</summary>
+    public static string RecorderMenuShortcut(string shortcut, string owner) => Catalog.Format(nameof(RecorderMenuShortcut), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
+
+    /// <summary>No keys recorded</summary>
+    public static string RecorderNoKeysRecordedText => Catalog.Get(nameof(RecorderNoKeysRecordedText));
+
+    /// <summary>Press the keys for the shortcut. Escape cancels.</summary>
+    public static string RecorderPressKeys => Catalog.Get(nameof(RecorderPressKeys));
+
+    /// <summary>Press another key combination to add a stroke, or choose Use Shortcut.</summary>
+    public static string RecorderPressToAddStroke => Catalog.Get(nameof(RecorderPressToAddStroke));
+
+    /// <summary>Press a new shortcut to replace this one, or choose Use Shortcut.</summary>
+    public static string RecorderPressToReplace => Catalog.Get(nameof(RecorderPressToReplace));
+
+    /// <summary>Record Shortcut</summary>
+    public static string RecorderRecordShortcutTitle => Catalog.Get(nameof(RecorderRecordShortcutTitle));
+
+    /// <summary>Remove Last</summary>
+    public static string RecorderRemoveLastButton => Catalog.Get(nameof(RecorderRemoveLastButton));
+
+    /// <summary>{shortcut} is reserved by macOS for {owner}. Asura never receives it.</summary>
+    public static string RecorderReservedBySystem(string shortcut, string owner) => Catalog.Format(nameof(RecorderReservedBySystem), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
+
+    /// <summary>Shortcut capture area</summary>
+    public static string RecorderShortcutCaptureAreaAccessibleName => Catalog.Get(nameof(RecorderShortcutCaptureAreaAccessibleName));
+
+    /// <summary>The shortcut is ready to use.</summary>
+    public static string RecorderShortcutReady => Catalog.Get(nameof(RecorderShortcutReady));
+
+    /// <summary>Tab moves to the controls; Escape cancels.</summary>
+    public static string RecorderTabMovesControlsEscapeCancelsText => Catalog.Get(nameof(RecorderTabMovesControlsEscapeCancelsText));
+
+    /// <summary>A shortcut can’t have more than {maximum, number} strokes.</summary>
+    public static string RecorderTooManyStrokes(long maximum) => Catalog.Format(nameof(RecorderTooManyStrokes), MessageArgument.Of(maximum));
+
+    /// <summary>Use Shortcut</summary>
+    public static string RecorderUseShortcutButton => Catalog.Get(nameof(RecorderUseShortcutButton));
 
     /// <summary>Region</summary>
     public static string RegionLabel => Catalog.Get(nameof(RegionLabel));
@@ -90,9 +1806,6 @@ public static partial class SettingsText
 
     /// <summary>Changes to language and region apply after Asura restarts.</summary>
     public static string RestartNote => Catalog.Get(nameof(RestartNote));
-
-    /// <summary>{count, plural, one {# retained record} other {# retained records}}</summary>
-    public static string RetainedRecordCount(long count) => Catalog.Format(nameof(RetainedRecordCount), MessageArgument.Of(count));
 
     /// <summary>API Key</summary>
     public static string SecretKindApiKey => Catalog.Get(nameof(SecretKindApiKey));
@@ -115,8 +1828,683 @@ public static partial class SettingsText
     /// <summary>Token</summary>
     public static string SecretKindToken => Catalog.Get(nameof(SecretKindToken));
 
-    /// <summary>{count, plural, =0 {no session history records} one {# session history record} other {# session history records}}</summary>
-    public static string SessionHistoryRecordCountInSentence(long count) => Catalog.Format(nameof(SessionHistoryRecordCountInSentence), MessageArgument.Of(count));
+    /// <summary>{store} denied access to the credential.</summary>
+    public static string SecretVaultAccessDenied(string store) => Catalog.Format(nameof(SecretVaultAccessDenied), MessageArgument.Of(store));
+
+    /// <summary>That credential is already in {store}. Choose it instead of adding it again.</summary>
+    public static string SecretVaultAlreadyExists(string store) => Catalog.Format(nameof(SecretVaultAlreadyExists), MessageArgument.Of(store));
+
+    /// <summary>The credential change happened, but Asura couldn't record it in the audit log. Check the credential in Settings › Security &amp; Secrets before trying again.</summary>
+    public static string SecretVaultAuditFailed => Catalog.Get(nameof(SecretVaultAuditFailed));
+
+    /// <summary>Unlock {store} to continue.</summary>
+    public static string SecretVaultAuthenticationRequired(string store) => Catalog.Format(nameof(SecretVaultAuthenticationRequired), MessageArgument.Of(store));
+
+    /// <summary>The credential request was canceled.</summary>
+    public static string SecretVaultCancelled => Catalog.Get(nameof(SecretVaultCancelled));
+
+    /// <summary>The credential stored in {store} is damaged. Delete it and save it again.</summary>
+    public static string SecretVaultCorruptEntry(string store) => Catalog.Format(nameof(SecretVaultCorruptEntry), MessageArgument.Of(store));
+
+    /// <summary>Some of the credential's details are missing. Check them, then try again.</summary>
+    public static string SecretVaultInvalidRequest => Catalog.Get(nameof(SecretVaultInvalidRequest));
+
+    /// <summary>That credential is no longer in {store}. Save it again.</summary>
+    public static string SecretVaultNotFound(string store) => Catalog.Format(nameof(SecretVaultNotFound), MessageArgument.Of(store));
+
+    /// <summary>{store} couldn't complete the request. Try again.</summary>
+    public static string SecretVaultPlatformFailure(string store) => Catalog.Format(nameof(SecretVaultPlatformFailure), MessageArgument.Of(store));
+
+    /// <summary>{store} isn't available. Check that it's set up and unlocked, then try again.</summary>
+    public static string SecretVaultUnavailable(string store) => Catalog.Format(nameof(SecretVaultUnavailable), MessageArgument.Of(store));
+
+    /// <summary>Application security</summary>
+    public static string SecurityApplicationSecurityHeading => Catalog.Get(nameof(SecurityApplicationSecurityHeading));
+
+    /// <summary>Encrypted migration backups exist, but their recovery key is missing from {store}. Restore that key before turning on application encryption.</summary>
+    public static string SecurityBackupKeyMissing(string store) => Catalog.Format(nameof(SecurityBackupKeyMissing), MessageArgument.Of(store));
+
+    /// <summary>Encrypted migration backups still depend on the active configuration key, and {store} didn't keep it. Check that it is unlocked, then try again.</summary>
+    public static string SecurityBackupKeyNotKept(string store) => Catalog.Format(nameof(SecurityBackupKeyNotKept), MessageArgument.Of(store));
+
+    /// <summary>Cancel Export</summary>
+    public static string SecurityCancelExportButton => Catalog.Get(nameof(SecurityCancelExportButton));
+
+    /// <summary>Cancel session history export</summary>
+    public static string SecurityCancelSessionHistoryExportAccessibleName => Catalog.Get(nameof(SecurityCancelSessionHistoryExportAccessibleName));
+
+    /// <summary>Choose the connection this credential is for.</summary>
+    public static string SecurityChooseConnectionError => Catalog.Get(nameof(SecurityChooseConnectionError));
+
+    /// <summary>Choose a connection</summary>
+    public static string SecurityChooseConnectionWatermark => Catalog.Get(nameof(SecurityChooseConnectionWatermark));
+
+    /// <summary>Choose the file provider this credential is for.</summary>
+    public static string SecurityChooseFileProviderError => Catalog.Get(nameof(SecurityChooseFileProviderError));
+
+    /// <summary>Choose a file provider</summary>
+    public static string SecurityChooseFileProviderWatermark => Catalog.Get(nameof(SecurityChooseFileProviderWatermark));
+
+    /// <summary>Choose what kind of credential this is.</summary>
+    public static string SecurityChooseKindError => Catalog.Get(nameof(SecurityChooseKindError));
+
+    /// <summary>Choose a PIN</summary>
+    public static string SecurityChoosePINLabel => Catalog.Get(nameof(SecurityChoosePINLabel));
+
+    /// <summary>Clear History…</summary>
+    public static string SecurityClearHistoryButton => Catalog.Get(nameof(SecurityClearHistoryButton));
+
+    /// <summary>Clear session history</summary>
+    public static string SecurityClearSessionHistoryAccessibleName => Catalog.Get(nameof(SecurityClearSessionHistoryAccessibleName));
+
+    /// <summary>The configuration database key is not available.</summary>
+    public static string SecurityConfigKeyUnavailable => Catalog.Get(nameof(SecurityConfigKeyUnavailable));
+
+    /// <summary>Confirm it to lock the app now or to turn protection off.</summary>
+    public static string SecurityConfirmLockAppNowDescription => Catalog.Get(nameof(SecurityConfirmLockAppNowDescription));
+
+    /// <summary>For the connections, routes and providers every workspace shares.</summary>
+    public static string SecurityConnectionsRoutesProvidersEveryDescription => Catalog.Get(nameof(SecurityConnectionsRoutesProvidersEveryDescription));
+
+    /// <summary>Credential ID</summary>
+    public static string SecurityCredentialIDAccessibleName => Catalog.Get(nameof(SecurityCredentialIDAccessibleName));
+
+    /// <summary>Last used: {time}</summary>
+    public static string SecurityCredentialLastUsed(string time) => Catalog.Format(nameof(SecurityCredentialLastUsed), MessageArgument.Of(time));
+
+    /// <summary>Credentials for a workspace’s own connections and routes are listed in its settings.</summary>
+    public static string SecurityCredentialsWorkspacesOwnConnectionsDescription => Catalog.Get(nameof(SecurityCredentialsWorkspacesOwnConnectionsDescription));
+
+    /// <summary>Current PIN</summary>
+    public static string SecurityCurrentPINLabel => Catalog.Get(nameof(SecurityCurrentPINLabel));
+
+    /// <summary>Current startup PIN</summary>
+    public static string SecurityCurrentStartupPINAccessibleName => Catalog.Get(nameof(SecurityCurrentStartupPINAccessibleName));
+
+    /// <summary>Asura couldn't decrypt its settings database. Nothing was changed. Try again.</summary>
+    public static string SecurityDecryptFailed => Catalog.Get(nameof(SecurityDecryptFailed));
+
+    /// <summary>Asura couldn't decrypt its settings database, so it kept its keys. Restart Asura so it can check which key the database uses.</summary>
+    public static string SecurityDecryptFailedKeptKeys => Catalog.Get(nameof(SecurityDecryptFailedKeptKeys));
+
+    /// <summary>Delete credential…</summary>
+    public static string SecurityDeleteCredentialTooltip => Catalog.Get(nameof(SecurityDeleteCredentialTooltip));
+
+    /// <summary>Delete selected credential</summary>
+    public static string SecurityDeleteSelectedCredentialAccessibleName => Catalog.Get(nameof(SecurityDeleteSelectedCredentialAccessibleName));
+
+    /// <summary>Edit credential {label}</summary>
+    public static string SecurityEditCredentialAccessibleName(string label) => Catalog.Format(nameof(SecurityEditCredentialAccessibleName), MessageArgument.Of(label));
+
+    /// <summary>Enable app encryption</summary>
+    public static string SecurityEnableAppEncryptionLabel => Catalog.Get(nameof(SecurityEnableAppEncryptionLabel));
+
+    /// <summary>Asura couldn't encrypt its settings database. Nothing was changed. Try again.</summary>
+    public static string SecurityEncryptFailed => Catalog.Get(nameof(SecurityEncryptFailed));
+
+    /// <summary>Asura couldn't encrypt its settings database, so it kept its keys. Restart Asura so it can check which key the database uses.</summary>
+    public static string SecurityEncryptFailedKeptKeys => Catalog.Get(nameof(SecurityEncryptFailedKeptKeys));
+
+    /// <summary>Application encryption needs {store}, which isn't available. {reason}</summary>
+    public static string SecurityEncryptionNeedsStore(string store, string reason) => Catalog.Format(nameof(SecurityEncryptionNeedsStore), MessageArgument.Of(store), MessageArgument.Of(reason));
+
+    /// <summary>Application encryption is required for a local vault.</summary>
+    public static string SecurityEncryptionRequiredForVault => Catalog.Get(nameof(SecurityEncryptionRequiredForVault));
+
+    /// <summary>The previous encryption change could not be verified. Restart Asura so the database and retained keys can be reconciled safely.</summary>
+    public static string SecurityEncryptionUnverified => Catalog.Get(nameof(SecurityEncryptionUnverified));
+
+    /// <summary>Encrypts the configuration database, preview cache, and saved browser sessions. Turning encryption off removes saved browser sessions.</summary>
+    public static string SecurityEncryptsConfigurationDatabasePreviewDescription => Catalog.Get(nameof(SecurityEncryptsConfigurationDatabasePreviewDescription));
+
+    /// <summary>Enter it twice to turn startup protection on.</summary>
+    public static string SecurityEnterTwiceTurnStartupDescription => Catalog.Get(nameof(SecurityEnterTwiceTurnStartupDescription));
+
+    /// <summary>Export All…</summary>
+    public static string SecurityExportAllButton => Catalog.Get(nameof(SecurityExportAllButton));
+
+    /// <summary>Export all session history</summary>
+    public static string SecurityExportAllSessionHistoryAccessibleName => Catalog.Get(nameof(SecurityExportAllSessionHistoryAccessibleName));
+
+    /// <summary>File provider</summary>
+    public static string SecurityFileProviderLabel => Catalog.Get(nameof(SecurityFileProviderLabel));
+
+    /// <summary>History export status</summary>
+    public static string SecurityHistoryExportStatusAccessibleName => Catalog.Get(nameof(SecurityHistoryExportStatusAccessibleName));
+
+    /// <summary>History retention status</summary>
+    public static string SecurityHistoryRetentionStatusAccessibleName => Catalog.Get(nameof(SecurityHistoryRetentionStatusAccessibleName));
+
+    /// <summary>History settings become available once the saved setting loads.</summary>
+    public static string SecurityHistorySettingsBecomeAvailableDescription => Catalog.Get(nameof(SecurityHistorySettingsBecomeAvailableDescription));
+
+    /// <summary>How long the app may sit idle before it locks itself. Any key or pointer input counts as activity.</summary>
+    public static string SecurityHowLongAppMayDescription => Catalog.Get(nameof(SecurityHowLongAppMayDescription));
+
+    /// <summary>How long the launcher keeps a record of what was opened.</summary>
+    public static string SecurityHowLongLauncherKeepsDescription => Catalog.Get(nameof(SecurityHowLongLauncherKeepsDescription));
+
+    /// <summary>Keep session history</summary>
+    public static string SecurityKeepSessionHistoryLabel => Catalog.Get(nameof(SecurityKeepSessionHistoryLabel));
+
+    /// <summary>{store} didn't accept the encryption keys. Check that it is unlocked, then try again.</summary>
+    public static string SecurityKeysNotAccepted(string store) => Catalog.Format(nameof(SecurityKeysNotAccepted), MessageArgument.Of(store));
+
+    /// <summary>Asura couldn’t save the encryption keys. Check that the profile folder is writable and try again.</summary>
+    public static string SecurityKeysNotSaved => Catalog.Get(nameof(SecurityKeysNotSaved));
+
+    /// <summary>{store} didn't accept the encryption keys back, so PIN protection stays on.</summary>
+    public static string SecurityKeysNotTakenBack(string store) => Catalog.Format(nameof(SecurityKeysNotTakenBack), MessageArgument.Of(store));
+
+    /// <summary>The encryption keys were protected, but {store} couldn't remove every unprotected copy. PIN protection isn't complete yet. Try again when {store} is available.</summary>
+    public static string SecurityKeysProtectedCopiesRemain(string store) => Catalog.Format(nameof(SecurityKeysProtectedCopiesRemain), MessageArgument.Of(store));
+
+    /// <summary>Loading session history…</summary>
+    public static string SecurityLoadingSessionHistoryHeading => Catalog.Get(nameof(SecurityLoadingSessionHistoryHeading));
+
+    /// <summary>Local vault</summary>
+    public static string SecurityLocalVaultLabel => Catalog.Get(nameof(SecurityLocalVaultLabel));
+
+    /// <summary>Lock Asura now</summary>
+    public static string SecurityLockAsuraNowAccessibleName => Catalog.Get(nameof(SecurityLockAsuraNowAccessibleName));
+
+    /// <summary>Lock local vault</summary>
+    public static string SecurityLockLocalVaultAccessibleName => Catalog.Get(nameof(SecurityLockLocalVaultAccessibleName));
+
+    /// <summary>Lock Now</summary>
+    public static string SecurityLockNowButton => Catalog.Get(nameof(SecurityLockNowButton));
+
+    /// <summary>Lock timeout</summary>
+    public static string SecurityLockTimeoutLabel => Catalog.Get(nameof(SecurityLockTimeoutLabel));
+
+    /// <summary>Locks Asura on startup and after the selected idle timeout.</summary>
+    public static string SecurityLocksAsuraOnStartupDescription => Catalog.Get(nameof(SecurityLocksAsuraOnStartupDescription));
+
+    /// <summary>Manage app encryption and saved credentials.</summary>
+    public static string SecurityManageAppEncryptionSavedCredentialsDescription => Catalog.Get(nameof(SecurityManageAppEncryptionSavedCredentialsDescription));
+
+    /// <summary>Never displayed again</summary>
+    public static string SecurityNeverDisplayedAgainWatermark => Catalog.Get(nameof(SecurityNeverDisplayedAgainWatermark));
+
+    /// <summary>New connection credential</summary>
+    public static string SecurityNewConnectionCredentialHeading => Catalog.Get(nameof(SecurityNewConnectionCredentialHeading));
+
+    /// <summary>New file-provider credential</summary>
+    public static string SecurityNewFileProviderCredentialHeading => Catalog.Get(nameof(SecurityNewFileProviderCredentialHeading));
+
+    /// <summary>New startup PIN</summary>
+    public static string SecurityNewStartupPINAccessibleName => Catalog.Get(nameof(SecurityNewStartupPINAccessibleName));
+
+    /// <summary>No stored credentials</summary>
+    public static string SecurityNoStoredCredentialsHeading => Catalog.Get(nameof(SecurityNoStoredCredentialsHeading));
+
+    /// <summary>Off unless you turn it on. When on, the launcher remembers what you opened: names and locations only, never commands, output, environment values, or credentials.</summary>
+    public static string SecurityOffUnlessTurnOnDescription => Catalog.Get(nameof(SecurityOffUnlessTurnOnDescription));
+
+    /// <summary>The passphrase could not unlock this vault.</summary>
+    public static string SecurityPassphraseRefused => Catalog.Get(nameof(SecurityPassphraseRefused));
+
+    /// <summary>Use a passphrase of at least {count, plural, one {# character} other {# characters}}.</summary>
+    public static string SecurityPassphraseTooShort(long count) => Catalog.Format(nameof(SecurityPassphraseTooShort), MessageArgument.Of(count));
+
+    /// <summary>{store} didn't return the PIN protection key. Check that it is unlocked, then try again.</summary>
+    public static string SecurityPinKeyMissing(string store) => Catalog.Format(nameof(SecurityPinKeyMissing), MessageArgument.Of(store));
+
+    /// <summary>{store} didn't accept the PIN protection key. Check that it is unlocked, then try again.</summary>
+    public static string SecurityPinKeyNotAccepted(string store) => Catalog.Format(nameof(SecurityPinKeyNotAccepted), MessageArgument.Of(store));
+
+    /// <summary>That PIN was refused.</summary>
+    public static string SecurityPinRefused => Catalog.Get(nameof(SecurityPinRefused));
+
+    /// <summary>That PIN was refused; the next attempt can be made in {seconds}s.</summary>
+    public static string SecurityPinRefusedRetry(string seconds) => Catalog.Format(nameof(SecurityPinRefusedRetry), MessageArgument.Of(seconds));
+
+    /// <summary>The PIN was saved, but {store} couldn't remove every unprotected copy of the encryption keys. PIN protection isn't complete yet. Save the PIN again when {store} is available.</summary>
+    public static string SecurityPinSavedCopiesRemain(string store) => Catalog.Format(nameof(SecurityPinSavedCopiesRemain), MessageArgument.Of(store));
+
+    /// <summary>This PIN was set before sealed keys existed; turn protection off and on again to refresh it.</summary>
+    public static string SecurityPinTooOld => Catalog.Get(nameof(SecurityPinTooOld));
+
+    /// <summary>A PIN needs at least four characters.</summary>
+    public static string SecurityPinTooShort => Catalog.Get(nameof(SecurityPinTooShort));
+
+    /// <summary>Production password</summary>
+    public static string SecurityProductionPasswordWatermark => Catalog.Get(nameof(SecurityProductionPasswordWatermark));
+
+    /// <summary>Production provider credential</summary>
+    public static string SecurityProductionProviderCredentialWatermark => Catalog.Get(nameof(SecurityProductionProviderCredentialWatermark));
+
+    /// <summary>Startup protection needs {store}, which isn't available. {reason}</summary>
+    public static string SecurityProtectionNeedsStore(string store, string reason) => Catalog.Format(nameof(SecurityProtectionNeedsStore), MessageArgument.Of(store), MessageArgument.Of(reason));
+
+    /// <summary>Startup protection is required for a local vault.</summary>
+    public static string SecurityProtectionRequiredForVault => Catalog.Get(nameof(SecurityProtectionRequiredForVault));
+
+    /// <summary>Repeat the PIN</summary>
+    public static string SecurityRepeatPINWatermark => Catalog.Get(nameof(SecurityRepeatPINWatermark));
+
+    /// <summary>Repeat startup PIN</summary>
+    public static string SecurityRepeatStartupPINAccessibleName => Catalog.Get(nameof(SecurityRepeatStartupPINAccessibleName));
+
+    /// <summary>Reset Unreadable History…</summary>
+    public static string SecurityResetUnreadableHistoryButton => Catalog.Get(nameof(SecurityResetUnreadableHistoryButton));
+
+    /// <summary>Reset unreadable session history</summary>
+    public static string SecurityResetUnreadableSessionHistoryAccessibleName => Catalog.Get(nameof(SecurityResetUnreadableSessionHistoryAccessibleName));
+
+    /// <summary>Save the provider first, then store and select its credential.</summary>
+    public static string SecuritySaveProviderFirstThenText => Catalog.Get(nameof(SecuritySaveProviderFirstThenText));
+
+    /// <summary>Saved credentials appear here.</summary>
+    public static string SecuritySavedCredentialsAppearHereDescription => Catalog.Get(nameof(SecuritySavedCredentialsAppearHereDescription));
+
+    /// <summary>Saved credentials</summary>
+    public static string SecuritySavedCredentialsHeading => Catalog.Get(nameof(SecuritySavedCredentialsHeading));
+
+    /// <summary>Session history</summary>
+    public static string SecuritySessionHistoryHeading => Catalog.Get(nameof(SecuritySessionHistoryHeading));
+
+    /// <summary>Session history retention</summary>
+    public static string SecuritySessionHistoryRetentionAccessibleName => Catalog.Get(nameof(SecuritySessionHistoryRetentionAccessibleName));
+
+    /// <summary>Session history unavailable</summary>
+    public static string SecuritySessionHistoryUnavailableHeading => Catalog.Get(nameof(SecuritySessionHistoryUnavailableHeading));
+
+    /// <summary>The local vault couldn’t read the cache key. Restore the profile files from a backup.</summary>
+    public static string SecurityStartupCacheKeyUnreadable => Catalog.Get(nameof(SecurityStartupCacheKeyUnreadable));
+
+    /// <summary>The configuration database is encrypted, but its key isn't in {store}. Your data is kept. Try again, or open a separate recovery workspace.</summary>
+    public static string SecurityStartupConfigKeyMissing(string store) => Catalog.Format(nameof(SecurityStartupConfigKeyMissing), MessageArgument.Of(store));
+
+    /// <summary>The local vault couldn’t read the configuration key. Restore the profile files from a backup.</summary>
+    public static string SecurityStartupConfigKeyUnreadable => Catalog.Get(nameof(SecurityStartupConfigKeyUnreadable));
+
+    /// <summary>The configuration database is truncated and cannot be opened safely. Your data is kept. Try again or open a separate recovery workspace.</summary>
+    public static string SecurityStartupDatabaseTruncated => Catalog.Get(nameof(SecurityStartupDatabaseTruncated));
+
+    /// <summary>The local vault configuration database is unexpectedly unencrypted. Restore the encrypted profile to continue.</summary>
+    public static string SecurityStartupDatabaseUnencrypted => Catalog.Get(nameof(SecurityStartupDatabaseUnencrypted));
+
+    /// <summary>Startup protection</summary>
+    public static string SecurityStartupProtectionHeading => Catalog.Get(nameof(SecurityStartupProtectionHeading));
+
+    /// <summary>Startup protection isn’t available in this version of Asura.</summary>
+    public static string SecurityStartupProtectionIsntAvailableText => Catalog.Get(nameof(SecurityStartupProtectionIsntAvailableText));
+
+    /// <summary>Startup protection is on.</summary>
+    public static string SecurityStartupProtectionOnText => Catalog.Get(nameof(SecurityStartupProtectionOnText));
+
+    /// <summary>Store connection credential</summary>
+    public static string SecurityStoreConnectionCredentialAccessibleName => Catalog.Get(nameof(SecurityStoreConnectionCredentialAccessibleName));
+
+    /// <summary>Store Credential</summary>
+    public static string SecurityStoreCredentialButton => Catalog.Get(nameof(SecurityStoreCredentialButton));
+
+    /// <summary>Store file-provider credential</summary>
+    public static string SecurityStoreFileProviderCredentialAccessibleName => Catalog.Get(nameof(SecurityStoreFileProviderCredentialAccessibleName));
+
+    /// <summary>Stored credentials</summary>
+    public static string SecurityStoredCredentialsAccessibleName => Catalog.Get(nameof(SecurityStoredCredentialsAccessibleName));
+
+    /// <summary>Turn Off</summary>
+    public static string SecurityTurnOffButton => Catalog.Get(nameof(SecurityTurnOffButton));
+
+    /// <summary>Turn off startup protection</summary>
+    public static string SecurityTurnOffStartupProtectionAccessibleName => Catalog.Get(nameof(SecurityTurnOffStartupProtectionAccessibleName));
+
+    /// <summary>Turn On</summary>
+    public static string SecurityTurnOnButton => Catalog.Get(nameof(SecurityTurnOnButton));
+
+    /// <summary>Turn on startup protection</summary>
+    public static string SecurityTurnOnStartupProtectionAccessibleName => Catalog.Get(nameof(SecurityTurnOnStartupProtectionAccessibleName));
+
+    /// <summary>Use this credential when editing a connection.</summary>
+    public static string SecurityUseCredentialWhenEditingConnectionText => Catalog.Get(nameof(SecurityUseCredentialWhenEditingConnectionText));
+
+    /// <summary>The vault is already opening.</summary>
+    public static string SecurityVaultAlreadyOpening => Catalog.Get(nameof(SecurityVaultAlreadyOpening));
+
+    /// <summary>The vault is locked.</summary>
+    public static string SecurityVaultLocked => Catalog.Get(nameof(SecurityVaultLocked));
+
+    /// <summary>Workspaces with their own credentials</summary>
+    public static string SecurityWorkspacesTheirOwnCredentialsLabel => Catalog.Get(nameof(SecurityWorkspacesTheirOwnCredentialsLabel));
+
+    /// <summary>Settings</summary>
+    public static string SettingsWindowTitle => Catalog.Get(nameof(SettingsWindowTitle));
+
+    /// <summary>Browser</summary>
+    public static string ShortcutContextBrowser => Catalog.Get(nameof(ShortcutContextBrowser));
+
+    /// <summary>Global</summary>
+    public static string ShortcutContextGlobal => Catalog.Get(nameof(ShortcutContextGlobal));
+
+    /// <summary>Modal</summary>
+    public static string ShortcutContextModal => Catalog.Get(nameof(ShortcutContextModal));
+
+    /// <summary>Panel</summary>
+    public static string ShortcutContextPanel => Catalog.Get(nameof(ShortcutContextPanel));
+
+    /// <summary>Quick Terminal</summary>
+    public static string ShortcutContextQuickTerminal => Catalog.Get(nameof(ShortcutContextQuickTerminal));
+
+    /// <summary>Tab</summary>
+    public static string ShortcutContextTab => Catalog.Get(nameof(ShortcutContextTab));
+
+    /// <summary>Terminal</summary>
+    public static string ShortcutContextTerminal => Catalog.Get(nameof(ShortcutContextTerminal));
+
+    /// <summary>Text Editing</summary>
+    public static string ShortcutContextTextEditing => Catalog.Get(nameof(ShortcutContextTextEditing));
+
+    /// <summary>Window</summary>
+    public static string ShortcutContextWindow => Catalog.Get(nameof(ShortcutContextWindow));
+
+    /// <summary>Workspace</summary>
+    public static string ShortcutContextWorkspace => Catalog.Get(nameof(ShortcutContextWorkspace));
+
+    /// <summary>Application windows</summary>
+    public static string ShortcutOwnerApplicationWindows => Catalog.Get(nameof(ShortcutOwnerApplicationWindows));
+
+    /// <summary>Reload Page in a Browser panel</summary>
+    public static string ShortcutOwnerBrowserReload => Catalog.Get(nameof(ShortcutOwnerBrowserReload));
+
+    /// <summary>Character Viewer</summary>
+    public static string ShortcutOwnerCharacterViewer => Catalog.Get(nameof(ShortcutOwnerCharacterViewer));
+
+    /// <summary>Add Row in a Database panel</summary>
+    public static string ShortcutOwnerDatabaseAddRow => Catalog.Get(nameof(ShortcutOwnerDatabaseAddRow));
+
+    /// <summary>Open Cell Editor… in a Database panel</summary>
+    public static string ShortcutOwnerDatabaseCellEditor => Catalog.Get(nameof(ShortcutOwnerDatabaseCellEditor));
+
+    /// <summary>Copy Cell Value in a Database panel</summary>
+    public static string ShortcutOwnerDatabaseCopyCell => Catalog.Get(nameof(ShortcutOwnerDatabaseCopyCell));
+
+    /// <summary>Refresh in a Database panel</summary>
+    public static string ShortcutOwnerDatabaseRefresh => Catalog.Get(nameof(ShortcutOwnerDatabaseRefresh));
+
+    /// <summary>Show or hide the Dock</summary>
+    public static string ShortcutOwnerDock => Catalog.Get(nameof(ShortcutOwnerDock));
+
+    /// <summary>Move to Trash in a Files panel</summary>
+    public static string ShortcutOwnerFilesMoveToTrash => Catalog.Get(nameof(ShortcutOwnerFilesMoveToTrash));
+
+    /// <summary>New Folder… in a Files panel</summary>
+    public static string ShortcutOwnerFilesNewFolder => Catalog.Get(nameof(ShortcutOwnerFilesNewFolder));
+
+    /// <summary>Open in a Files panel</summary>
+    public static string ShortcutOwnerFilesOpen => Catalog.Get(nameof(ShortcutOwnerFilesOpen));
+
+    /// <summary>Move focus to the Dock</summary>
+    public static string ShortcutOwnerFocusDock => Catalog.Get(nameof(ShortcutOwnerFocusDock));
+
+    /// <summary>Move focus to the menu bar</summary>
+    public static string ShortcutOwnerFocusMenuBar => Catalog.Get(nameof(ShortcutOwnerFocusMenuBar));
+
+    /// <summary>Move focus to the status menus</summary>
+    public static string ShortcutOwnerFocusStatusMenus => Catalog.Get(nameof(ShortcutOwnerFocusStatusMenus));
+
+    /// <summary>Move focus to the window toolbar</summary>
+    public static string ShortcutOwnerFocusToolbar => Catalog.Get(nameof(ShortcutOwnerFocusToolbar));
+
+    /// <summary>Move focus to the active or next window</summary>
+    public static string ShortcutOwnerFocusWindow => Catalog.Get(nameof(ShortcutOwnerFocusWindow));
+
+    /// <summary>Force Quit</summary>
+    public static string ShortcutOwnerForceQuit => Catalog.Get(nameof(ShortcutOwnerForceQuit));
+
+    /// <summary>Help</summary>
+    public static string ShortcutOwnerHelp => Catalog.Get(nameof(ShortcutOwnerHelp));
+
+    /// <summary>Hide Asura</summary>
+    public static string ShortcutOwnerHideAsura => Catalog.Get(nameof(ShortcutOwnerHideAsura));
+
+    /// <summary>Hide Others</summary>
+    public static string ShortcutOwnerHideOthers => Catalog.Get(nameof(ShortcutOwnerHideOthers));
+
+    /// <summary>Turn keyboard access on or off</summary>
+    public static string ShortcutOwnerKeyboardAccess => Catalog.Get(nameof(ShortcutOwnerKeyboardAccess));
+
+    /// <summary>Lock Screen</summary>
+    public static string ShortcutOwnerLockScreen => Catalog.Get(nameof(ShortcutOwnerLockScreen));
+
+    /// <summary>Log Out</summary>
+    public static string ShortcutOwnerLogOut => Catalog.Get(nameof(ShortcutOwnerLogOut));
+
+    /// <summary>Look Up</summary>
+    public static string ShortcutOwnerLookUp => Catalog.Get(nameof(ShortcutOwnerLookUp));
+
+    /// <summary>Minimize All</summary>
+    public static string ShortcutOwnerMinimizeAll => Catalog.Get(nameof(ShortcutOwnerMinimizeAll));
+
+    /// <summary>Select the next input source</summary>
+    public static string ShortcutOwnerNextInputSource => Catalog.Get(nameof(ShortcutOwnerNextInputSource));
+
+    /// <summary>Move focus to the next window</summary>
+    public static string ShortcutOwnerNextWindow => Catalog.Get(nameof(ShortcutOwnerNextWindow));
+
+    /// <summary>Select the previous input source</summary>
+    public static string ShortcutOwnerPreviousInputSource => Catalog.Get(nameof(ShortcutOwnerPreviousInputSource));
+
+    /// <summary>Move focus to the previous window</summary>
+    public static string ShortcutOwnerPreviousWindow => Catalog.Get(nameof(ShortcutOwnerPreviousWindow));
+
+    /// <summary>Quit Asura</summary>
+    public static string ShortcutOwnerQuitAsura => Catalog.Get(nameof(ShortcutOwnerQuitAsura));
+
+    /// <summary>Screenshot</summary>
+    public static string ShortcutOwnerScreenshot => Catalog.Get(nameof(ShortcutOwnerScreenshot));
+
+    /// <summary>Screenshot and recording options</summary>
+    public static string ShortcutOwnerScreenshotOptions => Catalog.Get(nameof(ShortcutOwnerScreenshotOptions));
+
+    /// <summary>Screenshot of a selection</summary>
+    public static string ShortcutOwnerScreenshotSelection => Catalog.Get(nameof(ShortcutOwnerScreenshotSelection));
+
+    /// <summary>Screenshot to the clipboard</summary>
+    public static string ShortcutOwnerScreenshotToClipboard => Catalog.Get(nameof(ShortcutOwnerScreenshotToClipboard));
+
+    /// <summary>Screenshot of the Touch Bar</summary>
+    public static string ShortcutOwnerScreenshotTouchBar => Catalog.Get(nameof(ShortcutOwnerScreenshotTouchBar));
+
+    /// <summary>Selection screenshot to the clipboard</summary>
+    public static string ShortcutOwnerSelectionScreenshotToClipboard => Catalog.Get(nameof(ShortcutOwnerSelectionScreenshotToClipboard));
+
+    /// <summary>Move one space left</summary>
+    public static string ShortcutOwnerSpaceLeft => Catalog.Get(nameof(ShortcutOwnerSpaceLeft));
+
+    /// <summary>Move one space right</summary>
+    public static string ShortcutOwnerSpaceRight => Catalog.Get(nameof(ShortcutOwnerSpaceRight));
+
+    /// <summary>Spotlight in Finder</summary>
+    public static string ShortcutOwnerSpotlightInFinder => Catalog.Get(nameof(ShortcutOwnerSpotlightInFinder));
+
+    /// <summary>Switch apps</summary>
+    public static string ShortcutOwnerSwitchApps => Catalog.Get(nameof(ShortcutOwnerSwitchApps));
+
+    /// <summary>Change the way Tab moves focus</summary>
+    public static string ShortcutOwnerTabFocusMode => Catalog.Get(nameof(ShortcutOwnerTabFocusMode));
+
+    /// <summary>Actions</summary>
+    public static string ShortcutsActionsText => Catalog.Get(nameof(ShortcutsActionsText));
+
+    /// <summary>Active application profile · {name}</summary>
+    public static string ShortcutsActiveApplicationProfile(string name) => Catalog.Format(nameof(ShortcutsActiveApplicationProfile), MessageArgument.Of(name));
+
+    /// <summary>Application prefix</summary>
+    public static string ShortcutsApplicationPrefixHeading => Catalog.Get(nameof(ShortcutsApplicationPrefixHeading));
+
+    /// <summary>Asura can’t save the shortcuts yet. Resolve any conflicts, then save again.</summary>
+    public static string ShortcutsCantSave => Catalog.Get(nameof(ShortcutsCantSave));
+
+    /// <summary>Category</summary>
+    public static string ShortcutsCategoryText => Catalog.Get(nameof(ShortcutsCategoryText));
+
+    /// <summary>Change the search query or choose another profile.</summary>
+    public static string ShortcutsChangeSearchQueryChooseDescription => Catalog.Get(nameof(ShortcutsChangeSearchQueryChooseDescription));
+
+    /// <summary>Clear application prefix</summary>
+    public static string ShortcutsClearApplicationPrefixAccessibleName => Catalog.Get(nameof(ShortcutsClearApplicationPrefixAccessibleName));
+
+    /// <summary>Clone Preset</summary>
+    public static string ShortcutsClonePresetButton => Catalog.Get(nameof(ShortcutsClonePresetButton));
+
+    /// <summary>Choose Clone Preset to edit a copy of the built-in shortcuts.</summary>
+    public static string ShortcutsClonePresetToEdit => Catalog.Get(nameof(ShortcutsClonePresetToEdit));
+
+    /// <summary>{name} copy</summary>
+    public static string ShortcutsClonedProfileName(string name) => Catalog.Format(nameof(ShortcutsClonedProfileName), MessageArgument.Of(name));
+
+    /// <summary>Command</summary>
+    public static string ShortcutsCommandText => Catalog.Get(nameof(ShortcutsCommandText));
+
+    /// <summary>Context</summary>
+    public static string ShortcutsContextText => Catalog.Get(nameof(ShortcutsContextText));
+
+    /// <summary>The unsaved shortcuts, prefix, and conflict resolutions will be lost.</summary>
+    public static string ShortcutsDiscardChangesDetail => Catalog.Get(nameof(ShortcutsDiscardChangesDetail));
+
+    /// <summary>Discard Keyboard Shortcut Changes?</summary>
+    public static string ShortcutsDiscardChangesHeading => Catalog.Get(nameof(ShortcutsDiscardChangesHeading));
+
+    /// <summary>Filter commands or shortcuts</summary>
+    public static string ShortcutsFilterCommandsShortcutsWatermark => Catalog.Get(nameof(ShortcutsFilterCommandsShortcutsWatermark));
+
+    /// <summary>Filter keyboard shortcuts</summary>
+    public static string ShortcutsFilterKeyboardShortcutsAccessibleName => Catalog.Get(nameof(ShortcutsFilterKeyboardShortcutsAccessibleName));
+
+    /// <summary>Keyboard shortcut profile</summary>
+    public static string ShortcutsKeyboardShortcutProfileAccessibleName => Catalog.Get(nameof(ShortcutsKeyboardShortcutProfileAccessibleName));
+
+    /// <summary>ms</summary>
+    public static string ShortcutsMsText => Catalog.Get(nameof(ShortcutsMsText));
+
+    /// <summary>The new shortcut profile hasn't been saved.</summary>
+    public static string ShortcutsNewProfileUnsaved => Catalog.Get(nameof(ShortcutsNewProfileUnsaved));
+
+    /// <summary>Your newest custom application profile is the active one. To use the tmux-like prefix, choose its preset and clone it.</summary>
+    public static string ShortcutsNewestCustomApplicationProfileText => Catalog.Get(nameof(ShortcutsNewestCustomApplicationProfileText));
+
+    /// <summary>No matching shortcuts</summary>
+    public static string ShortcutsNoMatchingShortcutsHeading => Catalog.Get(nameof(ShortcutsNoMatchingShortcutsHeading));
+
+    /// <summary>No prefix</summary>
+    public static string ShortcutsNoPrefix => Catalog.Get(nameof(ShortcutsNoPrefix));
+
+    /// <summary>On unknown sequence</summary>
+    public static string ShortcutsOnUnknownSequenceLabel => Catalog.Get(nameof(ShortcutsOnUnknownSequenceLabel));
+
+    /// <summary>The prefix must be a single keystroke.</summary>
+    public static string ShortcutsPrefixSingleKeystroke => Catalog.Get(nameof(ShortcutsPrefixSingleKeystroke));
+
+    /// <summary>Prefix timeout in milliseconds</summary>
+    public static string ShortcutsPrefixTimeoutMillisecondsAccessibleName => Catalog.Get(nameof(ShortcutsPrefixTimeoutMillisecondsAccessibleName));
+
+    /// <summary>That built-in shortcut preset no longer exists.</summary>
+    public static string ShortcutsPresetMissing => Catalog.Get(nameof(ShortcutsPresetMissing));
+
+    /// <summary>Built-in presets are read-only. Clone this preset to customize it.</summary>
+    public static string ShortcutsPresetReadOnly => Catalog.Get(nameof(ShortcutsPresetReadOnly));
+
+    /// <summary>Profile</summary>
+    public static string ShortcutsProfileHeading => Catalog.Get(nameof(ShortcutsProfileHeading));
+
+    /// <summary>That shortcut profile no longer exists.</summary>
+    public static string ShortcutsProfileMissing => Catalog.Get(nameof(ShortcutsProfileMissing));
+
+    /// <summary>Saved shortcut profile.</summary>
+    public static string ShortcutsProfileSaved => Catalog.Get(nameof(ShortcutsProfileSaved));
+
+    /// <summary>Preset</summary>
+    public static string ShortcutsProfileStatePreset => Catalog.Get(nameof(ShortcutsProfileStatePreset));
+
+    /// <summary>Unsaved</summary>
+    public static string ShortcutsProfileStateUnsaved => Catalog.Get(nameof(ShortcutsProfileStateUnsaved));
+
+    /// <summary>Record…</summary>
+    public static string ShortcutsRecordButton => Catalog.Get(nameof(ShortcutsRecordButton));
+
+    /// <summary>Record a shortcut for {command}</summary>
+    public static string ShortcutsRecordForCommandAccessibleName(string command) => Catalog.Format(nameof(ShortcutsRecordForCommandAccessibleName), MessageArgument.Of(command));
+
+    /// <summary>Record Prefix…</summary>
+    public static string ShortcutsRecordPrefixButton => Catalog.Get(nameof(ShortcutsRecordPrefixButton));
+
+    /// <summary>Record, unbind, reset, and check application and terminal shortcuts. Shortcuts with blocking conflicts can’t be saved.</summary>
+    public static string ShortcutsRecordUnbindResetCheckDescription => Catalog.Get(nameof(ShortcutsRecordUnbindResetCheckDescription));
+
+    /// <summary>Repeatable</summary>
+    public static string ShortcutsRepeatableLabel => Catalog.Get(nameof(ShortcutsRepeatableLabel));
+
+    /// <summary>Repeatable prefix</summary>
+    public static string ShortcutsRepeatablePrefixAccessibleName => Catalog.Get(nameof(ShortcutsRepeatablePrefixAccessibleName));
+
+    /// <summary>Reset</summary>
+    public static string ShortcutsResetButton => Catalog.Get(nameof(ShortcutsResetButton));
+
+    /// <summary>Reset Profile</summary>
+    public static string ShortcutsResetProfileButton => Catalog.Get(nameof(ShortcutsResetProfileButton));
+
+    /// <summary>{count, plural, one {Resolve # conflict before saving.} other {Resolve # conflicts before saving.}}</summary>
+    public static string ShortcutsResolveConflicts(long count) => Catalog.Format(nameof(ShortcutsResolveConflicts), MessageArgument.Of(count));
+
+    /// <summary>Active</summary>
+    public static string ShortcutsRowStateActive => Catalog.Get(nameof(ShortcutsRowStateActive));
+
+    /// <summary>Conflict</summary>
+    public static string ShortcutsRowStateConflict => Catalog.Get(nameof(ShortcutsRowStateConflict));
+
+    /// <summary>Never fires</summary>
+    public static string ShortcutsRowStateNeverFires => Catalog.Get(nameof(ShortcutsRowStateNeverFires));
+
+    /// <summary>Unbound</summary>
+    public static string ShortcutsRowStateUnbound => Catalog.Get(nameof(ShortcutsRowStateUnbound));
+
+    /// <summary>Save Shortcuts</summary>
+    public static string ShortcutsSaveShortcutsButton => Catalog.Get(nameof(ShortcutsSaveShortcutsButton));
+
+    /// <summary>Select a built-in shortcut preset to clone.</summary>
+    public static string ShortcutsSelectPresetToClone => Catalog.Get(nameof(ShortcutsSelectPresetToClone));
+
+    /// <summary>Select a shortcut profile before saving.</summary>
+    public static string ShortcutsSelectProfileBeforeSaving => Catalog.Get(nameof(ShortcutsSelectProfileBeforeSaving));
+
+    /// <summary>Shortcut conflicts block saving</summary>
+    public static string ShortcutsShortcutConflictsBlockSavingHeading => Catalog.Get(nameof(ShortcutsShortcutConflictsBlockSavingHeading));
+
+    /// <summary>Shortcut profile</summary>
+    public static string ShortcutsShortcutProfileLabel => Catalog.Get(nameof(ShortcutsShortcutProfileLabel));
+
+    /// <summary>Shortcut</summary>
+    public static string ShortcutsShortcutText => Catalog.Get(nameof(ShortcutsShortcutText));
+
+    /// <summary>Shortcuts with blocking conflicts can’t be saved.</summary>
+    public static string ShortcutsShortcutsBlockingConflictsCantSavedDescription => Catalog.Get(nameof(ShortcutsShortcutsBlockingConflictsCantSavedDescription));
+
+    /// <summary>Shortcuts for commands this version doesn’t know are kept, so an older version never erases them.</summary>
+    public static string ShortcutsShortcutsCommandsVersionDoesntText => Catalog.Get(nameof(ShortcutsShortcutsCommandsVersionDoesntText));
+
+    /// <summary>Shortcuts</summary>
+    public static string ShortcutsShortcutsText => Catalog.Get(nameof(ShortcutsShortcutsText));
+
+    /// <summary>Status</summary>
+    public static string ShortcutsStatusText => Catalog.Get(nameof(ShortcutsStatusText));
+
+    /// <summary>Timeout</summary>
+    public static string ShortcutsTimeoutLabel => Catalog.Get(nameof(ShortcutsTimeoutLabel));
+
+    /// <summary>Unbind</summary>
+    public static string ShortcutsUnbindButton => Catalog.Get(nameof(ShortcutsUnbindButton));
+
+    /// <summary>Unsaved shortcut changes.</summary>
+    public static string ShortcutsUnsavedChanges => Catalog.Get(nameof(ShortcutsUnsavedChanges));
+
+    /// <summary>Your unsaved shortcuts remain in the editor. Resolve the marked conflicts, then save the same draft.</summary>
+    public static string ShortcutsUnsavedShortcutsRemainEditorDescription => Catalog.Get(nameof(ShortcutsUnsavedShortcutsRemainEditorDescription));
+
+    /// <summary>Until the timeout passes, further shortcuts work without pressing the prefix again.</summary>
+    public static string ShortcutsUntilTimeoutPassesFurtherDescription => Catalog.Get(nameof(ShortcutsUntilTimeoutPassesFurtherDescription));
 
     /// <summary>{count, plural, =0 {No slots} one {# slot} other {# slots}}</summary>
     public static string SlotCountOrNone(long count) => Catalog.Format(nameof(SlotCountOrNone), MessageArgument.Of(count));
@@ -124,8 +2512,101 @@ public static partial class SettingsText
     /// <summary>{count, plural, one {# snapshot} other {# snapshots}}</summary>
     public static string SnapshotCount(long count) => Catalog.Format(nameof(SnapshotCount), MessageArgument.Of(count));
 
+    /// <summary>The selected app-managed storage was already empty.</summary>
+    public static string StorageAlreadyEmpty => Catalog.Get(nameof(StorageAlreadyEmpty));
+
+    /// <summary>App-managed cache &amp; logs</summary>
+    public static string StorageAppManagedCacheLogsHeading => Catalog.Get(nameof(StorageAppManagedCacheLogsHeading));
+
+    /// <summary>Temporary files stored in Asura’s dedicated cache location.</summary>
+    public static string StorageCacheDescription => Catalog.Get(nameof(StorageCacheDescription));
+
+    /// <summary>App-managed cache</summary>
+    public static string StorageCacheTitle => Catalog.Get(nameof(StorageCacheTitle));
+
+    /// <summary>The app-managed storage operation was canceled.</summary>
+    public static string StorageCanceled => Catalog.Get(nameof(StorageCanceled));
+
+    /// <summary>The app-managed storage operation was canceled before any files were removed.</summary>
+    public static string StorageCanceledBeforeRemoval => Catalog.Get(nameof(StorageCanceledBeforeRemoval));
+
+    /// <summary>Clear…</summary>
+    public static string StorageClearButton => Catalog.Get(nameof(StorageClearButton));
+
+    /// <summary>Clear Asura app-managed cache</summary>
+    public static string StorageClearCacheAccessibleName => Catalog.Get(nameof(StorageClearCacheAccessibleName));
+
+    /// <summary>Asura couldn't clear the selected files. Try again.</summary>
+    public static string StorageClearFailed => Catalog.Get(nameof(StorageClearFailed));
+
+    /// <summary>Clear inactive Asura application logs</summary>
+    public static string StorageClearLogsAccessibleName => Catalog.Get(nameof(StorageClearLogsAccessibleName));
+
+    /// <summary>Cleared {files} ({size}).</summary>
+    public static string StorageCleared(string files, string size) => Catalog.Format(nameof(StorageCleared), MessageArgument.Of(files), MessageArgument.Of(size));
+
+    /// <summary>{status} Loading current app-managed storage metadata…</summary>
+    public static string StorageClearedReloading(string status) => Catalog.Format(nameof(StorageClearedReloading), MessageArgument.Of(status));
+
+    /// <summary>Clearing {name}…</summary>
+    public static string StorageClearing(string name) => Catalog.Format(nameof(StorageClearing), MessageArgument.Of(name));
+
+    /// <summary>Click Refresh to see what Asura has stored.</summary>
+    public static string StorageClickRefreshSeeWhatDescription => Catalog.Get(nameof(StorageClickRefreshSeeWhatDescription));
+
+    /// <summary>Files Asura keeps in its own cache and log folders. The log in use isn’t listed.</summary>
+    public static string StorageFilesAsuraKeepsOwnDescription => Catalog.Get(nameof(StorageFilesAsuraKeepsOwnDescription));
+
     /// <summary>{count, plural, one {# file takes up {size} in all.} other {# files take up {size} in all.}}</summary>
     public static string StorageFilesTakeUp(long count, string size) => Catalog.Format(nameof(StorageFilesTakeUp), MessageArgument.Of(count), MessageArgument.Of(size));
+
+    /// <summary>Asura couldn't load details about its caches and logs. Try again.</summary>
+    public static string StorageLoadFailed => Catalog.Get(nameof(StorageLoadFailed));
+
+    /// <summary>Loading app-managed cache and log metadata…</summary>
+    public static string StorageLoading => Catalog.Get(nameof(StorageLoading));
+
+    /// <summary>Loading cache and log details…</summary>
+    public static string StorageLoadingCacheLogDetailsHeading => Catalog.Get(nameof(StorageLoadingCacheLogDetailsHeading));
+
+    /// <summary>Logs saved by earlier runs of Asura. This version of Asura doesn't keep a log of the current run.</summary>
+    public static string StorageLogsDescription => Catalog.Get(nameof(StorageLogsDescription));
+
+    /// <summary>Inactive application logs</summary>
+    public static string StorageLogsTitle => Catalog.Get(nameof(StorageLogsTitle));
+
+    /// <summary>App-managed cache and log metadata is unavailable. No further files were removed.</summary>
+    public static string StorageMetadataUnavailable => Catalog.Get(nameof(StorageMetadataUnavailable));
+
+    /// <summary>Nothing listed yet</summary>
+    public static string StorageNothingListedYetHeading => Catalog.Get(nameof(StorageNothingListedYetHeading));
+
+    /// <summary>Nothing is removed while Asura checks its storage.</summary>
+    public static string StorageNothingRemovedWhileAsuraDescription => Catalog.Get(nameof(StorageNothingRemovedWhileAsuraDescription));
+
+    /// <summary>No app-managed cache files or inactive persistent logs are stored.</summary>
+    public static string StorageNothingStored => Catalog.Get(nameof(StorageNothingStored));
+
+    /// <summary>Nothing was removed. Click Refresh to try again.</summary>
+    public static string StorageNothingWasRemovedClickDescription => Catalog.Get(nameof(StorageNothingWasRemovedClickDescription));
+
+    /// <summary>Removed {files}, but cleanup didn't finish. Refresh before trying again.</summary>
+    public static string StoragePartialRemoval(string files) => Catalog.Format(nameof(StoragePartialRemoval), MessageArgument.Of(files));
+
+    /// <summary>Refresh the cache and log list</summary>
+    public static string StorageRefreshCacheLogListAccessibleName => Catalog.Get(nameof(StorageRefreshCacheLogListAccessibleName));
+
+    /// <summary>{status} Asura couldn't load the current details about its caches and logs. Refresh to try again.</summary>
+    public static string StorageReloadFailed(string status) => Catalog.Format(nameof(StorageReloadFailed), MessageArgument.Of(status));
+
+    /// <summary>Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here.</summary>
+    public static string StorageSavedWorkspacesScreensConnectionsText => Catalog.Get(nameof(StorageSavedWorkspacesScreensConnectionsText));
+
+    /// <summary>App-managed storage status: {status}</summary>
+    public static string StorageStatusAccessibleName(string status) => Catalog.Format(nameof(StorageStatusAccessibleName), MessageArgument.Of(status));
+
+    /// <summary>Storage couldn’t be checked</summary>
+    public static string StorageStorageCouldntCheckedHeading => Catalog.Get(nameof(StorageStorageCouldntCheckedHeading));
 
     /// <summary>{count, number} of {maximum, plural, one {# stroke} other {# strokes}}</summary>
     public static string StrokesOfMaximum(long count, long maximum) => Catalog.Format(nameof(StrokesOfMaximum), MessageArgument.Of(count), MessageArgument.Of(maximum));
@@ -139,8 +2620,110 @@ public static partial class SettingsText
     /// <summary>{count, plural, =0 {No tabs} one {# tab} other {# tabs}}</summary>
     public static string TabCountOrNone(long count) => Catalog.Format(nameof(TabCountOrNone), MessageArgument.Of(count));
 
+    /// <summary>Ask before closing running sessions</summary>
+    public static string TerminalAskBeforeClosingRunningSessionsLabel => Catalog.Get(nameof(TerminalAskBeforeClosingRunningSessionsLabel));
+
+    /// <summary>Bell</summary>
+    public static string TerminalBellLabel => Catalog.Get(nameof(TerminalBellLabel));
+
+    /// <summary>Blink cursor</summary>
+    public static string TerminalBlinkCursorLabel => Catalog.Get(nameof(TerminalBlinkCursorLabel));
+
+    /// <summary>Clipboard read</summary>
+    public static string TerminalClipboardReadLabel => Catalog.Get(nameof(TerminalClipboardReadLabel));
+
+    /// <summary>Clipboard write</summary>
+    public static string TerminalClipboardWriteLabel => Catalog.Get(nameof(TerminalClipboardWriteLabel));
+
+    /// <summary>Compatibility</summary>
+    public static string TerminalCompatibilityLabel => Catalog.Get(nameof(TerminalCompatibilityLabel));
+
+    /// <summary>Connection startup settings live with each saved connection or saved-screen panel; this profile only controls terminal behavior and rendering.</summary>
+    public static string TerminalConnectionStartupSettingsLiveText => Catalog.Get(nameof(TerminalConnectionStartupSettingsLiveText));
+
+    /// <summary>Continuity</summary>
+    public static string TerminalContinuityHeading => Catalog.Get(nameof(TerminalContinuityHeading));
+
+    /// <summary>Cursor &amp; buffer</summary>
+    public static string TerminalCursorBufferHeading => Catalog.Get(nameof(TerminalCursorBufferHeading));
+
+    /// <summary>Cursor shape</summary>
+    public static string TerminalCursorShapeLabel => Catalog.Get(nameof(TerminalCursorShapeLabel));
+
+    /// <summary>Customize terminal behavior and appearance. Changes apply to new sessions.</summary>
+    public static string TerminalCustomizeTerminalBehaviorAppearanceDescription => Catalog.Get(nameof(TerminalCustomizeTerminalBehaviorAppearanceDescription));
+
+    /// <summary>Enable IME input</summary>
+    public static string TerminalEnableIMEInputLabel => Catalog.Get(nameof(TerminalEnableIMEInputLabel));
+
+    /// <summary>End managed remote session</summary>
+    public static string TerminalEndManagedRemoteSessionAccessibleName => Catalog.Get(nameof(TerminalEndManagedRemoteSessionAccessibleName));
+
+    /// <summary>End Session</summary>
+    public static string TerminalEndSessionButton => Catalog.Get(nameof(TerminalEndSessionButton));
+
+    /// <summary>Forget</summary>
+    public static string TerminalForgetButton => Catalog.Get(nameof(TerminalForgetButton));
+
+    /// <summary>Forget managed remote session record</summary>
+    public static string TerminalForgetManagedRemoteSessionRecordAccessibleName => Catalog.Get(nameof(TerminalForgetManagedRemoteSessionRecordAccessibleName));
+
+    /// <summary>How the caret is drawn and how much history each session keeps.</summary>
+    public static string TerminalHowCaretDrawnHowDescription => Catalog.Get(nameof(TerminalHowCaretDrawnHowDescription));
+
+    /// <summary>Input &amp; safety</summary>
+    public static string TerminalInputSafetyHeading => Catalog.Get(nameof(TerminalInputSafetyHeading));
+
+    /// <summary>Integration &amp; compatibility</summary>
+    public static string TerminalIntegrationCompatibilityHeading => Catalog.Get(nameof(TerminalIntegrationCompatibilityHeading));
+
+    /// <summary>Managed remote sessions</summary>
+    public static string TerminalManagedRemoteSessionsHeading => Catalog.Get(nameof(TerminalManagedRemoteSessionsHeading));
+
+    /// <summary>Multiplex SSH terminals</summary>
+    public static string TerminalMultiplexSSHTerminalsLabel => Catalog.Get(nameof(TerminalMultiplexSSHTerminalsLabel));
+
+    /// <summary>New SSH terminals use an app-managed tmux session, with GNU Screen as a fallback. Disconnecting or closing Asura preserves it; explicitly closing the panel, tab, or workspace ends it.</summary>
+    public static string TerminalNewSSHTerminalsUseDescription => Catalog.Get(nameof(TerminalNewSSHTerminalsUseDescription));
+
+    /// <summary>No managed remote sessions</summary>
+    public static string TerminalNoManagedRemoteSessionsText => Catalog.Get(nameof(TerminalNoManagedRemoteSessionsText));
+
+    /// <summary>Open terminal links</summary>
+    public static string TerminalOpenTerminalLinksLabel => Catalog.Get(nameof(TerminalOpenTerminalLinksLabel));
+
+    /// <summary>Scrollback lines</summary>
+    public static string TerminalScrollbackLinesLabel => Catalog.Get(nameof(TerminalScrollbackLinesLabel));
+
+    /// <summary>Sessions created by Asura remain here until they are ended or deliberately forgotten.</summary>
+    public static string TerminalSessionsCreatedAsuraRemainDescription => Catalog.Get(nameof(TerminalSessionsCreatedAsuraRemainDescription));
+
+    /// <summary>Shell integration</summary>
+    public static string TerminalShellIntegrationLabel => Catalog.Get(nameof(TerminalShellIntegrationLabel));
+
+    /// <summary>Terminal keymap</summary>
+    public static string TerminalTerminalKeymapLabel => Catalog.Get(nameof(TerminalTerminalKeymapLabel));
+
+    /// <summary>Terminal settings apply to new sessions.</summary>
+    public static string TerminalTerminalSettingsApplyNewSessionsDescription => Catalog.Get(nameof(TerminalTerminalSettingsApplyNewSessionsDescription));
+
     /// <summary>Time format</summary>
     public static string TimeFormatLabel => Catalog.Get(nameof(TimeFormatLabel));
+
+    /// <summary>Add panel</summary>
+    public static string TipAddPanel => Catalog.Get(nameof(TipAddPanel));
+
+    /// <summary>Close tab</summary>
+    public static string TipCloseTab => Catalog.Get(nameof(TipCloseTab));
+
+    /// <summary>New tab</summary>
+    public static string TipNewTab => Catalog.Get(nameof(TipNewTab));
+
+    /// <summary>Run the statement</summary>
+    public static string TipRunStatement => Catalog.Get(nameof(TipRunStatement));
+
+    /// <summary>Show or hide the agent panel</summary>
+    public static string TipToggleAgentPanel => Catalog.Get(nameof(TipToggleAgentPanel));
 
     /// <summary>12-Hour</summary>
     public static string TwelveHour => Catalog.Get(nameof(TwelveHour));
@@ -148,6 +2731,201 @@ public static partial class SettingsText
     /// <summary>24-Hour</summary>
     public static string TwentyFourHour => Catalog.Get(nameof(TwentyFourHour));
 
+    /// <summary>Credentials are encrypted for your Windows user account.</summary>
+    public static string VaultDpapiStatus => Catalog.Get(nameof(VaultDpapiStatus));
+
+    /// <summary>The Windows DPAPI vault is available only on Windows.</summary>
+    public static string VaultDpapiUnavailable => Catalog.Get(nameof(VaultDpapiUnavailable));
+
+    /// <summary>To store passwords in {store}, install the secret-tool command from libsecret, then restart Asura.</summary>
+    public static string VaultInstallSecretTool(string store) => Catalog.Format(nameof(VaultInstallSecretTool), MessageArgument.Of(store));
+
+    /// <summary>Keychain Services is available only on macOS.</summary>
+    public static string VaultKeychainUnavailable => Catalog.Get(nameof(VaultKeychainUnavailable));
+
+    /// <summary>Credentials are available only for the current process and will not survive restart.</summary>
+    public static string VaultMemoryOnlyStatus => Catalog.Get(nameof(VaultMemoryOnlyStatus));
+
+    /// <summary>Asura couldn't open {store}. Restart Asura, then try again.</summary>
+    public static string VaultOpenFailed(string store) => Catalog.Format(nameof(VaultOpenFailed), MessageArgument.Of(store));
+
+    /// <summary>Credentials are encrypted with your vault passphrase.</summary>
+    public static string VaultPassphraseStatus => Catalog.Get(nameof(VaultPassphraseStatus));
+
+    /// <summary>Asura can't store passwords and keys on this operating system.</summary>
+    public static string VaultPlatformUnsupported => Catalog.Get(nameof(VaultPlatformUnsupported));
+
+    /// <summary>Secret Service requires Linux and an available secret-tool executable.</summary>
+    public static string VaultSecretServiceUnavailable => Catalog.Get(nameof(VaultSecretServiceUnavailable));
+
+    /// <summary>Credentials are stored in your login {store}.</summary>
+    public static string VaultStoredInLoginStatus(string store) => Catalog.Format(nameof(VaultStoredInLoginStatus), MessageArgument.Of(store));
+
+    /// <summary>Credentials are stored in {store}.</summary>
+    public static string VaultStoredInStatus(string store) => Catalog.Format(nameof(VaultStoredInStatus), MessageArgument.Of(store));
+
+    /// <summary>{store} is available only on Windows.</summary>
+    public static string VaultWindowsOnly(string store) => Catalog.Format(nameof(VaultWindowsOnly), MessageArgument.Of(store));
+
     /// <summary>{count, plural, =0 {No warnings} one {# warning} other {# warnings}}</summary>
     public static string WarningCountOrNone(long count) => Catalog.Format(nameof(WarningCountOrNone), MessageArgument.Of(count));
+
+    /// <summary>Asura uses Apple container on this Mac to run each isolated workspace in its own persistent environment. Install and start Apple container, then restart Asura.</summary>
+    public static string WorkspacesAsuraUsesAppleContainerText => Catalog.Get(nameof(WorkspacesAsuraUsesAppleContainerText));
+
+    /// <summary>Custom AI</summary>
+    public static string WorkspacesCustomAIButton => Catalog.Get(nameof(WorkspacesCustomAIButton));
+
+    /// <summary>Custom network</summary>
+    public static string WorkspacesCustomNetworkButton => Catalog.Get(nameof(WorkspacesCustomNetworkButton));
+
+    /// <summary>Delete saved screen</summary>
+    public static string WorkspacesDeleteSavedScreenTooltip => Catalog.Get(nameof(WorkspacesDeleteSavedScreenTooltip));
+
+    /// <summary>Delete selected saved screen</summary>
+    public static string WorkspacesDeleteSelectedSavedScreenAccessibleName => Catalog.Get(nameof(WorkspacesDeleteSelectedSavedScreenAccessibleName));
+
+    /// <summary>Delete selected workspace</summary>
+    public static string WorkspacesDeleteSelectedWorkspaceAccessibleName => Catalog.Get(nameof(WorkspacesDeleteSelectedWorkspaceAccessibleName));
+
+    /// <summary>Delete workspace</summary>
+    public static string WorkspacesDeleteWorkspaceTooltip => Catalog.Get(nameof(WorkspacesDeleteWorkspaceTooltip));
+
+    /// <summary>Dismiss</summary>
+    public static string WorkspacesDismissButton => Catalog.Get(nameof(WorkspacesDismissButton));
+
+    /// <summary>Dismiss saved screen delete notice</summary>
+    public static string WorkspacesDismissSavedScreenDeleteNoticeAccessibleName => Catalog.Get(nameof(WorkspacesDismissSavedScreenDeleteNoticeAccessibleName));
+
+    /// <summary>Edit layout {name}</summary>
+    public static string WorkspacesEditLayoutAccessibleName(string name) => Catalog.Format(nameof(WorkspacesEditLayoutAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Edit saved screen {name}</summary>
+    public static string WorkspacesEditScreenAccessibleName(string name) => Catalog.Format(nameof(WorkspacesEditScreenAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Edit workspace {name}</summary>
+    public static string WorkspacesEditWorkspaceAccessibleName(string name) => Catalog.Format(nameof(WorkspacesEditWorkspaceAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Export your Asura setup</summary>
+    public static string WorkspacesExportAsuraSetupAccessibleName => Catalog.Get(nameof(WorkspacesExportAsuraSetupAccessibleName));
+
+    /// <summary>Export…</summary>
+    public static string WorkspacesExportButton => Catalog.Get(nameof(WorkspacesExportButton));
+
+    /// <summary>Export or import connections, screens, layouts, profiles, themes, and keyboard shortcuts as one JSON file.</summary>
+    public static string WorkspacesExportImportConnectionsScreensDescription => Catalog.Get(nameof(WorkspacesExportImportConnectionsScreensDescription));
+
+    /// <summary>Export and import</summary>
+    public static string WorkspacesExportImportHeading => Catalog.Get(nameof(WorkspacesExportImportHeading));
+
+    /// <summary>Has AI settings of its own instead of the app default</summary>
+    public static string WorkspacesHasAISettingsOwnTooltip => Catalog.Get(nameof(WorkspacesHasAISettingsOwnTooltip));
+
+    /// <summary>Has network settings of its own instead of the app default</summary>
+    public static string WorkspacesHasNetworkSettingsOwnTooltip => Catalog.Get(nameof(WorkspacesHasNetworkSettingsOwnTooltip));
+
+    /// <summary>Import an Asura setup</summary>
+    public static string WorkspacesImportAsuraSetupAccessibleName => Catalog.Get(nameof(WorkspacesImportAsuraSetupAccessibleName));
+
+    /// <summary>Import…</summary>
+    public static string WorkspacesImportButton => Catalog.Get(nameof(WorkspacesImportButton));
+
+    /// <summary>Install Apple container…</summary>
+    public static string WorkspacesInstallAppleContainerButton => Catalog.Get(nameof(WorkspacesInstallAppleContainerButton));
+
+    /// <summary>Install Apple container to enable workspace isolation</summary>
+    public static string WorkspacesInstallAppleContainerEnableTitle => Catalog.Get(nameof(WorkspacesInstallAppleContainerEnableTitle));
+
+    /// <summary>Install Apple container runtime</summary>
+    public static string WorkspacesInstallAppleContainerRuntimeAccessibleName => Catalog.Get(nameof(WorkspacesInstallAppleContainerRuntimeAccessibleName));
+
+    /// <summary>Isolated</summary>
+    public static string WorkspacesIsolatedText => Catalog.Get(nameof(WorkspacesIsolatedText));
+
+    /// <summary>{name} is isolated</summary>
+    public static string WorkspacesIsolatedWorkspaceAccessibleName(string name) => Catalog.Format(nameof(WorkspacesIsolatedWorkspaceAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Asura can’t save the layout yet. Check that every slot has a place in the grid, then save again.</summary>
+    public static string WorkspacesLayoutCantSave => Catalog.Get(nameof(WorkspacesLayoutCantSave));
+
+    /// <summary>Save or discard the current layout changes first.</summary>
+    public static string WorkspacesLayoutChangesPending => Catalog.Get(nameof(WorkspacesLayoutChangesPending));
+
+    /// <summary>Layout</summary>
+    public static string WorkspacesLayoutDefaultName => Catalog.Get(nameof(WorkspacesLayoutDefaultName));
+
+    /// <summary>Layout Designer…</summary>
+    public static string WorkspacesLayoutDesignerButton => Catalog.Get(nameof(WorkspacesLayoutDesignerButton));
+
+    /// <summary>Layout rows and columns must be between one and four.</summary>
+    public static string WorkspacesLayoutGridRange => Catalog.Get(nameof(WorkspacesLayoutGridRange));
+
+    /// <summary>That layout no longer exists.</summary>
+    public static string WorkspacesLayoutMissing => Catalog.Get(nameof(WorkspacesLayoutMissing));
+
+    /// <summary>Layouts</summary>
+    public static string WorkspacesLayoutsHeading => Catalog.Get(nameof(WorkspacesLayoutsHeading));
+
+    /// <summary>Manage saved workspaces, the screens they open, and launch layouts.</summary>
+    public static string WorkspacesManageSavedWorkspacesScreensDescription => Catalog.Get(nameof(WorkspacesManageSavedWorkspacesScreensDescription));
+
+    /// <summary>Move your Asura setup</summary>
+    public static string WorkspacesMoveAsuraSetupLabel => Catalog.Get(nameof(WorkspacesMoveAsuraSetupLabel));
+
+    /// <summary>New Saved Screen…</summary>
+    public static string WorkspacesNewSavedScreenAccessibleName => Catalog.Get(nameof(WorkspacesNewSavedScreenAccessibleName));
+
+    /// <summary>New saved screen…</summary>
+    public static string WorkspacesNewSavedScreenTooltip => Catalog.Get(nameof(WorkspacesNewSavedScreenTooltip));
+
+    /// <summary>New Workspace…</summary>
+    public static string WorkspacesNewWorkspaceAccessibleName => Catalog.Get(nameof(WorkspacesNewWorkspaceAccessibleName));
+
+    /// <summary>New workspace…</summary>
+    public static string WorkspacesNewWorkspaceTooltip => Catalog.Get(nameof(WorkspacesNewWorkspaceTooltip));
+
+    /// <summary>No layouts</summary>
+    public static string WorkspacesNoLayoutsHeading => Catalog.Get(nameof(WorkspacesNoLayoutsHeading));
+
+    /// <summary>Open the layout designer before saving a layout.</summary>
+    public static string WorkspacesOpenLayoutDesignerFirst => Catalog.Get(nameof(WorkspacesOpenLayoutDesignerFirst));
+
+    /// <summary>Open the Layout Designer to make one.</summary>
+    public static string WorkspacesOpenLayoutDesignerMakeOneDescription => Catalog.Get(nameof(WorkspacesOpenLayoutDesignerMakeOneDescription));
+
+    /// <summary>{name} has its own AI settings</summary>
+    public static string WorkspacesOwnAiAccessibleName(string name) => Catalog.Format(nameof(WorkspacesOwnAiAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>{name} has its own network settings</summary>
+    public static string WorkspacesOwnNetworkAccessibleName(string name) => Catalog.Format(nameof(WorkspacesOwnNetworkAccessibleName), MessageArgument.Of(name));
+
+    /// <summary>Reopen the tabs, panels, connections, and locations from the previous session.</summary>
+    public static string WorkspacesReopenTabsPanelsConnectionsDescription => Catalog.Get(nameof(WorkspacesReopenTabsPanelsConnectionsDescription));
+
+    /// <summary>Restore the saved screen you just deleted.</summary>
+    public static string WorkspacesRestoreSavedScreenJustDeletedHelpText => Catalog.Get(nameof(WorkspacesRestoreSavedScreenJustDeletedHelpText));
+
+    /// <summary>Restore sessions on start</summary>
+    public static string WorkspacesRestoreSessionsOnStartLabel => Catalog.Get(nameof(WorkspacesRestoreSessionsOnStartLabel));
+
+    /// <summary>Runs in its own persistent environment</summary>
+    public static string WorkspacesRunsOwnPersistentEnvironmentTooltip => Catalog.Get(nameof(WorkspacesRunsOwnPersistentEnvironmentTooltip));
+
+    /// <summary>Saved screens</summary>
+    public static string WorkspacesSavedScreensHeading => Catalog.Get(nameof(WorkspacesSavedScreensHeading));
+
+    /// <summary>Startup</summary>
+    public static string WorkspacesStartupHeading => Catalog.Get(nameof(WorkspacesStartupHeading));
+
+    /// <summary>Undo brings back the saved screen exactly as it was. Tabs that already show it are not changed.</summary>
+    public static string WorkspacesUndoBringsBackSavedHelpText => Catalog.Get(nameof(WorkspacesUndoBringsBackSavedHelpText));
+
+    /// <summary>Undo</summary>
+    public static string WorkspacesUndoButton => Catalog.Get(nameof(WorkspacesUndoButton));
+
+    /// <summary>Undo deleted saved screen</summary>
+    public static string WorkspacesUndoDeletedSavedScreenAccessibleName => Catalog.Get(nameof(WorkspacesUndoDeletedSavedScreenAccessibleName));
+
+    /// <summary>Workspaces</summary>
+    public static string WorkspacesWorkspacesHeading => Catalog.Get(nameof(WorkspacesWorkspacesHeading));
 }

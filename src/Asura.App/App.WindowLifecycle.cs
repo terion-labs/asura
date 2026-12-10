@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
@@ -120,7 +121,7 @@ public sealed partial class App
         window.Close();
         if (string.IsNullOrEmpty(sourceViewModel.OperationError))
         {
-            sourceViewModel.SetError("Asura couldn't move the tab to a new window. Try again.");
+            sourceViewModel.SetError(ShellText.TabMoveToNewWindowFailed);
         }
 
         source.Activate();
@@ -338,11 +339,11 @@ public sealed partial class App
 
     private NativeMenu CreateDockMenu()
     {
-        var newWindow = new NativeMenuItem { Header = "New Window" };
+        var newWindow = new NativeMenuItem { Header = CommonText.NewWindow };
         newWindow.Click += (_, _) => OpenNewWindow();
-        var newTerminalTab = new NativeMenuItem { Header = "New Terminal Tab" };
+        var newTerminalTab = new NativeMenuItem { Header = WorkspacesText.MenuNewTerminalTab };
         newTerminalTab.Click += (_, _) => _ = OpenTerminalTabFromMenuAsync();
-        var showQuickTerminal = new NativeMenuItem { Header = "Show Quick Terminal" };
+        var showQuickTerminal = new NativeMenuItem { Header = WorkspacesText.MenuShowQuickTerminal };
         showQuickTerminal.Click += (_, _) =>
         {
             if (_quickTerminalController is { IsVisible: false } controller && !_quitApproved)

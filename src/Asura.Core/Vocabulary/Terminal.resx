@@ -12,6 +12,902 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>AI agent announcements</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {Choose between 1 and # terminals from this workspace.}}</value>
+    <comment>max is the most terminals the agent can work on</comment>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Active panel</value>
+    <comment>Choice of what the AI agent works on</comment>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Current tab</value>
+    <comment>Choice of what the AI agent works on</comment>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Selected terminals</value>
+    <comment>Choice of what the AI agent works on</comment>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>The selected agent scope isn't available.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Workspace</value>
+    <comment>Choice of what the AI agent works on</comment>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Select at least one connected terminal before sending.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {Select no more than # terminals.}}</value>
+    <comment>max is the most terminals the agent can work on</comment>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# selected}}</value>
+    <comment>How many terminals are selected for the AI agent</comment>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>A selected terminal is no longer connected. Review the selection before sending.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminal selected. The selection locks when the run starts.} other {# terminals selected. The selection locks when the run starts.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>AI agent working in this panel</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Black</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Blue</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Cyan</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Green</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Magenta</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Red</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>White</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Yellow</value>
+    <comment>ANSI terminal color name</comment>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Enter the background color as six hexadecimal digits, such as #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Blank line</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Cancel Connection</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Cancel Reconnect</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>The terminal remains disconnected. Retry when you are ready.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>This terminal can’t clear its scrollback.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>The selected terminal keymap no longer exists. Choose another keymap.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Choose a connection to start a terminal.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Choose a font.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Choose a saved connection from the selector to start this tab.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Allow</value>
+    <comment>Button: let the program write to the clipboard</comment>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Deny</value>
+    <comment>Button: refuse the program's clipboard write</comment>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>The clipboard is empty, or reading the clipboard is turned off for this terminal in Settings.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>The running terminal program wants to replace the text on your clipboard.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Allow Clipboard Write?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Close the find bar ({key})</value>
+    <comment>key is the Escape key</comment>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>That command isn’t available in this version of Asura.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} isn’t available in a terminal yet.</value>
+    <comment>command is the title of an app command</comment>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Terminal command status</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Configure the primary, compaction, and title models in AI settings.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>The terminal session is live.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Connected</value>
+    <comment>Terminal panel connection status</comment>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Connection canceled</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Connection failed</value>
+    <comment>Terminal panel connection status</comment>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Terminal connection failed</value>
+    <comment>Title of the error notice when a terminal panel cannot connect</comment>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Connection unavailable</value>
+    <comment>Terminal panel connection status</comment>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Container shell</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Cleanup pending</value>
+    <comment>State of a managed remote terminal session</comment>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>The connection for this managed remote session is unavailable.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Detached or active</value>
+    <comment>State of a managed remote terminal session</comment>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Continuity enabled</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura couldn't load the terminal continuity settings. Close Settings and open it again.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura couldn't save the terminal continuity settings. Try again.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>Terminal continuity unavailable</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {# ANSI colors are below 4.5:1 against the background}}</value>
+    <comment>Part of a contrast warning list</comment>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>cursor is {ratio}:1; 3:1 is recommended</value>
+    <comment>Part of a contrast warning list; ratio is a contrast ratio</comment>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>selected text is {ratio}:1; 4.5:1 is recommended</value>
+    <comment>Part of a contrast warning list; ratio is a contrast ratio</comment>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>selection edge is {ratio}:1; 3:1 is recommended</value>
+    <comment>Part of a contrast warning list; ratio is a contrast ratio</comment>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>text is {ratio}:1; 4.5:1 is recommended</value>
+    <comment>Part of a contrast warning list; ratio is a contrast ratio such as 3.20</comment>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Contrast warning: {warnings}.</value>
+    <comment>warnings is a list of contrast problems separated by semicolons</comment>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copied</value>
+    <comment>Announced after text is copied</comment>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Copy mode: {up} {down} move  ·  {selectUp} {selectDown} select lines  ·  {copyKey} copies  ·  {exitKey} exits</value>
+    <comment>Each placeholder is a key or shortcut, such as ↑ or ⌘C</comment>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Copy mode off</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Copy mode. {line}</value>
+    <comment>line is the text of the current line, or Blank line</comment>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>Copying to the clipboard is turned off for this terminal in Settings.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Credential delivery unavailable</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>The saved password is ready, but this version of Asura can't pass it to an SSH terminal without exposing it. Testing the connection in Settings still signs in with it.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Enter the cursor color as six hexadecimal digits, such as #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Hide the panel with its global shortcut, {closeKey}, or Escape.</value>
+    <comment>closeKey is the close shortcut, such as ⌘W</comment>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Hide the panel with its global shortcut or {closeKey}. Escape goes to the terminal.</value>
+    <comment>closeKey is the close shortcut, such as ⌘W</comment>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Active window</value>
+    <comment>Quick Terminal display choice: the display of the app in front</comment>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Asura window</value>
+    <comment>Quick Terminal display choice: the display of the Asura window</comment>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Primary display</value>
+    <comment>Quick Terminal display choice</comment>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Find in terminal</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Match {ordinal, number} of {count, number}</value>
+    <comment>ordinal: the selected match; count: all matches</comment>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Match {ordinal, number} of {count, number} (search truncated)</value>
+    <comment>ordinal: the selected match; count: matches in the part searched</comment>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Next match ({key} or {returnKey})</value>
+    <comment>key is the Find Next shortcut; returnKey is the Return key</comment>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>No matches</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>No matches in the part searched</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>Find isn’t available for this terminal.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Previous match ({key} or {returnKey})</value>
+    <comment>key is the Find Previous shortcut; returnKey is Shift-Return</comment>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>Find is limited to {count, plural, other {# characters}}.</value>
+    <comment>count is the longest query length</comment>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Find result</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Searching…</value>
+    <comment>Find result while the search runs</comment>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>Find is unavailable for this terminal.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Find</value>
+    <comment>Placeholder of the find field in a terminal</comment>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>A font name must fit on one line. Choose the font again.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Choose a font size from 6 to 96 points.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Hide Quick Terminal</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Terminal input and output for the active panel. Terminal status changes are announced politely.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Interactive terminal</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>That key sequence isn’t assigned to a command.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (missing)</value>
+    <comment>A keymap that no longer exists; name is its name</comment>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Leave copy mode to type or paste into the terminal.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Choose a line height from 0.8 to 3.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Link address</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Clear Scrollback</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Find…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Split Down</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Split Right</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+    <comment>Unit after a number field: milliseconds</comment>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>The remote multiplexer session had already ended.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Only SSH terminals can host managed multiplexer sessions.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>The remote multiplexer session was terminated.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>The remote session could not be reached. Cleanup will be retried from Managed remote sessions.</value>
+    <comment>Managed remote sessions is the name of a Settings section</comment>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, one {# new line, ending with: {text}} other {# new lines, ending with: {text}}}</value>
+    <comment>Announced output; text is the last lines printed</comment>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Next match</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>No connected terminal sessions are available in Quick Terminal.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>No connection</value>
+    <comment>Tab title and status when a Quick Terminal tab has no connection</comment>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>No terminal profile is available to edit.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>No terminal text is selected.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>No terminal text is selected. Hold Shift while dragging when the running app handles the mouse.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>The terminal isn’t ready to select text yet.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Nothing to copy</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Open link</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Open this link?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Open a terminal before sending a request to the agent.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Terminal output</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>Terminal output is read-only. Type to send input to the session.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>Enter valid six-digit RGB values before this palette can be saved.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Terminal session: {status}</value>
+    <comment>status is the terminal session state</comment>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Pin to the Quick Terminal layout</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>The connection plan is ready.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Platform defaults</value>
+    <comment>Name shown when no terminal profile is chosen</comment>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura couldn't prepare the connection. Try again.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Preparing the connection…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Preparing connection</value>
+    <comment>Terminal panel connection status</comment>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Preparing Quick Terminal</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Previous match</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Proceed Without Continuity</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura couldn't save the terminal profile with these settings. Check the font, sizes, and colors, then try again.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Preparing terminal</value>
+    <comment>Stage of preparing a terminal connection</comment>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Connection prepared</value>
+    <comment>Stage of preparing a terminal connection</comment>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Testing endpoint</value>
+    <comment>Stage of preparing a terminal connection</comment>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Validating connection</value>
+    <comment>Stage of preparing a terminal connection</comment>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Quick Terminal</value>
+    <comment>Feature name: the drop-down terminal window</comment>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>The shortcut that shows or hides Quick Terminal from any app.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Activation</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>Slide the panel in and out instead of snapping.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Animate the drop-down</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Animate Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>Slide duration in milliseconds when motion is enabled.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Animation duration</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Quick Terminal animation duration</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>How much of the desktop shows through Quick Terminal.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Some platforms expose only on/off blur, so Asura applies the stored radius at the nearest supported level.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura couldn't connect Quick Terminal. Check its connection in Settings, then try again.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Choose which display receives the panel and how much of its working area it covers.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Display &amp; size</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Quick Terminal display</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Escape hides Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Dismiss the panel with Escape. When off, Escape reaches the program in the terminal, such as vim or less.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Global shortcut</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Quick Terminal global shortcut</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>Percentage of the selected display's working area.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Panel height</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Quick Terminal panel height</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>Dismiss the panel when focus moves to another application.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Hide on focus loss</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Hide Quick Terminal on focus loss</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>Retain the terminal and scrollback between openings. Turning this off starts a fresh shell next time.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Keep terminal session</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Keep Quick Terminal session</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Control how the panel enters, leaves, and retains its terminal session.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Motion &amp; behavior</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>Opacity of the terminal backdrop; text, cursor, and controls stay crisp.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Background opacity</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Quick Terminal background opacity</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>A global drop-down terminal that stays one keystroke away. Configure where it appears and how it behaves.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>Disable slide animation even when animation is enabled.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Reduce motion</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Reduce Quick Terminal motion</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Reopen Quick Terminal tabs and their connections when Asura starts, like main-window session restore.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Restore on start</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Restore Quick Terminal on start</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura couldn't save the Quick Terminal settings. Check the shortcut, height, and opacity, then try again.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>Quick Terminal settings are unavailable.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Active window follows whichever app is in front, or Asura where that isn’t possible. Asura window follows Asura. Primary display always uses the main display.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Show on display</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>Quick Terminal couldn't start. Hide it, then show it again.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Quick Terminal tabs</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Whether the terminal sits on the platform's own material, so the desktop shows through it. The amount of blur is the platform's to decide.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Translucency</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Quick Terminal translucency</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>Quick Terminal unavailable</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Reconnect {attempt}/{maximum} in progress</value>
+    <comment>attempt is the number of this reconnect attempt, maximum the most attempts</comment>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Automatic reconnect canceled</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Reconnect canceled</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>Connection restored</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Automatic reconnect attempts exhausted</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Automatic reconnect attempts were exhausted.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Reconnect {attempt}/{maximum} in {seconds}s</value>
+    <comment>attempt is the number of this reconnect attempt, maximum the most attempts, seconds the wait before it (s is the unit)</comment>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Waiting for the reconnected terminal</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Record Quick Terminal global shortcut</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Record…</value>
+    <comment>Button that starts recording a keyboard shortcut</comment>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Install the program this connection needs, then try again.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Proceed without continuity to open a plain terminal and install tmux or GNU Screen on the remote host. Then open a new terminal to use continuity. Proceed without continuity applies only to this tab. Your workspace setting stays unchanged.</value>
+    <comment>Proceed without continuity is the name of a button</comment>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Check the sign-in settings for this connection, then try again.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Edit the connection to choose a running container.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Edit the connection to choose an installed WSL distribution.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>To start a fresh session, close this failed tab and reopen the connection. Proceed without continuity applies only to this tab. Your workspace setting stays unchanged.</value>
+    <comment>Proceed without continuity is the name of a button</comment>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Resize Quick Terminal</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Drag to resize Quick Terminal</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>The restored connection is no longer available. Choose another connection.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Retry Connection</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>Saved terminal session unavailable</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Choose a scrollback length from 0 to 10,000,000 lines.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>This connection requires secret delivery, which is unavailable until the secure credential broker is installed.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Enter the selection color as six hexadecimal digits, such as #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>Terminal session closed.</value>
+    <comment>Status shown when a terminal session has ended.</comment>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Session ended</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura couldn’t send input to this terminal. If it doesn’t reconnect, close the tab and open a new terminal.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>The terminal session is closed.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura stopped receiving output from this terminal. If it doesn’t reconnect, close the tab and open a new terminal.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>The SSH session ended.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>The SSH session ended normally.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>The OpenSSH process exited.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>The OpenSSH process exited with code {code}.</value>
+    <comment>code: the ssh client's exit code number.</comment>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>The terminal process exited.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>The terminal process exited with code {code}.</value>
+    <comment>code: the process exit code number.</comment>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>Global Quick Terminal shortcuts are not available on this desktop backend.</value>
+    <comment>Global shortcut registration problem.</comment>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Enter a shortcut for Quick Terminal, for example {example}.</value>
+    <comment>example is a shortcut such as ⌃`</comment>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Another app already uses this shortcut.</value>
+    <comment>Global shortcut registration problem.</comment>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Use at least one modifier with the key, for example {example}.</value>
+    <comment>example is a shortcut such as ⌃`</comment>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>Shortcut registration hasn't been checked yet.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>The shortcut couldn’t be passed to the terminal safely.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Waiting for the rest of the terminal shortcut.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>{shortcut} is registered globally.</value>
+    <comment>shortcut is a keyboard shortcut, such as ⌃`</comment>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura couldn't set {shortcut} as the global shortcut. {reason} Quick Terminal has no global shortcut until you choose another one. Meanwhile, show it from the View menu.</value>
+    <comment>shortcut is a keyboard shortcut; reason is the system's explanation</comment>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} is Asura's menu shortcut for {owner}. A global shortcut takes it from the menu, so choose another shortcut.</value>
+    <comment>shortcut is the keys; owner is the menu command that uses them</comment>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} is reserved by macOS for {owner}. A global shortcut takes it from every app, so choose another shortcut.</value>
+    <comment>shortcut is the keys; owner is the macOS feature that uses them</comment>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>The shortcut timed out and couldn’t be passed to the terminal safely.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Enter one key with at least one modifier, for example {example}.</value>
+    <comment>example is a shortcut such as ⌃`</comment>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>Global Quick Terminal shortcuts require an X11 session; this Wayland compositor does not expose a safe global-shortcut protocol to Asura.</value>
+    <comment>Global shortcut registration problem (Linux).</comment>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows can't use this shortcut as a global shortcut. Choose another one.</value>
+    <comment>Global shortcut registration problem (Windows).</comment>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows didn't accept this shortcut. Choose another one.</value>
+    <comment>Global shortcut registration problem (Windows).</comment>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows didn't accept this shortcut. Try again, or choose another one.</value>
+    <comment>Global shortcut registration problem (Windows).</comment>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>Global Quick Terminal shortcuts require an accessible X11 DISPLAY.</value>
+    <comment>Global shortcut registration problem (Linux).</comment>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>The window system can't use this shortcut as a global shortcut. Choose another one.</value>
+    <comment>Global shortcut registration problem (Linux).</comment>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>The window system didn't accept this shortcut. Choose another one.</value>
+    <comment>Global shortcut registration problem (Linux).</comment>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>The window system didn't accept this shortcut. Try again, or choose another one.</value>
+    <comment>Global shortcut registration problem (Linux).</comment>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Starting terminal</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Starting reconnected terminal</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Starting terminal</value>
+    <comment>Accessibility status while the terminal starts</comment>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>The startup commands were not sent because the audit trail is unavailable.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>Sending the saved startup commands was canceled.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>The terminal did not acknowledge the saved startup commands. Asura will retry the same idempotent batch.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>The live terminal rejected the saved startup commands.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>The startup commands were sent, but their audit outcome could not be persisted. They will not be sent again.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>alternate screen</value>
+    <comment>Part of the terminal accessibility status</comment>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>copy mode</value>
+    <comment>Part of the terminal accessibility status</comment>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Exited</value>
+    <comment>Terminal session state: the program ended</comment>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>find query ''{query}'', {status}</value>
+    <comment>Part of the terminal accessibility status; query is the find text; status is the find result</comment>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>input ready</value>
+    <comment>Part of the terminal accessibility status</comment>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>input unavailable</value>
+    <comment>Part of the terminal accessibility status, lower case mid-sentence</comment>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Live</value>
+    <comment>Terminal session state: connected and running</comment>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>normal screen</value>
+    <comment>Part of the terminal accessibility status</comment>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {# rows}} by {columns, plural, other {# columns}}</value>
+    <comment>Part of the terminal accessibility status: the terminal grid size</comment>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Starting</value>
+    <comment>Terminal session state</comment>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Stopped</value>
+    <comment>Terminal session state</comment>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Waiting</value>
+    <comment>Terminal session state</comment>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>The terminal's text is its value. New output is announced as it arrives. Enter copy mode to review output line by line with the arrow keys.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>Quick Terminal couldn't open this tab. Close it and try again.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminal</value>
+    <comment>Accessibility name of a terminal; panel and window titles may follow</comment>
+  </data>
   <data name="TerminalBellModeDisabled" xml:space="preserve">
     <value>Disabled</value>
     <comment>An item of a pop-up menu: the TerminalBellMode value Disabled. Title case, as menu items are.</comment>
@@ -52,6 +948,9 @@
     <value>xterm-256color</value>
     <comment>An item of a pop-up menu: the TerminalCompatibilityProfile value Xterm256Color. Title case, as menu items are.</comment>
   </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>The terminal couldn’t start.</value>
+  </data>
   <data name="TerminalCursorStyleBar" xml:space="preserve">
     <value>Bar</value>
     <comment>An item of a pop-up menu: the TerminalCursorStyle value Bar. Title case, as menu items are.</comment>
@@ -64,6 +963,9 @@
     <value>Underline</value>
     <comment>An item of a pop-up menu: the TerminalCursorStyle value Underline. Title case, as menu items are.</comment>
   </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>The terminal couldn’t start drawing its text.</value>
+  </data>
   <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
     <value>Confirm Before Open</value>
     <comment>An item of a pop-up menu: the TerminalLinkPolicy value ConfirmBeforeOpen. Title case, as menu items are.</comment>
@@ -75,6 +977,19 @@
   <data name="TerminalLinkPolicyOpen" xml:space="preserve">
     <value>Open</value>
     <comment>An item of a pop-up menu: the TerminalLinkPolicy value Open. Title case, as menu items are.</comment>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>The terminal isn’t available.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>The terminal stopped responding. Close this panel and open a new terminal.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminal</value>
+    <comment>Title of a Terminal panel</comment>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>The terminal session ended.</value>
   </data>
   <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
     <value>Bash</value>
@@ -103,5 +1018,53 @@
   <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
     <value>Zsh</value>
     <comment>An item of a pop-up menu: the TerminalShellIntegrationMode value Zsh. Title case, as menu items are.</comment>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>The terminal couldn’t start. Close this panel and open a new terminal.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Enter the text color as six hexadecimal digits, such as #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>The text size can’t change until the terminal is ready.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Show or hide the agent panel</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Unpin — float over Quick Terminal</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>Use the default Quick Terminal global shortcut</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Use Default</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Validating the saved connection profile…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Wait for the active terminal to connect, or choose a broader scope.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Waiting to reconnect</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>SSH host-key verification is disabled.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>SSH environment forwarding requires matching AcceptEnv rules on the remote server.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>This connection requires the secure credential broker.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>Starting in a working directory over SSH needs a host with /bin/sh. Hosts that run Windows OpenSSH don't support this option.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>Quick Terminal's workspace context is temporarily unavailable.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>Quick Terminal couldn't reopen its workspace. Open Quick Terminal again.</value>
   </data>
 </root>

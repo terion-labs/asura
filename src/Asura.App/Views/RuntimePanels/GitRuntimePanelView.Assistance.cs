@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -54,8 +55,8 @@ public sealed partial class GitRuntimePanelView
         Asura.Application.GitCustomCommandDefinition? preset = null;
         if (saved.Count > 0)
         {
-            var selection = await ShowGitFormAsync("Repository Commands", "Continue…", "Choose a saved command or configure a new one.",
-                new GitWorkflowField("preset", "Command", "New Command", Choices: ["New Command", .. saved.Select(command => command.Name)]));
+            var selection = await ShowGitFormAsync(GitText.CustomCommandPickTitle, GitText.CustomCommandPickAction, GitText.CustomCommandPickDetail,
+                new GitWorkflowField("preset", GitText.CustomCommandField, GitText.CustomCommandNewChoice, Choices: [GitText.CustomCommandNewChoice, .. saved.Select(command => command.Name)]));
             if (selection is null)
             {
                 return;
@@ -64,24 +65,23 @@ public sealed partial class GitRuntimePanelView
         }
 
         var values = await ShowGitFormAsync(new GitWorkflowForm(
-            "Run Repository Command",
-            $"Connection: {viewModel.ConnectionDisplayName}. Repository: {viewModel.RepositoryRoot}. Each argument is a separate line. Placeholders: {{repository}}, {{path}}, {{revision}}. Runs directly in the repository folder. Review before running.",
-            new GitWorkflowAction("Run"),
+            GitText.CustomCommandFormTitle,
+            GitText.CustomCommandFormDetail(viewModel.ConnectionDisplayName, viewModel.RepositoryRoot),
+            new GitWorkflowAction(GitText.CustomCommandRunAction),
             [
-                new("name", "Save as (optional)", preset?.Name ?? "", Required: false),
-                new("executable", "Executable", preset?.Executable ?? "git"),
-                new("arguments", "Arguments, one per line", preset is null ? "status" : string.Join("\n", preset.Arguments), Required: false, Multiline: true),
-                new("action", "When done", "Run", Choices: preset is null ? ["Run", "Save Without Running"] : ["Run", "Save Without Running", "Delete Saved Command"]),
+                new("name", GitText.CustomCommandSaveAsField, preset?.Name ?? "", Required: false),
+                new("executable", GitText.CustomCommandExecutableField, preset?.Executable ?? "git"),
+                new("arguments", GitText.CustomCommandArgumentsField, preset is null ? "status" : string.Join("\n", preset.Arguments), Required: false, Multiline: true),
+                new("action", GitText.CustomCommandWhenDoneField, GitText.CustomCommandRunChoice, Choices: preset is null ? [GitText.CustomCommandRunChoice, GitText.CustomCommandSaveChoice] : [GitText.CustomCommandRunChoice, GitText.CustomCommandSaveChoice, GitText.CustomCommandDeleteChoice]),
             ])
         {
             // The button says which of the three the choice above it will do.
-            ActionFor = current => current.GetValueOrDefault("action") switch
-            {
-                "Save Without Running" => new GitWorkflowAction("Save"),
-                "Delete Saved Command" => new GitWorkflowAction("Delete Command", IsDestructive: true),
-                _ => new GitWorkflowAction("Run"),
-            },
-            Validate = current => string.Equals(current["action"], "Delete Saved Command", StringComparison.Ordinal)
+            ActionFor = current => string.Equals(current.GetValueOrDefault("action"), GitText.CustomCommandSaveChoice, StringComparison.Ordinal)
+                ? new GitWorkflowAction(CommonText.Save)
+                : string.Equals(current.GetValueOrDefault("action"), GitText.CustomCommandDeleteChoice, StringComparison.Ordinal)
+                    ? new GitWorkflowAction(GitText.CustomCommandDeleteAction, IsDestructive: true)
+                    : new GitWorkflowAction(GitText.CustomCommandRunAction),
+            Validate = current => string.Equals(current["action"], GitText.CustomCommandDeleteChoice, StringComparison.Ordinal)
                 ? null
                 : GitPreferenceRules.ExecutableError(current["executable"]) is { } problem
                     ? new GitWorkflowFieldError("executable", problem)
@@ -91,7 +91,7 @@ public sealed partial class GitRuntimePanelView
         {
             return;
         }
-        if (string.Equals(values["action"], "Delete Saved Command", StringComparison.Ordinal))
+        if (string.Equals(values["action"], GitText.CustomCommandDeleteChoice, StringComparison.Ordinal))
         {
             await viewModel.RemoveCustomCommandAsync(preset!.Name);
             return;
@@ -102,7 +102,7 @@ public sealed partial class GitRuntimePanelView
         {
             await viewModel.SaveCustomCommandAsync(new(values["name"], values["executable"], template));
         }
-        if (string.Equals(values["action"], "Save Without Running", StringComparison.Ordinal))
+        if (string.Equals(values["action"], GitText.CustomCommandSaveChoice, StringComparison.Ordinal))
         {
             return;
         }
@@ -114,7 +114,7 @@ public sealed partial class GitRuntimePanelView
         var output = await viewModel.RunCustomCommandAsync(new(values["executable"], arguments));
         if (output is not null)
         {
-            await new GitOutputDialog("Repository Command Output", output).ShowDialog(window);
+            await new GitOutputDialog(GitText.CustomCommandOutputTitle, output).ShowDialog(window);
         }
     }
 }

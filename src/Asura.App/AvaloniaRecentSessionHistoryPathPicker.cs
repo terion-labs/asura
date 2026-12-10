@@ -8,7 +8,7 @@ public sealed class AvaloniaRecentSessionHistoryPathPicker(Func<Window> owner)
     : IRecentSessionHistoryPathPicker
 {
     private static readonly FilePickerFileType HistoryFileType = new(
-        "Asura session history")
+        ShellText.HistoryPickerFileType)
     {
         Patterns = ["*.json"],
         MimeTypes = ["application/json"],
@@ -47,6 +47,6 @@ public sealed class AvaloniaRecentSessionHistoryPathPicker(Func<Window> owner)
 
         return selected.TryGetLocalPath()
             ?? throw new NotSupportedException(
-                "Session history must be exported to a local filesystem path.");
+                ShellText.HistoryExportLocalOnly);
     }
 }

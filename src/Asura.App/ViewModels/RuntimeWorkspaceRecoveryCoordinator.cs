@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -169,7 +170,7 @@ public sealed class RuntimeWorkspaceRecoveryCoordinator : IDisposable
             SecretSafeDiagnostics.WriteTraceAndStandardError(
                 "recovery.snapshot-prepare.failed",
                 exception);
-            _setError("Asura couldn't save what it needs to reopen your tabs after a restart. Your work is unaffected.");
+            _setError(WorkspacesText.RecoverySaveFailed);
             return;
         }
 
@@ -257,7 +258,7 @@ public sealed class RuntimeWorkspaceRecoveryCoordinator : IDisposable
             "recovery.runtime-write.failed",
             SecretSafeDiagnosticKind.Unexpected);
         _ = _uiThreadDispatcher.InvokeAsync(
-            () => _setError($"Runtime recovery is unavailable ({error.Code})."),
+            () => _setError(WorkspacesText.RecoveryUnavailable(error.Code.ToString())),
             CancellationToken.None);
     }
 

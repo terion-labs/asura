@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Asura.App.Views.Components.DatabaseMermaidDiagramView"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
@@ -9,7 +10,7 @@
     Focusable="True"
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
-    AutomationProperties.Name="Rendered Mermaid ER diagram">
+    AutomationProperties.Name="{x:Static v:DatabaseText.DiagramName}">
   <Grid>
     <Border
         x:Name="Viewport"
@@ -53,8 +54,8 @@
         <Button
             Classes="IconButton"
             Click="OnZoomOutClick"
-            ToolTip.Tip="Zoom out"
-            AutomationProperties.Name="Zoom out of the ER diagram">
+            ToolTip.Tip="{x:Static v:DatabaseText.DiagramZoomOutTooltip}"
+            AutomationProperties.Name="{x:Static v:DatabaseText.DiagramZoomOutName}">
           <icons:SymbolIcon Symbol="ZoomOut" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <Button
@@ -63,19 +64,19 @@
             MinWidth="48"
             Padding="{controls:Inset Horizontal=Xs, Vertical=None}"
             Click="OnFitClick"
-            ToolTip.Tip="Fit the whole diagram"
-            AutomationProperties.Name="Fit the ER diagram">
+            ToolTip.Tip="{x:Static v:DatabaseText.DiagramFitTooltip}"
+            AutomationProperties.Name="{x:Static v:DatabaseText.DiagramFitName}">
           <TextBlock
               x:Name="ZoomLevelText"
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
-              Text="Fit" />
+              Text="{x:Static v:DatabaseText.DiagramFit}" />
         </Button>
         <Button
             Classes="IconButton"
             Click="OnZoomInClick"
-            ToolTip.Tip="Zoom in"
-            AutomationProperties.Name="Zoom into the ER diagram">
+            ToolTip.Tip="{x:Static v:DatabaseText.DiagramZoomInTooltip}"
+            AutomationProperties.Name="{x:Static v:DatabaseText.DiagramZoomInName}">
             <icons:SymbolIcon Symbol="ZoomIn" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
       </StackPanel>

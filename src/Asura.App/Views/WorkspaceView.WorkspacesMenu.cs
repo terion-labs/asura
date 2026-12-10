@@ -1,6 +1,6 @@
-using System.Globalization;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -25,9 +25,9 @@ namespace Asura.App.Views;
 /// </summary>
 public sealed partial class WorkspaceView
 {
-    internal const string TerminateWorkspaceHeader = "Terminate Workspace";
-    internal const string ShowSidebarHeader = "Show Sidebar";
-    internal const string HideSidebarHeader = "Hide Sidebar";
+    internal static string TerminateWorkspaceHeader => WorkspacesText.WorkspacesMenuTerminate;
+    internal static string ShowSidebarHeader => WorkspacesText.MenuShowSidebar;
+    internal static string HideSidebarHeader => WorkspacesText.MenuHideSidebar;
 
     /// <summary>The items, built as the menu opens from the workspaces as they are then.</summary>
     private void OnWorkspacesMenuOpening(object? sender, EventArgs e)
@@ -69,7 +69,7 @@ public sealed partial class WorkspaceView
             AutomationProperties.SetName(item, AttentionLabel.Compose(
                 workspace.Name,
                 workspace.HasAttention,
-                workspace.HasAgentActivity ? "agent working" : null));
+                workspace.HasAgentActivity ? WorkspacesText.WorkspacesMenuAgentWorking : null));
             item.Click += OnWorkspacesMenuOpenClick;
             items.Add(item);
         }
@@ -93,7 +93,7 @@ public sealed partial class WorkspaceView
             };
             AutomationProperties.SetName(
                 target,
-                string.Create(CultureInfo.CurrentCulture, $"Terminate {workspace.Name}…"));
+                WorkspacesText.WorkspacesMenuTerminateItem(workspace.Name));
             target.Click += OnWorkspacesMenuTerminateClick;
             terminate.Items.Add(target);
         }

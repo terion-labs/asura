@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 using Avalonia.Data.Converters;
 
 namespace Asura.App.Converters;
@@ -16,7 +17,7 @@ public sealed class OnOffConverter : IValueConverter
         Type targetType,
         object? parameter,
         CultureInfo culture) =>
-        value is bool state ? (state ? "On" : "Off") : string.Empty;
+        value is bool state ? (state ? CommonText.On : CommonText.Off) : string.Empty;
 
     public object? ConvertBack(
         object? value,

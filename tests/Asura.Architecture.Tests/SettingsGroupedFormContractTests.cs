@@ -284,7 +284,7 @@ public sealed class SettingsGroupedFormContractTests
                 .Select(element => Attribute(element, "Text")),
             StringComparer.Ordinal);
 
-        var component = XDocument.Load(Path.Combine(
+        var component = XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -326,7 +326,7 @@ public sealed class SettingsGroupedFormContractTests
         && (Attribute(element, "Classes") ?? string.Empty).Split(' ').Contains("FormRow", StringComparer.Ordinal);
 
     private static XElement Load(string view) =>
-        Assert.IsType<XElement>(XDocument.Load(Path.Combine(
+        Assert.IsType<XElement>(XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

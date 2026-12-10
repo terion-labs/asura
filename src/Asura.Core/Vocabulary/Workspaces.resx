@@ -1,0 +1,3495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>Amber</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>Blue</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>Bronze</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>Green</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>Rose</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>Slate</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>Teal</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>Violet</value>
+    <comment>Name of a workspace color</comment>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>Above</value>
+    <comment>Where the new panel goes, beside the focused one</comment>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>Below</value>
+    <comment>Where the new panel goes, beside the focused one</comment>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>Connections</value>
+    <comment>Submenu of the add panel menu that lists saved connections</comment>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>Launcher</value>
+    <comment>Item of the add panel menu: an empty panel that asks what to open</comment>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>Open a workspace or connection before adding a Browser panel.</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>Open a workspace or connection before adding a Database panel.</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>Open a workspace or connection before adding a Files panel.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>Open a workspace before adding a Docker panel.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>Open a workspace before adding a Git panel.</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>To the Left</value>
+    <comment>Where the new panel goes, beside the focused one</comment>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>To the Right</value>
+    <comment>Where the new panel goes, beside the focused one</comment>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>Copy it into this workspace</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>Copy the screen into this workspace instead of linking it</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>Linked, the screen stays shared and later edits to it apply here. Copied, this workspace keeps its own.</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>Filter connections and screens</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>Connections and screens</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>New screen</value>
+    <comment>The name a new workspace-only screen gets when none is typed</comment>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>New screen for this workspace</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>Pick a layout, then choose a connection for each panel</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>This screen belongs to the workspace. Nothing else opens it, and editing it changes nothing else.</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>Screen</value>
+    <comment>Badge on a saved screen row in the Add Tab list</comment>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>Layout for the new screen</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>Name for the new screen</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>A tab opens one connection or one screen.</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>Add Tab</value>
+    <comment>Dialog title and its confirm button</comment>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>This workspace has its own provider, model, instructions, and tool permissions.</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>The workspace layout isn't ready to save. Wait for its panels to finish opening and try again.</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>The workspace layout wasn't saved because a database connection couldn't be protected. Unlock {store} or restore the connection, then try again. The previous workspace is unchanged.</value>
+    <comment>store is the system secret store, such as Keychain</comment>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>Share cookies and site storage with other workspaces for this app session, or keep this workspace isolated.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>Share cookies and site storage with other workspaces for this app session, or keep this workspace isolated. The app default isolates each workspace.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>Share cookies and site storage with other workspaces for this app session, or keep this workspace isolated. The app default shares one profile.</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>Isolate This Workspace</value>
+    <comment>Browser profile choice</comment>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>Share the Global Profile</value>
+    <comment>Browser profile choice</comment>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Asura can't save the layout yet. {problems}</value>
+    <comment>problems is the list of validation problems, as full sentences</comment>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Asura can't save the workspace yet. {problems}</value>
+    <comment>problems is the list of validation problems, as full sentences</comment>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>The {name} workspace always exists and can't be deleted.</value>
+    <comment>{name} is the default workspace's name, Main</comment>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>The selected layout no longer exists.</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>A panel uses a connection that no longer exists. Choose another connection for it.</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>This change would break the saved screen “{screen}”. Change the screen first, then save the layout again.</value>
+    <comment>Shown when saving a layout; {screen} is the name of a saved screen that uses the layout</comment>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {The workspace uses a connection that no longer exists. Choose another connection or remove it from the workspace.} screen {The workspace uses a saved screen that no longer exists. Choose another saved screen or remove it from the workspace.} layout {The workspace uses a layout that no longer exists. Choose another layout or remove it from the workspace.} fileProvider {The workspace uses a file provider that no longer exists. Choose another file provider or remove it from the workspace.} other {The workspace uses something that no longer exists. Remove it from the workspace.}}</value>
+    <comment>Shown when saving a workspace; {kind} says what is missing</comment>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>That workspace no longer exists, so nothing can be added to it.</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>The workspace list changed. Try dragging the workspace again.</value>
+    <comment>Shown when reordering workspaces in the sidebar fails</comment>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Asura couldn't catch up with changes to the workspace. Close the window and open it again.</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>Choose a workspace to edit before saving.</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>Close this workspace before changing isolation or host mounts.</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>Close this workspace before changing isolation or host mounts. Processes that are already running can't move to the new isolation settings.</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>Clear Screen</value>
+    <comment>Terminal command.</comment>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>Delete Next Word</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>Delete Previous Word</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>Focus Panel</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>Go to Tab {position}</value>
+    <comment>Command title for one tab position. position: the tab's number, counted from 1.</comment>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>Go to Tab by Position</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>Go to Workspace by Position</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>Move Panel to Open Workspace</value>
+    <comment>Command title in the command palette and Keyboard Shortcuts.</comment>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>Move Panel to Workspace {position}</value>
+    <comment>Command title. position: the open workspace's number, counted from 1.</comment>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>Move Tab to Open Workspace</value>
+    <comment>Command title in the command palette and Keyboard Shortcuts.</comment>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>Move Tab to Workspace {position}</value>
+    <comment>Command title. position: the open workspace's number, counted from 1.</comment>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>Move to Line End</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>Move to Line Start</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>Move One Word Left</value>
+    <comment>Terminal command that moves the cursor.</comment>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>Move One Word Right</value>
+    <comment>Terminal command that moves the cursor.</comment>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>Select Visible Terminal Content</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>Send End of File</value>
+    <comment>Terminal command that sends Control-D to the running program.</comment>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>Send Interrupt</value>
+    <comment>Terminal command that sends Control-C to the running program.</comment>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>Send Literal Prefix</value>
+    <comment>Terminal command: sends the multiplexer prefix key to the program instead of acting on it.</comment>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>Split Panel</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>That connection is no longer available. Choose another connection.</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>Direct. Workspace traffic uses this computer's own network.</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>The default route is no longer available.</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}, with the kill switch on.</value>
+    <comment>name is a network route name</comment>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>An Asura workspace.</value>
+    <comment>The description a new workspace starts with</comment>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>Workspace</value>
+    <comment>The name a workspace gets when it is created without one</comment>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>Retry while live</value>
+    <comment>Startup command delivery failure policy</comment>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>Stop after first delivery failure</value>
+    <comment>Startup command delivery failure policy</comment>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>Add Panel</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>Add a panel</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>Editable layout canvas</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>Split from a panel's header · drag a divider to resize · drag a panel onto another to rearrange</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>Layout name</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>My layout</value>
+    <comment>Example layout name in the empty field</comment>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>A layout must contain at least one panel.</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>The layout has no panel to split.</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>That panel is no longer in the layout.</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>Panel {order}</value>
+    <comment>A layout panel's label; order is its number in the layout, written without grouping</comment>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>Panel</value>
+    <comment>Title of a panel in the layout designer canvas</comment>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>A layout's panels start empty. Choose what each one opens when you use the layout in a screen.</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>Remove {panel}</value>
+    <comment>panel is a layout panel's label, such as Panel 2</comment>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>Reset Layout</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>Restore the saved layout</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>Saved layouts</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>Select a panel first.</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>Split left/right</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>Split {panel} left and right</value>
+    <comment>panel is a layout panel's label, such as Panel 2</comment>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>Split top/bottom</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>Split {panel} top and bottom</value>
+    <comment>panel is a layout panel's label, such as Panel 2</comment>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>Layout Designer</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>Unsaved new workspace</value>
+    <comment>Save state of the workspace editor</comment>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>Unsaved new layout</value>
+    <comment>Save state of the layout designer</comment>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>Unsaved new screen</value>
+    <comment>Save state of the saved screen editor</comment>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>Saving</value>
+    <comment>Save state of the editor</comment>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>Unsaved changes</value>
+    <comment>Save state of the editor</comment>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>Empty Panel</value>
+    <comment>Title of a layout slot that has no panel yet</comment>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Asura Workspace</value>
+    <comment>Title of the area that holds a workspace’s panels</comment>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>The Docker installation guide couldn’t be opened.</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} copy</value>
+    <comment>Name of a copy; name is the original name</comment>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>Saved screen copy</value>
+    <comment>Name of a copy of a saved screen that has no name</comment>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>Add Browser</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>Add Connection to This Workspace…</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>Add connection…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>Add Database</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>Add Docker</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>Add Files</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>Add a shared folder</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>Add Folder</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>Add Git</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>Add Kubernetes</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>Add Processes</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>Add a route for this workspace only</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>Add Route to This Workspace…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>Add Statistics</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>Add a tab to this workspace</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>Add Tab…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>A saved connection or screen, or a screen that belongs only to this workspace.</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>Add Terminal</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>When this is on, the provider is reached through this workspace’s route, and providers available only on this computer can’t be chosen. When it’s off, the provider is reached over this computer’s network.</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>Run the AI agent in the workspace environment</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>The provider, model, instructions, and tool permissions the agent uses in this workspace.</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>Choose an AI provider that’s available and turned on, and enter a model name.</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>Choose an AI provider that’s available and turned on, and enter a model name</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>AI settings</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>AI</value>
+    <comment>Tab of the workspace editor and its heading</comment>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>How this workspace is recognized — on its tab, in the rail, and in the launcher.</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>Autosave workspace changes</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>Save tab and panel changes back to this workspace while you work.</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>Autosave</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Workspace browser profile</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>Browser profile</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>Change the default in AI settings</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>Change Default…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>Change the default route in Networking settings</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>The workspace editor changed before the save could begin.</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>Choose a host folder</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>The mark this workspace carries wherever it appears.</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Workspace conversation compaction model</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>Compaction model</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>Connections</value>
+    <comment>Tab of the workspace editor</comment>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>Stored in {store} for this workspace’s own connections and routes.</value>
+    <comment>store is the system secret store, such as Keychain</comment>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>Credentials</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>Default provider and model</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>Default route</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>Delete selected connection</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>Delete connection</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>Delete selected credential</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>Delete credential…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>Delete…</value>
+    <comment>Menu item; opens a confirmation</comment>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>On delivery failure for the {kind} panel</value>
+    <comment>kind is the panel kind, such as Terminal</comment>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>On delivery failure</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Workspace description</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>What this workspace is for. It shows in the launcher and in settings.</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>Release watch for the production API</value>
+    <comment>Example description shown in the empty field</comment>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>Drag to reorder</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>Edit route {name}</value>
+    <comment>name is a network route name</comment>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>Workspace entry connection</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>Choose any available connection to repair a missing reference.</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>File provider</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>General</value>
+    <comment>Tab of the workspace editor</comment>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>Path inside the environment</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>Path inside, such as /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>Host folder</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>Folder on this computer, such as /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>Searchable across the whole set; the shortlist covers what workspaces are usually named after.</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>Icon</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>Workspace agent system prompt</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>Added for every tab in this workspace, unless a saved screen has instructions of its own.</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>Instructions</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>Leave empty to use the app's instructions.</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>This workspace runs in its own Linux environment that keeps what you install. Its panels, connections, and terminals run there and reach the network from there.</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>Isolate workspace</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>Isolation runs this workspace inside its own persistent environment, separate from the host and other workspaces.</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>Isolation</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>Workspace kill switch</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>Block routed traffic if the route fails instead of connecting directly. An isolated workspace holds every program to it; other programs can ignore proxy settings.</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Kubernetes connection</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Kubernetes namespace</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>Layout</value>
+    <comment>Label of the layout picker</comment>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>The saved layout or one of its panels is missing.</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>Layout slot</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>Manage…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>Manage shared connections in Settings</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>Manage shared routes in Networking settings</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>Manage Shared Routes…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>Choose a replacement for what’s missing in {count, plural, one {# tab} other {# tabs}}. Select each tab marked with a warning to fix it.</value>
+    <comment>count is how many tabs of the workspace miss a connection, screen, or layout</comment>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>Deselect the missing routes before saving this workspace.</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>Workspace AI model</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>Access to the host folder</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>Read-Only</value>
+    <comment>Segment: the shared folder is mounted read-only</comment>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>Mount host path read only</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>Read &amp; Write</value>
+    <comment>Segment: the shared folder is mounted read and write</comment>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>Mount host path read and write</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>Move panel earlier</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>Move panel later</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>Workspace name</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>Operations</value>
+    <comment>Example workspace name shown in the empty name field</comment>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>All permitted namespaces</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>The proxy or VPN route this workspace's panels, connections, and terminals use.</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>Network settings</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>Network</value>
+    <comment>Tab of the workspace editor and its heading</comment>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>Add one here, or right-click a shared connection in Settings › Connections and choose Move to Workspace.</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>No connections of its own</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>None set up in AI settings</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>No routes are saved yet.</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>No folders are shared. The environment keeps its files to itself until you add one.</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>Select a tab above to set its name, what it opens, and its panels.</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>This workspace opens empty. Add a connection or a screen below.</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>Offer {name} in this workspace</value>
+    <comment>name is a network route name</comment>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>The routes this workspace can switch between: the shared ones, and any added here for this workspace only.</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>Routes offered in this workspace</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>This workspace has its own AI settings</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>Connections only this workspace lists. Each one is saved as you add or change it, separately from the other tabs.</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>This workspace's connections</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>This workspace has connections of its own</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>This workspace's credentials</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>This workspace has its own network settings</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>This screen belongs to the workspace. Nothing else opens it.</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>Workspace-only screen</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>Choose an available slot and what the panel opens before saving.</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>Title</value>
+    <comment>Label of the panel title field</comment>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>Panels</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Workspace AI provider profile</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>Provider profile</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>Read &amp; Write lets programs in the environment change those files.</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>Recreate workspace environment</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>Recreate Environment…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>Start again from the image above. Everything installed or saved only inside the environment is removed; your folders on this computer are not.</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>Recreate environment</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>Remove panel</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>Remove this shared folder</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>Remove this tab from the workspace</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>Remove from this workspace</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>Reorder this tab</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>Repair required</value>
+    <comment>Badge on a workspace-only screen whose layout or panels are missing</comment>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>Workspace route</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>Direct, or one of the routes offered below. The workspace's title bar switches between them without opening settings.</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>Route</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>Workspace environment image</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>Runtime image</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>Once it's saved, the workspace can have connections of its own.</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>Save the workspace first</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>Workspace entry saved screen</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>The linked screen stays reusable; future screen edits apply when this workspace opens.</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>Saved screen</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>Screen name</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>Workspace settings</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>Share with All Workspaces</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>Shared by all workspaces</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>Shared connections</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>Only these folders on this computer are visible inside the environment, each at the path you give it. Saving changes here restarts an open workspace after asking.</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>Shared folders</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Startup commands for the {kind} panel</value>
+    <comment>kind is the panel kind, such as Terminal</comment>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>Startup commands</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>One command per line</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>Startup location</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>Optional working directory or URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>Tab name in this workspace</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>Optional label used only in this workspace</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>Each tab opens a saved connection or screen, or one created just for this workspace. They open in this order.</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>Workspace tabs</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>Tabs</value>
+    <comment>Tab of the workspace editor and its heading: the tabs the workspace opens</comment>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>Workspace terminal continuity</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>Terminal continuity</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>Use App Default follows the setting in Settings for every workspace.</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>Terminals and browser</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>This workspace only</value>
+    <comment>Heading and badge: items that belong to this workspace alone</comment>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Workspace conversation title model</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>Title model</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>Tool permissions</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>Use App Default</value>
+    <comment>Segment: follow the app-wide setting</comment>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>The item couldn’t be added to the workspace.</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>The entry is already first or is no longer available.</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>The entry is already last or is no longer available.</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>Available</value>
+    <comment>State of a workspace tab whose connection or screen exists</comment>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>Saved</value>
+    <comment>Badge on a tab that opens a saved connection or screen shared with other workspaces</comment>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>Workspace-only</value>
+    <comment>Badge on a tab whose screen belongs to this workspace alone</comment>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>The destination is outside the workspace entry order.</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>That item is no longer in the workspace.</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>Missing connection</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>“{name}” uses a screen or layout that no longer exists. Choose another one or remove it.</value>
+    <comment>name is the tab name in the workspace</comment>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>Missing saved screen</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>The item couldn’t be removed from the workspace.</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>Select a connection</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>Select a saved screen</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>Tab unavailable</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>Workspace screen</value>
+    <comment>Name of a workspace-only screen that has none</comment>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>this connection</value>
+    <comment>Stands in for a connection name inside a sentence when it has none</comment>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>This workspace follows the default for all workspaces.</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>agent panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the agent panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>agent panel readiness</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the agent panel readiness. Try again.</comment>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>agent panel split</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the agent panel split. Try again.</comment>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>agent tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the agent tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>browser creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the browser creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>browser link panel split</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the browser link panel split. Try again.</comment>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>browser new-tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the browser new-tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>The workspace changed before the {operation} could be retried. Try again.</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>The workspace changed before the {operation} could start. Try again.</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>The workspace changed during the {operation}. Try again.</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>closed tab reopen</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the closed tab reopen. Try again.</comment>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>{panel} connection tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Docker connection tab creation. Try again. panel: the name of a panel type, such as Terminal or Statistics.</comment>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>connection tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the connection tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>container shell tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the container shell tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>database connection tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the database connection tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>database object tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the database object tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>Database panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Database panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>database viewer tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the database viewer tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>Docker panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Docker panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Asura couldn't finish the {operation}. Try again.</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Asura couldn't finish the {operation}. {reason}</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split". reason: a sentence saying why the session host refused.</comment>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>file connection tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the file connection tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>Files panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Files panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>folder tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the folder tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>Git panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Git panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>Kubernetes connection tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes connection tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>Kubernetes container files</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes container files. Try again.</comment>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>Kubernetes forward browser</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes forward browser. Try again.</comment>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>Kubernetes forward database</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes forward database. Try again.</comment>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>Kubernetes panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>Kubernetes pod terminal</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes pod terminal. Try again.</comment>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>last tab removal</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the last tab removal. Try again.</comment>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>launcher tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the launcher tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>{panel} panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Statistics panel creation. Try again. panel: the name of a panel type, such as Terminal or Statistics.</comment>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Asura couldn't confirm the {operation}. Try again.</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>panel activation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel activation. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>panel addition</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel addition. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>panel creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>panel placement</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel placement. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>panel removal</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel removal. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>panel split</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel split. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>panel transfer</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the panel transfer. Try again.</comment>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>{panel} creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Statistics creation. Try again. panel: the name of a panel type, such as Terminal or Statistics.</comment>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>{operation} reconciliation</value>
+    <comment>An operation phrase for checking an operation's outcome again after its reply was lost; inserted after "the" like the others, for example: Asura couldn't confirm the tab reorder reconciliation. Try again. operation: another operation phrase such as "tab reorder".</comment>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>repository files creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the repository files creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>repository terminal creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the repository terminal creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Asura finished the {operation} but couldn't show the result. Close the workspace and open it again.</value>
+    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>saved-screen tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the saved-screen tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>{panel} tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Browser tab creation. Try again. panel: the name of a panel type, such as Terminal or Statistics.</comment>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>tab activation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the tab activation. Try again.</comment>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>tab creation</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the tab creation. Try again.</comment>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>tab identity update</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the tab identity update. Try again.</comment>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>tab removal</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the tab removal. Try again.</comment>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>tab reorder</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the tab reorder. Try again.</comment>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>tab transfer</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the tab transfer. Try again.</comment>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>workspace event</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the workspace event. Try again.</comment>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>workspace refresh</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the workspace refresh. Try again.</comment>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>workspace registration</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the workspace registration. Try again.</comment>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>workspace resynchronization</value>
+    <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the workspace resynchronization. Try again.</comment>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>LOCAL</value>
+    <comment>Badge of the built-in Home file provider: files on this computer. Upper case on purpose.</comment>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>Choose a Host Folder</value>
+    <comment>Title of the folder picker for a shared folder</comment>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>Archive</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>Experiments</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>Documentation</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>Saved</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>Agent</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>Containers</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>Branch</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>Debugging</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>Organization</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>Schedule</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>Cloud</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>Code</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>Database</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>Local</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>Incidents</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>Milestones</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>Automation</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>Folder</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>Performance</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>Globe</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>Screens</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>Favorites</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>Home</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>Credentials</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>Stack</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>Team</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>Monitoring</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>Rocket</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>Server</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>Security</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>Star</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>Storage</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>Terminal</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>Timers</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>Workspace</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>Maintenance</value>
+    <comment>Name of a workspace icon in the icon picker</comment>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>Choose an enabled AI provider and a valid default model for this workspace.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>The workspace color must contain six hexadecimal digits.</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>Starting the workspace environment was canceled.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Asura couldn’t start the workspace environment.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Asura couldn’t start the workspace environment. Try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>This program isn’t available in the workspace environment.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>This program isn’t available in the workspace environment. To run it, turn off isolation for this workspace.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>This connection signs in with a helper on this computer that the workspace environment can’t use.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>This connection signs in with a helper on this computer that the workspace environment can’t use. To use it, turn off isolation for this workspace.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>The system image the environment starts from; it has to be able to start on its own. The default is {image}. Changing it builds the environment again and removes anything installed or saved only inside it.</value>
+    <comment>image is the default container image reference, such as docker.io/library/ubuntu:24.04</comment>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>The chosen image can’t start as a workspace environment.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>The chosen image can’t start as a workspace environment. Choose an image that boots a full Linux system.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>Install {runtime} runtime</value>
+    <comment>runtime is the container runtime product name, such as Docker Desktop</comment>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>Install {runtime}…</value>
+    <comment>runtime is the container runtime product name, such as Docker Desktop</comment>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>Install workspace isolation runtime</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>Install Isolation Runtime…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Asura uses {runtime} to create this workspace's persistent isolated environment. Install and start it, then restart Asura.</value>
+    <comment>runtime is the container runtime product name, such as Docker Desktop</comment>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>Install {runtime} to enable isolation</value>
+    <comment>runtime is the container runtime product name, such as Docker Desktop</comment>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>Install a supported workspace isolation runtime before enabling isolation.</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>No workspace isolation runtime installer is available on this host.</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>No workspace isolation runtime is available for this platform.</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>Opening the isolated workspace was canceled.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>The workspace environment was made with older settings.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>The workspace environment was made with older settings. Choose Recreate Environment in the workspace’s settings. Recreating removes packages and files installed in the environment, but not folders shared from this computer.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Asura couldn’t prepare the workspace environment.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Asura couldn’t prepare the workspace environment. Try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>Preparing the workspace's isolated environment.</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>Preparing the isolated environment for “{name}”.</value>
+    <comment>name is the workspace name</comment>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>Building the preserved workspace image…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>Checking the Apple container machine service…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>Checking the Apple container runtime…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>Checking the workspace isolate…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>Checking the prepared {image} workspace image…</value>
+    <comment>Status shown while a workspace environment starts. {image} is a container image reference such as docker.io/library/ubuntu:24.04.</comment>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>Could not copy saved workspace files: {detail}</value>
+    <comment>Status shown while a workspace environment changes. {detail} is the error output of the container tool, shown as it arrives.</comment>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>Copying the saved workspace files…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>Creating the persistent workspace isolate…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>Downloading workspace boot images for first use…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>Downloading workspace boot images… {percent}%</value>
+    <comment>Status shown while a workspace environment starts. {percent} is a whole number from 0 to 100, written without grouping.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>Downloading the workspace image…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>Downloading the workspace image… {percent}%</value>
+    <comment>Status shown while a workspace environment starts. {percent} is a whole number from 0 to 100, written without grouping.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>Downloading the Apple container Linux kernel…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>Downloading the Apple container Linux kernel… {percent}%</value>
+    <comment>Status shown while a workspace environment starts. {percent} is a whole number from 0 to 100, written without grouping.</comment>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>Downloading the selected workspace image…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>Installing the workspace's base tools through the host gateway…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>Installing verified workspace boot images…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>Downloading and installing the Apple container Linux kernel…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>Preparing a bootable workspace image from {image}…</value>
+    <comment>Status shown while a workspace environment starts. {image} is a container image reference such as docker.io/library/ubuntu:24.04.</comment>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>Preparing the workspace host-only network…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>Preparing the SDK workspace disk…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>Previous workspace disk retained at {path}</value>
+    <comment>Status shown after Recreate Environment. {path} is the folder that keeps the old disk.</comment>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>Rebuilding the workspace isolate with the selected image…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>Removing the existing workspace environment…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>Replacing the workspace isolate with the updated configuration…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>Could not save workspace files: {detail}</value>
+    <comment>Status shown while a workspace environment changes. {detail} is the error output of the container tool, shown as it arrives.</comment>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>Saving installed packages and guest files…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>Starting Apple container services…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>Starting Apple container services and checking its Linux kernel…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>Starting the persistent workspace isolate…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>Starting the SDK workspace…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>Starting the workspace isolate to save its files…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>Stopping the workspace isolate before applying its configuration…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>Stopping the workspace isolate before changing its runtime image…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>Unpacking the Apple container Linux kernel…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>Verifying cached workspace boot images…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>Verifying the Apple container Linux kernel…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>Verifying this workspace's saved boot images…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>Waiting for Apple container services…</value>
+    <comment>Status shown while a workspace environment starts or changes.</comment>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>Container relay</value>
+    <comment>Name of the container-based runtime that carries routed connections, shown where the active workspace runtime is named.</comment>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Asura couldn't install the workspace's base tools. Check your internet connection, then try again. Asura continues from the disk it already prepared.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>The network connection Asura uses to install the workspace's base tools stopped. Try again. Asura continues from the disk it already prepared.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>This workspace's saved boot image identity is invalid. Restore it from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>This workspace's saved boot image identity is missing. Restore it from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>This workspace's saved boot images have changed. Restore them from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Asura couldn't download the workspace's boot images. Connect to the internet, then try again. Once downloaded, they work offline.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>The download of the workspace's boot images was interrupted. Try again to download a fresh copy.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>The workspace's boot images failed their integrity check after downloading. Try again to download a fresh copy.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>This workspace's saved boot images are missing or invalid. Restore them from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Asura's workspace boot settings are damaged. Reinstall Asura, then try again.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>This workspace's saved boot settings are incomplete. Restore them from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>This workspace's saved boot settings don't match its environment. Restore them from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>The persistent workspace disk is missing. Restore it from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>The workspace disk has no verified image identity. Choose Recreate Environment in the workspace's settings to start with a fresh disk.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>The existing workspace's boot image identity is missing. Restore its saved boot files from a backup, or choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>Stop the workspace before changing its image or mounts.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Asura couldn't unpack the workspace's image, and the existing workspace disk wasn't changed. Check the image in the workspace's settings, then try again.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>This workspace environment was made from another image. To change its image, choose Recreate Environment in the workspace's settings.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>The connection service couldn't start, and Asura couldn't remove its private files. Restart Asura, then try again.</value>
+    <comment>Shown when a workspace environment can't start.</comment>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Asura workspace runtime</value>
+    <comment>Name of the runtime a person installs to use workspace isolation, shown in "Starting {runtime}" and on the install button.</comment>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Asura could not open the application download page.</value>
+    <comment>Shown when the browser could not open the page to download the workspace isolation runtime.</comment>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>Isolated workspaces need a runtime that isn’t installed.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>Isolated workspaces need a runtime that isn’t installed. Install it from the workspace’s settings, then try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>The runtime for isolated workspaces isn’t running.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>The runtime for isolated workspaces isn’t running. Start it, then try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>The runtime for isolated workspaces is out of date.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>The runtime for isolated workspaces is out of date. Update it from the workspace’s settings, then try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Asura couldn't set up the isolated workspace. Check the workspace's isolation settings, then try again.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>SSH connections that check the server’s host key can’t run in an isolated workspace yet.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>SSH connections that check the server’s host key can’t run in an isolated workspace yet. To use this connection, turn off isolation for this workspace.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Asura couldn't start the isolated workspace. Close the workspace and open it again.</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>Starting workspace isolation runtime…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>Starting {runtime}…</value>
+    <comment>runtime is the container runtime product name, such as Docker Desktop</comment>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Asura couldn’t stop the workspace environment.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Asura couldn’t stop the workspace environment. Try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>The workspace environment didn’t respond in time.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>The workspace environment didn’t respond in time. Try again.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>Workspace isolation unavailable</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>Workspace isolation isn't available on this platform.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>This type of connection can’t run in an isolated workspace.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>This type of connection can’t run in an isolated workspace. To use it, turn off isolation for this workspace.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>This folder isn’t shared with the workspace environment.</value>
+    <comment>Why a workspace environment failed, said alone where the surface adds its own retry step</comment>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>This folder isn’t shared with the workspace environment. Choose a shared folder, or add this one under Shared folders in the workspace’s settings.</value>
+    <comment>Why a workspace environment failed and what to do next</comment>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>New Tab</value>
+    <comment>Title of a newly opened tab until the person chooses what opens in it.</comment>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>That layout is no longer available. Choose another layout.</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>{columns} × {rows} grid · {count, plural, one {# panel} other {# panels}}</value>
+    <comment>columns and rows are the layout grid size; count is how many panels the layout has</comment>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>A layout name is required.</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>Bottom</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>Bottom left</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>Bottom middle</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>Bottom right</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>Center</value>
+    <comment>Where a panel sits in a saved screen's layout: the middle of the screen.</comment>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>Left</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>Middle</value>
+    <comment>Where a panel sits in a saved screen's layout: the middle column, full height.</comment>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>Middle left</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>Middle right</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>Middle</value>
+    <comment>Where a panel sits in a saved screen's layout: the middle row, full width.</comment>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>Right</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>Top</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>Top left</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>Top middle</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>Top right</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>Whole screen</value>
+    <comment>Where a panel sits in a saved screen's layout, shown after the panel name.</comment>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>Panel {number} · {slot}</value>
+    <comment>A slot of a layout in the slot picker; number is its place, slot its identifier</comment>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>Some panels overlap or fall outside the grid. Move or resize them so each one fits.</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>Layout is valid.</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>A layout grid must have at least one column and one row.</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>A layout ID is required.</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>A layout must contain at least one slot.</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>A layout schema version must be at least one.</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>Slot bounds require non-negative origins and positive spans.</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>Layout slot IDs must be present and unique.</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>A layout slot minimum size must be finite and positive.</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>A layout slot extends beyond the logical grid.</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>The slots “{first}” and “{second}” overlap.</value>
+    <comment>Layout error. first, second: the identifiers of two layout slots.</comment>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>Live workspace updates are temporarily unavailable.</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Asura lost track of the panels in this workspace. Close the workspace and open it again.</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>About Asura</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>Actual Size</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>Add Panel…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>Add Row</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>Apply Stash</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Asura Help</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>Bigger</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>Branch</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>Bring All to Front</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>Browse Files</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>Browser</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>Change Tab Icon…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>Check for Updates…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>Check Out Branch</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>Check Out Branch as Worktree…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>Check Out Commit…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>Cherry-Pick Commit…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>Cherry-Pick Commits…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Clear Scrollback</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>Close Other Tabs</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>Close Panel</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>Close Tab</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>Close Window</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>Collapse Stack</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>Command Palette…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>Commit</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>Commit Staged Changes</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>Compare in External Diff Tool…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>Compare Revisions…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>Compare with Local Changes</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>Copy All Column Values</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>Copy Branch Name</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>Copy Cell Value</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>Copy Commit SHA</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>Copy ID</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>Copy Names</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>Copy Patch</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Copy Path</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>Copy Process ID</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>Copy Row</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>Copy Row as CSV</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>Copy Row as JSON</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>Copy Row as SQL INSERT</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>Copy Tag Name</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>Database</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>Delete Branch…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>Delete Conversation…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>Delete…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>Delete Row</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>Delete Rows</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>Delete Tag…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>Download…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>Drop Stash…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>Duplicate Row</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>Edit Manifest…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>Edit Remote…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>Enter Copy Mode</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>Enter Full Screen</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>Exit Full Screen</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>Expand Stack</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>Export Page…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>Fast-Forward to Upstream</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>Fetch Remote</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>File History and Blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>File</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>Files</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>Filter by Cell Value</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>Filter Containing Cell Value</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>Filter Ending with Cell Value</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>Filter Excluding Cell Value</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>Filter Greater Than Cell Value</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>Filter Greater Than or Equal to Cell Value</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>Filter Less Than Cell Value</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>Filter Less Than or Equal to Cell Value</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>Filter Not Containing Cell Value</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>Filter Starting with Cell Value</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>Filter Where Column IN Cell Value</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>Filter Where Column Is Not NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>Filter Where Column Is NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>Filter Where Column NOT IN Cell Value</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>Find…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>Find</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>Find Next</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>Find Previous</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>Focus Next Panel</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>Focus Panel Down</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>Focus Panel Left</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>Focus Panel Right</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>Focus Panel Up</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>Focus Previous Panel</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>Go to Tab</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>Go to Workspace {position}</value>
+    <comment>Menu bar item; position is the workspace's place in the rail, 1 to 9</comment>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>Help</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>Hide Agent Panel</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>Hide Quick Terminal</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>Hide Sidebar</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>Ignore Extension…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>Ignore File…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>Import CSV…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>Install Command Line Tool…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>Interactive Rebase…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>Jump to Selection</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>Keyboard Shortcuts</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>Layout Designer…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>Lock Worktree…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>Merge Branch…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>Merge into Current Branch…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>Minimize</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>Move Focus to Next Area</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>Move Focus to Previous Area</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>Move Panel to Workspace</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>Move Tab Left</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>Move Tab Right</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>Move Tab to New Window</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>Move Tab to Workspace</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>Move to Trash</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>New Branch at Commit…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>New Branch…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>New Folder…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>New Tab…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>New Tag at Branch…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>New Tag at Commit…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>New Terminal Tab</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>Open Cell Editor…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>Open Commit on Host</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>Open in New Panel</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>Open in New Tab</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>Open Pod Terminal</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>Open Shell in New Tab</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>Open Structure</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>Open Submodule</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>Open with Default App</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>Open Worktree</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>Panel</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>Paste and Match Style</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>Pause Running</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>Permissions…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>Pop Stash</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>Port Forward…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>Processes</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>Push Branch…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>Rebase Branch…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>Rebase Current Branch onto Branch…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>Reconnect</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>Redo</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>Refresh Repository</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>Release Notes</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>Reload Page</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>Remote</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>Remove Entry</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>Remove Remote…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>Remove Submodule…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>Remove Worktree…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>Rename Branch…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>Rename…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>Rename Tab…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>Reopen Closed Tab</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>Report an Issue…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>Reset Branch to Commit, Discarding Tracked Changes…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>Reset Branch to Commit, Keeping Staged Changes…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>Reset Branch to Commit, Keeping Working Changes…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>Restart Running</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>Resume</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>Resume Paused</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>Revert Commit…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>Revert Commits…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>Save Commit as Patch…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>Save Patch…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>Save Workspace Layout</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>Search in Panel</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>Set Value from File…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>Set Value to DEFAULT</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>Set Value to Empty</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>Set Value to NULL</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>Settings…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>Show Agent Panel</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>Show JSON</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>Show Last Active Tab</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>Show Logs</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>Show Next Tab</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>Show Next Workspace</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>Show Previous Tab</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>Show Previous Workspace</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>Show Quick Terminal</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>Show Sidebar</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>Show Stash Patch…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>Smaller</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Split Down</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Split Right</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>Stage All Changes</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>Stage Hunk</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>Start All</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>Stash Changes…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>Stash</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>Stop All</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>Submodule Details…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>Submodule</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>Sync Submodule…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>Sync with Remote</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>Tab {position}</value>
+    <comment>Item of the Go to Tab submenu; position is the tab's place, 1 to 10</comment>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>Tag</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>Terminate Workspace…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>Transfer…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>Unlock Worktree…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>Unstage All Changes</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>Unstage Hunk</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>Update Submodule…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>Upload…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>Use Selection for Find</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>View</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>Window</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>Workspace {position}</value>
+    <comment>Item of the Move Tab/Panel to Workspace submenus; position is the workspace's place in the rail, 1 to 9</comment>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>Workspace</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>Workspace Settings…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>Worktree</value>
+    <comment>Title of a menu in the menu bar</comment>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>Zoom Panel</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>a connection</value>
+    <comment>What a panel is missing, inside “Choose … for the panel that’s missing one”</comment>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>a file provider</value>
+    <comment>What a panel is missing, inside “Choose … for the panel that’s missing one”</comment>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>a Kubernetes connection</value>
+    <comment>What a panel is missing, inside “Choose … for the panel that’s missing one”</comment>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first} or {rest}</value>
+    <comment>Joins the things panels are missing; first is one of them, rest is the others, already joined</comment>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>Missing · {name}</value>
+    <comment>A choice whose connection, provider, or layout no longer exists; name is its saved name</comment>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>Remove the missing routes, then choose one that is available.</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, one {Choose {choices} for the panel that's missing one, then save again.} other {Choose {choices} for each of the # panels that are missing one, then save again.}}</value>
+    <comment>choices is what the panels are missing, such as “a connection or a file provider”; count is how many panels miss something</comment>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>Remove host mount</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>Remove host mount at {path}</value>
+    <comment>path is the folder path inside the workspace environment</comment>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>Applying {route}.</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>Workspace network. {state}. {status}</value>
+    <comment>Accessible name of the title bar route control; state is short, such as “Office VPN · Connected”, status a full sentence</comment>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>Workspace traffic is blocked.</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>Workspace traffic is blocked. {reason}</value>
+    <comment>reason is why, a full sentence</comment>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>Traffic stays blocked because Asura couldn't clear the browser's saved sign-in for the new route. Select the route again to retry.</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>Traffic blocked</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · Connected</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · Connecting</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · Failed</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>Workspace traffic uses {route}.</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>Workspace TCP traffic and DNS use {route}. This route doesn't support other UDP traffic or ping.</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>Workspace TCP and UDP traffic use {route}. This route doesn't support ping or other IP protocols.</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>Connecting to {route}.</value>
+    <comment>route is the route name</comment>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>Direct</value>
+    <comment>No route: workspace traffic connects directly</comment>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>Network</value>
+    <comment>Stands in for a route name in sentences such as “Connecting to …” when the route is unknown</comment>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>This workspace keeps its own route, kill switch, and list of offered routes.</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {This workspace follows the default for all workspaces.} one {This workspace follows the default for all workspaces. It has a route of its own; choose Custom to use it.} other {This workspace follows the default for all workspaces. It has # routes of its own; choose Custom to use them.}}</value>
+    <comment>count is how many network routes belong to this workspace alone; Custom is the name of a choice</comment>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>The route failed.</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>Blocked</value>
+    <comment>State of the workspace route</comment>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>Connected</value>
+    <comment>State of the workspace route</comment>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>Connecting</value>
+    <comment>State of the workspace route</comment>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Failed</value>
+    <comment>State of the workspace route</comment>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>No route is in use. Workspace traffic connects directly.</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>Switching to a direct connection.</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>Workspace networking is unavailable in this build.</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>A reusable panel layout.</value>
+    <comment>The description a new saved screen starts with</comment>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>Saved screen</value>
+    <comment>The name a new saved screen starts with</comment>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>The new window couldn't open a workspace for the tab. Try again.</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>New workspace</value>
+    <comment>The name a new workspace starts with</comment>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>No default is set up yet. Choose a provider and model in AI settings.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Asura couldn't open the workspace. Try again.</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Asura couldn't open the workspace. {reason}</value>
+    <comment>reason is why, a full sentence</comment>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Asura couldn't confirm that the workspace opened. Try again.</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>The panel is already first.</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>The panel is already last.</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>The panel is no longer part of this tab.</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Moved panel “{panel}” from “{source}” to “{destination}”.</value>
+    <comment>panel is the panel title; source and destination are workspace names</comment>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>The selected layout has no unused slot for another panel.</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>The runtime workspaces changed before the panel transfer could start.</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>Panel unavailable</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>CHOOSE</value>
+    <comment>Badge on a new panel that has no content yet: the person chooses what it opens. Upper case on purpose.</comment>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>Open this workspace</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>Open {name}</value>
+    <comment>name is the workspace name</comment>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>Save the layout of this workspace</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>Save the layout of {name}</value>
+    <comment>name is the workspace name</comment>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>Agent working</value>
+    <comment>Part of a workspace tile’s state, read by screen readers</comment>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>Current</value>
+    <comment>Part of a workspace tile’s state, read by screen readers</comment>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>Isolated</value>
+    <comment>Part of a workspace tile’s state, read by screen readers</comment>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>Running</value>
+    <comment>Part of a workspace tile’s state, read by screen readers</comment>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>Terminate this workspace</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>Terminate {name}</value>
+    <comment>name is the workspace name</comment>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>Drag to reorder workspaces. {up} or {down} moves the focused workspace. {menu} opens its menu.</value>
+    <comment>Help a screen reader gives on a workspace tile; up, down, and menu are keyboard shortcuts, such as ⌥↑</comment>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>The workspace runtime image changed since this recovery snapshot was written. Discard the snapshot and reopen the workspace.</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>Workspace isolation changed since this recovery snapshot was written. Discard the snapshot and reopen the workspace.</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>The recovered isolated workspace has no saved workspace identity. Recovery was stopped to prevent host execution.</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Asura couldn't find the saved settings for this isolated workspace, so it didn't restore it. Restoring it without them would run its commands outside the isolated environment.</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>Workspace mounts changed since this recovery snapshot was written. Discard the snapshot and reopen the workspace.</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>Your workspaces are safe in your profile, which Asura couldn’t open just now. What you do here is kept separately.</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>This recovery workspace was opened on purpose.</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>Open My Workspaces</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>You’re in a Recovery Workspace</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Asura couldn't save what it needs to reopen your tabs after a restart. Your work is unaffected.</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>Runtime recovery is unavailable ({code}).</value>
+    <comment>code is an error code, such as StorageFailure</comment>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Asura couldn't refresh the workspace. Try again.</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Asura couldn't refresh the workspace. {reason}</value>
+    <comment>reason is why, a full sentence</comment>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Asura couldn't confirm the workspace refresh. Try again.</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>Asura couldn't update the window after a workspace closed. Close the window and open it again.</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>This renames the open tab only. The saved screen keeps its name.</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>Rename Tab</value>
+    <comment>Title of the dialog that renames an open tab</comment>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>route</value>
+    <comment>Stands in for a route name in sentences such as “Connecting to …” when the route is unknown</comment>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+    <comment>Kind of network route</comment>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>Save or discard the current workspace changes before creating another workspace.</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>Save or discard the current workspace changes before editing another workspace.</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>Saving was canceled. The draft remains open.</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>Save canceled</value>
+    <comment>Label of a save error</comment>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>Save failed</value>
+    <comment>Label of a save error</comment>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>Missing dependency</value>
+    <comment>Label of a save error</comment>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>Revision conflict</value>
+    <comment>Label of a save error</comment>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>Storage failure</value>
+    <comment>Label of a save error</comment>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>Storage unavailable</value>
+    <comment>Label of a save error</comment>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>Only a saved screen can be deleted with saved-screen undo.</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>That saved screen changed before it could be deleted.</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>Agent policy</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>Enter a complete HTTP or HTTPS URL, or leave this empty for about:blank.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>Enter each browser startup address as a complete HTTP or HTTPS URL, like https://example.com.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>Enter each browser startup address as a complete HTTP or HTTPS URL</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>Cancel saved screen editing</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Saved screen conversation compaction model</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>Connection for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>Create Screen</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>On delivery failure for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Saved screen description</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>The unsaved name, description, panel assignments, and startup settings will be lost.</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>Discard Saved Screen Changes?</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>Duplicate saved screen</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>Edit Saved Screen</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>File provider for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>Changes apply the next time the screen opens. Tabs already open don’t change.</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>Layout for saved screen</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>The previous layout is unavailable. Choose an available layout before saving.</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>The saved screen layout is unavailable</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>Live structure</value>
+    <comment>Heading over the preview of the chosen layout</comment>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>Before saving, choose a replacement for what’s missing in {count, plural, one {# panel} other {# panels}}.</value>
+    <comment>count is how many panels miss a connection or provider</comment>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>Choose a replacement for what’s missing in {count, plural, one {# panel} other {# panels}}</value>
+    <comment>count is how many panels miss a connection or provider</comment>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>Saved screen name</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>New Saved Screen</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>Override the agent policy for this saved screen</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>Override the AI agent policy for this saved screen</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>Title for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>Panel title</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>Panel type for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>Panel type</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>Panels &amp; connections</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>Saved screen agent policy model</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>Policy model</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>Off, Ask, and Auto are saved with this screen. Full access can be changed from the agent.</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Saved screen agent policy provider profile</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>Save Screen</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Asura couldn’t save the screen. Check its layout and panels, then save again.</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>Saved layout</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Startup commands for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>Startup location for {panel}</value>
+    <comment>panel is the panel's type and position, such as Terminal · Top left</comment>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>Working directory, URL, or provider path</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>Saved screen editor status: {status}</value>
+    <comment>status is the editor's save state, such as Unsaved changes</comment>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>Choose a layout, then set up each of its panels.</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>Saved screen agent system prompt</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>System prompt override</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>Leave empty to inherit workspace or global instructions.</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Saved screen conversation title model</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>That saved screen is no longer available. Choose another screen.</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>That saved screen no longer exists.</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>Choose an available AI provider and enter a model for the screen’s agent, or turn the agent off.</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>Enter a complete HTTP or HTTPS startup address for each browser panel, or leave the address empty.</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>Choose an available layout before saving.</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>Enter a name for the screen.</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>Create a layout before creating a saved screen.</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Asura couldn't save the screen. Try again.</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>Restoring “{name}” was canceled. Try again, or dismiss this undo.</value>
+    <comment>name is the saved screen name</comment>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>Deleted “{name}”. Running instances weren't changed. Undo restores this saved screen.</value>
+    <comment>name is the saved screen name</comment>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>Saved-screen delete undo dismissed.</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Asura couldn't restore “{name}”. Try again, or dismiss this undo.</value>
+    <comment>name is the saved screen name</comment>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>The saved screen is already being restored.</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>There's no deleted screen to restore. Deleting a saved screen doesn't change tabs that are already open.</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>Restored “{name}”.</value>
+    <comment>name is the saved screen name</comment>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>Restoring “{name}”…</value>
+    <comment>name is the saved screen name</comment>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>No saved-screen deletion is available to undo.</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>A saved screen agent policy must be structurally valid. YOLO is run-local and cannot be persisted.</value>
+    <comment>YOLO is the agent mode that runs without asking; keep the name.</comment>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>A panel connection reference cannot be empty.</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>Only terminal panels support a non-default startup-command delivery failure policy.</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>A panel file-provider profile reference cannot be empty.</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>Only Files panels can bind a file-provider profile.</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>A screen ID is required.</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>Only Kubernetes panels can bind a Kubernetes target, and they require a valid target without a shell connection.</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>The supplied layout does not match the screen's layout ID.</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>A screen requires a layout reference.</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>A screen name is required.</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>A screen panel requires both a panel ID and a layout slot ID.</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>Screen panel IDs must be present and unique.</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>A screen panel kind is not recognized.</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>A screen schema version must be at least one.</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>Each layout slot can be mapped by only one screen panel.</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>A panel uses a slot that isn't in the selected layout.</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>Every layout slot must have a screen panel mapping.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>Panel startup commands cannot be empty.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>Only terminal panels support startup commands.</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>This panel kind does not support a startup location.</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>A screen panel requires startup behavior.</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>Screen tags must be non-empty and unique.</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>The selected layout is no longer available.</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>Open {name}'s {section} settings</value>
+    <comment>name is a workspace name; section is a tab of its settings, such as Network</comment>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {No connection is shared yet.} one {# connection is shared by all workspaces, this one included.} other {# connections are shared by all workspaces, this one included.}}</value>
+    <comment>count is how many connections all workspaces share</comment>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>Show in {section}</value>
+    <comment>Button that goes to the workspace editor tab holding a problem; section is the tab name, such as Tabs</comment>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>Startup command audit unavailable</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>Startup commands not confirmed</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} Retrying while this session remains live.</value>
+    <comment>message is the reason the startup commands failed, a full sentence</comment>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} The saved startup commands won't be retried automatically. The terminal remains open.</value>
+    <comment>message is the reason the startup commands failed, a full sentence</comment>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Moved tab “{tab}” from “{source}” to “{destination}”.</value>
+    <comment>tab is the tab title; source and destination are workspace names</comment>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>Moved tab “{tab}” from “{source}” to a new window.</value>
+    <comment>tab is the tab title; source is the workspace name</comment>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>The workspaces changed while the tab was moving, so it stayed where it was. Try moving it again.</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>The runtime workspaces changed before the tab transfer could start.</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>The workspace changed before the tab could move to the new window.</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux with Screen Fallback</value>
+    <comment>Terminal continuity choice; tmux and Screen are program names</comment>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>Choose whether SSH terminals in this workspace use app-managed tmux with GNU Screen as a fallback.</value>
+    <comment>tmux and GNU Screen are program names</comment>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>Choose whether SSH terminals in this workspace use app-managed tmux with GNU Screen as a fallback. The app default is tmux with Screen fallback.</value>
+    <comment>tmux and GNU Screen are program names</comment>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>Choose whether SSH terminals in this workspace use app-managed tmux with GNU Screen as a fallback. The app default is off.</value>
+    <comment>tmux and GNU Screen are program names</comment>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>Off for This Workspace</value>
+    <comment>Terminal continuity choice</comment>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>Create an available connection before opening a terminal.</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, one {A workspace can contain at most # panel.} other {A workspace can contain at most # panels.}}</value>
+    <comment>count is the most panels a workspace can hold</comment>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>A workspace can't have more than {count, plural, one {# shared folder} other {# shared folders}}. Remove one, then add this one.</value>
+    <comment>count is the most shared folders a workspace can have</comment>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>Open tabs and panels can't move between workspaces that are isolated differently. Open the item again in the other workspace.</value>
+    <comment>Moving a tab or panel between workspaces</comment>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>Untitled layout</value>
+    <comment>The name a new layout starts with</comment>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>Untitled workspace</value>
+    <comment>The name a workspace created in Settings starts with</comment>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>Add panel</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>AI agent announcements</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>Cancel Transfer</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>Cancel transfer</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>Close transfer manager</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>Lock Asura</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Create a new workspace</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>New workspace…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>Open a workspace from the launcher.</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>Open Launcher</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>Open transfer manager</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>Retry Transfer</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>Retry transfer</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>Tab order status · {status}</value>
+    <comment>status is the latest tab move announcement</comment>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>Show or hide the agent panel</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>Workspace transfer status · {status}</value>
+    <comment>status is the latest workspace transfer announcement</comment>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>Transfers stream through this computer between file providers.</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>File transfers</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>File transfer manager</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>Workspaces</value>
+    <comment>Tooltip of the rail button that lists workspaces</comment>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>This window is closing, so the workspace can't open here. Open it in another window.</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>That workspace no longer exists.</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>Workspace is valid.</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>The AI agent can use workspace isolation only when the workspace is isolated.</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>A saved workspace agent policy must be structurally valid. YOLO is run-local and cannot be persisted.</value>
+    <comment>YOLO is the agent mode that runs without asking; keep the name.</comment>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>A workspace connection entry requires a connection ID.</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>Workspace entry IDs must be present and unique.</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>A workspace icon must be a lowercase semantic identifier.</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>A workspace ID is required.</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>The workspace isolation image must be a valid OCI image reference without whitespace or control characters.</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>A workspace can have at most {count, plural, one {# host mount} other {# host mounts}}.</value>
+    <comment>Workspace isolation error. count: the limit, 32.</comment>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>Each host mount needs an absolute guest path outside the guest's system folders.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>More than one host mount uses the guest path “{path}”.</value>
+    <comment>Workspace isolation error. path: a folder path inside the isolated guest, such as /workspace.</comment>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>Each host mount needs an absolute host path.</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>A workspace name is required.</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>A workspace schema version must be at least one.</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>A workspace screen entry requires a screen ID.</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>Workspace-only tab panel and slot IDs must be unique.</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>A workspace-only tab requires a name, layout, and at least one panel.</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>agent working</value>
+    <comment>Added to a workspace’s accessible name while its agent works, after the name and any attention mark</comment>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>Terminate Workspace</value>
+    <comment>Submenu of the Workspaces menu that lists workspaces that can be ended</comment>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>Terminate {name}…</value>
+    <comment>Accessible name of a Terminate Workspace submenu item; name is the workspace name</comment>
+  </data>
+</root>

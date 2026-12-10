@@ -4,6 +4,7 @@ using System.Runtime.CompilerServices;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -30,17 +31,17 @@ public sealed record McpServerCredentialTrustReviewEntry(
     public string ReferenceValue => Reference.Value;
 
     public string MetadataSummary => State == McpServerCredentialReviewState.Missing
-        ? "Credential metadata not found"
+        ? AgentText.McpCredentialMetadataNotFound
         : $"{CredentialLabel} · {CredentialKind}";
 
     public string StateSummary => State switch
     {
         McpServerCredentialReviewState.Available =>
-            "Available to this MCP server profile",
+            AgentText.McpCredentialAvailable,
         McpServerCredentialReviewState.Missing =>
-            "Missing credential",
+            AgentText.McpCredentialMissing,
         McpServerCredentialReviewState.WrongScope =>
-            "Wrong scope · unavailable to this MCP server profile",
+            AgentText.McpCredentialWrongScope,
         _ => throw new ArgumentOutOfRangeException(
             nameof(State),
             State,
@@ -50,7 +51,7 @@ public sealed record McpServerCredentialTrustReviewEntry(
     public bool HasWarning => State != McpServerCredentialReviewState.Available;
 
     public string AutomationName =>
-        $"{BindingName} stored credential: {MetadataSummary}; {StateSummary}";
+        AgentText.McpCredentialAutomationName(BindingName, MetadataSummary, StateSummary);
 }
 
 public sealed record McpServerTrustReview
@@ -69,7 +70,7 @@ public sealed record McpServerTrustReview
             executable,
             workingDirectory,
             endpoint: string.Empty,
-            transportSecurity: "Local process",
+            transportSecurity: AgentText.McpTransportSecurityLocal,
             changes,
             arguments,
             environment,
@@ -212,7 +213,7 @@ public sealed class McpArgumentEditorItemViewModel : ObservableObject
         internal set => SetProperty(ref _position, value);
     }
 
-    public string AccessibleName => $"Argument {Position}";
+    public string AccessibleName => AgentText.McpArgumentName(Position);
 
     public string Value
     {
@@ -245,13 +246,13 @@ public sealed class McpEnvironmentBindingEditorItemViewModel : ObservableObject
     public int Position => _position;
 
     public string NameAccessibleName =>
-        $"Environment binding {Position} variable name";
+        AgentText.McpEnvironmentNameField(Position);
 
     public string SecretReferenceAccessibleName =>
-        $"Environment binding {Position} secret reference";
+        AgentText.McpEnvironmentReferenceField(Position);
 
     public string RemoveAccessibleName =>
-        $"Remove environment binding {Position}";
+        AgentText.McpEnvironmentRemove(Position);
 
     public string Name
     {
@@ -297,13 +298,13 @@ public sealed class McpHttpHeaderBindingEditorItemViewModel : ObservableObject
     public int Position => _position;
 
     public string NameAccessibleName =>
-        $"HTTP header binding {Position} name";
+        AgentText.McpHeaderNameField(Position);
 
     public string SecretReferenceAccessibleName =>
-        $"HTTP header binding {Position} secret reference";
+        AgentText.McpHeaderReferenceField(Position);
 
     public string RemoveAccessibleName =>
-        $"Remove HTTP header binding {Position}";
+        AgentText.McpHeaderRemove(Position);
 
     public string Name
     {
@@ -343,9 +344,9 @@ public sealed class McpEnabledToolEditorItemViewModel : ObservableObject
 
     public int Position => _position;
 
-    public string NameAccessibleName => $"Enabled MCP tool {Position} name";
+    public string NameAccessibleName => AgentText.McpToolNameField(Position);
 
-    public string RemoveAccessibleName => $"Remove enabled MCP tool {Position}";
+    public string RemoveAccessibleName => AgentText.McpToolRemove(Position);
 
     public string Name
     {
@@ -376,12 +377,12 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         [
             new(
                 McpServerTransportKind.Stdio,
-                "Local process (stdio)",
-                "Launch one fully qualified executable directly."),
+                AgentText.McpTransportStdio,
+                AgentText.McpTransportStdioDetail),
             new(
                 McpServerTransportKind.StreamableHttp,
-                "Remote server (Streamable HTTP)",
-                "Connect to one HTTPS endpoint; plaintext is limited to loopback."),
+                AgentText.McpTransportHttp,
+                AgentText.McpTransportHttpDetail),
         ];
 
     private readonly McpServerProfileId _id;
@@ -464,7 +465,7 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
 
     public bool IsEditing => ExpectedRevision is not null;
 
-    public string EditorTitle => IsEditing ? "Edit MCP Server" : "New MCP Server";
+    public string EditorTitle => IsEditing ? AgentText.McpEditTitle : AgentText.McpNewTitle;
 
     public string ProfileId => _id.Value;
 
@@ -531,7 +532,7 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
 
     public void AddArgument()
     {
-        EnsureRoom(Arguments.Count, McpServerProfile.MaximumArgumentCount, "arguments");
+        EnsureRoom(Arguments.Count, McpServerProfile.MaximumArgumentCount, AgentText.McpArgumentLimit);
         Arguments.Add(new McpArgumentEditorItemViewModel(Arguments.Count + 1, string.Empty));
     }
 
@@ -571,7 +572,7 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         EnsureRoom(
             Environment.Count,
             McpServerProfile.MaximumEnvironmentVariableCount,
-            "environment bindings");
+            AgentText.McpEnvironmentLimit);
         Environment.Add(new McpEnvironmentBindingEditorItemViewModel(
             Environment.Count + 1,
             NextEnvironmentName(),
@@ -592,7 +593,7 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         EnsureRoom(
             HttpHeaders.Count,
             McpServerProfile.MaximumHttpHeaderCount,
-            "HTTP header bindings");
+            AgentText.McpHeaderLimit);
         HttpHeaders.Add(new McpHttpHeaderBindingEditorItemViewModel(
             HttpHeaders.Count + 1,
             NextHttpHeaderName(),
@@ -614,7 +615,7 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         EnsureRoom(
             EnabledTools.Count,
             McpServerProfile.MaximumEnabledToolCount,
-            "enabled tools");
+            AgentText.McpToolLimit);
         EnabledTools.Add(new McpEnabledToolEditorItemViewModel(
             EnabledTools.Count + 1,
             string.Empty));
@@ -642,9 +643,9 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         var profile = new McpServerProfile(
             _id,
             _schemaVersion,
-            Required(Name, "Server name"),
+            Required(Name, AgentText.McpNameRequired),
             transport,
-            [.. EnabledTools.Select(tool => Required(tool.Name, "Enabled tool name"))],
+            [.. EnabledTools.Select(tool => Required(tool.Name, AgentText.McpToolNameRequired))],
             IsEnabled);
         var review = CreateTrustReview(profile);
         return new McpServerProfileSaveRequest(
@@ -657,23 +658,23 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
 
     private McpServerTransport.Stdio CreateStdioTransport()
     {
-        var executable = Required(Executable, "Executable");
+        var executable = Required(Executable, AgentText.McpExecutableRequired);
         if (!Path.IsPathFullyQualified(executable))
         {
             throw InvalidField.Exception(
                 nameof(Executable),
-                "Executable must be a fully qualified local path.");
+                AgentText.McpExecutableNotFullPath);
         }
 
         var workingDirectory = string.IsNullOrWhiteSpace(WorkingDirectory)
             ? null
-            : Required(WorkingDirectory, "Working directory");
+            : Required(WorkingDirectory, AgentText.McpWorkingDirectoryRequired);
         if (workingDirectory is not null
             && !Path.IsPathFullyQualified(workingDirectory))
         {
             throw InvalidField.Exception(
                 nameof(WorkingDirectory),
-                "Enter the working directory as a full path on this computer.");
+                AgentText.McpWorkingDirectoryNotFullPath);
         }
 
         return new McpServerTransport.Stdio(
@@ -681,20 +682,20 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
             [.. Arguments.Select(argument => argument.Value)],
             workingDirectory,
             [.. Environment.Select(binding => new McpServerEnvironmentVariable(
-                Required(binding.Name, "Environment variable name"),
+                Required(binding.Name, AgentText.McpEnvironmentNameRequired),
                 new SecretRef(Required(
                     binding.SecretReference,
-                    "Environment secret reference"))))]);
+                    AgentText.McpEnvironmentReferenceRequired))))]);
     }
 
     private McpServerTransport.StreamableHttp CreateStreamableHttpTransport()
     {
-        var endpointText = Required(Endpoint, "Streamable HTTP endpoint");
+        var endpointText = Required(Endpoint, AgentText.McpEndpointRequired);
         if (!Uri.TryCreate(endpointText, UriKind.Absolute, out var endpoint))
         {
             throw InvalidField.Exception(
                 nameof(Endpoint),
-                "Streamable HTTP endpoint must be an absolute HTTPS URI.");
+                AgentText.McpEndpointNotAbsolute);
         }
 
         var isPlaintext = string.Equals(
@@ -705,16 +706,16 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         {
             throw InvalidField.Exception(
                 nameof(Endpoint),
-                "Streamable HTTP endpoint must use HTTPS; plaintext HTTP is allowed only for an exact loopback host.");
+                AgentText.McpEndpointNotHttps);
         }
 
         return new McpServerTransport.StreamableHttp(
             endpoint,
             [.. HttpHeaders.Select(binding => new McpServerHttpHeader(
-                Required(binding.Name, "HTTP header name"),
+                Required(binding.Name, AgentText.McpHeaderNameRequired),
                 new SecretRef(Required(
                     binding.SecretReference,
-                    "HTTP header secret reference"))))],
+                    AgentText.McpHeaderReferenceRequired))))],
             allowInsecureTransport: isPlaintext);
     }
 
@@ -724,19 +725,19 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         if (_original is null)
         {
             changes.Add(profile.Transport.Kind == McpServerTransportKind.Stdio
-                ? "Add a new local MCP server process"
-                : "Add a new remote Streamable HTTP MCP server");
+                ? AgentText.McpChangeAddLocal
+                : AgentText.McpChangeAddRemote);
         }
         else
         {
             if (!_original.IsTrusted)
             {
-                changes.Add("Trust this imported server");
+                changes.Add(AgentText.McpChangeTrustImported);
             }
 
             if (profile.Transport.Kind != _original.Transport.Kind)
             {
-                changes.Add("Change the MCP server transport");
+                changes.Add(AgentText.McpChangeTransport);
             }
             else if (profile.Transport is McpServerTransport.Stdio stdio
                      && _original.Transport is McpServerTransport.Stdio originalStdio)
@@ -751,7 +752,7 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
 
             if (profile.IsEnabled && !_original.IsEnabled)
             {
-                changes.Add("Enable this server");
+                changes.Add(AgentText.McpChangeEnable);
             }
 
             var addedTools = profile.EnabledTools
@@ -760,8 +761,8 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
             if (addedTools.Length > 0)
             {
                 changes.Add(addedTools.Length == 1
-                    ? $"Enable MCP tool “{addedTools[0]}”"
-                    : $"Enable {addedTools.Length} additional MCP tools");
+                    ? AgentText.McpChangeEnableTool(addedTools[0])
+                    : AgentText.McpChangeEnableTools(addedTools.Length));
             }
         }
 
@@ -771,18 +772,18 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
             profile.Name,
             profile.Transport.Kind,
             stdioTransport?.Executable ?? string.Empty,
-            stdioTransport?.WorkingDirectory ?? "The program's folder",
+            stdioTransport?.WorkingDirectory ?? AgentText.McpProgramFolder,
             httpTransport?.Endpoint.AbsoluteUri ?? string.Empty,
             httpTransport is null
-                ? "Local process"
+                ? AgentText.McpTransportSecurityLocal
                 : httpTransport.AllowInsecureTransport
-                    ? "Plaintext loopback · explicitly acknowledged"
-                    : "HTTPS · TLS required",
+                    ? AgentText.McpTransportSecurityPlaintext
+                    : AgentText.McpTransportSecurityTls,
             changes.AsReadOnly(),
             [.. (stdioTransport?.Arguments ?? [])
                 .Select((argument, index) => new McpServerTrustReviewEntry(
-                    $"Argument {index + 1}",
-                    argument.Length == 0 ? "(empty argument)" : argument))],
+                    AgentText.McpArgumentName(index + 1),
+                    argument.Length == 0 ? AgentText.McpEmptyArgument : argument))],
             [.. (stdioTransport?.Environment ?? [])
                 .Select(binding => CreateCredentialTrustReviewEntry(
                     profile.Id,
@@ -806,14 +807,14 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
                 original.Executable,
                 StringComparison.Ordinal))
         {
-            changes.Add("Change the executable");
+            changes.Add(AgentText.McpChangeExecutable);
         }
 
         if (!transport.Arguments.SequenceEqual(
                 original.Arguments,
                 StringComparer.Ordinal))
         {
-            changes.Add("Change the ordered argument list");
+            changes.Add(AgentText.McpChangeArguments);
         }
 
         if (!string.Equals(
@@ -821,12 +822,12 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
                 original.WorkingDirectory,
                 StringComparison.Ordinal))
         {
-            changes.Add("Change the working directory");
+            changes.Add(AgentText.McpChangeWorkingDirectory);
         }
 
         if (!transport.Environment.SequenceEqual(original.Environment))
         {
-            changes.Add("Change environment variables that use stored credentials");
+            changes.Add(AgentText.McpChangeEnvironment);
         }
     }
 
@@ -838,12 +839,12 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         if (transport.Endpoint != original.Endpoint
             || transport.AllowInsecureTransport != original.AllowInsecureTransport)
         {
-            changes.Add("Change the remote endpoint");
+            changes.Add(AgentText.McpChangeEndpoint);
         }
 
         if (!transport.Headers.SequenceEqual(original.Headers))
         {
-            changes.Add("Change HTTP headers that use stored credentials");
+            changes.Add(AgentText.McpChangeHeaders);
         }
     }
 
@@ -877,8 +878,8 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
             ? new McpServerCredentialTrustReviewEntry(
                 bindingName,
                 reference,
-                "Not found",
-                "Unavailable",
+                AgentText.McpCredentialNotFound,
+                CommonText.Unavailable,
                 McpServerCredentialReviewState.Missing)
             : new McpServerCredentialTrustReviewEntry(
                 bindingName,
@@ -989,12 +990,12 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
         }
     }
 
-    private static void EnsureRoom(int count, int maximum, string itemName)
+    private static void EnsureRoom(int count, int maximum, Func<long, string> limitMessage)
     {
         if (count >= maximum)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                $"An MCP server can't have more than {maximum} {itemName}. Remove one before adding another."));
+                limitMessage(maximum)));
         }
     }
 
@@ -1004,12 +1005,12 @@ public sealed class McpServerProfileEditorViewModel : ObservableObject
     /// </summary>
     private static string Required(
         string value,
-        string label,
+        string message,
         [CallerArgumentExpression(nameof(value))] string field = "")
     {
         if (string.IsNullOrWhiteSpace(value))
         {
-            throw InvalidField.Exception(field, $"{label} is required.");
+            throw InvalidField.Exception(field, message);
         }
 
         return value.Trim();

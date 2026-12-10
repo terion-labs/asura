@@ -10,6 +10,804 @@ public static partial class TerminalText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Terminal", typeof(TerminalText).Assembly);
 
+    /// <summary>AI agent announcements</summary>
+    public static string AgentAnnouncementsName => Catalog.Get(nameof(AgentAnnouncementsName));
+
+    /// <summary>{max, plural, other {Choose between 1 and # terminals from this workspace.}}</summary>
+    public static string AgentChooseTerminals(long max) => Catalog.Format(nameof(AgentChooseTerminals), MessageArgument.Of(max));
+
+    /// <summary>Active panel</summary>
+    public static string AgentScopeActivePanel => Catalog.Get(nameof(AgentScopeActivePanel));
+
+    /// <summary>Current tab</summary>
+    public static string AgentScopeCurrentTab => Catalog.Get(nameof(AgentScopeCurrentTab));
+
+    /// <summary>Selected terminals</summary>
+    public static string AgentScopeSelectedTerminals => Catalog.Get(nameof(AgentScopeSelectedTerminals));
+
+    /// <summary>The selected agent scope isn't available.</summary>
+    public static string AgentScopeUnavailable => Catalog.Get(nameof(AgentScopeUnavailable));
+
+    /// <summary>Workspace</summary>
+    public static string AgentScopeWorkspace => Catalog.Get(nameof(AgentScopeWorkspace));
+
+    /// <summary>Select at least one connected terminal before sending.</summary>
+    public static string AgentSelectAtLeastOne => Catalog.Get(nameof(AgentSelectAtLeastOne));
+
+    /// <summary>{max, plural, other {Select no more than # terminals.}}</summary>
+    public static string AgentSelectNoMore(long max) => Catalog.Format(nameof(AgentSelectNoMore), MessageArgument.Of(max));
+
+    /// <summary>{count, plural, other {# selected}}</summary>
+    public static string AgentSelectedCount(long count) => Catalog.Format(nameof(AgentSelectedCount), MessageArgument.Of(count));
+
+    /// <summary>A selected terminal is no longer connected. Review the selection before sending.</summary>
+    public static string AgentSelectionStale => Catalog.Get(nameof(AgentSelectionStale));
+
+    /// <summary>{count, plural, one {# terminal selected. The selection locks when the run starts.} other {# terminals selected. The selection locks when the run starts.}}</summary>
+    public static string AgentTerminalsSelected(long count) => Catalog.Format(nameof(AgentTerminalsSelected), MessageArgument.Of(count));
+
+    /// <summary>AI agent working in this panel</summary>
+    public static string AgentWorkingInPanel => Catalog.Get(nameof(AgentWorkingInPanel));
+
+    /// <summary>Black</summary>
+    public static string AnsiBlack => Catalog.Get(nameof(AnsiBlack));
+
+    /// <summary>Blue</summary>
+    public static string AnsiBlue => Catalog.Get(nameof(AnsiBlue));
+
+    /// <summary>Cyan</summary>
+    public static string AnsiCyan => Catalog.Get(nameof(AnsiCyan));
+
+    /// <summary>Green</summary>
+    public static string AnsiGreen => Catalog.Get(nameof(AnsiGreen));
+
+    /// <summary>Magenta</summary>
+    public static string AnsiMagenta => Catalog.Get(nameof(AnsiMagenta));
+
+    /// <summary>Red</summary>
+    public static string AnsiRed => Catalog.Get(nameof(AnsiRed));
+
+    /// <summary>White</summary>
+    public static string AnsiWhite => Catalog.Get(nameof(AnsiWhite));
+
+    /// <summary>Yellow</summary>
+    public static string AnsiYellow => Catalog.Get(nameof(AnsiYellow));
+
+    /// <summary>Enter the background color as six hexadecimal digits, such as #1E1E2E.</summary>
+    public static string BackgroundColorInvalid => Catalog.Get(nameof(BackgroundColorInvalid));
+
+    /// <summary>Blank line</summary>
+    public static string BlankLine => Catalog.Get(nameof(BlankLine));
+
+    /// <summary>Cancel Connection</summary>
+    public static string CancelConnection => Catalog.Get(nameof(CancelConnection));
+
+    /// <summary>Cancel Reconnect</summary>
+    public static string CancelReconnect => Catalog.Get(nameof(CancelReconnect));
+
+    /// <summary>The terminal remains disconnected. Retry when you are ready.</summary>
+    public static string CanceledDetail => Catalog.Get(nameof(CanceledDetail));
+
+    /// <summary>This terminal can’t clear its scrollback.</summary>
+    public static string CannotClearScrollback => Catalog.Get(nameof(CannotClearScrollback));
+
+    /// <summary>The selected terminal keymap no longer exists. Choose another keymap.</summary>
+    public static string CatalogKeymapMissing => Catalog.Get(nameof(CatalogKeymapMissing));
+
+    /// <summary>Choose a connection to start a terminal.</summary>
+    public static string ChooseConnectionToStart => Catalog.Get(nameof(ChooseConnectionToStart));
+
+    /// <summary>Choose a font.</summary>
+    public static string ChooseFont => Catalog.Get(nameof(ChooseFont));
+
+    /// <summary>Choose a saved connection from the selector to start this tab.</summary>
+    public static string ChooseSavedConnection => Catalog.Get(nameof(ChooseSavedConnection));
+
+    /// <summary>Allow</summary>
+    public static string ClipboardAllow => Catalog.Get(nameof(ClipboardAllow));
+
+    /// <summary>Deny</summary>
+    public static string ClipboardDeny => Catalog.Get(nameof(ClipboardDeny));
+
+    /// <summary>The clipboard is empty, or reading the clipboard is turned off for this terminal in Settings.</summary>
+    public static string ClipboardEmptyOrOff => Catalog.Get(nameof(ClipboardEmptyOrOff));
+
+    /// <summary>The running terminal program wants to replace the text on your clipboard.</summary>
+    public static string ClipboardWriteDetail => Catalog.Get(nameof(ClipboardWriteDetail));
+
+    /// <summary>Allow Clipboard Write?</summary>
+    public static string ClipboardWriteHeading => Catalog.Get(nameof(ClipboardWriteHeading));
+
+    /// <summary>Close the find bar ({key})</summary>
+    public static string CloseFindTip(string key) => Catalog.Format(nameof(CloseFindTip), MessageArgument.Of(key));
+
+    /// <summary>That command isn’t available in this version of Asura.</summary>
+    public static string CommandNotAvailable => Catalog.Get(nameof(CommandNotAvailable));
+
+    /// <summary>{command} isn’t available in a terminal yet.</summary>
+    public static string CommandNotInTerminal(string command) => Catalog.Format(nameof(CommandNotInTerminal), MessageArgument.Of(command));
+
+    /// <summary>Terminal command status</summary>
+    public static string CommandStatusName => Catalog.Get(nameof(CommandStatusName));
+
+    /// <summary>Configure the primary, compaction, and title models in AI settings.</summary>
+    public static string ConfigureAgentModels => Catalog.Get(nameof(ConfigureAgentModels));
+
+    /// <summary>The terminal session is live.</summary>
+    public static string ConnectedDetail => Catalog.Get(nameof(ConnectedDetail));
+
+    /// <summary>Connected</summary>
+    public static string ConnectedStatus => Catalog.Get(nameof(ConnectedStatus));
+
+    /// <summary>Connection canceled</summary>
+    public static string ConnectionCanceledStatus => Catalog.Get(nameof(ConnectionCanceledStatus));
+
+    /// <summary>Connection failed</summary>
+    public static string ConnectionFailedStatus => Catalog.Get(nameof(ConnectionFailedStatus));
+
+    /// <summary>Terminal connection failed</summary>
+    public static string ConnectionFailedTitle => Catalog.Get(nameof(ConnectionFailedTitle));
+
+    /// <summary>Connection unavailable</summary>
+    public static string ConnectionUnavailableStatus => Catalog.Get(nameof(ConnectionUnavailableStatus));
+
+    /// <summary>Container shell</summary>
+    public static string ContainerShellName => Catalog.Get(nameof(ContainerShellName));
+
+    /// <summary>Cleanup pending</summary>
+    public static string ContinuityCleanupPending => Catalog.Get(nameof(ContinuityCleanupPending));
+
+    /// <summary>The connection for this managed remote session is unavailable.</summary>
+    public static string ContinuityConnectionUnavailable => Catalog.Get(nameof(ContinuityConnectionUnavailable));
+
+    /// <summary>Detached or active</summary>
+    public static string ContinuityDetachedOrActive => Catalog.Get(nameof(ContinuityDetachedOrActive));
+
+    /// <summary>Continuity enabled</summary>
+    public static string ContinuityEnabled => Catalog.Get(nameof(ContinuityEnabled));
+
+    /// <summary>Asura couldn't load the terminal continuity settings. Close Settings and open it again.</summary>
+    public static string ContinuityLoadFailed => Catalog.Get(nameof(ContinuityLoadFailed));
+
+    /// <summary>Asura couldn't save the terminal continuity settings. Try again.</summary>
+    public static string ContinuitySaveFailed => Catalog.Get(nameof(ContinuitySaveFailed));
+
+    /// <summary>Terminal continuity unavailable</summary>
+    public static string ContinuityUnavailable => Catalog.Get(nameof(ContinuityUnavailable));
+
+    /// <summary>{count, plural, other {# ANSI colors are below 4.5:1 against the background}}</summary>
+    public static string ContrastAnsi(long count) => Catalog.Format(nameof(ContrastAnsi), MessageArgument.Of(count));
+
+    /// <summary>cursor is {ratio}:1; 3:1 is recommended</summary>
+    public static string ContrastCursor(string ratio) => Catalog.Format(nameof(ContrastCursor), MessageArgument.Of(ratio));
+
+    /// <summary>selected text is {ratio}:1; 4.5:1 is recommended</summary>
+    public static string ContrastSelectedText(string ratio) => Catalog.Format(nameof(ContrastSelectedText), MessageArgument.Of(ratio));
+
+    /// <summary>selection edge is {ratio}:1; 3:1 is recommended</summary>
+    public static string ContrastSelectionEdge(string ratio) => Catalog.Format(nameof(ContrastSelectionEdge), MessageArgument.Of(ratio));
+
+    /// <summary>text is {ratio}:1; 4.5:1 is recommended</summary>
+    public static string ContrastText(string ratio) => Catalog.Format(nameof(ContrastText), MessageArgument.Of(ratio));
+
+    /// <summary>Contrast warning: {warnings}.</summary>
+    public static string ContrastWarning(string warnings) => Catalog.Format(nameof(ContrastWarning), MessageArgument.Of(warnings));
+
+    /// <summary>Copied</summary>
+    public static string Copied => Catalog.Get(nameof(Copied));
+
+    /// <summary>Copy mode: {up} {down} move  ·  {selectUp} {selectDown} select lines  ·  {copyKey} copies  ·  {exitKey} exits</summary>
+    public static string CopyModeHint(string up, string down, string selectUp, string selectDown, string copyKey, string exitKey) => Catalog.Format(nameof(CopyModeHint), MessageArgument.Of(up), MessageArgument.Of(down), MessageArgument.Of(selectUp), MessageArgument.Of(selectDown), MessageArgument.Of(copyKey), MessageArgument.Of(exitKey));
+
+    /// <summary>Copy mode off</summary>
+    public static string CopyModeOff => Catalog.Get(nameof(CopyModeOff));
+
+    /// <summary>Copy mode. {line}</summary>
+    public static string CopyModeOn(string line) => Catalog.Format(nameof(CopyModeOn), MessageArgument.Of(line));
+
+    /// <summary>Copying to the clipboard is turned off for this terminal in Settings.</summary>
+    public static string CopyTurnedOff => Catalog.Get(nameof(CopyTurnedOff));
+
+    /// <summary>Credential delivery unavailable</summary>
+    public static string CredentialDeliveryUnavailable => Catalog.Get(nameof(CredentialDeliveryUnavailable));
+
+    /// <summary>The saved password is ready, but this version of Asura can't pass it to an SSH terminal without exposing it. Testing the connection in Settings still signs in with it.</summary>
+    public static string CredentialDeliveryUnavailableDetail => Catalog.Get(nameof(CredentialDeliveryUnavailableDetail));
+
+    /// <summary>Enter the cursor color as six hexadecimal digits, such as #1E1E2E.</summary>
+    public static string CursorColorInvalid => Catalog.Get(nameof(CursorColorInvalid));
+
+    /// <summary>Hide the panel with its global shortcut, {closeKey}, or Escape.</summary>
+    public static string DismissWithEscape(string closeKey) => Catalog.Format(nameof(DismissWithEscape), MessageArgument.Of(closeKey));
+
+    /// <summary>Hide the panel with its global shortcut or {closeKey}. Escape goes to the terminal.</summary>
+    public static string DismissWithoutEscape(string closeKey) => Catalog.Format(nameof(DismissWithoutEscape), MessageArgument.Of(closeKey));
+
+    /// <summary>Active window</summary>
+    public static string DisplayActiveWindow => Catalog.Get(nameof(DisplayActiveWindow));
+
+    /// <summary>Asura window</summary>
+    public static string DisplayAsuraWindow => Catalog.Get(nameof(DisplayAsuraWindow));
+
+    /// <summary>Primary display</summary>
+    public static string DisplayPrimary => Catalog.Get(nameof(DisplayPrimary));
+
+    /// <summary>Find in terminal</summary>
+    public static string FindInTerminalName => Catalog.Get(nameof(FindInTerminalName));
+
+    /// <summary>Match {ordinal, number} of {count, number}</summary>
+    public static string FindMatchOrdinal(long ordinal, long count) => Catalog.Format(nameof(FindMatchOrdinal), MessageArgument.Of(ordinal), MessageArgument.Of(count));
+
+    /// <summary>Match {ordinal, number} of {count, number} (search truncated)</summary>
+    public static string FindMatchOrdinalTruncated(long ordinal, long count) => Catalog.Format(nameof(FindMatchOrdinalTruncated), MessageArgument.Of(ordinal), MessageArgument.Of(count));
+
+    /// <summary>Next match ({key} or {returnKey})</summary>
+    public static string FindNextTip(string key, string returnKey) => Catalog.Format(nameof(FindNextTip), MessageArgument.Of(key), MessageArgument.Of(returnKey));
+
+    /// <summary>No matches</summary>
+    public static string FindNoMatches => Catalog.Get(nameof(FindNoMatches));
+
+    /// <summary>No matches in the part searched</summary>
+    public static string FindNoMatchesInPart => Catalog.Get(nameof(FindNoMatchesInPart));
+
+    /// <summary>Find isn’t available for this terminal.</summary>
+    public static string FindNotAvailable => Catalog.Get(nameof(FindNotAvailable));
+
+    /// <summary>Previous match ({key} or {returnKey})</summary>
+    public static string FindPreviousTip(string key, string returnKey) => Catalog.Format(nameof(FindPreviousTip), MessageArgument.Of(key), MessageArgument.Of(returnKey));
+
+    /// <summary>Find is limited to {count, plural, other {# characters}}.</summary>
+    public static string FindQueryTooLong(long count) => Catalog.Format(nameof(FindQueryTooLong), MessageArgument.Of(count));
+
+    /// <summary>Find result</summary>
+    public static string FindResultName => Catalog.Get(nameof(FindResultName));
+
+    /// <summary>Searching…</summary>
+    public static string FindSearching => Catalog.Get(nameof(FindSearching));
+
+    /// <summary>Find is unavailable for this terminal.</summary>
+    public static string FindUnavailable => Catalog.Get(nameof(FindUnavailable));
+
+    /// <summary>Find</summary>
+    public static string FindWatermark => Catalog.Get(nameof(FindWatermark));
+
+    /// <summary>A font name must fit on one line. Choose the font again.</summary>
+    public static string FontNameOneLine => Catalog.Get(nameof(FontNameOneLine));
+
+    /// <summary>Choose a font size from 6 to 96 points.</summary>
+    public static string FontSizeRange => Catalog.Get(nameof(FontSizeRange));
+
+    /// <summary>Hide Quick Terminal</summary>
+    public static string HideQuickTerminal => Catalog.Get(nameof(HideQuickTerminal));
+
+    /// <summary>Terminal input and output for the active panel. Terminal status changes are announced politely.</summary>
+    public static string InteractiveTerminalHelp => Catalog.Get(nameof(InteractiveTerminalHelp));
+
+    /// <summary>Interactive terminal</summary>
+    public static string InteractiveTerminalName => Catalog.Get(nameof(InteractiveTerminalName));
+
+    /// <summary>That key sequence isn’t assigned to a command.</summary>
+    public static string KeySequenceUnassigned => Catalog.Get(nameof(KeySequenceUnassigned));
+
+    /// <summary>{name} (missing)</summary>
+    public static string KeymapMissing(string name) => Catalog.Format(nameof(KeymapMissing), MessageArgument.Of(name));
+
+    /// <summary>Leave copy mode to type or paste into the terminal.</summary>
+    public static string LeaveCopyModeToType => Catalog.Get(nameof(LeaveCopyModeToType));
+
+    /// <summary>Choose a line height from 0.8 to 3.</summary>
+    public static string LineHeightRange => Catalog.Get(nameof(LineHeightRange));
+
+    /// <summary>Link address</summary>
+    public static string LinkAddressName => Catalog.Get(nameof(LinkAddressName));
+
+    /// <summary>Clear Scrollback</summary>
+    public static string MenuClearScrollback => Catalog.Get(nameof(MenuClearScrollback));
+
+    /// <summary>Find…</summary>
+    public static string MenuFind => Catalog.Get(nameof(MenuFind));
+
+    /// <summary>Split Down</summary>
+    public static string MenuSplitDown => Catalog.Get(nameof(MenuSplitDown));
+
+    /// <summary>Split Right</summary>
+    public static string MenuSplitRight => Catalog.Get(nameof(MenuSplitRight));
+
+    /// <summary>ms</summary>
+    public static string MillisecondsUnit => Catalog.Get(nameof(MillisecondsUnit));
+
+    /// <summary>The remote multiplexer session had already ended.</summary>
+    public static string MultiplexerAlreadyEnded => Catalog.Get(nameof(MultiplexerAlreadyEnded));
+
+    /// <summary>Only SSH terminals can host managed multiplexer sessions.</summary>
+    public static string MultiplexerSshOnly => Catalog.Get(nameof(MultiplexerSshOnly));
+
+    /// <summary>The remote multiplexer session was terminated.</summary>
+    public static string MultiplexerTerminated => Catalog.Get(nameof(MultiplexerTerminated));
+
+    /// <summary>The remote session could not be reached. Cleanup will be retried from Managed remote sessions.</summary>
+    public static string MultiplexerUnreachable => Catalog.Get(nameof(MultiplexerUnreachable));
+
+    /// <summary>{count, plural, one {# new line, ending with: {text}} other {# new lines, ending with: {text}}}</summary>
+    public static string NewLinesEndingWith(long count, string text) => Catalog.Format(nameof(NewLinesEndingWith), MessageArgument.Of(count), MessageArgument.Of(text));
+
+    /// <summary>Next match</summary>
+    public static string NextMatch => Catalog.Get(nameof(NextMatch));
+
+    /// <summary>No connected terminal sessions are available in Quick Terminal.</summary>
+    public static string NoConnectedTerminals => Catalog.Get(nameof(NoConnectedTerminals));
+
+    /// <summary>No connection</summary>
+    public static string NoConnection => Catalog.Get(nameof(NoConnection));
+
+    /// <summary>No terminal profile is available to edit.</summary>
+    public static string NoProfileToEdit => Catalog.Get(nameof(NoProfileToEdit));
+
+    /// <summary>No terminal text is selected.</summary>
+    public static string NoSelection => Catalog.Get(nameof(NoSelection));
+
+    /// <summary>No terminal text is selected. Hold Shift while dragging when the running app handles the mouse.</summary>
+    public static string NoSelectionMouse => Catalog.Get(nameof(NoSelectionMouse));
+
+    /// <summary>The terminal isn’t ready to select text yet.</summary>
+    public static string NotReadyToSelect => Catalog.Get(nameof(NotReadyToSelect));
+
+    /// <summary>Nothing to copy</summary>
+    public static string NothingToCopy => Catalog.Get(nameof(NothingToCopy));
+
+    /// <summary>Open link</summary>
+    public static string OpenLinkName => Catalog.Get(nameof(OpenLinkName));
+
+    /// <summary>Open this link?</summary>
+    public static string OpenLinkPrompt => Catalog.Get(nameof(OpenLinkPrompt));
+
+    /// <summary>Open a terminal before sending a request to the agent.</summary>
+    public static string OpenTerminalBeforeAgent => Catalog.Get(nameof(OpenTerminalBeforeAgent));
+
+    /// <summary>Terminal output</summary>
+    public static string OutputName => Catalog.Get(nameof(OutputName));
+
+    /// <summary>Terminal output is read-only. Type to send input to the session.</summary>
+    public static string OutputReadOnly => Catalog.Get(nameof(OutputReadOnly));
+
+    /// <summary>Enter valid six-digit RGB values before this palette can be saved.</summary>
+    public static string PaletteInvalid => Catalog.Get(nameof(PaletteInvalid));
+
+    /// <summary>Terminal session: {status}</summary>
+    public static string PanelStatusDescription(string status) => Catalog.Format(nameof(PanelStatusDescription), MessageArgument.Of(status));
+
+    /// <summary>Pin to the Quick Terminal layout</summary>
+    public static string PinAgentPanel => Catalog.Get(nameof(PinAgentPanel));
+
+    /// <summary>The connection plan is ready.</summary>
+    public static string PlanReadyDetail => Catalog.Get(nameof(PlanReadyDetail));
+
+    /// <summary>Platform defaults</summary>
+    public static string PlatformDefaults => Catalog.Get(nameof(PlatformDefaults));
+
+    /// <summary>Asura couldn't prepare the connection. Try again.</summary>
+    public static string PrepareFailedDetail => Catalog.Get(nameof(PrepareFailedDetail));
+
+    /// <summary>Preparing the connection…</summary>
+    public static string PreparingConnection => Catalog.Get(nameof(PreparingConnection));
+
+    /// <summary>Preparing connection</summary>
+    public static string PreparingConnectionStatus => Catalog.Get(nameof(PreparingConnectionStatus));
+
+    /// <summary>Preparing Quick Terminal</summary>
+    public static string PreparingQuickTerminal => Catalog.Get(nameof(PreparingQuickTerminal));
+
+    /// <summary>Previous match</summary>
+    public static string PreviousMatch => Catalog.Get(nameof(PreviousMatch));
+
+    /// <summary>Proceed Without Continuity</summary>
+    public static string ProceedWithoutContinuity => Catalog.Get(nameof(ProceedWithoutContinuity));
+
+    /// <summary>Asura couldn't save the terminal profile with these settings. Check the font, sizes, and colors, then try again.</summary>
+    public static string ProfileSaveRefused => Catalog.Get(nameof(ProfileSaveRefused));
+
+    /// <summary>Preparing terminal</summary>
+    public static string ProgressBuildingLaunchPlan => Catalog.Get(nameof(ProgressBuildingLaunchPlan));
+
+    /// <summary>Connection prepared</summary>
+    public static string ProgressCompleted => Catalog.Get(nameof(ProgressCompleted));
+
+    /// <summary>Testing endpoint</summary>
+    public static string ProgressProbingEndpoint => Catalog.Get(nameof(ProgressProbingEndpoint));
+
+    /// <summary>Validating connection</summary>
+    public static string ProgressValidatingProfile => Catalog.Get(nameof(ProgressValidatingProfile));
+
+    /// <summary>Quick Terminal</summary>
+    public static string QuickTerminal => Catalog.Get(nameof(QuickTerminal));
+
+    /// <summary>The shortcut that shows or hides Quick Terminal from any app.</summary>
+    public static string QuickTerminalActivationDescription => Catalog.Get(nameof(QuickTerminalActivationDescription));
+
+    /// <summary>Activation</summary>
+    public static string QuickTerminalActivationHeading => Catalog.Get(nameof(QuickTerminalActivationHeading));
+
+    /// <summary>Slide the panel in and out instead of snapping.</summary>
+    public static string QuickTerminalAnimateDescription => Catalog.Get(nameof(QuickTerminalAnimateDescription));
+
+    /// <summary>Animate the drop-down</summary>
+    public static string QuickTerminalAnimateLabel => Catalog.Get(nameof(QuickTerminalAnimateLabel));
+
+    /// <summary>Animate Quick Terminal</summary>
+    public static string QuickTerminalAnimateName => Catalog.Get(nameof(QuickTerminalAnimateName));
+
+    /// <summary>Slide duration in milliseconds when motion is enabled.</summary>
+    public static string QuickTerminalAnimationDurationDescription => Catalog.Get(nameof(QuickTerminalAnimationDurationDescription));
+
+    /// <summary>Animation duration</summary>
+    public static string QuickTerminalAnimationDurationLabel => Catalog.Get(nameof(QuickTerminalAnimationDurationLabel));
+
+    /// <summary>Quick Terminal animation duration</summary>
+    public static string QuickTerminalAnimationDurationName => Catalog.Get(nameof(QuickTerminalAnimationDurationName));
+
+    /// <summary>How much of the desktop shows through Quick Terminal.</summary>
+    public static string QuickTerminalBackgroundDescription => Catalog.Get(nameof(QuickTerminalBackgroundDescription));
+
+    /// <summary>Background</summary>
+    public static string QuickTerminalBackgroundHeading => Catalog.Get(nameof(QuickTerminalBackgroundHeading));
+
+    /// <summary>Some platforms expose only on/off blur, so Asura applies the stored radius at the nearest supported level.</summary>
+    public static string QuickTerminalBlurNote => Catalog.Get(nameof(QuickTerminalBlurNote));
+
+    /// <summary>Asura couldn't connect Quick Terminal. Check its connection in Settings, then try again.</summary>
+    public static string QuickTerminalConnectFailed => Catalog.Get(nameof(QuickTerminalConnectFailed));
+
+    /// <summary>Choose which display receives the panel and how much of its working area it covers.</summary>
+    public static string QuickTerminalDisplayDescription => Catalog.Get(nameof(QuickTerminalDisplayDescription));
+
+    /// <summary>Display &amp; size</summary>
+    public static string QuickTerminalDisplayHeading => Catalog.Get(nameof(QuickTerminalDisplayHeading));
+
+    /// <summary>Quick Terminal display</summary>
+    public static string QuickTerminalDisplayName => Catalog.Get(nameof(QuickTerminalDisplayName));
+
+    /// <summary>Escape hides Quick Terminal</summary>
+    public static string QuickTerminalEscapeHides => Catalog.Get(nameof(QuickTerminalEscapeHides));
+
+    /// <summary>Dismiss the panel with Escape. When off, Escape reaches the program in the terminal, such as vim or less.</summary>
+    public static string QuickTerminalEscapeHidesDescription => Catalog.Get(nameof(QuickTerminalEscapeHidesDescription));
+
+    /// <summary>Global shortcut</summary>
+    public static string QuickTerminalGlobalShortcutLabel => Catalog.Get(nameof(QuickTerminalGlobalShortcutLabel));
+
+    /// <summary>Quick Terminal global shortcut</summary>
+    public static string QuickTerminalGlobalShortcutName => Catalog.Get(nameof(QuickTerminalGlobalShortcutName));
+
+    /// <summary>Percentage of the selected display's working area.</summary>
+    public static string QuickTerminalHeightDescription => Catalog.Get(nameof(QuickTerminalHeightDescription));
+
+    /// <summary>Panel height</summary>
+    public static string QuickTerminalHeightLabel => Catalog.Get(nameof(QuickTerminalHeightLabel));
+
+    /// <summary>Quick Terminal panel height</summary>
+    public static string QuickTerminalHeightName => Catalog.Get(nameof(QuickTerminalHeightName));
+
+    /// <summary>Dismiss the panel when focus moves to another application.</summary>
+    public static string QuickTerminalHideOnFocusLossDescription => Catalog.Get(nameof(QuickTerminalHideOnFocusLossDescription));
+
+    /// <summary>Hide on focus loss</summary>
+    public static string QuickTerminalHideOnFocusLossLabel => Catalog.Get(nameof(QuickTerminalHideOnFocusLossLabel));
+
+    /// <summary>Hide Quick Terminal on focus loss</summary>
+    public static string QuickTerminalHideOnFocusLossName => Catalog.Get(nameof(QuickTerminalHideOnFocusLossName));
+
+    /// <summary>Retain the terminal and scrollback between openings. Turning this off starts a fresh shell next time.</summary>
+    public static string QuickTerminalKeepSessionDescription => Catalog.Get(nameof(QuickTerminalKeepSessionDescription));
+
+    /// <summary>Keep terminal session</summary>
+    public static string QuickTerminalKeepSessionLabel => Catalog.Get(nameof(QuickTerminalKeepSessionLabel));
+
+    /// <summary>Keep Quick Terminal session</summary>
+    public static string QuickTerminalKeepSessionName => Catalog.Get(nameof(QuickTerminalKeepSessionName));
+
+    /// <summary>Control how the panel enters, leaves, and retains its terminal session.</summary>
+    public static string QuickTerminalMotionDescription => Catalog.Get(nameof(QuickTerminalMotionDescription));
+
+    /// <summary>Motion &amp; behavior</summary>
+    public static string QuickTerminalMotionHeading => Catalog.Get(nameof(QuickTerminalMotionHeading));
+
+    /// <summary>Opacity of the terminal backdrop; text, cursor, and controls stay crisp.</summary>
+    public static string QuickTerminalOpacityDescription => Catalog.Get(nameof(QuickTerminalOpacityDescription));
+
+    /// <summary>Background opacity</summary>
+    public static string QuickTerminalOpacityLabel => Catalog.Get(nameof(QuickTerminalOpacityLabel));
+
+    /// <summary>Quick Terminal background opacity</summary>
+    public static string QuickTerminalOpacityName => Catalog.Get(nameof(QuickTerminalOpacityName));
+
+    /// <summary>A global drop-down terminal that stays one keystroke away. Configure where it appears and how it behaves.</summary>
+    public static string QuickTerminalPageDescription => Catalog.Get(nameof(QuickTerminalPageDescription));
+
+    /// <summary>Disable slide animation even when animation is enabled.</summary>
+    public static string QuickTerminalReduceMotionDescription => Catalog.Get(nameof(QuickTerminalReduceMotionDescription));
+
+    /// <summary>Reduce motion</summary>
+    public static string QuickTerminalReduceMotionLabel => Catalog.Get(nameof(QuickTerminalReduceMotionLabel));
+
+    /// <summary>Reduce Quick Terminal motion</summary>
+    public static string QuickTerminalReduceMotionName => Catalog.Get(nameof(QuickTerminalReduceMotionName));
+
+    /// <summary>Reopen Quick Terminal tabs and their connections when Asura starts, like main-window session restore.</summary>
+    public static string QuickTerminalRestoreOnStartDescription => Catalog.Get(nameof(QuickTerminalRestoreOnStartDescription));
+
+    /// <summary>Restore on start</summary>
+    public static string QuickTerminalRestoreOnStartLabel => Catalog.Get(nameof(QuickTerminalRestoreOnStartLabel));
+
+    /// <summary>Restore Quick Terminal on start</summary>
+    public static string QuickTerminalRestoreOnStartName => Catalog.Get(nameof(QuickTerminalRestoreOnStartName));
+
+    /// <summary>Asura couldn't save the Quick Terminal settings. Check the shortcut, height, and opacity, then try again.</summary>
+    public static string QuickTerminalSaveRefused => Catalog.Get(nameof(QuickTerminalSaveRefused));
+
+    /// <summary>Quick Terminal settings are unavailable.</summary>
+    public static string QuickTerminalSettingsUnavailable => Catalog.Get(nameof(QuickTerminalSettingsUnavailable));
+
+    /// <summary>Active window follows whichever app is in front, or Asura where that isn’t possible. Asura window follows Asura. Primary display always uses the main display.</summary>
+    public static string QuickTerminalShowOnDisplayDescription => Catalog.Get(nameof(QuickTerminalShowOnDisplayDescription));
+
+    /// <summary>Show on display</summary>
+    public static string QuickTerminalShowOnDisplayLabel => Catalog.Get(nameof(QuickTerminalShowOnDisplayLabel));
+
+    /// <summary>Quick Terminal couldn't start. Hide it, then show it again.</summary>
+    public static string QuickTerminalStartFailed => Catalog.Get(nameof(QuickTerminalStartFailed));
+
+    /// <summary>Quick Terminal tabs</summary>
+    public static string QuickTerminalTabsName => Catalog.Get(nameof(QuickTerminalTabsName));
+
+    /// <summary>Whether the terminal sits on the platform's own material, so the desktop shows through it. The amount of blur is the platform's to decide.</summary>
+    public static string QuickTerminalTranslucencyDescription => Catalog.Get(nameof(QuickTerminalTranslucencyDescription));
+
+    /// <summary>Translucency</summary>
+    public static string QuickTerminalTranslucencyLabel => Catalog.Get(nameof(QuickTerminalTranslucencyLabel));
+
+    /// <summary>Quick Terminal translucency</summary>
+    public static string QuickTerminalTranslucencyName => Catalog.Get(nameof(QuickTerminalTranslucencyName));
+
+    /// <summary>Quick Terminal unavailable</summary>
+    public static string QuickTerminalUnavailable => Catalog.Get(nameof(QuickTerminalUnavailable));
+
+    /// <summary>Reconnect {attempt}/{maximum} in progress</summary>
+    public static string ReconnectAttempting(string attempt, string maximum) => Catalog.Format(nameof(ReconnectAttempting), MessageArgument.Of(attempt), MessageArgument.Of(maximum));
+
+    /// <summary>Automatic reconnect canceled</summary>
+    public static string ReconnectCanceled => Catalog.Get(nameof(ReconnectCanceled));
+
+    /// <summary>Reconnect canceled</summary>
+    public static string ReconnectCanceledStatus => Catalog.Get(nameof(ReconnectCanceledStatus));
+
+    /// <summary>Connection restored</summary>
+    public static string ReconnectConnected => Catalog.Get(nameof(ReconnectConnected));
+
+    /// <summary>Automatic reconnect attempts exhausted</summary>
+    public static string ReconnectExhausted => Catalog.Get(nameof(ReconnectExhausted));
+
+    /// <summary>Automatic reconnect attempts were exhausted.</summary>
+    public static string ReconnectExhaustedDetail => Catalog.Get(nameof(ReconnectExhaustedDetail));
+
+    /// <summary>Reconnect {attempt}/{maximum} in {seconds}s</summary>
+    public static string ReconnectWaiting(string attempt, string maximum, string seconds) => Catalog.Format(nameof(ReconnectWaiting), MessageArgument.Of(attempt), MessageArgument.Of(maximum), MessageArgument.Of(seconds));
+
+    /// <summary>Waiting for the reconnected terminal</summary>
+    public static string ReconnectWaitingForSession => Catalog.Get(nameof(ReconnectWaitingForSession));
+
+    /// <summary>Record Quick Terminal global shortcut</summary>
+    public static string RecordQuickTerminalShortcutName => Catalog.Get(nameof(RecordQuickTerminalShortcutName));
+
+    /// <summary>Record…</summary>
+    public static string RecordShortcut => Catalog.Get(nameof(RecordShortcut));
+
+    /// <summary>Install the program this connection needs, then try again.</summary>
+    public static string RecoveryInstallRuntime => Catalog.Get(nameof(RecoveryInstallRuntime));
+
+    /// <summary>Proceed without continuity to open a plain terminal and install tmux or GNU Screen on the remote host. Then open a new terminal to use continuity. Proceed without continuity applies only to this tab. Your workspace setting stays unchanged.</summary>
+    public static string RecoveryMultiplexerMissing => Catalog.Get(nameof(RecoveryMultiplexerMissing));
+
+    /// <summary>Check the sign-in settings for this connection, then try again.</summary>
+    public static string RecoveryProvideAuthentication => Catalog.Get(nameof(RecoveryProvideAuthentication));
+
+    /// <summary>Edit the connection to choose a running container.</summary>
+    public static string RecoverySelectContainer => Catalog.Get(nameof(RecoverySelectContainer));
+
+    /// <summary>Edit the connection to choose an installed WSL distribution.</summary>
+    public static string RecoverySelectDistribution => Catalog.Get(nameof(RecoverySelectDistribution));
+
+    /// <summary>To start a fresh session, close this failed tab and reopen the connection. Proceed without continuity applies only to this tab. Your workspace setting stays unchanged.</summary>
+    public static string RecoverySessionMissing => Catalog.Get(nameof(RecoverySessionMissing));
+
+    /// <summary>Resize Quick Terminal</summary>
+    public static string ResizeQuickTerminalName => Catalog.Get(nameof(ResizeQuickTerminalName));
+
+    /// <summary>Drag to resize Quick Terminal</summary>
+    public static string ResizeQuickTerminalTooltip => Catalog.Get(nameof(ResizeQuickTerminalTooltip));
+
+    /// <summary>The restored connection is no longer available. Choose another connection.</summary>
+    public static string RestoredConnectionGone => Catalog.Get(nameof(RestoredConnectionGone));
+
+    /// <summary>Retry Connection</summary>
+    public static string RetryConnection => Catalog.Get(nameof(RetryConnection));
+
+    /// <summary>Saved terminal session unavailable</summary>
+    public static string SavedSessionUnavailable => Catalog.Get(nameof(SavedSessionUnavailable));
+
+    /// <summary>Choose a scrollback length from 0 to 10,000,000 lines.</summary>
+    public static string ScrollbackRange => Catalog.Get(nameof(ScrollbackRange));
+
+    /// <summary>This connection requires secret delivery, which is unavailable until the secure credential broker is installed.</summary>
+    public static string SecretBrokerRequired => Catalog.Get(nameof(SecretBrokerRequired));
+
+    /// <summary>Enter the selection color as six hexadecimal digits, such as #1E1E2E.</summary>
+    public static string SelectionColorInvalid => Catalog.Get(nameof(SelectionColorInvalid));
+
+    /// <summary>Terminal session closed.</summary>
+    public static string SessionClosedStatus => Catalog.Get(nameof(SessionClosedStatus));
+
+    /// <summary>Session ended</summary>
+    public static string SessionEndedStatus => Catalog.Get(nameof(SessionEndedStatus));
+
+    /// <summary>Asura couldn’t send input to this terminal. If it doesn’t reconnect, close the tab and open a new terminal.</summary>
+    public static string SessionInputFailed => Catalog.Get(nameof(SessionInputFailed));
+
+    /// <summary>The terminal session is closed.</summary>
+    public static string SessionIsClosed => Catalog.Get(nameof(SessionIsClosed));
+
+    /// <summary>Asura stopped receiving output from this terminal. If it doesn’t reconnect, close the tab and open a new terminal.</summary>
+    public static string SessionOutputFailed => Catalog.Get(nameof(SessionOutputFailed));
+
+    /// <summary>The SSH session ended.</summary>
+    public static string SessionSshEnded => Catalog.Get(nameof(SessionSshEnded));
+
+    /// <summary>The SSH session ended normally.</summary>
+    public static string SessionSshEndedNormally => Catalog.Get(nameof(SessionSshEndedNormally));
+
+    /// <summary>The OpenSSH process exited.</summary>
+    public static string SessionSshExited => Catalog.Get(nameof(SessionSshExited));
+
+    /// <summary>The OpenSSH process exited with code {code}.</summary>
+    public static string SessionSshExitedWithCode(string code) => Catalog.Format(nameof(SessionSshExitedWithCode), MessageArgument.Of(code));
+
+    /// <summary>The terminal process exited.</summary>
+    public static string SessionTerminalExited => Catalog.Get(nameof(SessionTerminalExited));
+
+    /// <summary>The terminal process exited with code {code}.</summary>
+    public static string SessionTerminalExitedWithCode(string code) => Catalog.Format(nameof(SessionTerminalExitedWithCode), MessageArgument.Of(code));
+
+    /// <summary>Global Quick Terminal shortcuts are not available on this desktop backend.</summary>
+    public static string ShortcutBackendUnsupported => Catalog.Get(nameof(ShortcutBackendUnsupported));
+
+    /// <summary>Enter a shortcut for Quick Terminal, for example {example}.</summary>
+    public static string ShortcutEmpty(string example) => Catalog.Format(nameof(ShortcutEmpty), MessageArgument.Of(example));
+
+    /// <summary>Another app already uses this shortcut.</summary>
+    public static string ShortcutInUse => Catalog.Get(nameof(ShortcutInUse));
+
+    /// <summary>Use at least one modifier with the key, for example {example}.</summary>
+    public static string ShortcutNeedsModifier(string example) => Catalog.Format(nameof(ShortcutNeedsModifier), MessageArgument.Of(example));
+
+    /// <summary>Shortcut registration hasn't been checked yet.</summary>
+    public static string ShortcutNotChecked => Catalog.Get(nameof(ShortcutNotChecked));
+
+    /// <summary>The shortcut couldn’t be passed to the terminal safely.</summary>
+    public static string ShortcutNotPassed => Catalog.Get(nameof(ShortcutNotPassed));
+
+    /// <summary>Waiting for the rest of the terminal shortcut.</summary>
+    public static string ShortcutPending => Catalog.Get(nameof(ShortcutPending));
+
+    /// <summary>{shortcut} is registered globally.</summary>
+    public static string ShortcutRegistered(string shortcut) => Catalog.Format(nameof(ShortcutRegistered), MessageArgument.Of(shortcut));
+
+    /// <summary>Asura couldn't set {shortcut} as the global shortcut. {reason} Quick Terminal has no global shortcut until you choose another one. Meanwhile, show it from the View menu.</summary>
+    public static string ShortcutRegistrationFailed(string shortcut, string reason) => Catalog.Format(nameof(ShortcutRegistrationFailed), MessageArgument.Of(shortcut), MessageArgument.Of(reason));
+
+    /// <summary>{shortcut} is Asura's menu shortcut for {owner}. A global shortcut takes it from the menu, so choose another shortcut.</summary>
+    public static string ShortcutReservedByMenu(string shortcut, string owner) => Catalog.Format(nameof(ShortcutReservedByMenu), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
+
+    /// <summary>{shortcut} is reserved by macOS for {owner}. A global shortcut takes it from every app, so choose another shortcut.</summary>
+    public static string ShortcutReservedBySystem(string shortcut, string owner) => Catalog.Format(nameof(ShortcutReservedBySystem), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
+
+    /// <summary>The shortcut timed out and couldn’t be passed to the terminal safely.</summary>
+    public static string ShortcutTimedOut => Catalog.Get(nameof(ShortcutTimedOut));
+
+    /// <summary>Enter one key with at least one modifier, for example {example}.</summary>
+    public static string ShortcutUnreadable(string example) => Catalog.Format(nameof(ShortcutUnreadable), MessageArgument.Of(example));
+
+    /// <summary>Global Quick Terminal shortcuts require an X11 session; this Wayland compositor does not expose a safe global-shortcut protocol to Asura.</summary>
+    public static string ShortcutWaylandUnsupported => Catalog.Get(nameof(ShortcutWaylandUnsupported));
+
+    /// <summary>Windows can't use this shortcut as a global shortcut. Choose another one.</summary>
+    public static string ShortcutWindowsNotGlobal => Catalog.Get(nameof(ShortcutWindowsNotGlobal));
+
+    /// <summary>Windows didn't accept this shortcut. Choose another one.</summary>
+    public static string ShortcutWindowsRejected => Catalog.Get(nameof(ShortcutWindowsRejected));
+
+    /// <summary>Windows didn't accept this shortcut. Try again, or choose another one.</summary>
+    public static string ShortcutWindowsRejectedRetry => Catalog.Get(nameof(ShortcutWindowsRejectedRetry));
+
+    /// <summary>Global Quick Terminal shortcuts require an accessible X11 DISPLAY.</summary>
+    public static string ShortcutX11DisplayUnavailable => Catalog.Get(nameof(ShortcutX11DisplayUnavailable));
+
+    /// <summary>The window system can't use this shortcut as a global shortcut. Choose another one.</summary>
+    public static string ShortcutX11NotGlobal => Catalog.Get(nameof(ShortcutX11NotGlobal));
+
+    /// <summary>The window system didn't accept this shortcut. Choose another one.</summary>
+    public static string ShortcutX11Rejected => Catalog.Get(nameof(ShortcutX11Rejected));
+
+    /// <summary>The window system didn't accept this shortcut. Try again, or choose another one.</summary>
+    public static string ShortcutX11RejectedRetry => Catalog.Get(nameof(ShortcutX11RejectedRetry));
+
+    /// <summary>Starting terminal</summary>
+    public static string Starting => Catalog.Get(nameof(Starting));
+
+    /// <summary>Starting reconnected terminal</summary>
+    public static string StartingReconnected => Catalog.Get(nameof(StartingReconnected));
+
+    /// <summary>Starting terminal</summary>
+    public static string StartingTerminal => Catalog.Get(nameof(StartingTerminal));
+
+    /// <summary>The startup commands were not sent because the audit trail is unavailable.</summary>
+    public static string StartupCommandsAuditUnavailable => Catalog.Get(nameof(StartupCommandsAuditUnavailable));
+
+    /// <summary>Sending the saved startup commands was canceled.</summary>
+    public static string StartupCommandsCanceled => Catalog.Get(nameof(StartupCommandsCanceled));
+
+    /// <summary>The terminal did not acknowledge the saved startup commands. Asura will retry the same idempotent batch.</summary>
+    public static string StartupCommandsNotAcknowledged => Catalog.Get(nameof(StartupCommandsNotAcknowledged));
+
+    /// <summary>The live terminal rejected the saved startup commands.</summary>
+    public static string StartupCommandsRejected => Catalog.Get(nameof(StartupCommandsRejected));
+
+    /// <summary>The startup commands were sent, but their audit outcome could not be persisted. They will not be sent again.</summary>
+    public static string StartupCommandsSentAuditFailed => Catalog.Get(nameof(StartupCommandsSentAuditFailed));
+
+    /// <summary>alternate screen</summary>
+    public static string StatusAlternateScreen => Catalog.Get(nameof(StatusAlternateScreen));
+
+    /// <summary>copy mode</summary>
+    public static string StatusCopyMode => Catalog.Get(nameof(StatusCopyMode));
+
+    /// <summary>Exited</summary>
+    public static string StatusExited => Catalog.Get(nameof(StatusExited));
+
+    /// <summary>find query ''{query}'', {status}</summary>
+    public static string StatusFind(string query, string status) => Catalog.Format(nameof(StatusFind), MessageArgument.Of(query), MessageArgument.Of(status));
+
+    /// <summary>input ready</summary>
+    public static string StatusInputReady => Catalog.Get(nameof(StatusInputReady));
+
+    /// <summary>input unavailable</summary>
+    public static string StatusInputUnavailable => Catalog.Get(nameof(StatusInputUnavailable));
+
+    /// <summary>Live</summary>
+    public static string StatusLive => Catalog.Get(nameof(StatusLive));
+
+    /// <summary>normal screen</summary>
+    public static string StatusNormalScreen => Catalog.Get(nameof(StatusNormalScreen));
+
+    /// <summary>{rows, plural, other {# rows}} by {columns, plural, other {# columns}}</summary>
+    public static string StatusSize(long rows, long columns) => Catalog.Format(nameof(StatusSize), MessageArgument.Of(rows), MessageArgument.Of(columns));
+
+    /// <summary>Starting</summary>
+    public static string StatusStarting => Catalog.Get(nameof(StatusStarting));
+
+    /// <summary>Stopped</summary>
+    public static string StatusStopped => Catalog.Get(nameof(StatusStopped));
+
+    /// <summary>Waiting</summary>
+    public static string StatusWaiting => Catalog.Get(nameof(StatusWaiting));
+
+    /// <summary>The terminal's text is its value. New output is announced as it arrives. Enter copy mode to review output line by line with the arrow keys.</summary>
+    public static string SurfaceHelp => Catalog.Get(nameof(SurfaceHelp));
+
+    /// <summary>Quick Terminal couldn't open this tab. Close it and try again.</summary>
+    public static string TabOpenFailed => Catalog.Get(nameof(TabOpenFailed));
+
+    /// <summary>Terminal</summary>
+    public static string TerminalAccessibleName => Catalog.Get(nameof(TerminalAccessibleName));
+
     /// <summary>Disabled</summary>
     public static string TerminalBellModeDisabled => Catalog.Get(nameof(TerminalBellModeDisabled));
 
@@ -40,6 +838,9 @@ public static partial class TerminalText
     /// <summary>xterm-256color</summary>
     public static string TerminalCompatibilityProfileXterm256Color => Catalog.Get(nameof(TerminalCompatibilityProfileXterm256Color));
 
+    /// <summary>The terminal couldn’t start.</summary>
+    public static string TerminalCouldNotStart => Catalog.Get(nameof(TerminalCouldNotStart));
+
     /// <summary>Bar</summary>
     public static string TerminalCursorStyleBar => Catalog.Get(nameof(TerminalCursorStyleBar));
 
@@ -49,6 +850,9 @@ public static partial class TerminalText
     /// <summary>Underline</summary>
     public static string TerminalCursorStyleUnderline => Catalog.Get(nameof(TerminalCursorStyleUnderline));
 
+    /// <summary>The terminal couldn’t start drawing its text.</summary>
+    public static string TerminalDrawFailed => Catalog.Get(nameof(TerminalDrawFailed));
+
     /// <summary>Confirm Before Open</summary>
     public static string TerminalLinkPolicyConfirmBeforeOpen => Catalog.Get(nameof(TerminalLinkPolicyConfirmBeforeOpen));
 
@@ -57,6 +861,18 @@ public static partial class TerminalText
 
     /// <summary>Open</summary>
     public static string TerminalLinkPolicyOpen => Catalog.Get(nameof(TerminalLinkPolicyOpen));
+
+    /// <summary>The terminal isn’t available.</summary>
+    public static string TerminalNotAvailable => Catalog.Get(nameof(TerminalNotAvailable));
+
+    /// <summary>The terminal stopped responding. Close this panel and open a new terminal.</summary>
+    public static string TerminalNotResponding => Catalog.Get(nameof(TerminalNotResponding));
+
+    /// <summary>Terminal</summary>
+    public static string TerminalPanelTitle => Catalog.Get(nameof(TerminalPanelTitle));
+
+    /// <summary>The terminal session ended.</summary>
+    public static string TerminalSessionEnded => Catalog.Get(nameof(TerminalSessionEnded));
 
     /// <summary>Bash</summary>
     public static string TerminalShellIntegrationModeBash => Catalog.Get(nameof(TerminalShellIntegrationModeBash));
@@ -78,4 +894,52 @@ public static partial class TerminalText
 
     /// <summary>Zsh</summary>
     public static string TerminalShellIntegrationModeZsh => Catalog.Get(nameof(TerminalShellIntegrationModeZsh));
+
+    /// <summary>The terminal couldn’t start. Close this panel and open a new terminal.</summary>
+    public static string TerminalStartFailedClose => Catalog.Get(nameof(TerminalStartFailedClose));
+
+    /// <summary>Enter the text color as six hexadecimal digits, such as #1E1E2E.</summary>
+    public static string TextColorInvalid => Catalog.Get(nameof(TextColorInvalid));
+
+    /// <summary>The text size can’t change until the terminal is ready.</summary>
+    public static string TextSizeNotReady => Catalog.Get(nameof(TextSizeNotReady));
+
+    /// <summary>Show or hide the agent panel</summary>
+    public static string ToggleAgentPanel => Catalog.Get(nameof(ToggleAgentPanel));
+
+    /// <summary>Unpin — float over Quick Terminal</summary>
+    public static string UnpinAgentPanel => Catalog.Get(nameof(UnpinAgentPanel));
+
+    /// <summary>Use the default Quick Terminal global shortcut</summary>
+    public static string UseDefaultQuickTerminalShortcutName => Catalog.Get(nameof(UseDefaultQuickTerminalShortcutName));
+
+    /// <summary>Use Default</summary>
+    public static string UseDefaultShortcut => Catalog.Get(nameof(UseDefaultShortcut));
+
+    /// <summary>Validating the saved connection profile…</summary>
+    public static string ValidatingProfileDetail => Catalog.Get(nameof(ValidatingProfileDetail));
+
+    /// <summary>Wait for the active terminal to connect, or choose a broader scope.</summary>
+    public static string WaitForActiveTerminal => Catalog.Get(nameof(WaitForActiveTerminal));
+
+    /// <summary>Waiting to reconnect</summary>
+    public static string WaitingToReconnect => Catalog.Get(nameof(WaitingToReconnect));
+
+    /// <summary>SSH host-key verification is disabled.</summary>
+    public static string WarningHostKeyVerificationDisabled => Catalog.Get(nameof(WarningHostKeyVerificationDisabled));
+
+    /// <summary>SSH environment forwarding requires matching AcceptEnv rules on the remote server.</summary>
+    public static string WarningRemoteEnvironment => Catalog.Get(nameof(WarningRemoteEnvironment));
+
+    /// <summary>This connection requires the secure credential broker.</summary>
+    public static string WarningSecretBrokerRequired => Catalog.Get(nameof(WarningSecretBrokerRequired));
+
+    /// <summary>Starting in a working directory over SSH needs a host with /bin/sh. Hosts that run Windows OpenSSH don't support this option.</summary>
+    public static string WarningStartupDirectory => Catalog.Get(nameof(WarningStartupDirectory));
+
+    /// <summary>Quick Terminal's workspace context is temporarily unavailable.</summary>
+    public static string WorkspaceContextUnavailable => Catalog.Get(nameof(WorkspaceContextUnavailable));
+
+    /// <summary>Quick Terminal couldn't reopen its workspace. Open Quick Terminal again.</summary>
+    public static string WorkspaceReopenFailed => Catalog.Get(nameof(WorkspaceReopenFailed));
 }

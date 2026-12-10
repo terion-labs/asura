@@ -1,4 +1,5 @@
 using System.Collections.Immutable;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Core;
 
@@ -42,7 +43,36 @@ public sealed class CommandDefinition
 
     public string Title { get; }
 
+    /// <summary>
+    /// The category's English name, which routes the command (Edit, Git,
+    /// Terminal …) and is never translated. <see cref="CategoryTitle"/> is
+    /// what a person reads.
+    /// </summary>
     public string Category { get; }
+
+    /// <summary>The category as drawn beside the command.</summary>
+    public string CategoryTitle => Category switch
+    {
+        "Agent" => ShellText.CommandCategoryAgent,
+        "Application" => ShellText.CommandCategoryApplication,
+        "Browser" => ShellText.CommandCategoryBrowser,
+        "Database" => ShellText.CommandCategoryDatabase,
+        "Docker" => ShellText.CommandCategoryDocker,
+        "Edit" => ShellText.CommandCategoryEdit,
+        "Files" => ShellText.CommandCategoryFiles,
+        "Git" => ShellText.CommandCategoryGit,
+        "Help" => ShellText.CommandCategoryHelp,
+        "Kubernetes" => ShellText.CommandCategoryKubernetes,
+        "Panels" => ShellText.CommandCategoryPanels,
+        "Processes" => ShellText.CommandCategoryProcesses,
+        "Redis" => ShellText.CommandCategoryRedis,
+        "Tabs" => ShellText.CommandCategoryTabs,
+        "Terminal" => ShellText.CommandCategoryTerminal,
+        "View" => ShellText.CommandCategoryView,
+        "Window" => ShellText.CommandCategoryWindow,
+        "Workspaces" => ShellText.CommandCategoryWorkspaces,
+        _ => Category,
+    };
 
     public CommandContext Contexts { get; }
 

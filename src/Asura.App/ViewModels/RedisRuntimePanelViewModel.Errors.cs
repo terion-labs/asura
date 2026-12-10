@@ -1,5 +1,6 @@
 using System.Net.Sockets;
 using System.Text.RegularExpressions;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -35,12 +36,12 @@ internal static partial class RedisErrorText
         if (Known(exception) is { } known) { return known; }
         return Classify(exception) switch
         {
-            Failure.Unreachable => "Asura couldn’t reach the Redis server. Check that it’s running and that the host and port are correct, then try again.",
-            Failure.TimedOut => "The Redis server didn’t answer in time. Check the connection and try again.",
-            Failure.Tls => "Asura couldn’t set up a secure connection to the Redis server. Check the connection’s TLS settings, then try again.",
-            Failure.Permission => WithServerReason("This Redis user isn’t allowed to connect. Check the user name, or ask the server’s administrator for access.", exception),
-            Failure.Server => WithServerReason("The Redis server refused the connection. Check the connection settings, then try again.", exception),
-            _ => "Asura couldn’t connect to the Redis server. Check the connection settings, then try again.",
+            Failure.Unreachable => RedisText.ConnectUnreachable,
+            Failure.TimedOut => RedisText.ConnectTimedOut,
+            Failure.Tls => RedisText.ConnectTls,
+            Failure.Permission => WithServerReason(RedisText.ConnectPermission, exception),
+            Failure.Server => WithServerReason(RedisText.ConnectRefused, exception),
+            _ => RedisText.ConnectFailed,
         };
     }
 
@@ -52,15 +53,15 @@ internal static partial class RedisErrorText
         if (Known(exception) is { } known) { return known; }
         return Classify(exception) switch
         {
-            Failure.Unreachable => "The connection to the Redis server was lost. Reconnect, then try again.",
-            Failure.TimedOut => "The Redis server didn’t answer in time. Try again, or narrow the request.",
-            Failure.Tls => "The secure connection to the Redis server failed. Reconnect, then try again.",
-            Failure.Permission => WithServerReason("This Redis user isn’t allowed to run that command. Ask the server’s administrator for access, or connect as another user.", exception),
-            Failure.WrongType => "That key now holds a different type of value. Refresh the key, then try again.",
-            Failure.ReadOnly => "This Redis server is read-only. Connect to the primary to make changes.",
-            Failure.OutOfMemory => "The Redis server is out of memory and refused the write. Free some memory on the server, then try again.",
-            Failure.Server => WithServerReason("Redis refused the command. Check the values you entered, then try again.", exception),
-            _ => "Asura couldn’t complete that Redis command. Try again; if it keeps failing, reconnect.",
+            Failure.Unreachable => RedisText.CommandUnreachable,
+            Failure.TimedOut => RedisText.CommandTimedOut,
+            Failure.Tls => RedisText.CommandTls,
+            Failure.Permission => WithServerReason(RedisText.CommandPermission, exception),
+            Failure.WrongType => RedisText.CommandWrongType,
+            Failure.ReadOnly => RedisText.CommandReadOnly,
+            Failure.OutOfMemory => RedisText.CommandOutOfMemory,
+            Failure.Server => WithServerReason(RedisText.CommandRefused, exception),
+            _ => RedisText.CommandFailed,
         };
     }
 
@@ -78,22 +79,22 @@ internal static partial class RedisErrorText
             switch (current)
             {
                 case InvalidOperationException when message.StartsWith("SSH tunneling is unavailable", StringComparison.Ordinal):
-                    return "This build of Asura can’t open SSH tunnels. Choose a direct connection to the Redis server instead.";
+                    return RedisText.NoSshTunnels;
                 case NotSupportedException when message.StartsWith("Redis Cluster supports logical database zero only", StringComparison.Ordinal):
-                    return "Redis Cluster has only database 0. Choose database 0 to continue.";
+                    return RedisText.ClusterDatabaseZeroOnly;
                 case ArgumentOutOfRangeException when DatabaseRange().Match(message) is { Success: true } range:
-                    return $"This Redis server has databases 0 through {range.Groups["last"].Value}. Choose one of those to continue.";
+                    return RedisText.DatabaseOutOfRange(range.Groups["last"].Value);
                 case NotSupportedException or ArgumentException when message.StartsWith("The Redis endpoint is not a TCP endpoint", StringComparison.Ordinal):
-                    return "Asura connects to Redis over TCP only. Enter the server’s host and port.";
+                    return RedisText.TcpOnly;
                 case ArgumentException when message.StartsWith("The Redis connection needs a host", StringComparison.Ordinal)
                     || message.StartsWith("The Redis connection needs an endpoint", StringComparison.Ordinal):
-                    return "Enter the Redis server’s host name or address, then connect again.";
+                    return RedisText.EnterHost;
                 case ArgumentException when message.StartsWith("Enter a Redis connection string or URL", StringComparison.Ordinal):
-                    return "Enter a Redis connection string or URL, then connect again.";
+                    return RedisText.EnterConnectionString;
                 case ArgumentException when message.StartsWith("Redis logical database must be a non-negative number", StringComparison.Ordinal):
-                    return "Enter a database number of 0 or more, then connect again.";
+                    return RedisText.EnterDatabaseNumber;
                 case NotSupportedException when message.Contains("has no entries that can be removed one at a time", StringComparison.Ordinal):
-                    return "Entries of this type can’t be removed one at a time. Delete the whole key instead.";
+                    return RedisText.EntriesNotRemovable;
             }
         }
 
@@ -175,6 +176,6 @@ internal static partial class RedisErrorText
         var reason = ServerReply(exception)?.Split('\n', 2)[0].Trim();
         if (string.IsNullOrEmpty(reason)) { return curated; }
         if (reason.Length > 200) { reason = string.Concat(reason.AsSpan(0, 199), "…"); }
-        return $"{curated} Redis said: {reason}";
+        return RedisText.WithServerReply(curated, reason);
     }
 }

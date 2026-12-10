@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -33,20 +34,23 @@ public sealed partial class ManagedTerminalOverlay : UserControl
         : new("F3", KeyModifiers.None);
 
     public static string FindNextTip { get; } =
-        $"Next match ({Keys(FindNextStroke)} or {Keys(new("ENTER", KeyModifiers.None))})";
+        TerminalText.FindNextTip(Keys(FindNextStroke), Keys(new("ENTER", KeyModifiers.None)));
 
     public static string FindPreviousTip { get; } =
-        $"Previous match ({Keys(new(FindNextStroke.Key, FindNextStroke.Modifiers | KeyModifiers.Shift))} or {Keys(new("ENTER", KeyModifiers.Shift))})";
+        TerminalText.FindPreviousTip(
+            Keys(new(FindNextStroke.Key, FindNextStroke.Modifiers | KeyModifiers.Shift)),
+            Keys(new("ENTER", KeyModifiers.Shift)));
 
     public static string CloseFindTip { get; } =
-        $"Close the find bar ({Keys(new("ESCAPE", KeyModifiers.None))})";
+        TerminalText.CloseFindTip(Keys(new("ESCAPE", KeyModifiers.None)));
 
-    public static string CopyModeHintText { get; } = string.Join(
-        "  ·  ",
-        $"Copy mode: {Keys(new("ARROWUP", KeyModifiers.None))} {Keys(new("ARROWDOWN", KeyModifiers.None))} move",
-        $"{Keys(new("ARROWUP", KeyModifiers.Shift))} {Keys(new("ARROWDOWN", KeyModifiers.Shift))} select lines",
-        $"{Keys(new("C", OperatingSystem.IsMacOS() ? KeyModifiers.Meta : KeyModifiers.Control))} copies",
-        $"{Keys(new("ESCAPE", KeyModifiers.None))} exits");
+    public static string CopyModeHintText { get; } = TerminalText.CopyModeHint(
+        Keys(new("ARROWUP", KeyModifiers.None)),
+        Keys(new("ARROWDOWN", KeyModifiers.None)),
+        Keys(new("ARROWUP", KeyModifiers.Shift)),
+        Keys(new("ARROWDOWN", KeyModifiers.Shift)),
+        Keys(new("C", OperatingSystem.IsMacOS() ? KeyModifiers.Meta : KeyModifiers.Control)),
+        Keys(new("ESCAPE", KeyModifiers.None)));
 
     public static string EscapeKeyText { get; } = Keys(new("ESCAPE", KeyModifiers.None));
 

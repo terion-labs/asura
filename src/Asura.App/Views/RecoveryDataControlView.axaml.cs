@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -35,9 +36,9 @@ public sealed partial class RecoveryDataControlView : UserControl
         }
 
         var confirmed = await Confirmations.RecoveryDataClear(
-                "Clear This Recovery Snapshot?",
-                $"{item.SnapshotLabel} from one previous run will be deleted permanently.",
-                "Clear Snapshot")
+                ShellText.RecoveryClearSnapshotTitle,
+                ShellText.RecoveryClearSnapshotDetail(item.SnapshotCount),
+                ShellText.RecoveryClearSnapshotButton2)
             .ShowDialog<bool>(owner);
         if (confirmed)
         {

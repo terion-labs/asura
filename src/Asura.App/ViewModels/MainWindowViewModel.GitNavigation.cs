@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -11,7 +12,7 @@ public sealed partial class MainWindowViewModel
         var workspace = RuntimeWorkspace;
         if (workspace is null || !source.IsRepositoryOpen || workspace.Tabs.All(tab => !tab.Panels.Contains(source)))
         {
-            SetError("Open a Git repository before opening its files or terminal.");
+            SetError(GitText.OpenContextNoRepository);
             return false;
         }
 
@@ -21,18 +22,20 @@ public sealed partial class MainWindowViewModel
         FileRuntimePanelViewModel? filePanel = null;
         var opened = await AppendRuntimeTabAsync(workspace, runtime =>
         {
-            var tab = new RuntimeTabViewModel(TabInstanceId.New(), terminal ? "Repository terminal" : "Repository files",
+            var tab = new RuntimeTabViewModel(TabInstanceId.New(), terminal ? GitText.RepositoryTerminalTitle : GitText.RepositoryFilesTitle,
                 source.ConnectionDisplayName, historySource: new RuntimeHistorySource(source.Connection.Key, source.Connection.Name));
             var panel = terminal
-                ? (RuntimePanelViewModel)CreateTerminalPanel(runtime.Id, tab.Id, source.Connection, "Repository terminal", new PanelStartupBehavior(location: source.RepositoryRoot))
-                : CreateFilePanel(runtime.Id, tab.Id, PanelInstanceId.New(), "Repository files",
+                ? (RuntimePanelViewModel)CreateTerminalPanel(runtime.Id, tab.Id, source.Connection, GitText.RepositoryTerminalTitle, new PanelStartupBehavior(location: source.RepositoryRoot))
+                : CreateFilePanel(runtime.Id, tab.Id, PanelInstanceId.New(), GitText.RepositoryFilesTitle,
                     initialProfileId: source.Connection.Endpoint is ConnectionEndpoint.Ssh
                         ? ConnectionFileProviderProfiles.Id(source.ConnectionId) : BuiltInFileProviders.HomeId,
                     initialLocationText: path, connection: source.Connection);
             filePanel = panel as FileRuntimePanelViewModel;
             AddPanelOrDispose(tab, panel);
             return tab;
-        }, terminal ? "repository terminal creation" : "repository files creation", cancellationToken);
+        }, terminal
+            ? RuntimeGraphOperation.RepositoryTerminalCreation
+            : RuntimeGraphOperation.RepositoryFilesCreation, cancellationToken);
         if (opened && !terminal && filePath is not null && filePanel is not null)
         {
             await filePanel.StartInitialization().WaitAsync(cancellationToken);
@@ -45,7 +48,7 @@ public sealed partial class MainWindowViewModel
             }
             else
             {
-                SetError("The selected file isn't present in the current working tree.");
+                SetError(GitText.OpenContextFileMissing);
             }
         }
         return opened;

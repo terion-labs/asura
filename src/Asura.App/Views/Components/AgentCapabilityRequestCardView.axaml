@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.Components.AgentCapabilityRequestCardView"
     x:DataType="vm:IAgentWorkspaceHost"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:ac="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -35,8 +37,8 @@
             VerticalAlignment="Center"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="Permission request" />
-        <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Classes.Warning="True" Content="Off → Ask" />
+            Text="{x:Static v:AgentText.CapabilityRequestHeading}" />
+        <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Classes.Warning="True" Content="{x:Static v:AgentText.CapabilityRequestChange}" />
       </Grid>
       <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
         <TextBlock
@@ -55,7 +57,7 @@
         <TextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="Allows asking to:" />
+            Text="{x:Static v:AgentText.CapabilityRequestAllowsLabel}" />
         <!-- A bulleted list: the bullet in its own column, so a wrapped
              title hangs under its first word rather than under the bullet. -->
         <ItemsControl ItemsSource="{Binding AgentChat.PendingCapabilityRequest.AffectedToolTitles}">
@@ -80,12 +82,12 @@
       <TextBlock
           Classes="Muted"
           FontSize="{DynamicResource ShellSecondaryFontSize}"
-          Text="{Binding AgentChat.PendingCapabilityRequest.ExpiresAt, StringFormat={}Expires {0}}"
+          Text="{Binding AgentChat.PendingCapabilityRequest.ExpiresAt, Converter={x:Static ac:AgentTextConverters.CapabilityRequestExpires}}"
           TextWrapping="Wrap" />
       <!-- The exact broker-verified boundary: the IDs are the trustworthy
            part, read deliberately and on request. The card itself names the
            target by its title above. -->
-      <Expander Header="Details" HorizontalAlignment="Stretch" AutomationProperties.Name="Request details">
+      <Expander Header="{x:Static v:CommonText.Details}" HorizontalAlignment="Stretch" AutomationProperties.Name="{x:Static v:AgentText.CapabilityRequestDetailsName}">
         <SelectableTextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -100,20 +102,20 @@
         <Button
             Classes="SecondaryButton"
             Click="OnKeepAgentCapabilityOffClick"
-            Content="Keep Off"
+            Content="{x:Static v:AgentText.CapabilityKeepOffButton}"
             IsEnabled="{Binding AgentChat.CanDecideCapabilityRequest}"
             TabIndex="0"
-            AutomationProperties.Name="Keep this AI agent capability Off"
-            AutomationProperties.HelpText="Decline this request" />
+            AutomationProperties.Name="{x:Static v:AgentText.CapabilityKeepOffName}"
+            AutomationProperties.HelpText="{x:Static v:AgentText.CapabilityKeepOffHelp}" />
         <Button
             Grid.Column="1"
             Classes="PrimaryButton"
             Click="OnEnableAgentCapabilityAskClick"
-            Content="Enable Ask for This Run"
+            Content="{x:Static v:AgentText.CapabilityEnableAskButton}"
             IsEnabled="{Binding AgentChat.CanDecideCapabilityRequest}"
             TabIndex="1"
-            AutomationProperties.Name="Enable Ask for this capability for this run"
-            AutomationProperties.HelpText="Changes this one capability from Off to Ask for the current run; it approves no action" />
+            AutomationProperties.Name="{x:Static v:AgentText.CapabilityEnableAskName}"
+            AutomationProperties.HelpText="{x:Static v:AgentText.CapabilityEnableAskHelp}" />
       </Grid>
     </StackPanel>
   </controls:SurfaceCard>

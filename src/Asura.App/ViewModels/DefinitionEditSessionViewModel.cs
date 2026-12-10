@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -23,8 +24,8 @@ public sealed class DefinitionEditSessionViewModel : ObservableObject
     public bool HasSession => _definition is not null;
 
     public string EditorTitle => _definition?.Kind == WorkspaceDefinition.Kind
-        ? "Workspace Settings"
-        : "Edit Saved Screen";
+        ? ShellText.EditorTitleWorkspaceSettings
+        : ShellText.EditorTitleEditSavedScreen;
 
     public string EditorName
     {
@@ -75,7 +76,7 @@ public sealed class DefinitionEditSessionViewModel : ObservableObject
     {
         if (_definition is not { } key || _revision is not { } revision)
         {
-            return Fail("Choose a workspace or saved screen to edit.");
+            return Fail(ShellText.EditSessionNothingChosen);
         }
 
         if (key.Kind == WorkspaceDefinition.Kind)
@@ -85,7 +86,7 @@ public sealed class DefinitionEditSessionViewModel : ObservableObject
                 .SingleOrDefault(item => item.Key == key);
             if (current is null)
             {
-                return Fail("That workspace no longer exists.");
+                return Fail(ShellText.DeleteUndoWorkspaceGone);
             }
 
             var updated = new WorkspaceDefinition(
@@ -122,7 +123,7 @@ public sealed class DefinitionEditSessionViewModel : ObservableObject
                 .SingleOrDefault(item => item.Key == key);
             if (current is null)
             {
-                return Fail("That saved screen no longer exists.");
+                return Fail(ShellText.EditSessionScreenGone);
             }
 
             var updated = new ScreenDefinition(
@@ -140,7 +141,7 @@ public sealed class DefinitionEditSessionViewModel : ObservableObject
                 cancellationToken));
         }
 
-        return Fail("This item can't be edited here.");
+        return Fail(ShellText.EditSessionNotEditable);
     }
 
     private static DefinitionStoreResult<Unit> ToUnit<T>(

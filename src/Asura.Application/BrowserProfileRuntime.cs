@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -117,14 +118,14 @@ public sealed class CatalogBrowserProfileRuntime(IDefinitionCatalog catalog)
         {
             return BrowserProfilePinResult.Failed(
                 BrowserProfilePinFailure.Missing,
-                "The selected browser profile no longer exists. Choose another profile in Browser settings, then reopen this panel.");
+                BrowserText.ProfilePinMissing);
         }
 
         if (!stored.Value.IsEnabled)
         {
             return BrowserProfilePinResult.Failed(
                 BrowserProfilePinFailure.Disabled,
-                $"The browser profile “{stored.Value.Name}” is turned off. Turn it on or choose another profile, then reopen this panel.");
+                BrowserText.ProfilePinDisabled(stored.Value.Name));
         }
 
         return BrowserProfilePinResult.Success(new BrowserProfileBinding(
@@ -144,7 +145,7 @@ public sealed class CatalogBrowserProfileRuntime(IDefinitionCatalog catalog)
         {
             return BrowserProfilePinResult.Failed(
                 BrowserProfilePinFailure.Missing,
-                "The selected browser profile no longer exists. Choose another profile in Browser settings, then reopen this panel.");
+                BrowserText.ProfilePinMissing);
         }
 
         var partition = profileId == BuiltInBrowserProfiles.Default.Id

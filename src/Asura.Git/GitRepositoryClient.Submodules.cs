@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Git;
 
 public sealed partial class GitRepositoryClient
@@ -80,7 +82,7 @@ public sealed partial class GitRepositoryClient
 
         if (!((GitResult<IReadOnlyList<GitSubmoduleItem>>.Success)read).Value.Any(item => string.Equals(item.Path, path, StringComparison.Ordinal)))
         {
-            return Failure<GitRepositoryHandle>(GitErrorCode.CommandFailed, "The selected path is no longer a recorded submodule.");
+            return Failure<GitRepositoryHandle>(GitErrorCode.CommandFailed, GitText.ClientSubmoduleGone);
         }
 
         var probe = await ProbeSubmoduleAsync(repository, path, cancellationToken).ConfigureAwait(false);
@@ -88,7 +90,7 @@ public sealed partial class GitRepositoryClient
         {
             GitResult<GitRepositoryHandle?>.Failure failure => new GitResult<GitRepositoryHandle>.Failure(failure.Error),
             GitResult<GitRepositoryHandle?>.Success { Value: { } handle } => new GitResult<GitRepositoryHandle>.Success(handle),
-            _ => Failure<GitRepositoryHandle>(GitErrorCode.CommandFailed, "Initialize the submodule before opening or comparing its revisions."),
+            _ => Failure<GitRepositoryHandle>(GitErrorCode.CommandFailed, GitText.ClientSubmoduleNotInitialized),
         };
     }
 
@@ -112,7 +114,7 @@ public sealed partial class GitRepositoryClient
         if (probe is GitResult<CommandOutput>.Failure probeFailure)
         {
             return new GitResult<GitRepositoryHandle?>.Failure(probeFailure.Error.Code == GitErrorCode.CommandFailed
-                ? probeFailure.Error with { Message = "The submodule folder was replaced or is a symbolic link. Refresh before opening it." }
+                ? probeFailure.Error with { Message = GitText.ClientSubmoduleReplaced }
                 : probeFailure.Error);
         }
 
@@ -140,7 +142,7 @@ public sealed partial class GitRepositoryClient
 
         if (Value(read).Truncated)
         {
-            return Failure<IReadOnlyList<GitSubmoduleItem>>(GitErrorCode.InvalidResponse, "The submodule index exceeded its output limit.");
+            return Failure<IReadOnlyList<GitSubmoduleItem>>(GitErrorCode.InvalidResponse, GitText.ClientSubmoduleIndexTooLarge);
         }
 
         Dictionary<string, GitSubmoduleItem> modules = new(StringComparer.Ordinal);
@@ -155,7 +157,7 @@ public sealed partial class GitRepositoryClient
             var fields = entry[..separator].Split(' ');
             if (fields.Length != 3)
             {
-                return Failure<IReadOnlyList<GitSubmoduleItem>>(GitErrorCode.InvalidResponse, "Git returned an invalid submodule index entry.");
+                return Failure<IReadOnlyList<GitSubmoduleItem>>(GitErrorCode.InvalidResponse, GitText.ClientSubmoduleIndexInvalid);
             }
 
             var path = entry[(separator + 1)..];

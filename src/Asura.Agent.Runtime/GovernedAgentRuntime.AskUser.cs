@@ -4,6 +4,7 @@ using System.Text.Json;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -33,14 +34,14 @@ public sealed partial class GovernedAgentRuntime
             {
                 return QuestionResponseFailure(
                     "question_not_found",
-                    "That agent question is no longer pending.");
+                    AgentText.RuntimeQuestionNotPending);
             }
 
             if (awaiter.ResponseStarted)
             {
                 return QuestionResponseFailure(
                     "question_response_pending",
-                    "A response to that agent question is already being applied.");
+                    AgentText.RuntimeQuestionResponseInProgress);
             }
 
             cancellationToken.ThrowIfCancellationRequested();
@@ -77,10 +78,10 @@ public sealed partial class GovernedAgentRuntime
                 Messages = messages,
                 PendingQuestion = null,
                 Status = expired
-                    ? "That question expired before the response was accepted."
+                    ? AgentText.RuntimeQuestionExpiredBeforeResponse
                     : response is GovernedAgentQuestionResponse.Declined
-                        ? "Question skipped; continuing the provider turn…"
-                        : "Answer accepted; checking the run target…",
+                        ? AgentText.RuntimeQuestionSkippedContinuing
+                        : AgentText.RuntimeAnswerAcceptedChecking,
             };
             awaiter.Response.TrySetResult(expired ? null : response);
         }
@@ -90,7 +91,7 @@ public sealed partial class GovernedAgentRuntime
         {
             return QuestionResponseFailure(
                 "question_expired",
-                "That agent question expired.");
+                AgentText.RuntimeQuestionExpired);
         }
 
         // The response claim above is a one-way local commit. A caller-token
@@ -151,7 +152,7 @@ public sealed partial class GovernedAgentRuntime
                 CurrentProgress = null,
                 ProvisionalAssistantText = string.Empty,
                 ProvisionalReasoningSummary = string.Empty,
-                Status = "Waiting for your non-sensitive clarification…",
+                Status = AgentText.RuntimeWaitingForClarification,
             };
         }
 
@@ -171,7 +172,7 @@ public sealed partial class GovernedAgentRuntime
             CancelQuestionAwaiter(
                 awaiter,
                 "question_cancelled",
-                "The agent question was canceled.");
+                AgentText.RuntimeQuestionCanceled);
             throw;
         }
 
@@ -181,8 +182,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 QuestionResponseFailure(
                     "question_expired",
-                    "That agent question expired."),
-                "Question expired; returning that result to the provider…");
+                    AgentText.RuntimeQuestionExpired),
+                AgentText.RuntimeQuestionExpiredReturning);
             return CreateIntrinsicFailureResult(
                 proposal,
                 "user_input_expired");
@@ -200,8 +201,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 QuestionResponseFailure(
                     "target_changed",
-                    "The run target changed before the response could be applied."),
-                "The run target changed; the response was discarded.");
+                    AgentText.RuntimeQuestionTargetChanged),
+                AgentText.RuntimeQuestionResponseDiscarded);
             return CreateIntrinsicFailureResult(proposal, "target_changed");
         }
 
@@ -212,8 +213,8 @@ public sealed partial class GovernedAgentRuntime
                 new GovernedAgentQuestionResponseResult(
                     true,
                     "question_declined",
-                    "The question was skipped."),
-                "Question skipped; returning that result to the provider…");
+                    AgentText.RuntimeQuestionSkipped),
+                AgentText.RuntimeQuestionSkippedReturning);
             return CreateIntrinsicFailureResult(
                 proposal,
                 "user_input_declined");
@@ -231,8 +232,8 @@ public sealed partial class GovernedAgentRuntime
             new GovernedAgentQuestionResponseResult(
                 true,
                 "question_answered",
-                "The answer was accepted; the agent is continuing."),
-            "Answer accepted; returning it to the provider…");
+                AgentText.RuntimeAnswerAccepted),
+            AgentText.RuntimeAnswerAcceptedReturning);
         return result;
     }
 
@@ -280,7 +281,7 @@ public sealed partial class GovernedAgentRuntime
                     State = GovernedAgentState.StreamingProvider,
                     PendingQuestion = null,
                     Status =
-                        "Question expired; returning that result to the provider…",
+                        AgentText.RuntimeQuestionExpiredReturning,
                 };
                 notify = true;
             }

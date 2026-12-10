@@ -10,8 +10,446 @@ public static partial class RedisText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Redis", typeof(RedisText).Assembly);
 
+    /// <summary>Add Fields</summary>
+    public static string AddFields => Catalog.Get(nameof(AddFields));
+
+    /// <summary>New entry</summary>
+    public static string AddHeadingEntry => Catalog.Get(nameof(AddHeadingEntry));
+
+    /// <summary>New fields</summary>
+    public static string AddHeadingFields => Catalog.Get(nameof(AddHeadingFields));
+
+    /// <summary>New json</summary>
+    public static string AddHeadingJson => Catalog.Get(nameof(AddHeadingJson));
+
+    /// <summary>New members</summary>
+    public static string AddHeadingMembers => Catalog.Get(nameof(AddHeadingMembers));
+
+    /// <summary>New sample</summary>
+    public static string AddHeadingSample => Catalog.Get(nameof(AddHeadingSample));
+
+    /// <summary>New value</summary>
+    public static string AddHeadingValue => Catalog.Get(nameof(AddHeadingValue));
+
+    /// <summary>New values</summary>
+    public static string AddHeadingValues => Catalog.Get(nameof(AddHeadingValues));
+
+    /// <summary>Add Members</summary>
+    public static string AddMembers => Catalog.Get(nameof(AddMembers));
+
+    /// <summary>Add Row</summary>
+    public static string AddRow => Catalog.Get(nameof(AddRow));
+
+    /// <summary>Add another entry</summary>
+    public static string AddRowName => Catalog.Get(nameof(AddRowName));
+
+    /// <summary>Add Sample</summary>
+    public static string AddSample => Catalog.Get(nameof(AddSample));
+
+    /// <summary>Redis value to add</summary>
+    public static string AddValueName => Catalog.Get(nameof(AddValueName));
+
+    /// <summary>Append</summary>
+    public static string Append => Catalog.Get(nameof(Append));
+
+    /// <summary>Append Entry</summary>
+    public static string AppendEntry => Catalog.Get(nameof(AppendEntry));
+
+    /// <summary>Apply the Redis time to live</summary>
+    public static string ApplyTtlName => Catalog.Get(nameof(ApplyTtlName));
+
+    /// <summary>Close Redis panel</summary>
+    public static string ClosePanel => Catalog.Get(nameof(ClosePanel));
+
+    /// <summary>Redis Cluster has only database 0. Choose database 0 to continue.</summary>
+    public static string ClusterDatabaseZeroOnly => Catalog.Get(nameof(ClusterDatabaseZeroOnly));
+
+    /// <summary>Asura couldn’t complete that Redis command. Try again; if it keeps failing, reconnect.</summary>
+    public static string CommandFailed => Catalog.Get(nameof(CommandFailed));
+
+    /// <summary>The Redis server is out of memory and refused the write. Free some memory on the server, then try again.</summary>
+    public static string CommandOutOfMemory => Catalog.Get(nameof(CommandOutOfMemory));
+
+    /// <summary>This Redis user isn’t allowed to run that command. Ask the server’s administrator for access, or connect as another user.</summary>
+    public static string CommandPermission => Catalog.Get(nameof(CommandPermission));
+
+    /// <summary>This Redis server is read-only. Connect to the primary to make changes.</summary>
+    public static string CommandReadOnly => Catalog.Get(nameof(CommandReadOnly));
+
+    /// <summary>Redis refused the command. Check the values you entered, then try again.</summary>
+    public static string CommandRefused => Catalog.Get(nameof(CommandRefused));
+
+    /// <summary>The Redis server didn’t answer in time. Try again, or narrow the request.</summary>
+    public static string CommandTimedOut => Catalog.Get(nameof(CommandTimedOut));
+
+    /// <summary>The secure connection to the Redis server failed. Reconnect, then try again.</summary>
+    public static string CommandTls => Catalog.Get(nameof(CommandTls));
+
+    /// <summary>The connection to the Redis server was lost. Reconnect, then try again.</summary>
+    public static string CommandUnreachable => Catalog.Get(nameof(CommandUnreachable));
+
+    /// <summary>That key now holds a different type of value. Refresh the key, then try again.</summary>
+    public static string CommandWrongType => Catalog.Get(nameof(CommandWrongType));
+
+    /// <summary>Confirm Delete</summary>
+    public static string ConfirmDelete => Catalog.Get(nameof(ConfirmDelete));
+
+    /// <summary>Connect to Redis</summary>
+    public static string ConnectDescription => Catalog.Get(nameof(ConnectDescription));
+
+    /// <summary>Asura couldn’t connect to the Redis server. Check the connection settings, then try again.</summary>
+    public static string ConnectFailed => Catalog.Get(nameof(ConnectFailed));
+
+    /// <summary>This Redis user isn’t allowed to connect. Check the user name, or ask the server’s administrator for access.</summary>
+    public static string ConnectPermission => Catalog.Get(nameof(ConnectPermission));
+
+    /// <summary>The Redis server refused the connection. Check the connection settings, then try again.</summary>
+    public static string ConnectRefused => Catalog.Get(nameof(ConnectRefused));
+
+    /// <summary>The Redis server didn’t answer in time. Check the connection and try again.</summary>
+    public static string ConnectTimedOut => Catalog.Get(nameof(ConnectTimedOut));
+
+    /// <summary>Asura couldn’t set up a secure connection to the Redis server. Check the connection’s TLS settings, then try again.</summary>
+    public static string ConnectTls => Catalog.Get(nameof(ConnectTls));
+
+    /// <summary>Asura couldn’t reach the Redis server. Check that it’s running and that the host and port are correct, then try again.</summary>
+    public static string ConnectUnreachable => Catalog.Get(nameof(ConnectUnreachable));
+
+    /// <summary>Connected to {name}</summary>
+    public static string ConnectionStatusConnected(string name) => Catalog.Format(nameof(ConnectionStatusConnected), MessageArgument.Of(name));
+
+    /// <summary>Connecting to {name}</summary>
+    public static string ConnectionStatusConnecting(string name) => Catalog.Format(nameof(ConnectionStatusConnecting), MessageArgument.Of(name));
+
+    /// <summary>Couldn't connect to {name}</summary>
+    public static string ConnectionStatusFailed(string name) => Catalog.Format(nameof(ConnectionStatusFailed), MessageArgument.Of(name));
+
+    /// <summary>No connection</summary>
+    public static string ConnectionStatusNone => Catalog.Get(nameof(ConnectionStatusNone));
+
+    /// <summary>Not connected</summary>
+    public static string ConnectionStatusNotConnected => Catalog.Get(nameof(ConnectionStatusNotConnected));
+
+    /// <summary>{name} needs a password</summary>
+    public static string ConnectionStatusPasswordRequired(string name) => Catalog.Format(nameof(ConnectionStatusPasswordRequired), MessageArgument.Of(name));
+
+    /// <summary>Create Key</summary>
+    public static string CreateKey => Catalog.Get(nameof(CreateKey));
+
+    /// <summary>Create Redis key</summary>
+    public static string CreateKeySubmitName => Catalog.Get(nameof(CreateKeySubmitName));
+
+    /// <summary>This Redis server has databases 0 through {last}. Choose one of those to continue.</summary>
+    public static string DatabaseOutOfRange(string last) => Catalog.Format(nameof(DatabaseOutOfRange), MessageArgument.Of(last));
+
+    /// <summary>Delete Key</summary>
+    public static string DeleteKey => Catalog.Get(nameof(DeleteKey));
+
+    /// <summary>Delete the selected Redis key</summary>
+    public static string DeleteKeyName => Catalog.Get(nameof(DeleteKeyName));
+
+    /// <summary>Disconnect</summary>
+    public static string Disconnect => Catalog.Get(nameof(Disconnect));
+
+    /// <summary>Disconnect from Redis</summary>
+    public static string DisconnectDescription => Catalog.Get(nameof(DisconnectDescription));
+
+    /// <summary>Logical database</summary>
+    public static string DriverDatabaseLabel => Catalog.Get(nameof(DriverDatabaseLabel));
+
+    /// <summary>Edit Redis connection</summary>
+    public static string EditConnectionName => Catalog.Get(nameof(EditConnectionName));
+
+    /// <summary>Edit connection…</summary>
+    public static string EditConnectionTooltip => Catalog.Get(nameof(EditConnectionTooltip));
+
+    /// <summary>The Redis JSON document to write back</summary>
+    public static string EditJsonName => Catalog.Get(nameof(EditJsonName));
+
+    /// <summary>The Redis value to write back</summary>
+    public static string EditValueName => Catalog.Get(nameof(EditValueName));
+
+    /// <summary>Enter at least one entry.</summary>
+    public static string EnterAtLeastOneEntry => Catalog.Get(nameof(EnterAtLeastOneEntry));
+
+    /// <summary>Enter a Redis connection string or URL, then connect again.</summary>
+    public static string EnterConnectionString => Catalog.Get(nameof(EnterConnectionString));
+
+    /// <summary>Enter a database number of 0 or more, then connect again.</summary>
+    public static string EnterDatabaseNumber => Catalog.Get(nameof(EnterDatabaseNumber));
+
+    /// <summary>Enter a field name.</summary>
+    public static string EnterFieldName => Catalog.Get(nameof(EnterFieldName));
+
+    /// <summary>Enter a field name for every row.</summary>
+    public static string EnterFieldNameEveryRow => Catalog.Get(nameof(EnterFieldNameEveryRow));
+
+    /// <summary>Enter the Redis server’s host name or address, then connect again.</summary>
+    public static string EnterHost => Catalog.Get(nameof(EnterHost));
+
+    /// <summary>Enter a key name.</summary>
+    public static string EnterKeyName => Catalog.Get(nameof(EnterKeyName));
+
+    /// <summary>Enter a field name for the new key.</summary>
+    public static string EnterNewKeyFieldName => Catalog.Get(nameof(EnterNewKeyFieldName));
+
+    /// <summary>Enter a valid time-series sample value.</summary>
+    public static string EnterSampleValue => Catalog.Get(nameof(EnterSampleValue));
+
+    /// <summary>Enter a valid sorted-set score for every row.</summary>
+    public static string EnterScoreEveryRow => Catalog.Get(nameof(EnterScoreEveryRow));
+
+    /// <summary>Enter a valid sorted-set score.</summary>
+    public static string EnterSortedSetScore => Catalog.Get(nameof(EnterSortedSetScore));
+
+    /// <summary>Fields</summary>
+    public static string EntriesFields => Catalog.Get(nameof(EntriesFields));
+
+    /// <summary>Members</summary>
+    public static string EntriesMembers => Catalog.Get(nameof(EntriesMembers));
+
+    /// <summary>Entries of this type can’t be removed one at a time. Delete the whole key instead.</summary>
+    public static string EntriesNotRemovable => Catalog.Get(nameof(EntriesNotRemovable));
+
+    /// <summary>Values</summary>
+    public static string EntriesValues => Catalog.Get(nameof(EntriesValues));
+
+    /// <summary>The Redis entry changed after it was displayed. The value was refreshed without deleting it.</summary>
+    public static string EntryChanged => Catalog.Get(nameof(EntryChanged));
+
+    /// <summary>Document</summary>
+    public static string EntryHeadingDocument => Catalog.Get(nameof(EntryHeadingDocument));
+
+    /// <summary>Selected entry</summary>
+    public static string EntryHeadingSelected => Catalog.Get(nameof(EntryHeadingSelected));
+
+    /// <summary>Value</summary>
+    public static string EntryHeadingValue => Catalog.Get(nameof(EntryHeadingValue));
+
+    /// <summary>This entry can’t be changed in place. Delete it and add it again.</summary>
+    public static string EntryNotEditable => Catalog.Get(nameof(EntryNotEditable));
+
+    /// <summary>Redis error</summary>
+    public static string ErrorNoticeTitle => Catalog.Get(nameof(ErrorNoticeTitle));
+
+    /// <summary>Expiry must be a positive number of seconds.</summary>
+    public static string ExpiryNotPositive => Catalog.Get(nameof(ExpiryNotPositive));
+
+    /// <summary>Field</summary>
+    public static string FieldHeader => Catalog.Get(nameof(FieldHeader));
+
+    /// <summary>Field</summary>
+    public static string FormFieldLabel => Catalog.Get(nameof(FormFieldLabel));
+
+    /// <summary>Member</summary>
+    public static string FormMemberLabel => Catalog.Get(nameof(FormMemberLabel));
+
+    /// <summary>Sample</summary>
+    public static string FormSampleLabel => Catalog.Get(nameof(FormSampleLabel));
+
+    /// <summary>Score</summary>
+    public static string FormScoreLabel => Catalog.Get(nameof(FormScoreLabel));
+
+    /// <summary>Value</summary>
+    public static string FormValueLabel => Catalog.Get(nameof(FormValueLabel));
+
+    /// <summary>Entry</summary>
+    public static string IdentityEntry => Catalog.Get(nameof(IdentityEntry));
+
+    /// <summary>Field</summary>
+    public static string IdentityField => Catalog.Get(nameof(IdentityField));
+
+    /// <summary>Identity</summary>
+    public static string IdentityHeader => Catalog.Get(nameof(IdentityHeader));
+
+    /// <summary>Member</summary>
+    public static string IdentityMember => Catalog.Get(nameof(IdentityMember));
+
+    /// <summary>Position</summary>
+    public static string IdentityPosition => Catalog.Get(nameof(IdentityPosition));
+
     /// <summary>{count, plural, one {# key} other {# keys}}</summary>
     public static string KeyCount(long count) => Catalog.Format(nameof(KeyCount), MessageArgument.Of(count));
+
+    /// <summary>Filter Redis keys</summary>
+    public static string KeyFilterName => Catalog.Get(nameof(KeyFilterName));
+
+    /// <summary>A glob pattern; Return filters the key list</summary>
+    public static string KeyFilterTooltip => Catalog.Get(nameof(KeyFilterTooltip));
+
+    /// <summary>Filter keys, e.g. user:*</summary>
+    public static string KeyFilterWatermark => Catalog.Get(nameof(KeyFilterWatermark));
+
+    /// <summary>Resize the Redis keys list</summary>
+    public static string KeyListSplitterName => Catalog.Get(nameof(KeyListSplitterName));
+
+    /// <summary>persistent</summary>
+    public static string KeyPersistent => Catalog.Get(nameof(KeyPersistent));
+
+    /// <summary>Redis key {name}</summary>
+    public static string KeyRowName(string name) => Catalog.Format(nameof(KeyRowName), MessageArgument.Of(name));
+
+    /// <summary>size unknown</summary>
+    public static string KeySizeUnknown => Catalog.Get(nameof(KeySizeUnknown));
+
+    /// <summary>The key no longer exists.</summary>
+    public static string KeySnapshotGone => Catalog.Get(nameof(KeySnapshotGone));
+
+    /// <summary>JSON preview is limited to {limit} characters.</summary>
+    public static string KeySnapshotJsonLimit(string limit) => Catalog.Format(nameof(KeySnapshotJsonLimit), MessageArgument.Of(limit));
+
+    /// <summary>TTL {remaining}</summary>
+    public static string KeyTimeToLive(string remaining) => Catalog.Format(nameof(KeyTimeToLive), MessageArgument.Of(remaining));
+
+    /// <summary>Redis key value</summary>
+    public static string KeyValueName => Catalog.Get(nameof(KeyValueName));
+
+    /// <summary>Redis keys</summary>
+    public static string KeysListName => Catalog.Get(nameof(KeysListName));
+
+    /// <summary>Keys</summary>
+    public static string KeysView => Catalog.Get(nameof(KeysView));
+
+    /// <summary>Browse Redis keys</summary>
+    public static string KeysViewName => Catalog.Get(nameof(KeysViewName));
+
+    /// <summary>A list element is addressed by its position.</summary>
+    public static string ListElementByPosition => Catalog.Get(nameof(ListElementByPosition));
+
+    /// <summary>Load More Keys</summary>
+    public static string LoadMoreKeys => Catalog.Get(nameof(LoadMoreKeys));
+
+    /// <summary>Load more Redis keys</summary>
+    public static string LoadMoreKeysName => Catalog.Get(nameof(LoadMoreKeysName));
+
+    /// <summary>Redis logical database</summary>
+    public static string LogicalDatabaseName => Catalog.Get(nameof(LogicalDatabaseName));
+
+    /// <summary>DB {index}</summary>
+    public static string LogicalDatabaseOption(string index) => Catalog.Format(nameof(LogicalDatabaseOption), MessageArgument.Of(index));
+
+    /// <summary>Channel</summary>
+    public static string MessageChannelHeader => Catalog.Get(nameof(MessageChannelHeader));
+
+    /// <summary>Payload</summary>
+    public static string MessagePayloadHeader => Catalog.Get(nameof(MessagePayloadHeader));
+
+    /// <summary>Time</summary>
+    public static string MessageTimeHeader => Catalog.Get(nameof(MessageTimeHeader));
+
+    /// <summary>Redis messages</summary>
+    public static string MessagesListName => Catalog.Get(nameof(MessagesListName));
+
+    /// <summary>Add another new key entry</summary>
+    public static string NewKeyAddRowName => Catalog.Get(nameof(NewKeyAddRowName));
+
+    /// <summary>New Redis JSON document</summary>
+    public static string NewKeyJsonName => Catalog.Get(nameof(NewKeyJsonName));
+
+    /// <summary>Create a Redis key</summary>
+    public static string NewKeyName => Catalog.Get(nameof(NewKeyName));
+
+    /// <summary>Key</summary>
+    public static string NewKeyNameLabel => Catalog.Get(nameof(NewKeyNameLabel));
+
+    /// <summary>New Redis key name</summary>
+    public static string NewKeyNameName => Catalog.Get(nameof(NewKeyNameName));
+
+    /// <summary>Remove this new key entry</summary>
+    public static string NewKeyRemoveRowName => Catalog.Get(nameof(NewKeyRemoveRowName));
+
+    /// <summary>New Key</summary>
+    public static string NewKeyTitle => Catalog.Get(nameof(NewKeyTitle));
+
+    /// <summary>New key…</summary>
+    public static string NewKeyTooltip => Catalog.Get(nameof(NewKeyTooltip));
+
+    /// <summary>Empty: no deadline.</summary>
+    public static string NewKeyTtlHint => Catalog.Get(nameof(NewKeyTtlHint));
+
+    /// <summary>New Redis key time to live in seconds</summary>
+    public static string NewKeyTtlName => Catalog.Get(nameof(NewKeyTtlName));
+
+    /// <summary>New Redis key type</summary>
+    public static string NewKeyTypeName => Catalog.Get(nameof(NewKeyTypeName));
+
+    /// <summary>New Redis key value</summary>
+    public static string NewKeyValueName => Catalog.Get(nameof(NewKeyValueName));
+
+    /// <summary>No connection — choose one from the connection menu.</summary>
+    public static string NoConnectionHint => Catalog.Get(nameof(NoConnectionHint));
+
+    /// <summary>This key holds no value the current page can show.</summary>
+    public static string NoEntriesBody => Catalog.Get(nameof(NoEntriesBody));
+
+    /// <summary>No entries</summary>
+    public static string NoEntriesHeading => Catalog.Get(nameof(NoEntriesHeading));
+
+    /// <summary>Values load a page at a time, with editing matched to each key type.</summary>
+    public static string NoKeySelectedBody => Catalog.Get(nameof(NoKeySelectedBody));
+
+    /// <summary>Select a Redis key</summary>
+    public static string NoKeySelectedHeading => Catalog.Get(nameof(NoKeySelectedHeading));
+
+    /// <summary>Connect, then scan. Only keys that match the pattern above are read.</summary>
+    public static string NoKeysBody => Catalog.Get(nameof(NoKeysBody));
+
+    /// <summary>No keys yet</summary>
+    public static string NoKeysHeading => Catalog.Get(nameof(NoKeysHeading));
+
+    /// <summary>Newest first. The panel keeps the most recent 500 messages it received.</summary>
+    public static string NoMessagesBody => Catalog.Get(nameof(NoMessagesBody));
+
+    /// <summary>No messages</summary>
+    public static string NoMessagesHeading => Catalog.Get(nameof(NoMessagesHeading));
+
+    /// <summary>Choose an index and run a query.</summary>
+    public static string NoResultsBody => Catalog.Get(nameof(NoResultsBody));
+
+    /// <summary>No results</summary>
+    public static string NoResultsHeading => Catalog.Get(nameof(NoResultsHeading));
+
+    /// <summary>This build of Asura can’t open SSH tunnels. Choose a direct connection to the Redis server instead.</summary>
+    public static string NoSshTunnels => Catalog.Get(nameof(NoSshTunnels));
+
+    /// <summary>Redis panel</summary>
+    public static string PanelName => Catalog.Get(nameof(PanelName));
+
+    /// <summary>At-most-once: messages sent while unsubscribed are gone.</summary>
+    public static string PubSubDeliveryNote => Catalog.Get(nameof(PubSubDeliveryNote));
+
+    /// <summary>Pub/Sub</summary>
+    public static string PubSubView => Catalog.Get(nameof(PubSubView));
+
+    /// <summary>Show Redis publish and subscribe</summary>
+    public static string PubSubViewName => Catalog.Get(nameof(PubSubViewName));
+
+    /// <summary>Publish</summary>
+    public static string Publish => Catalog.Get(nameof(Publish));
+
+    /// <summary>Redis channel to publish to</summary>
+    public static string PublishChannelName => Catalog.Get(nameof(PublishChannelName));
+
+    /// <summary>Channel</summary>
+    public static string PublishChannelWatermark => Catalog.Get(nameof(PublishChannelWatermark));
+
+    /// <summary>Publish</summary>
+    public static string PublishHeading => Catalog.Get(nameof(PublishHeading));
+
+    /// <summary>Publish the Redis message</summary>
+    public static string PublishName => Catalog.Get(nameof(PublishName));
+
+    /// <summary>Redis message payload</summary>
+    public static string PublishPayloadName => Catalog.Get(nameof(PublishPayloadName));
+
+    /// <summary>Payload</summary>
+    public static string PublishPayloadWatermark => Catalog.Get(nameof(PublishPayloadWatermark));
+
+    /// <summary>Sharded</summary>
+    public static string PublishSharded => Catalog.Get(nameof(PublishSharded));
+
+    /// <summary>Publish to the shard channel</summary>
+    public static string PublishShardedName => Catalog.Get(nameof(PublishShardedName));
 
     /// <summary>Channel</summary>
     public static string RedisSubscriptionKindChannel => Catalog.Get(nameof(RedisSubscriptionKindChannel));
@@ -21,4 +459,223 @@ public static partial class RedisText
 
     /// <summary>Shard</summary>
     public static string RedisSubscriptionKindShard => Catalog.Get(nameof(RedisSubscriptionKindShard));
+
+    /// <summary>Refresh Indexes</summary>
+    public static string RefreshIndexes => Catalog.Get(nameof(RefreshIndexes));
+
+    /// <summary>Refresh the Redis search indexes</summary>
+    public static string RefreshIndexesName => Catalog.Get(nameof(RefreshIndexesName));
+
+    /// <summary>Remove Entry</summary>
+    public static string RemoveEntry => Catalog.Get(nameof(RemoveEntry));
+
+    /// <summary>Remove the selected Redis entry</summary>
+    public static string RemoveEntryName => Catalog.Get(nameof(RemoveEntryName));
+
+    /// <summary>Remove Field</summary>
+    public static string RemoveField => Catalog.Get(nameof(RemoveField));
+
+    /// <summary>Remove Member</summary>
+    public static string RemoveMember => Catalog.Get(nameof(RemoveMember));
+
+    /// <summary>Remove this entry</summary>
+    public static string RemoveRowName => Catalog.Get(nameof(RemoveRowName));
+
+    /// <summary>Remove this row</summary>
+    public static string RemoveRowTooltip => Catalog.Get(nameof(RemoveRowTooltip));
+
+    /// <summary>Remove Value</summary>
+    public static string RemoveValue => Catalog.Get(nameof(RemoveValue));
+
+    /// <summary>Replace Document</summary>
+    public static string ReplaceDocument => Catalog.Get(nameof(ReplaceDocument));
+
+    /// <summary>Replace Member</summary>
+    public static string ReplaceMember => Catalog.Get(nameof(ReplaceMember));
+
+    /// <summary>Restart Redis key scan</summary>
+    public static string RestartScanName => Catalog.Get(nameof(RestartScanName));
+
+    /// <summary>Restart scan</summary>
+    public static string RestartScanTooltip => Catalog.Get(nameof(RestartScanTooltip));
+
+    /// <summary>Run the Redis search</summary>
+    public static string RunSearchName => Catalog.Get(nameof(RunSearchName));
+
+    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged.</summary>
+    public static string SaveConnectionFailed(string store) => Catalog.Format(nameof(SaveConnectionFailed), MessageArgument.Of(store));
+
+    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</summary>
+    public static string SaveConnectionFailedCleanup(string store) => Catalog.Format(nameof(SaveConnectionFailedCleanup), MessageArgument.Of(store));
+
+    /// <summary>Save Field</summary>
+    public static string SaveField => Catalog.Get(nameof(SaveField));
+
+    /// <summary>Save Member</summary>
+    public static string SaveMember => Catalog.Get(nameof(SaveMember));
+
+    /// <summary>Save Value</summary>
+    public static string SaveValue => Catalog.Get(nameof(SaveValue));
+
+    /// <summary>{count, plural, one {Scan complete · # key loaded} other {Scan complete · # keys loaded}}</summary>
+    public static string ScanComplete(long count) => Catalog.Format(nameof(ScanComplete), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, one {# key loaded · live SCAN} other {# keys loaded · live SCAN}}</summary>
+    public static string ScanLive(long count) => Catalog.Format(nameof(ScanLive), MessageArgument.Of(count));
+
+    /// <summary>Redis key scan progress</summary>
+    public static string ScanProgressName => Catalog.Get(nameof(ScanProgressName));
+
+    /// <summary>Score</summary>
+    public static string ScoreHeader => Catalog.Get(nameof(ScoreHeader));
+
+    /// <summary>Document</summary>
+    public static string SearchDocumentHeader => Catalog.Get(nameof(SearchDocumentHeader));
+
+    /// <summary>Index</summary>
+    public static string SearchIndexLabel => Catalog.Get(nameof(SearchIndexLabel));
+
+    /// <summary>Redis search index</summary>
+    public static string SearchIndexName => Catalog.Get(nameof(SearchIndexName));
+
+    /// <summary>Search matched {total, number}</summary>
+    public static string SearchMatched(long total) => Catalog.Format(nameof(SearchMatched), MessageArgument.Of(total));
+
+    /// <summary>Search matched {total, number}; showing first 200</summary>
+    public static string SearchMatchedTruncated(long total) => Catalog.Format(nameof(SearchMatchedTruncated), MessageArgument.Of(total));
+
+    /// <summary>Query</summary>
+    public static string SearchQueryLabel => Catalog.Get(nameof(SearchQueryLabel));
+
+    /// <summary>Redis search query</summary>
+    public static string SearchQueryName => Catalog.Get(nameof(SearchQueryName));
+
+    /// <summary>Result</summary>
+    public static string SearchResultHeader => Catalog.Get(nameof(SearchResultHeader));
+
+    /// <summary>Redis search results</summary>
+    public static string SearchResultsName => Catalog.Get(nameof(SearchResultsName));
+
+    /// <summary>This server doesn’t support FT.SEARCH, or your Redis user can’t check which commands it supports.</summary>
+    public static string SearchUnavailableBody => Catalog.Get(nameof(SearchUnavailableBody));
+
+    /// <summary>Redis Search is unavailable</summary>
+    public static string SearchUnavailableHeading => Catalog.Get(nameof(SearchUnavailableHeading));
+
+    /// <summary>Search</summary>
+    public static string SearchView => Catalog.Get(nameof(SearchView));
+
+    /// <summary>Query a Redis search index</summary>
+    public static string SearchViewName => Catalog.Get(nameof(SearchViewName));
+
+    /// <summary>Select connection</summary>
+    public static string SelectConnection => Catalog.Get(nameof(SelectConnection));
+
+    /// <summary>Select a key to inspect its value.</summary>
+    public static string SelectKeyHint => Catalog.Get(nameof(SelectKeyHint));
+
+    /// <summary>Select a row above to edit it.</summary>
+    public static string SelectRowHint => Catalog.Get(nameof(SelectRowHint));
+
+    /// <summary>The selected Redis entry</summary>
+    public static string SelectedEntryName => Catalog.Get(nameof(SelectedEntryName));
+
+    /// <summary>Selected Redis key</summary>
+    public static string SelectedKeyName => Catalog.Get(nameof(SelectedKeyName));
+
+    /// <summary>Redis {version} · {topology} · DB {database}</summary>
+    public static string ServerFacts(string version, string topology, string database) => Catalog.Format(nameof(ServerFacts), MessageArgument.Of(version), MessageArgument.Of(topology), MessageArgument.Of(database));
+
+    /// <summary>Redis server summary</summary>
+    public static string ServerSummaryName => Catalog.Get(nameof(ServerSummaryName));
+
+    /// <summary>Set Value</summary>
+    public static string SetValue => Catalog.Get(nameof(SetValue));
+
+    /// <summary>Redis state</summary>
+    public static string StateName => Catalog.Get(nameof(StateName));
+
+    /// <summary>Connected</summary>
+    public static string StatusConnected => Catalog.Get(nameof(StatusConnected));
+
+    /// <summary>Connecting</summary>
+    public static string StatusConnecting => Catalog.Get(nameof(StatusConnecting));
+
+    /// <summary>Connection failed</summary>
+    public static string StatusConnectionFailed => Catalog.Get(nameof(StatusConnectionFailed));
+
+    /// <summary>Disconnected</summary>
+    public static string StatusDisconnected => Catalog.Get(nameof(StatusDisconnected));
+
+    /// <summary>Password required</summary>
+    public static string StatusPasswordRequired => Catalog.Get(nameof(StatusPasswordRequired));
+
+    /// <summary>Subscribe</summary>
+    public static string Subscribe => Catalog.Get(nameof(Subscribe));
+
+    /// <summary>Subscribe</summary>
+    public static string SubscribeHeading => Catalog.Get(nameof(SubscribeHeading));
+
+    /// <summary>Subscribe to a Redis channel</summary>
+    public static string SubscribeName => Catalog.Get(nameof(SubscribeName));
+
+    /// <summary>Redis channel or pattern</summary>
+    public static string SubscribeTargetName => Catalog.Get(nameof(SubscribeTargetName));
+
+    /// <summary>Channel or pattern</summary>
+    public static string SubscribeTargetWatermark => Catalog.Get(nameof(SubscribeTargetWatermark));
+
+    /// <summary>Redis subscription kind</summary>
+    public static string SubscriptionKindName => Catalog.Get(nameof(SubscriptionKindName));
+
+    /// <summary>Redis subscriptions</summary>
+    public static string SubscriptionsListName => Catalog.Get(nameof(SubscriptionsListName));
+
+    /// <summary>Asura connects to Redis over TCP only. Enter the server’s host and port.</summary>
+    public static string TcpOnly => Catalog.Get(nameof(TcpOnly));
+
+    /// <summary>Cluster</summary>
+    public static string TopologyCluster => Catalog.Get(nameof(TopologyCluster));
+
+    /// <summary>Sentinel</summary>
+    public static string TopologySentinel => Catalog.Get(nameof(TopologySentinel));
+
+    /// <summary>Standalone</summary>
+    public static string TopologyStandalone => Catalog.Get(nameof(TopologyStandalone));
+
+    /// <summary>Unknown</summary>
+    public static string TopologyUnknown => Catalog.Get(nameof(TopologyUnknown));
+
+    /// <summary>Redis time to live in seconds</summary>
+    public static string TtlName => Catalog.Get(nameof(TtlName));
+
+    /// <summary>TTL seconds</summary>
+    public static string TtlSecondsLabel => Catalog.Get(nameof(TtlSecondsLabel));
+
+    /// <summary>Seconds until the key expires. Empty removes the deadline.</summary>
+    public static string TtlTooltip => Catalog.Get(nameof(TtlTooltip));
+
+    /// <summary>unknown</summary>
+    public static string UnknownVersion => Catalog.Get(nameof(UnknownVersion));
+
+    /// <summary>Unsubscribe</summary>
+    public static string Unsubscribe => Catalog.Get(nameof(Unsubscribe));
+
+    /// <summary>Unsubscribe from the selected Redis subscription</summary>
+    public static string UnsubscribeName => Catalog.Get(nameof(UnsubscribeName));
+
+    /// <summary>Asura can’t create a key of that type. Choose another type.</summary>
+    public static string UnsupportedNewKeyType => Catalog.Get(nameof(UnsupportedNewKeyType));
+
+    /// <summary>Redis view</summary>
+    public static string ViewPickerName => Catalog.Get(nameof(ViewPickerName));
+
+    /// <summary>{message} Redis said: {reply}</summary>
+    public static string WithServerReply(string message, string reply) => Catalog.Format(nameof(WithServerReply), MessageArgument.Of(message), MessageArgument.Of(reply));
+
+    /// <summary>Write the edited Redis value back</summary>
+    public static string WriteBackName => Catalog.Get(nameof(WriteBackName));
+
+    /// <summary>Write the Redis value</summary>
+    public static string WriteValueName => Catalog.Get(nameof(WriteValueName));
 }

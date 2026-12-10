@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -539,7 +540,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                     new NetworkConnectionError(
                         NetworkConnectionErrorCode.RuntimeMissing,
                         "network_provider_missing",
-                        $"The {selected.ConnectionKind} network provider is not available.",
+                        ConnectionsText.NetworkRouteProviderNotAvailable(selected.ConnectionKind.ToString()),
                         retryable: false));
             }
             else
@@ -565,7 +566,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                         new NetworkConnectionError(
                             NetworkConnectionErrorCode.Cancelled,
                             "network_connection_cancelled",
-                            "Connecting the route was canceled.",
+                            ConnectionsText.NetworkRouteConnectCanceled,
                             retryable: false));
                 }
             }
@@ -594,7 +595,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                     new NetworkConnectionError(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "network_provider_route_invalid",
-                        "The network provider did not return a usable workspace route.",
+                        ConnectionsText.NetworkRouteProviderUnusable,
                         retryable: true));
             }
 
@@ -646,7 +647,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                     new NetworkConnectionError(
                         NetworkConnectionErrorCode.RuntimeMissing,
                         "workspace_packet_gateway_unavailable",
-                        "This installation cannot start the isolated workspace network gateway.",
+                        ConnectionsText.NetworkRouteGatewayUnavailable,
                         retryable: false));
             }
 
@@ -692,7 +693,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                     handoffFailure = gatewaySnapshot.Error ?? new NetworkConnectionError(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "workspace_packet_gateway_not_ready",
-                        "The isolated workspace network gateway did not become ready.",
+                        ConnectionsText.NetworkRouteGatewayNotReady,
                         retryable: true);
                 }
 
@@ -758,12 +759,12 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                         new NetworkConnectionError(
                             NetworkConnectionErrorCode.AuthenticationRequired,
                             "network_password_prompt_unavailable",
-                            $"{connection.Name} needs a password to connect.",
+                            ConnectionsText.NetworkPasswordNeeded(connection.Name),
                             retryable: true)),
                     null);
             }
 
-            progress?.Report(new NetworkConnectionProgress("Waiting for password…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkRouteWaitingForPassword));
             var result = await _passwordPrompt.RequestPasswordAsync(
                     new NetworkPasswordPromptRequest(connection.Id, connection.Name),
                     cancellationToken)
@@ -895,7 +896,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 return NetworkConnectionResult<Unit>.Fail(new NetworkConnectionError(
                     NetworkConnectionErrorCode.RouteUnavailable,
                     "workspace_network_kill_switch_requires_isolation",
-                    "A VPN kill switch requires workspace isolation; host-wide routing is never changed.",
+                    ConnectionsText.NetworkKillSwitchNeedsIsolation,
                     retryable: false));
             }
 
@@ -904,7 +905,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 return NetworkConnectionResult<Unit>.Fail(new NetworkConnectionError(
                     NetworkConnectionErrorCode.RuntimeMissing,
                     "workspace_network_kill_switch_unavailable",
-                    "This workspace isolation runtime cannot enforce the VPN kill switch.",
+                    ConnectionsText.NetworkKillSwitchUnsupported,
                     retryable: false));
             }
 
@@ -936,7 +937,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 return NetworkConnectionResult<Unit>.Fail(new NetworkConnectionError(
                     NetworkConnectionErrorCode.RouteUnavailable,
                     "workspace_network_kill_switch_disarm_unavailable",
-                    "The workspace VPN kill switch could not restore direct isolate egress.",
+                    ConnectionsText.NetworkVpnKillSwitchDisarmFailed,
                     retryable: true));
             }
 
@@ -1010,7 +1011,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 NetworkConnectionErrorCode.RouteUnavailable,
                 "network_connection_cleanup_failed",
                 connection.Snapshot.Status
-                    ?? "The previous route could not be closed safely.",
+                    ?? ConnectionsText.NetworkRouteCleanupFailed,
                 retryable: true));
 
         private sealed record ConnectionCleanupFailure(
@@ -1224,7 +1225,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                         new NetworkConnectionError(
                             NetworkConnectionErrorCode.ConnectionFailed,
                             "workspace_network_reconnect_failed",
-                            "Automatic network reconnection stopped unexpectedly. Select the route again to retry.",
+                            ConnectionsText.NetworkRouteReconnectStopped,
                             retryable: false));
                 }
             }
@@ -1300,7 +1301,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
             new(
                 error.Code,
                 error.StableCode,
-                $"{error.Message} Reconnecting automatically.",
+                ConnectionsText.NetworkReconnectingAutomatically(error.Message),
                 error.Retryable);
 
         private NetworkConnectionError ManualReconnectRequired(NetworkConnectionError error) =>
@@ -1308,7 +1309,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                 ? new NetworkConnectionError(
                     error.Code,
                     error.StableCode,
-                    $"{error.Message} Select the route again to reconnect.",
+                    ConnectionsText.NetworkSelectRouteToReconnect(error.Message),
                     error.Retryable)
                 : error;
 
@@ -1340,7 +1341,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
             NetworkConnectionSnapshot providerSnapshot) => new(
             NetworkConnectionErrorCode.ConnectionFailed,
             "network_connection_lost",
-            providerSnapshot.Status ?? "The route lost its connection.",
+            providerSnapshot.Status ?? ConnectionsText.NetworkRouteConnectionLost,
             retryable: true);
 
         private sealed class GuardAttachedConnectionSession(
@@ -1349,7 +1350,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
             private NetworkConnectionSnapshot _snapshot = new(
                 connectionId,
                 NetworkConnectionState.Connected,
-                "The proxy is enforced inside the workspace environment.");
+                ConnectionsText.NetworkProxyEnforcedInWorkspace);
             private int _disposed;
 
             public NetworkConnectionSnapshot Snapshot => _snapshot;

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -29,9 +30,9 @@ public sealed partial class MainWindowViewModel
         var factory = workspace is null ? null : WorkspaceRuntimeServicesFor(workspace.Id)?.Backends.KubernetesPanelSessionFactory;
         if (workspace is null || tab is null || factory is null) { return false; }
         var target = new KubernetesFileTarget(profile, request.Pod, request.Container);
-        var panel = new FileRuntimePanelViewModel(PanelInstanceId.New(), $"{request.Pod.Name} files",
+        var panel = new FileRuntimePanelViewModel(PanelInstanceId.New(), KubernetesText.PodFilesTitle(request.Pod.Name),
             new KubernetesFilePanelClient(factory, target), deferInitialization: true, kubernetesTarget: target);
-        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, "Kubernetes container files", () =>
+        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, RuntimeGraphOperation.KubernetesContainerFiles, () =>
         {
             _ = tab.SplitWithPanel(source.Id, PanelSplitOrientation.LeftRight, panel);
             StartTrackingRecovery(panel); _ = tab.ActivatePanel(panel.Id);
@@ -54,9 +55,9 @@ public sealed partial class MainWindowViewModel
             terminalProfile is null ? null : TerminalRenderProfileSnapshot.FromProfile(terminalProfile),
             SessionClient, ClientId, _startupCommandDispatcher,
             keymap: keymap is null ? null : TerminalKeymapSnapshot.FromProfile(keymap),
-            connectionDisplayName: $"{profile.ContextName} · {request.Pod.Namespace}/{request.Pod.Name} · {request.Container ?? "default container"}",
+            connectionDisplayName: $"{profile.ContextName} · {request.Pod.Namespace}/{request.Pod.Name} · {request.Container ?? KubernetesText.DefaultContainer}",
             kubernetesTarget: target);
-        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, "Kubernetes pod terminal", () =>
+        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, RuntimeGraphOperation.KubernetesPodTerminal, () =>
         {
             _ = tab.SplitWithPanel(source.Id, PanelSplitOrientation.LeftRight, panel);
             StartTrackingRecovery(panel); _ = tab.ActivatePanel(panel.Id);
@@ -77,12 +78,12 @@ public sealed partial class MainWindowViewModel
             connectionString = client.BuildConnectionString(driver.Id, new(Host: host, Port: forward.EndpointPort,
             Database: forward.DatabaseName, Username: forward.DatabaseUsername));
         }
-        catch (ArgumentException) { SetError("Review the database name and username for this driver."); return false; }
-        var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Forwarded database", client,
+        catch (ArgumentException) { SetError(KubernetesText.ForwardDatabaseCredentialsInvalid); return false; }
+        var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), KubernetesText.ForwardedDatabaseTitle, client,
             driver.Id, connectionString, sessionPassword: forward.DatabasePassword, sqlLanguageService: _sqlLanguageService,
             persistedConnection: false, transientConnection: true);
         forward.DatabasePassword = string.Empty;
-        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, "Kubernetes forward database", () =>
+        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, RuntimeGraphOperation.KubernetesForwardDatabase, () =>
         {
             tab.AddPanel(panel); StartTrackingRecovery(panel); _ = tab.ActivatePanel(panel.Id);
         }, cancellationToken);
@@ -95,8 +96,8 @@ public sealed partial class MainWindowViewModel
         var workspace = _openWorkspaces.FirstOrDefault(item => item.Id == state.Key);
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null) { return false; }
-        var panel = CreateBrowserPanel(workspace.Id, tab.Id, PanelInstanceId.New(), "Pod forward", address);
-        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, "Kubernetes forward browser", () =>
+        var panel = CreateBrowserPanel(workspace.Id, tab.Id, PanelInstanceId.New(), KubernetesText.PodForwardTitle, address);
+        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, RuntimeGraphOperation.KubernetesForwardBrowser, () =>
         {
             tab.AddPanel(panel); StartTrackingRecovery(panel); _ = tab.ActivatePanel(panel.Id);
         }, cancellationToken);
@@ -134,12 +135,12 @@ public sealed partial class MainWindowViewModel
         if (target is not null && (profile is null || !profile.IsEnabled))
         {
             return new UnavailableRuntimePanelViewModel(id, PanelKind.Kubernetes, title, "Kubernetes",
-                "The saved Kubernetes connection is no longer available.");
+                KubernetesText.SavedConnectionUnavailable);
         }
         if (factory is null)
         {
             return new UnavailableRuntimePanelViewModel(id, PanelKind.Kubernetes, title, "Kubernetes",
-                "Kubernetes is unavailable in this workspace execution environment.");
+                KubernetesText.UnavailableInEnvironment);
         }
         return new KubernetesRuntimePanelViewModel(id, title, profile,
             profile is null ? null : token => factory.OpenAsync(profile, token), target,
@@ -154,7 +155,7 @@ public sealed partial class MainWindowViewModel
             ? _catalog.Snapshot.KubernetesConnections.FirstOrDefault(item => item.Value.Id == id) : null;
         if (existingId is not null && existing is null)
         {
-            SetError("That Kubernetes connection no longer exists.");
+            SetError(KubernetesText.ConnectionGone);
             return null;
         }
         var result = await _catalog.SaveKubernetesConnectionAsync(profile, existing?.Revision, cancellationToken);
@@ -168,7 +169,7 @@ public sealed partial class MainWindowViewModel
         var profile = FindKubernetesConnection(id);
         var workspace = RuntimeWorkspace;
         var tab = workspace?.Tabs.FirstOrDefault(item => item.Panels.Contains(panel));
-        if (profile is null || workspace is null || tab is null) { SetError("The Kubernetes panel or connection is no longer available."); return false; }
+        if (profile is null || workspace is null || tab is null) { SetError(KubernetesText.PanelOrConnectionGone); return false; }
         var replacement = CreateKubernetesPanel(panel.Id, panel.Title, new(id, profile.DefaultNamespace), workspace.Id);
         if (!tab.ReplacePanel(panel, replacement)) { replacement.Dispose(); return false; }
         Notifications.Watch(workspace);
@@ -185,12 +186,12 @@ public sealed partial class MainWindowViewModel
     {
         var workspace = RuntimeWorkspace;
         var tab = workspace?.ActiveTab;
-        if (workspace is null || tab is null) { SetError("Open a workspace tab before adding a Kubernetes panel."); return false; }
+        if (workspace is null || tab is null) { SetError(KubernetesText.OpenTabFirst); return false; }
         var profile = profileId is { } id ? FindKubernetesConnection(id) : null;
-        if (profileId is not null && profile is null) { SetError("That Kubernetes connection no longer exists."); return false; }
+        if (profileId is not null && profile is null) { SetError(KubernetesText.ConnectionGone); return false; }
         var panel = CreateKubernetesPanel(PanelInstanceId.New(), "Kubernetes",
             profile is null ? null : new(profile.Id, profile.DefaultNamespace), workspace.Id);
-        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, "Kubernetes panel creation", () =>
+        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, panel, RuntimeGraphOperation.KubernetesPanelCreation, () =>
         {
             tab.AddPanel(panel); StartTrackingRecovery(panel); _ = tab.ActivatePanel(panel.Id);
         }, cancellationToken);
@@ -199,11 +200,11 @@ public sealed partial class MainWindowViewModel
     public async Task<bool> LaunchSavedKubernetesAsync(KubernetesConnectionProfileId id, CancellationToken cancellationToken = default)
     {
         var profile = FindKubernetesConnection(id);
-        if (profile is null) { SetError("That Kubernetes connection no longer exists."); return false; }
+        if (profile is null) { SetError(KubernetesText.ConnectionGone); return false; }
         if (RuntimeWorkspace is { } workspace)
         {
             return await AppendRuntimeTabAsync(workspace, runtime => CreateSavedKubernetesTab(profile, runtime.Id),
-                "Kubernetes connection tab creation", cancellationToken);
+                RuntimeGraphOperation.KubernetesConnectionTabCreation, cancellationToken);
         }
         var runtimeWorkspace = new RuntimeWorkspaceViewModel(WorkspaceInstanceId.New(), profile.Name,
             ThemePreference.BrandAccent.ToString(), [], CurrentAgentPolicyProvenance());

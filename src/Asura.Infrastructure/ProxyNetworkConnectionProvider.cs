@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -45,7 +46,7 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
             return Fail(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "proxy_configuration_invalid",
-                "The selected network connection is not a proxy configuration.",
+                ConnectionsText.NetworkProxyConfigurationInvalid,
                 retryable: false);
         }
 
@@ -54,11 +55,11 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
             return Fail(
                 NetworkConnectionErrorCode.RouteUnavailable,
                 "proxy_isolated_routing_unavailable",
-                "Proxy routing cannot yet cover all traffic from an isolated workspace.",
+                ConnectionsText.NetworkProxyIsolatedUnavailable,
                 retryable: false);
         }
 
-        progress?.Report(new NetworkConnectionProgress("Preparing the proxy adapter…"));
+        progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkProxyPreparingProgress));
         var password = await ResolvePasswordAsync(
                 request.Connection.Id,
                 proxy.PasswordSecret,
@@ -89,12 +90,12 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
                 return Fail(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "proxy_adapter_start_failed",
-                    "The local proxy adapter could not be started.",
+                    ConnectionsText.NetworkProxyAdapterStartFailed,
                     retryable: true);
             }
 
             progress?.Report(new NetworkConnectionProgress(
-                "Verifying proxy route reachability…"));
+                ConnectionsText.NetworkProxyVerifyingProgress));
             SocksReachabilityResult reachability;
             try
             {
@@ -108,7 +109,7 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
                 return Fail(
                     NetworkConnectionErrorCode.Cancelled,
                     "proxy_route_probe_cancelled",
-                    "Proxy route testing was canceled.",
+                    ConnectionsText.NetworkProxyTestCanceled,
                     retryable: false);
             }
 
@@ -117,7 +118,7 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
                 if (adapter.AuthenticationRejected)
                 {
                     return Fail(NetworkConnectionErrorCode.AuthenticationRejected,
-                        "proxy_authentication_rejected", "The proxy rejected the supplied password.", retryable: false);
+                        "proxy_authentication_rejected", ConnectionsText.NetworkProxyPasswordRejected, retryable: false);
                 }
 
                 return Fail(
@@ -151,19 +152,19 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
         failure switch
         {
             SocksReachabilityFailure.ListenerUnavailable =>
-                "The local proxy adapter stopped before Asura could test it.",
+                ConnectionsText.NetworkProxyProbeListenerUnavailable,
             SocksReachabilityFailure.SocksHandshakeRejected =>
-                "The proxy rejected Asura's SOCKS5 health check.",
+                ConnectionsText.NetworkProxyProbeHandshakeRejected,
             SocksReachabilityFailure.DestinationRejected =>
-                "The proxy rejected connections to the public health-check peers. Check its allowed destinations and access policy.",
+                ConnectionsText.NetworkProxyProbeDestinationRejected,
             SocksReachabilityFailure.TlsRejected =>
-                "Traffic crossed the proxy, but TLS validation failed. Check for TLS interception on the route.",
+                ConnectionsText.NetworkProxyProbeTlsRejected,
             SocksReachabilityFailure.InvalidHttpResponse =>
-                "Traffic crossed the proxy, but the public health-check peer returned an invalid response.",
+                ConnectionsText.NetworkProxyProbeInvalidResponse,
             SocksReachabilityFailure.TimedOut =>
-                "The proxy timed out while reaching the public health-check peers. Check its address, firewall, and access policy.",
+                ConnectionsText.NetworkProxyProbeTimedOut,
             _ =>
-                "The proxy could not carry the public health check. Check its address, credentials, allowed destinations, and firewall.",
+                ConnectionsText.NetworkProxyProbeFailed,
         };
 
     private async ValueTask<NetworkConnectionResult<byte[]>> ResolvePasswordAsync(
@@ -204,7 +205,7 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
             return Fail<byte[]>(
                 NetworkConnectionErrorCode.Cancelled,
                 "proxy_secret_cancelled",
-                "Proxy credential access was canceled.",
+                ConnectionsText.NetworkProxyCredentialCanceled,
                 retryable: false);
         }
 
@@ -218,8 +219,8 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
                     : NetworkConnectionErrorCode.InvalidConfiguration,
                 "proxy_secret_unavailable",
                 authenticationRequired
-                    ? "Authentication is required to access the proxy credential."
-                    : "The proxy credential is unavailable.",
+                    ? ConnectionsText.NetworkProxyCredentialAuthenticationRequired
+                    : ConnectionsText.NetworkProxyCredentialUnavailable,
                 failure.Error.Retryable || authenticationRequired);
         }
 
@@ -251,7 +252,7 @@ public sealed class ProxyNetworkConnectionProvider : INetworkConnectionProvider
         public NetworkConnectionSnapshot Snapshot { get; } = new(
             connectionId,
             NetworkConnectionState.Connected,
-            "Proxy enabled");
+            ConnectionsText.NetworkProxyEnabledStatus);
 
         public WorkspaceNetworkEgress Egress { get; } =
             WorkspaceNetworkEgress.ViaProxy(

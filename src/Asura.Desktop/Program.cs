@@ -6,6 +6,7 @@ using Asura.Application.ApplicationUpdates;
 using Asura.Application.Localization;
 using Asura.Browser;
 using Asura.ConnectionBackend;
+using Asura.Core.Vocabulary;
 using Asura.Infrastructure;
 using Asura.SessionHost;
 using Asura.Terminal;
@@ -79,8 +80,8 @@ internal static class Program
 
         if (args.Length > 0 && string.Equals(args[0], DesktopStartupFailurePresenter.RecoveryUiSwitch, StringComparison.Ordinal))
         {
-            DesktopStartupFailurePresenter.TryShow("Asura needs to recover",
-                "The workspace stopped unexpectedly. Your saved profile is kept.", args[1..]);
+            DesktopStartupFailurePresenter.TryShow(ShellText.StartupRecoverTitle,
+                ShellText.StartupWorkspaceStoppedDetail, args[1..]);
             return;
         }
 
@@ -146,8 +147,8 @@ internal static class Program
         catch (Exception error) when (error is ArgumentException or IOException or UnauthorizedAccessException)
         {
             SecretSafeDiagnosticProjection.WriteStandardError("desktop.profile-selection.rejected", error);
-            DesktopStartupFailurePresenter.TryShow("Choose a workspace to recover",
-                "The selected workspace could not be opened. Your saved data is kept.", args);
+            DesktopStartupFailurePresenter.TryShow(ShellText.StartupChooseRecoveryTitle,
+                ShellText.StartupSelectedWorkspaceFailedDetail, args);
             Environment.ExitCode = 2;
             return;
         }
@@ -197,7 +198,7 @@ internal static class Program
             // Preparation resumes on worker threads. Avalonia, including an
             // error-only lifetime, must start on this original macOS thread.
             DesktopStartupFailurePresenter.TryShow(
-                "Asura could not open this profile",
+                ShellText.StartupProfileFailedTitle,
                 failure.Message,
                 args);
             Environment.ExitCode = 1;
@@ -291,7 +292,7 @@ internal static class Program
                     // time — a recovery workspace reused from an earlier
                     // fall-back looks just like all the workspaces being gone.
                     var application = services.GetRequiredService<AsuraApplication>();
-                    application.WindowTitleQualifier = "Recovery Workspace";
+                    application.WindowTitleQualifier = ShellText.StartupRecoveryWindowQualifier;
                     var profileArguments = DesktopProfileConfiguration.ProfileArguments(originalArguments);
                     application.RecoveryWorkspace = new RecoveryWorkspaceNotice(
                         profileFailure,
@@ -487,7 +488,7 @@ internal static class Program
         catch (Exception error) when (error is not OutOfMemoryException)
         {
             SecretSafeDiagnosticProjection.WriteStandardError("desktop.instance-start.failed", error);
-            return new StartupPreparation.Failed("The workspace could not be opened. Try again or use a separate recovery workspace.");
+            return new StartupPreparation.Failed(ShellText.StartupWorkspaceFailed);
         }
         if (instanceStart is SingleInstanceStartResult.ExistingInstanceActivated)
         {
@@ -515,7 +516,7 @@ internal static class Program
                 return null;
             }
 
-            return new StartupPreparation.Failed("Asura could not be started to open the folder.");
+            return new StartupPreparation.Failed(ShellText.StartupOpenFolderFailed);
         }
 
         ServiceProvider? services = null;
@@ -529,7 +530,7 @@ internal static class Program
             {
                 Abandon();
                 return new StartupPreparation.Failed(
-                    "This workspace already has saved data. Restore its original secret store or local vault header, then reopen Asura.",
+                    ShellText.StartupWorkspaceHasSavedData,
                     AllowRecovery: false);
             }
             services = DesktopComposition.CreateServiceProvider(profile, localVault);
@@ -568,8 +569,8 @@ internal static class Program
             SecretSafeDiagnosticProjection.WriteStandardError("desktop.profile-prepare.failed", error);
             Abandon();
             return localVault
-                ? new StartupPreparation.Failed("Asura couldn’t read this local vault. Check the profile files or restore them from a backup, then reopen Asura.", AllowRecovery: false)
-                : new StartupPreparation.Failed("Saved data could not be opened. Your profile is kept. Try again or use a separate recovery workspace.");
+                ? new StartupPreparation.Failed(ShellText.StartupLocalVaultUnreadable, AllowRecovery: false)
+                : new StartupPreparation.Failed(ShellText.StartupSavedDataFailed);
         }
 
         void Abandon()
@@ -619,7 +620,7 @@ internal static class Program
             ReportLifecycleFailure(
                 "initialize its recovery marker",
                 startResult.Error!);
-            return $"Local application data is unavailable ({startResult.Error!.Code}).";
+            return ShellText.StartupLocalDataUnavailable(startResult.Error!.Code.ToString());
         }
 
         var startupState = services.GetRequiredService<ApplicationStartupState>();
@@ -633,7 +634,7 @@ internal static class Program
             SecretSafeDiagnosticProjection.WriteStandardError(
                 "desktop.agent-audit-recovery.failed",
                 SecretSafeDiagnosticKind.Unexpected);
-            return "The local agent audit trail is unavailable or invalid.";
+            return ShellText.StartupAuditTrailUnavailable;
         }
 
         var catalog = services.GetRequiredService<IDefinitionCatalog>();
@@ -643,8 +644,7 @@ internal static class Program
             SecretSafeDiagnosticProjection.WriteStandardError(
                 "desktop.definition-catalog.load-failed",
                 SecretSafeDiagnosticKind.Unexpected);
-            return $"Saved connections and workspaces are unavailable "
-                + $"({catalogResult.Error!.Code}).";
+            return ShellText.StartupCatalogUnavailable(catalogResult.Error!.Code.ToString());
         }
 
         // Preference failures do not prevent startup. Unreadable agent

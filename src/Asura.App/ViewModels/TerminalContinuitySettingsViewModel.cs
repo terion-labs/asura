@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -11,8 +12,8 @@ public sealed record ManagedRemoteSessionViewModel(
     public string SessionName => Lease.Session.SessionName;
 
     public string Status => Lease.State == TerminalMultiplexerLeaseState.Active
-        ? "Detached or active"
-        : "Cleanup pending";
+        ? TerminalText.ContinuityDetachedOrActive
+        : TerminalText.ContinuityCleanupPending;
 
     public bool IsCleanupPending =>
         Lease.State == TerminalMultiplexerLeaseState.TerminationPending;
@@ -76,7 +77,7 @@ public sealed class TerminalContinuitySettingsViewModel : ObservableObject, IDis
         var leases = await _coordinator.ListAsync(cancellationToken);
         if (!preference.IsSuccess || !leases.IsSuccess)
         {
-            _setError("Asura couldn't load the terminal continuity settings. Close Settings and open it again.");
+            _setError(TerminalText.ContinuityLoadFailed);
             return false;
         }
 
@@ -117,7 +118,7 @@ public sealed class TerminalContinuitySettingsViewModel : ObservableObject, IDis
                 cancellationToken);
             if (!result.IsSuccess)
             {
-                _setError("Asura couldn't save the terminal continuity settings. Try again.");
+                _setError(TerminalText.ContinuitySaveFailed);
                 OnPropertyChanged(nameof(UseForSshTerminals));
                 return false;
             }
@@ -141,7 +142,7 @@ public sealed class TerminalContinuitySettingsViewModel : ObservableObject, IDis
         if (_coordinator is null
             || _resolveConnection(item.Lease.ConnectionId) is not { } connection)
         {
-            _setError("The connection for this managed remote session is unavailable.");
+            _setError(TerminalText.ContinuityConnectionUnavailable);
             return;
         }
 

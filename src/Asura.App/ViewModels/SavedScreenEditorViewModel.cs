@@ -16,7 +16,7 @@ public sealed record ScreenConnectionOption(
     bool IsAvailable,
     ConnectionKind? ConnectionKind = null)
 {
-    public string DisplayName => IsAvailable ? $"{Name} · {Kind}" : $"Missing · {Name}";
+    public string DisplayName => IsAvailable ? $"{Name} · {Kind}" : WorkspacesText.MissingOption(Name);
 }
 
 public sealed record ScreenFileProviderOption(
@@ -25,7 +25,7 @@ public sealed record ScreenFileProviderOption(
     string Kind,
     bool IsAvailable)
 {
-    public string DisplayName => IsAvailable ? $"{Name} · {Kind}" : $"Missing · {Name}";
+    public string DisplayName => IsAvailable ? $"{Name} · {Kind}" : WorkspacesText.MissingOption(Name);
 }
 
 public sealed record SavedScreenLayoutOption(
@@ -43,7 +43,7 @@ public sealed record SavedScreenLayoutOption(
     /// </summary>
     public string DisplayName => IsAvailable && Definition is not null
         ? Name
-        : $"Missing · {Name}";
+        : WorkspacesText.MissingOption(Name);
 }
 
 public sealed record ScreenPanelKindOption(ScreenPanelKind Kind, string DisplayName);
@@ -53,14 +53,14 @@ public sealed class StartupCommandDeliveryFailurePolicyOption
     public static StartupCommandDeliveryFailurePolicyOption RetryWhileLive { get; } =
         new(
             StartupCommandDeliveryFailurePolicy.RetryWhileLive,
-            "Retry while live");
+            WorkspacesText.DeliveryFailureRetryWhileLive);
 
     public static StartupCommandDeliveryFailurePolicyOption
         StopAfterFirstDeliveryFailure
     { get; } =
         new(
             StartupCommandDeliveryFailurePolicy.StopAfterFirstDeliveryFailure,
-            "Stop after first delivery failure");
+            WorkspacesText.DeliveryFailureStopAfterFirst);
 
     public static IReadOnlyList<StartupCommandDeliveryFailurePolicyOption> All { get; } =
         Array.AsReadOnly(
@@ -143,7 +143,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
             .ThenBy(candidate => candidate.Id.Value, StringComparer.Ordinal)
             .FirstOrDefault()
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "Create a layout before creating a saved screen."));
+                WorkspacesText.ScreenNeedsLayout));
         var connectionId = connections
             .OrderBy(candidate => candidate.Name, DisplayOrder.Instance)
             .Select(candidate => (ConnectionId?)candidate.Id)
@@ -153,15 +153,15 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
                 ScreenPanelId.New(),
                 slot.Id,
                 ScreenPanelKind.Terminal,
-                "Terminal",
+                PanelTypeNames.Name(ScreenPanelKind.Terminal),
                 connectionId,
                 PanelStartupBehavior.None))
             .ToArray();
         var screen = new ScreenDefinition(
             ScreenId.New(),
             ScreenDefinition.CurrentSchemaVersion,
-            string.IsNullOrWhiteSpace(name) ? "Saved screen" : name.Trim(),
-            "A reusable panel layout.",
+            string.IsNullOrWhiteSpace(name) ? WorkspacesText.NewScreenName : name.Trim(),
+            WorkspacesText.NewScreenDescription,
             layout.Id,
             panels);
         return new SavedScreenEditorViewModel(
@@ -220,9 +220,9 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
 
     public bool IsNew => ExpectedRevision is null;
 
-    public string EditorTitle => IsNew ? "New Saved Screen" : "Edit Saved Screen";
+    public string EditorTitle => IsNew ? WorkspacesText.ScreenEditorNewTitle : WorkspacesText.ScreenEditorEditTitle;
 
-    public string PrimaryActionLabel => IsNew ? "Create Screen" : "Save Screen";
+    public string PrimaryActionLabel => IsNew ? WorkspacesText.ScreenEditorCreateButton : WorkspacesText.ScreenEditorSaveButton;
 
     public bool CanDuplicate => !IsNew;
 
@@ -257,8 +257,11 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     }
 
     public string LayoutSummary => SelectedLayout.Definition is { } layout
-        ? $"{layout.Grid.Columns} × {layout.Grid.Rows} grid · {CommonText.PanelCount(layout.Slots.Count)}"
-        : "The selected layout is no longer available.";
+        ? WorkspacesText.LayoutGridSummary(
+            layout.Grid.Columns.ToString(CultureInfo.CurrentCulture),
+            layout.Grid.Rows.ToString(CultureInfo.CurrentCulture),
+            layout.Slots.Count)
+        : WorkspacesText.SelectedLayoutGone;
 
     public bool HasMissingLayout => !SelectedLayout.IsAvailable;
 
@@ -303,12 +306,12 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     public bool CanEdit => !IsSaving;
 
     public string DirtyStatus => IsSaving
-        ? "Saving"
+        ? WorkspacesText.DirtyStatusSaving
         : IsNew
-        ? "Unsaved new screen"
+        ? WorkspacesText.DirtyStatusNewScreen
         : IsDirty
-            ? "Unsaved changes"
-            : "Saved";
+            ? WorkspacesText.DirtyStatusUnsaved
+            : CommonText.Saved;
 
     public int MissingConnectionCount => _panels.Count(panel => panel.HasMissingConnection);
 
@@ -349,13 +352,13 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
 
     public string PersistenceErrorLabel => PersistenceError?.Code switch
     {
-        DefinitionStoreErrorCode.RevisionConflict => "Revision conflict",
-        DefinitionStoreErrorCode.DependencyConflict => "Missing dependency",
-        DefinitionStoreErrorCode.Cancelled => "Save canceled",
-        DefinitionStoreErrorCode.StorageUnavailable => "Storage unavailable",
-        DefinitionStoreErrorCode.StorageFailure => "Storage failure",
+        DefinitionStoreErrorCode.RevisionConflict => WorkspacesText.SaveErrorRevisionConflict,
+        DefinitionStoreErrorCode.DependencyConflict => WorkspacesText.SaveErrorMissingDependency,
+        DefinitionStoreErrorCode.Cancelled => WorkspacesText.SaveErrorCanceled,
+        DefinitionStoreErrorCode.StorageUnavailable => WorkspacesText.SaveErrorStorageUnavailable,
+        DefinitionStoreErrorCode.StorageFailure => WorkspacesText.SaveErrorStorageFailure,
         null => string.Empty,
-        _ => "Save failed",
+        _ => WorkspacesText.SaveErrorFailed,
     };
 
     public IReadOnlyList<LauncherScreenPanelPreviewViewModel> PreviewPanels
@@ -398,8 +401,8 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     public SavedScreenEditorSaveRequest CreateDuplicateRequest()
     {
         var duplicateName = string.IsNullOrWhiteSpace(Name)
-            ? "Saved screen copy"
-            : $"{Name.Trim()} copy";
+            ? WorkspacesText.DuplicateScreenName
+            : WorkspacesText.DuplicateName(Name.Trim());
         return CreateSaveRequest(ScreenId.New(), duplicateName, null);
     }
 
@@ -437,18 +440,18 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     {
         if (string.IsNullOrWhiteSpace(name))
         {
-            throw InvalidField.Exception(nameof(Name), "Enter a name for the screen.");
+            throw InvalidField.Exception(nameof(Name), WorkspacesText.ScreenNameRequired);
         }
 
         if (SelectedLayout.Definition is not { } layout)
         {
-            throw InvalidField.Exception(nameof(SelectedLayout), "Choose an available layout before saving.");
+            throw InvalidField.Exception(nameof(SelectedLayout), WorkspacesText.ScreenLayoutRequired);
         }
 
         if (HasInvalidBrowserAddresses)
         {
             throw FailureReason.Readable(new ArgumentException(
-                "Enter a complete HTTP or HTTPS startup address for each browser panel, or leave the address empty."));
+                WorkspacesText.ScreenInvalidBrowserAddress));
         }
 
         var missing = _panels.Where(panel => panel.HasMissingDefinition).ToArray();
@@ -466,7 +469,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
         {
             // The policy editor's own refusal names its storage rules.
             throw FailureReason.Readable(new ArgumentException(
-                "Choose an available AI provider and enter a model for the screen’s agent, or turn the agent off.",
+                WorkspacesText.ScreenInvalidAgentPolicy,
                 exception));
         }
 
@@ -514,14 +517,14 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
 
             PersistenceError = result.Error ?? new DefinitionStoreError(
                 DefinitionStoreErrorCode.StorageFailure,
-                "Asura couldn't save the screen. Try again.");
+                WorkspacesText.ScreenSaveFailed);
             return false;
         }
         catch (OperationCanceledException)
         {
             PersistenceError = new DefinitionStoreError(
                 DefinitionStoreErrorCode.Cancelled,
-                "Saving was canceled. The draft remains open.");
+                WorkspacesText.SaveCanceledDraftOpen);
             return false;
         }
         finally
@@ -565,7 +568,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
                     ScreenPanelId.New(),
                     slot.Id,
                     ScreenPanelKind.Terminal,
-                    "Terminal",
+                    PanelTypeNames.Name(ScreenPanelKind.Terminal),
                     connectionId,
                     PanelStartupBehavior.None),
                 ConnectionOptions,
@@ -731,7 +734,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
             options.Add(new ScreenConnectionOption(
                 missingId,
                 missingId.Value,
-                "Unavailable",
+                CommonText.Unavailable,
                 false));
         }
 
@@ -744,7 +747,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     {
         var options = new List<ScreenFileProviderOption>
         {
-            new(BuiltInHomeId, "Home", "LOCAL", true),
+            new(BuiltInHomeId, CommonText.Home, WorkspacesText.HomeProviderBadge, true),
         };
         options.AddRange(fileProviders
             .Where(profile => profile.Id != BuiltInHomeId)
@@ -763,7 +766,7 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
             options.Add(new ScreenFileProviderOption(
                 missingId,
                 missingId.Value,
-                "Unavailable",
+                CommonText.Unavailable,
                 false));
         }
 
@@ -774,20 +777,16 @@ public sealed class SavedScreenEditorViewModel : ObservableObject, IDisposable
     // provider rather than a connection.
     private static string MissingSetupMessage(IReadOnlyList<SavedScreenPanelEditorViewModel> missing)
     {
-        var choices = string.Join(
-            " or ",
-            missing
-                .Select(panel => panel.HasMissingKubernetes
-                    ? "a Kubernetes connection"
-                    : panel.HasMissingFileProvider
-                        ? "a file provider"
-                        : "a connection")
-                .Distinct(StringComparer.Ordinal));
-        return missing.Count == 1
-            ? $"Choose {choices} for the panel that's missing one, then save again."
-            : string.Create(
-                CultureInfo.CurrentCulture,
-                $"Choose {choices} for each of the {missing.Count:N0} panels that are missing one, then save again.");
+        var choices = missing
+            .Select(panel => panel.HasMissingKubernetes
+                ? WorkspacesText.MissingChoiceKubernetes
+                : panel.HasMissingFileProvider
+                    ? WorkspacesText.MissingChoiceFileProvider
+                    : WorkspacesText.MissingChoiceConnection)
+            .Distinct(StringComparer.Ordinal)
+            .Reverse()
+            .Aggregate((rest, first) => WorkspacesText.MissingChoicesOr(first, rest));
+        return WorkspacesText.MissingSetup(missing.Count, choices);
     }
 }
 

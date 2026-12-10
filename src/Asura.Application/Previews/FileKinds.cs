@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Application.Previews;
 
 /// <summary>
@@ -46,8 +48,8 @@ public static class FileKinds
 
         var extension = PreviewText.Extension(fileName);
         return extension.Length == 0
-            ? "Document"
-            : $"{extension.ToUpperInvariant()} file";
+            ? FilesText.FileKindDocument
+            : FilesText.FileKindByExtension(extension.ToUpperInvariant());
     }
 
     private static Dictionary<string, FileKind> Build()
@@ -63,100 +65,100 @@ public static class FileKinds
         }
 
         // Text and data.
-        Add("Plain text document", DocumentSymbol, "txt", "text", "log");
-        Add("Markdown document", DocumentSymbol, "md", "markdown", "mdown", "mkd");
-        Add("CSV document", "DocumentTable", "csv");
-        Add("TSV document", "DocumentTable", "tsv");
-        Add("JSON document", "DocumentData", "json", "jsonc", "webmanifest");
-        Add("XML document", "DocumentData", "xml", "xsd", "xsl", "xslt", "plist", "resx");
-        Add("YAML document", "DocumentData", "yaml", "yml");
-        Add("TOML document", "DocumentData", "toml");
-        Add("HTML document", "Globe", "html", "htm", "xhtml");
-        Add("PDF document", DocumentSymbol, "pdf");
-        Add("Rich text document", DocumentSymbol, "rtf");
+        Add(FilesText.FileKindPlainTextDocument, DocumentSymbol, "txt", "text", "log");
+        Add(FilesText.FileKindMarkdownDocument, DocumentSymbol, "md", "markdown", "mdown", "mkd");
+        Add(FilesText.FileKindCsvDocument, "DocumentTable", "csv");
+        Add(FilesText.FileKindTsvDocument, "DocumentTable", "tsv");
+        Add(FilesText.FileKindJsonDocument, "DocumentData", "json", "jsonc", "webmanifest");
+        Add(FilesText.FileKindXmlDocument, "DocumentData", "xml", "xsd", "xsl", "xslt", "plist", "resx");
+        Add(FilesText.FileKindYamlDocument, "DocumentData", "yaml", "yml");
+        Add(FilesText.FileKindTomlDocument, "DocumentData", "toml");
+        Add(FilesText.FileKindHtmlDocument, "Globe", "html", "htm", "xhtml");
+        Add(FilesText.FileKindPdfDocument, DocumentSymbol, "pdf");
+        Add(FilesText.FileKindRichTextDocument, DocumentSymbol, "rtf");
 
         // Source code.
-        Add("C# source", "CodeBlock", "cs");
-        Add("C source", "CodeBlock", "c", "h");
-        Add("C++ source", "CodeBlock", "cpp", "cc", "cxx", "hpp");
-        Add("Swift source", "CodeBlock", "swift");
-        Add("Objective-C source", "CodeBlock", "m", "mm");
-        Add("Python script", "CodeBlock", "py");
-        Add("JavaScript", "CodeBlock", "js", "mjs", "cjs");
-        Add("TypeScript", "CodeBlock", "ts", "tsx");
-        Add("Shell script", "CodeBlock", "sh", "bash", "zsh");
-        Add("Go source", "CodeBlock", "go");
-        Add("Rust source", "CodeBlock", "rs");
-        Add("Java source", "CodeBlock", "java");
-        Add("SQL file", "CodeBlock", "sql");
-        Add("CSS style sheet", "CodeBlock", "css");
-        Add("MSBuild project", "CodeBlock", "csproj", "props", "targets");
+        Add(FilesText.FileKindCSharpSource, "CodeBlock", "cs");
+        Add(FilesText.FileKindCSource, "CodeBlock", "c", "h");
+        Add(FilesText.FileKindCppSource, "CodeBlock", "cpp", "cc", "cxx", "hpp");
+        Add(FilesText.FileKindSwiftSource, "CodeBlock", "swift");
+        Add(FilesText.FileKindObjectiveCSource, "CodeBlock", "m", "mm");
+        Add(FilesText.FileKindPythonScript, "CodeBlock", "py");
+        Add(FilesText.FileKindJavaScript, "CodeBlock", "js", "mjs", "cjs");
+        Add(FilesText.FileKindTypeScript, "CodeBlock", "ts", "tsx");
+        Add(FilesText.FileKindShellScript, "CodeBlock", "sh", "bash", "zsh");
+        Add(FilesText.FileKindGoSource, "CodeBlock", "go");
+        Add(FilesText.FileKindRustSource, "CodeBlock", "rs");
+        Add(FilesText.FileKindJavaSource, "CodeBlock", "java");
+        Add(FilesText.FileKindSqlFile, "CodeBlock", "sql");
+        Add(FilesText.FileKindCssStyleSheet, "CodeBlock", "css");
+        Add(FilesText.FileKindMSBuildProject, "CodeBlock", "csproj", "props", "targets");
 
         // Pictures.
-        Add("PNG image", "Image", "png");
-        Add("JPEG image", "Image", "jpg", "jpeg");
-        Add("GIF image", "Image", "gif");
-        Add("WebP image", "Image", "webp");
-        Add("HEIC image", "Image", "heic", "heif");
-        Add("TIFF image", "Image", "tif", "tiff");
-        Add("BMP image", "Image", "bmp");
-        Add("SVG image", "Image", "svg");
-        Add("Icon", "Image", "ico", "icns");
-        Add("Photoshop document", "Image", "psd");
-        Add("Illustrator document", "Image", "ai");
-        Add("Sketch document", "Image", "sketch");
-        Add("Figma document", "Image", "fig");
-        Add("GIMP image", "Image", "xcf");
+        Add(FilesText.FileKindPngImage, "Image", "png");
+        Add(FilesText.FileKindJpegImage, "Image", "jpg", "jpeg");
+        Add(FilesText.FileKindGifImage, "Image", "gif");
+        Add(FilesText.FileKindWebPImage, "Image", "webp");
+        Add(FilesText.FileKindHeicImage, "Image", "heic", "heif");
+        Add(FilesText.FileKindTiffImage, "Image", "tif", "tiff");
+        Add(FilesText.FileKindBmpImage, "Image", "bmp");
+        Add(FilesText.FileKindSvgImage, "Image", "svg");
+        Add(FilesText.FileKindIcon, "Image", "ico", "icns");
+        Add(FilesText.FileKindPhotoshopDocument, "Image", "psd");
+        Add(FilesText.FileKindIllustratorDocument, "Image", "ai");
+        Add(FilesText.FileKindSketchDocument, "Image", "sketch");
+        Add(FilesText.FileKindFigmaDocument, "Image", "fig");
+        Add(FilesText.FileKindGimpImage, "Image", "xcf");
 
         // Archives and disk images.
-        Add("ZIP archive", "FolderZip", "zip");
-        Add("Tar archive", "FolderZip", "tar");
-        Add("Gzip archive", "FolderZip", "gz");
-        Add("Gzipped tar archive", "FolderZip", "tgz");
-        Add("Bzip2 archive", "FolderZip", "bz2");
-        Add("XZ archive", "FolderZip", "xz");
-        Add("7-Zip archive", "FolderZip", "7z");
-        Add("RAR archive", "FolderZip", "rar");
-        Add("Java archive", "FolderZip", "jar");
-        Add("Disk image", "Box", "dmg", "iso", "img", "vhd", "vmdk");
+        Add(FilesText.FileKindZipArchive, "FolderZip", "zip");
+        Add(FilesText.FileKindTarArchive, "FolderZip", "tar");
+        Add(FilesText.FileKindGzipArchive, "FolderZip", "gz");
+        Add(FilesText.FileKindGzippedTarArchive, "FolderZip", "tgz");
+        Add(FilesText.FileKindBzip2Archive, "FolderZip", "bz2");
+        Add(FilesText.FileKindXzArchive, "FolderZip", "xz");
+        Add(FilesText.FileKindSevenZipArchive, "FolderZip", "7z");
+        Add(FilesText.FileKindRarArchive, "FolderZip", "rar");
+        Add(FilesText.FileKindJavaArchive, "FolderZip", "jar");
+        Add(FilesText.FileKindDiskImage, "Box", "dmg", "iso", "img", "vhd", "vmdk");
 
         // Audio and video.
-        Add("MP3 audio", "MusicNote1", "mp3");
-        Add("WAV audio", "MusicNote1", "wav");
-        Add("FLAC audio", "MusicNote1", "flac");
-        Add("AAC audio", "MusicNote1", "aac", "m4a");
-        Add("Ogg audio", "MusicNote1", "ogg", "opus");
-        Add("AIFF audio", "MusicNote1", "aiff");
-        Add("MPEG-4 movie", "Video", "mp4", "m4v");
-        Add("QuickTime movie", "Video", "mov");
-        Add("Matroska video", "Video", "mkv");
-        Add("AVI video", "Video", "avi");
-        Add("WebM video", "Video", "webm");
-        Add("Windows Media video", "Video", "wmv");
+        Add(FilesText.FileKindMp3Audio, "MusicNote1", "mp3");
+        Add(FilesText.FileKindWavAudio, "MusicNote1", "wav");
+        Add(FilesText.FileKindFlacAudio, "MusicNote1", "flac");
+        Add(FilesText.FileKindAacAudio, "MusicNote1", "aac", "m4a");
+        Add(FilesText.FileKindOggAudio, "MusicNote1", "ogg", "opus");
+        Add(FilesText.FileKindAiffAudio, "MusicNote1", "aiff");
+        Add(FilesText.FileKindMpeg4Movie, "Video", "mp4", "m4v");
+        Add(FilesText.FileKindQuickTimeMovie, "Video", "mov");
+        Add(FilesText.FileKindMatroskaVideo, "Video", "mkv");
+        Add(FilesText.FileKindAviVideo, "Video", "avi");
+        Add(FilesText.FileKindWebMVideo, "Video", "webm");
+        Add(FilesText.FileKindWindowsMediaVideo, "Video", "wmv");
 
         // Fonts.
-        Add("TrueType font", "TextFont", "ttf");
-        Add("OpenType font", "TextFont", "otf");
-        Add("Web font", "TextFont", "woff", "woff2", "eot");
+        Add(FilesText.FileKindTrueTypeFont, "TextFont", "ttf");
+        Add(FilesText.FileKindOpenTypeFont, "TextFont", "otf");
+        Add(FilesText.FileKindWebFont, "TextFont", "woff", "woff2", "eot");
 
         // Compiled code. A library is a library whatever system built it.
-        Add("Dynamic library", DocumentSymbol, "dylib", "so", "dll");
-        Add("Static library", DocumentSymbol, "a", "lib");
-        Add("Object file", DocumentSymbol, "o", "obj");
-        Add("Executable", DocumentSymbol, "exe");
-        Add("WebAssembly module", DocumentSymbol, "wasm");
-        Add("Binary data", DocumentSymbol, "bin", "dat");
+        Add(FilesText.FileKindDynamicLibrary, DocumentSymbol, "dylib", "so", "dll");
+        Add(FilesText.FileKindStaticLibrary, DocumentSymbol, "a", "lib");
+        Add(FilesText.FileKindObjectFile, DocumentSymbol, "o", "obj");
+        Add(FilesText.FileKindExecutable, DocumentSymbol, "exe");
+        Add(FilesText.FileKindWebAssemblyModule, DocumentSymbol, "wasm");
+        Add(FilesText.FileKindBinaryData, DocumentSymbol, "bin", "dat");
 
         // Databases.
-        Add("SQLite database", "Database", "sqlite", "sqlite3", "db");
-        Add("Git pack", "Database", "pack", "idx");
+        Add(FilesText.FileKindSQLiteDatabase, "Database", "sqlite", "sqlite3", "db");
+        Add(FilesText.FileKindGitPack, "Database", "pack", "idx");
 
         // Office documents.
-        Add("Word document", "DocumentBulletList", "doc", "docx");
-        Add("Excel spreadsheet", "DocumentBulletList", "xls", "xlsx");
-        Add("PowerPoint presentation", "DocumentBulletList", "ppt", "pptx");
-        Add("OpenDocument text", "DocumentBulletList", "odt");
-        Add("OpenDocument spreadsheet", "DocumentBulletList", "ods");
+        Add(FilesText.FileKindWordDocument, "DocumentBulletList", "doc", "docx");
+        Add(FilesText.FileKindExcelSpreadsheet, "DocumentBulletList", "xls", "xlsx");
+        Add(FilesText.FileKindPowerPointPresentation, "DocumentBulletList", "ppt", "pptx");
+        Add(FilesText.FileKindOpenDocumentText, "DocumentBulletList", "odt");
+        Add(FilesText.FileKindOpenDocumentSpreadsheet, "DocumentBulletList", "ods");
         return table;
     }
 }

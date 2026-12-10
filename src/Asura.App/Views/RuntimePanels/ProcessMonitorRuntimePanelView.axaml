@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.RuntimePanels.ProcessMonitorRuntimePanelView"
     x:DataType="vm:ProcessMonitorRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -14,7 +15,7 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Processes panel">
+    AutomationProperties.Name="{x:Static v:MonitorText.ProcessesPanelName}">
   <UserControl.Styles>
     <!-- Numbers line up on the right in the data face, as a Mac table's
          numeric columns do, so magnitudes read down the column. -->
@@ -23,7 +24,7 @@
     </Style>
   </UserControl.Styles>
   <controls:PanelChrome
-      CloseLabel="Close Processes panel"
+      CloseLabel="{x:Static v:MonitorText.CloseProcessesPanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -52,7 +53,7 @@
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding StatusText}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Processes state" />
+            AutomationProperties.Name="{x:Static v:MonitorText.ProcessesStateName}" />
       </StackPanel>
     </controls:PanelChrome.Actions>
 
@@ -70,8 +71,8 @@
               x:Name="ProcessFilterBox"
               VerticalAlignment="Center"
               Text="{Binding Filter}"
-              PlaceholderText="Filter by name or PID"
-              AutomationProperties.Name="Filter processes" />
+              PlaceholderText="{x:Static v:MonitorText.ProcessFilterWatermark}"
+              AutomationProperties.Name="{x:Static v:MonitorText.ProcessFilterName}" />
           <!-- The table's commands sit in the toolbar beside its filter, in a
                toolbar group, as the Files panel keeps its own. -->
           <Border Grid.Column="1" Classes="ToolbarGroup" VerticalAlignment="Center">
@@ -80,8 +81,8 @@
                 Height="32"
                 Classes="IconButton ToolbarGroupAction"
                 Command="{Binding RefreshCommand}"
-                ToolTip.Tip="Refresh processes"
-                AutomationProperties.Name="Refresh processes">
+                ToolTip.Tip="{x:Static v:MonitorText.RefreshProcesses}"
+                AutomationProperties.Name="{x:Static v:MonitorText.RefreshProcesses}">
               <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeMd}" />
             </Button>
           </Border>
@@ -99,9 +100,9 @@
           Text="{Binding IssueMessage}"
           IsVisible="{Binding ShowInlineIssue, FallbackValue=False}"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Process refresh status">
+          AutomationProperties.Name="{x:Static v:MonitorText.ProcessRefreshStatusName}">
         <controls:Callout.Action>
-          <Button Classes="SecondaryButton" Command="{Binding RefreshCommand}" Content="Retry" AutomationProperties.Name="Retry process list" />
+          <Button Classes="SecondaryButton" Command="{Binding RefreshCommand}" Content="{x:Static v:CommonText.Retry}" AutomationProperties.Name="{x:Static v:MonitorText.RetryProcessListName}" />
         </controls:Callout.Action>
       </controls:Callout>
 
@@ -128,14 +129,14 @@
             SelectionMode="Extended"
             Sorting="OnProcessSorting"
             IsVisible="{Binding ShowContent, FallbackValue=False}"
-            AutomationProperties.Name="Process list">
+            AutomationProperties.Name="{x:Static v:MonitorText.ProcessListName}">
           <DataGrid.ContextMenu>
             <ContextMenu x:Name="ProcessContextMenu" Opening="OnProcessContextMenuOpening">
-              <MenuItem x:Name="CopyRowsMenuItem" Header="Copy" Click="OnCopyRowsClick" />
-              <MenuItem x:Name="CopyNameMenuItem" Header="Copy Name" Click="OnCopyNameClick" />
-              <MenuItem x:Name="CopyProcessIdMenuItem" Header="Copy Process ID" Click="OnCopyProcessIdClick" />
+              <MenuItem x:Name="CopyRowsMenuItem" Header="{x:Static v:CommonText.Copy}" Click="OnCopyRowsClick" />
+              <MenuItem x:Name="CopyNameMenuItem" Header="{x:Static v:CommonText.CopyName}" Click="OnCopyNameClick" />
+              <MenuItem x:Name="CopyProcessIdMenuItem" Header="{x:Static v:MonitorText.CopyProcessId}" Click="OnCopyProcessIdClick" />
               <Separator />
-              <MenuItem x:Name="RefreshMenuItem" Header="Refresh" Command="{Binding RefreshCommand}" />
+              <MenuItem x:Name="RefreshMenuItem" Header="{x:Static v:CommonText.Refresh}" Command="{Binding RefreshCommand}" />
             </ContextMenu>
           </DataGrid.ContextMenu>
           <DataGrid.Columns>
@@ -144,14 +145,14 @@
                 Tag="ProcessId"
                 CellStyleClasses="NumericCell"
                 FontFamily="{DynamicResource ShellDataFontFamily}"
-                Header="PID"
+                Header="{x:Static v:MonitorText.PidColumn}"
                 Binding="{Binding ProcessId}"
                 CanUserSort="True"
                 Width="72" />
             <DataGridTextColumn
                 x:DataType="vm:ProcessMonitorEntryViewModel"
                 Tag="Name"
-                Header="Name"
+                Header="{x:Static v:CommonText.Name}"
                 Binding="{Binding Name}"
                 CanUserSort="True"
                 Width="*"
@@ -161,7 +162,7 @@
                 Tag="Cpu"
                 CellStyleClasses="NumericCell"
                 FontFamily="{DynamicResource ShellDataFontFamily}"
-                Header="CPU"
+                Header="{x:Static v:CommonText.Cpu}"
                 Binding="{Binding Cpu}"
                 CanUserSort="True"
                 Width="80" />
@@ -170,14 +171,14 @@
                 Tag="Memory"
                 CellStyleClasses="NumericCell"
                 FontFamily="{DynamicResource ShellDataFontFamily}"
-                Header="Memory"
+                Header="{x:Static v:CommonText.Memory}"
                 Binding="{Binding Memory}"
                 CanUserSort="True"
                 Width="100" />
             <DataGridTextColumn
                 x:DataType="vm:ProcessMonitorEntryViewModel"
                 Tag="Started"
-                Header="Started"
+                Header="{x:Static v:MonitorText.StartedColumn}"
                 Binding="{Binding Started}"
                 CanUserSort="False"
                 Width="140" />
@@ -186,30 +187,30 @@
 
         <controls:StateOverlay
             Kind="Loading"
-            Heading="Waiting for first sample…"
-            Body="Command lines, users, environments, and open files aren’t shown."
+            Heading="{x:Static v:MonitorText.WaitingForFirstSample}"
+            Body="{x:Static v:MonitorText.ProcessesPrivacyNote}"
             IsVisible="{Binding ShowLoading, FallbackValue=False}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Processes loading" />
+            AutomationProperties.Name="{x:Static v:MonitorText.ProcessesLoadingName}" />
 
         <controls:StateOverlay
             Kind="TerminalError"
             Glyph="ErrorCircle"
             Heading="{Binding IssueTitle}"
             Body="{Binding IssueMessage}"
-            ActionLabel="Retry"
+            ActionLabel="{x:Static v:CommonText.Retry}"
             ActionCommand="{Binding RefreshCommand}"
             IsVisible="{Binding ShowTerminalError, FallbackValue=False}"
             AutomationProperties.LiveSetting="Assertive"
-            AutomationProperties.Name="Processes unavailable" />
+            AutomationProperties.Name="{x:Static v:MonitorText.ProcessesUnavailableName}" />
 
         <controls:StateOverlay
             Kind="Empty"
             Glyph="Search"
-            Heading="Processes stopped"
-            Body="This panel stopped before its first sample. Open a new Processes panel to start again."
+            Heading="{x:Static v:MonitorText.ProcessesStopped}"
+            Body="{x:Static v:MonitorText.ProcessesStoppedBody}"
             IsVisible="{Binding ShowUnavailable, FallbackValue=False}"
-            AutomationProperties.Name="Processes stopped" />
+            AutomationProperties.Name="{x:Static v:MonitorText.ProcessesStopped}" />
 
         <!-- No rows left: the table keeps its column headers, and the reason
              sits under them, clear of the header row. -->

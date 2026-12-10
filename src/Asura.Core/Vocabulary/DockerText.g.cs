@@ -10,15 +10,423 @@ public static partial class DockerText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Docker", typeof(DockerText).Assembly);
 
-    /// <summary>{count, plural, one {# container} other {# containers}}</summary>
-    public static string ContainerCount(long count) => Catalog.Format(nameof(ContainerCount), MessageArgument.Of(count));
+    /// <summary>Block I/O</summary>
+    public static string BlockIo => Catalog.Get(nameof(BlockIo));
+
+    /// <summary>Choose a view</summary>
+    public static string ChooseViewTooltip => Catalog.Get(nameof(ChooseViewTooltip));
+
+    /// <summary>Close Docker panel</summary>
+    public static string ClosePanel => Catalog.Get(nameof(ClosePanel));
+
+    /// <summary>Collapse {name}</summary>
+    public static string CollapseStack(string name) => Catalog.Format(nameof(CollapseStack), MessageArgument.Of(name));
+
+    /// <summary>Connection · {name}</summary>
+    public static string ConnectionLabel(string name) => Catalog.Format(nameof(ConnectionLabel), MessageArgument.Of(name));
+
+    /// <summary>Local</summary>
+    public static string ConnectionLocal => Catalog.Get(nameof(ConnectionLocal));
+
+    /// <summary>{action, select, start {Container started} stop {Container stopped} restart {Container restarted} pause {Container paused} resume {Container resumed} other {Container updated}}</summary>
+    public static string ContainerActionDone(string action) => Catalog.Format(nameof(ContainerActionDone), MessageArgument.Of(action));
+
+    /// <summary>{action, select, start {Couldn't start container} stop {Couldn't stop container} restart {Couldn't restart container} pause {Couldn't pause container} resume {Couldn't resume container} other {Couldn't update container}}</summary>
+    public static string ContainerActionFailed(string action) => Catalog.Format(nameof(ContainerActionFailed), MessageArgument.Of(action));
+
+    /// <summary>Containers, {count, number}</summary>
+    public static string ContainersNavName(long count) => Catalog.Format(nameof(ContainersNavName), MessageArgument.Of(count));
+
+    /// <summary>Containers</summary>
+    public static string ContainersSection => Catalog.Get(nameof(ContainersSection));
+
+    /// <summary>Download all container logs</summary>
+    public static string DownloadLogs => Catalog.Get(nameof(DownloadLogs));
+
+    /// <summary>Select a container before downloading logs.</summary>
+    public static string DownloadLogsNoSelection => Catalog.Get(nameof(DownloadLogsNoSelection));
+
+    /// <summary>Choose another resource type or refresh the engine.</summary>
+    public static string EmptySectionBody => Catalog.Get(nameof(EmptySectionBody));
+
+    /// <summary>No resources in this section</summary>
+    public static string EmptySectionHeading => Catalog.Get(nameof(EmptySectionHeading));
+
+    /// <summary>The Docker operation was canceled.</summary>
+    public static string EngineCanceled => Catalog.Get(nameof(EngineCanceled));
+
+    /// <summary>Docker could not complete this operation.</summary>
+    public static string EngineCommandFailed => Catalog.Get(nameof(EngineCommandFailed));
+
+    /// <summary>Asura could not connect to this target.</summary>
+    public static string EngineConnectFailed => Catalog.Get(nameof(EngineConnectFailed));
+
+    /// <summary>Docker engine connected · {name}</summary>
+    public static string EngineConnectedStatus(string name) => Catalog.Format(nameof(EngineConnectedStatus), MessageArgument.Of(name));
+
+    /// <summary>Connecting to the Docker engine · {name}</summary>
+    public static string EngineConnectingStatus(string name) => Catalog.Format(nameof(EngineConnectingStatus), MessageArgument.Of(name));
+
+    /// <summary>Docker panels support local and SSH connections.</summary>
+    public static string EngineConnectionUnsupported => Catalog.Get(nameof(EngineConnectionUnsupported));
+
+    /// <summary>The container filesystem probe returned an invalid response.</summary>
+    public static string EngineFileProbeInvalid => Catalog.Get(nameof(EngineFileProbeInvalid));
+
+    /// <summary>Engine</summary>
+    public static string EngineHeading => Catalog.Get(nameof(EngineHeading));
+
+    /// <summary>The selected log slice exceeds the 16 MB display limit. Narrow the search or download the complete log.</summary>
+    public static string EngineLogSliceTooLarge => Catalog.Get(nameof(EngineLogSliceTooLarge));
+
+    /// <summary>Docker networks do not have a filesystem.</summary>
+    public static string EngineNetworkNoFilesystem => Catalog.Get(nameof(EngineNetworkNoFilesystem));
+
+    /// <summary>This Docker resource has no supported POSIX shell for shallow filesystem browsing.</summary>
+    public static string EngineNoBrowseShell => Catalog.Get(nameof(EngineNoBrowseShell));
+
+    /// <summary>The container has none of the supported interactive shells: {shells}.</summary>
+    public static string EngineNoShell(string shells) => Catalog.Format(nameof(EngineNoShell), MessageArgument.Of(shells));
+
+    /// <summary>Docker engine not connected · {name}</summary>
+    public static string EngineNotConnectedStatus(string name) => Catalog.Format(nameof(EngineNotConnectedStatus), MessageArgument.Of(name));
+
+    /// <summary>Docker returned more than {megabytes} MB of data.</summary>
+    public static string EngineOutputTooLarge(string megabytes) => Catalog.Format(nameof(EngineOutputTooLarge), MessageArgument.Of(megabytes));
+
+    /// <summary>Docker engine</summary>
+    public static string EnginePlatformUnknown => Catalog.Get(nameof(EnginePlatformUnknown));
+
+    /// <summary>Docker returned a response Asura could not read.</summary>
+    public static string EngineResponseUnreadable => Catalog.Get(nameof(EngineResponseUnreadable));
+
+    /// <summary>{count, number} running · Docker {version}</summary>
+    public static string EngineRunningStatus(long count, string version) => Catalog.Format(nameof(EngineRunningStatus), MessageArgument.Of(count), MessageArgument.Of(version));
+
+    /// <summary>Docker is not installed in this environment, or its daemon is not running. Install or start Docker, then retry.</summary>
+    public static string EngineRuntimeUnavailable => Catalog.Get(nameof(EngineRuntimeUnavailable));
+
+    /// <summary>Docker did not respond before the operation timed out.</summary>
+    public static string EngineTimedOut => Catalog.Get(nameof(EngineTimedOut));
+
+    /// <summary>Docker engine unavailable · {name}</summary>
+    public static string EngineUnavailableStatus(string name) => Catalog.Format(nameof(EngineUnavailableStatus), MessageArgument.Of(name));
+
+    /// <summary>Docker {version}</summary>
+    public static string EngineVersionLabel(string version) => Catalog.Format(nameof(EngineVersionLabel), MessageArgument.Of(version));
+
+    /// <summary>Browsing a volume needs one local Docker image to mount it. Pull or build an image, then retry.</summary>
+    public static string EngineVolumeNeedsImage => Catalog.Get(nameof(EngineVolumeNeedsImage));
+
+    /// <summary>Browsing a volume needs one local image with a supported POSIX shell.</summary>
+    public static string EngineVolumeNeedsShellImage => Catalog.Get(nameof(EngineVolumeNeedsShellImage));
+
+    /// <summary>Expand {name}</summary>
+    public static string ExpandStack(string name) => Catalog.Format(nameof(ExpandStack), MessageArgument.Of(name));
+
+    /// <summary>{name} files</summary>
+    public static string FilesBrowserTitle(string name) => Catalog.Format(nameof(FilesBrowserTitle), MessageArgument.Of(name));
+
+    /// <summary>The Docker file continuation token is invalid.</summary>
+    public static string FilesContinuationInvalid => Catalog.Get(nameof(FilesContinuationInvalid));
+
+    /// <summary>This location doesn't belong to the selected Docker resource.</summary>
+    public static string FilesLocationOutside => Catalog.Get(nameof(FilesLocationOutside));
+
+    /// <summary>Resume the container to browse its files</summary>
+    public static string FilesNeedResume => Catalog.Get(nameof(FilesNeedResume));
+
+    /// <summary>Start the container to browse its files</summary>
+    public static string FilesNeedStart => Catalog.Get(nameof(FilesNeedStart));
+
+    /// <summary>Docker resource browsing is read-only.</summary>
+    public static string FilesReadOnly => Catalog.Get(nameof(FilesReadOnly));
+
+    /// <summary>Files</summary>
+    public static string FilesView => Catalog.Get(nameof(FilesView));
+
+    /// <summary>Follow</summary>
+    public static string FollowLogs => Catalog.Get(nameof(FollowLogs));
+
+    /// <summary>Follow container logs</summary>
+    public static string FollowLogsName => Catalog.Get(nameof(FollowLogsName));
+
+    /// <summary>Keep showing new log lines as they arrive</summary>
+    public static string FollowLogsTooltip => Catalog.Get(nameof(FollowLogsTooltip));
+
+    /// <summary>Images, {count, number}</summary>
+    public static string ImagesNavName(long count) => Catalog.Format(nameof(ImagesNavName), MessageArgument.Of(count));
+
+    /// <summary>Images</summary>
+    public static string ImagesSection => Catalog.Get(nameof(ImagesSection));
+
+    /// <summary>Info</summary>
+    public static string InfoView => Catalog.Get(nameof(InfoView));
+
+    /// <summary>This shell stays in the Docker panel. To keep it beside other work, use “Open shell in new tab” in the toolbar.</summary>
+    public static string InlineShellMessage => Catalog.Get(nameof(InlineShellMessage));
+
+    /// <summary>Command</summary>
+    public static string InspectCommand => Catalog.Get(nameof(InspectCommand));
+
+    /// <summary>Created</summary>
+    public static string InspectCreated => Catalog.Get(nameof(InspectCreated));
+
+    /// <summary>Driver</summary>
+    public static string InspectDriver => Catalog.Get(nameof(InspectDriver));
+
+    /// <summary>Entrypoint</summary>
+    public static string InspectEntrypoint => Catalog.Get(nameof(InspectEntrypoint));
+
+    /// <summary>Couldn't inspect resource</summary>
+    public static string InspectFailedTitle => Catalog.Get(nameof(InspectFailedTitle));
+
+    /// <summary>Host name</summary>
+    public static string InspectHostName => Catalog.Get(nameof(InspectHostName));
+
+    /// <summary>ID</summary>
+    public static string InspectId => Catalog.Get(nameof(InspectId));
+
+    /// <summary>Image</summary>
+    public static string InspectImage => Catalog.Get(nameof(InspectImage));
+
+    /// <summary>Internal</summary>
+    public static string InspectInternal => Catalog.Get(nameof(InspectInternal));
+
+    /// <summary>IP address</summary>
+    public static string InspectIpAddress => Catalog.Get(nameof(InspectIpAddress));
+
+    /// <summary>Labels</summary>
+    public static string InspectLabels => Catalog.Get(nameof(InspectLabels));
+
+    /// <summary>Mount point</summary>
+    public static string InspectMountPoint => Catalog.Get(nameof(InspectMountPoint));
+
+    /// <summary>Name</summary>
+    public static string InspectName => Catalog.Get(nameof(InspectName));
+
+    /// <summary>Network mode</summary>
+    public static string InspectNetworkMode => Catalog.Get(nameof(InspectNetworkMode));
+
+    /// <summary>OS</summary>
+    public static string InspectOs => Catalog.Get(nameof(InspectOs));
+
+    /// <summary>Running</summary>
+    public static string InspectRunning => Catalog.Get(nameof(InspectRunning));
+
+    /// <summary>Scope</summary>
+    public static string InspectScope => Catalog.Get(nameof(InspectScope));
+
+    /// <summary>Started</summary>
+    public static string InspectStarted => Catalog.Get(nameof(InspectStarted));
+
+    /// <summary>State</summary>
+    public static string InspectState => Catalog.Get(nameof(InspectState));
+
+    /// <summary>Subnets</summary>
+    public static string InspectSubnets => Catalog.Get(nameof(InspectSubnets));
+
+    /// <summary>Never</summary>
+    public static string InspectTimeNeverSet => Catalog.Get(nameof(InspectTimeNeverSet));
+
+    /// <summary>Working directory</summary>
+    public static string InspectWorkingDirectory => Catalog.Get(nameof(InspectWorkingDirectory));
+
+    /// <summary>Install Docker</summary>
+    public static string InstallDocker => Catalog.Get(nameof(InstallDocker));
+
+    /// <summary>Open the Docker installation guide</summary>
+    public static string InstallGuideName => Catalog.Get(nameof(InstallGuideName));
 
     /// <summary>{count, plural, =0 {No loaded rows} one {# loaded row} other {# loaded rows}}</summary>
     public static string LoadedRowCount(long count) => Catalog.Format(nameof(LoadedRowCount), MessageArgument.Of(count));
 
+    /// <summary>Loading Docker resources</summary>
+    public static string LoadingResourcesName => Catalog.Get(nameof(LoadingResourcesName));
+
+    /// <summary>Container logs</summary>
+    public static string LogFileTypeName => Catalog.Get(nameof(LogFileTypeName));
+
+    /// <summary>Context</summary>
+    public static string LogSearchContextLabel => Catalog.Get(nameof(LogSearchContextLabel));
+
+    /// <summary>Search context lines</summary>
+    public static string LogSearchContextName => Catalog.Get(nameof(LogSearchContextName));
+
+    /// <summary>Search this container’s logs on the Docker host. Press Return to search.</summary>
+    public static string LogSearchTooltip => Catalog.Get(nameof(LogSearchTooltip));
+
+    /// <summary>Search this container’s logs</summary>
+    public static string LogSearchWatermark => Catalog.Get(nameof(LogSearchWatermark));
+
+    /// <summary>Docker logs</summary>
+    public static string LogsErrorTitle => Catalog.Get(nameof(LogsErrorTitle));
+
+    /// <summary>Logs</summary>
+    public static string LogsView => Catalog.Get(nameof(LogsView));
+
     /// <summary>{count, plural, =0 {No matching rows} one {# matching row} other {# matching rows}}</summary>
     public static string MatchingRowCount(long count) => Catalog.Format(nameof(MatchingRowCount), MessageArgument.Of(count));
 
+    /// <summary>Network I/O</summary>
+    public static string NetworkIo => Catalog.Get(nameof(NetworkIo));
+
+    /// <summary>Networks, {count, number}</summary>
+    public static string NetworksNavName(long count) => Catalog.Format(nameof(NetworksNavName), MessageArgument.Of(count));
+
+    /// <summary>Networks</summary>
+    public static string NetworksSection => Catalog.Get(nameof(NetworksSection));
+
+    /// <summary>This container has no logs for the current view.</summary>
+    public static string NoLogRowsBody => Catalog.Get(nameof(NoLogRowsBody));
+
+    /// <summary>No log rows</summary>
+    public static string NoLogRowsHeading => Catalog.Get(nameof(NoLogRowsHeading));
+
+    /// <summary>Open shell in new tab</summary>
+    public static string OpenShellInNewTab => Catalog.Get(nameof(OpenShellInNewTab));
+
+    /// <summary>Docker panel</summary>
+    public static string PanelName => Catalog.Get(nameof(PanelName));
+
+    /// <summary>Pause container</summary>
+    public static string PauseContainer => Catalog.Get(nameof(PauseContainer));
+
+    /// <summary>Pause {stack}</summary>
+    public static string PauseStackName(string stack) => Catalog.Format(nameof(PauseStackName), MessageArgument.Of(stack));
+
+    /// <summary>Pause the running containers in {stack}</summary>
+    public static string PauseStackTooltip(string stack) => Catalog.Format(nameof(PauseStackTooltip), MessageArgument.Of(stack));
+
+    /// <summary>Docker works the same way on this computer and over a saved SSH connection.</summary>
+    public static string ReadingResourcesBody => Catalog.Get(nameof(ReadingResourcesBody));
+
+    /// <summary>Reading Docker resources…</summary>
+    public static string ReadingResourcesHeading => Catalog.Get(nameof(ReadingResourcesHeading));
+
+    /// <summary>Refresh Docker resources</summary>
+    public static string RefreshResources => Catalog.Get(nameof(RefreshResources));
+
     /// <summary>{count, plural, =0 {No resources} one {# resource} other {# resources}}</summary>
     public static string ResourceCount(long count) => Catalog.Format(nameof(ResourceCount), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, =0 {No resources} one {# resource} other {# resources}} · Loading sizes…</summary>
+    public static string ResourceSummaryLoadingSizes(long count) => Catalog.Format(nameof(ResourceSummaryLoadingSizes), MessageArgument.Of(count));
+
+    /// <summary>Docker resource types</summary>
+    public static string ResourceTypesName => Catalog.Get(nameof(ResourceTypesName));
+
+    /// <summary>Resource view</summary>
+    public static string ResourceViewName => Catalog.Get(nameof(ResourceViewName));
+
+    /// <summary>Restart container</summary>
+    public static string RestartContainer => Catalog.Get(nameof(RestartContainer));
+
+    /// <summary>Restart {stack}</summary>
+    public static string RestartStackName(string stack) => Catalog.Format(nameof(RestartStackName), MessageArgument.Of(stack));
+
+    /// <summary>Restart the running containers in {stack}</summary>
+    public static string RestartStackTooltip(string stack) => Catalog.Format(nameof(RestartStackTooltip), MessageArgument.Of(stack));
+
+    /// <summary>Resume container</summary>
+    public static string ResumeContainer => Catalog.Get(nameof(ResumeContainer));
+
+    /// <summary>Resume {stack}</summary>
+    public static string ResumeStackName(string stack) => Catalog.Format(nameof(ResumeStackName), MessageArgument.Of(stack));
+
+    /// <summary>Resume the paused containers in {stack}</summary>
+    public static string ResumeStackTooltip(string stack) => Catalog.Format(nameof(ResumeStackTooltip), MessageArgument.Of(stack));
+
+    /// <summary>{count, number} running</summary>
+    public static string RunningContainerCount(long count) => Catalog.Format(nameof(RunningContainerCount), MessageArgument.Of(count));
+
+    /// <summary>Save Container Logs</summary>
+    public static string SaveLogsDialogTitle => Catalog.Get(nameof(SaveLogsDialogTitle));
+
+    /// <summary>{section, select, Containers {Docker Containers} Images {Docker Images} Volumes {Docker Volumes} Networks {Docker Networks} other {Docker}}</summary>
+    public static string SectionListName(string section) => Catalog.Format(nameof(SectionListName), MessageArgument.Of(section));
+
+    /// <summary>Checking common interactive shell paths inside this container.</summary>
+    public static string ShellFindingMessage => Catalog.Get(nameof(ShellFindingMessage));
+
+    /// <summary>Finding a container shell…</summary>
+    public static string ShellFindingTitle => Catalog.Get(nameof(ShellFindingTitle));
+
+    /// <summary>Resume the container to open a shell</summary>
+    public static string ShellNeedsResume => Catalog.Get(nameof(ShellNeedsResume));
+
+    /// <summary>Start the container to open a shell</summary>
+    public static string ShellNeedsStart => Catalog.Get(nameof(ShellNeedsStart));
+
+    /// <summary>No interactive shell found</summary>
+    public static string ShellNotFoundTitle => Catalog.Get(nameof(ShellNotFoundTitle));
+
+    /// <summary>Start this container to open a shell in it.</summary>
+    public static string ShellNotRunningMessage => Catalog.Get(nameof(ShellNotRunningMessage));
+
+    /// <summary>Container isn’t running</summary>
+    public static string ShellNotRunningTitle => Catalog.Get(nameof(ShellNotRunningTitle));
+
+    /// <summary>Opening container shell…</summary>
+    public static string ShellOpeningTitle => Catalog.Get(nameof(ShellOpeningTitle));
+
+    /// <summary>Container shell unavailable</summary>
+    public static string ShellUnavailableTitle => Catalog.Get(nameof(ShellUnavailableTitle));
+
+    /// <summary>Shell</summary>
+    public static string ShellView => Catalog.Get(nameof(ShellView));
+
+    /// <summary>{action, select, start {{stack} started · {count, plural, one {# container} other {# containers}}} stop {{stack} stopped · {count, plural, one {# container} other {# containers}}} restart {{stack} restarted · {count, plural, one {# container} other {# containers}}} pause {{stack} paused · {count, plural, one {# container} other {# containers}}} resume {{stack} resumed · {count, plural, one {# container} other {# containers}}} other {{stack} updated · {count, plural, one {# container} other {# containers}}}}</summary>
+    public static string StackActionDone(string action, string stack, long count) => Catalog.Format(nameof(StackActionDone), MessageArgument.Of(action), MessageArgument.Of(stack), MessageArgument.Of(count));
+
+    /// <summary>{action, select, start {Couldn't start every container in {stack}} stop {Couldn't stop every container in {stack}} restart {Couldn't restart every container in {stack}} pause {Couldn't pause every container in {stack}} resume {Couldn't resume every container in {stack}} other {Couldn't update every container in {stack}}}</summary>
+    public static string StackActionFailed(string action, string stack) => Catalog.Format(nameof(StackActionFailed), MessageArgument.Of(action), MessageArgument.Of(stack));
+
+    /// <summary>{running, number}/{count, number} running</summary>
+    public static string StackRunningSummary(long running, long count) => Catalog.Format(nameof(StackRunningSummary), MessageArgument.Of(running), MessageArgument.Of(count));
+
+    /// <summary>Standalone containers</summary>
+    public static string StackStandaloneContainers => Catalog.Get(nameof(StackStandaloneContainers));
+
+    /// <summary>{count, number} stopped</summary>
+    public static string StackStoppedSummary(long count) => Catalog.Format(nameof(StackStoppedSummary), MessageArgument.Of(count));
+
+    /// <summary>Start container</summary>
+    public static string StartContainer => Catalog.Get(nameof(StartContainer));
+
+    /// <summary>Start {stack}</summary>
+    public static string StartStackName(string stack) => Catalog.Format(nameof(StartStackName), MessageArgument.Of(stack));
+
+    /// <summary>Start every container in {stack}</summary>
+    public static string StartStackTooltip(string stack) => Catalog.Format(nameof(StartStackTooltip), MessageArgument.Of(stack));
+
+    /// <summary>Connecting to Docker…</summary>
+    public static string StatusConnecting => Catalog.Get(nameof(StatusConnecting));
+
+    /// <summary>Retry available</summary>
+    public static string StatusRetryAvailable => Catalog.Get(nameof(StatusRetryAvailable));
+
+    /// <summary>Stop container</summary>
+    public static string StopContainer => Catalog.Get(nameof(StopContainer));
+
+    /// <summary>Stop {stack}</summary>
+    public static string StopStackName(string stack) => Catalog.Format(nameof(StopStackName), MessageArgument.Of(stack));
+
+    /// <summary>Stop every container in {stack}</summary>
+    public static string StopStackTooltip(string stack) => Catalog.Format(nameof(StopStackTooltip), MessageArgument.Of(stack));
+
+    /// <summary>Use Retry to request the current state.</summary>
+    public static string UnavailableBody => Catalog.Get(nameof(UnavailableBody));
+
+    /// <summary>Docker resources unavailable</summary>
+    public static string UnavailableHeading => Catalog.Get(nameof(UnavailableHeading));
+
+    /// <summary>Docker unavailable</summary>
+    public static string UnavailableTitle => Catalog.Get(nameof(UnavailableTitle));
+
+    /// <summary>Volumes, {count, number}</summary>
+    public static string VolumesNavName(long count) => Catalog.Format(nameof(VolumesNavName), MessageArgument.Of(count));
+
+    /// <summary>Volumes</summary>
+    public static string VolumesSection => Catalog.Get(nameof(VolumesSection));
 }

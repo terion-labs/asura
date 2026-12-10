@@ -116,24 +116,24 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     private CancellationTokenSource? _sqlLanguageLoadCancellation;
     private ISqlLanguageSession? _sqlLanguageSession;
     private long _sqlLanguageLoadGeneration;
-    private string _sqlLanguageStatus = "SQL completion and validation aren't available in this version of Asura.";
+    private string _sqlLanguageStatus = DatabaseText.SqlLanguageNotInVersion;
 
     private static readonly IReadOnlyList<DatabaseFilterOperatorViewModel> AllFilterOperators =
     [
-        new(DatabaseFilterOperator.Equal, "Equals"),
-        new(DatabaseFilterOperator.NotEqual, "Doesn't equal"),
-        new(DatabaseFilterOperator.LessThan, "Less than"),
-        new(DatabaseFilterOperator.GreaterThan, "Greater than"),
-        new(DatabaseFilterOperator.LessThanOrEqual, "At most"),
-        new(DatabaseFilterOperator.GreaterThanOrEqual, "At least"),
-        new(DatabaseFilterOperator.Contains, "Contains"),
-        new(DatabaseFilterOperator.NotContains, "Doesn't contain"),
-        new(DatabaseFilterOperator.StartsWith, "Starts with"),
-        new(DatabaseFilterOperator.EndsWith, "Ends with"),
-        new(DatabaseFilterOperator.In, "In"),
-        new(DatabaseFilterOperator.NotIn, "Not in"),
-        new(DatabaseFilterOperator.IsNull, "Is NULL"),
-        new(DatabaseFilterOperator.IsNotNull, "Is not NULL"),
+        new(DatabaseFilterOperator.Equal, DatabaseText.FilterOperatorEqual),
+        new(DatabaseFilterOperator.NotEqual, DatabaseText.FilterOperatorNotEqual),
+        new(DatabaseFilterOperator.LessThan, DatabaseText.FilterOperatorLessThan),
+        new(DatabaseFilterOperator.GreaterThan, DatabaseText.FilterOperatorGreaterThan),
+        new(DatabaseFilterOperator.LessThanOrEqual, DatabaseText.FilterOperatorAtMost),
+        new(DatabaseFilterOperator.GreaterThanOrEqual, DatabaseText.FilterOperatorAtLeast),
+        new(DatabaseFilterOperator.Contains, DatabaseText.FilterOperatorContains),
+        new(DatabaseFilterOperator.NotContains, DatabaseText.FilterOperatorNotContains),
+        new(DatabaseFilterOperator.StartsWith, DatabaseText.FilterOperatorStartsWith),
+        new(DatabaseFilterOperator.EndsWith, DatabaseText.FilterOperatorEndsWith),
+        new(DatabaseFilterOperator.In, DatabaseText.FilterOperatorIn),
+        new(DatabaseFilterOperator.NotIn, DatabaseText.FilterOperatorNotIn),
+        new(DatabaseFilterOperator.IsNull, DatabaseText.FilterOperatorIsNull),
+        new(DatabaseFilterOperator.IsNotNull, DatabaseText.FilterOperatorIsNotNull),
     ];
 
     public DatabaseRuntimePanelViewModel(
@@ -156,7 +156,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         DatabaseRecoveryState? recovery = null,
         bool persistedConnection = true,
         bool transientConnection = false)
-        : base(id, PanelKind.DatabaseViewer, title, "Database")
+        : base(id, PanelKind.DatabaseViewer, title, DatabaseText.PanelKindLabel)
     {
         _pendingInitialObject = initialObject;
         _tunnelConnection = tunnelConnection?.Endpoint is ConnectionEndpoint.Ssh
@@ -305,7 +305,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         ArgumentNullException.ThrowIfNull(profile);
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before changing the connection.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeConnectionChange;
             return;
         }
 
@@ -540,7 +540,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
         if (format != DatabaseDiagramExport.MermaidMarkdown)
         {
-            throw FailureReason.Readable(new InvalidOperationException("The diagram must render before SVG can be exported. Choose Mermaid Markdown to export the complete schema without rendering."));
+            throw FailureReason.Readable(new InvalidOperationException(DatabaseText.DiagramMustRenderForSvg));
         }
 
         await _client.ExportDatabaseSchemaSourceAsync(SelectedDriver.Id,
@@ -586,9 +586,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
     public bool HasSelectedObject => _selectedObject is not null;
 
-    public string SelectedObjectName => _selectedObject?.Name ?? "Query results";
+    public string SelectedObjectName => _selectedObject?.Name ?? DatabaseText.QueryResultsTitle;
 
-    public string ObjectPickerLabel => _selectedObject?.Name ?? "Objects";
+    public string ObjectPickerLabel => _selectedObject?.Name ?? DatabaseText.ObjectPickerPlaceholder;
 
     public IReadOnlyList<DatabaseStructureColumnViewModel> StructureColumns
     {
@@ -758,7 +758,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     /// ⌥⌘N on a Mac, Ctrl+Shift+N elsewhere.
     /// </summary>
     public static string AddRowTip { get; } = KeySequenceDisplay.WithShortcut(
-        "Add a row",
+        DatabaseText.AddRowTooltip,
         new KeyStroke(
             "N",
             HostPlatform.Current == HostOperatingSystem.MacOS
@@ -850,10 +850,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         ?? (_selectedObjectDetails is null
             ? _resultSource == DatabaseResultSource.RawQuery
                 ? _rawQueryCanBrowse
-                    ? "This query result doesn't map exactly to one editable table."
-                    : "This statement result can be copied or exported, but not rerun, "
-                        + "filtered, sorted, or edited safely."
-                : "Run a table preview to edit rows."
+                    ? DatabaseText.ReadOnlyQueryNotOneTable
+                    : DatabaseText.ReadOnlyStatementResult
+                : DatabaseText.ReadOnlyRunPreview
             : _selectedObjectDetails.ReadOnlyReason);
 
     // A forced reason is a mode of the whole panel, not news about the
@@ -874,9 +873,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     /// The matching-row count as the pager states it: "6 rows", in the reader's
     /// own digit grouping.
     /// </summary>
-    public string TotalRowsText => TotalRows == 1
-        ? "1 row"
-        : $"{TotalRows.ToString("N0", CultureInfo.CurrentCulture)} rows";
+    public string TotalRowsText => DatabaseText.RowCountPlain(TotalRows);
 
     /// <summary>
     /// Where the page on screen sits in the result: "Page 2 of 5" when the
@@ -888,14 +885,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     {
         var size = Math.Max(1, limit);
         var page = (offset / size) + 1;
-        var text = $"Page {page.ToString("N0", CultureInfo.CurrentCulture)}";
         if (totalRows <= 0)
         {
-            return text;
+            return DatabaseText.PagePosition(page);
         }
 
         var pages = Math.Max(page, (totalRows + size - 1) / size);
-        return $"{text} of {pages.ToString("N0", CultureInfo.CurrentCulture)}";
+        return DatabaseText.PagePositionOfTotal(page, pages);
     }
 
     public string PageLimitText
@@ -920,7 +916,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             ArgumentNullException.ThrowIfNull(value);
             if (HasPendingChanges)
             {
-                ErrorMessage = "Save or revert the pending row changes before changing database driver.";
+                ErrorMessage = DatabaseText.PendingChangesBeforeDriverChange;
                 OnPropertyChanged(nameof(SelectedDriver));
                 return;
             }
@@ -942,7 +938,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (HasPendingChanges)
             {
-                ErrorMessage = "Save or revert the pending row changes before changing the connection.";
+                ErrorMessage = DatabaseText.PendingChangesBeforeConnectionChange;
                 OnPropertyChanged(nameof(ConnectionString));
                 OnPropertyChanged(nameof(MaskedConnectionString));
                 OnPropertyChanged(nameof(AddressBarText));
@@ -990,7 +986,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         ArgumentNullException.ThrowIfNull(details);
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before changing the connection.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeConnectionChange;
             return Task.CompletedTask;
         }
 
@@ -1049,7 +1045,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (SetProperty(ref _errorMessage, value))
             {
-                ReportError(value, "Database error");
+                ReportError(value, DatabaseText.ErrorNoticeTitle);
                 OnPropertyChanged(nameof(HasError));
             }
         }
@@ -1072,12 +1068,10 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     public bool HasInterchangeNotice => InterchangeNotice is not null;
 
     public string StatusText => IsBusy
-        ? "Working…"
+        ? DatabaseText.StatusWorking
         : IsConnected
-            ? Tables.Count == 1
-                ? "Connected · 1 object"
-                : $"Connected · {Tables.Count.ToString("N0", CultureInfo.CurrentCulture)} objects"
-            : "Not connected";
+            ? DatabaseText.StatusConnectedObjects(Tables.Count)
+            : DatabaseText.StatusNotConnected;
 
     public string ResultSummary
     {
@@ -1140,8 +1134,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     public string SelectedRowTitle => _selectedRow is not { } row
         ? string.Empty
         : _selectedRows.Count > 1
-            ? $"Row {row.Number} · {_selectedRows.Count.ToString(CultureInfo.CurrentCulture)} selected"
-            : $"Row {row.Number}";
+            ? DatabaseText.SelectedRowsTitle(row.Number, _selectedRows.Count)
+            : DatabaseText.SelectedRowTitle(row.Number);
 
     public IReadOnlyList<DatabaseRowFieldViewModel> SelectedRowFields
     {
@@ -1251,7 +1245,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     internal void RequireImportedConnection()
     {
         _importedConnectionRequired = true;
-        ErrorMessage = "This imported database panel needs a connection. Its device-local target and credentials weren't imported.";
+        ErrorMessage = DatabaseText.ImportedPanelNeedsConnection;
         OnPropertyChanged(nameof(RecoveryTarget));
     }
 
@@ -1271,10 +1265,10 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             {
                 if (!saved)
                 {
-                    ErrorMessage = $"Asura couldn't save the connection in {PlatformTerms.SecretStore}. The previously saved connection is unchanged.";
+                    ErrorMessage = DatabaseText.SaveConnectionFailed(PlatformTerms.SecretStore);
                     if (_recovery.CleanupIncomplete)
                     {
-                        ErrorMessage += " An unused recovery credential may need removal in Security & secrets.";
+                        ErrorMessage = DatabaseText.SaveConnectionFailedCleanup(PlatformTerms.SecretStore);
                     }
                 }
                 OnPropertyChanged(nameof(RecoveryTarget));
@@ -1304,14 +1298,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     /// </summary>
     public string ConnectionDisplayName => _savedConnection?.Name
         ?? (string.IsNullOrWhiteSpace(ConnectionString)
-            ? "Select connection"
+            ? DatabaseText.SelectConnection
             : SelectedDriver.DisplayName);
 
     /// <summary>Something to connect to exists — a target, saved or raw.</summary>
     public bool HasConnectionTarget => !string.IsNullOrWhiteSpace(ConnectionString);
 
     /// <summary>One button reads as the action it would perform.</summary>
-    public string ConnectionActionLabel => IsConnected ? "Disconnect" : "Connect";
+    public string ConnectionActionLabel => IsConnected ? DatabaseText.Disconnect : CommonText.Connect;
 
     /// <summary>
     /// The header's status mark: what the connection is doing, as a tone the
@@ -1333,14 +1327,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
     /// <summary>The same state in words, for the mark's tooltip and VoiceOver.</summary>
     public string ConnectionStatusLabel => IsConnected
-        ? $"Connected to {ConnectionDisplayName}"
+        ? DatabaseText.ConnectionStatusConnected(ConnectionDisplayName)
         : _connectionFailed
-            ? $"Couldn't connect to {ConnectionDisplayName}"
+            ? DatabaseText.ConnectionStatusFailed(ConnectionDisplayName)
             : IsConnecting
-                ? $"Connecting to {ConnectionDisplayName}"
+                ? DatabaseText.ConnectionStatusConnecting(ConnectionDisplayName)
                 : HasConnectionTarget
-                    ? "Not connected"
-                    : "No connection";
+                    ? DatabaseText.StatusNotConnected
+                    : DatabaseText.ConnectionStatusNone;
 
     /// <summary>Session facts read after connecting; empty when unknown.</summary>
     public DatabaseSessionInfo SessionInfo
@@ -1507,7 +1501,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before switching databases.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeDatabaseSwitch;
             return;
         }
 
@@ -1601,7 +1595,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before leaving this object.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeLeavingObject;
             return;
         }
 
@@ -1615,14 +1609,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         DatabaseColumnDescriptor[] columns = hasSchemas
             ?
             [
-                new("Schema", "TEXT", DatabaseValueKind.Text),
-                new("Name", "TEXT", DatabaseValueKind.Text),
-                new("Kind", "TEXT", DatabaseValueKind.Text),
+                new(DatabaseText.OverviewSchemaHeader, "TEXT", DatabaseValueKind.Text),
+                new(CommonText.Name, "TEXT", DatabaseValueKind.Text),
+                new(CommonText.Kind, "TEXT", DatabaseValueKind.Text),
             ]
             :
             [
-                new("Name", "TEXT", DatabaseValueKind.Text),
-                new("Kind", "TEXT", DatabaseValueKind.Text),
+                new(CommonText.Name, "TEXT", DatabaseValueKind.Text),
+                new(CommonText.Kind, "TEXT", DatabaseValueKind.Text),
             ];
         double[] widths = hasSchemas ? [180, 280, 100] : [280, 100];
         ResultColumns = [.. columns.Select((column, ordinal) => new DatabaseResultColumnViewModel(column, widths[ordinal]))];
@@ -1669,7 +1663,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before leaving this object.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeLeavingObject;
             return;
         }
 
@@ -1725,7 +1719,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before disconnecting.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeDisconnect;
             return;
         }
 
@@ -1756,7 +1750,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before changing the connection route.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeRouteChange;
             return;
         }
 
@@ -1777,13 +1771,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before reconnecting.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeReconnect;
             return;
         }
 
         if (string.IsNullOrWhiteSpace(ConnectionString))
         {
-            ErrorMessage = "Enter a connection string first.";
+            ErrorMessage = DatabaseText.EnterConnectionStringFirst;
             return;
         }
 
@@ -1854,13 +1848,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (HasPendingChanges)
         {
-            ErrorMessage = "Save or revert the pending row changes before running SQL.";
+            ErrorMessage = DatabaseText.PendingChangesBeforeRunningSql;
             return;
         }
 
         if (string.IsNullOrWhiteSpace(QueryText))
         {
-            ErrorMessage = "Enter a statement to run.";
+            ErrorMessage = DatabaseText.EnterStatement;
             return;
         }
 
@@ -1877,7 +1871,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
         if (HasPendingChanges)
         {
-            ErrorMessage ??= "Save or revert the pending row changes before opening another object.";
+            ErrorMessage ??= DatabaseText.PendingChangesBeforeOpeningObject;
             return;
         }
 
@@ -1922,7 +1916,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
         if (FilterRows.All(row => !row.IsComplete))
         {
-            ErrorMessage = "Choose a column and operator first.";
+            ErrorMessage = DatabaseText.ChooseFilterColumnAndOperator;
             return;
         }
 
@@ -2000,7 +1994,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             candidate.Operator == filterOperator);
         if (option is null)
         {
-            ErrorMessage = $"{filterOperator} isn't available for {cell.Column.Name}.";
+            ErrorMessage = DatabaseText.QuickFilterUnavailable(filterOperator.ToString(), cell.Column.Name);
             return;
         }
 
@@ -2008,7 +2002,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             string.Equals(column.Name, cell.Column.Name, StringComparison.Ordinal));
         if (filterColumn is null)
         {
-            ErrorMessage = $"The column “{cell.Column.Name}” is no longer available.";
+            ErrorMessage = DatabaseText.FilterColumnGone(cell.Column.Name);
             return;
         }
 
@@ -2023,7 +2017,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             && filterOperator is not (DatabaseFilterOperator.IsNull
                 or DatabaseFilterOperator.IsNotNull))
         {
-            ErrorMessage = $"{cell.Column.Name} doesn't contain a valid filter value.";
+            ErrorMessage = DatabaseText.QuickFilterNoValue(cell.Column.Name);
             return;
         }
 
@@ -2101,7 +2095,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                 out var limit)
             || limit is < 1 or > MaximumPageRows)
         {
-            ErrorMessage = $"Page size must be between 1 and {MaximumPageRows}.";
+            ErrorMessage = DatabaseText.PageSizeOutOfRange(MaximumPageRows.ToString(CultureInfo.InvariantCulture));
             return;
         }
 
@@ -2194,7 +2188,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (!CanMutateRows || ResultColumns.Count == 0)
         {
-            ErrorMessage = ReadOnlyReason ?? "Rows can't be imported right now. Try again when the current change finishes.";
+            ErrorMessage = ReadOnlyReason ?? DatabaseText.ImportBusy;
             return false;
         }
 
@@ -2210,13 +2204,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             ErrorMessage = FailureReason.Refusal(
                 "database.csv.parse.refused",
                 exception,
-                "Asura couldn't read the CSV file. Check that it's comma-separated text with the column names in the first row, then import again.");
+                DatabaseText.CsvReadFailed);
             return false;
         }
 
         if (document.Rows.Count == 0)
         {
-            ErrorMessage = "The CSV file has no data rows.";
+            ErrorMessage = DatabaseText.CsvNoRows;
             return false;
         }
 
@@ -2231,7 +2225,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             ErrorMessage = FailureReason.Refusal(
                 "database.csv.size.refused",
                 exception,
-                "The import is too large to stage at once. Import fewer rows at a time.");
+                DatabaseText.CsvTooLargeToStage);
             return false;
         }
 
@@ -2245,13 +2239,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             var header = document.Headers[index];
             if (!columnsByName.TryGetValue(header, out var match))
             {
-                ErrorMessage = $"The CSV column “{DatabaseGridCsv.DescribeHeader(header)}” isn't in this table.";
+                ErrorMessage = DatabaseText.CsvUnknownColumn(DatabaseGridCsv.DescribeHeader(header));
                 return false;
             }
 
             if (match.column.Descriptor.IsReadOnly || match.column.Descriptor.IsIdentity)
             {
-                ErrorMessage = $"The CSV column “{DatabaseGridCsv.DescribeHeader(header)}” is filled in by the database, so it can't be imported.";
+                ErrorMessage = DatabaseText.CsvGeneratedColumn(DatabaseGridCsv.DescribeHeader(header));
                 return false;
             }
 
@@ -2269,14 +2263,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                 var cell = row.Cells[imported.Ordinal];
                 if (!cell.CanSetText)
                 {
-                    ErrorMessage = $"The column “{imported.Column.Name}” can't hold text, so it can't be imported from CSV.";
+                    ErrorMessage = DatabaseText.CsvColumnNotText(imported.Column.Name);
                     return false;
                 }
 
                 var importedText = document.Rows[rowIndex][columnIndex];
                 if (!TryValidateProviderTextValue(cell, importedText, out var cellProviderError))
                 {
-                    ErrorMessage = $"CSV row {rowIndex + 2}: {cellProviderError}";
+                    ErrorMessage = DatabaseText.CsvRowError(rowIndex + 2, cellProviderError ?? string.Empty);
                     return false;
                 }
 
@@ -2287,14 +2281,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                     row.Cells.Where(cell => !cell.Column.IsReadOnly),
                     out var rowProviderError))
             {
-                ErrorMessage = $"CSV row {rowIndex + 2}: {rowProviderError}";
+                ErrorMessage = DatabaseText.CsvRowError(rowIndex + 2, rowProviderError ?? string.Empty);
                 return false;
             }
 
             if (!row.IsValid)
             {
                 var error = row.Cells.First(cell => !cell.IsValid).ValidationError;
-                ErrorMessage = $"CSV row {rowIndex + 2}: {error}";
+                ErrorMessage = DatabaseText.CsvRowError(rowIndex + 2, error ?? string.Empty);
                 return false;
             }
 
@@ -2464,14 +2458,12 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             if (result.HasConflict)
             {
                 ErrorMessage = result.Message
-                    ?? "The row changed in the database. Reload it before saving again.";
+                    ?? DatabaseText.SaveConflict;
                 return;
             }
 
             AcceptCommittedChanges();
-            ResultSummary = result.TotalAffected == 1
-                ? "Saved 1 change"
-                : $"Saved {result.TotalAffected.ToString("N0", CultureInfo.CurrentCulture)} changes";
+            ResultSummary = DatabaseText.SavedChanges(result.TotalAffected);
             try
             {
                 await ReloadResultsWithinOperationAsync(cancellationToken);
@@ -2528,8 +2520,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             && cell.Column.ValueKind == DatabaseValueKind.Text
             && string.Equals(SelectedDriver.Id, "oracle", StringComparison.Ordinal))
         {
-            error = $"Oracle stores empty text as NULL. Enter a value for “{cell.Column.Name}”, "
-                + "or set it to NULL.";
+            error = DatabaseText.OracleEmptyText(cell.Column.Name);
             return false;
         }
 
@@ -2641,14 +2632,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         ResetSqlLanguageSession();
         if (_sqlLanguageService?.IsAvailable != true || !IsConnected)
         {
-            SqlLanguageStatus = "SQL completion and validation aren't installed with this copy of Asura.";
+            SqlLanguageStatus = DatabaseText.SqlLanguageNotInstalled;
             return;
         }
 
         var cancellation = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
         _sqlLanguageLoadCancellation = cancellation;
         var generation = _sqlLanguageLoadGeneration;
-        SqlLanguageStatus = "Loading the database catalog for SQL completion…";
+        SqlLanguageStatus = DatabaseText.SqlLanguageLoading;
         SqlLanguageInitialization = InitializeSqlLanguageAsync(
             generation,
             cancellation.Token);
@@ -2683,20 +2674,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
 
             SqlLanguageSession = opened;
             opened = null;
-            var routineCount = catalog.Routines.Count == 1
-                ? "1 server routine"
-                : $"{catalog.Routines.Count} server routines";
-            var objectCount = catalog.Objects.Count == 1
-                ? "1 database object"
-                : $"{catalog.Objects.Count} database objects";
-            var catalogFacts = $"{objectCount} and {routineCount}";
             var coverageStatus = SqlLanguageCoverageStatus(catalog);
             SqlLanguageStatus = HasSqlLanguageSession
                 ? catalog.IsPartial
-                    ? $"SQL completion and validation know {catalogFacts} from a limited catalog. {catalog.Limitation} {coverageStatus}".TrimEnd()
-                    : $"SQL completion and validation know {catalogFacts}. {coverageStatus}".TrimEnd()
+                    ? DatabaseText.SqlLanguageKnowsPartial(catalog.Objects.Count, catalog.Routines.Count, catalog.Limitation ?? string.Empty, coverageStatus).TrimEnd()
+                    : DatabaseText.SqlLanguageKnows(catalog.Objects.Count, catalog.Routines.Count, coverageStatus).TrimEnd()
                 : SqlLanguageSession?.UnavailableReason
-                    ?? "SQL completion and validation aren't available.";
+                    ?? DatabaseText.SqlLanguageUnavailable;
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
@@ -2709,7 +2693,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                 && IsConnected)
             {
                 SecretSafeDiagnostics.WriteTrace("database.sql-language.catalog.failed", exception);
-                SqlLanguageStatus = "SQL completion and validation aren't available for this connection. Reconnect to try again.";
+                SqlLanguageStatus = DatabaseText.SqlLanguageFailed;
             }
         }
         finally
@@ -2726,24 +2710,24 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         if (catalog.RoutineCoverage == SqlCatalogCoverage.None
             && catalog.IntrinsicCoverage == SqlCatalogCoverage.None)
         {
-            return "Server function metadata is unavailable; unverified built-ins are omitted.";
+            return DatabaseText.SqlCoverageNoFunctions;
         }
 
         if (catalog.RoutineCoverage == SqlCatalogCoverage.UserDefinedOnly
             && catalog.IntrinsicCoverage == SqlCatalogCoverage.None)
         {
-            return "Server metadata covers user-defined routines only; unverified built-ins are omitted.";
+            return DatabaseText.SqlCoverageUserRoutinesOnly;
         }
 
         if (catalog.RoutineCoverage == SqlCatalogCoverage.Partial
             || catalog.IntrinsicCoverage == SqlCatalogCoverage.Partial)
         {
-            return "Server function metadata is incomplete; unverified built-ins are omitted.";
+            return DatabaseText.SqlCoveragePartial;
         }
 
         if (catalog.IntrinsicCoverage == SqlCatalogCoverage.None)
         {
-            return "Intrinsic-operator metadata is unavailable; unverified bare built-ins are omitted.";
+            return DatabaseText.SqlCoverageNoIntrinsics;
         }
 
         return string.Empty;
@@ -2761,7 +2745,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             _ = DisposeSqlLanguageSessionAsync(session);
         }
 
-        SqlLanguageStatus = "Connect a database to enable SQL completion and validation.";
+        SqlLanguageStatus = DatabaseText.SqlLanguageConnectFirst;
     }
 
     private static async Task DisposeSqlLanguageSessionAsync(ISqlLanguageSession session)
@@ -3123,9 +3107,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             ClearSelectedObject();
             var elapsed = result.Elapsed.TotalMilliseconds
                 .ToString("0", CultureInfo.InvariantCulture);
-            ResultSummary = result.RowsAffected == 1
-                ? $"1 row affected · {elapsed} ms"
-                : $"{result.RowsAffected.ToString("N0", CultureInfo.CurrentCulture)} rows affected · {elapsed} ms";
+            ResultSummary = DatabaseText.RowsAffectedSummary(result.RowsAffected, elapsed);
             return;
         }
 
@@ -3209,8 +3191,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         var elapsedText = result.Elapsed.TotalMilliseconds
             .ToString("0", CultureInfo.InvariantCulture);
         ResultSummary = result.Truncated
-            ? $"{DatabaseText.FirstRows(result.ValueRows.Count)} (truncated) · {elapsedText} ms"
-            : $"{DatabaseText.RowCount(result.ValueRows.Count)} · {elapsedText} ms";
+            ? DatabaseText.QueryTruncatedSummary(result.ValueRows.Count, elapsedText)
+            : DatabaseText.QuerySummary(result.ValueRows.Count, elapsedText);
         SelectedMode = DatabaseWorkspaceMode.Data;
         OnPropertyChanged(nameof(SelectedObject));
         OnPropertyChanged(nameof(HasSelectedObject));
@@ -3266,7 +3248,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             Columns = normalizedColumns,
             CanEdit = details.CanEdit && !hasDisplayOnlyKey,
             ReadOnlyReason = disableForDisplayOnlyKey
-                ? "This primary-key value can't be edited safely here. Edit it with SQL instead."
+                ? DatabaseText.ReadOnlyDisplayOnlyKey
                 : details.ReadOnlyReason,
         };
         var effectiveColumns = result.Columns.Select((column, ordinal) =>
@@ -3357,10 +3339,10 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         ResultRows = rows;
         var elapsed = result.Elapsed.TotalMilliseconds.ToString("0", CultureInfo.InvariantCulture);
         ResultSummary = result.Truncated && !page.HasMore
-            ? $"{DatabaseText.FirstRows(valueRows.Count)} · paging needs a primary key · {elapsed} ms"
+            ? DatabaseText.PageTruncatedSummary(valueRows.Count, elapsed)
             : valueRows.Count == 0
-                ? $"No rows · {elapsed} ms"
-                : $"Rows {page.Offset + 1}–{page.Offset + valueRows.Count} · {elapsed} ms";
+                ? DatabaseText.PageEmptySummary(elapsed)
+                : DatabaseText.PageSummary(page.Offset + 1, page.Offset + valueRows.Count, elapsed);
         OnPropertyChanged(nameof(HasPreviousPage));
         OnPropertyChanged(nameof(HasNextPage));
         PublishTableCapabilities();
@@ -3658,7 +3640,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         if (text.Length > MaximumFilterListCharacters)
         {
             value = null;
-            error = "Filter lists are limited to 64 KiB of text.";
+            error = DatabaseText.FilterListTooLong;
             return false;
         }
 
@@ -3666,7 +3648,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
         if (rows.Count != 1 || rows[0].Count is 0 or > MaximumFilterListValues)
         {
             value = null;
-            error = $"IN filters require between 1 and {MaximumFilterListValues} comma-separated values.";
+            error = DatabaseText.FilterListCount(MaximumFilterListValues.ToString(CultureInfo.InvariantCulture));
             return false;
         }
 
@@ -3706,7 +3688,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             return true;
         }
 
-        ErrorMessage = "Save or revert the pending row changes first.";
+        ErrorMessage = DatabaseText.PendingChangesFirst;
         return false;
     }
 
@@ -3857,7 +3839,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                     };
                     if (size > remaining)
                     {
-                        throw FailureReason.Readable(new InvalidDataException("The copy is larger than the clipboard can hold. Export the current page to a file instead."));
+                        throw FailureReason.Readable(new InvalidDataException(DatabaseText.ClipboardCopyTooLarge));
                     }
                     remaining -= size;
                     values.Add(edit);
@@ -3865,7 +3847,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                 }
                 if (content.Kind is not (DatabaseValueKind.Text or DatabaseValueKind.Json or DatabaseValueKind.Binary))
                 {
-                    throw FailureReason.Readable(new InvalidOperationException($"The value in “{edit.ColumnName}” can't be written safely into an INSERT script. Copy the rows another way, such as CSV."));
+                    throw FailureReason.Readable(new InvalidOperationException(DatabaseText.InsertValueUnsafe(edit.ColumnName)));
                 }
                 using var source = content.OpenRead();
                 using var complete = new MemoryStream();
@@ -3876,7 +3858,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
                     token.ThrowIfCancellationRequested();
                     if (count > remaining)
                     {
-                        throw FailureReason.Readable(new InvalidDataException("The copy is larger than the clipboard can hold. Export the current page to a file instead."));
+                        throw FailureReason.Readable(new InvalidDataException(DatabaseText.ClipboardCopyTooLarge));
                     }
                     remaining -= count;
                     complete.Write(buffer, 0, count);
@@ -3969,7 +3951,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             cancellationToken.ThrowIfCancellationRequested();
             if (Length + buffer.Length > MaximumClipboardUtf8Bytes)
             {
-                throw FailureReason.Readable(new InvalidOperationException("This diagram is too large for the clipboard. Save it to a file to keep the complete diagram."));
+                throw FailureReason.Readable(new InvalidOperationException(DatabaseText.DiagramTooLargeForClipboard));
             }
             return base.WriteAsync(buffer, cancellationToken);
         }

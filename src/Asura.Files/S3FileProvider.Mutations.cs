@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public sealed partial class S3FileProvider
@@ -9,7 +11,7 @@ public sealed partial class S3FileProvider
         ArgumentNullException.ThrowIfNull(request);
         return ValueTask.FromResult(Failure<FileEntry>(
             FileProviderErrorCode.UnsupportedCapability,
-            "S3 buckets don't support creating folders."));
+            FilesText.S3ProviderNoFolders));
     }
 
     public ValueTask<FileProviderResult<FileEntry>> RenameAsync(
@@ -19,7 +21,7 @@ public sealed partial class S3FileProvider
         ArgumentNullException.ThrowIfNull(request);
         return ValueTask.FromResult(Failure<FileEntry>(
             FileProviderErrorCode.UnsupportedCapability,
-            "Portable S3 rename semantics are not available across S3-compatible services."));
+            FilesText.S3ProviderNoRename));
     }
 
     public ValueTask<FileProviderResult<FileTransferReceipt>> TransferAsync(
@@ -54,7 +56,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "S3 move is not claimed because copy-then-delete can commit only one side.");
+                FilesText.S3ProviderNoMove);
         }
 
         var limitError = RemoteFileProviderUtilities.ValidateBufferSize(
@@ -76,7 +78,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.Conflict,
-                "The S3 copy source and destination are the same object key.");
+                FilesText.S3ProviderCopySame);
         }
 
         var sourceStat = await StatCoreAsync(request.Source, cancellationToken).ConfigureAwait(false);
@@ -90,7 +92,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.IsDirectory,
-                "S3 prefix copies are not supported by the object transfer contract.");
+                FilesText.S3ProviderNoPrefixCopy);
         }
 
         var size = sourceEntry.Size!.Value;
@@ -156,7 +158,7 @@ public sealed partial class S3FileProvider
                 request.Recursive
                     ? FileProviderErrorCode.UnsupportedCapability
                     : FileProviderErrorCode.DirectoryNotEmpty,
-                "Deleting an S3 prefix would require an unbounded multi-object operation.");
+                FilesText.S3ProviderNoPrefixDelete);
         }
 
         var precondition = RemoteFileProviderUtilities.MergeLocationVersion(
@@ -171,7 +173,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.Conflict,
-                "The S3 object exists but the delete required it not to exist.");
+                FilesText.S3ProviderDeleteExists);
         }
 
         var ifMatch = precondition.Value switch

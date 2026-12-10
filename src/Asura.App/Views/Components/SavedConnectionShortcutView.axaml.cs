@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -8,8 +9,8 @@ namespace Asura.App.Views.Components;
 
 public sealed partial class SavedConnectionShortcutView : UserControl
 {
-    internal const string EditConnectionHeader = "Edit Connection…";
-    internal const string DeleteConnectionHeader = "Delete Connection";
+    internal static string EditConnectionHeader => ConnectionsText.EditConnectionMenuItem;
+    internal static string DeleteConnectionHeader => ConnectionsText.DeleteConnectionMenuItem;
 
     public SavedConnectionShortcutView()
     {

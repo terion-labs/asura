@@ -12,9 +12,1193 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>About Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>Acknowledgments…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura couldn’t find its acknowledgments file. Reinstall Asura to restore it.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura couldn’t find an app to open the acknowledgments file.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>Application update status</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>Bundled</value>
+    <comment>Badge on an open-source component Asura ships with.</comment>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>Development build</value>
+    <comment>Where this copy of Asura came from.</comment>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>Direct · GitHub · {channel}</value>
+    <comment>{channel} is the release channel name, such as stable.</comment>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Linux package manager</value>
+    <comment>Where this copy of Asura was installed from.</comment>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+    <comment>Where this copy of Asura was installed from.</comment>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+    <comment>Where this copy of Asura was installed from.</comment>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>Check for application updates</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>Check for Updates</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Download application update</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>Download Update</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>Open-source components</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>Preparing update restart</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Restart to apply application update</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>Restart to Update</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura is up to date.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura couldn't restart to finish the update, so the update wasn't applied. Try again.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>Version {version} is available.</value>
+    <comment>{version} is a version number such as 1.4.0.</comment>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>The update check failed. Check your connection and try again.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>Checking for updates…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>The update download failed. Try the download again.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>Update download progress</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>Downloading version {version} · {percent}</value>
+    <comment>{version} is a version number such as 1.4.0; {percent} is the download progress such as 40%.</comment>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura couldn't update. Try again.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>No check has run yet. Asura checks shortly after it starts, then every few hours.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>Your install source checks, downloads, and applies updates.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>This copy of Asura wasn't installed with the Asura installer, so it can't update itself. Download the latest version instead.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>Update to version {version} and restart</value>
+    <comment>{version} is a version number such as 1.4.0.</comment>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>Closing sessions and saving workspace state before restarting…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>Version {version} is ready. Restart to apply it.</value>
+    <comment>{version} is a version number such as 1.4.0.</comment>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>Updates are unavailable for this build.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>Version, updates, and the open-source components Asura bundles.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>AI providers</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>API key</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>Add AI provider</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>Add first AI provider</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>Add instructions for how the agent should work…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>Add a local or remote MCP server to make its selected tools available to the agent.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>Add MCP server</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>Add a provider below, then choose the default provider and model here.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>Add Provider…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>Add a provider to start using the AI agent.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>Add provider…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>Add server…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>The agent can read and operate other apps through accessibility once the system allows it and you turn on the desktop app permissions.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>Agent history</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Agent history retention</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>Agent history status</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>Ask</value>
+    <comment>Permission level for an agent tool: ask before each use. Sits between Off and Auto.</comment>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>Base instructions added to every new agent conversation. A workspace or saved screen can override them.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>{name} permission</value>
+    <comment>{name} is an agent capability, such as Files.</comment>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>Choose agent defaults, connect model providers, and manage MCP servers. Workspaces and saved screens can override agent defaults.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>Choose an available provider and a valid model. The default is saved once it is complete.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>Choose a credential binding above.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>Choose how much agent history to keep, or export a record of past runs.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>Choose the provider this API key is for.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>Choose a provider</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>Choose the server setting this credential fills.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>Choose a server and setting</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>Clear History</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>Clear MCP diagnostic history</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>Compaction model</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>Connect local or remote MCP servers and choose which tools they provide, or let another agent on this computer use Asura's tools.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>Connected MCP servers</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>Connected servers</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>Credential binding</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>Default AI model</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>Default AI provider profile</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>Default agent configuration</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>Default agent system prompt</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>Default agent tool permissions</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>The default for every workspace. The agent uses it unless the current workspace or saved screen has its own AI settings.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>Default model</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>Delete provider…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>Delete selected AI provider</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>Delete selected MCP server</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>Delete server…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>Desktop automation</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>Edit MCP server {name}</value>
+    <comment>{name} is an MCP server name.</comment>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>Edit AI provider {name}</value>
+    <comment>{name} is a provider name.</comment>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>Expand to edit the Off, Ask, and Auto permissions for each capability.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>Export agent history</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>Export history</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>Keep history</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>Long conversations compact automatically before the provider context limit.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>MCP credential binding</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>MCP credential kind</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>MCP credential label</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>MCP credential value</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>Store a credential for a saved MCP server. Values stay in {store}.</value>
+    <comment>{store} is the system secret store, such as Keychain.</comment>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP server {name}</value>
+    <comment>{name} is an MCP server name.</comment>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>MCP server status · {status}</value>
+    <comment>{status} is the server's state.</comment>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>Model providers, shared by all workspaces.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>Model used to compact long AI conversations</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>Model used to generate AI conversation titles</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>No MCP server configured</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>No provider configured</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>Open System Settings…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>Provider API key</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>Store an API key for a saved provider. Keys stay in {store}.</value>
+    <comment>{store} is the system secret store, such as Keychain.</comment>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>Default model: {model}</value>
+    <comment>{model} is a model name.</comment>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>Provider</value>
+    <comment>Field label: an AI model provider.</comment>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>Order {order}</value>
+    <comment>{order} is the provider's position, a plain number.</comment>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>Provider profile</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>Providers</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>A record of past runs, as one file.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>Server token</value>
+    <comment>Example label shown in an empty field.</comment>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>Servers the agent can call. Each one lists the tools it offers; enable only the ones you want.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Store AI provider credential</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>Store MCP credential</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>System prompt</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>Test MCP server {name}</value>
+    <comment>{name} is an MCP server name.</comment>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>These keep AI settings of their own, so changes here don’t reach them.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>Title model</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>Tool permissions</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>When configured, title generation runs once after the first completed response.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>Workspaces with their own settings</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>Follow system accent</value>
+    <comment>Saved accent: follows the operating system.</comment>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>Accent</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>Accent mode</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>Asura brand accent</value>
+    <comment>Where the accent comes from. Shown after “Accent: ”.</comment>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>custom accent</value>
+    <comment>Where the accent comes from; shown after “Accent: ”.</comment>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>host accent</value>
+    <comment>Where the accent comes from: the operating system. Shown after “Accent: ”.</comment>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>Accent: {source}</value>
+    <comment>{source} says where the accent comes from, such as “host accent”.</comment>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>Accent: {source} · contrast adjusted</value>
+    <comment>{source} says where the accent comes from, such as “host accent”.</comment>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>Appearance validation status</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>Application appearance saves automatically.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>Application text size</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>Applies only when the source is Custom.</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura follows the system's appearance. Override it only when this app has to differ.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Asura Orange</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>Background</value>
+    <comment>Row label: terminal background color.</comment>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>Background opacity</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>Background opacity must be from {minimum}% to {maximum}%.</value>
+    <comment>{minimum} and {maximum} are whole numbers of percent.</comment>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>Bottom</value>
+    <comment>Tab strip position.</comment>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>Enter each color as six hex digits, like #FF8800.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>Color mode Dark</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>Color mode Light</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>Color mode System</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>Colors</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>Compact</value>
+    <comment>Interface density.</comment>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>Compact density</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>content glass</value>
+    <comment>Shown after “Window material: … · ”: the panel content is glass.</comment>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>content opaque</value>
+    <comment>Shown after “Window material: … · ”: the panel content is opaque.</comment>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>custom accent may be hard to distinguish in one color mode</value>
+    <comment>One item of a contrast warning list; starts lower case because it follows “Contrast warning: ”.</comment>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, other {# ANSI colors are below 4.5:1 against the terminal background}}</value>
+    <comment>One item of a contrast warning list. {count} is how many of the 16 ANSI colors fail.</comment>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>terminal cursor contrast is {ratio}:1 (3:1 recommended)</value>
+    <comment>One item of a contrast warning list. {ratio} is a contrast ratio such as 2.10.</comment>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>selected terminal text contrast is {ratio}:1 (4.5:1 recommended)</value>
+    <comment>One item of a contrast warning list. {ratio} is a contrast ratio such as 3.20.</comment>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>terminal selection edge contrast is {ratio}:1 (3:1 recommended)</value>
+    <comment>One item of a contrast warning list. {ratio} is a contrast ratio such as 2.10.</comment>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>terminal text contrast is {ratio}:1 (4.5:1 recommended)</value>
+    <comment>One item of a contrast warning list. {ratio} is a contrast ratio such as 3.20.</comment>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>Contrast warning: {warnings}.</value>
+    <comment>{warnings} is a list of contrast problems separated by semicolons.</comment>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>Corners &amp; UI</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>Cursor</value>
+    <comment>Row label: terminal cursor color.</comment>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Custom accent color</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>Custom color</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>Customize how the app looks — color scheme, accent, and window style.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>Dark</value>
+    <comment>Color mode.</comment>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>Density</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>Density or translucency has been changed from what this profile arrives with.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>Discard Changes</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>Some appearance changes couldn't be saved. If you discard them, the appearance goes back to how it was last saved.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>Discard Appearance Changes?</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Discard unsaved appearance changes</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>Effective accent status</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>Effective appearance status</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>Effective material status</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>Effective: {profile} · {mode}</value>
+    <comment>{profile} is the name of the platform profile in use, as the Platform profile menu writes it; {mode} is Light or Dark.</comment>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>Effective: {profile} · {mode} · High contrast</value>
+    <comment>{profile} is the platform profile in use, as an identifier such as MacOsClassic; {mode} is Light or Dark.</comment>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>Export Appearance</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>The appearance theme couldn’t be exported.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>Wait for the appearance to finish saving, then export it.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>Portable appearance theme exported.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>Family</value>
+    <comment>Row label: the font family.</comment>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>This file isn’t an Asura appearance theme, or it’s damaged.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura doesn’t have permission to open that file.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>The appearance theme couldn’t be read. Check that the file is still there, then try again.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>Fine-tune the terminal palette and review its ANSI colors.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>Follow System</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>Follow System uses the system’s text size. Changes apply right away.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>Enter a font family name on one line.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>The font size must be from 6 to 96 points.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>Foreground</value>
+    <comment>Row label: terminal text color.</comment>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>Glass panels</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>Import Appearance</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>Left</value>
+    <comment>Panel or tab strip position.</comment>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>Let the desktop show through the panels too, not only the sidebars and title bar.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>Light</value>
+    <comment>Color mode.</comment>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>Line height</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Loose</value>
+    <comment>Label at the high end of the terminal line height slider.</comment>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>The line height must be from 0.8 to 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Tight</value>
+    <comment>Label at the low end of the terminal line height slider.</comment>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass unavailable; using macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>Window material: active · {content}</value>
+    <comment>{content} says whether the panel content is glass, such as “content opaque”.</comment>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>Window material: glass sidebar and rail · {content}</value>
+    <comment>{content} says whether the panel content is glass, such as “content opaque”.</comment>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>Window material: opaque fallback (high contrast)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>Window material: off</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>Window material: opaque fallback (reduced transparency)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>Window material: opaque fallback (unsupported by this host)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>Match system</value>
+    <comment>Saved color mode: follows the operating system.</comment>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>Mode: {mode}</value>
+    <comment>{mode} is the saved color mode, such as Dark.</comment>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>There’s no terminal profile to preview.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>Normal</value>
+    <comment>Interface density.</comment>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>Normal density</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>Off leaves the material’s own translucency alone. On paints the window’s color over it: lower values let more of the desktop through; at full, it reads as a frame around the panels rather than as glass.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Clear</value>
+    <comment>Label at the low end of the terminal background opacity slider: fully see-through.</comment>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Opaque</value>
+    <comment>Label at the high end of the terminal background opacity slider.</comment>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>Override background opacity</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>Override system appearance</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>Padding, spacing, and corner rounding across the interface.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>Palette</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Pick a custom accent color</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>Pick a preset or start from a custom palette. Every terminal shows a change as it’s made.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Pick the terminal background color</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Pick the terminal cursor color</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Pick the terminal foreground color</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Pick the terminal selection color</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>Platform profile</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>Platform: {platform}</value>
+    <comment>{platform} is the saved platform profile.</comment>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>Can’t preview these settings. Check the values and try again.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>Preview</value>
+    <comment>Heading: a live preview of the appearance.</comment>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>Appearance is already being edited in another window. Apply or cancel that preview before editing here.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+    <comment>Platform profile name.</comment>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+    <comment>Platform profile name; Liquid Glass is Apple's name for its design.</comment>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>Profile settings changed</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>Puts back the terminal palette and font as they were when this page opened.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>Reset App Defaults</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>Reset application appearance to defaults</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Retry saving appearance changes</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>Revert</value>
+    <comment>Button: put the terminal palette and font back.</comment>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>Revert the terminal palette and font</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>Right</value>
+    <comment>Panel or tab strip position.</comment>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>Sample the accent color from the screen</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>Click anywhere to sample the {field} color · Esc to cancel</value>
+    <comment>{field} is the color being sampled, in lower case: background, foreground, cursor, selection, or accent.</comment>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>Sample a color from the screen</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>Sample a color from the window</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Sample the terminal background color from the window</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>Sample the terminal cursor color from the window</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Sample the terminal foreground color from the window</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>Sample the terminal selection color from the window</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>Appearance changes weren't saved because saving was canceled.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura couldn't save the appearance changes. Try again.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>Can’t save the appearance. Check the values and try again.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>Appearance saved.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>Saved appearance</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>Saved Connections</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>The saved profile as the shell renders it right now.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>Saved appearance restored.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>Scale application text across every Asura window.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>Screens</value>
+    <comment>Sidebar item in the appearance preview: saved screens.</comment>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>Scrollback must be from 0 to 10,000,000 lines.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>Selection</value>
+    <comment>Row label: terminal selection color.</comment>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>Set background opacity</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>Settings</value>
+    <comment>Window title and sidebar item.</comment>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>Show the desktop through the window’s sidebars and title bar.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>Show tab bar</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>Show workspaces panel</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>Size</value>
+    <comment>Row label: the font size.</comment>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>Source</value>
+    <comment>Row label: where the accent color comes from.</comment>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>Spacious</value>
+    <comment>Interface density.</comment>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>Spacious density</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>System</value>
+    <comment>Color mode that follows the operating system.</comment>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>Tab placement</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>Tab strip at the bottom</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>Tab strip on the left</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>Tab strip on the right</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>Tab strip at the top</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>Tabs &amp; Workspaces</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Terminal background color</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>Terminal contrast status</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Terminal cursor color</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>Terminal font family</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>Terminal font size</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Terminal foreground color</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>Terminal line height</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>Terminal palette</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>The terminal profile's typeface, size, and line height.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>The terminal appearance couldn’t be saved.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura couldn’t save the terminal’s appearance. Check the font, sizes, and colors, then try again.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>Terminal appearance saves automatically. Revert puts back the palette and font this page opened with.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Terminal selection color</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>Follow host</value>
+    <comment>Saved text size: follows the operating system.</comment>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>Text size must be from 50% to 400%.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>Text size: {size}</value>
+    <comment>{size} is the saved application text size.</comment>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Asura Appearance Theme</value>
+    <comment>Name of the file type in the open and save dialogs.</comment>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>Top</value>
+    <comment>Tab strip position.</comment>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>Translucency</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>Translucent terminal background</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>Try Again</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>Typography</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>Use the {name} palette</value>
+    <comment>Accessible name of a palette preset; {name} is the palette name.</comment>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>Where the interface accent comes from.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>Where the tab strip sits, plus how the workspaces panel is arranged.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>Where the tab strip sits</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>Which edge the workspaces panel sits on</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>Which system’s look to match: window controls, corner radius, and density.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>Window corners, density, and interface behavior.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>Workspaces panel on the left</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>Workspaces panel on the right</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>Workspaces panel placement</value>
+  </data>
   <data name="ArtifactCount" xml:space="preserve">
     <value>{count, plural, one {# artifact} other {# artifacts}}</value>
     <comment>How many files a diagnostics export holds. # is the number.</comment>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Add browser profile</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Add persistent browser profile</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>Add Persistent</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>Add Private</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Add private-session browser profile</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>Add profile…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication host</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication network route</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication password</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication port</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication protocol</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication realm</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication scheme</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>Browser HTTP authentication username</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>Browsing data</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>Cancel browser profile clearing</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Clear Cookies</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>Clear cookies or HTTP authentication for the selected profile on their own. To reset all of its data, first close every browser panel that uses it. Downloads are blocked, and clearing never touches your own files.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Clear cookies for the selected browser profile</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>Clear HTTP Authentication</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>Clear HTTP authentication for the selected browser profile</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>Connect through</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>Default browser profile sharing</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Default named browser profile</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>Default named profile</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>Default profile sharing</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>Defaults</value>
+    <comment>Heading: default browser settings.</comment>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>Delete…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>Delete profile…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Delete selected browser profile</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>Detach</value>
+    <comment>Button: remove HTTP authentication from the browser profile.</comment>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Detach selected browser profile HTTP authentication</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>The HTTP authentication you entered for this browser profile hasn't been saved. If you discard it, the profile keeps the authentication it had.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>Discard HTTP Authentication Changes?</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>Discarded when its panel closes</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>Enable browser profile {name}</value>
+    <comment>{name} is a browser profile name.</comment>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP authentication</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>Answers Basic or Digest sign-in requests from one site, reached one way, for the selected profile. The password stays in {store}.</value>
+    <comment>{store} is the system secret store, such as Keychain.</comment>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>Kept between runs, encrypted when Asura quits</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>Leave the password empty to keep the stored one. The built-in profile can’t store authentication. Open browser panels keep the profile settings they started with until they close.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>Manage browser profiles. Persistent profiles keep cookies, site storage, cache, and history in encrypted storage between runs. Permission requests and downloads are blocked.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>Named browser profiles</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>Named profiles</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>New browser profile name</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>New profile name</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>Operations</value>
+    <comment>Example realm shown in an empty field.</comment>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>Persistent profiles are encrypted when Asura quits and restored the next time it opens. Private profiles are discarded when their panel closes. Select a profile to manage its authentication and saved data below.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>Persistent profiles keep cookies, site storage, cache, and history in encrypted storage between runs. Permission requests and downloads are blocked.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>Profile name</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>Protocol</value>
+    <comment>Field label: HTTP or HTTPS.</comment>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Realm (optional)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>Required when attaching; leave empty to keep the stored password.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>Required when attaching</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>Reset All Data</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>Reset all data for the selected browser profile</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>Save Authentication</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Save selected browser profile HTTP authentication</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>Saved data</value>
+    <comment>Row label: data the browser profile keeps.</comment>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>Scheme</value>
+    <comment>Field label: HTTP authentication scheme, such as Basic.</comment>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>Used by new browser panels. If it’s turned off or missing, the panel says so instead of using another profile.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>Whether browser panels that use the built-in Default profile share one session across workspaces or keep one for each workspace.</value>
   </data>
   <data name="ClearedSnapshots" xml:space="preserve">
     <value>{count, plural, one {Cleared # snapshot.} other {Cleared # snapshots.}}</value>
@@ -23,6 +1207,242 @@
   <data name="ConflictCountOrNone" xml:space="preserve">
     <value>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</value>
     <comment>How many shortcut conflicts the keyboard editor found. # is the number.</comment>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>Add Connection…</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>Add a connection to reach a server, a cluster, a database, or remote files.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>Add connection…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>Credentials for saved connections stay in {store}.</value>
+    <comment>{store} is the system secret store, such as Keychain.</comment>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>Delete connection</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>Delete selected connection</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>Edit connection {name}</value>
+    <comment>{name} is a connection name.</comment>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>Filter connections</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>Filter saved connections</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>Manage your saved terminal, file, database, and Kubernetes connections.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>Move to Workspace</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>No matches</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>No saved connection matches the filter.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>No saved connections</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>Saved connections</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>Shared by all workspaces: any workspace can open one in a tab or a panel.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>These keep connections only they list. Open a workspace’s settings to see them.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>Workspaces with their own connections</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>Current session history privacy</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>Export support information without terminal content, commands, credentials, or environment values.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>Getting started &amp; local privacy</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>Open session history privacy controls</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>Review getting started setup</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>Review Setup…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>Review setup, import or export settings, and manage session-history retention.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>Session History</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>Setup &amp; privacy</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>That isn't available on this computer.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>The bundle action was canceled.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>Diagnostics bundle {name} was created.</value>
+    <comment>{name} is the bundle file name.</comment>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Asura diagnostics bundle</value>
+    <comment>Name of the file type in the save dialog.</comment>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>Cancel diagnostics export</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>Choose how much eligible diagnostic detail to include. Secret filtering is always enforced.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>Collecting the selected diagnostics.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>Complete or dismiss the system save dialog to continue.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>Create Bundle…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Create diagnostics bundle</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura couldn't create the diagnostics file. Try again.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura couldn't create the diagnostics file. No diagnostic details were shared. Try again.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>Create a support archive after reviewing what it contains.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>The selected diagnostics destination is unavailable or not writable.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>Diagnostic detail</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>Diagnostics bundle</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>Diagnostics detail and redaction level</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>Diagnostics export progress</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>Diagnostics export was canceled.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>Export Diagnostics</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>Adds eligible application logs and crash reports; mandatory secret filtering still applies.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>Full diagnostics</value>
+    <comment>A diagnostics detail level.</comment>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>The diagnostics source produced an invalid export request.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>Last exported bundle</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Open last diagnostics bundle</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>Opened the last diagnostics bundle.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · {size} archive</value>
+    <comment>{artifacts} is a count such as “3 artifacts”; {size} is the archive size such as “1.2 MB”.</comment>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Reveal last diagnostics bundle in file manager</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>Revealed the last diagnostics bundle in the file manager.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>This installation supports safe-summary export only. Secret filtering is always enforced.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>Exports component status and performance summaries with the least diagnostic detail.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>Safe summary</value>
+    <comment>A diagnostics detail level.</comment>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>Secrets are never included</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura couldn't show the diagnostics file. Find it in the folder you chose.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>Show in Folder</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>Diagnostics export status</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>Canceled</value>
+    <comment>Diagnostics export state.</comment>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>Choosing</value>
+    <comment>Diagnostics export state: choosing where to save.</comment>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>Collecting</value>
+    <comment>Diagnostics export state.</comment>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>Created</value>
+    <comment>Diagnostics export state: the bundle was created.</comment>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>Error</value>
+    <comment>Diagnostics export state.</comment>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>Exporting</value>
+    <comment>Diagnostics export state.</comment>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>Diagnostics export status: {message}</value>
+    <comment>{message} is the current export status sentence.</comment>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>Terminal contents, commands, credentials, environment values, and other secrets are never added to the bundle.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>The selected diagnostics exceed the safe export size limits.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>Export stopped because the diagnostics didn't pass the mandatory safety review.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>Reviewing and writing the diagnostics bundle.</value>
   </data>
   <data name="ExportSessionHistoryTitle" xml:space="preserve">
     <value>{count, plural, one {Export Session History (# Session)} other {Export Session History (# Sessions)}}</value>
@@ -40,6 +1460,49 @@
     <value>{count, plural, one {# file} other {# files}}</value>
     <comment>How many files of Asura's caches and logs a cleanup reached. # is the number.</comment>
   </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>Auto-load preview threshold in megabytes</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>Auto-load previews up to</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>Choose how remote files are previewed and cached. File connections are on the Connections page.</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>Clear Cache</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>Clear preview cache</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>Keep downloaded previews between runs</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+    <comment>Unit: megabytes.</comment>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>The most disk the preview cache may hold. When it fills, the copies you haven't looked at longest are removed first. This bounds the cache; it never fails a preview.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>Preview cache</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>Preview cache size limit</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>Preview cache size limit in megabytes</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>Remote previews</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>Selecting a remote file downloads it for preview. Files up to this size are fetched the moment they are selected; larger ones show a download action instead, so scrolling a listing never spends bandwidth you didn't ask to spend. Local files are unaffected — nothing is downloaded for them.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>When on, downloaded files stay on disk so opening one again is instant, even after a restart. When off, previews are kept only while Asura runs, in memory or in an encrypted file, and are deleted when you quit. A copy left behind if Asura quits unexpectedly can't be read.</value>
+  </data>
   <data name="FormatSample" xml:space="preserve">
     <value>{date} · {time} · {number} · {size}</value>
     <comment>Sample under Language &amp; region in Settings › Appearance, showing formats in the region chosen. {date} is a short date, {time} a time of day, {number} a number with decimals, {size} a file size.</comment>
@@ -47,6 +1510,68 @@
   <data name="FormatSampleName" xml:space="preserve">
     <value>Format sample</value>
     <comment>Accessibility name of the line that shows a date, a time, a number and a size in the chosen region's formats.</comment>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>All</value>
+    <comment>Toggle button that shows every icon.</comment>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>Filter icons</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, one {# icon} other {# icons}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>No icon matches that search.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>Pick one, or narrow the search.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>Search to reach the rest of the set.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>Show every icon</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, one {Resolve # shortcut conflict before saving. {issues}} other {Resolve # shortcut conflicts before saving. {issues}}}</value>
+    <comment>Shown when shortcuts can't be saved; {count} is the number of conflicts; {issues} is one sentence per conflict</comment>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>“{shortcut}” is assigned more than once in {contexts}.</value>
+    <comment>Keyboard shortcut error. shortcut: the shortcut as written. contexts: where the shortcuts apply, such as Terminal.</comment>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>“{shortcut}” is the menu shortcut for {owner}, so the menu runs instead of this command.</value>
+    <comment>Keyboard shortcut warning. shortcut: the shortcut as written. owner: the menu item, such as Close Tab.</comment>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>“{shortcut}” is ambiguous in contexts that can be active together.</value>
+    <comment>Keyboard shortcut error. shortcut: the shortcut as written.</comment>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>“{first}” and “{second}” cannot both resolve while their contexts overlap.</value>
+    <comment>Keyboard shortcut error: one shortcut starts the other. first, second: the two shortcuts as written.</comment>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>“{shortcut}” in the lower-priority context is shadowed whenever both contexts are active.</value>
+    <comment>Keyboard shortcut warning. shortcut: the shortcut as written.</comment>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>“{shortcut}” is reserved by macOS for {owner}, so this shortcut never reaches Asura.</value>
+    <comment>Keyboard shortcut warning. shortcut: the shortcut as written. owner: what macOS does with it, such as Spotlight.</comment>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>Terminal shortcut “{shortcut}” must contain exactly one key stroke. Multi-stroke sequences are available in application keymaps.</value>
+    <comment>Keyboard shortcut error. shortcut: the shortcut as written, such as ⌘K ⌘S.</comment>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>This version of Asura doesn't have the command “{command}”. Its shortcut is kept for later versions.</value>
+    <comment>Keyboard shortcut warning. command: the command's identifier, such as tab.new.</comment>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>Terminal key “{key}” is not supported by every desktop renderer.</value>
+    <comment>Keyboard shortcut error. key: the key, such as F13.</comment>
   </data>
   <data name="LanguageLabel" xml:space="preserve">
     <value>Language</value>
@@ -59,6 +1584,289 @@
   <data name="LanguageRegionHeading" xml:space="preserve">
     <value>Language &amp; region</value>
     <comment>Heading of the group in Settings › Appearance that holds Language, Region and Time format. Sentence case.</comment>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>Back to {page}</value>
+    <comment>{page} is a settings page name.</comment>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>Back to {page} (⌘[)</value>
+    <comment>Tooltip. {page} is a settings page name; the keystroke in parentheses stays as is.</comment>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>Back (⌘[)</value>
+    <comment>Tooltip; the keystroke in parentheses stays as is.</comment>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>Connections</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>Data &amp; Diagnostics</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>Files &amp; Transfers</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>Forward</value>
+    <comment>Button: go to the next settings page.</comment>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>Forward to {page} (⌘])</value>
+    <comment>Tooltip. {page} is a settings page name; the keystroke in parentheses stays as is.</comment>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>Forward (⌘])</value>
+    <comment>Tooltip; the keystroke in parentheses stays as is.</comment>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>General</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>Keyboard Shortcuts</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>Networking</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>No Results on This Page</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>No Results</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>Notifications</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>Panels</value>
+    <comment>Sidebar section heading.</comment>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>Quick Terminal</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>Search settings</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>Security &amp; Secrets</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>Settings pages</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>Shared by All Workspaces</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>Workspaces &amp; Screens</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>“{connection}” now belongs to the “{workspace}” workspace.</value>
+    <comment>Confirmation after moving a network connection into a workspace. connection: the connection's name; workspace: the workspace's name.</comment>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>“{connection}” is now shared by all workspaces.</value>
+    <comment>Confirmation after making a network connection shared by all workspaces. connection: the connection's name.</comment>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential} is ready. Save the route to store it in {store}.</value>
+    <comment>Confirmation after entering a route credential. credential: what the credential is, such as a password; store: the system password store, such as Keychain.</comment>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>The agent finished its work.</value>
+    <comment>Body of a system notification.</comment>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>The agent run failed.</value>
+    <comment>Body of a system notification.</comment>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>An agent run that finishes or fails while its panel is out of sight.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>Agent run notifications</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>Agent runs</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>Allowed</value>
+    <comment>State of the system permission for Asura's notifications.</comment>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>The system shows Asura's notifications. How they look is set in System Settings.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>Work in “{workspace}” finished.</value>
+    <comment>Body of a system notification. {workspace} is a workspace name.</comment>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>Background Work Finished</value>
+    <comment>Title of a system notification.</comment>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>The terminal rang its bell.</value>
+    <comment>Body of a system notification.</comment>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>New notification</value>
+    <comment>Body of a system notification that has no text of its own.</comment>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>Notifications for Asura are turned off in System Settings, so none of the sources below can post. Attention marks inside Asura still appear.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>Each source posts on its own. Turning one off stops its banners; its attention marks inside Asura stay.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>A file transfer that finishes or fails.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>File transfer notifications</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>File transfers</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>The system asks for permission the first time Asura has something to tell you.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>Not yet asked</value>
+    <comment>State of the system permission for Asura's notifications.</comment>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Notifications for Asura</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a workspace behind the one on show.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>Open notification settings for Asura in System Settings</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>Sources</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>System permission</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>Terminal notifications</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>The file transfer completed.</value>
+    <comment>Body of a system notification.</comment>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>The file transfer failed.</value>
+    <comment>Body of a system notification.</comment>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>Turned off</value>
+    <comment>State of the system permission for Asura's notifications.</comment>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>This system has no notification center Asura can post to. Attention marks inside Asura still appear.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>The system didn't say whether Asura may post notifications.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>We couldn't check your setup. Nothing was changed.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>Checking your setup…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>Checking that your default shell is available.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>Checking</value>
+    <comment>State of a setup check that is still running.</comment>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>Checking that secure password storage is available.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>We couldn't load your setup status. Try again.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>Something below needs attention, but you can still use the launcher.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>No local terminal is set up. Add one in Connections.</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>No terminal was opened and no passwords were accessed during these checks.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>Make sure your terminal and secure password storage are ready to use.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>Check Your Setup</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>We couldn't save this step. Try again.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>We couldn't save this step. Nothing else was changed.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>Saving…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>Your setup is ready.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>Your default shell is available.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} Open Connections to fix it.</value>
+    <comment>{error} is the sentence that says why the local terminal check failed.</comment>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>Your setup status is still loading. Try again in a moment.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>Memory only</value>
+    <comment>State of password storage: kept in memory only.</comment>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>Passwords will be kept only until Asura closes.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>Your passphrase protects passwords saved in this workspace.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>Passwords can be stored securely by your operating system.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura can't save passwords securely. Terminals that don't need a saved password will still work.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura checked the basics you need to get started.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Welcome to Asura</value>
   </data>
   <data name="OwnedNowShared" xml:space="preserve">
     <value>{connections, plural, =0 {{routes, plural, one {Its route is now shared by all workspaces.} other {Its # routes are now shared by all workspaces.}}} one {{routes, plural, =0 {Its connection is now shared by all workspaces.} one {Its connection and route are now shared by all workspaces.} other {Its connection and # routes are now shared by all workspaces.}}} other {{routes, plural, =0 {Its {connectionTotal, number} connections are now shared by all workspaces.} one {Its {connectionTotal, number} connections and route are now shared by all workspaces.} other {Its {connectionTotal, number} connections and # routes are now shared by all workspaces.}}}}</value>
@@ -96,10 +1904,6 @@
     <value>Windows11</value>
     <comment>An item of a pop-up menu: the PlatformProfile value Windows11. Title case, as menu items are.</comment>
   </data>
-  <data name="PreviousRunCount" xml:space="preserve">
-    <value>{count, plural, one {# previous run} other {# previous runs}}</value>
-    <comment>How many earlier runs of Asura left recovery data. # is the number.</comment>
-  </data>
   <data name="PseudoLanguageName" xml:space="preserve">
     <value>Pseudolocalized English</value>
     <comment>Pop-up item for the test language, shown only in development builds. It makes text longer and accented to find layout problems.</comment>
@@ -107,6 +1911,57 @@
   <data name="RecordStrokesSubtitle" xml:space="preserve">
     <value>{maximum, plural, one {Record one terminal stroke. Conflicts are checked before the profile can be saved.} other {Record up to # strokes. Conflicts are checked before the profile can be saved.}}</value>
     <comment>Subtitle of the shortcut recorder. # is how many keystrokes the shortcut may have.</comment>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>Add a non-modifier key to complete the stroke.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>Click here, then press the shortcut</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>Conflicts are checked before the profile can be saved.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} is the menu shortcut for {owner}.</value>
+    <comment>{shortcut} is a keystroke such as ⌘C; {owner} is the menu command that uses it.</comment>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>No keys recorded</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>Press the keys for the shortcut. Escape cancels.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>Press another key combination to add a stroke, or choose Use Shortcut.</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>Press a new shortcut to replace this one, or choose Use Shortcut.</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>Record Shortcut</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>Remove Last</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} is reserved by macOS for {owner}. Asura never receives it.</value>
+    <comment>{shortcut} is a keystroke such as ⌘Space; {owner} is the macOS feature that uses it.</comment>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>Shortcut capture area</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>The shortcut is ready to use.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab moves to the controls; Escape cancels.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>A shortcut can’t have more than {maximum, number} strokes.</value>
+    <comment>{maximum} is the most strokes a shortcut may have.</comment>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>Use Shortcut</value>
   </data>
   <data name="RegionLabel" xml:space="preserve">
     <value>Region</value>
@@ -119,10 +1974,6 @@
   <data name="RestartNote" xml:space="preserve">
     <value>Changes to language and region apply after Asura restarts.</value>
     <comment>Note under Language &amp; region when the choice differs from what Asura is running with.</comment>
-  </data>
-  <data name="RetainedRecordCount" xml:space="preserve">
-    <value>{count, plural, one {# retained record} other {# retained records}}</value>
-    <comment>How many session history records a new privacy setting removed. # is the number.</comment>
   </data>
   <data name="SecretKindApiKey" xml:space="preserve">
     <value>API Key</value>
@@ -152,9 +2003,802 @@
     <value>Token</value>
     <comment>An item of a pop-up menu: the SecretKind value Token. Title case, as menu items are.</comment>
   </data>
-  <data name="SessionHistoryRecordCountInSentence" xml:space="preserve">
-    <value>{count, plural, =0 {no session history records} one {# session history record} other {# session history records}}</value>
-    <comment>How many session history records an export wrote, inside a sentence. # is the number.</comment>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} denied access to the credential.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>That credential is already in {store}. Choose it instead of adding it again.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>The credential change happened, but Asura couldn't record it in the audit log. Check the credential in Settings › Security &amp; Secrets before trying again.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>Unlock {store} to continue.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>The credential request was canceled.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>The credential stored in {store} is damaged. Delete it and save it again.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>Some of the credential's details are missing. Check them, then try again.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>That credential is no longer in {store}. Save it again.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} couldn't complete the request. Try again.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} isn't available. Check that it's set up and unlocked, then try again.</value>
+    <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>Application security</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>Encrypted migration backups exist, but their recovery key is missing from {store}. Restore that key before turning on application encryption.</value>
+    <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>Encrypted migration backups still depend on the active configuration key, and {store} didn't keep it. Check that it is unlocked, then try again.</value>
+    <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>Cancel Export</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>Cancel session history export</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>Choose the connection this credential is for.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>Choose a connection</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>Choose the file provider this credential is for.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>Choose a file provider</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>Choose what kind of credential this is.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>Choose a PIN</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>Clear History…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Clear session history</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>The configuration database key is not available.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>Confirm it to lock the app now or to turn protection off.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>For the connections, routes and providers every workspace shares.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>Credential ID</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>Last used: {time}</value>
+    <comment>{time} is when the credential was last used, already formatted.</comment>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>Credentials for a workspace’s own connections and routes are listed in its settings.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>Current PIN</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>Current startup PIN</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura couldn't decrypt its settings database. Nothing was changed. Try again.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura couldn't decrypt its settings database, so it kept its keys. Restart Asura so it can check which key the database uses.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>Delete credential…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>Delete selected credential</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>Edit credential {label}</value>
+    <comment>{label} is the credential label.</comment>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>Enable app encryption</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura couldn't encrypt its settings database. Nothing was changed. Try again.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura couldn't encrypt its settings database, so it kept its keys. Restart Asura so it can check which key the database uses.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>Application encryption needs {store}, which isn't available. {reason}</value>
+    <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”. {reason} is a sentence saying why it isn't available.</comment>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>Application encryption is required for a local vault.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>The previous encryption change could not be verified. Restart Asura so the database and retained keys can be reconciled safely.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>Encrypts the configuration database, preview cache, and saved browser sessions. Turning encryption off removes saved browser sessions.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>Enter it twice to turn startup protection on.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>Export All…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Export all session history</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>File provider</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>History export status</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>History retention status</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>History settings become available once the saved setting loads.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>How long the app may sit idle before it locks itself. Any key or pointer input counts as activity.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>How long the launcher keeps a record of what was opened.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>Keep session history</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} didn't accept the encryption keys. Check that it is unlocked, then try again.</value>
+    <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura couldn’t save the encryption keys. Check that the profile folder is writable and try again.</value>
+    <comment>Settings › Security, application encryption: </comment>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} didn't accept the encryption keys back, so PIN protection stays on.</value>
+    <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>The encryption keys were protected, but {store} couldn't remove every unprotected copy. PIN protection isn't complete yet. Try again when {store} is available.</value>
+    <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>Loading session history…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>Local vault</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>Lock Asura now</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>Lock local vault</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>Lock Now</value>
+    <comment>Button: lock Asura immediately.</comment>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>Lock timeout</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>Locks Asura on startup and after the selected idle timeout.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>Manage app encryption and saved credentials.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>Never displayed again</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>New connection credential</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>New file-provider credential</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>New startup PIN</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>No stored credentials</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>Off unless you turn it on. When on, the launcher remembers what you opened: names and locations only, never commands, output, environment values, or credentials.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>The passphrase could not unlock this vault.</value>
+    <comment>Local vault unlock window.</comment>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>Use a passphrase of at least {count, plural, one {# character} other {# characters}}.</value>
+    <comment>Local vault setup window.</comment>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} didn't return the PIN protection key. Check that it is unlocked, then try again.</value>
+    <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} didn't accept the PIN protection key. Check that it is unlocked, then try again.</value>
+    <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>That PIN was refused.</value>
+    <comment>Settings › Security, startup protection (PIN): </comment>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>That PIN was refused; the next attempt can be made in {seconds}s.</value>
+    <comment>Settings › Security, startup protection (PIN): {seconds} is a number of seconds; “s” abbreviates seconds.</comment>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>The PIN was saved, but {store} couldn't remove every unprotected copy of the encryption keys. PIN protection isn't complete yet. Save the PIN again when {store} is available.</value>
+    <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>This PIN was set before sealed keys existed; turn protection off and on again to refresh it.</value>
+    <comment>Settings › Security, startup protection (PIN): </comment>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>A PIN needs at least four characters.</value>
+    <comment>Settings › Security, startup protection (PIN): </comment>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>Production password</value>
+    <comment>Example label shown in an empty field.</comment>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>Production provider credential</value>
+    <comment>Example label shown in an empty field.</comment>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>Startup protection needs {store}, which isn't available. {reason}</value>
+    <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”. {reason} is a sentence saying why it isn't available.</comment>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>Startup protection is required for a local vault.</value>
+    <comment>Settings › Security, startup protection (PIN): </comment>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>Repeat the PIN</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>Repeat startup PIN</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>Reset Unreadable History…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Reset unreadable session history</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>Save the provider first, then store and select its credential.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>Saved credentials appear here.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>Saved credentials</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>Session history</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Session history retention</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>Session history unavailable</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>The local vault couldn’t read the cache key. Restore the profile files from a backup.</value>
+    <comment>Shown when Asura can't open its profile at startup. </comment>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>The configuration database is encrypted, but its key isn't in {store}. Your data is kept. Try again, or open a separate recovery workspace.</value>
+    <comment>Shown when Asura can't open its profile at startup. {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>The local vault couldn’t read the configuration key. Restore the profile files from a backup.</value>
+    <comment>Shown when Asura can't open its profile at startup. </comment>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>The configuration database is truncated and cannot be opened safely. Your data is kept. Try again or open a separate recovery workspace.</value>
+    <comment>Shown when Asura can't open its profile at startup. </comment>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>The local vault configuration database is unexpectedly unencrypted. Restore the encrypted profile to continue.</value>
+    <comment>Shown when Asura can't open its profile at startup. </comment>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>Startup protection</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>Startup protection isn’t available in this version of Asura.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>Startup protection is on.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>Store connection credential</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>Store Credential</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Store file-provider credential</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>Stored credentials</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>Turn Off</value>
+    <comment>Button: turn startup protection off.</comment>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Turn off startup protection</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>Turn On</value>
+    <comment>Button: turn startup protection on.</comment>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Turn on startup protection</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>Use this credential when editing a connection.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>The vault is already opening.</value>
+    <comment>Local vault unlock window.</comment>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>The vault is locked.</value>
+    <comment>Local vault unlock window.</comment>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>Workspaces with their own credentials</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>Browser</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>Global</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>Modal</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts: while a dialog or sheet is open.</comment>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>Panel</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>Quick Terminal</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>Tab</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>Terminal</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>Text Editing</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts: while typing in a text field.</comment>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>Window</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>Workspace</value>
+    <comment>Where a shortcut applies, in the Context column of Settings › Shortcuts.</comment>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>Application windows</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>Reload Page in a Browser panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>Character Viewer</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>Add Row in a Database panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>Open Cell Editor… in a Database panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>Copy Cell Value in a Database panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>Refresh in a Database panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Show or hide the Dock</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>Move to Trash in a Files panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>New Folder… in a Files panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>Open in a Files panel</value>
+    <comment>A menu item and the panel it belongs to, named in a warning that a shortcut is taken.</comment>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Move focus to the Dock</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>Move focus to the menu bar</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>Move focus to the status menus</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>Move focus to the window toolbar</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>Move focus to the active or next window</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>Force Quit</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>Help</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Hide Asura</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>Hide Others</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>Turn keyboard access on or off</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>Lock Screen</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>Log Out</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>Look Up</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>Minimize All</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>Select the next input source</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>Move focus to the next window</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>Select the previous input source</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>Move focus to the previous window</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Quit Asura</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>Screenshot</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>Screenshot and recording options</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>Screenshot of a selection</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>Screenshot to the clipboard</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Screenshot of the Touch Bar</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>Selection screenshot to the clipboard</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>Move one space left</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>Move one space right</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Spotlight in Finder</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>Switch apps</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Change the way Tab moves focus</value>
+    <comment>What a macOS system shortcut does, named in a warning that a shortcut is reserved. Match the wording macOS uses in this language.</comment>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>Actions</value>
+    <comment>Column header for buttons that act on a row.</comment>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>Active application profile · {name}</value>
+    <comment>{name} is the shortcut profile name.</comment>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>Application prefix</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Asura can’t save the shortcuts yet. Resolve any conflicts, then save again.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>Category</value>
+    <comment>Column header: the group a command belongs to.</comment>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>Change the search query or choose another profile.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>Clear application prefix</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>Clone Preset</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>Choose Clone Preset to edit a copy of the built-in shortcuts.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} copy</value>
+    <comment>Name of a cloned shortcut profile. {name} is the preset it was cloned from.</comment>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>Command</value>
+    <comment>Column header: the command a shortcut runs.</comment>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>Context</value>
+    <comment>Column header: where a shortcut applies.</comment>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>The unsaved shortcuts, prefix, and conflict resolutions will be lost.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>Discard Keyboard Shortcut Changes?</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>Filter commands or shortcuts</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>Filter keyboard shortcuts</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>Keyboard shortcut profile</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+    <comment>Unit: milliseconds.</comment>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>The new shortcut profile hasn't been saved.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>Your newest custom application profile is the active one. To use the tmux-like prefix, choose its preset and clone it.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>No matching shortcuts</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>No prefix</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>On unknown sequence</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>The prefix must be a single keystroke.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>Prefix timeout in milliseconds</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>That built-in shortcut preset no longer exists.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>Built-in presets are read-only. Clone this preset to customize it.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>Profile</value>
+    <comment>Heading: the keyboard shortcut profile.</comment>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>That shortcut profile no longer exists.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>Saved shortcut profile.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>Preset</value>
+    <comment>State of a shortcut profile: a built-in preset.</comment>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>Unsaved</value>
+    <comment>State of a shortcut profile: has changes not yet saved.</comment>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>Record…</value>
+    <comment>Button: record a new keystroke for a shortcut.</comment>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>Record a shortcut for {command}</value>
+    <comment>{command} is a command title.</comment>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>Record Prefix…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>Record, unbind, reset, and check application and terminal shortcuts. Shortcuts with blocking conflicts can’t be saved.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>Repeatable</value>
+    <comment>Row label for a switch: whether the prefix stays active for further shortcuts.</comment>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>Repeatable prefix</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>Reset</value>
+    <comment>Button: reset one shortcut to its default.</comment>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>Reset Profile</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, one {Resolve # conflict before saving.} other {Resolve # conflicts before saving.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>Active</value>
+    <comment>State of a shortcut: bound and working.</comment>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>Conflict</value>
+    <comment>State of a shortcut: it conflicts with another.</comment>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>Never fires</value>
+    <comment>State of a shortcut: the system or a menu takes the keystroke first.</comment>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>Unbound</value>
+    <comment>State of a shortcut: no keystroke is bound.</comment>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>Save Shortcuts</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>Select a built-in shortcut preset to clone.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>Select a shortcut profile before saving.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>Shortcut conflicts block saving</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>Shortcut profile</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>Shortcut</value>
+    <comment>Column header: the keystroke bound to a command.</comment>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>Shortcuts with blocking conflicts can’t be saved.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>Shortcuts for commands this version doesn’t know are kept, so an older version never erases them.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>Shortcuts</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>Status</value>
+    <comment>Column header or row label: the state of an item.</comment>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>Timeout</value>
+    <comment>Row label: how long the prefix key stays active.</comment>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>Unbind</value>
+    <comment>Button: remove the keystroke bound to a command.</comment>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>Unsaved shortcut changes.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>Your unsaved shortcuts remain in the editor. Resolve the marked conflicts, then save the same draft.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>Until the timeout passes, further shortcuts work without pressing the prefix again.</value>
   </data>
   <data name="SlotCountOrNone" xml:space="preserve">
     <value>{count, plural, =0 {No slots} one {# slot} other {# slots}}</value>
@@ -164,9 +2808,108 @@
     <value>{count, plural, one {# snapshot} other {# snapshots}}</value>
     <comment>How many recovery snapshots a run saved. # is the number.</comment>
   </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>The selected app-managed storage was already empty.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>App-managed cache &amp; logs</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Temporary files stored in Asura’s dedicated cache location.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>App-managed cache</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>The app-managed storage operation was canceled.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>The app-managed storage operation was canceled before any files were removed.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>Clear…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Clear Asura app-managed cache</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura couldn't clear the selected files. Try again.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>Clear inactive Asura application logs</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>Cleared {files} ({size}).</value>
+    <comment>{files} is a file count such as “3 files”; {size} is the space freed, such as “1.2 MB”.</comment>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} Loading current app-managed storage metadata…</value>
+    <comment>{status} is the sentence that says what was cleared.</comment>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>Clearing {name}…</value>
+    <comment>{name} is the storage kind being cleared, in lower case, such as “app-managed cache”.</comment>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Click Refresh to see what Asura has stored.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Files Asura keeps in its own cache and log folders. The log in use isn’t listed.</value>
+  </data>
   <data name="StorageFilesTakeUp" xml:space="preserve">
     <value>{count, plural, one {# file takes up {size} in all.} other {# files take up {size} in all.}}</value>
     <comment>How much room Asura's caches and logs take. # is the number of files; {size} is their size, such as 1.5 MB.</comment>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura couldn't load details about its caches and logs. Try again.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Loading app-managed cache and log metadata…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>Loading cache and log details…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>Logs saved by earlier runs of Asura. This version of Asura doesn't keep a log of the current run.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>Inactive application logs</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>App-managed cache and log metadata is unavailable. No further files were removed.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>Nothing listed yet</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Nothing is removed while Asura checks its storage.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>No app-managed cache files or inactive persistent logs are stored.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>Nothing was removed. Click Refresh to try again.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>Removed {files}, but cleanup didn't finish. Refresh before trying again.</value>
+    <comment>{files} is a file count such as “3 files”.</comment>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>Refresh the cache and log list</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura couldn't load the current details about its caches and logs. Refresh to try again.</value>
+    <comment>{status} is the sentence that says what was cleared.</comment>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>App-managed storage status: {status}</value>
+    <comment>{status} is the current storage status sentence.</comment>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>Storage couldn’t be checked</value>
   </data>
   <data name="StrokesOfMaximum" xml:space="preserve">
     <value>{count, number} of {maximum, plural, one {# stroke} other {# strokes}}</value>
@@ -184,9 +2927,118 @@
     <value>{count, plural, =0 {No tabs} one {# tab} other {# tabs}}</value>
     <comment>How many tabs of a workspace miss something, inside “Choose a replacement for what’s missing in …”. # is the number.</comment>
   </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>Ask before closing running sessions</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>Bell</value>
+    <comment>Row label: what the terminal bell does.</comment>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>Blink cursor</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>Clipboard read</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>Clipboard write</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>Compatibility</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>Connection startup settings live with each saved connection or saved-screen panel; this profile only controls terminal behavior and rendering.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>Continuity</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>Cursor &amp; buffer</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>Cursor shape</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>Customize terminal behavior and appearance. Changes apply to new sessions.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>Enable IME input</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>End managed remote session</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>End Session</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>Forget</value>
+    <comment>Button: forget the record of a remote session without ending it.</comment>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>Forget managed remote session record</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>How the caret is drawn and how much history each session keeps.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>Input &amp; safety</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>Integration &amp; compatibility</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>Managed remote sessions</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>Multiplex SSH terminals</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>New SSH terminals use an app-managed tmux session, with GNU Screen as a fallback. Disconnecting or closing Asura preserves it; explicitly closing the panel, tab, or workspace ends it.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>No managed remote sessions</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>Open terminal links</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>Scrollback lines</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Sessions created by Asura remain here until they are ended or deliberately forgotten.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Shell integration</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>Terminal keymap</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>Terminal settings apply to new sessions.</value>
+  </data>
   <data name="TimeFormatLabel" xml:space="preserve">
     <value>Time format</value>
     <comment>Label of the pop-up button that chooses a 12-hour or 24-hour clock.</comment>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>Add panel</value>
+    <comment>Toolbar button tooltip; the keyboard shortcut may be added after it.</comment>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>Close tab</value>
+    <comment>Toolbar button tooltip; the keyboard shortcut may be added after it.</comment>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>New tab</value>
+    <comment>Toolbar button tooltip; the keyboard shortcut may be added after it.</comment>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>Run the statement</value>
+    <comment>Database toolbar button tooltip; the keyboard shortcut is added after it.</comment>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>Show or hide the agent panel</value>
+    <comment>Toolbar button tooltip; the keyboard shortcut may be added after it.</comment>
   </data>
   <data name="TwelveHour" xml:space="preserve">
     <value>12-Hour</value>
@@ -196,8 +3048,230 @@
     <value>24-Hour</value>
     <comment>Pop-up item for Time format: show times on a 24-hour clock.</comment>
   </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>Credentials are encrypted for your Windows user account.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. </comment>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>The Windows DPAPI vault is available only on Windows.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. DPAPI is a Windows name.</comment>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>To store passwords in {store}, install the secret-tool command from libsecret, then restart Asura.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. {store} is “Secret Service”; secret-tool and libsecret are names.</comment>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services is available only on macOS.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. Keychain Services is Apple's name.</comment>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>Credentials are available only for the current process and will not survive restart.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. </comment>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura couldn't open {store}. Restart Asura, then try again.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. {store} is the system's secret store, such as “Keychain”.</comment>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>Credentials are encrypted with your vault passphrase.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. </comment>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura can't store passwords and keys on this operating system.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. </comment>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service requires Linux and an available secret-tool executable.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. Secret Service and secret-tool are names.</comment>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>Credentials are stored in your login {store}.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. {store} is the system's secret store, “Keychain” on macOS.</comment>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>Credentials are stored in {store}.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. {store} is the system's secret store, such as “Secret Service”.</comment>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} is available only on Windows.</value>
+    <comment>Credential storage status in Settings › Secrets and network settings. {store} is “Credential Manager”, the Windows secret store.</comment>
+  </data>
   <data name="WarningCountOrNone" xml:space="preserve">
     <value>{count, plural, =0 {No warnings} one {# warning} other {# warnings}}</value>
     <comment>How many shortcut warnings the keyboard editor found. # is the number.</comment>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura uses Apple container on this Mac to run each isolated workspace in its own persistent environment. Install and start Apple container, then restart Asura.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>Custom AI</value>
+    <comment>Badge on a workspace that has AI settings of its own.</comment>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>Custom network</value>
+    <comment>Badge on a workspace that has network settings of its own.</comment>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>Delete saved screen</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Delete selected saved screen</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Delete selected workspace</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>Delete workspace</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>Dismiss</value>
+    <comment>Button: hide the notice.</comment>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>Dismiss saved screen delete notice</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>Edit layout {name}</value>
+    <comment>{name} is a layout name.</comment>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>Edit saved screen {name}</value>
+    <comment>{name} is a saved screen name.</comment>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>Edit workspace {name}</value>
+    <comment>{name} is a workspace name.</comment>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Export your Asura setup</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>Export…</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>Export or import connections, screens, layouts, profiles, themes, and keyboard shortcuts as one JSON file.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>Export and import</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>Has AI settings of its own instead of the app default</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>Has network settings of its own instead of the app default</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Import an Asura setup</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>Import…</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Install Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>Install Apple container to enable workspace isolation</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Install Apple container runtime</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>Isolated</value>
+    <comment>Badge on a workspace that runs in its own environment.</comment>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} is isolated</value>
+    <comment>{name} is a workspace name.</comment>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura can’t save the layout yet. Check that every slot has a place in the grid, then save again.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>Save or discard the current layout changes first.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>Layout</value>
+    <comment>Name given to a layout saved without one.</comment>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>Layout Designer…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>Layout rows and columns must be between one and four.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>That layout no longer exists.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>Layouts</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>Manage saved workspaces, the screens they open, and launch layouts.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Move your Asura setup</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>New Saved Screen…</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>New saved screen…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>New Workspace…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>New workspace…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>No layouts</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>Open the layout designer before saving a layout.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>Open the Layout Designer to make one.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} has its own AI settings</value>
+    <comment>{name} is a workspace name.</comment>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} has its own network settings</value>
+    <comment>{name} is a workspace name.</comment>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>Reopen the tabs, panels, connections, and locations from the previous session.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>Restore the saved screen you just deleted.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>Restore sessions on start</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>Runs in its own persistent environment</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>Saved screens</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>Startup</value>
+    <comment>Heading: settings for when Asura starts.</comment>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>Undo brings back the saved screen exactly as it was. Tabs that already show it are not changed.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>Undo</value>
+    <comment>Button: bring back the saved screen just deleted.</comment>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Undo deleted saved screen</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>Workspaces</value>
   </data>
 </root>

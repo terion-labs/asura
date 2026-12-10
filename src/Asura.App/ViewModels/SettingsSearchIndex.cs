@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.App.ViewModels;
 
 /// <summary>
@@ -28,22 +30,22 @@ public static class SettingsPanes
 
     public static string Title(SettingsPage page) => page switch
     {
-        SettingsPage.Appearance => "Appearance",
-        SettingsPage.Workspaces => "Workspaces & Screens",
-        SettingsPage.Connections => "Connections",
-        SettingsPage.Networking => "Networking",
-        SettingsPage.Keybindings => "Keyboard Shortcuts",
-        SettingsPage.Files => "Files & Transfers",
-        SettingsPage.Browser => "Browser",
-        SettingsPage.Terminal => "Terminal",
-        SettingsPage.QuickTerminal => "Quick Terminal",
+        SettingsPage.Appearance => SettingsText.NavAppearanceLabel,
+        SettingsPage.Workspaces => SettingsText.NavWorkspacesScreensLabel,
+        SettingsPage.Connections => SettingsText.NavConnectionsLabel,
+        SettingsPage.Networking => SettingsText.NavNetworkingLabel,
+        SettingsPage.Keybindings => SettingsText.NavKeyboardShortcutsLabel,
+        SettingsPage.Files => SettingsText.NavFilesTransfersLabel,
+        SettingsPage.Browser => SettingsText.NavBrowserLabel,
+        SettingsPage.Terminal => SettingsText.NavTerminalLabel,
+        SettingsPage.QuickTerminal => SettingsText.NavQuickTerminalLabel,
         SettingsPage.Git => "Git",
-        SettingsPage.Notifications => "Notifications",
-        SettingsPage.Secrets => "Security & Secrets",
-        SettingsPage.Diagnostics => "Data & Diagnostics",
-        SettingsPage.Agent or SettingsPage.Mcp => "AI",
-        SettingsPage.About => "About",
-        _ => "Settings",
+        SettingsPage.Notifications => SettingsText.NavNotificationsLabel,
+        SettingsPage.Secrets => SettingsText.NavSecuritySecretsLabel,
+        SettingsPage.Diagnostics => SettingsText.NavDataDiagnosticsLabel,
+        SettingsPage.Agent or SettingsPage.Mcp => SettingsText.NavAILabel,
+        SettingsPage.About => SettingsText.NavAboutLabel,
+        _ => SettingsText.SettingsWindowTitle,
     };
 
     /// <summary>The sidebar page that shows <paramref name="page"/>.</summary>

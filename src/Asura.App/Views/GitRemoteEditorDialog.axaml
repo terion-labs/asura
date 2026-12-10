@@ -1,6 +1,7 @@
 <controls:DialogWindow
     x:Class="Asura.App.Views.GitRemoteEditorDialog"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     Width="440"
@@ -9,20 +10,20 @@
   <controls:DialogShell
       Scrolls="False"
       x:Name="Shell"
-      Subtitle="The remote's Git decides whether the URL is reachable when it is next used.">
+      Subtitle="{x:Static v:GitText.RemoteEditorSubtitle}">
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
+        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
         <Button x:Name="ConfirmButton" Classes="PrimaryButton" Click="OnConfirmClick" IsDefault="True" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
     <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-      <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
-        <TextBox x:Name="NameInput" AutomationProperties.Name="Remote name" />
+      <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
+        <TextBox x:Name="NameInput" AutomationProperties.Name="{x:Static v:GitText.RemoteEditorNameName}" />
       </controls:LabeledField>
-      <controls:LabeledField Label="URL" controls:FieldValidation.For="Url">
-        <TextBox x:Name="UrlInput" AutomationProperties.Name="Remote URL" />
+      <controls:LabeledField Label="{x:Static v:GitText.RemoteEditorURLLabel}" controls:FieldValidation.For="Url">
+        <TextBox x:Name="UrlInput" AutomationProperties.Name="{x:Static v:GitText.RemoteEditorRemoteURLName}" />
       </controls:LabeledField>
     </StackPanel>
   </controls:DialogShell>

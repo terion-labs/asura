@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
@@ -26,7 +27,7 @@ public sealed partial class MainWindow
         // generated name fields are never assigned.
         if (this.FindControl<WorkspaceView>("WorkspaceRouteView")?.ShowTabIconPicker(tab) != true)
         {
-            ViewModel.SetError("Show the tab bar to change a tab's icon.");
+            ViewModel.SetError(ShellText.TabIconNeedsTabBar);
         }
     }
 

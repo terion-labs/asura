@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -19,17 +20,17 @@ public sealed partial class GitRuntimePanelViewModel
     {
         if (ParseLineNumber(start) is not { } first)
         {
-            return ("start", "Enter a line number of 1 or more.");
+            return ("start", GitText.LineNumberTooSmall);
         }
 
         if (ParseLineNumber(end) is not { } last)
         {
-            return ("end", "Enter a line number of 1 or more.");
+            return ("end", GitText.LineNumberTooSmall);
         }
 
         if (last < first)
         {
-            return ("end", "Enter a last line at or after the first line.");
+            return ("end", GitText.LineRangeReversed);
         }
 
         if (path is null)
@@ -40,14 +41,14 @@ public sealed partial class GitRuntimePanelViewModel
         var trimmed = path.Trim();
         if (trimmed.Length == 0)
         {
-            return ("path", "Enter the path of a file in the repository.");
+            return ("path", GitText.LineRangePathEmpty);
         }
 
         // Git reads the range against a path inside the repository: an
         // absolute path or one that climbs out of it names no tracked file.
         return trimmed.StartsWith('/') || trimmed.StartsWith('\\') || Path.IsPathRooted(trimmed)
             || trimmed.Split('/', '\\').Any(segment => string.Equals(segment, "..", StringComparison.Ordinal))
-            ? ("path", "Enter the file’s path inside the repository, such as src/app.cs.")
+            ? ("path", GitText.LineRangePathOutside)
             : null;
     }
 

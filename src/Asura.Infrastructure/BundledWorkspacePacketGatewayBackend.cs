@@ -7,6 +7,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Processes;
 
 namespace Asura.Infrastructure;
@@ -404,7 +405,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return Fail(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "workspace_packet_gateway_socket_missing",
-                "The workspace environment does not expose its packet gateway socket.",
+                ConnectionsText.NetworkGatewaySocketMissing,
                 retryable: false);
         }
 
@@ -413,7 +414,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return Fail(
                 NetworkConnectionErrorCode.RuntimeMissing,
                 "workspace_packet_gateway_helper_missing",
-                "The workspace network helper is missing from this Asura installation.",
+                ConnectionsText.NetworkGatewayHelperMissing,
                 retryable: false);
         }
 
@@ -424,7 +425,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return Fail(
                 NetworkConnectionErrorCode.RuntimeMissing,
                 "workspace_packet_gateway_anyconnect_raw_adapter_missing",
-                "Cisco AnyConnect currently exposes only a host SOCKS route. Isolated workspaces require the OpenConnect raw-packet adapter, which this build does not include.",
+                ConnectionsText.NetworkGatewayAnyConnectAdapterMissing,
                 retryable: false);
         }
 
@@ -434,7 +435,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
         IWorkspaceGatewayProcess? host = null;
         try
         {
-            progress?.Report(new NetworkConnectionProgress("Starting the workspace packet router…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkRouterStartingProgress));
             guest = await _guestLauncher.StartAsync(
                     request.Isolation,
                     authenticationKey,
@@ -472,7 +473,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
                     return Fail(
                         NetworkConnectionErrorCode.ConnectionFailed,
                         "workspace_packet_gateway_start_race",
-                        "The workspace packet route stopped while it was starting.",
+                        ConnectionsText.NetworkGatewayStartRace,
                         retryable: true);
                 }
 
@@ -519,7 +520,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
                     return Fail(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "workspace_packet_gateway_provider_route_unsupported",
-                        "The selected connection does not expose a host route the workspace gateway can use.",
+                        ConnectionsText.NetworkGatewayProviderRouteUnsupported,
                         retryable: false);
                 }
 
@@ -531,7 +532,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
                     return Fail(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "workspace_packet_gateway_provider_dns_missing",
-                        "The selected connection did not provide DNS settings for the isolated workspace.",
+                        ConnectionsText.NetworkGatewayProviderDnsMissing,
                         retryable: false);
                 }
             }
@@ -544,12 +545,12 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
                     return Fail(
                         NetworkConnectionErrorCode.RouteUnavailable,
                         "workspace_packet_gateway_host_dns_missing",
-                        "Asura could not read the host DNS settings for the isolated workspace.",
+                        ConnectionsText.NetworkGatewayHostDnsMissing,
                         retryable: true);
                 }
             }
 
-            progress?.Report(new NetworkConnectionProgress("Connecting the host packet gateway…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkGatewayConnectingProgress));
             var hostInput = CreateHostInput(authenticationKey, request.ServiceProxy);
             WorkspaceGatewayProcessStart started;
             try
@@ -578,7 +579,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
                 return Fail(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "workspace_packet_gateway_start_race",
-                    "The workspace packet route stopped while it was starting.",
+                    ConnectionsText.NetworkGatewayStartRace,
                     retryable: true);
             }
 
@@ -598,7 +599,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return Fail(
                 NetworkConnectionErrorCode.Cancelled,
                 "workspace_packet_gateway_start_cancelled",
-                "Starting the workspace packet route was canceled.",
+                ConnectionsText.NetworkGatewayRouteStartCanceled,
                 retryable: false);
         }
         catch (FileNotFoundException exception)
@@ -607,7 +608,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return Fail(
                 NetworkConnectionErrorCode.RuntimeMissing,
                 "workspace_packet_gateway_runtime_missing",
-                "The workspace packet router could not be started because a required helper is missing.",
+                ConnectionsText.NetworkRouterHelperMissing,
                 retryable: false);
         }
         catch (Exception exception) when (exception is IOException or InvalidOperationException)
@@ -617,10 +618,9 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return Fail(
                 NetworkConnectionErrorCode.ConnectionFailed,
                 "workspace_packet_gateway_helper_failed",
-                "The workspace network route couldn't start. Restart the workspace, then try again."
-                + (string.IsNullOrWhiteSpace(guestDiagnostic)
-                    ? string.Empty
-                    : $" Guest router: {guestDiagnostic}"),
+                string.IsNullOrWhiteSpace(guestDiagnostic)
+                    ? ConnectionsText.NetworkGatewayHelperFailed
+                    : ConnectionsText.NetworkGatewayHelperFailedWithGuest(guestDiagnostic),
                 retryable: true);
         }
         finally
@@ -683,7 +683,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return NetworkConnectionResult<INetworkConnectionSession>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.RuntimeMissing,
                 "workspace_packet_gateway_provider_missing",
-                $"The {connection.ConnectionKind} network provider is unavailable.",
+                ConnectionsText.NetworkGatewayProviderUnavailable(connection.ConnectionKind.ToString()),
                 retryable: false));
         }
 
@@ -900,7 +900,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             {
                 FailClosed(
                     "workspace_packet_gateway_start_race",
-                    "The workspace packet route stopped while it was starting.");
+                    ConnectionsText.NetworkGatewayStartRace);
             }
         }
 
@@ -938,7 +938,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
 
         private void OnGuestExited(object? sender, EventArgs args)
         {
-            var failure = DescribeStoppedProcess("The workspace packet router", _guest);
+            var failure = DescribeStoppedProcess("router", _guest);
             FailClosed(
                 "workspace_packet_gateway_guest_exited",
                 failure.Message,
@@ -948,8 +948,8 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
         private void OnHostExited(object? sender, EventArgs args)
         {
             var component = _connectionKind == NetworkConnectionKind.AnyConnect
-                ? "Cisco AnyConnect"
-                : "The host packet gateway";
+                ? "anyconnect"
+                : "gateway";
             var failure = DescribeStoppedProcess(component, _host);
             FailClosed(
                 _connectionKind == NetworkConnectionKind.AnyConnect
@@ -969,7 +969,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             {
                 FailClosed(
                     "workspace_packet_gateway_provider_exited",
-                    "The selected workspace network connection stopped unexpectedly.");
+                    ConnectionsText.NetworkGatewayProviderStopped);
             }
         }
 
@@ -1006,51 +1006,53 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             IWorkspaceGatewayProcess process)
         {
             var message = process.ExitCode is { } exitCode
-                ? $"{component} stopped unexpectedly. Exit code: {exitCode}."
-                : $"{component} stopped unexpectedly.";
+                ? ConnectionsText.NetworkGatewayProcessStoppedExitCode(
+                    component,
+                    exitCode.ToString(CultureInfo.InvariantCulture))
+                : ConnectionsText.NetworkGatewayProcessStopped(component);
             // Project only known failure categories. OpenConnect output can
             // contain credentials and private gateway addresses.
             var diagnostic = process.Diagnostic;
             var (reasonCode, reason) = diagnostic switch
             {
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=provider-channel-closed", StringComparison.Ordinal) =>
-                    ("provider-channel-closed", "The VPN-to-workspace packet channel closed."),
+                    ("provider-channel-closed", ConnectionsText.NetworkGatewayReasonVpnChannelClosed),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=provider-channel-failed", StringComparison.Ordinal) =>
-                    ("provider-channel-failed", "The VPN-to-workspace packet channel failed."),
+                    ("provider-channel-failed", ConnectionsText.NetworkGatewayReasonVpnChannelFailed),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=provider-handshake-failed", StringComparison.Ordinal) =>
-                    ("provider-handshake-failed", "The VPN packet channel could not be established."),
+                    ("provider-handshake-failed", ConnectionsText.NetworkGatewayReasonVpnHandshakeFailed),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=workspace-nic-congestion", StringComparison.Ordinal) =>
-                    ("workspace-nic-congestion", "The host workspace network interface ran out of buffer space."),
+                    ("workspace-nic-congestion", ConnectionsText.NetworkGatewayReasonNicCongestion),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=workspace-nic-failed", StringComparison.Ordinal) =>
-                    ("workspace-nic-failed", "The host workspace network interface failed."),
+                    ("workspace-nic-failed", ConnectionsText.NetworkGatewayReasonNicFailed),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=protocol-authentication", StringComparison.Ordinal) =>
-                    ("protocol-authentication", "The packet channel failed authentication."),
+                    ("protocol-authentication", ConnectionsText.NetworkGatewayReasonChannelAuthentication),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=protocol-malformed", StringComparison.Ordinal) =>
-                    ("protocol-malformed", "The packet channel received a malformed packet."),
+                    ("protocol-malformed", ConnectionsText.NetworkGatewayReasonChannelMalformed),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=protocol-sequence", StringComparison.Ordinal) =>
-                    ("protocol-sequence", "The packet channel lost packet ordering."),
+                    ("protocol-sequence", ConnectionsText.NetworkGatewayReasonChannelSequence),
                 _ when diagnostic.Contains("ASURA_GATEWAY_EXIT_REASON=runtime-panic", StringComparison.Ordinal) =>
-                    ("runtime-panic", "The host Ethernet gateway crashed."),
+                    ("runtime-panic", ConnectionsText.NetworkGatewayReasonGatewayCrashed),
                 _ when diagnostic.Contains("write guest TUN:", StringComparison.Ordinal) =>
-                    ("tun-write", "The guest rejected an incoming network packet."),
+                    ("tun-write", ConnectionsText.NetworkGatewayReasonGuestRejectedPacket),
                 _ when diagnostic.Contains("read guest TUN:", StringComparison.Ordinal) =>
-                    ("tun-read", "The guest network interface stopped responding."),
+                    ("tun-read", ConnectionsText.NetworkGatewayReasonGuestNicUnresponsive),
                 _ when diagnostic.Contains("packet channel authentication failed", StringComparison.Ordinal) =>
-                    ("authentication", "The packet channel failed authentication."),
+                    ("authentication", ConnectionsText.NetworkGatewayReasonChannelAuthentication),
                 _ when diagnostic.Contains("packet channel frame is malformed", StringComparison.Ordinal) =>
-                    ("malformed", "The packet channel received a malformed packet."),
+                    ("malformed", ConnectionsText.NetworkGatewayReasonChannelMalformed),
                 _ when diagnostic.Contains("packet channel sequence is invalid", StringComparison.Ordinal) =>
-                    ("sequence", "The packet channel lost packet ordering."),
+                    ("sequence", ConnectionsText.NetworkGatewayReasonChannelSequence),
                 _ when diagnostic.Contains("short buffer", StringComparison.Ordinal) =>
-                    ("short-buffer", "A network packet exceeded the route's buffer size."),
+                    ("short-buffer", ConnectionsText.NetworkGatewayReasonShortBuffer),
                 _ when diagnostic.Contains("receive host packet:", StringComparison.Ordinal)
                     || diagnostic.Contains("receive guest packet for OpenConnect:", StringComparison.Ordinal) =>
-                    ("channel-closed", "The host-to-workspace packet channel closed."),
+                    ("channel-closed", ConnectionsText.NetworkGatewayReasonHostChannelClosed),
                 _ when diagnostic.Contains("no buffer space available", StringComparison.Ordinal) =>
-                    ("socket-congestion", "The VPN packet socket ran out of buffer space."),
+                    ("socket-congestion", ConnectionsText.NetworkGatewayReasonVpnSocketCongestion),
                 _ when diagnostic.Contains("read OpenConnect VPNFD:", StringComparison.Ordinal)
                     || diagnostic.Contains("write OpenConnect VPNFD:", StringComparison.Ordinal) =>
-                    ("vpn-socket", "The VPN packet socket stopped responding."),
+                    ("vpn-socket", ConnectionsText.NetworkGatewayReasonVpnSocketUnresponsive),
                 _ => ("unknown", (string?)null),
             };
             var exit = process.ExitCode?.ToString(CultureInfo.InvariantCulture) ?? "unknown";

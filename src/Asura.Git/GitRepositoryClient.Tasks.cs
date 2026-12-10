@@ -1,5 +1,6 @@
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -28,7 +29,7 @@ public sealed partial class GitRepositoryClient
             var elapsed = timeProvider.GetElapsedTime(started);
             return status is GitResult<GitWorkingSet>.Failure failed
                 ? new GitResult<GitTaskOutput>.Failure(failed.Error)
-                : new GitResult<GitTaskOutput>.Success(new GitTaskOutput($"Status read: {elapsed.TotalMilliseconds:F1} ms"));
+                : new GitResult<GitTaskOutput>.Success(new GitTaskOutput(GitText.ClientTaskStatusTiming(elapsed.TotalMilliseconds.ToString("F1", System.Globalization.CultureInfo.CurrentCulture))));
         }
         if (request.Task is GitRepositoryTask.SetUpstream or GitRepositoryTask.PruneRemote or GitRepositoryTask.BisectStart
             or GitRepositoryTask.ExportPatch or GitRepositoryTask.Signature or GitRepositoryTask.ConflictForecast)
@@ -43,7 +44,7 @@ public sealed partial class GitRepositoryClient
         {
             if (first.Contains('\n', StringComparison.Ordinal) || first.Contains('\r', StringComparison.Ordinal) || first.Length == 0)
             {
-                return Failure<GitTaskOutput>(GitErrorCode.CommandFailed, "Enter one ignore pattern.");
+                return Failure<GitTaskOutput>(GitErrorCode.CommandFailed, GitText.ClientTaskOneIgnorePattern);
             }
 
             using var pattern = SecretMaterial.TakeOwnership(Encoding.UTF8.GetBytes("\n" + first + "\n"));
@@ -54,13 +55,13 @@ public sealed partial class GitRepositoryClient
         {
             if (string.IsNullOrWhiteSpace(request.Content))
             {
-                return Failure<GitTaskOutput>(GitErrorCode.CommandFailed, "Paste a patch first.");
+                return Failure<GitTaskOutput>(GitErrorCode.CommandFailed, GitText.ClientTaskPastePatch);
             }
 
             var bytes = Encoding.UTF8.GetBytes(request.Content);
             if (bytes.Length > SecretMaterial.MaximumLength)
             {
-                return Failure<GitTaskOutput>(GitErrorCode.Unsupported, "This patch exceeds the 1 MiB input limit.");
+                return Failure<GitTaskOutput>(GitErrorCode.Unsupported, GitText.ClientTaskPatchTooLarge);
             }
 
             using var patch = SecretMaterial.TakeOwnership(bytes);
@@ -111,7 +112,7 @@ public sealed partial class GitRepositoryClient
             var authenticated = await AuthenticateAsync(repository, arguments, remote, cancellationToken).ConfigureAwait(false);
             return authenticated is GitResult<GitUnit>.Failure failure
                 ? new GitResult<GitTaskOutput>.Failure(failure.Error)
-                : new GitResult<GitTaskOutput>.Success(new GitTaskOutput("Git completed the authenticated operation."));
+                : new GitResult<GitTaskOutput>.Success(new GitTaskOutput(GitText.ClientTaskAuthenticated));
         }
 
         return TaskOutput(result);

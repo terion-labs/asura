@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -44,10 +45,10 @@ internal sealed class RuntimeTabIconPickerViewModel : ObservableObject
     }
 
     public string IconHint => IconChoices.Count == 0
-        ? "No icon matches that search."
+        ? SettingsText.IconPickerNoMatches
         : _showAllIcons || !string.IsNullOrWhiteSpace(_iconSearch)
-            ? "Pick one, or narrow the search."
-            : "Search to reach the rest of the set.";
+            ? SettingsText.IconPickerPickOrNarrow
+            : SettingsText.IconPickerSearchForMore;
 
     private void RefreshIconChoices()
     {

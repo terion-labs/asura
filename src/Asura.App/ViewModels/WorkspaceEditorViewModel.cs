@@ -58,12 +58,12 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         IReadOnlyList<LayoutDefinition> layouts,
         IReadOnlyList<FileProviderProfile>? fileProviders = null,
         IReadOnlyList<AiProviderProfileDescriptor>? aiProviders = null,
-        string name = "New workspace")
+        string? name = null)
     {
         var workspace = new WorkspaceDefinition(
             WorkspaceId.New(),
             WorkspaceDefinition.CurrentSchemaVersion,
-            string.IsNullOrWhiteSpace(name) ? "New workspace" : name.Trim(),
+            string.IsNullOrWhiteSpace(name) ? WorkspacesText.NewWorkspaceName : name.Trim(),
             null,
             null,
             [],
@@ -153,17 +153,17 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         NetworkPolicy.Changed += OnNetworkPolicyChanged;
         TerminalMultiplexingOptions =
         [
-            new(null, "Use App Default"),
-            new(TerminalMultiplexingMode.Disabled, "Off for This Workspace"),
-            new(TerminalMultiplexingMode.Automatic, "tmux with Screen Fallback"),
+            new(null, WorkspacesText.EditorUseAppDefault),
+            new(TerminalMultiplexingMode.Disabled, WorkspacesText.TerminalContinuityOffOption),
+            new(TerminalMultiplexingMode.Automatic, WorkspacesText.TerminalContinuityAutomaticOption),
         ];
         _selectedTerminalMultiplexing = TerminalMultiplexingOptions.Single(option =>
             option.Mode == workspace.TerminalMultiplexingOverride);
         BrowserProfileOptions =
         [
-            new(null, "Use App Default"),
-            new(WorkspaceBrowserProfileMode.Shared, "Share the Global Profile"),
-            new(WorkspaceBrowserProfileMode.Isolated, "Isolate This Workspace"),
+            new(null, WorkspacesText.EditorUseAppDefault),
+            new(WorkspaceBrowserProfileMode.Shared, WorkspacesText.BrowserProfileSharedOption),
+            new(WorkspaceBrowserProfileMode.Isolated, WorkspacesText.BrowserProfileIsolatedOption),
         ];
         _selectedBrowserProfile = BrowserProfileOptions.Single(option =>
             option.Mode == workspace.BrowserProfileOverride);
@@ -244,13 +244,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     /// while it has routes of its own is told how to reach them.
     /// </remarks>
     public string NetworkModeSummary => OverridesNetworkSettings
-        ? "This workspace keeps its own route, kill switch, and list of offered routes."
-        : _networkConnections.Count(route => route.OwnerWorkspaceId == Id) switch
-        {
-            0 => "This workspace follows the default for all workspaces.",
-            1 => "This workspace follows the default for all workspaces. It has a route of its own; choose Custom to use it.",
-            var count => $"This workspace follows the default for all workspaces. It has {count} routes of its own; choose Custom to use them.",
-        };
+        ? WorkspacesText.NetworkModeCustomSummary
+        : WorkspacesText.NetworkModeDefaultSummary(_networkConnections.Count(route => route.OwnerWorkspaceId == Id));
 
     /// <summary>
     /// A workspace that hasn't been saved has nothing a route could belong
@@ -263,8 +258,8 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     /// <see cref="NetworkModeSummary"/> says it for the network.
     /// </summary>
     public string AiModeSummary => AgentPolicy.IsEnabled
-        ? "This workspace has its own provider, model, instructions, and tool permissions."
-        : "This workspace follows the default for all workspaces.";
+        ? WorkspacesText.AiModeCustomSummary
+        : WorkspacesText.FollowsDefaultSummary;
 
     /// <summary>The provider and model a workspace gets from the app default.</summary>
     public string InheritedAiSummary
@@ -273,7 +268,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         {
             if (_appDefaults.AgentPolicy is not { } policy)
             {
-                return "No default is set up yet. Choose a provider and model in AI settings.";
+                return WorkspacesText.NoAiDefault;
             }
 
             var provider = _aiProviders?.FirstOrDefault(profile =>
@@ -283,27 +278,25 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     }
 
     public string TerminalContinuityDescription =>
-        "Choose whether SSH terminals in this workspace use app-managed tmux with GNU Screen as a fallback."
-        + _appDefaults.TerminalMultiplexing switch
+        _appDefaults.TerminalMultiplexing switch
         {
-            TerminalMultiplexingMode.Disabled => " The app default is off.",
-            TerminalMultiplexingMode.Automatic => " The app default is tmux with Screen fallback.",
-            _ => string.Empty,
+            TerminalMultiplexingMode.Disabled => WorkspacesText.TerminalContinuityDescriptionDefaultOff,
+            TerminalMultiplexingMode.Automatic => WorkspacesText.TerminalContinuityDescriptionDefaultAutomatic,
+            _ => WorkspacesText.TerminalContinuityDescription,
         };
 
     public string BrowserProfileDescription =>
-        "Share cookies and site storage with other workspaces for this app session, or keep this workspace isolated."
-        + _appDefaults.IsolatesBrowserProfile switch
+        _appDefaults.IsolatesBrowserProfile switch
         {
-            true => " The app default isolates each workspace.",
-            false => " The app default shares one profile.",
-            null => string.Empty,
+            true => WorkspacesText.BrowserProfileDescriptionDefaultIsolated,
+            false => WorkspacesText.BrowserProfileDescriptionDefaultShared,
+            null => WorkspacesText.BrowserProfileDescription,
         };
 
     public string DefaultIsolationImageReference { get; }
 
     public string IsolationImageDescription =>
-        $"The system image the environment starts from; it has to be able to start on its own. The default is {DefaultIsolationImageReference}. Changing it builds the environment again and removes anything installed or saved only inside it.";
+        WorkspacesText.IsolationImageDescription(DefaultIsolationImageReference);
 
     public WorkspaceTerminalMultiplexingOption SelectedTerminalMultiplexing
     {
@@ -372,10 +365,10 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     /// invitation to browse a set that is plainly not being shown.
     /// </summary>
     public string IconHint => HasNoMatchingIcons
-        ? "No icon matches that search."
+        ? SettingsText.IconPickerNoMatches
         : _showAllIcons || !string.IsNullOrWhiteSpace(_iconSearch)
-            ? "Pick one, or narrow the search."
-            : "Search to reach the rest of the set.";
+            ? SettingsText.IconPickerPickOrNarrow
+            : SettingsText.IconPickerSearchForMore;
 
     private void RefreshIconChoices()
     {
@@ -547,23 +540,23 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public string IsolationRuntimeRequirementLabel =>
         _isolationRuntimeDisplayName is null
-            ? "Workspace isolation unavailable"
-            : $"Install {_isolationRuntimeDisplayName} to enable isolation";
+            ? WorkspacesText.IsolationUnavailableLabel
+            : WorkspacesText.IsolationInstallRuntimeLabel(_isolationRuntimeDisplayName);
 
     public string IsolationRuntimeRequirementDescription =>
         _isolationRuntimeDisplayName is null
-            ? "No workspace isolation runtime is available for this platform."
-            : $"Asura uses {_isolationRuntimeDisplayName} to create this workspace's persistent isolated environment. Install and start it, then restart Asura.";
+            ? WorkspacesText.IsolationNoRuntimeDescription
+            : WorkspacesText.IsolationInstallRuntimeDescription(_isolationRuntimeDisplayName);
 
     public string InstallIsolationRuntimeLabel =>
         _isolationRuntimeDisplayName is null
-            ? "Install Isolation Runtime\u2026"
-            : $"Install {_isolationRuntimeDisplayName}\u2026";
+            ? WorkspacesText.IsolationInstallRuntimeButton
+            : WorkspacesText.IsolationInstallNamedRuntimeButton(_isolationRuntimeDisplayName);
 
     public string InstallIsolationRuntimeAccessibleName =>
         _isolationRuntimeDisplayName is null
-            ? "Install workspace isolation runtime"
-            : $"Install {_isolationRuntimeDisplayName} runtime";
+            ? WorkspacesText.IsolationInstallRuntimeAccessibleName
+            : WorkspacesText.IsolationInstallNamedRuntimeAccessibleName(_isolationRuntimeDisplayName);
 
     public IReadOnlyList<WorkspaceEntryEditorViewModel> ConnectionEntries =>
         [.. _entries.Where(entry => entry.IsConnection)];
@@ -726,7 +719,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         if (!CanAddIsolationMount)
         {
             _ = Reject(
-                $"A workspace can't have more than {WorkspaceDefinition.MaximumIsolationMountCount} shared folders. Remove one, then add this one.");
+                WorkspacesText.TooManySharedFolders(WorkspaceDefinition.MaximumIsolationMountCount));
             return;
         }
 
@@ -754,10 +747,10 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     public bool IsDirty => _isDirty;
 
     public string DirtyStatus => IsNew
-        ? "Unsaved new workspace"
+        ? WorkspacesText.DirtyStatusNew
         : IsDirty
-            ? "Unsaved changes"
-            : "Saved";
+            ? WorkspacesText.DirtyStatusUnsaved
+            : CommonText.Saved;
 
     public IReadOnlyList<DefinitionValidationIssue> ValidationIssues => _validationIssues;
 
@@ -817,12 +810,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public bool ShowNoOwnConnections => CanHaveOwnConnections && !HasOwnConnections;
 
-    public string SharedConnectionsSummary => _connections.SharedCount switch
-    {
-        0 => "No connection is shared yet.",
-        1 => "1 connection is shared by all workspaces, this one included.",
-        var count => $"{count} connections are shared by all workspaces, this one included.",
-    };
+    public string SharedConnectionsSummary => WorkspacesText.SharedConnectionsSummary(_connections.SharedCount);
 
     /// <summary>
     /// The credentials stored for this workspace's own connections and
@@ -861,7 +849,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     /// <summary>"Show in Tabs": the way to the tab that holds the problem.</summary>
     public string ShowProblemLabel => ProblemSection is { } section
-        ? $"Show in {SectionTitle(section)}"
+        ? WorkspacesText.ShowProblemIn(SectionTitle(section))
         : string.Empty;
 
     public bool GeneralHasProblem => HasProblemIn(WorkspaceSettingsSection.General);
@@ -883,11 +871,11 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public static string SectionTitle(WorkspaceSettingsSection section) => section switch
     {
-        WorkspaceSettingsSection.General => "General",
-        WorkspaceSettingsSection.Tabs => "Tabs",
-        WorkspaceSettingsSection.Connections => "Connections",
-        WorkspaceSettingsSection.Network => "Network",
-        WorkspaceSettingsSection.Ai => "AI",
+        WorkspaceSettingsSection.General => WorkspacesText.EditorGeneralTab,
+        WorkspaceSettingsSection.Tabs => WorkspacesText.EditorTabsTab,
+        WorkspaceSettingsSection.Connections => WorkspacesText.EditorConnectionsTab,
+        WorkspaceSettingsSection.Network => WorkspacesText.EditorNetworkTab,
+        WorkspaceSettingsSection.Ai => WorkspacesText.EditorAiTab,
         _ => throw new ArgumentOutOfRangeException(nameof(section), section, null),
     };
 
@@ -912,7 +900,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     public bool CanSave => (IsNew || IsDirty) && IsValid;
 
     public string ValidationSummary => IsValid
-        ? "Workspace is valid."
+        ? WorkspacesText.WorkspaceValid
         : string.Join(" ", ValidationIssues.Select(issue => issue.Message).Distinct(StringComparer.Ordinal));
 
     public int MissingReferenceCount => _entries.Count(entry => entry.HasMissingReference);
@@ -942,7 +930,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             candidate.Id == connectionId && candidate.IsAvailable);
         if (option is null)
         {
-            return Reject("That connection is no longer available. Choose another connection.");
+            return Reject(WorkspacesText.ConnectionGone);
         }
 
         return AddEntry(new WorkspaceEntry.ConnectionReference(
@@ -959,7 +947,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             candidate.Id == screenId && candidate.IsAvailable);
         if (option is null)
         {
-            return Reject("That saved screen is no longer available. Choose another screen.");
+            return Reject(WorkspacesText.ScreenGone);
         }
 
         return AddEntry(new WorkspaceEntry.ScreenReference(
@@ -974,7 +962,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         if (!_screens.TryGetValue(screenId, out var screen))
         {
-            return Reject("That saved screen is no longer available. Choose another screen.");
+            return Reject(WorkspacesText.ScreenGone);
         }
 
         var tab = new WorkspaceEntry.Tab(
@@ -987,13 +975,13 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
 
     public WorkspaceEditorOperationResult AddWorkspaceTab(
         LayoutId layoutId,
-        string name = "New Tab")
+        string? name = null)
     {
         var layout = LayoutOptions.SingleOrDefault(option =>
             option.Id == layoutId && option.IsAvailable)?.Definition;
         if (layout is null)
         {
-            return Reject("That layout is no longer available. Choose another layout.");
+            return Reject(WorkspacesText.LayoutGone);
         }
 
         var connectionId = ConnectionOptions.FirstOrDefault(option => option.IsAvailable)?.Id;
@@ -1002,13 +990,13 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
                 ScreenPanelId.New(),
                 slot.Id,
                 ScreenPanelKind.Terminal,
-                "Terminal",
+                PanelTypeNames.Name(ScreenPanelKind.Terminal),
                 connectionId,
                 PanelStartupBehavior.None))
             .ToArray();
         return AddEntry(new WorkspaceEntry.Tab(
             WorkspaceEntryId.New(),
-            string.IsNullOrWhiteSpace(name) ? "New Tab" : name.Trim(),
+            string.IsNullOrWhiteSpace(name) ? CommonText.NewTab : name.Trim(),
             layout.Id,
             panels));
     }
@@ -1018,7 +1006,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         var entry = _entries.SingleOrDefault(item => item.Id == entryId);
         if (entry is null)
         {
-            return Reject("That item is no longer in the workspace.");
+            return Reject(WorkspacesText.EntryGone);
         }
 
         entry.PropertyChanged -= OnEntryChanged;
@@ -1040,12 +1028,12 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             .SingleOrDefault(-1);
         if (sourceIndex < 0)
         {
-            return Reject("That item is no longer in the workspace.");
+            return Reject(WorkspacesText.EntryGone);
         }
 
         if (destinationIndex < 0 || destinationIndex >= _entries.Count)
         {
-            return Reject("The destination is outside the workspace entry order.");
+            return Reject(WorkspacesText.EntryDestinationOutside);
         }
 
         LastOperationError = null;
@@ -1062,7 +1050,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         var index = IndexOf(entryId);
         return index <= 0
-            ? Reject("The entry is already first or is no longer available.")
+            ? Reject(WorkspacesText.EntryAlreadyFirst)
             : MoveEntry(entryId, index - 1);
     }
 
@@ -1070,7 +1058,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         var index = IndexOf(entryId);
         return index < 0 || index >= _entries.Count - 1
-            ? Reject("The entry is already last or is no longer available.")
+            ? Reject(WorkspacesText.EntryAlreadyLast)
             : MoveEntry(entryId, index + 1);
     }
 
@@ -1209,7 +1197,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         if (!IsValid)
         {
-            throw FailureReason.Readable(new InvalidOperationException($"Asura can't save the workspace yet. {ValidationSummary}"));
+            throw FailureReason.Readable(new InvalidOperationException(WorkspacesText.CannotSaveYet(ValidationSummary)));
         }
 
         return new(BuildDefinition(), ExpectedRevision);
@@ -1372,8 +1360,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
         OverridesNetworkSettings ? NetworkPolicy.CreatePolicy() : null,
         _original.SortOrder);
 
-    private const string MissingRoutesMessage =
-        "Remove the missing routes, then choose one that is available.";
+    private static string MissingRoutesMessage => WorkspacesText.MissingRoutes;
 
     private IReadOnlyList<DefinitionValidationIssue> Validate()
     {
@@ -1383,7 +1370,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             [
                 new(
                     DefinitionValidationCode.InvalidAgentPolicy,
-                    "Choose an enabled AI provider and a valid default model for this workspace.",
+                    WorkspacesText.InvalidAgentPolicy,
                     Id.Value),
             ];
         }
@@ -1414,7 +1401,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             {
                 issues.Add(new(
                     DefinitionValidationCode.InvalidEntry,
-                    "The workspace color must contain six hexadecimal digits.",
+                    WorkspacesText.InvalidColor,
                     Id.Value));
             }
         }
@@ -1425,7 +1412,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             {
                 issues.Add(new(
                     DefinitionValidationCode.MissingDependency,
-                    $"“{entry.DisplayName}” uses a screen or layout that no longer exists. Choose another one or remove it.",
+                    WorkspacesText.EntryMissingReference(entry.DisplayName),
                     entry.Id.Value));
             }
 
@@ -1633,14 +1620,14 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         if (!policy.IsEnabled || policy.SelectedConnectionId is not { } selectedId)
         {
-            return "Direct. Workspace traffic uses this computer's own network.";
+            return WorkspacesText.DefaultRouteDirect;
         }
 
         var profile = _networkConnections.SingleOrDefault(item => item.Id == selectedId);
         return profile is null
-            ? "The default route is no longer available."
+            ? WorkspacesText.DefaultRouteGone
             : policy.KillSwitchEnabled
-                ? $"{profile.Name}, with the kill switch on."
+                ? WorkspacesText.DefaultRouteWithKillSwitch(profile.Name)
                 : $"{profile.Name}.";
     }
 
@@ -1676,7 +1663,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             options.Add(new ScreenConnectionOption(
                 missingId,
                 missingId.Value,
-                "Unavailable",
+                CommonText.Unavailable,
                 false));
         }
 
@@ -1739,7 +1726,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             options.Add(new WorkspaceScreenOption(
                 missingId,
                 missingId.Value,
-                "Unavailable",
+                CommonText.Unavailable,
                 false));
         }
 
@@ -1755,7 +1742,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
     {
         List<ScreenFileProviderOption> options =
         [
-            new(BuiltInHomeId, "Home", "LOCAL", true),
+            new(BuiltInHomeId, CommonText.Home, WorkspacesText.HomeProviderBadge, true),
         ];
         options.AddRange(fileProviders
             .Where(profile => profile.Id != BuiltInHomeId)
@@ -1777,7 +1764,7 @@ public sealed class WorkspaceEditorViewModel : ObservableObject, IDisposable
             options.Add(new ScreenFileProviderOption(
                 missingId,
                 missingId.Value,
-                "Unavailable",
+                CommonText.Unavailable,
                 false));
         }
 

@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docking;
 using Dock.Model;
 using Dock.Model.Controls;
@@ -73,12 +74,12 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         PublishState();
     }
 
-    public static LayoutDesignerViewModel CreateNew(string name = "Untitled layout")
+    public static LayoutDesignerViewModel CreateNew(string? name = null)
     {
         var definition = new LayoutDefinition(
             LayoutId.New(),
             LayoutDefinition.CurrentSchemaVersion,
-            name,
+            name ?? WorkspacesText.UntitledLayoutName,
             new LayoutGrid(2, 1),
             [
                 new(
@@ -132,9 +133,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
     public LayoutDesignerSlotViewModel? SelectedSlot => _slots
         .FirstOrDefault(slot => slot.IsSelected);
 
-    public string GridSummary => PanelCount == 1
-        ? "1 panel"
-        : $"{PanelCount} panels";
+    public string GridSummary => CommonText.PanelCount(PanelCount);
 
     /// <summary>
     /// Dirty means saving would produce a different definition, not that Dock
@@ -155,20 +154,20 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         || !StringComparer.Ordinal.Equals(_name, _original.Name);
 
     public string DirtyStatus => IsNew
-        ? "Unsaved new layout"
+        ? WorkspacesText.DirtyStatusNewLayout
         : IsDirty
-            ? "Unsaved changes"
-            : "Saved";
+            ? WorkspacesText.DirtyStatusUnsaved
+            : CommonText.Saved;
 
     public bool IsValid => _isProjectionValid && !string.IsNullOrWhiteSpace(Name);
 
     public bool CanSave => IsDirty && IsValid;
 
     public string ValidationSummary => IsValid
-        ? "Layout is valid."
+        ? WorkspacesText.LayoutValid
         : string.IsNullOrWhiteSpace(Name)
-            ? "A layout name is required."
-            : "Some panels overlap or fall outside the grid. Move or resize them so each one fits.";
+            ? WorkspacesText.LayoutNameRequired
+            : WorkspacesText.LayoutSlotsInvalid;
 
     public DefinitionValidationIssue? LastOperationIssue => _lastOperationIssue;
 
@@ -179,7 +178,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
     /// gestures are the runtime workspace's own.
     /// </summary>
     public string GridHint =>
-        "Split from a panel's header · drag a divider to resize · drag a panel onto another to rearrange";
+        WorkspacesText.DesignerGridHint;
 
     public LayoutDesignerOperationResult SelectSlot(string slotId)
     {
@@ -188,7 +187,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         {
             return Reject(
                 DefinitionValidationCode.UnknownSlot,
-                "That panel is no longer in the layout.",
+                WorkspacesText.DesignerPanelGone,
                 slotId);
         }
 
@@ -219,7 +218,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         {
             return Reject(
                 DefinitionValidationCode.UnknownSlot,
-                "That panel is no longer in the layout.",
+                WorkspacesText.DesignerPanelGone,
                 slotId);
         }
 
@@ -247,7 +246,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         {
             return Reject(
                 DefinitionValidationCode.Required,
-                "The layout has no panel to split.",
+                WorkspacesText.DesignerNothingToSplit,
                 Id.Value);
         }
 
@@ -265,7 +264,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         {
             return Reject(
                 DefinitionValidationCode.Required,
-                "A layout must contain at least one panel.",
+                WorkspacesText.DesignerNeedsOnePanel,
                 slotId);
         }
 
@@ -274,7 +273,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         {
             return Reject(
                 DefinitionValidationCode.UnknownSlot,
-                "That panel is no longer in the layout.",
+                WorkspacesText.DesignerPanelGone,
                 slotId);
         }
 
@@ -311,7 +310,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
             ? RemoveSlot(selected)
             : Reject(
                 DefinitionValidationCode.UnknownSlot,
-                "Select a panel first.",
+                WorkspacesText.DesignerSelectPanelFirst,
                 null);
 
     public void Reset()
@@ -352,7 +351,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
         if (!validation.IsValid)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                $"Asura can't save the layout yet. {FormatIssues(validation.Issues)}"));
+                WorkspacesText.CannotSaveLayoutYet(FormatIssues(validation.Issues))));
         }
 
         return new(definition, ExpectedRevision);
@@ -436,7 +435,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
 
         var root = (IRootDock)_factory.CreateRootDock();
         root.Id = "layout-designer-root";
-        root.Title = "Layout Designer";
+        root.Title = WorkspacesText.DesignerTitle;
         root.IsCollapsable = false;
         root.VisibleDockables = _factory.CreateList(body);
         root.ActiveDockable = body;
@@ -601,7 +600,7 @@ public sealed class LayoutDesignerViewModel : ObservableObject
     {
         var id = string.IsNullOrWhiteSpace(document.Id) ? NextSlotId() : document.Id;
         document.Id = id;
-        document.Title = "Panel";
+        document.Title = WorkspacesText.DesignerPanelTitle;
         document.Context = TrackSlot(id);
         document.CanClose = false;
         document.CanFloat = false;

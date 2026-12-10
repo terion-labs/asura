@@ -1,6 +1,7 @@
 using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -118,7 +119,7 @@ public sealed partial class SecretEditorDialog : DialogWindow
                 ViewModel.ErrorNotices.Report(FailureReason.Refusal(
                     "secret.editor.refused",
                     exception,
-                    "Asura couldn’t update the credential. Check the label and value, then try again."));
+                    ConnectionsText.CredentialUpdateRefusedFallback));
             }
         }
     }

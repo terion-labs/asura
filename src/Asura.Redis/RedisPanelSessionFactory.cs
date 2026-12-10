@@ -4,6 +4,7 @@ using System.Net;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using StackExchange.Redis;
 
 namespace Asura.Redis;
@@ -278,7 +279,7 @@ internal sealed class RedisPanelSession : IRedisPanelSession
             "stream" => await ReadStreamAsync(redisKey, summary, limit).ConfigureAwait(false),
             "json" => await ReadJsonAsync(redisKey, summary, limit).ConfigureAwait(false),
             "timeseries" => await ReadTimeSeriesAsync(redisKey, summary, limit).ConfigureAwait(false),
-            "none" => new RedisKeySnapshot(summary, 0, [], false, "The key no longer exists."),
+            "none" => new RedisKeySnapshot(summary, 0, [], false, RedisText.KeySnapshotGone),
             _ => new RedisKeySnapshot(
                 summary,
                 null,
@@ -732,7 +733,7 @@ internal sealed class RedisPanelSession : IRedisPanelSession
             byteLength,
             [new RedisValueEntry("$", "$", value)],
             truncated,
-            truncated ? $"JSON preview is limited to {limit} characters." : null);
+            truncated ? RedisText.KeySnapshotJsonLimit(limit.ToString(System.Globalization.CultureInfo.InvariantCulture)) : null);
     }
 
     private async Task<RedisKeySnapshot> ReadTimeSeriesAsync(

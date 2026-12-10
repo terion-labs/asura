@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Exclr8Cef;
 
 namespace Asura.Browser;
@@ -851,7 +852,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
             ObjectDisposedException.ThrowIf(_disposed, this);
             if (_closing || _contextsReleasedForShutdown)
             {
-                return new BrowserProfileClearResult(BrowserProfileClearStatus.Failed, 0, "The browser is closing.");
+                return new BrowserProfileClearResult(BrowserProfileClearStatus.Failed, 0, BrowserText.StartupClosing);
             }
             if (cancellationToken.IsCancellationRequested)
             {
@@ -867,7 +868,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                 return new BrowserProfileClearResult(
                     BrowserProfileClearStatus.RevisionMismatch,
                     0,
-                    "An open browser still owns another revision of this profile. Close it before clearing data.");
+                    BrowserText.ClearOtherRevisionOpen);
             }
 
             if (!request.Categories.HasFlag(BrowserProfileDataCategory.AllWebContent))
@@ -887,7 +888,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                     return new BrowserProfileClearResult(
                         BrowserProfileClearStatus.Failed,
                         0,
-                        "The encrypted browser profile could not be opened for clearing.");
+                        BrowserText.ClearProfileNotOpened);
                 }
             }
 
@@ -903,7 +904,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                 return new BrowserProfileClearResult(
                     BrowserProfileClearStatus.InUse,
                     0,
-                    "Close browser tabs using this exact profile, then reset its saved web content.");
+                    BrowserText.ClearCloseTabsFirst);
             }
 
             if (request.Categories.HasFlag(BrowserProfileDataCategory.AllWebContent))
@@ -933,7 +934,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                     return new BrowserProfileClearResult(
                         BrowserProfileClearStatus.Cleared,
                         deleted,
-                        "The selected profile's encrypted browser state was deleted.");
+                        BrowserText.ClearEncryptedStateDeleted);
                 }
                 catch (Exception exception)
                     when (exception is IOException
@@ -944,7 +945,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                     return new BrowserProfileClearResult(
                         BrowserProfileClearStatus.Failed,
                         0,
-                        "The embedded browser could not clear this exact profile revision.");
+                        BrowserText.ClearRevisionFailed);
                 }
             }
         }
@@ -980,7 +981,7 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                 BrowserProfileClearStatus.Cleared,
                 0,
                 matching.Length == 0
-                    ? "This exact profile revision has no browser data."
+                    ? BrowserText.ClearNoData
                     : ClearMessage(request.Categories));
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
@@ -996,8 +997,8 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
                 BrowserProfileClearStatus.Failed,
                 0,
                 exception is TimeoutException
-                    ? "The embedded browser did not confirm that profile data was cleared."
-                    : "The embedded browser could not clear this exact profile revision.");
+                    ? BrowserText.ClearNotConfirmed
+                    : BrowserText.ClearRevisionFailed);
         }
     }
 
@@ -1175,17 +1176,17 @@ public sealed class CefBrowserProfileStore : IBrowserProfileDataControl, IDispos
     private static BrowserProfileClearResult Cancelled() => new(
         BrowserProfileClearStatus.Cancelled,
         0,
-        "Browser profile clearing was canceled.");
+        BrowserText.ClearProfileCanceled);
 
     private static string ClearMessage(BrowserProfileDataCategory categories) =>
         categories switch
         {
             BrowserProfileDataCategory.Cookies =>
-                "Cookies were cleared from this exact browser profile revision.",
+                BrowserText.ClearCookiesDone,
             BrowserProfileDataCategory.HttpAuthentication =>
-                "HTTP authentication was cleared from this exact browser profile revision.",
+                BrowserText.ClearHttpAuthenticationDone,
             _ =>
-                "The selected browser data categories were cleared from this exact profile revision.",
+                BrowserText.ClearCategoriesDone,
         };
 
     private static void MoveRetainedCaches(string root, string directory, string destination)

@@ -10,11 +10,830 @@ public static partial class GitText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Git", typeof(GitText).Assembly);
 
+    /// <summary>Abort Operation</summary>
+    public static string AbortOperationConfirm => Catalog.Get(nameof(AbortOperationConfirm));
+
+    /// <summary>Git will restore the state from before this operation. Resolution edits may be lost.</summary>
+    public static string AbortOperationDetail => Catalog.Get(nameof(AbortOperationDetail));
+
+    /// <summary>{kind, select, Merge {Abort Merge?} Rebase {Abort Rebase?} CherryPick {Abort Cherry-Pick?} Revert {Abort Revert?} Bisect {Abort Bisect?} other {Abort Operation?}}</summary>
+    public static string AbortOperationHeading(string kind) => Catalog.Format(nameof(AbortOperationHeading), MessageArgument.Of(kind));
+
+    /// <summary>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</summary>
+    public static string ActivityFailureOutcome(string code, string identifier) => Catalog.Format(nameof(ActivityFailureOutcome), MessageArgument.Of(code), MessageArgument.Of(identifier));
+
+    /// <summary>No operations in this panel yet.</summary>
+    public static string ActivityLogEmpty => Catalog.Get(nameof(ActivityLogEmpty));
+
+    /// <summary>Git Activity</summary>
+    public static string ActivityLogTitle => Catalog.Get(nameof(ActivityLogTitle));
+
+    /// <summary>Repository state refreshed.</summary>
+    public static string ActivityRefreshed => Catalog.Get(nameof(ActivityRefreshed));
+
+    /// <summary>Succeeded</summary>
+    public static string ActivitySucceeded => Catalog.Get(nameof(ActivitySucceeded));
+
+    /// <summary>Add Remote</summary>
+    public static string AddRemoteAction => Catalog.Get(nameof(AddRemoteAction));
+
+    /// <summary>Add Remote</summary>
+    public static string AddRemoteTitle => Catalog.Get(nameof(AddRemoteTitle));
+
+    /// <summary>Add Worktree</summary>
+    public static string AddWorktreeAction => Catalog.Get(nameof(AddWorktreeAction));
+
+    /// <summary>Git creates a linked worktree at this path and checks out the starting revision there.</summary>
+    public static string AddWorktreeDetail => Catalog.Get(nameof(AddWorktreeDetail));
+
+    /// <summary>Add Worktree</summary>
+    public static string AddWorktreeTitle => Catalog.Get(nameof(AddWorktreeTitle));
+
+    /// <summary>Author email</summary>
+    public static string AuthorEmailField => Catalog.Get(nameof(AuthorEmailField));
+
+    /// <summary>Author name</summary>
+    public static string AuthorNameField => Catalog.Get(nameof(AuthorNameField));
+
+    /// <summary>Base revision</summary>
+    public static string BaseRevisionField => Catalog.Get(nameof(BaseRevisionField));
+
+    /// <summary>Known bad revision</summary>
+    public static string BisectBadRevisionField => Catalog.Get(nameof(BisectBadRevisionField));
+
+    /// <summary>Bisect candidate: {sha}</summary>
+    public static string BisectCandidate(string sha) => Catalog.Format(nameof(BisectCandidate), MessageArgument.Of(sha));
+
+    /// <summary>Bisect found first bad commit: {sha}</summary>
+    public static string BisectFirstBad(string sha) => Catalog.Format(nameof(BisectFirstBad), MessageArgument.Of(sha));
+
+    /// <summary>Known good revision</summary>
+    public static string BisectGoodRevisionField => Catalog.Get(nameof(BisectGoodRevisionField));
+
+    /// <summary>Branch name</summary>
+    public static string BranchNameField => Catalog.Get(nameof(BranchNameField));
+
+    /// <summary>{kind, select, Modified {Modified {path}} Added {Added {path}} Deleted {Deleted {path}} Renamed {Renamed {path}} Copied {Copied {path}} TypeChanged {Type changed {path}} Untracked {Untracked {path}} Conflicted {Conflicted {path}} other {Changed {path}}}</summary>
+    public static string ChangeAccessibleSummary(string kind, string path) => Catalog.Format(nameof(ChangeAccessibleSummary), MessageArgument.Of(kind), MessageArgument.Of(path));
+
     /// <summary>{count, plural, =0 {No changes} one {# change} other {# changes}}</summary>
     public static string ChangeCount(long count) => Catalog.Format(nameof(ChangeCount), MessageArgument.Of(count));
 
+    /// <summary>Added</summary>
+    public static string ChangeKindAdded => Catalog.Get(nameof(ChangeKindAdded));
+
+    /// <summary>Changed</summary>
+    public static string ChangeKindChanged => Catalog.Get(nameof(ChangeKindChanged));
+
+    /// <summary>Conflicted</summary>
+    public static string ChangeKindConflicted => Catalog.Get(nameof(ChangeKindConflicted));
+
+    /// <summary>Copied</summary>
+    public static string ChangeKindCopied => Catalog.Get(nameof(ChangeKindCopied));
+
+    /// <summary>Deleted</summary>
+    public static string ChangeKindDeleted => Catalog.Get(nameof(ChangeKindDeleted));
+
+    /// <summary>Modified</summary>
+    public static string ChangeKindModified => Catalog.Get(nameof(ChangeKindModified));
+
+    /// <summary>Renamed</summary>
+    public static string ChangeKindRenamed => Catalog.Get(nameof(ChangeKindRenamed));
+
+    /// <summary>Type changed</summary>
+    public static string ChangeKindTypeChanged => Catalog.Get(nameof(ChangeKindTypeChanged));
+
+    /// <summary>Untracked</summary>
+    public static string ChangeKindUntracked => Catalog.Get(nameof(ChangeKindUntracked));
+
+    /// <summary>from {path}</summary>
+    public static string ChangeOriginDetail(string path) => Catalog.Format(nameof(ChangeOriginDetail), MessageArgument.Of(path));
+
+    /// <summary>Create Worktree</summary>
+    public static string CheckoutWorktreeAction => Catalog.Get(nameof(CheckoutWorktreeAction));
+
+    /// <summary>“{branch}” is checked out into a new linked worktree at this path.</summary>
+    public static string CheckoutWorktreeDescription(string branch) => Catalog.Format(nameof(CheckoutWorktreeDescription), MessageArgument.Of(branch));
+
+    /// <summary>Check Out as Worktree</summary>
+    public static string CheckoutWorktreeTitle => Catalog.Get(nameof(CheckoutWorktreeTitle));
+
+    /// <summary>Git could not complete the authenticated operation. Check your credentials and repository access.</summary>
+    public static string ClientAuthenticationFailed => Catalog.Get(nameof(ClientAuthenticationFailed));
+
+    /// <summary>The operation was canceled.</summary>
+    public static string ClientCanceled => Catalog.Get(nameof(ClientCanceled));
+
+    /// <summary>Git returned an invalid comparison commit.</summary>
+    public static string ClientComparisonCommitInvalid => Catalog.Get(nameof(ClientComparisonCommitInvalid));
+
+    /// <summary>The conflict changed after the resolver was opened. Reopen it before saving a resolution.</summary>
+    public static string ClientConflictChanged => Catalog.Get(nameof(ClientConflictChanged));
+
+    /// <summary>This file no longer has an unresolved conflict.</summary>
+    public static string ClientConflictResolved => Catalog.Get(nameof(ClientConflictResolved));
+
+    /// <summary>This resolution exceeds the 1 MiB editable content limit. Use an external merge tool.</summary>
+    public static string ClientConflictTooLarge => Catalog.Get(nameof(ClientConflictTooLarge));
+
+    /// <summary>The conflict index entries could not be read.</summary>
+    public static string ClientConflictUnreadable => Catalog.Get(nameof(ClientConflictUnreadable));
+
+    /// <summary>The connection failed.</summary>
+    public static string ClientConnectionFailed => Catalog.Get(nameof(ClientConnectionFailed));
+
+    /// <summary>The Git operation succeeded, but the credentials could not be saved.</summary>
+    public static string ClientCredentialsNotSaved => Catalog.Get(nameof(ClientCredentialsNotSaved));
+
+    /// <summary>Git exited with code {code}.</summary>
+    public static string ClientExitCode(string code) => Catalog.Format(nameof(ClientExitCode), MessageArgument.Of(code));
+
+    /// <summary>Another Git Flow finish is pending in this worktree. Resume that finish or discard its finish plan first.</summary>
+    public static string ClientFlowFinishPending => Catalog.Get(nameof(ClientFlowFinishPending));
+
+    /// <summary>Git Flow finish stopped after {count, plural, other {# completed steps}}. Resume the same finish after resolving the problem. {reason}</summary>
+    public static string ClientFlowFinishStopped(long count, string reason) => Catalog.Format(nameof(ClientFlowFinishStopped), MessageArgument.Of(count), MessageArgument.Of(reason));
+
+    /// <summary>The saved Git Flow finish plan is invalid.</summary>
+    public static string ClientFlowPlanInvalid => Catalog.Get(nameof(ClientFlowPlanInvalid));
+
+    /// <summary>The saved Git Flow finish plan could not be read.</summary>
+    public static string ClientFlowPlanUnreadable => Catalog.Get(nameof(ClientFlowPlanUnreadable));
+
+    /// <summary>The saved Git Flow finish request is invalid.</summary>
+    public static string ClientFlowRequestInvalid => Catalog.Get(nameof(ClientFlowRequestInvalid));
+
+    /// <summary>Resolve and continue or abort the current Git operation before resuming this Git Flow finish.</summary>
+    public static string ClientFlowResolveFirst => Catalog.Get(nameof(ClientFlowResolveFirst));
+
+    /// <summary>The saved Git Flow source commit is invalid.</summary>
+    public static string ClientFlowSourceInvalid => Catalog.Get(nameof(ClientFlowSourceInvalid));
+
+    /// <summary>The Git Flow source branch moved after finish started. It was preserved.</summary>
+    public static string ClientFlowSourceMoved => Catalog.Get(nameof(ClientFlowSourceMoved));
+
+    /// <summary>Git Flow stopped after {count, plural, other {# completed steps}}. {reason}</summary>
+    public static string ClientFlowStopped(long count, string reason) => Catalog.Format(nameof(ClientFlowStopped), MessageArgument.Of(count), MessageArgument.Of(reason));
+
+    /// <summary>The version tag already points to a different commit. It was preserved.</summary>
+    public static string ClientFlowTagMoved => Catalog.Get(nameof(ClientFlowTagMoved));
+
+    /// <summary>The saved Git Flow target commit is invalid.</summary>
+    public static string ClientFlowTargetInvalid => Catalog.Get(nameof(ClientFlowTargetInvalid));
+
+    /// <summary>The Git Flow target branch moved outside the pending merge. Discard the finish plan and review a new finish before continuing.</summary>
+    public static string ClientFlowTargetMoved => Catalog.Get(nameof(ClientFlowTargetMoved));
+
+    /// <summary>A Git Flow topic branch must differ from the main and development branches.</summary>
+    public static string ClientFlowTopicBranchSame => Catalog.Get(nameof(ClientFlowTopicBranchSame));
+
+    /// <summary>The saved Git Flow version target is invalid.</summary>
+    public static string ClientFlowVersionTargetInvalid => Catalog.Get(nameof(ClientFlowVersionTargetInvalid));
+
+    /// <summary>That folder can't be opened on this connection.</summary>
+    public static string ClientFolderUnavailable => Catalog.Get(nameof(ClientFolderUnavailable));
+
+    /// <summary>Asura couldn't read that folder. Try again.</summary>
+    public static string ClientFolderUnreadable => Catalog.Get(nameof(ClientFolderUnreadable));
+
+    /// <summary>Choose a destination branch for a force push.</summary>
+    public static string ClientForcePushNeedsBranch => Catalog.Get(nameof(ClientForcePushNeedsBranch));
+
+    /// <summary>A force push requires a destination branch and its reviewed remote commit. Refresh and review the destination first.</summary>
+    public static string ClientForcePushNeedsReview => Catalog.Get(nameof(ClientForcePushNeedsReview));
+
+    /// <summary>Sign-in succeeded, but the account could not be saved.</summary>
+    public static string ClientHostingAccountNotSaved => Catalog.Get(nameof(ClientHostingAccountNotSaved));
+
+    /// <summary>This account is unavailable in this workspace.</summary>
+    public static string ClientHostingAccountUnavailable => Catalog.Get(nameof(ClientHostingAccountUnavailable));
+
+    /// <summary>Asura couldn't read your hosting accounts from {store}. Check that it is unlocked, then try again.</summary>
+    public static string ClientHostingAccountsUnreadable(string store) => Catalog.Format(nameof(ClientHostingAccountsUnreadable), MessageArgument.Of(store));
+
+    /// <summary>Use an HTTPS API base URL without credentials, query, or fragment.</summary>
+    public static string ClientHostingApiAddress => Catalog.Get(nameof(ClientHostingApiAddress));
+
+    /// <summary>The clone address does not belong to the selected hosting account.</summary>
+    public static string ClientHostingCloneMismatch => Catalog.Get(nameof(ClientHostingCloneMismatch));
+
+    /// <summary>Stored account credentials are invalid.</summary>
+    public static string ClientHostingCredentialsInvalid => Catalog.Get(nameof(ClientHostingCredentialsInvalid));
+
+    /// <summary>The hosting provider returned HTTP {status}.</summary>
+    public static string ClientHostingHttpStatus(string status) => Catalog.Format(nameof(ClientHostingHttpStatus), MessageArgument.Of(status));
+
+    /// <summary>Could not read the hosting repository list. Check the connection and API address.</summary>
+    public static string ClientHostingListUnreadable => Catalog.Get(nameof(ClientHostingListUnreadable));
+
+    /// <summary>Could not remove hosting credentials.</summary>
+    public static string ClientHostingRemoveFailed => Catalog.Get(nameof(ClientHostingRemoveFailed));
+
+    /// <summary>The provider response exceeds the repository browser limit.</summary>
+    public static string ClientHostingResponseTooLarge => Catalog.Get(nameof(ClientHostingResponseTooLarge));
+
+    /// <summary>Hosting sign-in was canceled.</summary>
+    public static string ClientHostingSignInCanceled => Catalog.Get(nameof(ClientHostingSignInCanceled));
+
+    /// <summary>Hosting sign-in failed.</summary>
+    public static string ClientHostingSignInFailed => Catalog.Get(nameof(ClientHostingSignInFailed));
+
+    /// <summary>The hosting provider rejected this token. Check its repository read permissions.</summary>
+    public static string ClientHostingTokenRejected => Catalog.Get(nameof(ClientHostingTokenRejected));
+
+    /// <summary>Hosting access is unavailable on this connection.</summary>
+    public static string ClientHostingUnavailable => Catalog.Get(nameof(ClientHostingUnavailable));
+
+    /// <summary>Could not save {setting}; earlier fields may have been saved. {reason}</summary>
+    public static string ClientIdentityPartlySaved(string setting, string reason) => Catalog.Format(nameof(ClientIdentityPartlySaved), MessageArgument.Of(setting), MessageArgument.Of(reason));
+
+    /// <summary>Name and email are required.</summary>
+    public static string ClientIdentityRequired => Catalog.Get(nameof(ClientIdentityRequired));
+
+    /// <summary>Index</summary>
+    public static string ClientImageIndex => Catalog.Get(nameof(ClientImageIndex));
+
+    /// <summary>Image exceeds the 16 MiB preview limit.</summary>
+    public static string ClientImageTooLarge => Catalog.Get(nameof(ClientImageTooLarge));
+
+    /// <summary>Working tree</summary>
+    public static string ClientImageWorkingTree => Catalog.Get(nameof(ClientImageWorkingTree));
+
+    /// <summary>Force applies only to unlocking a reviewed lock.</summary>
+    public static string ClientLfsForceReviewedOnly => Catalog.Get(nameof(ClientLfsForceReviewedOnly));
+
+    /// <summary>The reviewed lock changed. Refresh the locks before unlocking it.</summary>
+    public static string ClientLfsLockChanged => Catalog.Get(nameof(ClientLfsLockChanged));
+
+    /// <summary>The lock belongs to {owner}. Review a force unlock to remove it.</summary>
+    public static string ClientLfsLockOwned(string owner) => Catalog.Format(nameof(ClientLfsLockOwned), MessageArgument.Of(owner));
+
+    /// <summary>Git LFS returned an invalid lock listing.</summary>
+    public static string ClientLfsLocksInvalid => Catalog.Get(nameof(ClientLfsLocksInvalid));
+
+    /// <summary>No Git remote is configured for LFS. Add a remote before downloading objects or managing locks.</summary>
+    public static string ClientLfsNoRemote => Catalog.Get(nameof(ClientLfsNoRemote));
+
+    /// <summary>The LFS remote is ambiguous. Select a remote or configure remote.lfsdefault.</summary>
+    public static string ClientLfsRemoteAmbiguous => Catalog.Get(nameof(ClientLfsRemoteAmbiguous));
+
+    /// <summary>The selected LFS remote no longer exists.</summary>
+    public static string ClientLfsRemoteGone => Catalog.Get(nameof(ClientLfsRemoteGone));
+
+    /// <summary>Select and review the current lock before unlocking it.</summary>
+    public static string ClientLfsReviewLock => Catalog.Get(nameof(ClientLfsReviewLock));
+
+    /// <summary>Git LFS returned an invalid status listing.</summary>
+    public static string ClientLfsStatusInvalid => Catalog.Get(nameof(ClientLfsStatusInvalid));
+
+    /// <summary>Unknown owner</summary>
+    public static string ClientLfsUnknownOwner => Catalog.Get(nameof(ClientLfsUnknownOwner));
+
+    /// <summary>Not signed</summary>
+    public static string ClientNotSigned => Catalog.Get(nameof(ClientNotSigned));
+
+    /// <summary>The Git operation changed. Refresh before continuing.</summary>
+    public static string ClientOperationChanged => Catalog.Get(nameof(ClientOperationChanged));
+
+    /// <summary>Git operation state could not be read.</summary>
+    public static string ClientOperationUnreadable => Catalog.Get(nameof(ClientOperationUnreadable));
+
+    /// <summary>Git produced more output than the panel can read.</summary>
+    public static string ClientOutputTooLarge => Catalog.Get(nameof(ClientOutputTooLarge));
+
+    /// <summary>Git answered with output Asura couldn't read. Refresh, then try again.</summary>
+    public static string ClientOutputUnreadable => Catalog.Get(nameof(ClientOutputUnreadable));
+
+    /// <summary>Git panels support local and SSH connections.</summary>
+    public static string ClientPanelConnectionUnsupported => Catalog.Get(nameof(ClientPanelConnectionUnsupported));
+
+    /// <summary>The diff changed or cannot be applied partially. Refresh and select the lines again.</summary>
+    public static string ClientPatchDiffChanged => Catalog.Get(nameof(ClientPatchDiffChanged));
+
+    /// <summary>Partial actions require the canonical working diff. Show whitespace changes first.</summary>
+    public static string ClientPatchNeedsCanonicalDiff => Catalog.Get(nameof(ClientPatchNeedsCanonicalDiff));
+
+    /// <summary>The selected patch exceeds the 1 MiB input limit. Use whole-file actions for this change.</summary>
+    public static string ClientPatchTooLarge => Catalog.Get(nameof(ClientPatchTooLarge));
+
+    /// <summary>This action does not apply to the selected side of the diff.</summary>
+    public static string ClientPatchWrongSide => Catalog.Get(nameof(ClientPatchWrongSide));
+
+    /// <summary>HEAD changed after the rebase plan was opened. Reopen the plan before applying it.</summary>
+    public static string ClientRebaseHeadChanged => Catalog.Get(nameof(ClientRebaseHeadChanged));
+
+    /// <summary>The rebase range changed after the plan was opened. Reopen the plan before applying it.</summary>
+    public static string ClientRebaseRangeChanged => Catalog.Get(nameof(ClientRebaseRangeChanged));
+
+    /// <summary>Malformed reflog entry.</summary>
+    public static string ClientReflogMalformed => Catalog.Get(nameof(ClientReflogMalformed));
+
+    /// <summary>Git repositories require a local or SSH connection.</summary>
+    public static string ClientRepositoryConnectionUnsupported => Catalog.Get(nameof(ClientRepositoryConnectionUnsupported));
+
+    /// <summary>Git sign-in was canceled.</summary>
+    public static string ClientSignInCanceled => Catalog.Get(nameof(ClientSignInCanceled));
+
+    /// <summary>Signature expired</summary>
+    public static string ClientSignatureExpired => Catalog.Get(nameof(ClientSignatureExpired));
+
+    /// <summary>Signature invalid</summary>
+    public static string ClientSignatureInvalid => Catalog.Get(nameof(ClientSignatureInvalid));
+
+    /// <summary>Signature status unavailable</summary>
+    public static string ClientSignatureUnavailable => Catalog.Get(nameof(ClientSignatureUnavailable));
+
+    /// <summary>Signature valid; key trust unknown</summary>
+    public static string ClientSignatureUntrusted => Catalog.Get(nameof(ClientSignatureUntrusted));
+
+    /// <summary>Signature could not be verified</summary>
+    public static string ClientSignatureUnverified => Catalog.Get(nameof(ClientSignatureUnverified));
+
+    /// <summary>Signature valid</summary>
+    public static string ClientSignatureValid => Catalog.Get(nameof(ClientSignatureValid));
+
+    /// <summary>Signing key expired</summary>
+    public static string ClientSigningKeyExpired => Catalog.Get(nameof(ClientSigningKeyExpired));
+
+    /// <summary>Signing key revoked</summary>
+    public static string ClientSigningKeyRevoked => Catalog.Get(nameof(ClientSigningKeyRevoked));
+
+    /// <summary>The selected path is no longer a recorded submodule.</summary>
+    public static string ClientSubmoduleGone => Catalog.Get(nameof(ClientSubmoduleGone));
+
+    /// <summary>Git returned an invalid submodule index entry.</summary>
+    public static string ClientSubmoduleIndexInvalid => Catalog.Get(nameof(ClientSubmoduleIndexInvalid));
+
+    /// <summary>The submodule index exceeded its output limit.</summary>
+    public static string ClientSubmoduleIndexTooLarge => Catalog.Get(nameof(ClientSubmoduleIndexTooLarge));
+
+    /// <summary>Initialize the submodule before opening or comparing its revisions.</summary>
+    public static string ClientSubmoduleNotInitialized => Catalog.Get(nameof(ClientSubmoduleNotInitialized));
+
+    /// <summary>The submodule folder was replaced or is a symbolic link. Refresh before opening it.</summary>
+    public static string ClientSubmoduleReplaced => Catalog.Get(nameof(ClientSubmoduleReplaced));
+
+    /// <summary>Git completed the authenticated operation.</summary>
+    public static string ClientTaskAuthenticated => Catalog.Get(nameof(ClientTaskAuthenticated));
+
+    /// <summary>Enter one ignore pattern.</summary>
+    public static string ClientTaskOneIgnorePattern => Catalog.Get(nameof(ClientTaskOneIgnorePattern));
+
+    /// <summary>Paste a patch first.</summary>
+    public static string ClientTaskPastePatch => Catalog.Get(nameof(ClientTaskPastePatch));
+
+    /// <summary>This patch exceeds the 1 MiB input limit.</summary>
+    public static string ClientTaskPatchTooLarge => Catalog.Get(nameof(ClientTaskPatchTooLarge));
+
+    /// <summary>Status read: {milliseconds} ms</summary>
+    public static string ClientTaskStatusTiming(string milliseconds) => Catalog.Format(nameof(ClientTaskStatusTiming), MessageArgument.Of(milliseconds));
+
+    /// <summary>Git did not answer in time.</summary>
+    public static string ClientTimedOut => Catalog.Get(nameof(ClientTimedOut));
+
+    /// <summary>Malformed tree entry.</summary>
+    public static string ClientTreeEntryMalformed => Catalog.Get(nameof(ClientTreeEntryMalformed));
+
+    /// <summary>Git could not be started on this connection.</summary>
+    public static string ClientUnavailable => Catalog.Get(nameof(ClientUnavailable));
+
+    /// <summary>Clone</summary>
+    public static string CloneAction => Catalog.Get(nameof(CloneAction));
+
+    /// <summary>Choose a Folder for the Clone</summary>
+    public static string CloneChooseFolderTitle => Catalog.Get(nameof(CloneChooseFolderTitle));
+
+    /// <summary>Destination path</summary>
+    public static string CloneDestinationField => Catalog.Get(nameof(CloneDestinationField));
+
+    /// <summary>This folder isn’t empty. Choose an empty folder or a new folder name.</summary>
+    public static string CloneDestinationNotEmpty => Catalog.Get(nameof(CloneDestinationNotEmpty));
+
+    /// <summary>This folder isn’t empty. To clone into a new folder inside it, use {path}.</summary>
+    public static string CloneDestinationNotEmptyUseFolder(string path) => Catalog.Format(nameof(CloneDestinationNotEmptyUseFolder), MessageArgument.Of(path));
+
+    /// <summary>Clone Repository</summary>
+    public static string CloneFormTitle => Catalog.Get(nameof(CloneFormTitle));
+
+    /// <summary>Protocol</summary>
+    public static string CloneProtocolField => Catalog.Get(nameof(CloneProtocolField));
+
+    /// <summary>{subject} by {author}, {date}, {sha}</summary>
+    public static string CommitAccessibleSummary(string subject, string author, string date, string sha) => Catalog.Format(nameof(CommitAccessibleSummary), MessageArgument.Of(subject), MessageArgument.Of(author), MessageArgument.Of(date), MessageArgument.Of(sha));
+
     /// <summary>{count, plural, =0 {no commits} one {# commit} other {# commits}}</summary>
     public static string CommitCountInSentence(long count) => Catalog.Format(nameof(CommitCountInSentence), MessageArgument.Of(count));
+
+    /// <summary>(no subject)</summary>
+    public static string CommitNoSubject => Catalog.Get(nameof(CommitNoSubject));
+
+    /// <summary>Commit Spelling</summary>
+    public static string CommitSpellingTitle => Catalog.Get(nameof(CommitSpellingTitle));
+
+    /// <summary>{length}/{guide} characters · guide only</summary>
+    public static string CommitSubjectGuide(string length, string guide) => Catalog.Format(nameof(CommitSubjectGuide), MessageArgument.Of(length), MessageArgument.Of(guide));
+
+    /// <summary>Compare</summary>
+    public static string CompareAction => Catalog.Get(nameof(CompareAction));
+
+    /// <summary>The changes view will show target against base.</summary>
+    public static string CompareFormDetail => Catalog.Get(nameof(CompareFormDetail));
+
+    /// <summary>Compare Revisions</summary>
+    public static string CompareFormTitle => Catalog.Get(nameof(CompareFormTitle));
+
+    /// <summary>Comparing {baseRevision} → {target}</summary>
+    public static string ComparisonLabel(string baseRevision, string target) => Catalog.Format(nameof(ComparisonLabel), MessageArgument.Of(baseRevision), MessageArgument.Of(target));
+
+    /// <summary>local changes</summary>
+    public static string ComparisonLocalChanges => Catalog.Get(nameof(ComparisonLocalChanges));
+
+    /// <summary>Accept Current Deletion</summary>
+    public static string ConflictAcceptCurrentDeletionButton => Catalog.Get(nameof(ConflictAcceptCurrentDeletionButton));
+
+    /// <summary>Accept Incoming Deletion</summary>
+    public static string ConflictAcceptIncomingDeletionButton => Catalog.Get(nameof(ConflictAcceptIncomingDeletionButton));
+
+    /// <summary>Common ancestor file object, stage 1: {fileObject}</summary>
+    public static string ConflictBaseIdentity(string fileObject) => Catalog.Format(nameof(ConflictBaseIdentity), MessageArgument.Of(fileObject));
+
+    /// <summary>This file did not exist in the common ancestor.</summary>
+    public static string ConflictBaseMissing => Catalog.Get(nameof(ConflictBaseMissing));
+
+    /// <summary>Base</summary>
+    public static string ConflictBaseName => Catalog.Get(nameof(ConflictBaseName));
+
+    /// <summary>Base</summary>
+    public static string ConflictBaseSegment => Catalog.Get(nameof(ConflictBaseSegment));
+
+    /// <summary>Base</summary>
+    public static string ConflictBaseTab => Catalog.Get(nameof(ConflictBaseTab));
+
+    /// <summary>{path} · binary file; keep one version or delete it</summary>
+    public static string ConflictBinaryPath(string path) => Catalog.Format(nameof(ConflictBinaryPath), MessageArgument.Of(path));
+
+    /// <summary>Combine Current and Incoming</summary>
+    public static string ConflictCombineCurrentAndIncomingButton => Catalog.Get(nameof(ConflictCombineCurrentAndIncomingButton));
+
+    /// <summary>Replace the result with the current version followed by the incoming one</summary>
+    public static string ConflictCombineTooltip => Catalog.Get(nameof(ConflictCombineTooltip));
+
+    /// <summary>Common ancestor file object</summary>
+    public static string ConflictCommonAncestorFileObjectName => Catalog.Get(nameof(ConflictCommonAncestorFileObjectName));
+
+    /// <summary>Common ancestor</summary>
+    public static string ConflictCommonAncestorName => Catalog.Get(nameof(ConflictCommonAncestorName));
+
+    /// <summary>Conflict version</summary>
+    public static string ConflictConflictVersionName => Catalog.Get(nameof(ConflictConflictVersionName));
+
+    /// <summary>This file was deleted in the current version.</summary>
+    public static string ConflictCurrentDeleted => Catalog.Get(nameof(ConflictCurrentDeleted));
+
+    /// <summary>
+    /// Revision: {revision}<br/>
+    /// File object, stage 2: {fileObject}<br/>
+    /// </summary>
+    public static string ConflictCurrentIdentity(string revision, string fileObject) => Catalog.Format(nameof(ConflictCurrentIdentity), MessageArgument.Of(revision), MessageArgument.Of(fileObject));
+
+    /// <summary>Current</summary>
+    public static string ConflictCurrentName => Catalog.Get(nameof(ConflictCurrentName));
+
+    /// <summary>The branch “{branch}” is being rebased onto</summary>
+    public static string ConflictCurrentRebaseTip(string branch) => Catalog.Format(nameof(ConflictCurrentRebaseTip), MessageArgument.Of(branch));
+
+    /// <summary>The branch the checked-out branch is being rebased onto</summary>
+    public static string ConflictCurrentRebaseTipNoBranch => Catalog.Get(nameof(ConflictCurrentRebaseTipNoBranch));
+
+    /// <summary>Current revision and file object</summary>
+    public static string ConflictCurrentRevisionAndFileObjectName => Catalog.Get(nameof(ConflictCurrentRevisionAndFileObjectName));
+
+    /// <summary>Current</summary>
+    public static string ConflictCurrentSegment => Catalog.Get(nameof(ConflictCurrentSegment));
+
+    /// <summary>Current</summary>
+    public static string ConflictCurrentTab => Catalog.Get(nameof(ConflictCurrentTab));
+
+    /// <summary>The version on “{branch}”</summary>
+    public static string ConflictCurrentTip(string branch) => Catalog.Format(nameof(ConflictCurrentTip), MessageArgument.Of(branch));
+
+    /// <summary>The version on the checked-out branch</summary>
+    public static string ConflictCurrentTipNoBranch => Catalog.Get(nameof(ConflictCurrentTipNoBranch));
+
+    /// <summary>Current version</summary>
+    public static string ConflictCurrentVersionName => Catalog.Get(nameof(ConflictCurrentVersionName));
+
+    /// <summary>Delete File</summary>
+    public static string ConflictDeleteConfirm => Catalog.Get(nameof(ConflictDeleteConfirm));
+
+    /// <summary>The file is removed from the working tree and the deletion is marked as the resolution.</summary>
+    public static string ConflictDeleteDetail => Catalog.Get(nameof(ConflictDeleteDetail));
+
+    /// <summary>Delete File…</summary>
+    public static string ConflictDeleteFileButton => Catalog.Get(nameof(ConflictDeleteFileButton));
+
+    /// <summary>Delete “{name}”?</summary>
+    public static string ConflictDeleteHeading(string name) => Catalog.Format(nameof(ConflictDeleteHeading), MessageArgument.Of(name));
+
+    /// <summary>Both versions stay in the repository’s history.</summary>
+    public static string ConflictDeleteNotice => Catalog.Get(nameof(ConflictDeleteNotice));
+
+    /// <summary>This file was deleted in the incoming version.</summary>
+    public static string ConflictIncomingDeleted => Catalog.Get(nameof(ConflictIncomingDeleted));
+
+    /// <summary>
+    /// Revision: {revision}<br/>
+    /// File object, stage 3: {fileObject}<br/>
+    /// </summary>
+    public static string ConflictIncomingIdentity(string revision, string fileObject) => Catalog.Format(nameof(ConflictIncomingIdentity), MessageArgument.Of(revision), MessageArgument.Of(fileObject));
+
+    /// <summary>Incoming</summary>
+    public static string ConflictIncomingName => Catalog.Get(nameof(ConflictIncomingName));
+
+    /// <summary>The commit being replayed</summary>
+    public static string ConflictIncomingRebaseTip => Catalog.Get(nameof(ConflictIncomingRebaseTip));
+
+    /// <summary>Incoming revision and file object</summary>
+    public static string ConflictIncomingRevisionAndFileObjectName => Catalog.Get(nameof(ConflictIncomingRevisionAndFileObjectName));
+
+    /// <summary>Incoming</summary>
+    public static string ConflictIncomingSegment => Catalog.Get(nameof(ConflictIncomingSegment));
+
+    /// <summary>Incoming</summary>
+    public static string ConflictIncomingTab => Catalog.Get(nameof(ConflictIncomingTab));
+
+    /// <summary>The version from the other side of the conflict</summary>
+    public static string ConflictIncomingTip => Catalog.Get(nameof(ConflictIncomingTip));
+
+    /// <summary>Incoming version</summary>
+    public static string ConflictIncomingVersionName => Catalog.Get(nameof(ConflictIncomingVersionName));
+
+    /// <summary>Keep Current</summary>
+    public static string ConflictKeepCurrentButton => Catalog.Get(nameof(ConflictKeepCurrentButton));
+
+    /// <summary>Keep Incoming</summary>
+    public static string ConflictKeepIncomingButton => Catalog.Get(nameof(ConflictKeepIncomingButton));
+
+    /// <summary>not associated with a known incoming commit</summary>
+    public static string ConflictNoIncomingCommit => Catalog.Get(nameof(ConflictNoIncomingCommit));
+
+    /// <summary>not available</summary>
+    public static string ConflictNotAvailable => Catalog.Get(nameof(ConflictNotAvailable));
+
+    /// <summary>absent</summary>
+    public static string ConflictObjectAbsent => Catalog.Get(nameof(ConflictObjectAbsent));
+
+    /// <summary>Resolve Conflict</summary>
+    public static string ConflictResolveConflictTitle => Catalog.Get(nameof(ConflictResolveConflictTitle));
+
+    /// <summary>Resolved file content</summary>
+    public static string ConflictResolvedFileContentName => Catalog.Get(nameof(ConflictResolvedFileContentName));
+
+    /// <summary>Result</summary>
+    public static string ConflictResultName => Catalog.Get(nameof(ConflictResultName));
+
+    /// <summary>Result</summary>
+    public static string ConflictResultSegment => Catalog.Get(nameof(ConflictResultSegment));
+
+    /// <summary>Result</summary>
+    public static string ConflictResultTab => Catalog.Get(nameof(ConflictResultTab));
+
+    /// <summary>Save and Mark Resolved</summary>
+    public static string ConflictSaveAndMarkResolvedButton => Catalog.Get(nameof(ConflictSaveAndMarkResolvedButton));
+
+    /// <summary>The file as it was where the two sides split</summary>
+    public static string ConflictTheFileAsItWasWhereTooltip => Catalog.Get(nameof(ConflictTheFileAsItWasWhereTooltip));
+
+    /// <summary>Create Branch</summary>
+    public static string CreateBranchAction => Catalog.Get(nameof(CreateBranchAction));
+
+    /// <summary>Create a branch at the selected revision, with optional checkout.</summary>
+    public static string CreateBranchFormDetail => Catalog.Get(nameof(CreateBranchFormDetail));
+
+    /// <summary>Create Branch at Revision</summary>
+    public static string CreateBranchFormTitle => Catalog.Get(nameof(CreateBranchFormTitle));
+
+    /// <summary>Connection: {name}</summary>
+    public static string CreateRepositoryConnectionDetail(string name) => Catalog.Format(nameof(CreateRepositoryConnectionDetail), MessageArgument.Of(name));
+
+    /// <summary>Git password or access token</summary>
+    public static string CredentialGitPasswordOrAccessTokenName => Catalog.Get(nameof(CredentialGitPasswordOrAccessTokenName));
+
+    /// <summary>Git username</summary>
+    public static string CredentialGitUsernameName => Catalog.Get(nameof(CredentialGitUsernameName));
+
+    /// <summary>Enter a password or token.</summary>
+    public static string CredentialPasswordEmpty => Catalog.Get(nameof(CredentialPasswordEmpty));
+
+    /// <summary>Enter a password or token without line breaks.</summary>
+    public static string CredentialPasswordLineBreak => Catalog.Get(nameof(CredentialPasswordLineBreak));
+
+    /// <summary>Password or access token</summary>
+    public static string CredentialPasswordOrAccessTokenLabel => Catalog.Get(nameof(CredentialPasswordOrAccessTokenLabel));
+
+    /// <summary>The saved credentials for {host} did not work. Enter a username and password or access token to retry.</summary>
+    public static string CredentialRejectedSubtitle(string host) => Catalog.Format(nameof(CredentialRejectedSubtitle), MessageArgument.Of(host));
+
+    /// <summary>Sign In</summary>
+    public static string CredentialSignInButton => Catalog.Get(nameof(CredentialSignInButton));
+
+    /// <summary>Sign In to Git</summary>
+    public static string CredentialSignInToGitTitle => Catalog.Get(nameof(CredentialSignInToGitTitle));
+
+    /// <summary>Enter your username and password or personal access token for {host} to continue.</summary>
+    public static string CredentialSubtitle(string host) => Catalog.Format(nameof(CredentialSubtitle), MessageArgument.Of(host));
+
+    /// <summary>Enter a username.</summary>
+    public static string CredentialUsernameEmpty => Catalog.Get(nameof(CredentialUsernameEmpty));
+
+    /// <summary>Enter a username without line breaks.</summary>
+    public static string CredentialUsernameLineBreak => Catalog.Get(nameof(CredentialUsernameLineBreak));
+
+    /// <summary>Current revision</summary>
+    public static string CurrentRevisionField => Catalog.Get(nameof(CurrentRevisionField));
+
+    /// <summary>Arguments, one per line</summary>
+    public static string CustomCommandArgumentsField => Catalog.Get(nameof(CustomCommandArgumentsField));
+
+    /// <summary>Delete Command</summary>
+    public static string CustomCommandDeleteAction => Catalog.Get(nameof(CustomCommandDeleteAction));
+
+    /// <summary>Delete Saved Command</summary>
+    public static string CustomCommandDeleteChoice => Catalog.Get(nameof(CustomCommandDeleteChoice));
+
+    /// <summary>Executable</summary>
+    public static string CustomCommandExecutableField => Catalog.Get(nameof(CustomCommandExecutableField));
+
+    /// <summary>Command</summary>
+    public static string CustomCommandField => Catalog.Get(nameof(CustomCommandField));
+
+    /// <summary>Connection: {name}. Repository: {path}. Each argument is a separate line. Placeholders: '{repository}', '{path}', '{revision}'. Runs directly in the repository folder. Review before running.</summary>
+    public static string CustomCommandFormDetail(string name, string path) => Catalog.Format(nameof(CustomCommandFormDetail), MessageArgument.Of(name), MessageArgument.Of(path));
+
+    /// <summary>Run Repository Command</summary>
+    public static string CustomCommandFormTitle => Catalog.Get(nameof(CustomCommandFormTitle));
+
+    /// <summary>New Command</summary>
+    public static string CustomCommandNewChoice => Catalog.Get(nameof(CustomCommandNewChoice));
+
+    /// <summary>Repository Command Output</summary>
+    public static string CustomCommandOutputTitle => Catalog.Get(nameof(CustomCommandOutputTitle));
+
+    /// <summary>Continue…</summary>
+    public static string CustomCommandPickAction => Catalog.Get(nameof(CustomCommandPickAction));
+
+    /// <summary>Choose a saved command or configure a new one.</summary>
+    public static string CustomCommandPickDetail => Catalog.Get(nameof(CustomCommandPickDetail));
+
+    /// <summary>Repository Commands</summary>
+    public static string CustomCommandPickTitle => Catalog.Get(nameof(CustomCommandPickTitle));
+
+    /// <summary>Run</summary>
+    public static string CustomCommandRunAction => Catalog.Get(nameof(CustomCommandRunAction));
+
+    /// <summary>Run</summary>
+    public static string CustomCommandRunChoice => Catalog.Get(nameof(CustomCommandRunChoice));
+
+    /// <summary>Save as (optional)</summary>
+    public static string CustomCommandSaveAsField => Catalog.Get(nameof(CustomCommandSaveAsField));
+
+    /// <summary>Save Without Running</summary>
+    public static string CustomCommandSaveChoice => Catalog.Get(nameof(CustomCommandSaveChoice));
+
+    /// <summary>When done</summary>
+    public static string CustomCommandWhenDoneField => Catalog.Get(nameof(CustomCommandWhenDoneField));
+
+    /// <summary>Added line {line}: {text}</summary>
+    public static string DiffAddedLineSummary(string line, string text) => Catalog.Format(nameof(DiffAddedLineSummary), MessageArgument.Of(line), MessageArgument.Of(text));
+
+    /// <summary>This change has no line-by-line comparison.</summary>
+    public static string DiffBinaryFileDetail => Catalog.Get(nameof(DiffBinaryFileDetail));
+
+    /// <summary>Binary file</summary>
+    public static string DiffBinaryFileTitle => Catalog.Get(nameof(DiffBinaryFileTitle));
+
+    /// <summary>Context, old line {oldLine}, new line {newLine}: {text}</summary>
+    public static string DiffContextLineSummary(string oldLine, string newLine, string text) => Catalog.Format(nameof(DiffContextLineSummary), MessageArgument.Of(oldLine), MessageArgument.Of(newLine), MessageArgument.Of(text));
+
+    /// <summary>Diff lines</summary>
+    public static string DiffDiffLinesName => Catalog.Get(nameof(DiffDiffLinesName));
+
+    /// <summary>Discard Selection</summary>
+    public static string DiffDiscardLinesConfirm => Catalog.Get(nameof(DiffDiscardLinesConfirm));
+
+    /// <summary>The selected edits in “{name}” return to their last staged or committed content.</summary>
+    public static string DiffDiscardLinesDetail(string name) => Catalog.Format(nameof(DiffDiscardLinesDetail), MessageArgument.Of(name));
+
+    /// <summary>The selected edits in “this file” return to their last staged or committed content.</summary>
+    public static string DiffDiscardLinesDetailNoName => Catalog.Get(nameof(DiffDiscardLinesDetailNoName));
+
+    /// <summary>Discard Selected Lines?</summary>
+    public static string DiffDiscardLinesHeading => Catalog.Get(nameof(DiffDiscardLinesHeading));
+
+    /// <summary>You can’t undo this action.</summary>
+    public static string DiffDiscardLinesNotice => Catalog.Get(nameof(DiffDiscardLinesNotice));
+
+    /// <summary>Discard Selection…</summary>
+    public static string DiffDiscardSelectionButton => Catalog.Get(nameof(DiffDiscardSelectionButton));
+
+    /// <summary>Find in diff</summary>
+    public static string DiffFindInDiffName => Catalog.Get(nameof(DiffFindInDiffName));
+
+    /// <summary>Find in diff</summary>
+    public static string DiffFindInDiffWatermark => Catalog.Get(nameof(DiffFindInDiffWatermark));
+
+    /// <summary>Highlight Word Changes</summary>
+    public static string DiffHighlightWordChangesMenu => Catalog.Get(nameof(DiffHighlightWordChangesMenu));
+
+    /// <summary>How the comparison is drawn</summary>
+    public static string DiffHowTheComparisonIsDrawnTooltip => Catalog.Get(nameof(DiffHowTheComparisonIsDrawnTooltip));
+
+    /// <summary>Hunk header: {text}</summary>
+    public static string DiffHunkHeaderSummary(string text) => Catalog.Format(nameof(DiffHunkHeaderSummary), MessageArgument.Of(text));
+
+    /// <summary>Hunk {number, number}: {text}</summary>
+    public static string DiffHunkSummary(long number, string text) => Catalog.Format(nameof(DiffHunkSummary), MessageArgument.Of(number), MessageArgument.Of(text));
+
+    /// <summary>Ignore whitespace changes</summary>
+    public static string DiffIgnoreWhitespaceChangesName => Catalog.Get(nameof(DiffIgnoreWhitespaceChangesName));
+
+    /// <summary>Ignore whitespace changes</summary>
+    public static string DiffIgnoreWhitespaceChangesTooltip => Catalog.Get(nameof(DiffIgnoreWhitespaceChangesTooltip));
+
+    /// <summary>Next Change</summary>
+    public static string DiffNextChangeName => Catalog.Get(nameof(DiffNextChangeName));
+
+    /// <summary>Next File</summary>
+    public static string DiffNextFileName => Catalog.Get(nameof(DiffNextFileName));
+
+    /// <summary>Next Match</summary>
+    public static string DiffNextMatchName => Catalog.Get(nameof(DiffNextMatchName));
+
+    /// <summary>Choose a change to compare its versions.</summary>
+    public static string DiffNoDiffSelectedBody => Catalog.Get(nameof(DiffNoDiffSelectedBody));
+
+    /// <summary>No diff selected</summary>
+    public static string DiffNoDiffSelectedHeading => Catalog.Get(nameof(DiffNoDiffSelectedHeading));
+
+    /// <summary>Previous Change</summary>
+    public static string DiffPreviousChangeName => Catalog.Get(nameof(DiffPreviousChangeName));
+
+    /// <summary>Previous File</summary>
+    public static string DiffPreviousFileName => Catalog.Get(nameof(DiffPreviousFileName));
+
+    /// <summary>Previous Match</summary>
+    public static string DiffPreviousMatchName => Catalog.Get(nameof(DiffPreviousMatchName));
+
+    /// <summary>Reading diff…</summary>
+    public static string DiffReadingDiffHeading => Catalog.Get(nameof(DiffReadingDiffHeading));
+
+    /// <summary>Removed line {line}: {text}</summary>
+    public static string DiffRemovedLineSummary(string line, string text) => Catalog.Format(nameof(DiffRemovedLineSummary), MessageArgument.Of(line), MessageArgument.Of(text));
+
+    /// <summary>Show Invisible Characters</summary>
+    public static string DiffShowInvisibleCharactersMenu => Catalog.Get(nameof(DiffShowInvisibleCharactersMenu));
+
+    /// <summary>Show Whole File</summary>
+    public static string DiffShowWholeFileMenu => Catalog.Get(nameof(DiffShowWholeFileMenu));
+
+    /// <summary>Added new line {line}: {text}</summary>
+    public static string DiffSideAddedNewLine(string line, string text) => Catalog.Format(nameof(DiffSideAddedNewLine), MessageArgument.Of(line), MessageArgument.Of(text));
+
+    /// <summary>Side-by-side comparison</summary>
+    public static string DiffSideBySideComparisonName => Catalog.Get(nameof(DiffSideBySideComparisonName));
+
+    /// <summary>Side-by-side comparison</summary>
+    public static string DiffSideBySideComparisonTooltip => Catalog.Get(nameof(DiffSideBySideComparisonTooltip));
+
+    /// <summary>Side-by-side diff lines</summary>
+    public static string DiffSideBySideDiffLinesName => Catalog.Get(nameof(DiffSideBySideDiffLinesName));
+
+    /// <summary>Context new line {line}: {text}</summary>
+    public static string DiffSideContextNewLine(string line, string text) => Catalog.Format(nameof(DiffSideContextNewLine), MessageArgument.Of(line), MessageArgument.Of(text));
+
+    /// <summary>Context old line {line}: {text}</summary>
+    public static string DiffSideContextOldLine(string line, string text) => Catalog.Format(nameof(DiffSideContextOldLine), MessageArgument.Of(line), MessageArgument.Of(text));
+
+    /// <summary>Removed old line {line}: {text}</summary>
+    public static string DiffSideRemovedOldLine(string line, string text) => Catalog.Format(nameof(DiffSideRemovedOldLine), MessageArgument.Of(line), MessageArgument.Of(text));
+
+    /// <summary>Stage Selection</summary>
+    public static string DiffStageSelectionButton => Catalog.Get(nameof(DiffStageSelectionButton));
+
+    /// <summary>Truncated</summary>
+    public static string DiffTruncatedChip => Catalog.Get(nameof(DiffTruncatedChip));
+
+    /// <summary>Unstage Selection</summary>
+    public static string DiffUnstageSelectionButton => Catalog.Get(nameof(DiffUnstageSelectionButton));
+
+    /// <summary>View</summary>
+    public static string DiffViewLabel => Catalog.Get(nameof(DiffViewLabel));
+
+    /// <summary>View</summary>
+    public static string DiffViewName => Catalog.Get(nameof(DiffViewName));
+
+    /// <summary>Wrap Lines</summary>
+    public static string DiffWrapLinesMenu => Catalog.Get(nameof(DiffWrapLinesMenu));
 
     /// <summary>{count, plural, one {Discard Change} other {Discard Changes}}</summary>
     public static string DiscardChangesButton(long count) => Catalog.Format(nameof(DiscardChangesButton), MessageArgument.Of(count));
@@ -24,6 +843,264 @@ public static partial class GitText
 
     /// <summary>{count, plural, one {Discard This Change?} other {Discard # Changes?}}</summary>
     public static string DiscardChangesHeading(long count) => Catalog.Format(nameof(DiscardChangesHeading), MessageArgument.Of(count));
+
+    /// <summary>Asura couldn't restore the commit message you were writing.</summary>
+    public static string DraftRestoreFailed => Catalog.Get(nameof(DraftRestoreFailed));
+
+    /// <summary>Your commit message is still in this panel, but Asura couldn't save a copy of it. Commit or copy it before you close the panel.</summary>
+    public static string DraftSaveFailed => Catalog.Get(nameof(DraftSaveFailed));
+
+    /// <summary>Edit Remote</summary>
+    public static string EditRemoteTitle => Catalog.Get(nameof(EditRemoteTitle));
+
+    /// <summary>Enter a command name, such as git, or a full path.</summary>
+    public static string ExecutableEmpty => Catalog.Get(nameof(ExecutableEmpty));
+
+    /// <summary>Enter a command name or path. It can't start with a hyphen.</summary>
+    public static string ExecutableHyphen => Catalog.Get(nameof(ExecutableHyphen));
+
+    /// <summary>Enter a command name or path on one line.</summary>
+    public static string ExecutableLineBreak => Catalog.Get(nameof(ExecutableLineBreak));
+
+    /// <summary>Prune deleted remote branches</summary>
+    public static string FetchPruneOption => Catalog.Get(nameof(FetchPruneOption));
+
+    /// <summary>Show History</summary>
+    public static string FileHistoryAction => Catalog.Get(nameof(FileHistoryAction));
+
+    /// <summary>Binary file. Use image comparison or save this revision.</summary>
+    public static string FileHistoryBinary => Catalog.Get(nameof(FileHistoryBinary));
+
+    /// <summary>Blame</summary>
+    public static string FileHistoryBlameName => Catalog.Get(nameof(FileHistoryBlameName));
+
+    /// <summary>Blame</summary>
+    public static string FileHistoryBlameSegment => Catalog.Get(nameof(FileHistoryBlameSegment));
+
+    /// <summary>Blame</summary>
+    public static string FileHistoryBlameTab => Catalog.Get(nameof(FileHistoryBlameTab));
+
+    /// <summary>Changes</summary>
+    public static string FileHistoryChangesName => Catalog.Get(nameof(FileHistoryChangesName));
+
+    /// <summary>Changes</summary>
+    public static string FileHistoryChangesSegment => Catalog.Get(nameof(FileHistoryChangesSegment));
+
+    /// <summary>Changes</summary>
+    public static string FileHistoryChangesTab => Catalog.Get(nameof(FileHistoryChangesTab));
+
+    /// <summary>Copy Patch</summary>
+    public static string FileHistoryCopyPatchButton => Catalog.Get(nameof(FileHistoryCopyPatchButton));
+
+    /// <summary>File History</summary>
+    public static string FileHistoryFileHistoryTitle => Catalog.Get(nameof(FileHistoryFileHistoryTitle));
+
+    /// <summary>File</summary>
+    public static string FileHistoryFileName => Catalog.Get(nameof(FileHistoryFileName));
+
+    /// <summary>File revisions</summary>
+    public static string FileHistoryFileRevisionsName => Catalog.Get(nameof(FileHistoryFileRevisionsName));
+
+    /// <summary>File</summary>
+    public static string FileHistoryFileSegment => Catalog.Get(nameof(FileHistoryFileSegment));
+
+    /// <summary>File</summary>
+    public static string FileHistoryFileTab => Catalog.Get(nameof(FileHistoryFileTab));
+
+    /// <summary>Folder history. Select a file in the Git tree to inspect its recorded content or blame.</summary>
+    public static string FileHistoryFolder => Catalog.Get(nameof(FileHistoryFolder));
+
+    /// <summary>Follow one tracked file through renames.</summary>
+    public static string FileHistoryFormDetail => Catalog.Get(nameof(FileHistoryFormDetail));
+
+    /// <summary>File History</summary>
+    public static string FileHistoryFormTitle => Catalog.Get(nameof(FileHistoryFormTitle));
+
+    /// <summary>History of Selected Lines…</summary>
+    public static string FileHistoryHistoryOfSelectedLinesButton => Catalog.Get(nameof(FileHistoryHistoryOfSelectedLinesButton));
+
+    /// <summary>Line attribution</summary>
+    public static string FileHistoryLineAttributionName => Catalog.Get(nameof(FileHistoryLineAttributionName));
+
+    /// <summary>Load More Revisions</summary>
+    public static string FileHistoryLoadMoreRevisionsButton => Catalog.Get(nameof(FileHistoryLoadMoreRevisionsButton));
+
+    /// <summary>Open responsible commit</summary>
+    public static string FileHistoryOpenResponsibleCommitName => Catalog.Get(nameof(FileHistoryOpenResponsibleCommitName));
+
+    /// <summary>Revision view</summary>
+    public static string FileHistoryRevisionViewName => Catalog.Get(nameof(FileHistoryRevisionViewName));
+
+    /// <summary>Save Revision…</summary>
+    public static string FileHistorySaveRevisionButton => Catalog.Get(nameof(FileHistorySaveRevisionButton));
+
+    /// <summary>Show Commit in Panel</summary>
+    public static string FileHistoryShowCommitInPanelButton => Catalog.Get(nameof(FileHistoryShowCommitInPanelButton));
+
+    /// <summary>File history starting revision</summary>
+    public static string FileHistoryStartingRevisionName => Catalog.Get(nameof(FileHistoryStartingRevisionName));
+
+    /// <summary>Follow revisions, compare changes, and trace lines to their commits.</summary>
+    public static string FileHistorySubtitle => Catalog.Get(nameof(FileHistorySubtitle));
+
+    /// <summary>File path</summary>
+    public static string FilePathField => Catalog.Get(nameof(FilePathField));
+
+    /// <summary>First line</summary>
+    public static string FirstLineField => Catalog.Get(nameof(FirstLineField));
+
+    /// <summary>Choose</summary>
+    public static string FolderPickerChooseButton => Catalog.Get(nameof(FolderPickerChooseButton));
+
+    /// <summary>Folder {path}, collapsed</summary>
+    public static string FolderSummaryCollapsed(string path) => Catalog.Format(nameof(FolderSummaryCollapsed), MessageArgument.Of(path));
+
+    /// <summary>Folder {path}, expanded</summary>
+    public static string FolderSummaryExpanded(string path) => Catalog.Format(nameof(FolderSummaryExpanded), MessageArgument.Of(path));
+
+    /// <summary>Force Push</summary>
+    public static string ForcePushConfirm => Catalog.Get(nameof(ForcePushConfirm));
+
+    /// <summary>{source} replaces the remote branch. Commits on the remote that aren’t in it are dropped from the branch.</summary>
+    public static string ForcePushDetail(string source) => Catalog.Format(nameof(ForcePushDetail), MessageArgument.Of(source));
+
+    /// <summary>Force Push…</summary>
+    public static string ForcePushEllipsisAction => Catalog.Get(nameof(ForcePushEllipsisAction));
+
+    /// <summary>Expected remote revision: {sha}. Git rejects the push if that revision changes.</summary>
+    public static string ForcePushExpectedNotice(string sha) => Catalog.Format(nameof(ForcePushExpectedNotice), MessageArgument.Of(sha));
+
+    /// <summary>Force Push to “{remote}/{branch}”?</summary>
+    public static string ForcePushHeading(string remote, string branch) => Catalog.Format(nameof(ForcePushHeading), MessageArgument.Of(remote), MessageArgument.Of(branch));
+
+    /// <summary>Force with lease needs a destination branch, so the remote revision it expects can be reviewed.</summary>
+    public static string ForcePushNeedsDestination => Catalog.Get(nameof(ForcePushNeedsDestination));
+
+    /// <summary>The branch doesn’t exist on the remote yet. Git rejects the push if it appears before then.</summary>
+    public static string ForcePushNewBranchNotice => Catalog.Get(nameof(ForcePushNewBranchNotice));
+
+    /// <summary>Continue</summary>
+    public static string GitFlowActionContinue => Catalog.Get(nameof(GitFlowActionContinue));
+
+    /// <summary>Discard Finish</summary>
+    public static string GitFlowActionDiscardFinish => Catalog.Get(nameof(GitFlowActionDiscardFinish));
+
+    /// <summary>Finish</summary>
+    public static string GitFlowActionFinish => Catalog.Get(nameof(GitFlowActionFinish));
+
+    /// <summary>{action, select, Initialize {Initialize {topic}?} Start {Start {topic}?} Finish {Finish {topic}?} Publish {Publish {topic}?} CancelFinish {Discard Finish {topic}?} other {Continue {topic}?}}</summary>
+    public static string GitFlowActionHeading(string action, string topic) => Catalog.Format(nameof(GitFlowActionHeading), MessageArgument.Of(action), MessageArgument.Of(topic));
+
+    /// <summary>Initialize</summary>
+    public static string GitFlowActionInitialize => Catalog.Get(nameof(GitFlowActionInitialize));
+
+    /// <summary>Publish</summary>
+    public static string GitFlowActionPublish => Catalog.Get(nameof(GitFlowActionPublish));
+
+    /// <summary>Start</summary>
+    public static string GitFlowActionStart => Catalog.Get(nameof(GitFlowActionStart));
+
+    /// <summary>Branch kind</summary>
+    public static string GitFlowBranchKindField => Catalog.Get(nameof(GitFlowBranchKindField));
+
+    /// <summary>{total, plural, other {{completed, number} of # steps have already completed.}}</summary>
+    public static string GitFlowCompletedSteps(long total, long completed) => Catalog.Format(nameof(GitFlowCompletedSteps), MessageArgument.Of(total), MessageArgument.Of(completed));
+
+    /// <summary>Development branch</summary>
+    public static string GitFlowDevelopBranchField => Catalog.Get(nameof(GitFlowDevelopBranchField));
+
+    /// <summary>{kind, select, Feature {Discard the pending finish of feature “{name}”?} Release {Discard the pending finish of release “{name}”?} Hotfix {Discard the pending finish of hotfix “{name}”?} other {Discard the pending finish of branch “{name}”?}}</summary>
+    public static string GitFlowDiscardPendingHeading(string kind, string name) => Catalog.Format(nameof(GitFlowDiscardPendingHeading), MessageArgument.Of(kind), MessageArgument.Of(name));
+
+    /// <summary>This discards the saved finish plan. Completed merges and tags remain. Abort any active Git operation separately.</summary>
+    public static string GitFlowDiscardPendingNotice => Catalog.Get(nameof(GitFlowDiscardPendingNotice));
+
+    /// <summary>Discard Plan</summary>
+    public static string GitFlowDiscardPlanConfirm => Catalog.Get(nameof(GitFlowDiscardPlanConfirm));
+
+    /// <summary>Feature prefix</summary>
+    public static string GitFlowFeaturePrefixField => Catalog.Get(nameof(GitFlowFeaturePrefixField));
+
+    /// <summary>Finish merges feature branches into develop. Release/hotfix finish also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before proceeding.</summary>
+    public static string GitFlowFormDetail => Catalog.Get(nameof(GitFlowFormDetail));
+
+    /// <summary>{action, select, Initialize {Git Flow · Initialize} Start {Git Flow · Start} Finish {Git Flow · Finish} Publish {Git Flow · Publish} CancelFinish {Git Flow · Discard Finish} other {Git Flow · Continue}}</summary>
+    public static string GitFlowFormTitle(string action) => Catalog.Format(nameof(GitFlowFormTitle), MessageArgument.Of(action));
+
+    /// <summary>Hotfix prefix</summary>
+    public static string GitFlowHotfixPrefixField => Catalog.Get(nameof(GitFlowHotfixPrefixField));
+
+    /// <summary>Feature</summary>
+    public static string GitFlowKindFeature => Catalog.Get(nameof(GitFlowKindFeature));
+
+    /// <summary>Hotfix</summary>
+    public static string GitFlowKindHotfix => Catalog.Get(nameof(GitFlowKindHotfix));
+
+    /// <summary>Release</summary>
+    public static string GitFlowKindRelease => Catalog.Get(nameof(GitFlowKindRelease));
+
+    /// <summary>Main branch</summary>
+    public static string GitFlowMainBranchField => Catalog.Get(nameof(GitFlowMainBranchField));
+
+    /// <summary>Name / version</summary>
+    public static string GitFlowNameField => Catalog.Get(nameof(GitFlowNameField));
+
+    /// <summary>{kind, select, Feature {Git Flow finish · Feature {name} · {completed}/{total} steps complete} Release {Git Flow finish · Release {name} · {completed}/{total} steps complete} Hotfix {Git Flow finish · Hotfix {name} · {completed}/{total} steps complete} other {Git Flow finish · {identifier} {name} · {completed}/{total} steps complete}}</summary>
+    public static string GitFlowPendingLabel(string kind, string name, string completed, string total, string identifier) => Catalog.Format(nameof(GitFlowPendingLabel), MessageArgument.Of(kind), MessageArgument.Of(name), MessageArgument.Of(completed), MessageArgument.Of(total), MessageArgument.Of(identifier));
+
+    /// <summary>The Git Flow finish couldn’t be read</summary>
+    public static string GitFlowPendingReadFailed => Catalog.Get(nameof(GitFlowPendingReadFailed));
+
+    /// <summary>
+    /// Repository: {path}<br/>
+    /// Git Flow stops on failure. Resolve and continue an active merge before resuming this saved plan.<br/>
+    /// </summary>
+    public static string GitFlowPreviewNotice(string path) => Catalog.Format(nameof(GitFlowPreviewNotice), MessageArgument.Of(path));
+
+    /// <summary>Release prefix</summary>
+    public static string GitFlowReleasePrefixField => Catalog.Get(nameof(GitFlowReleasePrefixField));
+
+    /// <summary>Publish remote</summary>
+    public static string GitFlowRemoteField => Catalog.Get(nameof(GitFlowRemoteField));
+
+    /// <summary>Resume Finish</summary>
+    public static string GitFlowResumeFinishConfirm => Catalog.Get(nameof(GitFlowResumeFinishConfirm));
+
+    /// <summary>{kind, select, Feature {Resume finishing feature “{name}”?} Release {Resume finishing release “{name}”?} Hotfix {Resume finishing hotfix “{name}”?} other {Resume finishing branch “{name}”?}}</summary>
+    public static string GitFlowResumeHeading(string kind, string name) => Catalog.Format(nameof(GitFlowResumeHeading), MessageArgument.Of(kind), MessageArgument.Of(name));
+
+    /// <summary>Review Steps…</summary>
+    public static string GitFlowReviewAction => Catalog.Get(nameof(GitFlowReviewAction));
+
+    /// <summary>Reviewed source: {revision}</summary>
+    public static string GitFlowReviewedSource(string revision) => Catalog.Format(nameof(GitFlowReviewedSource), MessageArgument.Of(revision));
+
+    /// <summary>Check out {branch}</summary>
+    public static string GitFlowStepCheckOut(string branch) => Catalog.Format(nameof(GitFlowStepCheckOut), MessageArgument.Of(branch));
+
+    /// <summary>Completed · {step}</summary>
+    public static string GitFlowStepCompleted(string step) => Catalog.Format(nameof(GitFlowStepCompleted), MessageArgument.Of(step));
+
+    /// <summary>Configure Git Flow: main {main}, development {develop}</summary>
+    public static string GitFlowStepConfigure(string main, string develop) => Catalog.Format(nameof(GitFlowStepConfigure), MessageArgument.Of(main), MessageArgument.Of(develop));
+
+    /// <summary>Create {develop} from {main} if absent</summary>
+    public static string GitFlowStepCreateDevelop(string develop, string main) => Catalog.Format(nameof(GitFlowStepCreateDevelop), MessageArgument.Of(develop), MessageArgument.Of(main));
+
+    /// <summary>Create and check out {topic} from {start}</summary>
+    public static string GitFlowStepCreateTopic(string topic, string start) => Catalog.Format(nameof(GitFlowStepCreateTopic), MessageArgument.Of(topic), MessageArgument.Of(start));
+
+    /// <summary>Delete local branch {topic}</summary>
+    public static string GitFlowStepDeleteBranch(string topic) => Catalog.Format(nameof(GitFlowStepDeleteBranch), MessageArgument.Of(topic));
+
+    /// <summary>Merge {topic} into {branch} with a merge commit</summary>
+    public static string GitFlowStepMerge(string topic, string branch) => Catalog.Format(nameof(GitFlowStepMerge), MessageArgument.Of(topic), MessageArgument.Of(branch));
+
+    /// <summary>Push {topic} to {remote} and set its upstream</summary>
+    public static string GitFlowStepPublish(string topic, string remote) => Catalog.Format(nameof(GitFlowStepPublish), MessageArgument.Of(topic), MessageArgument.Of(remote));
+
+    /// <summary>Create annotated tag {name} at the completed main merge</summary>
+    public static string GitFlowStepTag(string name) => Catalog.Format(nameof(GitFlowStepTag), MessageArgument.Of(name));
 
     /// <summary>GitHub</summary>
     public static string GitHostingProviderGitHub => Catalog.Get(nameof(GitHostingProviderGitHub));
@@ -49,12 +1126,2036 @@ public static partial class GitText
     /// <summary>Squash</summary>
     public static string GitRebaseActionSquash => Catalog.Get(nameof(GitRebaseActionSquash));
 
+    /// <summary>This action applies to the current checkout, {branch}. Conflicts remain available in the panel for resolution.</summary>
+    public static string HistoryActionNotice(string branch) => Catalog.Format(nameof(HistoryActionNotice), MessageArgument.Of(branch));
+
+    /// <summary>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commits?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commits?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commits?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commits?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commits?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commits?}}}}</summary>
+    public static string HistoryConfirmHeading(string action, long count, string sha) => Catalog.Format(nameof(HistoryConfirmHeading), MessageArgument.Of(action), MessageArgument.Of(count), MessageArgument.Of(sha));
+
+    /// <summary>{action, select, SoftReset {Soft Reset} MixedReset {Mixed Reset} HardReset {Hard Reset} CherryPick {Cherry-Pick} Checkout {Check Out} other {Revert}}</summary>
+    public static string HistoryConfirmVerb(string action) => Catalog.Format(nameof(HistoryConfirmVerb), MessageArgument.Of(action));
+
+    /// <summary>Account removed from Asura.</summary>
+    public static string HostingAccountRemoved => Catalog.Get(nameof(HostingAccountRemoved));
+
+    /// <summary>Clone Repository…</summary>
+    public static string HostingCloneRepositoryButton => Catalog.Get(nameof(HostingCloneRepositoryButton));
+
+    /// <summary>Clone {name}</summary>
+    public static string HostingCloneTitle(string name) => Catalog.Format(nameof(HostingCloneTitle), MessageArgument.Of(name));
+
+    /// <summary>Enter the provider's HTTPS API base URL.</summary>
+    public static string HostingEnterApiAddress => Catalog.Get(nameof(HostingEnterApiAddress));
+
+    /// <summary>Filter hosting repositories</summary>
+    public static string HostingFilterHostingRepositoriesName => Catalog.Get(nameof(HostingFilterHostingRepositoriesName));
+
+    /// <summary>Filter repositories</summary>
+    public static string HostingFilterRepositoriesWatermark => Catalog.Get(nameof(HostingFilterRepositoriesWatermark));
+
+    /// <summary>Hosting account</summary>
+    public static string HostingHostingAccountName => Catalog.Get(nameof(HostingHostingAccountName));
+
+    /// <summary>Hosting provider</summary>
+    public static string HostingHostingProviderName => Catalog.Get(nameof(HostingHostingProviderName));
+
+    /// <summary>Hosting repositories</summary>
+    public static string HostingHostingRepositoriesName => Catalog.Get(nameof(HostingHostingRepositoriesName));
+
+    /// <summary>Choose Load Repositories to list this account’s repositories.</summary>
+    public static string HostingLoadHint => Catalog.Get(nameof(HostingLoadHint));
+
+    /// <summary>Load More</summary>
+    public static string HostingLoadMoreButton => Catalog.Get(nameof(HostingLoadMoreButton));
+
+    /// <summary>Load Repositories</summary>
+    public static string HostingLoadRepositoriesButton => Catalog.Get(nameof(HostingLoadRepositoriesButton));
+
+    /// <summary>Choose Load Repositories to list this account’s starred repositories.</summary>
+    public static string HostingLoadStarredHint => Catalog.Get(nameof(HostingLoadStarredHint));
+
+    /// <summary>No repositories match “{filter}”.</summary>
+    public static string HostingNoMatches(string filter) => Catalog.Format(nameof(HostingNoMatches), MessageArgument.Of(filter));
+
+    /// <summary>This account has no repositories.</summary>
+    public static string HostingNoRepositories => Catalog.Get(nameof(HostingNoRepositories));
+
+    /// <summary>This account hasn’t starred any repositories.</summary>
+    public static string HostingNoStarred => Catalog.Get(nameof(HostingNoStarred));
+
+    /// <summary>Private</summary>
+    public static string HostingPrivateLabel => Catalog.Get(nameof(HostingPrivateLabel));
+
+    /// <summary>Provider API base URL</summary>
+    public static string HostingProviderAPIBaseURLName => Catalog.Get(nameof(HostingProviderAPIBaseURLName));
+
+    /// <summary>Remove Account…</summary>
+    public static string HostingRemoveAccountButton => Catalog.Get(nameof(HostingRemoveAccountButton));
+
+    /// <summary>Remove Account</summary>
+    public static string HostingRemoveAccountConfirm => Catalog.Get(nameof(HostingRemoveAccountConfirm));
+
+    /// <summary>Asura forgets this {provider} account and deletes its token from {store}.</summary>
+    public static string HostingRemoveAccountDetail(string provider, string store) => Catalog.Format(nameof(HostingRemoveAccountDetail), MessageArgument.Of(provider), MessageArgument.Of(store));
+
+    /// <summary>Remove “{username}” from Asura?</summary>
+    public static string HostingRemoveAccountHeading(string username) => Catalog.Format(nameof(HostingRemoveAccountHeading), MessageArgument.Of(username));
+
+    /// <summary>The account on the host isn’t changed. Sign in again to add it back.</summary>
+    public static string HostingRemoveAccountNotice => Catalog.Get(nameof(HostingRemoveAccountNotice));
+
+    /// <summary>{repositories} · more available</summary>
+    public static string HostingRepositoriesMoreAvailable(string repositories) => Catalog.Format(nameof(HostingRepositoriesMoreAvailable), MessageArgument.Of(repositories));
+
+    /// <summary>Repository request canceled or timed out.</summary>
+    public static string HostingRequestCanceled => Catalog.Get(nameof(HostingRequestCanceled));
+
+    /// <summary>Saved hosting account</summary>
+    public static string HostingSavedHostingAccountWatermark => Catalog.Get(nameof(HostingSavedHostingAccountWatermark));
+
+    /// <summary>Sign In…</summary>
+    public static string HostingSignInButton => Catalog.Get(nameof(HostingSignInButton));
+
+    /// <summary>Sign in to a hosting account to list its repositories.</summary>
+    public static string HostingSignInHint => Catalog.Get(nameof(HostingSignInHint));
+
+    /// <summary>Starred only</summary>
+    public static string HostingStarredOnlyOption => Catalog.Get(nameof(HostingStarredOnlyOption));
+
+    /// <summary>Browse your account’s repositories and starred projects. Credentials stay in {store}, and requests use the connection’s network route.</summary>
+    public static string HostingSubtitle(string store) => Catalog.Format(nameof(HostingSubtitle), MessageArgument.Of(store));
+
+    /// <summary>Hosting Accounts and Repositories</summary>
+    public static string HostingTitle => Catalog.Get(nameof(HostingTitle));
+
+    /// <summary>These are the Git settings in effect, including global values. Repository overrides apply only to this repository. If signing fails, your commit message is kept.</summary>
+    public static string IdentityFormDetail => Catalog.Get(nameof(IdentityFormDetail));
+
+    /// <summary>Repository Identity and Signing</summary>
+    public static string IdentityFormTitle => Catalog.Get(nameof(IdentityFormTitle));
+
+    /// <summary>Inherit Global Settings</summary>
+    public static string IdentityInheritGlobal => Catalog.Get(nameof(IdentityInheritGlobal));
+
+    /// <summary>Repository Overrides</summary>
+    public static string IdentityRepositoryOverrides => Catalog.Get(nameof(IdentityRepositoryOverrides));
+
+    /// <summary>Settings source</summary>
+    public static string IdentitySourceField => Catalog.Get(nameof(IdentitySourceField));
+
+    /// <summary>Add to .gitignore</summary>
+    public static string IgnoreFilesAction => Catalog.Get(nameof(IgnoreFilesAction));
+
+    /// <summary>Append this pattern to .gitignore. Already tracked files remain tracked.</summary>
+    public static string IgnoreFilesFormDetail => Catalog.Get(nameof(IgnoreFilesFormDetail));
+
+    /// <summary>Ignore Working Files</summary>
+    public static string IgnoreFilesFormTitle => Catalog.Get(nameof(IgnoreFilesFormTitle));
+
+    /// <summary>Ignore pattern</summary>
+    public static string IgnorePatternField => Catalog.Get(nameof(IgnorePatternField));
+
+    /// <summary>Changed pixels in the displayed preview, including transparency</summary>
+    public static string ImageDiffChangedPixels => Catalog.Get(nameof(ImageDiffChangedPixels));
+
+    /// <summary>Comparing preview pixels…</summary>
+    public static string ImageDiffComparing => Catalog.Get(nameof(ImageDiffComparing));
+
+    /// <summary>Pixel comparison requires matching dimensions and at most four million pixels.</summary>
+    public static string ImageDiffComparisonUnavailable => Catalog.Get(nameof(ImageDiffComparisonUnavailable));
+
+    /// <summary>{width} × {height}, {bytes, plural, other {# bytes}} · {format}</summary>
+    public static string ImageDiffDescription(string width, string height, long bytes, string format) => Catalog.Format(nameof(ImageDiffDescription), MessageArgument.Of(width), MessageArgument.Of(height), MessageArgument.Of(bytes), MessageArgument.Of(format));
+
+    /// <summary>Download LFS Objects</summary>
+    public static string ImageDiffDownloadLFSObjectsButton => Catalog.Get(nameof(ImageDiffDownloadLFSObjectsButton));
+
+    /// <summary>image</summary>
+    public static string ImageDiffFormatFallback => Catalog.Get(nameof(ImageDiffFormatFallback));
+
+    /// <summary>Image comparison mode</summary>
+    public static string ImageDiffImageComparisonModeName => Catalog.Get(nameof(ImageDiffImageComparisonModeName));
+
+    /// <summary>Image overlay opacity</summary>
+    public static string ImageDiffImageOverlayOpacityName => Catalog.Get(nameof(ImageDiffImageOverlayOpacityName));
+
+    /// <summary>Image zoom</summary>
+    public static string ImageDiffImageZoomName => Catalog.Get(nameof(ImageDiffImageZoomName));
+
+    /// <summary>Before: {before} · After: {after}</summary>
+    public static string ImageDiffInfo(string before, string after) => Catalog.Format(nameof(ImageDiffInfo), MessageArgument.Of(before), MessageArgument.Of(after));
+
+    /// <summary>in Git LFS, not downloaded</summary>
+    public static string ImageDiffLfsPointer => Catalog.Get(nameof(ImageDiffLfsPointer));
+
+    /// <summary>Onion Skin</summary>
+    public static string ImageDiffModeOnionSkin => Catalog.Get(nameof(ImageDiffModeOnionSkin));
+
+    /// <summary>Pixel Difference</summary>
+    public static string ImageDiffModePixelDifference => Catalog.Get(nameof(ImageDiffModePixelDifference));
+
+    /// <summary>Side by Side</summary>
+    public static string ImageDiffModeSideBySide => Catalog.Get(nameof(ImageDiffModeSideBySide));
+
+    /// <summary>Swipe</summary>
+    public static string ImageDiffModeSwipe => Catalog.Get(nameof(ImageDiffModeSwipe));
+
+    /// <summary>too large to preview, or not a supported image</summary>
+    public static string ImageDiffNoPreview => Catalog.Get(nameof(ImageDiffNoPreview));
+
+    /// <summary>none</summary>
+    public static string ImageDiffNone => Catalog.Get(nameof(ImageDiffNone));
+
+    /// <summary>This file can’t be shown as an image. If it’s stored in Git LFS, download it with Tools › Git LFS › Download Checkout Objects.</summary>
+    public static string ImageDiffUnreadable => Catalog.Get(nameof(ImageDiffUnreadable));
+
+    /// <summary>Incoming revision</summary>
+    public static string IncomingRevisionField => Catalog.Get(nameof(IncomingRevisionField));
+
+    /// <summary>Initialize</summary>
+    public static string InitAction => Catalog.Get(nameof(InitAction));
+
+    /// <summary>Choose a Folder to Initialize</summary>
+    public static string InitChooseFolderTitle => Catalog.Get(nameof(InitChooseFolderTitle));
+
+    /// <summary>Initialize Repository</summary>
+    public static string InitFormTitle => Catalog.Get(nameof(InitFormTitle));
+
+    /// <summary>Initial branch</summary>
+    public static string InitialBranchField => Catalog.Get(nameof(InitialBranchField));
+
+    /// <summary>Git action not started</summary>
+    public static string IssueActionNotStarted => Catalog.Get(nameof(IssueActionNotStarted));
+
+    /// <summary>Couldn't browse repositories</summary>
+    public static string IssueBrowseRepositories => Catalog.Get(nameof(IssueBrowseRepositories));
+
+    /// <summary>Choose lines</summary>
+    public static string IssueChooseLines => Catalog.Get(nameof(IssueChooseLines));
+
+    /// <summary>Repository cloned, but the credentials couldn't be saved</summary>
+    public static string IssueCloneCredentialsNotSaved => Catalog.Get(nameof(IssueCloneCredentialsNotSaved));
+
+    /// <summary>Couldn't clone repository</summary>
+    public static string IssueCloneRepository => Catalog.Get(nameof(IssueCloneRepository));
+
+    /// <summary>Commit saved; push failed</summary>
+    public static string IssueCommitSavedPushFailed => Catalog.Get(nameof(IssueCommitSavedPushFailed));
+
+    /// <summary>Couldn't compare revisions</summary>
+    public static string IssueCompareRevisions => Catalog.Get(nameof(IssueCompareRevisions));
+
+    /// <summary>Couldn't create repository</summary>
+    public static string IssueCreateRepository => Catalog.Get(nameof(IssueCreateRepository));
+
+    /// <summary>Draft storage unavailable</summary>
+    public static string IssueDraftStorage => Catalog.Get(nameof(IssueDraftStorage));
+
+    /// <summary>Couldn't export stash</summary>
+    public static string IssueExportStash => Catalog.Get(nameof(IssueExportStash));
+
+    /// <summary>Couldn't find commit</summary>
+    public static string IssueFindCommit => Catalog.Get(nameof(IssueFindCommit));
+
+    /// <summary>Git unavailable</summary>
+    public static string IssueGitUnavailable => Catalog.Get(nameof(IssueGitUnavailable));
+
+    /// <summary>Couldn't initialize repository</summary>
+    public static string IssueInitializeRepository => Catalog.Get(nameof(IssueInitializeRepository));
+
+    /// <summary>Couldn't inspect stash</summary>
+    public static string IssueInspectStash => Catalog.Get(nameof(IssueInspectStash));
+
+    /// <summary>Couldn't open repository</summary>
+    public static string IssueOpenRepository => Catalog.Get(nameof(IssueOpenRepository));
+
+    /// <summary>Git operation canceled</summary>
+    public static string IssueOperationCanceled => Catalog.Get(nameof(IssueOperationCanceled));
+
+    /// <summary>Operation canceled. The repository has been refreshed; inspect its state before retrying.</summary>
+    public static string IssueOperationCanceledDetail => Catalog.Get(nameof(IssueOperationCanceledDetail));
+
+    /// <summary>Git operation failed</summary>
+    public static string IssueOperationFailed => Catalog.Get(nameof(IssueOperationFailed));
+
+    /// <summary>Patch is incomplete</summary>
+    public static string IssuePatchIncomplete => Catalog.Get(nameof(IssuePatchIncomplete));
+
+    /// <summary>Couldn't plan rebase</summary>
+    public static string IssuePlanRebase => Catalog.Get(nameof(IssuePlanRebase));
+
+    /// <summary>Can't prepare rebase</summary>
+    public static string IssuePrepareRebase => Catalog.Get(nameof(IssuePrepareRebase));
+
+    /// <summary>Couldn't read commit</summary>
+    public static string IssueReadCommit => Catalog.Get(nameof(IssueReadCommit));
+
+    /// <summary>Couldn't read conflict</summary>
+    public static string IssueReadConflict => Catalog.Get(nameof(IssueReadConflict));
+
+    /// <summary>Couldn't read diff</summary>
+    public static string IssueReadDiff => Catalog.Get(nameof(IssueReadDiff));
+
+    /// <summary>Couldn't read file</summary>
+    public static string IssueReadFile => Catalog.Get(nameof(IssueReadFile));
+
+    /// <summary>Couldn't read Git Flow settings</summary>
+    public static string IssueReadGitFlowSettings => Catalog.Get(nameof(IssueReadGitFlowSettings));
+
+    /// <summary>Couldn't read history</summary>
+    public static string IssueReadHistory => Catalog.Get(nameof(IssueReadHistory));
+
+    /// <summary>Couldn't read Git identity</summary>
+    public static string IssueReadIdentity => Catalog.Get(nameof(IssueReadIdentity));
+
+    /// <summary>Couldn't read operation state</summary>
+    public static string IssueReadOperationState => Catalog.Get(nameof(IssueReadOperationState));
+
+    /// <summary>Couldn't read patch</summary>
+    public static string IssueReadPatch => Catalog.Get(nameof(IssueReadPatch));
+
+    /// <summary>Couldn't read rebase HEAD</summary>
+    public static string IssueReadRebaseHead => Catalog.Get(nameof(IssueReadRebaseHead));
+
+    /// <summary>Couldn't read rebase commit message</summary>
+    public static string IssueReadRebaseMessage => Catalog.Get(nameof(IssueReadRebaseMessage));
+
+    /// <summary>Couldn't read rebase range</summary>
+    public static string IssueReadRebaseRange => Catalog.Get(nameof(IssueReadRebaseRange));
+
+    /// <summary>Couldn't read reflog</summary>
+    public static string IssueReadReflog => Catalog.Get(nameof(IssueReadReflog));
+
+    /// <summary>Couldn't read staged changes</summary>
+    public static string IssueReadStagedChanges => Catalog.Get(nameof(IssueReadStagedChanges));
+
+    /// <summary>Couldn't read statistics</summary>
+    public static string IssueReadStatistics => Catalog.Get(nameof(IssueReadStatistics));
+
+    /// <summary>Couldn't read tree</summary>
+    public static string IssueReadTree => Catalog.Get(nameof(IssueReadTree));
+
+    /// <summary>Recent repositories unavailable</summary>
+    public static string IssueRecentRepositories => Catalog.Get(nameof(IssueRecentRepositories));
+
+    /// <summary>Repository creation canceled</summary>
+    public static string IssueRepositoryCreationCanceled => Catalog.Get(nameof(IssueRepositoryCreationCanceled));
+
+    /// <summary>Couldn't search history</summary>
+    public static string IssueSearchHistory => Catalog.Get(nameof(IssueSearchHistory));
+
+    /// <summary>Staged diff is too large</summary>
+    public static string IssueStagedDiffTooLarge => Catalog.Get(nameof(IssueStagedDiffTooLarge));
+
+    /// <summary>This stash has no new-file revision</summary>
+    public static string IssueStashNoNewFiles => Catalog.Get(nameof(IssueStashNoNewFiles));
+
+    /// <summary>Couldn't trust repository</summary>
+    public static string IssueTrustRepository => Catalog.Get(nameof(IssueTrustRepository));
+
+    /// <summary>Last line</summary>
+    public static string LastLineField => Catalog.Get(nameof(LastLineField));
+
+    /// <summary>Changed Files</summary>
+    public static string LfsChangedFilesSegment => Catalog.Get(nameof(LfsChangedFilesSegment));
+
+    /// <summary>Changed LFS files</summary>
+    public static string LfsChangedLFSFilesName => Catalog.Get(nameof(LfsChangedLFSFilesName));
+
+    /// <summary>Changed LFS Files</summary>
+    public static string LfsChangedLFSFilesTab => Catalog.Get(nameof(LfsChangedLFSFilesTab));
+
+    /// <summary>Enter the file path to lock.</summary>
+    public static string LfsEnterPath => Catalog.Get(nameof(LfsEnterPath));
+
+    /// <summary>File path to lock</summary>
+    public static string LfsFilePathToLockName => Catalog.Get(nameof(LfsFilePathToLockName));
+
+    /// <summary>File path to lock</summary>
+    public static string LfsFilePathToLockWatermark => Catalog.Get(nameof(LfsFilePathToLockWatermark));
+
+    /// <summary>Force Unlock</summary>
+    public static string LfsForceUnlockConfirm => Catalog.Get(nameof(LfsForceUnlockConfirm));
+
+    /// <summary>
+    /// Owner: {owner}<br/>
+    /// Lock ID: {id}<br/>
+    /// Remote: {remote}<br/>
+    /// </summary>
+    public static string LfsForceUnlockDetail(string owner, string id, string remote) => Catalog.Format(nameof(LfsForceUnlockDetail), MessageArgument.Of(owner), MessageArgument.Of(id), MessageArgument.Of(remote));
+
+    /// <summary>Force Unlock “{path}”?</summary>
+    public static string LfsForceUnlockHeading(string path) => Catalog.Format(nameof(LfsForceUnlockHeading), MessageArgument.Of(path));
+
+    /// <summary>This removes the lock even when another account owns it, and that person's work on the file is no longer protected.</summary>
+    public static string LfsForceUnlockNotice => Catalog.Get(nameof(LfsForceUnlockNotice));
+
+    /// <summary>Force Unlock Selected…</summary>
+    public static string LfsForceUnlockSelectedButton => Catalog.Get(nameof(LfsForceUnlockSelectedButton));
+
+    /// <summary>LFS remote</summary>
+    public static string LfsLFSRemoteName => Catalog.Get(nameof(LfsLFSRemoteName));
+
+    /// <summary>LFS status and pending uploads</summary>
+    public static string LfsLFSStatusAndPendingUploadsName => Catalog.Get(nameof(LfsLFSStatusAndPendingUploadsName));
+
+    /// <summary>LFS view</summary>
+    public static string LfsLFSViewName => Catalog.Get(nameof(LfsLFSViewName));
+
+    /// <summary>The lock couldn’t be changed. Refresh, then try again.</summary>
+    public static string LfsLockChangeFailed => Catalog.Get(nameof(LfsLockChangeFailed));
+
+    /// <summary>Lock File</summary>
+    public static string LfsLockFileButton => Catalog.Get(nameof(LfsLockFileButton));
+
+    /// <summary>Lock ID {id}</summary>
+    public static string LfsLockIdTooltip(string id) => Catalog.Format(nameof(LfsLockIdTooltip), MessageArgument.Of(id));
+
+    /// <summary>Another account’s lock</summary>
+    public static string LfsLockOther => Catalog.Get(nameof(LfsLockOther));
+
+    /// <summary>Owner unknown</summary>
+    public static string LfsLockOwnerUnknown => Catalog.Get(nameof(LfsLockOwnerUnknown));
+
+    /// <summary>Your lock</summary>
+    public static string LfsLockYours => Catalog.Get(nameof(LfsLockYours));
+
+    /// <summary>Locks</summary>
+    public static string LfsLocksName => Catalog.Get(nameof(LfsLocksName));
+
+    /// <summary>Locks</summary>
+    public static string LfsLocksSegment => Catalog.Get(nameof(LfsLocksSegment));
+
+    /// <summary>Locks</summary>
+    public static string LfsLocksTab => Catalog.Get(nameof(LfsLocksTab));
+
+    /// <summary>No locks on this remote.</summary>
+    public static string LfsNoLocks => Catalog.Get(nameof(LfsNoLocks));
+
+    /// <summary>Pending uploads and summary</summary>
+    public static string LfsPendingUploadsAndSummaryName => Catalog.Get(nameof(LfsPendingUploadsAndSummaryName));
+
+    /// <summary>Pending Uploads and Summary</summary>
+    public static string LfsPendingUploadsAndSummaryTab => Catalog.Get(nameof(LfsPendingUploadsAndSummaryTab));
+
+    /// <summary>Locks are verified against the remote. Ordinary unlock is available only for locks owned by your account.</summary>
+    public static string LfsSubtitle => Catalog.Get(nameof(LfsSubtitle));
+
+    /// <summary>Summary</summary>
+    public static string LfsSummarySegment => Catalog.Get(nameof(LfsSummarySegment));
+
+    /// <summary>Git LFS</summary>
+    public static string LfsTitle => Catalog.Get(nameof(LfsTitle));
+
+    /// <summary>Unlock Selected</summary>
+    public static string LfsUnlockSelectedButton => Catalog.Get(nameof(LfsUnlockSelectedButton));
+
+    /// <summary>Verified LFS locks</summary>
+    public static string LfsVerifiedLFSLocksName => Catalog.Get(nameof(LfsVerifiedLFSLocksName));
+
+    /// <summary>Trace these lines in {path} from the selected revision.</summary>
+    public static string LineHistoryFormDetail(string path) => Catalog.Format(nameof(LineHistoryFormDetail), MessageArgument.Of(path));
+
+    /// <summary>Line History</summary>
+    public static string LineHistoryFormTitle => Catalog.Get(nameof(LineHistoryFormTitle));
+
+    /// <summary>Enter a line number of 1 or more.</summary>
+    public static string LineNumberTooSmall => Catalog.Get(nameof(LineNumberTooSmall));
+
+    /// <summary>Enter the path of a file in the repository.</summary>
+    public static string LineRangePathEmpty => Catalog.Get(nameof(LineRangePathEmpty));
+
+    /// <summary>Enter the file’s path inside the repository, such as src/app.cs.</summary>
+    public static string LineRangePathOutside => Catalog.Get(nameof(LineRangePathOutside));
+
+    /// <summary>Enter a last line at or after the first line.</summary>
+    public static string LineRangeReversed => Catalog.Get(nameof(LineRangeReversed));
+
+    /// <summary>Select changed lines or a hunk header first.</summary>
+    public static string LinesNotSelectedDetail => Catalog.Get(nameof(LinesNotSelectedDetail));
+
+    /// <summary>Local branch</summary>
+    public static string LocalBranchField => Catalog.Get(nameof(LocalBranchField));
+
+    /// <summary>Local</summary>
+    public static string LocalConnectionName => Catalog.Get(nameof(LocalConnectionName));
+
+    /// <summary>Use Parent</summary>
+    public static string MainlineAction => Catalog.Get(nameof(MainlineAction));
+
+    /// <summary>Mainline parent</summary>
+    public static string MainlineField => Catalog.Get(nameof(MainlineField));
+
+    /// <summary>Changes are calculated against this parent of each selected merge commit. Parent 1 follows the branch that received the merge. The selected commits run as one sequence and stop on conflicts.</summary>
+    public static string MainlineFormDetail => Catalog.Get(nameof(MainlineFormDetail));
+
+    /// <summary>Choose Merge Parent</summary>
+    public static string MainlineFormTitle => Catalog.Get(nameof(MainlineFormTitle));
+
+    /// <summary>A root commit and merge commits can’t share a mainline choice. Apply the root commit separately.</summary>
+    public static string MainlineRootCommitDetail => Catalog.Get(nameof(MainlineRootCommitDetail));
+
+    /// <summary>Choose a different commit sequence</summary>
+    public static string MainlineRootCommitTitle => Catalog.Get(nameof(MainlineRootCommitTitle));
+
+    /// <summary>Merge</summary>
+    public static string MergeAction => Catalog.Get(nameof(MergeAction));
+
+    /// <summary>Branch to merge</summary>
+    public static string MergeBranchField => Catalog.Get(nameof(MergeBranchField));
+
+    /// <summary>The merge commits into the current branch and rewrites the working tree. Conflicting files stay in the working set marked as conflicts until they are resolved and committed.</summary>
+    public static string MergeFormDetail => Catalog.Get(nameof(MergeFormDetail));
+
+    /// <summary>Merge into “{branch}”</summary>
+    public static string MergeFormTitle(string branch) => Catalog.Format(nameof(MergeFormTitle), MessageArgument.Of(branch));
+
+    /// <summary>Message</summary>
+    public static string MessageField => Catalog.Get(nameof(MessageField));
+
+    /// <summary>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</summary>
+    public static string NetworkAction(string action) => Catalog.Format(nameof(NetworkAction), MessageArgument.Of(action));
+
+    /// <summary>Repository: {path}. Review the source and destination before continuing.</summary>
+    public static string NetworkFormDetail(string path) => Catalog.Format(nameof(NetworkFormDetail), MessageArgument.Of(path));
+
+    /// <summary>Include tags</summary>
+    public static string NetworkIncludeTagsOption => Catalog.Get(nameof(NetworkIncludeTagsOption));
+
+    /// <summary>The branch is created at HEAD and checked out. Git validates the name.</summary>
+    public static string NewBranchDescription => Catalog.Get(nameof(NewBranchDescription));
+
+    /// <summary>New branch name (optional)</summary>
+    public static string NewBranchNameField => Catalog.Get(nameof(NewBranchNameField));
+
+    /// <summary>New Branch</summary>
+    public static string NewBranchTitle => Catalog.Get(nameof(NewBranchTitle));
+
+    /// <summary>This repository has only its main worktree, which Git doesn’t lock or remove. Add a worktree first.</summary>
+    public static string NoLinkedWorktreesDetail => Catalog.Get(nameof(NoLinkedWorktreesDetail));
+
+    /// <summary>No Linked Worktrees</summary>
+    public static string NoLinkedWorktreesTitle => Catalog.Get(nameof(NoLinkedWorktreesTitle));
+
+    /// <summary>The selected file isn't present in the current working tree.</summary>
+    public static string OpenContextFileMissing => Catalog.Get(nameof(OpenContextFileMissing));
+
+    /// <summary>Open a Git repository before opening its files or terminal.</summary>
+    public static string OpenContextNoRepository => Catalog.Get(nameof(OpenContextNoRepository));
+
+    /// <summary>Open Repository</summary>
+    public static string OpenRepositoryPickerTitle => Catalog.Get(nameof(OpenRepositoryPickerTitle));
+
+    /// <summary>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {CherryPick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</summary>
+    public static string OperationInProgress(string kind, string files) => Catalog.Format(nameof(OperationInProgress), MessageArgument.Of(kind), MessageArgument.Of(files));
+
+    /// <summary>Git operation output</summary>
+    public static string OutputGitOperationOutputName => Catalog.Get(nameof(OutputGitOperationOutputName));
+
+    /// <summary>Save…</summary>
+    public static string OutputSaveButton => Catalog.Get(nameof(OutputSaveButton));
+
+    /// <summary>Save Git Output</summary>
+    public static string OutputSavePickerTitle => Catalog.Get(nameof(OutputSavePickerTitle));
+
+    /// <summary>Abort…</summary>
+    public static string PanelAbortButton => Catalog.Get(nameof(PanelAbortButton));
+
+    /// <summary>Accounts and Repositories…</summary>
+    public static string PanelAccountsAndRepositoriesButton => Catalog.Get(nameof(PanelAccountsAndRepositoriesButton));
+
+    /// <summary>Accounts and Repositories…</summary>
+    public static string PanelAccountsAndRepositoriesMenu => Catalog.Get(nameof(PanelAccountsAndRepositoriesMenu));
+
+    /// <summary>Activity Log…</summary>
+    public static string PanelActivityLogMenu => Catalog.Get(nameof(PanelActivityLogMenu));
+
+    /// <summary>Add Ignore Pattern…</summary>
+    public static string PanelAddIgnorePatternMenu => Catalog.Get(nameof(PanelAddIgnorePatternMenu));
+
+    /// <summary>Add remote</summary>
+    public static string PanelAddRemoteName => Catalog.Get(nameof(PanelAddRemoteName));
+
+    /// <summary>Add remote…</summary>
+    public static string PanelAddRemoteTooltip => Catalog.Get(nameof(PanelAddRemoteTooltip));
+
+    /// <summary>Add Submodule…</summary>
+    public static string PanelAddSubmoduleMenu => Catalog.Get(nameof(PanelAddSubmoduleMenu));
+
+    /// <summary>Add Worktree…</summary>
+    public static string PanelAddWorktreeMenu => Catalog.Get(nameof(PanelAddWorktreeMenu));
+
+    /// <summary>All Commits</summary>
+    public static string PanelAllCommitsLabel => Catalog.Get(nameof(PanelAllCommitsLabel));
+
+    /// <summary>All Commits</summary>
+    public static string PanelAllCommitsName => Catalog.Get(nameof(PanelAllCommitsName));
+
+    /// <summary>All Commits</summary>
+    public static string PanelAllCommitsSegment => Catalog.Get(nameof(PanelAllCommitsSegment));
+
+    /// <summary>Amend</summary>
+    public static string PanelAmendOption => Catalog.Get(nameof(PanelAmendOption));
+
+    /// <summary>Apply Patch…</summary>
+    public static string PanelApplyPatchMenu => Catalog.Get(nameof(PanelApplyPatchMenu));
+
+    /// <summary>Author</summary>
+    public static string PanelAuthorLabel => Catalog.Get(nameof(PanelAuthorLabel));
+
+    /// <summary>Bad</summary>
+    public static string PanelBadButton => Catalog.Get(nameof(PanelBadButton));
+
+    /// <summary>This file has no text preview.</summary>
+    public static string PanelBinaryFileDetail => Catalog.Get(nameof(PanelBinaryFileDetail));
+
+    /// <summary>Binary file</summary>
+    public static string PanelBinaryFileTitle => Catalog.Get(nameof(PanelBinaryFileTitle));
+
+    /// <summary>Branch</summary>
+    public static string PanelBranchLabel => Catalog.Get(nameof(PanelBranchLabel));
+
+    /// <summary>Branch, history and worktree commands</summary>
+    public static string PanelBranchMenuTooltip => Catalog.Get(nameof(PanelBranchMenuTooltip));
+
+    /// <summary>Branch</summary>
+    public static string PanelBranchName => Catalog.Get(nameof(PanelBranchName));
+
+    /// <summary>Branches</summary>
+    public static string PanelBranchesLabel => Catalog.Get(nameof(PanelBranchesLabel));
+
+    /// <summary>Branches</summary>
+    public static string PanelBranchesName => Catalog.Get(nameof(PanelBranchesName));
+
+    /// <summary>Cancel Operation</summary>
+    public static string PanelCancelOperationButton => Catalog.Get(nameof(PanelCancelOperationButton));
+
+    /// <summary>Changes</summary>
+    public static string PanelChangesSegment => Catalog.Get(nameof(PanelChangesSegment));
+
+    /// <summary>Choose repository folder</summary>
+    public static string PanelChooseRepositoryFolderName => Catalog.Get(nameof(PanelChooseRepositoryFolderName));
+
+    /// <summary>Clone…</summary>
+    public static string PanelCloneButton => Catalog.Get(nameof(PanelCloneButton));
+
+    /// <summary>Close Git panel</summary>
+    public static string PanelCloseGitPanelCloseName => Catalog.Get(nameof(PanelCloseGitPanelCloseName));
+
+    /// <summary>Commit</summary>
+    public static string PanelCommitButton => Catalog.Get(nameof(PanelCommitButton));
+
+    /// <summary>Commit changes</summary>
+    public static string PanelCommitChangesName => Catalog.Get(nameof(PanelCommitChangesName));
+
+    /// <summary>Commit description</summary>
+    public static string PanelCommitDescriptionName => Catalog.Get(nameof(PanelCommitDescriptionName));
+
+    /// <summary>Commit detail view</summary>
+    public static string PanelCommitDetailViewName => Catalog.Get(nameof(PanelCommitDetailViewName));
+
+    /// <summary>Commit file tree</summary>
+    public static string PanelCommitFileTreeName => Catalog.Get(nameof(PanelCommitFileTreeName));
+
+    /// <summary>Commit history</summary>
+    public static string PanelCommitHistoryName => Catalog.Get(nameof(PanelCommitHistoryName));
+
+    /// <summary>Commit</summary>
+    public static string PanelCommitSegment => Catalog.Get(nameof(PanelCommitSegment));
+
+    /// <summary>Commit Signature…</summary>
+    public static string PanelCommitSignatureMenu => Catalog.Get(nameof(PanelCommitSignatureMenu));
+
+    /// <summary>Commit subject</summary>
+    public static string PanelCommitSubjectName => Catalog.Get(nameof(PanelCommitSubjectName));
+
+    /// <summary>Commit subject</summary>
+    public static string PanelCommitSubjectWatermark => Catalog.Get(nameof(PanelCommitSubjectWatermark));
+
+    /// <summary>Compare Revisions…</summary>
+    public static string PanelCompareRevisionsMenu => Catalog.Get(nameof(PanelCompareRevisionsMenu));
+
+    /// <summary>Copy Selected Patch</summary>
+    public static string PanelCopySelectedPatchMenu => Catalog.Get(nameof(PanelCopySelectedPatchMenu));
+
+    /// <summary>Create tag</summary>
+    public static string PanelCreateTagName => Catalog.Get(nameof(PanelCreateTagName));
+
+    /// <summary>Create tag…</summary>
+    public static string PanelCreateTagTooltip => Catalog.Get(nameof(PanelCreateTagTooltip));
+
+    /// <summary>Current branch</summary>
+    public static string PanelCurrentBranchTooltip => Catalog.Get(nameof(PanelCurrentBranchTooltip));
+
+    /// <summary>Description (optional)</summary>
+    public static string PanelDescriptionOptionalWatermark => Catalog.Get(nameof(PanelDescriptionOptionalWatermark));
+
+    /// <summary>Diff Tool…</summary>
+    public static string PanelDiffToolMenu => Catalog.Get(nameof(PanelDiffToolMenu));
+
+    /// <summary>Compare the selection in the configured diff tool</summary>
+    public static string PanelDiffToolTooltip => Catalog.Get(nameof(PanelDiffToolTooltip));
+
+    /// <summary>Discard Pending Finish…</summary>
+    public static string PanelDiscardPendingFinishMenu => Catalog.Get(nameof(PanelDiscardPendingFinishMenu));
+
+    /// <summary>Discard Pending Plan…</summary>
+    public static string PanelDiscardPendingPlanButton => Catalog.Get(nameof(PanelDiscardPendingPlanButton));
+
+    /// <summary>Discard selected changes</summary>
+    public static string PanelDiscardSelectedChangesName => Catalog.Get(nameof(PanelDiscardSelectedChangesName));
+
+    /// <summary>Discard selected changes</summary>
+    public static string PanelDiscardSelectedChangesTooltip => Catalog.Get(nameof(PanelDiscardSelectedChangesTooltip));
+
+    /// <summary>Download Checkout Objects</summary>
+    public static string PanelDownloadCheckoutObjectsMenu => Catalog.Get(nameof(PanelDownloadCheckoutObjectsMenu));
+
+    /// <summary>Expand folder</summary>
+    public static string PanelExpandFolderName => Catalog.Get(nameof(PanelExpandFolderName));
+
+    /// <summary>Export Patch…</summary>
+    public static string PanelExportPatchMenu => Catalog.Get(nameof(PanelExportPatchMenu));
+
+    /// <summary>Fetch…</summary>
+    public static string PanelFetchMenu => Catalog.Get(nameof(PanelFetchMenu));
+
+    /// <summary>Fetch Objects</summary>
+    public static string PanelFetchObjectsMenu => Catalog.Get(nameof(PanelFetchObjectsMenu));
+
+    /// <summary>File History and Blame…</summary>
+    public static string PanelFileHistoryAndBlameMenu => Catalog.Get(nameof(PanelFileHistoryAndBlameMenu));
+
+    /// <summary>File Tree</summary>
+    public static string PanelFileTreeSegment => Catalog.Get(nameof(PanelFileTreeSegment));
+
+    /// <summary>Files</summary>
+    public static string PanelFilesMenu => Catalog.Get(nameof(PanelFilesMenu));
+
+    /// <summary>Filter branches and tags</summary>
+    public static string PanelFilterBranchesAndTagsName => Catalog.Get(nameof(PanelFilterBranchesAndTagsName));
+
+    /// <summary>Filter branches and tags</summary>
+    public static string PanelFilterBranchesAndTagsWatermark => Catalog.Get(nameof(PanelFilterBranchesAndTagsWatermark));
+
+    /// <summary>Finish…</summary>
+    public static string PanelFinishMenu => Catalog.Get(nameof(PanelFinishMenu));
+
+    /// <summary>Connection · {name}</summary>
+    public static string PanelFooterConnection(string name) => Catalog.Format(nameof(PanelFooterConnection), MessageArgument.Of(name));
+
+    /// <summary>· git as {user}</summary>
+    public static string PanelFooterGitUser(string user) => Catalog.Format(nameof(PanelFooterGitUser), MessageArgument.Of(user));
+
+    /// <summary>Git Flow</summary>
+    public static string PanelGitFlowMenu => Catalog.Get(nameof(PanelGitFlowMenu));
+
+    /// <summary>Git LFS</summary>
+    public static string PanelGitLFSMenu => Catalog.Get(nameof(PanelGitLFSMenu));
+
+    /// <summary>Git panel</summary>
+    public static string PanelGitPanelName => Catalog.Get(nameof(PanelGitPanelName));
+
+    /// <summary>Git Settings…</summary>
+    public static string PanelGitSettingsMenu => Catalog.Get(nameof(PanelGitSettingsMenu));
+
+    /// <summary>Choices every Git panel shares, in Settings</summary>
+    public static string PanelGitSettingsTooltip => Catalog.Get(nameof(PanelGitSettingsTooltip));
+
+    /// <summary>Good</summary>
+    public static string PanelGoodButton => Catalog.Get(nameof(PanelGoodButton));
+
+    /// <summary>Initialize…</summary>
+    public static string PanelInitializeButton => Catalog.Get(nameof(PanelInitializeButton));
+
+    /// <summary>Initialize…</summary>
+    public static string PanelInitializeMenu => Catalog.Get(nameof(PanelInitializeMenu));
+
+    /// <summary>Initialize Submodules…</summary>
+    public static string PanelInitializeSubmodulesMenu => Catalog.Get(nameof(PanelInitializeSubmodulesMenu));
+
+    /// <summary>Interactive Rebase…</summary>
+    public static string PanelInteractiveRebaseMenu => Catalog.Get(nameof(PanelInteractiveRebaseMenu));
+
+    /// <summary>Investigate</summary>
+    public static string PanelInvestigateMenu => Catalog.Get(nameof(PanelInvestigateMenu));
+
+    /// <summary>Line History…</summary>
+    public static string PanelLineHistoryMenu => Catalog.Get(nameof(PanelLineHistoryMenu));
+
+    /// <summary>Load More Commits</summary>
+    public static string PanelLoadMoreCommitsButton => Catalog.Get(nameof(PanelLoadMoreCommitsButton));
+
+    /// <summary>Local Changes</summary>
+    public static string PanelLocalChangesLabel => Catalog.Get(nameof(PanelLocalChangesLabel));
+
+    /// <summary>Local Changes</summary>
+    public static string PanelLocalChangesName => Catalog.Get(nameof(PanelLocalChangesName));
+
+    /// <summary>Local Changes</summary>
+    public static string PanelLocalChangesSegment => Catalog.Get(nameof(PanelLocalChangesSegment));
+
+    /// <summary>Lock File…</summary>
+    public static string PanelLockFileMenu => Catalog.Get(nameof(PanelLockFileMenu));
+
+    /// <summary>Lock Worktree…</summary>
+    public static string PanelLockWorktreeMenu => Catalog.Get(nameof(PanelLockWorktreeMenu));
+
+    /// <summary>Measure Status Read Time…</summary>
+    public static string PanelMeasureStatusReadTimeMenu => Catalog.Get(nameof(PanelMeasureStatusReadTimeMenu));
+
+    /// <summary>Merge Tool…</summary>
+    public static string PanelMergeToolMenu => Catalog.Get(nameof(PanelMergeToolMenu));
+
+    /// <summary>Resolve the selected conflict in the configured merge tool</summary>
+    public static string PanelMergeToolTooltip => Catalog.Get(nameof(PanelMergeToolTooltip));
+
+    /// <summary>New Branch at Revision…</summary>
+    public static string PanelNewBranchAtRevisionMenu => Catalog.Get(nameof(PanelNewBranchAtRevisionMenu));
+
+    /// <summary>Next conflict</summary>
+    public static string PanelNextConflictName => Catalog.Get(nameof(PanelNextConflictName));
+
+    /// <summary>Next conflict</summary>
+    public static string PanelNextConflictTooltip => Catalog.Get(nameof(PanelNextConflictTooltip));
+
+    /// <summary>Choose a file to read it as this commit recorded it.</summary>
+    public static string PanelNoFileSelectedBody => Catalog.Get(nameof(PanelNoFileSelectedBody));
+
+    /// <summary>No file selected</summary>
+    public static string PanelNoFileSelectedHeading => Catalog.Get(nameof(PanelNoFileSelectedHeading));
+
+    /// <summary>Open a recently used repository</summary>
+    public static string PanelOpenARecentlyUsedRepositoryTooltip => Catalog.Get(nameof(PanelOpenARecentlyUsedRepositoryTooltip));
+
+    /// <summary>Open a repository</summary>
+    public static string PanelOpenARepositoryLabel => Catalog.Get(nameof(PanelOpenARepositoryLabel));
+
+    /// <summary>Open Current Branch on Host</summary>
+    public static string PanelOpenCurrentBranchOnHostMenu => Catalog.Get(nameof(PanelOpenCurrentBranchOnHostMenu));
+
+    /// <summary>Open In</summary>
+    public static string PanelOpenInMenu => Catalog.Get(nameof(PanelOpenInMenu));
+
+    /// <summary>Open Notifications</summary>
+    public static string PanelOpenNotificationsMenu => Catalog.Get(nameof(PanelOpenNotificationsMenu));
+
+    /// <summary>Open Pull Request…</summary>
+    public static string PanelOpenPullRequestMenu => Catalog.Get(nameof(PanelOpenPullRequestMenu));
+
+    /// <summary>Open Recent</summary>
+    public static string PanelOpenRecentLabel => Catalog.Get(nameof(PanelOpenRecentLabel));
+
+    /// <summary>Open Recent</summary>
+    public static string PanelOpenRecentName => Catalog.Get(nameof(PanelOpenRecentName));
+
+    /// <summary>Open Repository</summary>
+    public static string PanelOpenRepositoryButton => Catalog.Get(nameof(PanelOpenRepositoryButton));
+
+    /// <summary>Choose a repository folder on this connection. Asura uses the Git installed there.</summary>
+    public static string PanelOpenRepositoryDescription => Catalog.Get(nameof(PanelOpenRepositoryDescription));
+
+    /// <summary>Open Repository on Host</summary>
+    public static string PanelOpenRepositoryOnHostMenu => Catalog.Get(nameof(PanelOpenRepositoryOnHostMenu));
+
+    /// <summary>Open Selected Commit on Host</summary>
+    public static string PanelOpenSelectedCommitOnHostMenu => Catalog.Get(nameof(PanelOpenSelectedCommitOnHostMenu));
+
+    /// <summary>Parents</summary>
+    public static string PanelParentsLabel => Catalog.Get(nameof(PanelParentsLabel));
+
+    /// <summary>Patches</summary>
+    public static string PanelPatchesMenu => Catalog.Get(nameof(PanelPatchesMenu));
+
+    /// <summary>Preview Merge Conflicts…</summary>
+    public static string PanelPreviewMergeConflictsMenu => Catalog.Get(nameof(PanelPreviewMergeConflictsMenu));
+
+    /// <summary>Previous conflict</summary>
+    public static string PanelPreviousConflictName => Catalog.Get(nameof(PanelPreviousConflictName));
+
+    /// <summary>Previous conflict</summary>
+    public static string PanelPreviousConflictTooltip => Catalog.Get(nameof(PanelPreviousConflictTooltip));
+
+    /// <summary>Prune Stale Remote Branches…</summary>
+    public static string PanelPruneStaleRemoteBranchesMenu => Catalog.Get(nameof(PanelPruneStaleRemoteBranchesMenu));
+
+    /// <summary>Publish…</summary>
+    public static string PanelPublishMenu => Catalog.Get(nameof(PanelPublishMenu));
+
+    /// <summary>Pull…</summary>
+    public static string PanelPullMenu => Catalog.Get(nameof(PanelPullMenu));
+
+    /// <summary>Pull</summary>
+    public static string PanelPullName => Catalog.Get(nameof(PanelPullName));
+
+    /// <summary>Pull, then push</summary>
+    public static string PanelPullThenPushName => Catalog.Get(nameof(PanelPullThenPushName));
+
+    /// <summary>Pull, then push</summary>
+    public static string PanelPullThenPushTooltip => Catalog.Get(nameof(PanelPullThenPushTooltip));
+
+    /// <summary>Pull</summary>
+    public static string PanelPullTooltip => Catalog.Get(nameof(PanelPullTooltip));
+
+    /// <summary>Push…</summary>
+    public static string PanelPushMenu => Catalog.Get(nameof(PanelPushMenu));
+
+    /// <summary>Push</summary>
+    public static string PanelPushName => Catalog.Get(nameof(PanelPushName));
+
+    /// <summary>Push</summary>
+    public static string PanelPushTooltip => Catalog.Get(nameof(PanelPushTooltip));
+
+    /// <summary>Reading file…</summary>
+    public static string PanelReadingFileHeading => Catalog.Get(nameof(PanelReadingFileHeading));
+
+    /// <summary>Recover from Reflog…</summary>
+    public static string PanelRecoverFromReflogMenu => Catalog.Get(nameof(PanelRecoverFromReflogMenu));
+
+    /// <summary>Refresh repository state</summary>
+    public static string PanelRefreshRepositoryStateName => Catalog.Get(nameof(PanelRefreshRepositoryStateName));
+
+    /// <summary>Refresh repository state</summary>
+    public static string PanelRefreshRepositoryStateTooltip => Catalog.Get(nameof(PanelRefreshRepositoryStateTooltip));
+
+    /// <summary>Refs</summary>
+    public static string PanelRefsLabel => Catalog.Get(nameof(PanelRefsLabel));
+
+    /// <summary>Remote</summary>
+    public static string PanelRemoteLabel => Catalog.Get(nameof(PanelRemoteLabel));
+
+    /// <summary>Remote and hosting commands</summary>
+    public static string PanelRemoteMenuTooltip => Catalog.Get(nameof(PanelRemoteMenuTooltip));
+
+    /// <summary>Remote</summary>
+    public static string PanelRemoteName => Catalog.Get(nameof(PanelRemoteName));
+
+    /// <summary>Remotes</summary>
+    public static string PanelRemotesLabel => Catalog.Get(nameof(PanelRemotesLabel));
+
+    /// <summary>Remotes</summary>
+    public static string PanelRemotesName => Catalog.Get(nameof(PanelRemotesName));
+
+    /// <summary>Remove Submodule…</summary>
+    public static string PanelRemoveSubmoduleMenu => Catalog.Get(nameof(PanelRemoveSubmoduleMenu));
+
+    /// <summary>Remove Upstream…</summary>
+    public static string PanelRemoveUpstreamMenu => Catalog.Get(nameof(PanelRemoveUpstreamMenu));
+
+    /// <summary>Remove Worktree…</summary>
+    public static string PanelRemoveWorktreeMenu => Catalog.Get(nameof(PanelRemoveWorktreeMenu));
+
+    /// <summary>Repository Identity and Signing…</summary>
+    public static string PanelRepositoryIdentityAndSigningMenu => Catalog.Get(nameof(PanelRepositoryIdentityAndSigningMenu));
+
+    /// <summary>Repository</summary>
+    public static string PanelRepositoryMenu => Catalog.Get(nameof(PanelRepositoryMenu));
+
+    /// <summary>Repository path</summary>
+    public static string PanelRepositoryPathLabel => Catalog.Get(nameof(PanelRepositoryPathLabel));
+
+    /// <summary>Repository path</summary>
+    public static string PanelRepositoryPathName => Catalog.Get(nameof(PanelRepositoryPathName));
+
+    /// <summary>/path/to/repository</summary>
+    public static string PanelRepositoryPathPlaceholder => Catalog.Get(nameof(PanelRepositoryPathPlaceholder));
+
+    /// <summary>Repository section</summary>
+    public static string PanelRepositorySectionName => Catalog.Get(nameof(PanelRepositorySectionName));
+
+    /// <summary>Repository sections</summary>
+    public static string PanelRepositorySectionsName => Catalog.Get(nameof(PanelRepositorySectionsName));
+
+    /// <summary>Repository Statistics…</summary>
+    public static string PanelRepositoryStatisticsMenu => Catalog.Get(nameof(PanelRepositoryStatisticsMenu));
+
+    /// <summary>Reset Bisect</summary>
+    public static string PanelResetBisectButton => Catalog.Get(nameof(PanelResetBisectButton));
+
+    /// <summary>Resize commit details</summary>
+    public static string PanelResizeCommitDetailsName => Catalog.Get(nameof(PanelResizeCommitDetailsName));
+
+    /// <summary>Resize commit diff</summary>
+    public static string PanelResizeCommitDiffName => Catalog.Get(nameof(PanelResizeCommitDiffName));
+
+    /// <summary>Resize diff</summary>
+    public static string PanelResizeDiffName => Catalog.Get(nameof(PanelResizeDiffName));
+
+    /// <summary>Resize repository sidebar</summary>
+    public static string PanelResizeRepositorySidebarName => Catalog.Get(nameof(PanelResizeRepositorySidebarName));
+
+    /// <summary>Resolve Conflict…</summary>
+    public static string PanelResolveConflictButton => Catalog.Get(nameof(PanelResolveConflictButton));
+
+    /// <summary>Restore File from Revision…</summary>
+    public static string PanelRestoreFileFromRevisionMenu => Catalog.Get(nameof(PanelRestoreFileFromRevisionMenu));
+
+    /// <summary>Resume Pending Finish…</summary>
+    public static string PanelResumePendingFinishMenu => Catalog.Get(nameof(PanelResumePendingFinishMenu));
+
+    /// <summary>Review and Resume Finish…</summary>
+    public static string PanelReviewAndResumeFinishButton => Catalog.Get(nameof(PanelReviewAndResumeFinishButton));
+
+    /// <summary>Review Selection with Agent</summary>
+    public static string PanelReviewSelectionWithAgentMenu => Catalog.Get(nameof(PanelReviewSelectionWithAgentMenu));
+
+    /// <summary>Run Custom Command…</summary>
+    public static string PanelRunCustomCommandMenu => Catalog.Get(nameof(PanelRunCustomCommandMenu));
+
+    /// <summary>SHA</summary>
+    public static string PanelSHALabel => Catalog.Get(nameof(PanelSHALabel));
+
+    /// <summary>Save Selected Patch…</summary>
+    public static string PanelSaveSelectedPatchMenu => Catalog.Get(nameof(PanelSaveSelectedPatchMenu));
+
+    /// <summary>Selected File</summary>
+    public static string PanelSelectedFileMenu => Catalog.Get(nameof(PanelSelectedFileMenu));
+
+    /// <summary>Set Up for Repository</summary>
+    public static string PanelSetUpForRepositoryMenu => Catalog.Get(nameof(PanelSetUpForRepositoryMenu));
+
+    /// <summary>Set Upstream…</summary>
+    public static string PanelSetUpstreamMenu => Catalog.Get(nameof(PanelSetUpstreamMenu));
+
+    /// <summary>Show or hide this folder's changes</summary>
+    public static string PanelShowOrHideThisFoldersChangesTooltip => Catalog.Get(nameof(PanelShowOrHideThisFoldersChangesTooltip));
+
+    /// <summary>Show or hide this folder's files</summary>
+    public static string PanelShowOrHideThisFoldersFilesTooltip => Catalog.Get(nameof(PanelShowOrHideThisFoldersFilesTooltip));
+
+    /// <summary>Show or hide this folder's refs</summary>
+    public static string PanelShowOrHideThisFoldersRefsTooltip => Catalog.Get(nameof(PanelShowOrHideThisFoldersRefsTooltip));
+
+    /// <summary>Skip</summary>
+    public static string PanelSkipButton => Catalog.Get(nameof(PanelSkipButton));
+
+    /// <summary>Skip Candidate</summary>
+    public static string PanelSkipCandidateButton => Catalog.Get(nameof(PanelSkipCandidateButton));
+
+    /// <summary>Stage All</summary>
+    public static string PanelStageAllButton => Catalog.Get(nameof(PanelStageAllButton));
+
+    /// <summary>Stage All</summary>
+    public static string PanelStageAllName => Catalog.Get(nameof(PanelStageAllName));
+
+    /// <summary>Stage</summary>
+    public static string PanelStageButton => Catalog.Get(nameof(PanelStageButton));
+
+    /// <summary>Stage every unstaged change</summary>
+    public static string PanelStageEveryUnstagedChangeTooltip => Catalog.Get(nameof(PanelStageEveryUnstagedChangeTooltip));
+
+    /// <summary>Stage selected changes</summary>
+    public static string PanelStageSelectedChangesName => Catalog.Get(nameof(PanelStageSelectedChangesName));
+
+    /// <summary>Stage selected changes</summary>
+    public static string PanelStageSelectedChangesTooltip => Catalog.Get(nameof(PanelStageSelectedChangesTooltip));
+
+    /// <summary>Staged changes</summary>
+    public static string PanelStagedChangesName => Catalog.Get(nameof(PanelStagedChangesName));
+
+    /// <summary>Staged changes tree</summary>
+    public static string PanelStagedChangesTreeName => Catalog.Get(nameof(PanelStagedChangesTreeName));
+
+    /// <summary>Staged</summary>
+    public static string PanelStagedLabel => Catalog.Get(nameof(PanelStagedLabel));
+
+    /// <summary>Start Bisect…</summary>
+    public static string PanelStartBisectMenu => Catalog.Get(nameof(PanelStartBisectMenu));
+
+    /// <summary>Start…</summary>
+    public static string PanelStartMenu => Catalog.Get(nameof(PanelStartMenu));
+
+    /// <summary>Stash Selected Files…</summary>
+    public static string PanelStashSelectedFilesMenu => Catalog.Get(nameof(PanelStashSelectedFilesMenu));
+
+    /// <summary>Stash working changes</summary>
+    public static string PanelStashWorkingChangesName => Catalog.Get(nameof(PanelStashWorkingChangesName));
+
+    /// <summary>Stash working changes</summary>
+    public static string PanelStashWorkingChangesTooltip => Catalog.Get(nameof(PanelStashWorkingChangesTooltip));
+
+    /// <summary>Stashes</summary>
+    public static string PanelStashesLabel => Catalog.Get(nameof(PanelStashesLabel));
+
+    /// <summary>Stashes</summary>
+    public static string PanelStashesName => Catalog.Get(nameof(PanelStashesName));
+
+    /// <summary>Status and Locks…</summary>
+    public static string PanelStatusAndLocksMenu => Catalog.Get(nameof(PanelStatusAndLocksMenu));
+
+    /// <summary>Open a repository</summary>
+    public static string PanelStatusNoRepository => Catalog.Get(nameof(PanelStatusNoRepository));
+
+    /// <summary>Submodules</summary>
+    public static string PanelSubmodulesLabel => Catalog.Get(nameof(PanelSubmodulesLabel));
+
+    /// <summary>Submodules</summary>
+    public static string PanelSubmodulesMenu => Catalog.Get(nameof(PanelSubmodulesMenu));
+
+    /// <summary>Submodules</summary>
+    public static string PanelSubmodulesName => Catalog.Get(nameof(PanelSubmodulesName));
+
+    /// <summary>Sync Submodules…</summary>
+    public static string PanelSyncSubmodulesMenu => Catalog.Get(nameof(PanelSyncSubmodulesMenu));
+
+    /// <summary>Tags</summary>
+    public static string PanelTagsLabel => Catalog.Get(nameof(PanelTagsLabel));
+
+    /// <summary>Tags</summary>
+    public static string PanelTagsName => Catalog.Get(nameof(PanelTagsName));
+
+    /// <summary>Terminal</summary>
+    public static string PanelTerminalMenu => Catalog.Get(nameof(PanelTerminalMenu));
+
+    /// <summary>Tools</summary>
+    public static string PanelToolsLabel => Catalog.Get(nameof(PanelToolsLabel));
+
+    /// <summary>Inspection, patch and repository tools</summary>
+    public static string PanelToolsMenuTooltip => Catalog.Get(nameof(PanelToolsMenuTooltip));
+
+    /// <summary>Tools</summary>
+    public static string PanelToolsName => Catalog.Get(nameof(PanelToolsName));
+
+    /// <summary>Track Pattern…</summary>
+    public static string PanelTrackPatternMenu => Catalog.Get(nameof(PanelTrackPatternMenu));
+
+    /// <summary>Tracking</summary>
+    public static string PanelTrackingMenu => Catalog.Get(nameof(PanelTrackingMenu));
+
+    /// <summary>Trust Repository…</summary>
+    public static string PanelTrustRepositoryButton => Catalog.Get(nameof(PanelTrustRepositoryButton));
+
+    /// <summary>Unlock File…</summary>
+    public static string PanelUnlockFileMenu => Catalog.Get(nameof(PanelUnlockFileMenu));
+
+    /// <summary>Unlock Worktree…</summary>
+    public static string PanelUnlockWorktreeMenu => Catalog.Get(nameof(PanelUnlockWorktreeMenu));
+
+    /// <summary>Unstage All</summary>
+    public static string PanelUnstageAllButton => Catalog.Get(nameof(PanelUnstageAllButton));
+
+    /// <summary>Unstage All</summary>
+    public static string PanelUnstageAllName => Catalog.Get(nameof(PanelUnstageAllName));
+
+    /// <summary>Unstage</summary>
+    public static string PanelUnstageButton => Catalog.Get(nameof(PanelUnstageButton));
+
+    /// <summary>Unstage every staged change</summary>
+    public static string PanelUnstageEveryStagedChangeTooltip => Catalog.Get(nameof(PanelUnstageEveryStagedChangeTooltip));
+
+    /// <summary>Unstage selected changes</summary>
+    public static string PanelUnstageSelectedChangesName => Catalog.Get(nameof(PanelUnstageSelectedChangesName));
+
+    /// <summary>Unstage selected changes</summary>
+    public static string PanelUnstageSelectedChangesTooltip => Catalog.Get(nameof(PanelUnstageSelectedChangesTooltip));
+
+    /// <summary>Unstaged changes</summary>
+    public static string PanelUnstagedChangesName => Catalog.Get(nameof(PanelUnstagedChangesName));
+
+    /// <summary>Unstaged changes tree</summary>
+    public static string PanelUnstagedChangesTreeName => Catalog.Get(nameof(PanelUnstagedChangesTreeName));
+
+    /// <summary>Unstaged</summary>
+    public static string PanelUnstagedLabel => Catalog.Get(nameof(PanelUnstagedLabel));
+
+    /// <summary>Untrack Pattern…</summary>
+    public static string PanelUntrackPatternMenu => Catalog.Get(nameof(PanelUntrackPatternMenu));
+
+    /// <summary>Update Submodules…</summary>
+    public static string PanelUpdateSubmodulesMenu => Catalog.Get(nameof(PanelUpdateSubmodulesMenu));
+
+    /// <summary>Worktrees</summary>
+    public static string PanelWorktreesLabel => Catalog.Get(nameof(PanelWorktreesLabel));
+
+    /// <summary>Worktrees</summary>
+    public static string PanelWorktreesMenu => Catalog.Get(nameof(PanelWorktreesMenu));
+
+    /// <summary>Worktrees</summary>
+    public static string PanelWorktreesName => Catalog.Get(nameof(PanelWorktreesName));
+
+    /// <summary>Patch content</summary>
+    public static string PatchContentField => Catalog.Get(nameof(PatchContentField));
+
+    /// <summary>This patch exceeds the preview limit. Export the commit range instead.</summary>
+    public static string PatchTooLargeDetail => Catalog.Get(nameof(PatchTooLargeDetail));
+
+    /// <summary>Path pattern</summary>
+    public static string PathPatternField => Catalog.Get(nameof(PathPatternField));
+
+    /// <summary>Browsing “{name}”.</summary>
+    public static string PickerBrowsingConnection(string name) => Catalog.Format(nameof(PickerBrowsingConnection), MessageArgument.Of(name));
+
+    /// <summary>Browsing this computer.</summary>
+    public static string PickerBrowsingThisComputer => Catalog.Get(nameof(PickerBrowsingThisComputer));
+
+    /// <summary>Browsing this Mac.</summary>
+    public static string PickerBrowsingThisMac => Catalog.Get(nameof(PickerBrowsingThisMac));
+
+    /// <summary>Folder {name}</summary>
+    public static string PickerFolderRow(string name) => Catalog.Format(nameof(PickerFolderRow), MessageArgument.Of(name));
+
+    /// <summary>A new folder named “{name}” is made inside the folder you choose.</summary>
+    public static string PickerNewFolderNote(string name) => Catalog.Format(nameof(PickerNewFolderNote), MessageArgument.Of(name));
+
+    /// <summary>Folders that hold a repository are marked.</summary>
+    public static string PickerRepositoriesMarked => Catalog.Get(nameof(PickerRepositoriesMarked));
+
+    /// <summary>Repository {name}</summary>
+    public static string PickerRepositoryRow(string name) => Catalog.Format(nameof(PickerRepositoryRow), MessageArgument.Of(name));
+
+    /// <summary>Stash local edits first and restore them afterward</summary>
+    public static string PullAutostashOption => Catalog.Get(nameof(PullAutostashOption));
+
+    /// <summary>Open Pull Request</summary>
+    public static string PullRequestAction => Catalog.Get(nameof(PullRequestAction));
+
+    /// <summary>The hosting site opens with these branches. Review and submit the pull request there.</summary>
+    public static string PullRequestFormDetail => Catalog.Get(nameof(PullRequestFormDetail));
+
+    /// <summary>Open Pull Request</summary>
+    public static string PullRequestFormTitle => Catalog.Get(nameof(PullRequestFormTitle));
+
+    /// <summary>Source branch</summary>
+    public static string PullRequestSourceField => Catalog.Get(nameof(PullRequestSourceField));
+
+    /// <summary>Target branch</summary>
+    public static string PullRequestTargetField => Catalog.Get(nameof(PullRequestTargetField));
+
+    /// <summary>Remote branch (optional)</summary>
+    public static string PullSourceField => Catalog.Get(nameof(PullSourceField));
+
+    /// <summary>Fast-Forward Only</summary>
+    public static string PullStrategyFastForward => Catalog.Get(nameof(PullStrategyFastForward));
+
+    /// <summary>Pull strategy</summary>
+    public static string PullStrategyField => Catalog.Get(nameof(PullStrategyField));
+
+    /// <summary>Merge</summary>
+    public static string PullStrategyMerge => Catalog.Get(nameof(PullStrategyMerge));
+
+    /// <summary>Rebase</summary>
+    public static string PullStrategyRebase => Catalog.Get(nameof(PullStrategyRebase));
+
+    /// <summary>Destination branch (optional)</summary>
+    public static string PushDestinationField => Catalog.Get(nameof(PushDestinationField));
+
+    /// <summary>Force with lease</summary>
+    public static string PushForceOption => Catalog.Get(nameof(PushForceOption));
+
+    /// <summary>Source branch or revision (optional)</summary>
+    public static string PushSourceField => Catalog.Get(nameof(PushSourceField));
+
+    /// <summary>Rebase</summary>
+    public static string RebaseAction => Catalog.Get(nameof(RebaseAction));
+
+    /// <summary>Stash local edits and restore afterward</summary>
+    public static string RebaseDialogAutostashOption => Catalog.Get(nameof(RebaseDialogAutostashOption));
+
+    /// <summary>Rebase onto {revision}</summary>
+    public static string RebaseDialogBaseLabel(string revision) => Catalog.Format(nameof(RebaseDialogBaseLabel), MessageArgument.Of(revision));
+
+    /// <summary>Commit message</summary>
+    public static string RebaseDialogCommitMessageName => Catalog.Get(nameof(RebaseDialogCommitMessageName));
+
+    /// <summary>Drag this commit to reorder it. The arrow buttons offer the same action.</summary>
+    public static string RebaseDialogDragHandleTooltip => Catalog.Get(nameof(RebaseDialogDragHandleTooltip));
+
+    /// <summary>Move “{subject}” to “{target}”. Release to update the plan.</summary>
+    public static string RebaseDialogDragHint(string subject, string target) => Catalog.Format(nameof(RebaseDialogDragHint), MessageArgument.Of(subject), MessageArgument.Of(target));
+
+    /// <summary>Interactive Rebase</summary>
+    public static string RebaseDialogInteractiveRebaseTitle => Catalog.Get(nameof(RebaseDialogInteractiveRebaseTitle));
+
+    /// <summary>Squash/fixup need a preceding commit. Reword needs a message.</summary>
+    public static string RebaseDialogInvalidPlan => Catalog.Get(nameof(RebaseDialogInvalidPlan));
+
+    /// <summary>Move earlier</summary>
+    public static string RebaseDialogMoveEarlierTooltip => Catalog.Get(nameof(RebaseDialogMoveEarlierTooltip));
+
+    /// <summary>Move later</summary>
+    public static string RebaseDialogMoveLaterTooltip => Catalog.Get(nameof(RebaseDialogMoveLaterTooltip));
+
+    /// <summary>Rebase action</summary>
+    public static string RebaseDialogRebaseActionName => Catalog.Get(nameof(RebaseDialogRebaseActionName));
+
+    /// <summary>Rebase</summary>
+    public static string RebaseDialogRebaseButton => Catalog.Get(nameof(RebaseDialogRebaseButton));
+
+    /// <summary>Rebase steps</summary>
+    public static string RebaseDialogRebaseStepsName => Catalog.Get(nameof(RebaseDialogRebaseStepsName));
+
+    /// <summary>Commits run from top to bottom. This rewrites history; published commits may require a force-with-lease push.</summary>
+    public static string RebaseDialogSubtitle => Catalog.Get(nameof(RebaseDialogSubtitle));
+
+    /// <summary>Update affected branches</summary>
+    public static string RebaseDialogUpdateAffectedBranchesOption => Catalog.Get(nameof(RebaseDialogUpdateAffectedBranchesOption));
+
+    /// <summary>The commits unique to “{branch}” are replayed on top of the chosen branch, rewriting their identities. A rebase that hits conflicts is aborted, leaving the branch as it was.</summary>
+    public static string RebaseFormDetail(string branch) => Catalog.Format(nameof(RebaseFormDetail), MessageArgument.Of(branch));
+
+    /// <summary>Rebase “{branch}”</summary>
+    public static string RebaseFormTitle(string branch) => Catalog.Format(nameof(RebaseFormTitle), MessageArgument.Of(branch));
+
+    /// <summary>Move “{subject}” earlier</summary>
+    public static string RebaseMoveEarlierName(string subject) => Catalog.Format(nameof(RebaseMoveEarlierName), MessageArgument.Of(subject));
+
+    /// <summary>Move “{subject}” later</summary>
+    public static string RebaseMoveLaterName(string subject) => Catalog.Format(nameof(RebaseMoveLaterName), MessageArgument.Of(subject));
+
+    /// <summary>Onto branch</summary>
+    public static string RebaseOntoField => Catalog.Get(nameof(RebaseOntoField));
+
+    /// <summary>Edit Rebase Plan…</summary>
+    public static string RebaseRangeAction => Catalog.Get(nameof(RebaseRangeAction));
+
+    /// <summary>Commits after this base, through HEAD, open in the rebase plan editor.</summary>
+    public static string RebaseRangeDetail => Catalog.Get(nameof(RebaseRangeDetail));
+
+    /// <summary>Choose Rebase Range</summary>
+    public static string RebaseRangeTitle => Catalog.Get(nameof(RebaseRangeTitle));
+
+    /// <summary>Choose up to 1,000 commits with no merge commits among them. To rebase merge commits, run the rebase in Terminal.</summary>
+    public static string RebaseRangeUnsupported => Catalog.Get(nameof(RebaseRangeUnsupported));
+
+    /// <summary>Recovery branch name</summary>
+    public static string RecoveryBranchField => Catalog.Get(nameof(RecoveryBranchField));
+
+    /// <summary>Current branch</summary>
+    public static string RefCurrentBranch => Catalog.Get(nameof(RefCurrentBranch));
+
+    /// <summary>Create Branch</summary>
+    public static string ReflogCreateBranchAction => Catalog.Get(nameof(ReflogCreateBranchAction));
+
+    /// <summary>Reflog entry</summary>
+    public static string ReflogEntryField => Catalog.Get(nameof(ReflogEntryField));
+
+    /// <summary>Choose an entry to preserve as a new branch.</summary>
+    public static string ReflogFormDetail => Catalog.Get(nameof(ReflogFormDetail));
+
+    /// <summary>Recover from Reflog</summary>
+    public static string ReflogFormTitle => Catalog.Get(nameof(ReflogFormTitle));
+
+    /// <summary>Asura can’t find that commit. Check its ID, then try again.</summary>
+    public static string RefusalCommit => Catalog.Get(nameof(RefusalCommit));
+
+    /// <summary>Asura can’t compare those revisions. Choose them again, then try again.</summary>
+    public static string RefusalComparison => Catalog.Get(nameof(RefusalComparison));
+
+    /// <summary>Asura can’t read the history of this file at that revision. Choose another revision, then try again.</summary>
+    public static string RefusalFileHistory => Catalog.Get(nameof(RefusalFileHistory));
+
+    /// <summary>Asura can’t search the history with that filter. Check the branch, author, path, and text, then try again.</summary>
+    public static string RefusalHistoryFilter => Catalog.Get(nameof(RefusalHistoryFilter));
+
+    /// <summary>Asura couldn’t list the repositories for this account. Check the HTTPS API address and the account, then try again.</summary>
+    public static string RefusalHostedRepositories => Catalog.Get(nameof(RefusalHostedRepositories));
+
+    /// <summary>Asura can’t open a repository at that path. Choose the repository’s folder, then try again.</summary>
+    public static string RefusalOpenRepository => Catalog.Get(nameof(RefusalOpenRepository));
+
+    /// <summary>Asura didn’t start that Git action because part of it no longer fits the repository. Refresh, check the branches, commits, or files you chose, then try again.</summary>
+    public static string RefusalOperation => Catalog.Get(nameof(RefusalOperation));
+
+    /// <summary>Asura can’t plan a rebase for those commits. Choose the commits again, then try again.</summary>
+    public static string RefusalRebaseRange => Catalog.Get(nameof(RefusalRebaseRange));
+
+    /// <summary>Asura couldn’t read the list of recent repositories. Open a repository by choosing its folder instead.</summary>
+    public static string RefusalRecentRepositories => Catalog.Get(nameof(RefusalRecentRepositories));
+
+    /// <summary>Asura can’t create a repository there. Choose an empty folder you can write to, and a valid branch name, then try again.</summary>
+    public static string RefusalRepositoryDestination => Catalog.Get(nameof(RefusalRepositoryDestination));
+
+    /// <summary>Asura can’t load this view for the current selection. Refresh, then choose it again.</summary>
+    public static string RefusalSpecialist => Catalog.Get(nameof(RefusalSpecialist));
+
+    /// <summary>Enter a name for the remote.</summary>
+    public static string RemoteEditorNameEmpty => Catalog.Get(nameof(RemoteEditorNameEmpty));
+
+    /// <summary>Remote name</summary>
+    public static string RemoteEditorNameName => Catalog.Get(nameof(RemoteEditorNameName));
+
+    /// <summary>Remote URL</summary>
+    public static string RemoteEditorRemoteURLName => Catalog.Get(nameof(RemoteEditorRemoteURLName));
+
+    /// <summary>The remote's Git decides whether the URL is reachable when it is next used.</summary>
+    public static string RemoteEditorSubtitle => Catalog.Get(nameof(RemoteEditorSubtitle));
+
+    /// <summary>URL</summary>
+    public static string RemoteEditorURLLabel => Catalog.Get(nameof(RemoteEditorURLLabel));
+
+    /// <summary>Enter the remote's URL.</summary>
+    public static string RemoteEditorUrlEmpty => Catalog.Get(nameof(RemoteEditorUrlEmpty));
+
+    /// <summary>Remote</summary>
+    public static string RemoteField => Catalog.Get(nameof(RemoteField));
+
+    /// <summary>Rename</summary>
+    public static string RenameBranchAction => Catalog.Get(nameof(RenameBranchAction));
+
+    /// <summary>Only the branch's own name changes; its upstream keeps pointing where it did.</summary>
+    public static string RenameBranchDescription => Catalog.Get(nameof(RenameBranchDescription));
+
+    /// <summary>Rename Branch</summary>
+    public static string RenameBranchTitle => Catalog.Get(nameof(RenameBranchTitle));
+
+    /// <summary>Open this folder as the repository, or go up a level.</summary>
+    public static string RepositoryBrowserEmptyBody => Catalog.Get(nameof(RepositoryBrowserEmptyBody));
+
+    /// <summary>Folder path</summary>
+    public static string RepositoryBrowserFolderPathName => Catalog.Get(nameof(RepositoryBrowserFolderPathName));
+
+    /// <summary>Folders</summary>
+    public static string RepositoryBrowserFoldersName => Catalog.Get(nameof(RepositoryBrowserFoldersName));
+
+    /// <summary>Go to parent folder</summary>
+    public static string RepositoryBrowserGoToParentFolderName => Catalog.Get(nameof(RepositoryBrowserGoToParentFolderName));
+
+    /// <summary>No folders here</summary>
+    public static string RepositoryBrowserNoFoldersHereHeading => Catalog.Get(nameof(RepositoryBrowserNoFoldersHereHeading));
+
+    /// <summary>Parent folder</summary>
+    public static string RepositoryBrowserParentFolderTooltip => Catalog.Get(nameof(RepositoryBrowserParentFolderTooltip));
+
+    /// <summary>Reading folder…</summary>
+    public static string RepositoryBrowserReadingFolderHeading => Catalog.Get(nameof(RepositoryBrowserReadingFolderHeading));
+
+    /// <summary>Repository</summary>
+    public static string RepositoryBrowserRepositoryChip => Catalog.Get(nameof(RepositoryBrowserRepositoryChip));
+
     /// <summary>{count, plural, =0 {No repositories} one {# repository} other {# repositories}}</summary>
     public static string RepositoryCount(long count) => Catalog.Format(nameof(RepositoryCount), MessageArgument.Of(count));
+
+    /// <summary>Repository creation was canceled. Inspect the destination before retrying.</summary>
+    public static string RepositoryCreationCanceledDetail => Catalog.Get(nameof(RepositoryCreationCanceledDetail));
+
+    /// <summary>Repository files</summary>
+    public static string RepositoryFilesTitle => Catalog.Get(nameof(RepositoryFilesTitle));
+
+    /// <summary>Open Git Repository</summary>
+    public static string RepositoryPickerOpenGitRepositoryTitle => Catalog.Get(nameof(RepositoryPickerOpenGitRepositoryTitle));
+
+    /// <summary>Repository status: {status}</summary>
+    public static string RepositoryStatusAccessibleName(string status) => Catalog.Format(nameof(RepositoryStatusAccessibleName), MessageArgument.Of(status));
+
+    /// <summary>Unresolved conflicts</summary>
+    public static string RepositoryStatusConflicts => Catalog.Get(nameof(RepositoryStatusConflicts));
+
+    /// <summary>No repository open</summary>
+    public static string RepositoryStatusNone => Catalog.Get(nameof(RepositoryStatusNone));
+
+    /// <summary>Opening repository</summary>
+    public static string RepositoryStatusOpening => Catalog.Get(nameof(RepositoryStatusOpening));
+
+    /// <summary>Repository ready</summary>
+    public static string RepositoryStatusReady => Catalog.Get(nameof(RepositoryStatusReady));
+
+    /// <summary>Running a Git operation</summary>
+    public static string RepositoryStatusRunning => Catalog.Get(nameof(RepositoryStatusRunning));
+
+    /// <summary>Repository unavailable</summary>
+    public static string RepositoryStatusUnavailable => Catalog.Get(nameof(RepositoryStatusUnavailable));
+
+    /// <summary>Repository terminal</summary>
+    public static string RepositoryTerminalTitle => Catalog.Get(nameof(RepositoryTerminalTitle));
+
+    /// <summary>Repository URL</summary>
+    public static string RepositoryUrlField => Catalog.Get(nameof(RepositoryUrlField));
+
+    /// <summary>{mode, select, Soft {Soft reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} Mixed {Mixed reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} other {Hard reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.}}</summary>
+    public static string ResetNotice(string mode, string branch) => Catalog.Format(nameof(ResetNotice), MessageArgument.Of(mode), MessageArgument.Of(branch));
+
+    /// <summary>Restore File</summary>
+    public static string RestoreFileAction => Catalog.Get(nameof(RestoreFileAction));
+
+    /// <summary>This replaces the file in your working tree with its recorded version. The index remains as it is.</summary>
+    public static string RestoreFileFormDetail => Catalog.Get(nameof(RestoreFileFormDetail));
+
+    /// <summary>Restore File from Revision</summary>
+    public static string RestoreFileFormTitle => Catalog.Get(nameof(RestoreFileFormTitle));
 
     /// <summary>{count, plural, =0 {No revisions} one {# revision} other {# revisions}}</summary>
     public static string RevisionCount(long count) => Catalog.Format(nameof(RevisionCount), MessageArgument.Of(count));
 
+    /// <summary>Revision</summary>
+    public static string RevisionField => Catalog.Get(nameof(RevisionField));
+
+    /// <summary>Revision range</summary>
+    public static string RevisionRangeField => Catalog.Get(nameof(RevisionRangeField));
+
+    /// <summary>{revisions} · more available</summary>
+    public static string RevisionsMoreAvailable(string revisions) => Catalog.Format(nameof(RevisionsMoreAvailable), MessageArgument.Of(revisions));
+
+    /// <summary>The patch couldn’t be saved</summary>
+    public static string SavePatchFailed => Catalog.Get(nameof(SavePatchFailed));
+
+    /// <summary>Save Patch</summary>
+    public static string SavePatchPickerTitle => Catalog.Get(nameof(SavePatchPickerTitle));
+
+    /// <summary>Couldn’t Save the Revision</summary>
+    public static string SaveRevisionFailed => Catalog.Get(nameof(SaveRevisionFailed));
+
+    /// <summary>Save Revision</summary>
+    public static string SaveRevisionPickerTitle => Catalog.Get(nameof(SaveRevisionPickerTitle));
+
+    /// <summary>Save Stash</summary>
+    public static string SaveStashAction => Catalog.Get(nameof(SaveStashAction));
+
+    /// <summary>{count, plural, =0 {Stash all working changes.} one {Stash # selected file.} other {Stash # selected files.}}</summary>
+    public static string SaveStashDetail(long count) => Catalog.Format(nameof(SaveStashDetail), MessageArgument.Of(count));
+
+    /// <summary>Save Stash</summary>
+    public static string SaveStashTitle => Catalog.Get(nameof(SaveStashTitle));
+
+    /// <summary>Fetches from every remote every five minutes while a repository is open.</summary>
+    public static string SettingsBackgroundFetchDescription => Catalog.Get(nameof(SettingsBackgroundFetchDescription));
+
+    /// <summary>characters</summary>
+    public static string SettingsCharactersLabel => Catalog.Get(nameof(SettingsCharactersLabel));
+
+    /// <summary>Choose spelling dictionary file</summary>
+    public static string SettingsChooseSpellingDictionaryFileName => Catalog.Get(nameof(SettingsChooseSpellingDictionaryFileName));
+
+    /// <summary>Commit messages</summary>
+    public static string SettingsCommitMessagesHeading => Catalog.Get(nameof(SettingsCommitMessagesHeading));
+
+    /// <summary>Delete command</summary>
+    public static string SettingsDeleteCommandTooltip => Catalog.Get(nameof(SettingsDeleteCommandTooltip));
+
+    /// <summary>Delete selected command</summary>
+    public static string SettingsDeleteSelectedCommandName => Catalog.Get(nameof(SettingsDeleteSelectedCommandName));
+
+    /// <summary>How Git panels show changes. A panel's View menu changes the same choices.</summary>
+    public static string SettingsDiffsDescription => Catalog.Get(nameof(SettingsDiffsDescription));
+
+    /// <summary>Diffs</summary>
+    public static string SettingsDiffsHeading => Catalog.Get(nameof(SettingsDiffsHeading));
+
+    /// <summary>Fetch in the background</summary>
+    public static string SettingsFetchInTheBackgroundLabel => Catalog.Get(nameof(SettingsFetchInTheBackgroundLabel));
+
+    /// <summary>Fetch in the background</summary>
+    public static string SettingsFetchInTheBackgroundName => Catalog.Get(nameof(SettingsFetchInTheBackgroundName));
+
+    /// <summary>Choices here apply to every Git panel. A repository's identity and signing are set in its panel, from Tools ▸ Repository.</summary>
+    public static string SettingsGitCommandDescription => Catalog.Get(nameof(SettingsGitCommandDescription));
+
+    /// <summary>Git command</summary>
+    public static string SettingsGitCommandHeading => Catalog.Get(nameof(SettingsGitCommandHeading));
+
+    /// <summary>The program each Git panel runs, on that panel's own connection: a command name such as git, or a full path.</summary>
+    public static string SettingsGitExecutableDescription => Catalog.Get(nameof(SettingsGitExecutableDescription));
+
+    /// <summary>Git executable</summary>
+    public static string SettingsGitExecutableLabel => Catalog.Get(nameof(SettingsGitExecutableLabel));
+
+    /// <summary>Git executable</summary>
+    public static string SettingsGitExecutableName => Catalog.Get(nameof(SettingsGitExecutableName));
+
+    /// <summary>Highlight changed words in diffs</summary>
+    public static string SettingsHighlightChangedWordsInDiffsName => Catalog.Get(nameof(SettingsHighlightChangedWordsInDiffsName));
+
+    /// <summary>Highlight changed words</summary>
+    public static string SettingsHighlightChangedWordsLabel => Catalog.Get(nameof(SettingsHighlightChangedWordsLabel));
+
+    /// <summary>Ignore whitespace changes in diffs</summary>
+    public static string SettingsIgnoreWhitespaceChangesInDiffsName => Catalog.Get(nameof(SettingsIgnoreWhitespaceChangesInDiffsName));
+
+    /// <summary>Ignore whitespace changes</summary>
+    public static string SettingsIgnoreWhitespaceChangesLabel => Catalog.Get(nameof(SettingsIgnoreWhitespaceChangesLabel));
+
+    /// <summary>No saved commands.</summary>
+    public static string SettingsNoSavedCommandsLabel => Catalog.Get(nameof(SettingsNoSavedCommandsLabel));
+
+    /// <summary>Choices that apply to every Git panel. A repository's identity and signing are set in its panel, from Tools ▸ Repository.</summary>
+    public static string SettingsPageDescription => Catalog.Get(nameof(SettingsPageDescription));
+
+    /// <summary>Commands saved from Run Custom Command… in a Git panel. Every Git panel offers them.</summary>
+    public static string SettingsSavedCommandsDescription => Catalog.Get(nameof(SettingsSavedCommandsDescription));
+
+    /// <summary>Saved commands</summary>
+    public static string SettingsSavedCommandsHeading => Catalog.Get(nameof(SettingsSavedCommandsHeading));
+
+    /// <summary>Saved commands</summary>
+    public static string SettingsSavedCommandsName => Catalog.Get(nameof(SettingsSavedCommandsName));
+
+    /// <summary>Show diffs side by side</summary>
+    public static string SettingsShowDiffsSideBySideName => Catalog.Get(nameof(SettingsShowDiffsSideBySideName));
+
+    /// <summary>Show side by side</summary>
+    public static string SettingsShowSideBySideLabel => Catalog.Get(nameof(SettingsShowSideBySideLabel));
+
+    /// <summary>Show whitespace characters in diffs</summary>
+    public static string SettingsShowWhitespaceCharactersInDiffsName => Catalog.Get(nameof(SettingsShowWhitespaceCharactersInDiffsName));
+
+    /// <summary>Show whitespace characters</summary>
+    public static string SettingsShowWhitespaceCharactersLabel => Catalog.Get(nameof(SettingsShowWhitespaceCharactersLabel));
+
+    /// <summary>A UTF-8 text file on this computer with one word per line. Check Spelling looks up a commit message's words in it.</summary>
+    public static string SettingsSpellingDictionaryDescription => Catalog.Get(nameof(SettingsSpellingDictionaryDescription));
+
+    /// <summary>Spelling dictionary file</summary>
+    public static string SettingsSpellingDictionaryFileName => Catalog.Get(nameof(SettingsSpellingDictionaryFileName));
+
+    /// <summary>Spelling dictionary</summary>
+    public static string SettingsSpellingDictionaryLabel => Catalog.Get(nameof(SettingsSpellingDictionaryLabel));
+
+    /// <summary>The count shown as you type a subject. A guide only; it never blocks a commit.</summary>
+    public static string SettingsSubjectLengthGuideDescription => Catalog.Get(nameof(SettingsSubjectLengthGuideDescription));
+
+    /// <summary>Subject length guide in characters</summary>
+    public static string SettingsSubjectLengthGuideInCharactersName => Catalog.Get(nameof(SettingsSubjectLengthGuideInCharactersName));
+
+    /// <summary>Subject length guide</summary>
+    public static string SettingsSubjectLengthGuideLabel => Catalog.Get(nameof(SettingsSubjectLengthGuideLabel));
+
+    /// <summary>Wrap long lines in diffs</summary>
+    public static string SettingsWrapLongLinesInDiffsName => Catalog.Get(nameof(SettingsWrapLongLinesInDiffsName));
+
+    /// <summary>Wrap long lines</summary>
+    public static string SettingsWrapLongLinesLabel => Catalog.Get(nameof(SettingsWrapLongLinesLabel));
+
+    /// <summary>Sign commits</summary>
+    public static string SignCommitsOption => Catalog.Get(nameof(SignCommitsOption));
+
+    /// <summary>Signature verification unavailable</summary>
+    public static string SignatureUnavailable => Catalog.Get(nameof(SignatureUnavailable));
+
+    /// <summary>Signing key fingerprint or identifier</summary>
+    public static string SigningKeyField => Catalog.Get(nameof(SigningKeyField));
+
+    /// <summary>Enter a Key Below</summary>
+    public static string SigningKeyManualChoice => Catalog.Get(nameof(SigningKeyManualChoice));
+
+    /// <summary>Available signing keys</summary>
+    public static string SigningKeysField => Catalog.Get(nameof(SigningKeysField));
+
+    /// <summary>Source revision</summary>
+    public static string SourceRevisionField => Catalog.Get(nameof(SourceRevisionField));
+
+    /// <summary>Loading canceled.</summary>
+    public static string SpecialistLoadingCanceled => Catalog.Get(nameof(SpecialistLoadingCanceled));
+
+    /// <summary>The repository changed while loading. Refresh this view.</summary>
+    public static string SpecialistRepositoryChanged => Catalog.Get(nameof(SpecialistRepositoryChanged));
+
+    /// <summary>The repository is no longer open.</summary>
+    public static string SpecialistRepositoryClosed => Catalog.Get(nameof(SpecialistRepositoryClosed));
+
+    /// <summary>Every word was found in this dictionary.</summary>
+    public static string SpellingAllFound => Catalog.Get(nameof(SpellingAllFound));
+
+    /// <summary>No file was found at this path. Choose a UTF-8 text file with one word per line.</summary>
+    public static string SpellingDictionaryMissing => Catalog.Get(nameof(SpellingDictionaryMissing));
+
+    /// <summary>Choose Spelling Dictionary</summary>
+    public static string SpellingDictionaryPickerTitle => Catalog.Get(nameof(SpellingDictionaryPickerTitle));
+
+    /// <summary>Choose a spelling dictionary smaller than 8 MiB.</summary>
+    public static string SpellingDictionaryTooLarge => Catalog.Get(nameof(SpellingDictionaryTooLarge));
+
+    /// <summary>Choose a spelling dictionary in Settings ▸ Git. Use a UTF-8 file with one word per line.</summary>
+    public static string SpellingNoDictionary => Catalog.Get(nameof(SpellingNoDictionary));
+
+    /// <summary>Asura couldn't read the spelling dictionary. Check that the dictionary file still exists, then try again.</summary>
+    public static string SpellingReadFailed => Catalog.Get(nameof(SpellingReadFailed));
+
+    /// <summary>
+    /// Words to review (proper names and code identifiers may be intentional):<br/>
+    /// <br/>
+    /// {words}<br/>
+    /// </summary>
+    public static string SpellingWordsToReview(string words) => Catalog.Format(nameof(SpellingWordsToReview), MessageArgument.Of(words));
+
+    /// <summary>Staged changes exceed the assistance limit. Select a smaller commit.</summary>
+    public static string StagedDiffTooLargeDetail => Catalog.Get(nameof(StagedDiffTooLargeDetail));
+
+    /// <summary>View staged as list</summary>
+    public static string StagedShowListTooltip => Catalog.Get(nameof(StagedShowListTooltip));
+
+    /// <summary>View staged as tree</summary>
+    public static string StagedShowTreeTooltip => Catalog.Get(nameof(StagedShowTreeTooltip));
+
+    /// <summary>Starting branch or revision</summary>
+    public static string StartingBranchField => Catalog.Get(nameof(StartingBranchField));
+
+    /// <summary>Starting revision</summary>
+    public static string StartingRevisionField => Catalog.Get(nameof(StartingRevisionField));
+
+    /// <summary>Include new files</summary>
+    public static string StashIncludeNewFilesOption => Catalog.Get(nameof(StashIncludeNewFilesOption));
+
+    /// <summary>Keep staged changes</summary>
+    public static string StashKeepStagedOption => Catalog.Get(nameof(StashKeepStagedOption));
+
+    /// <summary>Stash Patch · {reference}</summary>
+    public static string StashPatchTitle(string reference) => Catalog.Format(nameof(StashPatchTitle), MessageArgument.Of(reference));
+
+    /// <summary>Message (optional)</summary>
+    public static string StashPushMessageOptionalLabel => Catalog.Get(nameof(StashPushMessageOptionalLabel));
+
+    /// <summary>Stash</summary>
+    public static string StashPushStashButton => Catalog.Get(nameof(StashPushStashButton));
+
+    /// <summary>Stash Changes</summary>
+    public static string StashPushStashChangesTitle => Catalog.Get(nameof(StashPushStashChangesTitle));
+
+    /// <summary>Stash message</summary>
+    public static string StashPushStashMessageName => Catalog.Get(nameof(StashPushStashMessageName));
+
+    /// <summary>Working changes move onto the stash list and the working tree returns to HEAD.</summary>
+    public static string StashPushSubtitle => Catalog.Get(nameof(StashPushSubtitle));
+
+    /// <summary>Commits</summary>
+    public static string StatisticsCommitsLabel => Catalog.Get(nameof(StatisticsCommitsLabel));
+
+    /// <summary>Contributor</summary>
+    public static string StatisticsContributorLabel => Catalog.Get(nameof(StatisticsContributorLabel));
+
+    /// <summary>Contributors by commit count</summary>
+    public static string StatisticsContributorsByCommitCountName => Catalog.Get(nameof(StatisticsContributorsByCommitCountName));
+
+    /// <summary>No commits yet.</summary>
+    public static string StatisticsNoCommitsYetLabel => Catalog.Get(nameof(StatisticsNoCommitsYetLabel));
+
+    /// <summary>Repository size treemap</summary>
+    public static string StatisticsRepositorySizeTreemapName => Catalog.Get(nameof(StatisticsRepositorySizeTreemapName));
+
+    /// <summary>Repository Statistics</summary>
+    public static string StatisticsRepositoryStatisticsTitle => Catalog.Get(nameof(StatisticsRepositoryStatisticsTitle));
+
+    /// <summary>Tracked blob sizes at HEAD. Each rectangle represents a top-level folder; submodule contents are counted in their own repository.</summary>
+    public static string StatisticsSubtitle => Catalog.Get(nameof(StatisticsSubtitle));
+
+    /// <summary>Enter a whole number from {minimum} to {maximum}.</summary>
+    public static string SubjectGuideRange(string minimum, string maximum) => Catalog.Format(nameof(SubjectGuideRange), MessageArgument.Of(minimum), MessageArgument.Of(maximum));
+
+    /// <summary>{action, select, Add {Add} Initialize {Initialize} Update {Update} Sync {Sync} other {Remove}}</summary>
+    public static string SubmoduleAction(string action) => Catalog.Format(nameof(SubmoduleAction), MessageArgument.Of(action));
+
+    /// <summary>The submodule action couldn’t finish. Refresh, then try again.</summary>
+    public static string SubmoduleActionFailed => Catalog.Get(nameof(SubmoduleActionFailed));
+
+    /// <summary>Actions</summary>
+    public static string SubmoduleActionsLabel => Catalog.Get(nameof(SubmoduleActionsLabel));
+
+    /// <summary>Actions</summary>
+    public static string SubmoduleActionsName => Catalog.Get(nameof(SubmoduleActionsName));
+
+    /// <summary>Refresh, update or compare this submodule</summary>
+    public static string SubmoduleActionsTooltip => Catalog.Get(nameof(SubmoduleActionsTooltip));
+
+    /// <summary>Checked-out revision</summary>
+    public static string SubmoduleCheckedOutRevisionLabel => Catalog.Get(nameof(SubmoduleCheckedOutRevisionLabel));
+
+    /// <summary>Submodule checked-out revision</summary>
+    public static string SubmoduleCheckoutRevisionName => Catalog.Get(nameof(SubmoduleCheckoutRevisionName));
+
+    /// <summary>Choose Compare Recorded and Checkout from Actions to list the files that differ.</summary>
+    public static string SubmoduleCompareHint => Catalog.Get(nameof(SubmoduleCompareHint));
+
+    /// <summary>Compare Recorded and Checkout</summary>
+    public static string SubmoduleCompareRecordedAndCheckoutMenu => Catalog.Get(nameof(SubmoduleCompareRecordedAndCheckoutMenu));
+
+    /// <summary>Showing checked-out revision against recorded revision. Local uncommitted edits are shown in the opened submodule panel.</summary>
+    public static string SubmoduleComparisonNote => Catalog.Get(nameof(SubmoduleComparisonNote));
+
+    /// <summary>{action, select, Add {Add Submodule “{path}”?} Initialize {Initialize Submodule “{path}”?} Update {Update Submodule “{path}”?} Sync {Sync Submodule “{path}”?} other {Remove Submodule “{path}”?}}</summary>
+    public static string SubmoduleConfirmHeading(string action, string path) => Catalog.Format(nameof(SubmoduleConfirmHeading), MessageArgument.Of(action), MessageArgument.Of(path));
+
+    /// <summary>Submodule {path}</summary>
+    public static string SubmoduleDialogTitle(string path) => Catalog.Format(nameof(SubmoduleDialogTitle), MessageArgument.Of(path));
+
+    /// <summary>This submodule has local edits. Git may refuse to move the checkout until they are saved.</summary>
+    public static string SubmoduleDirtyNotice => Catalog.Get(nameof(SubmoduleDirtyNotice));
+
+    /// <summary>Submodule</summary>
+    public static string SubmoduleField => Catalog.Get(nameof(SubmoduleField));
+
+    /// <summary>Update and initialize operate recursively. Removal stages deletion in the parent repository.</summary>
+    public static string SubmoduleFormDetail => Catalog.Get(nameof(SubmoduleFormDetail));
+
+    /// <summary>{action, select, Add {Add Submodule} Initialize {Initialize Submodule} Update {Update Submodule} Sync {Sync Submodule} other {Remove Submodule}}</summary>
+    public static string SubmoduleFormTitle(string action) => Catalog.Format(nameof(SubmoduleFormTitle), MessageArgument.Of(action));
+
+    /// <summary>Initialize…</summary>
+    public static string SubmoduleInitializeMenu => Catalog.Get(nameof(SubmoduleInitializeMenu));
+
+    /// <summary>This submodule is no longer recorded in the repository.</summary>
+    public static string SubmoduleNoLongerRecorded => Catalog.Get(nameof(SubmoduleNoLongerRecorded));
+
+    /// <summary>Not checked out</summary>
+    public static string SubmoduleNotCheckedOut => Catalog.Get(nameof(SubmoduleNotCheckedOut));
+
+    /// <summary>The submodule couldn’t be opened</summary>
+    public static string SubmoduleOpenFailed => Catalog.Get(nameof(SubmoduleOpenFailed));
+
+    /// <summary>Open Submodule</summary>
+    public static string SubmoduleOpenSubmoduleButton => Catalog.Get(nameof(SubmoduleOpenSubmoduleButton));
+
+    /// <summary>Submodule path</summary>
+    public static string SubmodulePathField => Catalog.Get(nameof(SubmodulePathField));
+
+    /// <summary>Recorded revision: {revision}</summary>
+    public static string SubmoduleRecordedRevisionDetail(string revision) => Catalog.Format(nameof(SubmoduleRecordedRevisionDetail), MessageArgument.Of(revision));
+
+    /// <summary>Recorded revision</summary>
+    public static string SubmoduleRecordedRevisionLabel => Catalog.Get(nameof(SubmoduleRecordedRevisionLabel));
+
+    /// <summary>Submodule revision recorded in parent index</summary>
+    public static string SubmoduleRecordedRevisionName => Catalog.Get(nameof(SubmoduleRecordedRevisionName));
+
+    /// <summary>The action applies recursively to this submodule.</summary>
+    public static string SubmoduleRecursiveNotice => Catalog.Get(nameof(SubmoduleRecursiveNotice));
+
+    /// <summary>The recorded and checked-out revisions contain the same files.</summary>
+    public static string SubmoduleSameFiles => Catalog.Get(nameof(SubmoduleSameFiles));
+
+    /// <summary>Select a file to see how it changed.</summary>
+    public static string SubmoduleSelectFileHint => Catalog.Get(nameof(SubmoduleSelectFileHint));
+
+    /// <summary>Selected submodule file patch</summary>
+    public static string SubmoduleSelectedSubmoduleFilePatchName => Catalog.Get(nameof(SubmoduleSelectedSubmoduleFilePatchName));
+
+    /// <summary>Initialized · clean</summary>
+    public static string SubmoduleStateClean => Catalog.Get(nameof(SubmoduleStateClean));
+
+    /// <summary>Initialized · clean · checkout differs from recorded revision</summary>
+    public static string SubmoduleStateCleanMoved => Catalog.Get(nameof(SubmoduleStateCleanMoved));
+
+    /// <summary>Initialized · local changes present</summary>
+    public static string SubmoduleStateDirty => Catalog.Get(nameof(SubmoduleStateDirty));
+
+    /// <summary>Initialized · local changes present · checkout differs from recorded revision</summary>
+    public static string SubmoduleStateDirtyMoved => Catalog.Get(nameof(SubmoduleStateDirtyMoved));
+
+    /// <summary>Not initialized</summary>
+    public static string SubmoduleStateNotInitialized => Catalog.Get(nameof(SubmoduleStateNotInitialized));
+
+    /// <summary>Submodule revision changes</summary>
+    public static string SubmoduleSubmoduleRevisionChangesName => Catalog.Get(nameof(SubmoduleSubmoduleRevisionChangesName));
+
+    /// <summary>Submodule</summary>
+    public static string SubmoduleSubmoduleTitle => Catalog.Get(nameof(SubmoduleSubmoduleTitle));
+
+    /// <summary>Sync Configured URL…</summary>
+    public static string SubmoduleSyncConfiguredURLMenu => Catalog.Get(nameof(SubmoduleSyncConfiguredURLMenu));
+
+    /// <summary>Update Checkout…</summary>
+    public static string SubmoduleUpdateCheckoutMenu => Catalog.Get(nameof(SubmoduleUpdateCheckoutMenu));
+
+    /// <summary>Switch to the new branch</summary>
+    public static string SwitchToNewBranchOption => Catalog.Get(nameof(SwitchToNewBranchOption));
+
+    /// <summary>Create Tag</summary>
+    public static string TagCreateCreateTagButton => Catalog.Get(nameof(TagCreateCreateTagButton));
+
+    /// <summary>Create Tag</summary>
+    public static string TagCreateCreateTagTitle => Catalog.Get(nameof(TagCreateCreateTagTitle));
+
+    /// <summary>Message (optional)</summary>
+    public static string TagCreateMessageOptionalLabel => Catalog.Get(nameof(TagCreateMessageOptionalLabel));
+
+    /// <summary>Enter a name for the tag.</summary>
+    public static string TagCreateNameEmpty => Catalog.Get(nameof(TagCreateNameEmpty));
+
+    /// <summary>The tag marks the current HEAD commit. A message makes it an annotated tag.</summary>
+    public static string TagCreateSubtitle => Catalog.Get(nameof(TagCreateSubtitle));
+
+    /// <summary>Tag message</summary>
+    public static string TagCreateTagMessageName => Catalog.Get(nameof(TagCreateTagMessageName));
+
+    /// <summary>Tag name</summary>
+    public static string TagCreateTagNameName => Catalog.Get(nameof(TagCreateTagNameName));
+
+    /// <summary>Also delete the tag on remotes</summary>
+    public static string TagDeleteAlsoDeleteTheTagOnRemotesName => Catalog.Get(nameof(TagDeleteAlsoDeleteTheTagOnRemotesName));
+
+    /// <summary>Confirm delete tag</summary>
+    public static string TagDeleteConfirmDeleteTagName => Catalog.Get(nameof(TagDeleteConfirmDeleteTagName));
+
+    /// <summary>Delete Tag</summary>
+    public static string TagDeleteDeleteTagButton => Catalog.Get(nameof(TagDeleteDeleteTagButton));
+
+    /// <summary>The tag is removed from this repository; commits it pointed at are unaffected.</summary>
+    public static string TagDeleteDetail => Catalog.Get(nameof(TagDeleteDetail));
+
+    /// <summary>Also delete on remotes ({remotes})</summary>
+    public static string TagDeleteRemotesOption(string remotes) => Catalog.Format(nameof(TagDeleteRemotesOption), MessageArgument.Of(remotes));
+
+    /// <summary>Delete Tag “{name}”?</summary>
+    public static string TagDeleteTitle(string name) => Catalog.Format(nameof(TagDeleteTitle), MessageArgument.Of(name));
+
+    /// <summary>Target revision</summary>
+    public static string TargetRevisionField => Catalog.Get(nameof(TargetRevisionField));
+
+    /// <summary>Add Pattern</summary>
+    public static string TaskAddPatternAction => Catalog.Get(nameof(TaskAddPatternAction));
+
+    /// <summary>Apply Patch</summary>
+    public static string TaskApplyPatchAction => Catalog.Get(nameof(TaskApplyPatchAction));
+
+    /// <summary>Apply a unified patch to the working tree. Git checks its context before writing files.</summary>
+    public static string TaskApplyPatchDetail => Catalog.Get(nameof(TaskApplyPatchDetail));
+
+    /// <summary>Apply Patch</summary>
+    public static string TaskApplyPatchTitle => Catalog.Get(nameof(TaskApplyPatchTitle));
+
+    /// <summary>Status Read Time</summary>
+    public static string TaskBenchmarkTitle => Catalog.Get(nameof(TaskBenchmarkTitle));
+
+    /// <summary>Start Bisect</summary>
+    public static string TaskBisectStartAction => Catalog.Get(nameof(TaskBisectStartAction));
+
+    /// <summary>Git checks out candidates between these revisions. Mark each good, bad, or skipped in the operation controls.</summary>
+    public static string TaskBisectStartDetail => Catalog.Get(nameof(TaskBisectStartDetail));
+
+    /// <summary>Start Bisect</summary>
+    public static string TaskBisectStartTitle => Catalog.Get(nameof(TaskBisectStartTitle));
+
+    /// <summary>Show Blame</summary>
+    public static string TaskBlameAction => Catalog.Get(nameof(TaskBlameAction));
+
+    /// <summary>File Blame</summary>
+    public static string TaskBlameTitle => Catalog.Get(nameof(TaskBlameTitle));
+
+    /// <summary>Compute a trial merge without moving branches or changing the index and working tree.</summary>
+    public static string TaskConflictForecastDetail => Catalog.Get(nameof(TaskConflictForecastDetail));
+
+    /// <summary>Preview Merge Conflicts</summary>
+    public static string TaskConflictForecastTitle => Catalog.Get(nameof(TaskConflictForecastTitle));
+
+    /// <summary>Review the scope of this operation before running it.</summary>
+    public static string TaskDefaultDetail => Catalog.Get(nameof(TaskDefaultDetail));
+
+    /// <summary>Export Patch</summary>
+    public static string TaskExportPatchAction => Catalog.Get(nameof(TaskExportPatchAction));
+
+    /// <summary>Export Patch</summary>
+    public static string TaskExportPatchTitle => Catalog.Get(nameof(TaskExportPatchTitle));
+
+    /// <summary>Open Diff Tool</summary>
+    public static string TaskExternalDiffAction => Catalog.Get(nameof(TaskExternalDiffAction));
+
+    /// <summary>External Diff Tool</summary>
+    public static string TaskExternalDiffTitle => Catalog.Get(nameof(TaskExternalDiffTitle));
+
+    /// <summary>Open Merge Tool</summary>
+    public static string TaskExternalMergeAction => Catalog.Get(nameof(TaskExternalMergeAction));
+
+    /// <summary>External Merge Tool</summary>
+    public static string TaskExternalMergeTitle => Catalog.Get(nameof(TaskExternalMergeTitle));
+
+    /// <summary>Append one pattern to .gitignore. Tracked files remain tracked.</summary>
+    public static string TaskIgnorePatternDetail => Catalog.Get(nameof(TaskIgnorePatternDetail));
+
+    /// <summary>Add Ignore Pattern</summary>
+    public static string TaskIgnorePatternTitle => Catalog.Get(nameof(TaskIgnorePatternTitle));
+
+    /// <summary>Lock</summary>
+    public static string TaskLfsLockAction => Catalog.Get(nameof(TaskLfsLockAction));
+
+    /// <summary>{task, select, LfsInstall {Git LFS · Install} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Track} LfsUntrack {Git LFS · Untrack} LfsLock {Git LFS · Lock} LfsUnlock {Git LFS · Unlock} other {Git LFS · Status}}</summary>
+    public static string TaskLfsTitle(string task) => Catalog.Format(nameof(TaskLfsTitle), MessageArgument.Of(task));
+
+    /// <summary>Track</summary>
+    public static string TaskLfsTrackAction => Catalog.Get(nameof(TaskLfsTrackAction));
+
+    /// <summary>Unlock</summary>
+    public static string TaskLfsUnlockAction => Catalog.Get(nameof(TaskLfsUnlockAction));
+
+    /// <summary>Untrack</summary>
+    public static string TaskLfsUntrackAction => Catalog.Get(nameof(TaskLfsUntrackAction));
+
+    /// <summary>Preview</summary>
+    public static string TaskPreviewAction => Catalog.Get(nameof(TaskPreviewAction));
+
+    /// <summary>Prune</summary>
+    public static string TaskPruneAction => Catalog.Get(nameof(TaskPruneAction));
+
+    /// <summary>Prune Remote Branches</summary>
+    public static string TaskPruneRemoteTitle => Catalog.Get(nameof(TaskPruneRemoteTitle));
+
+    /// <summary>Show History</summary>
+    public static string TaskRangeHistoryAction => Catalog.Get(nameof(TaskRangeHistoryAction));
+
+    /// <summary>Line History</summary>
+    public static string TaskRangeHistoryTitle => Catalog.Get(nameof(TaskRangeHistoryTitle));
+
+    /// <summary>Run</summary>
+    public static string TaskRunAction => Catalog.Get(nameof(TaskRunAction));
+
+    /// <summary>Set Tracking Branch</summary>
+    public static string TaskSetUpstreamAction => Catalog.Get(nameof(TaskSetUpstreamAction));
+
+    /// <summary>Set Tracking Branch</summary>
+    public static string TaskSetUpstreamTitle => Catalog.Get(nameof(TaskSetUpstreamTitle));
+
+    /// <summary>Verify Signature</summary>
+    public static string TaskSignatureAction => Catalog.Get(nameof(TaskSignatureAction));
+
+    /// <summary>Commit Signature</summary>
+    public static string TaskSignatureTitle => Catalog.Get(nameof(TaskSignatureTitle));
+
+    /// <summary>Repository Statistics</summary>
+    public static string TaskStatisticsTitle => Catalog.Get(nameof(TaskStatisticsTitle));
+
+    /// <summary>Remove Tracking Branch</summary>
+    public static string TaskUnsetUpstreamAction => Catalog.Get(nameof(TaskUnsetUpstreamAction));
+
+    /// <summary>Remove Tracking Branch</summary>
+    public static string TaskUnsetUpstreamTitle => Catalog.Get(nameof(TaskUnsetUpstreamTitle));
+
+    /// <summary>Tracking branch</summary>
+    public static string TrackingBranchField => Catalog.Get(nameof(TrackingBranchField));
+
+    /// <summary>{branch} (no commits)</summary>
+    public static string UnbornBranchStatus(string branch) => Catalog.Format(nameof(UnbornBranchStatus), MessageArgument.Of(branch));
+
     /// <summary>{count, plural, =0 {No unresolved files} one {# unresolved file} other {# unresolved files}}</summary>
     public static string UnresolvedFileCount(long count) => Catalog.Format(nameof(UnresolvedFileCount), MessageArgument.Of(count));
+
+    /// <summary>View unstaged as list</summary>
+    public static string UnstagedShowListTooltip => Catalog.Get(nameof(UnstagedShowListTooltip));
+
+    /// <summary>View unstaged as tree</summary>
+    public static string UnstagedShowTreeTooltip => Catalog.Get(nameof(UnstagedShowTreeTooltip));
+
+    /// <summary>Choose {field}</summary>
+    public static string WorkflowChooseFieldName(string field) => Catalog.Format(nameof(WorkflowChooseFieldName), MessageArgument.Of(field));
+
+    /// <summary>Enter a value to continue.</summary>
+    public static string WorkflowValueRequired => Catalog.Get(nameof(WorkflowValueRequired));
+
+    /// <summary>Choose a Folder for “{branch}”</summary>
+    public static string WorktreeChooseFolderForBranchTitle(string branch) => Catalog.Format(nameof(WorktreeChooseFolderForBranchTitle), MessageArgument.Of(branch));
+
+    /// <summary>Choose a Folder for the Worktree</summary>
+    public static string WorktreeChooseFolderTitle => Catalog.Get(nameof(WorktreeChooseFolderTitle));
+
+    /// <summary>Worktree</summary>
+    public static string WorktreeField => Catalog.Get(nameof(WorktreeField));
+
+    /// <summary>{action, select, Lock {Lock Worktree} Unlock {Unlock Worktree} other {Remove Worktree}}</summary>
+    public static string WorktreeFormTitle(string action) => Catalog.Format(nameof(WorktreeFormTitle), MessageArgument.Of(action));
+
+    /// <summary>Lock</summary>
+    public static string WorktreeLockAction => Catalog.Get(nameof(WorktreeLockAction));
+
+    /// <summary>A locked worktree stays registered even when its folder is on a drive that isn’t connected.</summary>
+    public static string WorktreeLockDetail => Catalog.Get(nameof(WorktreeLockDetail));
+
+    /// <summary>Worktree path</summary>
+    public static string WorktreePathField => Catalog.Get(nameof(WorktreePathField));
+
+    /// <summary>Remove Worktree</summary>
+    public static string WorktreeRemoveAction => Catalog.Get(nameof(WorktreeRemoveAction));
+
+    /// <summary>Git removes only a clean worktree. It keeps a worktree with local edits or a lock.</summary>
+    public static string WorktreeRemoveDetail => Catalog.Get(nameof(WorktreeRemoveDetail));
+
+    /// <summary>Remove</summary>
+    public static string WorktreeRemoveVerb => Catalog.Get(nameof(WorktreeRemoveVerb));
+
+    /// <summary>Unlock</summary>
+    public static string WorktreeUnlockAction => Catalog.Get(nameof(WorktreeUnlockAction));
 }

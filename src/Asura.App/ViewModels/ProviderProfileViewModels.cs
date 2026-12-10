@@ -130,8 +130,8 @@ public sealed class McpServerProfileItemViewModel : ObservableObject
 
     public string TransportSummary => TransportKind switch
     {
-        McpServerTransportKind.Stdio => "Local stdio",
-        McpServerTransportKind.StreamableHttp => "Streamable HTTP",
+        McpServerTransportKind.Stdio => ShellText.McpTransportStdio,
+        McpServerTransportKind.StreamableHttp => ShellText.McpTransportStreamableHttp,
         _ => throw new ArgumentOutOfRangeException(
             nameof(TransportKind),
             TransportKind,
@@ -150,7 +150,7 @@ public sealed class McpServerProfileItemViewModel : ObservableObject
     public string EnabledToolSummary =>
         AgentText.EnabledToolCount(EnabledToolCount);
 
-    public string TestActionLabel => IsTesting ? "Testing…" : "Test";
+    public string TestActionLabel => IsTesting ? ShellText.McpTestingButton : ShellText.McpTestButton;
 
     internal void UpdateFrom(McpServerProfileItemViewModel source)
     {
@@ -240,8 +240,8 @@ public sealed record McpServerSecretTargetViewModel(
 {
     public string BindingKindName => BindingKind switch
     {
-        McpServerCredentialBindingKind.EnvironmentVariable => "Environment",
-        McpServerCredentialBindingKind.HttpHeader => "HTTP header",
+        McpServerCredentialBindingKind.EnvironmentVariable => ShellText.McpBindingEnvironment,
+        McpServerCredentialBindingKind.HttpHeader => ShellText.McpBindingHttpHeader,
         _ => throw new ArgumentOutOfRangeException(
             nameof(BindingKind),
             BindingKind,

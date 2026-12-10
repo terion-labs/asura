@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.FileAccessControlDialog"
     x:DataType="vm:FileAccessControlEditorViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:tc="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -26,8 +28,8 @@
          inside its card and the heading and mode line stay in view. -->
     <Grid RowDefinitions="Auto,Auto,Auto">
       <Grid ColumnDefinitions="*,150,Auto" Margin="{controls:Inset Horizontal=Md, Bottom=Xs}">
-        <TextBlock Classes="Eyebrow" Text="Name" />
-        <TextBlock Grid.Column="1" Classes="Eyebrow" Text="Privilege" />
+        <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Name}" />
+        <TextBlock Grid.Column="1" Classes="Eyebrow" Text="{x:Static v:FilesText.AccessControlPrivilegeColumn}" />
         <!-- Sized to the checkbox below it rather than to the word, so the two
              line up and the column takes no more room than the control needs.
              Hidden, it measures nothing and the column closes up entirely,
@@ -36,7 +38,7 @@
             Grid.Column="2"
             Width="38"
             Classes="Eyebrow"
-            Text="Run"
+            Text="{x:Static v:FilesText.AccessControlExecuteColumn}"
             TextAlignment="Center"
             IsVisible="{Binding HasMode}" />
       </Grid>
@@ -75,7 +77,7 @@
                       IsChecked="{Binding CanRun, Mode=TwoWay}"
                       IsVisible="{Binding ShowsExecute}"
                       IsEnabled="{Binding $parent[controls:DialogShell].((vm:FileAccessControlEditorViewModel)DataContext).CanEdit}"
-                      AutomationProperties.Name="{Binding Name, StringFormat={}{0} can run this}" />
+                      AutomationProperties.Name="{Binding Name, Converter={x:Static tc:FilesEtcTextConverters.AccountCanRunName}}" />
                 </Grid>
               </DataTemplate>
             </ItemsControl.ItemTemplate>
@@ -93,7 +95,7 @@
             Text="{Binding ModeText}"
             IsVisible="{Binding HasMode}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Permission bits" />
+            AutomationProperties.Name="{x:Static v:FilesText.PermissionBitsName}" />
         <TextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -105,15 +107,15 @@
 
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
+        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
         <Button
             MinWidth="88"
             Classes="PrimaryButton"
             Click="OnApplyClick"
-            Content="Apply"
+            Content="{x:Static v:CommonText.Apply}"
             IsDefault="True"
             IsEnabled="{Binding CanEdit}"
-            AutomationProperties.Name="Apply permission changes" />
+            AutomationProperties.Name="{x:Static v:FilesText.ApplyPermissionChangesName}" />
       </StackPanel>
     </controls:DialogShell.Footer>
   </controls:DialogShell>

@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -65,7 +66,7 @@ public sealed class TerminalConnectionSettingsViewModel : IDisposable
 
         var stored = existing
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "That connection no longer exists."));
+                ConnectionsText.ConnectionNoLongerExists));
         return new ConnectionEditorViewModel(
             _connectionRuntime,
             stored.Value,

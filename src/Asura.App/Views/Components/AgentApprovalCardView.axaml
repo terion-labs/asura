@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.Components.AgentApprovalCardView"
     x:DataType="vm:IAgentWorkspaceHost"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:ac="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -14,12 +16,12 @@
       Focusable="True"
       KeyboardNavigation.TabNavigation="Local"
       AutomationProperties.Name="{Binding AgentChat.PendingApproval.AccessibleName, FallbackValue='AI agent action approval request'}"
-      AutomationProperties.HelpText="Review the action, where it runs, and its arguments before choosing. Exact identifiers are under Technical Details. Approval applies once to this exact action.">
+      AutomationProperties.HelpText="{x:Static v:AgentText.ApprovalCardHelp}">
     <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
       <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <icons:SymbolIcon Symbol="Shield" FontSize="{DynamicResource ShellIconSizeSm}"
             Foreground="{DynamicResource ShellMutedBrush}" VerticalAlignment="Center" />
-        <TextBlock Grid.Column="1" Classes="Muted" Text="Approval required"
+        <TextBlock Grid.Column="1" Classes="Muted" Text="{x:Static v:AgentText.ApprovalCardHeading}"
             FontSize="{DynamicResource ShellSecondaryFontSize}" VerticalAlignment="Center" />
         <controls:StatusChip Grid.Column="2" Classes.Warning="True"
             IsVisible="{Binding AgentChat.PendingApproval.IsHighRisk}"
@@ -29,7 +31,7 @@
         <TextBlock Classes="Title3"
             Text="{Binding AgentChat.PendingApproval.ToolTitle}" TextWrapping="Wrap" />
         <SelectableTextBlock FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding AgentChat.PendingApproval.TargetDisplayTitle, StringFormat={}In {0}}" TextWrapping="Wrap" />
+            Text="{Binding AgentChat.PendingApproval.TargetDisplayTitle, Converter={x:Static ac:AgentTextConverters.ApprovalTargetIn}}" TextWrapping="Wrap" />
         <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding AgentChat.PendingApproval.Host}" TextWrapping="Wrap"
             IsVisible="{Binding AgentChat.PendingApproval.HasHost}" />
@@ -60,7 +62,7 @@
            one exact action; they are here to check, not to read, so they sit
            one disclosure further down. Inside, one layout for every fact, a
            label over its value, in a framed, inset well at body size. -->
-      <Expander Header="Details" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+      <Expander Header="{x:Static v:CommonText.Details}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
         <Border
             Margin="{controls:Inset Top=Xs}"
             Padding="{controls:Inset Md}"
@@ -81,11 +83,11 @@
           <ScrollViewer MaxHeight="{controls:TextScaled 240}" HorizontalScrollBarVisibility="Disabled">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                <TextBlock Classes="DetailLabel" Text="Risk" />
+                <TextBlock Classes="DetailLabel" Text="{x:Static v:AgentText.ApprovalRiskLabel}" />
                 <TextBlock Classes="DetailValue" Text="{Binding AgentChat.PendingApproval.Risk}" />
               </StackPanel>
               <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                <TextBlock Classes="DetailLabel" Text="Permission" />
+                <TextBlock Classes="DetailLabel" Text="{x:Static v:AgentText.ApprovalPermissionLabel}" />
                 <TextBlock Classes="DetailValue" Text="{Binding AgentChat.PendingApproval.Permission}" />
               </StackPanel>
               <!-- Where it runs, by the names a person sees: the panel, its
@@ -104,24 +106,24 @@
                 </ItemsControl.ItemTemplate>
               </ItemsControl>
               <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                <TextBlock Classes="DetailLabel" Text="Expires" />
+                <TextBlock Classes="DetailLabel" Text="{x:Static v:AgentText.ApprovalExpiresLabel}" />
                 <TextBlock Classes="DetailValue" Text="{Binding AgentChat.PendingApproval.ExpiresAt}" />
               </StackPanel>
               <!-- The identifiers that bind the decision to one exact action,
                    for checking against a log or a support request. One more
                    disclosure down: nobody reads them to decide. -->
-              <Expander Header="Technical Details" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+              <Expander Header="{x:Static v:AgentText.ApprovalTechnicalDetails}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
                 <StackPanel Margin="{controls:Inset Top=Xs}" Spacing="{DynamicResource ShellSpaceSm}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="DetailLabel" Text="Tool ID" />
+                    <TextBlock Classes="DetailLabel" Text="{x:Static v:AgentText.ApprovalToolIdLabel}" />
                     <SelectableTextBlock Classes="DetailValue" Text="{Binding AgentChat.PendingApproval.ToolName}" />
                   </StackPanel>
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="DetailLabel" Text="Runtime target" />
+                    <TextBlock Classes="DetailLabel" Text="{x:Static v:AgentText.ApprovalRuntimeTargetLabel}" />
                     <SelectableTextBlock Classes="DetailValue" Text="{Binding AgentChat.PendingApproval.TargetTitle}" />
                   </StackPanel>
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="DetailLabel" Text="Exact target" />
+                    <TextBlock Classes="DetailLabel" Text="{x:Static v:AgentText.ApprovalExactTargetLabel}" />
                     <SelectableTextBlock Classes="DetailValue" Text="{Binding AgentChat.PendingApproval.ExactTarget}" />
                   </StackPanel>
                   <ItemsControl ItemsSource="{Binding AgentChat.PendingApproval.RoutingArguments}"
@@ -150,25 +152,25 @@
           Text="{Binding AgentChat.PendingApproval.InputYieldWarning}"
           IsVisible="{Binding AgentChat.PendingApproval.TemporarilyYieldsTerminalInput}" />
       <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}"
-          Text="Approval applies to this action only." TextWrapping="Wrap" />
+          Text="{x:Static v:AgentText.ApprovalScopeNote}" TextWrapping="Wrap" />
       <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <Button
             Classes="SecondaryButton"
             HorizontalAlignment="Stretch"
             Click="OnDenyClick"
-            Content="Deny"
+            Content="{x:Static v:AgentText.ApprovalDenyButton}"
             IsEnabled="{Binding AgentChat.CanDecideApproval}"
             KeyboardNavigation.TabIndex="0"
-            AutomationProperties.Name="Deny AI agent action" />
+            AutomationProperties.Name="{x:Static v:AgentText.ApprovalDenyName}" />
         <Button
             Grid.Column="1"
             Classes="PrimaryButton"
             HorizontalAlignment="Stretch"
             Click="OnApproveClick"
-            Content="Approve Once"
+            Content="{x:Static v:AgentText.ApprovalApproveOnceButton}"
             IsEnabled="{Binding AgentChat.CanDecideApproval}"
             KeyboardNavigation.TabIndex="1"
-            AutomationProperties.Name="Approve AI agent action once" />
+            AutomationProperties.Name="{x:Static v:AgentText.ApprovalApproveOnceName}" />
       </Grid>
     </StackPanel>
   </controls:SurfaceCard>

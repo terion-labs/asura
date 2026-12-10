@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Docker;
 
@@ -16,9 +17,7 @@ public sealed class DockerEngineClient(
     IConnectionCommandExecutor executor,
     TimeProvider timeProvider) : IDockerEngineClient
 {
-    private const string RuntimeUnavailableMessage =
-        "Docker is not installed in this environment, or its daemon is not running. "
-        + "Install or start Docker, then retry.";
+    private static string RuntimeUnavailableMessage => DockerText.EngineRuntimeUnavailable;
     private const int ListOutputLimit = 16 * 1024 * 1024;
     private const int InspectOutputLimit = 2 * 1024 * 1024;
     private const int LogOutputLimit = 16 * 1024 * 1024;
@@ -342,9 +341,7 @@ public sealed class DockerEngineClient(
 
         return new DockerResult<string>.Failure(new DockerError(
             DockerErrorCode.ShellUnavailable,
-            "The container has none of the supported interactive shells: "
-            + string.Join(", ", DockerContainerShellCommand.CandidatePaths)
-            + ".",
+            DockerText.EngineNoShell(string.Join(", ", DockerContainerShellCommand.CandidatePaths)),
             false));
     }
 
@@ -666,7 +663,7 @@ public sealed class DockerEngineClient(
             return result.OutputTruncated
                 ? new DockerResult<string>.Failure(new DockerError(
                     DockerErrorCode.InvalidResponse,
-                    "The selected log slice exceeds the 16 MB display limit. Narrow the search or download the complete log.",
+                    DockerText.EngineLogSliceTooLarge,
                     true))
                 : new DockerResult<string>.Success(result.StandardOutput);
         }
@@ -745,7 +742,7 @@ public sealed class DockerEngineClient(
             {
                 return new DockerResult<string>.Failure(new DockerError(
                     DockerErrorCode.InvalidResponse,
-                    $"Docker returned more than {outputLimit / (1024 * 1024)} MB of data.",
+                    DockerText.EngineOutputTooLarge((outputLimit / (1024 * 1024)).ToString(System.Globalization.CultureInfo.InvariantCulture)),
                     true));
             }
 
@@ -827,7 +824,7 @@ public sealed class DockerEngineClient(
 
         return new DockerResult<string>.Failure(new DockerError(
             DockerErrorCode.FileProtocolUnavailable,
-            "This Docker resource has no supported POSIX shell for shallow filesystem browsing.",
+            DockerText.EngineNoBrowseShell,
             false));
     }
 
@@ -852,7 +849,7 @@ public sealed class DockerEngineClient(
         {
             return new DockerResult<IReadOnlyList<FileExecTarget>>.Failure(new DockerError(
                 DockerErrorCode.FileProtocolUnavailable,
-                "Docker networks do not have a filesystem.",
+                DockerText.EngineNetworkNoFilesystem,
                 false));
         }
 
@@ -880,7 +877,7 @@ public sealed class DockerEngineClient(
         return targets.Length == 0
             ? new DockerResult<IReadOnlyList<FileExecTarget>>.Failure(new DockerError(
                 DockerErrorCode.FileProtocolUnavailable,
-                "Browsing a volume needs one local image with a supported POSIX shell.",
+                DockerText.EngineVolumeNeedsShellImage,
                 false))
             : new DockerResult<IReadOnlyList<FileExecTarget>>.Success(Array.AsReadOnly(targets));
     }
@@ -935,7 +932,7 @@ public sealed class DockerEngineClient(
         {
             return new DockerResult<FileContainerLease>.Failure(new DockerError(
                 DockerErrorCode.CommandFailed,
-                "Docker networks do not have a filesystem.",
+                DockerText.EngineNetworkNoFilesystem,
                 false));
         }
 
@@ -971,7 +968,7 @@ public sealed class DockerEngineClient(
             {
                 return new DockerResult<FileContainerLease>.Failure(new DockerError(
                     DockerErrorCode.CommandFailed,
-                    "Browsing a volume needs one local Docker image to mount it. Pull or build an image, then retry.",
+                    DockerText.EngineVolumeNeedsImage,
                     false));
             }
 
@@ -1015,15 +1012,15 @@ public sealed class DockerEngineClient(
                 true),
             ConnectionCommandOutcome.ConnectionFailed => new DockerError(
                 DockerErrorCode.ConnectionFailed,
-                "Asura could not connect to this target.",
+                DockerText.EngineConnectFailed,
                 true),
             ConnectionCommandOutcome.TimedOut => new DockerError(
                 DockerErrorCode.TimedOut,
-                "Docker did not respond before the operation timed out.",
+                DockerText.EngineTimedOut,
                 true),
             ConnectionCommandOutcome.Cancelled => new DockerError(
                 DockerErrorCode.Cancelled,
-                "The Docker operation was canceled.",
+                DockerText.EngineCanceled,
                 true),
             _ when IsRuntimeUnavailableFailure(result.StandardError) => new DockerError(
                 DockerErrorCode.RuntimeUnavailable,
@@ -1044,15 +1041,15 @@ public sealed class DockerEngineClient(
                 true),
             ConnectionCommandOutcome.ConnectionFailed => new DockerError(
                 DockerErrorCode.ConnectionFailed,
-                "Asura could not connect to this target.",
+                DockerText.EngineConnectFailed,
                 true),
             ConnectionCommandOutcome.TimedOut => new DockerError(
                 DockerErrorCode.TimedOut,
-                "Docker did not respond before the operation timed out.",
+                DockerText.EngineTimedOut,
                 true),
             ConnectionCommandOutcome.Cancelled => new DockerError(
                 DockerErrorCode.Cancelled,
-                "The Docker operation was canceled.",
+                DockerText.EngineCanceled,
                 true),
             _ when IsRuntimeUnavailableFailure(result.StandardError) => new DockerError(
                 DockerErrorCode.RuntimeUnavailable,
@@ -1073,15 +1070,15 @@ public sealed class DockerEngineClient(
                 true),
             ConnectionCommandOutcome.ConnectionFailed => new DockerError(
                 DockerErrorCode.ConnectionFailed,
-                "Asura could not connect to this target.",
+                DockerText.EngineConnectFailed,
                 true),
             ConnectionCommandOutcome.TimedOut => new DockerError(
                 DockerErrorCode.TimedOut,
-                "Docker did not respond before the operation timed out.",
+                DockerText.EngineTimedOut,
                 true),
             ConnectionCommandOutcome.Cancelled => new DockerError(
                 DockerErrorCode.Cancelled,
-                "The Docker operation was canceled.",
+                DockerText.EngineCanceled,
                 true),
             _ when IsRuntimeUnavailableFailure(result.StandardError) => new DockerError(
                 DockerErrorCode.RuntimeUnavailable,
@@ -1452,7 +1449,7 @@ public sealed class DockerEngineClient(
         var message = standardError.Trim();
         if (string.IsNullOrEmpty(message))
         {
-            return "Docker could not complete this operation.";
+            return DockerText.EngineCommandFailed;
         }
 
         const int maximumLength = 800;
@@ -1481,13 +1478,13 @@ public sealed class DockerEngineClient(
     private static DockerResult<T> Unsupported<T>() =>
         new DockerResult<T>.Failure(new DockerError(
             DockerErrorCode.ConnectionFailed,
-            "Docker panels support local and SSH connections.",
+            DockerText.EngineConnectionUnsupported,
             false));
 
     private static DockerResult<T> InvalidResponse<T>() =>
         new DockerResult<T>.Failure(new DockerError(
             DockerErrorCode.InvalidResponse,
-            "Docker returned a response Asura could not read.",
+            DockerText.EngineResponseUnreadable,
             true));
 
     private sealed record ContainerStatistics(

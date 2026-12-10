@@ -1,4 +1,5 @@
 using System.Runtime.CompilerServices;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -105,6 +106,6 @@ internal static class FilePanelTree
         FilePanelResult<FilePanelEntry>.Failure(new FilePanelError(
             FilePanelErrorCode.InvalidLocation,
             "file_list_continuation_cycle",
-            "The file provider repeated a continuation token while traversing the location.",
+            FilesText.FileListContinuationRepeated,
             Retryable: false));
 }

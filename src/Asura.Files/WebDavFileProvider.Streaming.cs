@@ -1,5 +1,6 @@
 using System.Net;
 using System.Net.Http.Headers;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -54,7 +55,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested read exceeds the provider's bounded-read limit.");
+                FilesText.WebDavProviderReadTooLarge);
         }
 
         if (limitError is not null)
@@ -73,7 +74,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.IsDirectory,
-                "A WebDAV collection cannot be read as a file.");
+                FilesText.WebDavProviderReadCollection);
         }
 
         var size = entry.Size!.Value;
@@ -81,7 +82,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.RangeNotSatisfiable,
-                "The requested offset is beyond the end of the WebDAV resource.");
+                FilesText.WebDavProviderReadOffset);
         }
 
         var remaining = size - request.Offset;
@@ -127,7 +128,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.IoFailure,
-                "The WebDAV server ignored a nonzero byte range; consuming the full prefix would violate the read bound.");
+                FilesText.WebDavProviderRangeIgnored);
         }
 
         if (response.StatusCode == HttpStatusCode.PartialContent)
@@ -144,7 +145,7 @@ public sealed partial class WebDavFileProvider
             {
                 return Failure<FileReadReceipt>(
                     FileProviderErrorCode.IoFailure,
-                    "The WebDAV server returned a partial response for a different byte range.");
+                    FilesText.WebDavProviderRangeMismatch);
             }
         }
 
@@ -153,7 +154,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The WebDAV resource changed before its requested range was read.");
+                FilesText.WebDavProviderResourceChanged);
         }
 
         await using var content = await response.Content
@@ -172,7 +173,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.UnexpectedEndOfStream,
-                "The WebDAV response ended before all requested bytes were received.");
+                FilesText.WebDavProviderResponseEnded);
         }
 
         return FileProviderResult<FileReadReceipt>.Success(new FileReadReceipt(
@@ -206,7 +207,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileWriteReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The WebDAV provider root cannot be replaced with a file.");
+                FilesText.WebDavProviderRootReplaceFile);
         }
 
         var precondition = RemoteFileProviderUtilities.MergeLocationVersion(
@@ -251,7 +252,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileWriteReceipt>(
                 FileProviderErrorCode.UnexpectedEndOfStream,
-                "The WebDAV transport did not consume the declared upload content.");
+                FilesText.WebDavProviderUploadIncomplete);
         }
 
         FileEntry entry;

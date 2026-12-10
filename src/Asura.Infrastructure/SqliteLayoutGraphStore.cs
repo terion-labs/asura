@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Microsoft.Data.Sqlite;
 
 namespace Asura.Infrastructure;
@@ -40,7 +41,7 @@ public sealed class SqliteLayoutGraphStore : ILayoutGraphStore
         {
             return Failure(
                 DefinitionStoreErrorCode.InvalidDefinition,
-                "The layout cannot be serialized by this application version.");
+                ShellText.DefinitionStoreLayoutUnwritable);
         }
 
         var screenWrites = new List<(PendingWrite Write, long ExpectedRevision)>(screens.Count);
@@ -50,7 +51,7 @@ public sealed class SqliteLayoutGraphStore : ILayoutGraphStore
             {
                 return Failure(
                     DefinitionStoreErrorCode.InvalidDefinition,
-                    "A reconciled screen cannot be serialized by this application version.");
+                    ShellText.DefinitionStoreScreenUnwritable);
             }
 
             screenWrites.Add((screenWrite, screen.ExpectedRevision));
@@ -142,19 +143,19 @@ public sealed class SqliteLayoutGraphStore : ILayoutGraphStore
         {
             return Failure(
                 DefinitionStoreErrorCode.Cancelled,
-                "The layout save was canceled and rolled back.");
+                ShellText.DefinitionStoreLayoutSaveCanceled);
         }
         catch (SqliteException)
         {
             return Failure(
                 DefinitionStoreErrorCode.StorageFailure,
-                "Asura couldn't save the layout. Try again.");
+                ShellText.DefinitionStoreLayoutSaveFailed);
         }
         catch (FormatException)
         {
             return Failure(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -175,7 +176,7 @@ public sealed class SqliteLayoutGraphStore : ILayoutGraphStore
             {
                 return new DefinitionStoreError(
                     DefinitionStoreErrorCode.InvalidDefinition,
-                    "This version of Asura can't save this item.");
+                    ShellText.DefinitionStoreVersionCantSave);
             }
 
             pending.Add((prepared, write.ExpectedRevision));
@@ -246,19 +247,19 @@ public sealed class SqliteLayoutGraphStore : ILayoutGraphStore
         {
             return new DefinitionStoreError(
                 DefinitionStoreErrorCode.Cancelled,
-                "The graph save was canceled and rolled back.");
+                ShellText.DefinitionStoreGraphSaveCanceled);
         }
         catch (SqliteException)
         {
             return new DefinitionStoreError(
                 DefinitionStoreErrorCode.StorageFailure,
-                "Asura couldn't save the change. Try again.");
+                ShellText.DefinitionStoreSaveFailed);
         }
         catch (FormatException)
         {
             return new DefinitionStoreError(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -387,8 +388,8 @@ public sealed class SqliteLayoutGraphStore : ILayoutGraphStore
             default,
             DefinitionStoreErrorCode.RevisionConflict,
             expectedRevision is null
-                ? "It already exists. Reopen it and try again."
-                : "It changed somewhere else before it could be saved. Reopen it and try again.");
+                ? ShellText.DefinitionStoreAlreadyExists
+                : ShellText.CatalogSaveConflict);
     }
 
     private static async Task ReplaceReferencesAsync(

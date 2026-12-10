@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -123,7 +124,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                     ? DefinitionStoreResult<StoredDefinition<TDefinition>>.Success(stored)
                     : DefinitionStoreResult<StoredDefinition<TDefinition>>.Failure(new(
                         DefinitionStoreErrorCode.NotFound,
-                        "That item no longer exists.")));
+                        ShellText.CatalogItemGone)));
             }
         }
 
@@ -155,7 +156,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                     return ValueTask.FromResult(
                         DefinitionStoreResult<StoredDefinition<TDefinition>>.Failure(new(
                             DefinitionStoreErrorCode.RevisionConflict,
-                            "It changed somewhere else before it could be saved. Reopen it and try again.")));
+                            ShellText.CatalogSaveConflict)));
                 }
 
                 var now = DateTimeOffset.UtcNow;
@@ -184,7 +185,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                         ? DefinitionStoreResult<Unit>.Success(Unit.Value)
                         : DefinitionStoreResult<Unit>.Failure(new(
                             DefinitionStoreErrorCode.RevisionConflict,
-                            "It changed somewhere else before it could be deleted. Reopen it and try again.")));
+                            ShellText.CatalogDeleteConflict)));
             }
         }
     }
@@ -309,7 +310,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                     return DefinitionStoreResult<StoredDefinition<LayoutDefinition>>.Failure(
                         new DefinitionStoreError(
                             DefinitionStoreErrorCode.DependencyConflict,
-                            $"This change would break the saved screen “{screen.Value.Name}”. Change the screen first, then save the layout again."));
+                            WorkspacesText.CatalogScreenWouldBreak(screen.Value.Name)));
                 }
 
                 reconciled.Add((updated, screen.Revision));
@@ -713,7 +714,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                 return DefinitionStoreResult<Unit>.Failure(
                     new DefinitionStoreError(
                         DefinitionStoreErrorCode.DependencyConflict,
-                        "A saved screen or workspace uses this AI provider for its agent, so it can't be deleted."));
+                        AgentText.CatalogProviderInUseDelete));
             }
 
             if (key.Kind == WorkspaceDefinition.Kind
@@ -725,7 +726,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                 return DefinitionStoreResult<Unit>.Failure(
                     new DefinitionStoreError(
                         DefinitionStoreErrorCode.DependencyConflict,
-                        $"The {WorkspaceDefinition.DefaultWorkspaceName} workspace always exists and can't be deleted."));
+                        WorkspacesText.CatalogDefaultWorkspaceUndeletable(WorkspaceDefinition.DefaultWorkspaceName)));
             }
 
             if (key.Kind == NetworkConnectionProfile.Kind
@@ -734,7 +735,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                 return DefinitionStoreResult<Unit>.Failure(
                     new DefinitionStoreError(
                         DefinitionStoreErrorCode.DependencyConflict,
-                        "The default route or a workspace's network settings use this route, so it can't be deleted."));
+                        ConnectionsText.CatalogRouteInUse));
             }
 
             var result = key.Kind switch
@@ -788,7 +789,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                         StringComparison.Ordinal) =>
                     DefinitionStoreResult<Unit>.Failure(new DefinitionStoreError(
                         DefinitionStoreErrorCode.DependencyConflict,
-                        "Asura's network settings always exist and can't be deleted.")),
+                        ConnectionsText.CatalogNetworkSettingsUndeletable)),
                 var kind when kind == ApplicationNetworkSettings.Kind =>
                     await _applicationNetworkSettings.DeleteAsync(key, expectedRevision, cancellationToken)
                         .ConfigureAwait(false),
@@ -799,13 +800,13 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                         StringComparison.Ordinal) =>
                     DefinitionStoreResult<Unit>.Failure(new DefinitionStoreError(
                         DefinitionStoreErrorCode.DependencyConflict,
-                        "The default browser profile can't be deleted.")),
+                        BrowserText.CatalogDefaultProfileUndeletable)),
                 var kind when kind == BrowserProfileDefinition.Kind =>
                     await _browserProfiles.DeleteAsync(key, expectedRevision, cancellationToken)
                         .ConfigureAwait(false),
                 _ => DefinitionStoreResult<Unit>.Failure(new DefinitionStoreError(
                     DefinitionStoreErrorCode.UnsupportedKind,
-                    "This item can't be deleted.")),
+                    ShellText.CatalogItemUndeletable)),
             };
             if (result.IsSuccess)
             {
@@ -931,7 +932,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         {
             return new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "The selected layout no longer exists.");
+                WorkspacesText.CatalogLayoutMissing);
         }
 
         var validation = ScreenValidator.Validate(definition, layout);
@@ -953,7 +954,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         {
             return new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "A panel uses a connection that no longer exists. Choose another connection for it.");
+                WorkspacesText.CatalogPanelConnectionMissing);
         }
 
         if (ValidateKubernetesTargets(definition.Panels) is { } kubernetesProblem)
@@ -970,7 +971,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             && !fileProviderIds.Contains(id))
             ? new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "A panel uses a file provider that no longer exists. Choose another file provider for it.")
+                FilesText.CatalogPanelProviderMissing)
             : null;
     }
 
@@ -1028,7 +1029,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                     when !connectionIds.Contains(connection.ConnectionId):
                     return MissingWorkspaceDependency("connection");
                 case WorkspaceEntry.ScreenReference screen when !screenIds.Contains(screen.ScreenId):
-                    return MissingWorkspaceDependency("saved screen");
+                    return MissingWorkspaceDependency("screen");
                 case WorkspaceEntry.Tab tab when !layouts.TryGetValue(tab.LayoutId, out _):
                     return MissingWorkspaceDependency("layout");
                 case WorkspaceEntry.Tab tab:
@@ -1061,7 +1062,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                         && !BuiltInFileProviders.IsIntrinsic(id)
                         && !fileProviderIds.Contains(id)))
                     {
-                        return MissingWorkspaceDependency("file provider");
+                        return MissingWorkspaceDependency("fileProvider");
                     }
 
                     break;
@@ -1110,7 +1111,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     private static DefinitionStoreError MissingAgentPolicyProvider() =>
         new(
             DefinitionStoreErrorCode.DependencyConflict,
-            "The agent settings need an AI provider that exists and is turned on.");
+            AgentText.CatalogPolicyProviderMissing);
 
     private DefinitionStoreError? ValidateTerminalProfile(TerminalProfile definition)
     {
@@ -1125,7 +1126,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             ? null
             : new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "The selected terminal keymap no longer exists. Choose another keymap.");
+                TerminalText.CatalogKeymapMissing);
     }
 
     private DefinitionStoreError? ValidateKeymap(KeymapProfile definition)
@@ -1164,7 +1165,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             ? null
             : new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "An SFTP file provider needs an SSH connection. Choose one, then save again.");
+                FilesText.CatalogSftpNeedsSsh);
     }
 
     private DefinitionStoreError? ValidateQuickTerminalSettings(QuickTerminalSettings definition) =>
@@ -1183,13 +1184,13 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         {
             return new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "A saved screen or workspace uses this AI provider for its agent, so it can't be turned off.");
+                AgentText.CatalogProviderInUseDisable);
         }
 
         return Snapshot.AiProviderProfiles.Any(item =>
             item.Value.Key != definition.Key
             && item.Value.Order == definition.Order)
-            ? Invalid("Each AI provider needs its own place in the list.")
+            ? Invalid(AgentText.CatalogProviderOrderTaken)
             : null;
     }
 
@@ -1209,7 +1210,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                 || definition.Persistence != BrowserProfilePersistence.DurableMetadata
                 || definition.Authentication is not null)
             ? Invalid(
-                "The default browser profile must stay on and can't use saved credentials.")
+                BrowserText.CatalogDefaultProfileRules)
             : null;
     }
 
@@ -1229,14 +1230,14 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         return definition.TunnelConnectionId is { } tunnelId
             && !Snapshot.Connections.Any(item => item.Value.Id == tunnelId
                 && item.Value.Endpoint is ConnectionEndpoint.Ssh && item.Value.HostConnectionId is null)
-            ? new(DefinitionStoreErrorCode.DependencyConflict, "The SSH tunnel for Kubernetes must be an SSH connection that doesn't go through another host.")
+            ? new(DefinitionStoreErrorCode.DependencyConflict, KubernetesText.CatalogTunnelInvalid)
             : null;
     }
 
     private DefinitionStoreError? ValidateKubernetesTargets(IReadOnlyList<ScreenPanelDefinition> panels) =>
         panels.Any(panel => panel.KubernetesTarget is { } target
             && Snapshot.KubernetesConnections.All(item => item.Value.Id != target.ProfileId))
-            ? new(DefinitionStoreErrorCode.DependencyConflict, "A panel uses a Kubernetes connection that no longer exists. Choose another connection for it.")
+            ? new(DefinitionStoreErrorCode.DependencyConflict, KubernetesText.CatalogPanelConnectionMissing)
             : null;
 
     private DefinitionStoreError? ValidateDatabaseConnection(
@@ -1259,7 +1260,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             && Snapshot.Connections.All(item => item.Value.Id != tunnelId)
             ? new DefinitionStoreError(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "The tunnel connection no longer exists. Choose another connection.")
+                ConnectionsText.CatalogTunnelMissing)
             : null;
     }
 
@@ -1272,7 +1273,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     {
         if (definition.Id != ApplicationNetworkSettings.DefaultId)
         {
-            return Invalid("Asura's network settings are damaged and can't be read.");
+            return Invalid(ConnectionsText.CatalogNetworkSettingsDamaged);
         }
 
         return ValidateNetworkPolicyDependencies(definition.Policy, workspace: null);
@@ -1298,14 +1299,14 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             {
                 return new DefinitionStoreError(
                     DefinitionStoreErrorCode.DependencyConflict,
-                    "The network settings use a route that no longer exists. Choose another route.");
+                    ConnectionsText.CatalogNetworkRouteMissing);
             }
 
             if (!Snapshot.IsVisibleIn(route, workspace))
             {
                 return new DefinitionStoreError(
                     DefinitionStoreErrorCode.DependencyConflict,
-                    $"Only the “{OwnerName(route)}” workspace can use the route “{route.Name}”. Choose another route, or share “{route.Name}” with all workspaces.");
+                    ConnectionsText.CatalogRouteOwnedElsewhere(OwnerName(route), route.Name));
             }
         }
 
@@ -1344,7 +1345,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         definitions.Any(item =>
             item.Value.Key != candidate.Key
             && string.Equals(item.Value.Name, candidate.Name, StringComparison.OrdinalIgnoreCase))
-            ? Invalid("Something with this name already exists. Choose another name.")
+            ? Invalid(ShellText.CatalogNameTaken)
             : null;
 
     private async ValueTask<DefinitionStoreResult<DefinitionCatalogSnapshot>> RefreshCoreAsync(
@@ -1899,7 +1900,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             {
                 return new(
                     DefinitionStoreErrorCode.NotFound,
-                    "That workspace no longer exists.");
+                    WorkspacesText.WorkspaceGone);
             }
 
             return key.Kind switch
@@ -1945,11 +1946,11 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
                             owner,
                             static (route, to) => route with { OwnerWorkspaceId = to },
                             cancellationToken,
-                            noun: "route")
+                            isRoute: true)
                         .ConfigureAwait(false),
                 _ => new(
                     DefinitionStoreErrorCode.UnsupportedKind,
-                    "Only connections and routes can belong to a workspace."),
+                    ConnectionsText.CatalogOnlyConnectionsAndRoutes),
             };
         }
         finally
@@ -1965,7 +1966,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         WorkspaceId? owner,
         Func<TDefinition, WorkspaceId?, TDefinition> withOwner,
         CancellationToken cancellationToken,
-        string noun = "connection")
+        bool isRoute = false)
         where TDefinition : IDurableDefinition, IWorkspaceOwned
     {
         var stored = definitions.FirstOrDefault(item => item.Value.Key == key);
@@ -1973,7 +1974,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         {
             return new(
                 DefinitionStoreErrorCode.NotFound,
-                $"That {noun} no longer exists.");
+                isRoute ? ConnectionsText.RouteNoLongerExists : ConnectionsText.ConnectionNoLongerExists);
         }
 
         if (stored.Value.OwnerWorkspaceId == owner)
@@ -2044,7 +2045,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         return WorkspaceOffering(key.Value, except: target) is { } other
             ? new(
                 DefinitionStoreErrorCode.DependencyConflict,
-                $"The “{other.Name}” workspace offers “{route.Name}”. Deselect it in that workspace's Network settings first.")
+                ConnectionsText.CatalogRouteOfferedElsewhere(other.Name, route.Name))
             : null;
     }
 
@@ -2075,7 +2076,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         {
             return new(
                 DefinitionStoreErrorCode.DependencyConflict,
-                "That workspace no longer exists, so nothing can be added to it.");
+                WorkspacesText.CatalogWorkspaceGoneNothingAdded);
         }
 
         return ValidateThrough(definition);
@@ -2099,7 +2100,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         var workspace = Snapshot.Workspaces.First(item => item.Value.Id == owner).Value.Name;
         return new(
             DefinitionStoreErrorCode.DependencyConflict,
-            $"This connects through “{through.Value.Name}”, which only the “{workspace}” workspace can use. Move “{through.Value.Name}” first, or choose another connection.");
+            ConnectionsText.CatalogConnectsThroughOwned(through.Value.Name, workspace));
     }
 
     private IEnumerable<(string Name, IWorkspaceOwned Connection)> SavedConnections() =>
@@ -2121,7 +2122,7 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
     private static DefinitionStoreError MissingWorkspaceDependency(string kind) =>
         new(
             DefinitionStoreErrorCode.DependencyConflict,
-            $"The workspace uses a {kind} that no longer exists. Choose another {kind} or remove it from the workspace.");
+            WorkspacesText.CatalogWorkspaceDependencyMissing(kind));
 
     private static DefinitionStoreError Invalid(DefinitionValidationResult validation) =>
         Invalid(string.Join(" ", validation.Issues.Select(issue => issue.Message)));

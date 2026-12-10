@@ -152,7 +152,7 @@ public sealed record DockerInspectionRow(string Name, string Value)
         if (DockerLogRowViewModel.ParseEngineTime(value) is { } moment)
         {
             // The engine writes "0001-01-01T00:00:00Z" for a time it never set.
-            value = moment.Year <= 1 ? "Never" : DateText.Format(moment);
+            value = moment.Year <= 1 ? DockerText.InspectTimeNeverSet : DateText.Format(moment);
         }
         else if (property.Name.EndsWith("Size", StringComparison.Ordinal)
             && long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var bytes))
@@ -170,21 +170,26 @@ public sealed record DockerInspectionRow(string Name, string Value)
     /// </summary>
     internal static string Label(string path) => path switch
     {
-        "Id" => "ID",
-        "Created" or "CreatedAt" => "Created",
-        "State.Status" => "State",
-        "State.Running" => "Running",
-        "State.StartedAt" => "Started",
-        "Config.Image" => "Image",
-        "Config.Hostname" => "Host name",
-        "Config.WorkingDir" => "Working directory",
-        "Config.Entrypoint" => "Entrypoint",
-        "Config.Cmd" => "Command",
-        "HostConfig.NetworkMode" => "Network mode",
-        "NetworkSettings.IPAddress" => "IP address",
-        "Os" => "OS",
-        "Mountpoint" => "Mount point",
-        "IPAM.Config" => "Subnets",
+        "Name" => DockerText.InspectName,
+        "Id" => DockerText.InspectId,
+        "Created" or "CreatedAt" => DockerText.InspectCreated,
+        "State.Status" => DockerText.InspectState,
+        "State.Running" => DockerText.InspectRunning,
+        "State.StartedAt" => DockerText.InspectStarted,
+        "Config.Image" => DockerText.InspectImage,
+        "Config.Hostname" => DockerText.InspectHostName,
+        "Config.WorkingDir" => DockerText.InspectWorkingDirectory,
+        "Config.Entrypoint" => DockerText.InspectEntrypoint,
+        "Config.Cmd" => DockerText.InspectCommand,
+        "HostConfig.NetworkMode" => DockerText.InspectNetworkMode,
+        "NetworkSettings.IPAddress" => DockerText.InspectIpAddress,
+        "Os" => DockerText.InspectOs,
+        "Mountpoint" => DockerText.InspectMountPoint,
+        "IPAM.Config" => DockerText.InspectSubnets,
+        "Driver" => DockerText.InspectDriver,
+        "Scope" => DockerText.InspectScope,
+        "Internal" => DockerText.InspectInternal,
+        "Labels" => DockerText.InspectLabels,
         _ => path,
     };
 }
@@ -248,11 +253,11 @@ public sealed class DockerContainerStackViewModel : ObservableObject
     public Symbol ExpandIcon => IsExpanded ? Symbol.ChevronDown : Symbol.ChevronRight;
 
     /// <summary>What the disclosure button does next, naming the group it does it to.</summary>
-    public string ToggleLabel => IsExpanded ? $"Collapse {Name}" : $"Expand {Name}";
+    public string ToggleLabel => IsExpanded ? DockerText.CollapseStack(Name) : DockerText.ExpandStack(Name);
 
     public string Summary => RunningCount == 0
-        ? $"{Count} stopped"
-        : $"{RunningCount}/{Count} running";
+        ? DockerText.StackStoppedSummary(Count)
+        : DockerText.StackRunningSummary(RunningCount, Count);
 }
 
 public sealed class DockerResourceItemViewModel : ObservableObject

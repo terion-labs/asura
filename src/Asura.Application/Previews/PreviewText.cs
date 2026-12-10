@@ -184,7 +184,7 @@ public static class PreviewText
         var size = ByteSize.Format(shown.Length);
         return new HexPreviewRendering(
             rows,
-            truncated ? $"First {size} of the file" : size);
+            truncated ? FilesText.FilePreviewHexFirstPart(size) : size);
     }
 
     /// <summary>

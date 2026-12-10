@@ -3,8 +3,10 @@
     x:Name="DatabaseWorkspaceRoot"
     x:DataType="vm:DatabaseRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
     xmlns:local="using:Asura.App.Views.Components"
@@ -200,8 +202,8 @@
               Margin="{controls:Inset Horizontal=Xs, Top=Sm}"
               Click="OnDatabaseHeaderClick"
               IsEnabled="{Binding IsConnected}"
-              ToolTip.Tip="Show the database's objects"
-              AutomationProperties.Name="Show the database overview">
+              ToolTip.Tip="{x:Static v:DatabaseText.ShowObjectsTooltip}"
+              AutomationProperties.Name="{x:Static v:DatabaseText.ShowOverviewName}">
             <Grid
                 Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
                 ColumnDefinitions="Auto,*"
@@ -225,8 +227,8 @@
               Grid.Row="1"
               Margin="{controls:Inset Horizontal=Xs, Vertical=Sm}"
               Text="{Binding TableFilter, Mode=TwoWay}"
-              PlaceholderText="Filter objects"
-              AutomationProperties.Name="Filter database objects" />
+              PlaceholderText="{x:Static v:DatabaseText.ObjectFilterWatermark}"
+              AutomationProperties.Name="{x:Static v:DatabaseText.ObjectFilterName}" />
           <ScrollViewer
               Grid.Row="2"
               HorizontalScrollBarVisibility="Disabled"
@@ -241,35 +243,35 @@
                       Classes.selected="{Binding IsSelected}"
                       Click="OnTableClick"
                       ToolTip.Tip="{Binding KindLabel}"
-                      AutomationProperties.Name="{Binding Name, StringFormat=Open {0}}">
+                      AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.OpenObject}}">
                     <Button.ContextMenu>
                       <!-- Each item names its menu-bar command, under
                            Panel ▸ Database, which titles it as it opens. -->
                       <ContextMenu
                           Opening="OnObjectContextMenuOpening"
-                          AutomationProperties.Name="Database object actions">
+                          AutomationProperties.Name="{x:Static v:DatabaseText.ObjectActionsName}">
                         <MenuItem
                             Click="OnObjectCommandClick"
-                            Header="Open in New Tab"
+                            Header="{x:Static v:DatabaseText.OpenInNewTab}"
                             Tag="{x:Static core:BuiltInCommands.DatabaseOpenObjectInTab}"
-                            AutomationProperties.Name="Open this object in a new tab" />
+                            AutomationProperties.Name="{x:Static v:DatabaseText.OpenInNewTabName}" />
                         <MenuItem
                             Click="OnObjectCommandClick"
-                            Header="Open in New Panel"
+                            Header="{x:Static v:DatabaseText.OpenInNewPanel}"
                             Tag="{x:Static core:BuiltInCommands.DatabaseOpenObjectInPanel}"
-                            AutomationProperties.Name="Open this object in a new panel beside this one" />
+                            AutomationProperties.Name="{x:Static v:DatabaseText.OpenInNewPanelName}" />
                         <Separator />
                         <MenuItem
                             Click="OnObjectCommandClick"
-                            Header="Open Structure"
+                            Header="{x:Static v:DatabaseText.OpenStructure}"
                             Tag="{x:Static core:BuiltInCommands.DatabaseOpenStructure}"
-                            AutomationProperties.Name="Open this object's structure" />
+                            AutomationProperties.Name="{x:Static v:DatabaseText.OpenStructureName}" />
                         <Separator />
                         <MenuItem
                             Click="OnObjectCommandClick"
-                            Header="Copy Name"
+                            Header="{x:Static v:CommonText.CopyName}"
                             Tag="{x:Static core:BuiltInCommands.DatabaseCopyObjectName}"
-                            AutomationProperties.Name="Copy this object's name" />
+                            AutomationProperties.Name="{x:Static v:DatabaseText.CopyObjectNameName}" />
                       </ContextMenu>
                     </Button.ContextMenu>
                     <Grid
@@ -311,7 +313,7 @@
           Background="Transparent"
           ResizeDirection="Columns"
           ResizeBehavior="PreviousAndNext"
-          AutomationProperties.Name="Resize the database objects list" />
+          AutomationProperties.Name="{x:Static v:DatabaseText.ObjectListSplitterName}" />
       <!-- The boundary is one hairline centered in the transparent grip, the
            same idiom as the file viewer's preview splitter. -->
       <Border
@@ -344,11 +346,11 @@
                 VerticalAlignment="Center"
                 Classes="TextButton Dense"
                 Click="OnOpenInViewerClick"
-                ToolTip.Tip="Open this database in a full viewer tab"
-                AutomationProperties.Name="Open this database in a Database tab">
+                ToolTip.Tip="{x:Static v:DatabaseText.OpenInViewerTooltip}"
+                AutomationProperties.Name="{x:Static v:DatabaseText.OpenInViewerName}">
               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                 <icons:SymbolIcon Symbol="Open" FontSize="{DynamicResource ShellIconSizeXs}" />
-                <TextBlock Text="Open in Viewer" />
+                <TextBlock Text="{x:Static v:DatabaseText.OpenInViewer}" />
               </StackPanel>
             </Button>
           </Grid>
@@ -377,7 +379,7 @@
                 BorderThickness="1"
                 CornerRadius="{DynamicResource ShellControlCornerRadius}"
                 IsVisible="False"
-                AutomationProperties.Name="Choose a database object">
+                AutomationProperties.Name="{x:Static v:DatabaseText.ObjectPickerName}">
               <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                 <TextBlock
                     VerticalAlignment="Center"
@@ -395,8 +397,8 @@
                   <Grid Width="280" RowDefinitions="Auto,Auto" RowSpacing="{DynamicResource ShellSpaceSm}">
                     <controls:SearchField
                         Text="{Binding TableFilter, Mode=TwoWay}"
-                        PlaceholderText="Filter objects"
-                        AutomationProperties.Name="Filter database objects" />
+                        PlaceholderText="{x:Static v:DatabaseText.ObjectFilterWatermark}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.ObjectFilterName}" />
                     <ScrollViewer
                         Grid.Row="1"
                         MaxHeight="260"
@@ -412,7 +414,7 @@
                                 Classes.selected="{Binding IsSelected}"
                                 Click="OnPickedTableClick"
                                 ToolTip.Tip="{Binding KindLabel}"
-                                AutomationProperties.Name="{Binding Name, StringFormat=Open {0}}">
+                                AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.OpenObject}}">
                               <Grid
                                   Margin="{controls:Inset Horizontal=Sm, Vertical=Xs}"
                                   ColumnDefinitions="Auto,*"
@@ -474,7 +476,7 @@
                 Text="{CompiledBinding QueryText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
                 Watermark="SELECT …"
                 EditorKeyDown="OnQueryEditorKeyDown"
-                AutomationProperties.Name="SQL statement" />
+                AutomationProperties.Name="{x:Static v:DatabaseText.SqlEditorName}" />
             <Button
                 Grid.Column="1"
                 HorizontalAlignment="Right"
@@ -484,7 +486,7 @@
                 Classes="IconButton"
                 Command="{Binding RunQueryCommand}"
                 ToolTip.Tip="{x:Static vm:ShortcutTips.RunStatement}"
-                AutomationProperties.Name="Run the SQL statement">
+                AutomationProperties.Name="{x:Static v:DatabaseText.RunSqlName}">
               <icons:SymbolIcon
                   Symbol="Play"
                   FontSize="{DynamicResource ShellIconSizeSm}"
@@ -507,7 +509,7 @@
               Text="{Binding InterchangeNotice}"
               TextWrapping="Wrap"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Spreadsheet formula risk" />
+              AutomationProperties.Name="{x:Static v:DatabaseText.SpreadsheetRiskName}" />
         </controls:SurfaceCard>
         </StackPanel>
 
@@ -568,19 +570,19 @@
                                folds the value onto a second line instead. -->
                           <CheckBox
                               Classes="filterInclude"
-                              Content="Filter"
+                              Content="{x:Static v:DatabaseText.FilterToggle}"
                               VerticalAlignment="Center"
                               IsChecked="{Binding IsIncluded, Mode=TwoWay}"
-                              ToolTip.Tip="Include this condition when the filter is applied"
-                              AutomationProperties.Name="Include this filter condition" />
+                              ToolTip.Tip="{x:Static v:DatabaseText.FilterConditionEnabledTooltip}"
+                              AutomationProperties.Name="{x:Static v:DatabaseText.FilterConditionEnabledName}" />
                           <ComboBox
                               Classes="Dense filterColumn"
                               VerticalAlignment="Center"
                               HorizontalAlignment="Stretch"
                               ItemsSource="{Binding Columns}"
                               SelectedItem="{Binding Column, Mode=TwoWay}"
-                              PlaceholderText="Column"
-                              AutomationProperties.Name="Filter column">
+                              PlaceholderText="{x:Static v:DatabaseText.FilterColumnWatermark}"
+                              AutomationProperties.Name="{x:Static v:DatabaseText.FilterColumnName}">
                             <ComboBox.ItemTemplate>
                               <DataTemplate><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Name}" /></DataTemplate>
                             </ComboBox.ItemTemplate>
@@ -591,8 +593,8 @@
                               HorizontalAlignment="Stretch"
                               ItemsSource="{Binding Operators}"
                               SelectedItem="{Binding Operator, Mode=TwoWay}"
-                              PlaceholderText="Operator"
-                              AutomationProperties.Name="Filter operator">
+                              PlaceholderText="{x:Static v:DatabaseText.FilterOperatorWatermark}"
+                              AutomationProperties.Name="{x:Static v:DatabaseText.FilterOperatorName}">
                             <ComboBox.ItemTemplate>
                               <DataTemplate><TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" /></DataTemplate>
                             </ComboBox.ItemTemplate>
@@ -607,9 +609,9 @@
                                 VerticalAlignment="Center"
                                 Text="{Binding Value, Mode=TwoWay}"
                                 IsVisible="{Binding NeedsValue}"
-                                PlaceholderText="Value"
+                                PlaceholderText="{x:Static v:CommonText.Value}"
                                 KeyDown="OnFilterValueKeyDown"
-                                AutomationProperties.Name="Filter value" />
+                                AutomationProperties.Name="{x:Static v:DatabaseText.FilterValueName}" />
                             <!-- One push-button style for the whole row, so
                                  remove and add read as controls beside Apply. -->
                             <StackPanel
@@ -621,25 +623,25 @@
                               <Button
                                   Classes="SecondaryButton Dense"
                                   Click="OnApplyFilterClick"
-                                  ToolTip.Tip="Apply the table filter"
-                                  AutomationProperties.Name="Apply the table filter">
+                                  ToolTip.Tip="{x:Static v:DatabaseText.ApplyFilterName}"
+                                  AutomationProperties.Name="{x:Static v:DatabaseText.ApplyFilterName}">
                                 <Panel>
-                                  <TextBlock Classes="rowActionLabel" Text="Apply" />
+                                  <TextBlock Classes="rowActionLabel" Text="{x:Static v:CommonText.Apply}" />
                                   <icons:SymbolIcon Classes="rowActionGlyph" Symbol="Checkmark" FontSize="{DynamicResource ShellIconSizeSm}" />
                                 </Panel>
                               </Button>
                               <Button
                                   Classes="SecondaryButton Dense"
                                   Click="OnRemoveFilterRowClick"
-                                  ToolTip.Tip="Remove this condition"
-                                  AutomationProperties.Name="Remove this filter condition">
+                                  ToolTip.Tip="{x:Static v:DatabaseText.RemoveFilterConditionTooltip}"
+                                  AutomationProperties.Name="{x:Static v:DatabaseText.RemoveFilterConditionName}">
                                 <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeXs}" />
                               </Button>
                               <Button
                                   Classes="SecondaryButton Dense"
                                   Click="OnAddFilterRowClick"
-                                  ToolTip.Tip="Add a condition"
-                                  AutomationProperties.Name="Add a filter condition">
+                                  ToolTip.Tip="{x:Static v:DatabaseText.AddFilterConditionTooltip}"
+                                  AutomationProperties.Name="{x:Static v:DatabaseText.AddFilterConditionName}">
                                 <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeXs}" />
                               </Button>
                             </StackPanel>
@@ -659,10 +661,10 @@
                         VerticalAlignment="Center"
                         Classes="SecondaryButton Dense"
                         Click="OnClearFilterClick"
-                        ToolTip.Tip="Clear the table filter"
-                        AutomationProperties.Name="Clear the table filter">
+                        ToolTip.Tip="{x:Static v:DatabaseText.ClearFilterName}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.ClearFilterName}">
                       <Panel>
-                        <TextBlock Classes="rowActionLabel" Text="Clear" />
+                        <TextBlock Classes="rowActionLabel" Text="{x:Static v:CommonText.Clear}" />
                         <icons:SymbolIcon Classes="rowActionGlyph" Symbol="FilterDismiss" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Panel>
                     </Button>
@@ -684,9 +686,9 @@
                         Click="OnAddRowClick"
                         IsEnabled="{Binding CanMutateRows}"
                         ToolTip.Tip="{x:Static vm:DatabaseRuntimePanelViewModel.AddRowTip}"
-                        AutomationProperties.Name="Add a database row">
+                        AutomationProperties.Name="{x:Static v:DatabaseText.AddRowName}">
                       <Panel>
-                        <TextBlock Classes="rowActionLabel" Text="Add Row" />
+                        <TextBlock Classes="rowActionLabel" Text="{x:Static v:DatabaseText.AddRow}" />
                         <icons:SymbolIcon Classes="rowActionGlyph" Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Panel>
                     </Button>
@@ -698,10 +700,10 @@
                         FontWeight="Normal"
                         Click="OnDeleteRowClick"
                         IsEnabled="{Binding CanDeleteSelectedRow}"
-                        ToolTip.Tip="Delete the selected rows"
-                        AutomationProperties.Name="Delete the selected database rows">
+                        ToolTip.Tip="{x:Static v:DatabaseText.DeleteRowsTooltip}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.DeleteRowsName}">
                       <Panel>
-                        <TextBlock Classes="rowActionLabel" Text="Delete" />
+                        <TextBlock Classes="rowActionLabel" Text="{x:Static v:CommonText.Delete}" />
                         <icons:SymbolIcon Classes="rowActionGlyph" Symbol="Delete" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Panel>
                     </Button>
@@ -709,10 +711,10 @@
                         Classes="SecondaryButton Dense"
                         Click="OnRevertChangesClick"
                         IsEnabled="{Binding CanRevertChanges}"
-                        ToolTip.Tip="Revert unsaved changes"
-                        AutomationProperties.Name="Revert unsaved database changes">
+                        ToolTip.Tip="{x:Static v:DatabaseText.RevertChangesTooltip}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.RevertChangesName}">
                       <Panel>
-                        <TextBlock Classes="rowActionLabel" Text="Revert" />
+                        <TextBlock Classes="rowActionLabel" Text="{x:Static v:DatabaseText.RevertChanges}" />
                         <icons:SymbolIcon Classes="rowActionGlyph" Symbol="ArrowUndo" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Panel>
                     </Button>
@@ -720,10 +722,10 @@
                         Classes="SecondaryButton Dense"
                         Click="OnSaveChangesClick"
                         IsEnabled="{Binding CanSaveChanges}"
-                        ToolTip.Tip="Save changes"
-                        AutomationProperties.Name="Save database changes">
+                        ToolTip.Tip="{x:Static v:DatabaseText.SaveChangesTooltip}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.SaveChangesName}">
                       <Panel>
-                        <TextBlock Classes="rowActionLabel" Text="Save" />
+                        <TextBlock Classes="rowActionLabel" Text="{x:Static v:CommonText.Save}" />
                         <icons:SymbolIcon Classes="rowActionGlyph" Symbol="Save" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Panel>
                     </Button>
@@ -742,7 +744,7 @@
                         VerticalAlignment="Center"
                         Classes="Muted pagerCaption"
                         FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="Rows per page:" />
+                        Text="{x:Static v:DatabaseText.RowsPerPageLabel}" />
                     <TextBox
                         Width="{controls:TextScaled 52}"
                         Classes="Dense"
@@ -750,9 +752,9 @@
                         Text="{Binding PageLimitText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
                         IsEnabled="{Binding CanChangePageLimit}"
                         KeyDown="OnPageLimitKeyDown"
-                        ToolTip.Tip="Rows per page, from 1 to 5000"
-                        AutomationProperties.Name="Database page row limit"
-                        AutomationProperties.HelpText="Enter a value from 1 to 5000, then press Enter" />
+                        ToolTip.Tip="{x:Static v:DatabaseText.RowsPerPageTooltip}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.RowsPerPageName}"
+                        AutomationProperties.HelpText="{x:Static v:DatabaseText.RowsPerPageHelp}" />
                     <TextBlock
                         VerticalAlignment="Center"
                         Classes="Muted"
@@ -763,7 +765,7 @@
                         Classes="Muted"
                         FontSize="{DynamicResource ShellSecondaryFontSize}"
                         Text="{Binding TotalRowsText}"
-                        AutomationProperties.Name="Total matching database rows" />
+                        AutomationProperties.Name="{x:Static v:DatabaseText.TotalRowsName}" />
                     <TextBlock
                         VerticalAlignment="Center"
                         Classes="Muted"
@@ -774,22 +776,22 @@
                         Classes="Muted"
                         FontSize="{DynamicResource ShellSecondaryFontSize}"
                         Text="{Binding PagePositionText}"
-                        AutomationProperties.Name="Database page position" />
+                        AutomationProperties.Name="{x:Static v:DatabaseText.PagePositionName}" />
                     <StackPanel Orientation="Horizontal">
                       <Button
                           Classes="IconButton"
                           Click="OnPreviousPageClick"
                           IsEnabled="{Binding CanGoToPreviousPage}"
-                          ToolTip.Tip="Previous page"
-                          AutomationProperties.Name="Show the previous database page">
+                          ToolTip.Tip="{x:Static v:DatabaseText.PreviousPageTooltip}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.PreviousPageName}">
                         <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeXs}" />
                       </Button>
                       <Button
                           Classes="IconButton"
                           Click="OnNextPageClick"
                           IsEnabled="{Binding CanGoToNextPage}"
-                          ToolTip.Tip="Next page"
-                          AutomationProperties.Name="Show the next database page">
+                          ToolTip.Tip="{x:Static v:DatabaseText.NextPageTooltip}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.NextPageName}">
                         <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeXs}" />
                       </Button>
                     </StackPanel>
@@ -807,7 +809,7 @@
                       IsVisible="{Binding HasReadOnlyReason}"
                       TextTrimming="CharacterEllipsis"
                       ToolTip.Tip="{Binding ReadOnlyReason}"
-                      AutomationProperties.Name="Database read-only reason" />
+                      AutomationProperties.Name="{x:Static v:DatabaseText.ReadOnlyReasonName}" />
                 </Grid>
               </StackPanel>
             </Border>
@@ -833,7 +835,7 @@
                   ContextRequested="OnResultContextRequested"
                   KeyDown="OnResultGridKeyDown"
                   SelectionChanged="OnResultSelectionChanged"
-                  AutomationProperties.Name="Database rows">
+                  AutomationProperties.Name="{x:Static v:DatabaseText.RowsGridName}">
                 <DataGrid.ContextMenu>
                   <!-- Kept inside the window: a menu opened near the bottom
                        of the grid flips up, and one near an edge slides in. -->
@@ -843,7 +845,7 @@
                       PlacementConstraintAdjustment="FlipY, SlideY, SlideX"
                       Opening="OnResultContextMenuOpening"
                       Closing="OnResultContextMenuClosing"
-                      AutomationProperties.Name="Database rows context menu">
+                      AutomationProperties.Name="{x:Static v:DatabaseText.RowsContextMenuName}">
                     <!-- Groups, most used first: reading the cell and row,
                        reloading the page, changing rows, and — last, behind
                        its own separator — taking a row away. No item carries
@@ -852,114 +854,114 @@
                     <MenuItem
                         x:Name="CellEditorMenuItem"
                         Click="OnCellEditorClick"
-                        Header="Open Cell Editor…"
-                        AutomationProperties.Name="Open the active database cell in the cell editor" />
+                        Header="{x:Static v:DatabaseText.OpenCellEditor}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.OpenCellEditorName}" />
                     <MenuItem
                         x:Name="CopyRowMenuItem"
                         Click="OnCopyRowClick"
-                        Header="Copy Row"
-                        AutomationProperties.Name="Copy the selected database row" />
+                        Header="{x:Static v:DatabaseText.CopyRow}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.CopyRowName}" />
                     <MenuItem
                         x:Name="CopyCellMenuItem"
                         Click="OnCopyCellClick"
-                        Header="Copy Cell Value"
-                        AutomationProperties.Name="Copy the active database cell value" />
+                        Header="{x:Static v:DatabaseText.CopyCellValue}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.CopyCellValueName}" />
                     <MenuItem
                         x:Name="CopyColumnMenuItem"
                         Click="OnCopyColumnClick"
-                        Header="Copy All Column Values"
-                        AutomationProperties.Name="Copy all values in the active database column" />
+                        Header="{x:Static v:DatabaseText.CopyColumnValues}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.CopyColumnValuesName}" />
                     <MenuItem
                         x:Name="CopyRowAsMenuItem"
-                        Header="Copy Row As"
-                        AutomationProperties.Name="Copy the selected database row as">
+                        Header="{x:Static v:DatabaseText.CopyRowAs}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.CopyRowAsName}">
                       <MenuItem
                           x:Name="CopyRowJsonMenuItem"
                           Click="OnCopyRowJsonClick"
                           Header="JSON"
-                          AutomationProperties.Name="Copy the selected database row as JSON" />
+                          AutomationProperties.Name="{x:Static v:DatabaseText.CopyRowAsJsonName}" />
                       <MenuItem
                           x:Name="CopyRowCsvMenuItem"
                           Click="OnCopyRowCsvClick"
                           Header="CSV"
-                          AutomationProperties.Name="Copy the selected database row as CSV" />
+                          AutomationProperties.Name="{x:Static v:DatabaseText.CopyRowAsCsvName}" />
                       <MenuItem
                           x:Name="CopyRowInsertMenuItem"
                           Click="OnCopyRowInsertClick"
                           Header="SQL INSERT"
-                          AutomationProperties.Name="Copy the selected database row as an SQL INSERT statement" />
+                          AutomationProperties.Name="{x:Static v:DatabaseText.CopyRowAsInsertName}" />
                     </MenuItem>
                     <MenuItem
                         x:Name="QuickFilterMenuItem"
-                        Header="Quick Filter"
-                        AutomationProperties.Name="Quick-filter the active database cell" />
+                        Header="{x:Static v:DatabaseText.QuickFilter}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.QuickFilterName}" />
                     <MenuItem
                         x:Name="ExportPageMenuItem"
                         Click="OnExportPageClick"
-                        Header="Export Page…"
-                        AutomationProperties.Name="Export the current database page" />
+                        Header="{x:Static v:DatabaseText.ExportPage}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.ExportPageName}" />
 
                     <Separator />
                     <MenuItem
                         x:Name="RefreshTableMenuItem"
                         Click="OnRefreshTableClick"
-                        Header="Refresh"
-                        AutomationProperties.Name="Refresh the current database page" />
+                        Header="{x:Static v:CommonText.Refresh}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.RefreshPageName}" />
 
                     <Separator x:Name="MutationMenuSeparator" />
                     <MenuItem
                         x:Name="PasteCellMenuItem"
                         Click="OnPasteCellClick"
-                        Header="Paste"
-                        AutomationProperties.Name="Paste a database cell value from the clipboard" />
+                        Header="{x:Static v:DatabaseText.PasteCell}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.PasteCellName}" />
                     <MenuItem
                         x:Name="SetValueMenuItem"
-                        Header="Set Value"
-                        AutomationProperties.Name="Set the active database cell value">
+                        Header="{x:Static v:DatabaseText.SetCellValue}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.SetCellValueName}">
                       <MenuItem
                           x:Name="SetEmptyMenuItem"
                           Click="OnSetEmptyClick"
-                          Header="Empty"
-                          AutomationProperties.Name="Set the active database cell to empty text" />
+                          Header="{x:Static v:DatabaseText.SetCellEmpty}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.SetCellEmptyName}" />
                       <MenuItem
                           x:Name="SetNullContextMenuItem"
                           Click="OnSetNullContextClick"
                           Header="NULL"
-                          AutomationProperties.Name="Set the active database cell to NULL from the context menu" />
+                          AutomationProperties.Name="{x:Static v:DatabaseText.SetCellNullName}" />
                       <MenuItem
                           x:Name="SetDefaultContextMenuItem"
                           Click="OnSetDefaultContextClick"
                           Header="DEFAULT"
-                          AutomationProperties.Name="Set the active database cell to DEFAULT from the context menu" />
+                          AutomationProperties.Name="{x:Static v:DatabaseText.SetCellDefaultName}" />
                       <Separator x:Name="SetFileMenuSeparator" />
                       <MenuItem
                           x:Name="SetFileMenuItem"
                           Click="OnSetFileClick"
-                          Header="Choose File…"
-                          AutomationProperties.Name="Set the active database cell from a file" />
+                          Header="{x:Static v:DatabaseText.SetCellFromFile}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.SetCellFromFileName}" />
                     </MenuItem>
                     <MenuItem
                         x:Name="AddRowMenuItem"
                         Click="OnContextAddRowClick"
-                        Header="Add Row"
-                        AutomationProperties.Name="Add a database row from the context menu" />
+                        Header="{x:Static v:DatabaseText.AddRow}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.AddRowMenuName}" />
                     <MenuItem
                         x:Name="DuplicateRowMenuItem"
                         Click="OnDuplicateRowClick"
-                        Header="Duplicate Row"
-                        AutomationProperties.Name="Duplicate the selected database row" />
+                        Header="{x:Static v:DatabaseText.DuplicateRow}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.DuplicateRowName}" />
                     <MenuItem
                         x:Name="ImportMenuItem"
                         Click="OnImportCsvClick"
-                        Header="Import CSV…"
-                        AutomationProperties.Name="Import database rows from CSV" />
+                        Header="{x:Static v:DatabaseText.ImportCsv}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.ImportCsvName}" />
 
                     <Separator x:Name="DeleteMenuSeparator" />
                     <MenuItem
                         x:Name="DeleteRowMenuItem"
                         Click="OnContextDeleteRowClick"
-                        Header="Delete Row"
-                        AutomationProperties.Name="Delete the selected database row from the context menu" />
+                        Header="{x:Static v:DatabaseText.DeleteRow}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.DeleteRowMenuName}" />
                   </ContextMenu>
                 </DataGrid.ContextMenu>
               </DataGrid>
@@ -1008,7 +1010,7 @@
                         MinHeight="104"
                         MaxHeight="200"
                         EditorKeyDown="OnCellExpandEditorKeyDown"
-                        AutomationProperties.Name="Expanded cell editor" />
+                        AutomationProperties.Name="{x:Static v:DatabaseText.ExpandedCellEditorName}" />
                   </Border>
                 </Panel>
               </Popup>
@@ -1026,7 +1028,7 @@
                     Foreground="{DynamicResource ShellMutedBrush}" />
                 <TextBlock
                     Classes="Muted"
-                    Text="Connect, then run a statement or pick an object to preview its rows."
+                    Text="{x:Static v:DatabaseText.EmptyResultHint}"
                     TextAlignment="Center"
                     TextWrapping="Wrap"
                     MaxWidth="360" />
@@ -1061,8 +1063,8 @@
                             Grid.Column="1"
                             Classes="IconButton"
                             Click="OnDismissInspectorClick"
-                            ToolTip.Tip="Close row inspector"
-                            AutomationProperties.Name="Close the row inspector">
+                            ToolTip.Tip="{x:Static v:DatabaseText.CloseRowInspectorTooltip}"
+                            AutomationProperties.Name="{x:Static v:DatabaseText.CloseRowInspectorName}">
                           <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
                         </Button>
                       </Grid>
@@ -1080,25 +1082,25 @@
                         <Button
                             x:Name="InspectorCopyAsButton"
                             Classes="SecondaryButton Dense CopyAction"
-                            ToolTip.Tip="Copy this row in another format"
-                            AutomationProperties.Name="Copy the row in another format">
+                            ToolTip.Tip="{x:Static v:DatabaseText.InspectorCopyAsTooltip}"
+                            AutomationProperties.Name="{x:Static v:DatabaseText.InspectorCopyAsName}">
                           <Panel>
                             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-                              <TextBlock Classes="CopyLabel" VerticalAlignment="Center" Text="Copy As" />
+                              <TextBlock Classes="CopyLabel" VerticalAlignment="Center" Text="{x:Static v:DatabaseText.InspectorCopyAsLabel}" />
                               <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
                             </StackPanel>
                             <icons:SymbolIcon Classes="CopyCheck" HorizontalAlignment="Center" VerticalAlignment="Center" Symbol="Checkmark" FontSize="{DynamicResource ShellIconSizeSm}" />
                           </Panel>
                           <Button.Flyout>
                             <MenuFlyout Placement="BottomEdgeAlignedLeft">
-                              <MenuItem Header="JSON" Click="OnInspectorCopyJsonClick" AutomationProperties.Name="Copy the row as JSON" />
-                              <MenuItem Header="CSV" Click="OnInspectorCopyCsvClick" AutomationProperties.Name="Copy the row as CSV" />
+                              <MenuItem Header="JSON" Click="OnInspectorCopyJsonClick" AutomationProperties.Name="{x:Static v:DatabaseText.InspectorCopyAsJsonName}" />
+                              <MenuItem Header="CSV" Click="OnInspectorCopyCsvClick" AutomationProperties.Name="{x:Static v:DatabaseText.InspectorCopyAsCsvName}" />
                               <MenuItem
                                   Header="SQL INSERT"
                                   Click="OnInspectorCopyInsertClick"
                                   IsEnabled="{Binding CanCopySelectedRowAsInsert}"
-                                  ToolTip.Tip="An executable INSERT for the active database"
-                                  AutomationProperties.Name="Copy the row as an SQL INSERT statement" />
+                                  ToolTip.Tip="{x:Static v:DatabaseText.InspectorCopyAsInsertTooltip}"
+                                  AutomationProperties.Name="{x:Static v:DatabaseText.InspectorCopyAsInsertName}" />
                             </MenuFlyout>
                           </Button.Flyout>
                         </Button>
@@ -1132,24 +1134,24 @@
                                         Classes="IconButton"
                                         Click="OnFieldEditClick"
                                         IsVisible="{Binding ShowsEditAction}"
-                                        ToolTip.Tip="Edit this value"
-                                        AutomationProperties.Name="{Binding Name, StringFormat=Edit {0}}">
+                                        ToolTip.Tip="{x:Static v:DatabaseText.InspectorEditValueTooltip}"
+                                        AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.EditField}}">
                                       <icons:SymbolIcon Symbol="Edit" FontSize="{DynamicResource ShellIconSizeXs}" />
                                     </Button>
                                     <Button
                                         Classes="IconButton"
                                         Click="OnFieldApplyClick"
                                         IsVisible="{Binding IsEditing}"
-                                        ToolTip.Tip="Apply (stages the change; Save commits the row)"
-                                        AutomationProperties.Name="{Binding Name, StringFormat=Apply {0}}">
+                                        ToolTip.Tip="{x:Static v:DatabaseText.InspectorApplyValueTooltip}"
+                                        AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.ApplyField}}">
                                       <icons:SymbolIcon Symbol="Checkmark" FontSize="{DynamicResource ShellIconSizeXs}" Foreground="{DynamicResource ShellSuccessBrush}" />
                                     </Button>
                                     <Button
                                         Classes="IconButton"
                                         Click="OnFieldCancelClick"
                                         IsVisible="{Binding IsEditing}"
-                                        ToolTip.Tip="Revert this edit"
-                                        AutomationProperties.Name="{Binding Name, StringFormat=Revert {0}}">
+                                        ToolTip.Tip="{x:Static v:DatabaseText.InspectorRevertValueTooltip}"
+                                        AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.RevertField}}">
                                       <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
                                     </Button>
                                   </StackPanel>
@@ -1198,7 +1200,7 @@
                                         GrammarExtension="{Binding GrammarExtension}"
                                         Text="{Binding Draft, Mode=TwoWay}"
                                         EditorKeyDown="OnFieldDraftKeyDown"
-                                        AutomationProperties.Name="{Binding Name, StringFormat=Draft value for {0}}" />
+                                        AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.DraftValue}}" />
                                   </Border>
                                 </Panel>
                                 <ComboBox
@@ -1206,7 +1208,7 @@
                                     ItemsSource="{Binding BooleanValues}"
                                     SelectedItem="{Binding Draft, Mode=TwoWay}"
                                     KeyDown="OnFieldDraftKeyDown"
-                                    AutomationProperties.Name="{Binding Name, StringFormat=Draft value for {0}}" />
+                                    AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.DraftValue}}" />
                                 <TextBlock
                                     Classes="Muted"
                                     FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -1247,21 +1249,21 @@
                 <Button
                     Classes="TextButton Dense"
                     Click="OnCopyMermaidDiagramClick"
-                    Content="Copy Source"
+                    Content="{x:Static v:DatabaseText.DiagramCopySource}"
                     IsEnabled="{Binding HasMermaidDiagram}"
-                    AutomationProperties.Name="Copy the Mermaid ER diagram source" />
+                    AutomationProperties.Name="{x:Static v:DatabaseText.DiagramCopySourceName}" />
                 <Button
                     Classes="TextButton Dense"
                     Click="OnCopyMermaidSvgClick"
-                    Content="Copy SVG"
+                    Content="{x:Static v:DatabaseText.DiagramCopySvg}"
                     IsEnabled="{Binding HasMermaidDiagram}"
-                    AutomationProperties.Name="Copy the rendered Mermaid ER diagram SVG" />
+                    AutomationProperties.Name="{x:Static v:DatabaseText.DiagramCopySvgName}" />
                 <Button
                     Classes="TextButton Dense"
                     Click="OnSaveMermaidDiagramClick"
-                    Content="Save…"
+                    Content="{x:Static v:DatabaseText.DiagramSave}"
                     IsEnabled="{Binding IsConnected}"
-                    AutomationProperties.Name="Save the Mermaid ER diagram" />
+                    AutomationProperties.Name="{x:Static v:DatabaseText.DiagramSaveName}" />
               </StackPanel>
             </Border>
           </Grid>
@@ -1280,14 +1282,14 @@
               VerticalScrollBarVisibility="Auto"
               SelectionMode="Single"
               IsVisible="{Binding ShowStructure}"
-              AutomationProperties.Name="Database object structure">
+              AutomationProperties.Name="{x:Static v:DatabaseText.StructureGridName}">
             <DataGrid.Columns>
-              <DataGridTextColumn Header="Column" Binding="{Binding Name}" Width="180" />
-              <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="180" />
-              <DataGridTextColumn Header="Nullable" Binding="{Binding Nullable}" Width="90" />
-              <DataGridTextColumn Header="Key" Binding="{Binding Key}" Width="80" />
-              <DataGridTextColumn Header="Default" Binding="{Binding Default}" Width="180" />
-              <DataGridTextColumn Header="Flags" Binding="{Binding Flags}" Width="*" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.StructureColumnHeader}" Binding="{Binding Name}" Width="180" />
+              <DataGridTextColumn Header="{x:Static v:CommonText.Type}" Binding="{Binding Type}" Width="180" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.StructureNullableHeader}" Binding="{Binding Nullable}" Width="90" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.StructureKeyHeader}" Binding="{Binding Key}" Width="80" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.StructureDefaultHeader}" Binding="{Binding Default}" Width="180" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.StructureFlagsHeader}" Binding="{Binding Flags}" Width="*" />
             </DataGrid.Columns>
           </DataGrid>
 
@@ -1305,14 +1307,14 @@
               VerticalScrollBarVisibility="Auto"
               SelectionMode="Single"
               IsVisible="{Binding ShowIndexes}"
-              AutomationProperties.Name="Database object indexes">
+              AutomationProperties.Name="{x:Static v:DatabaseText.IndexesGridName}">
             <DataGrid.Columns>
-              <DataGridTextColumn Header="Index" Binding="{Binding Name}" Width="180" />
-              <DataGridTextColumn Header="Kind" Binding="{Binding Kind}" Width="120" />
-              <DataGridTextColumn Header="Columns" Binding="{Binding Columns}" Width="220" />
-              <DataGridTextColumn Header="Unique" Binding="{Binding Unique}" Width="80" />
-              <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="100" />
-              <DataGridTextColumn Header="Predicate or expression" Binding="{Binding Predicate}" Width="*" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.IndexesNameHeader}" Binding="{Binding Name}" Width="180" />
+              <DataGridTextColumn Header="{x:Static v:CommonText.Kind}" Binding="{Binding Kind}" Width="120" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.IndexesColumnsHeader}" Binding="{Binding Columns}" Width="220" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.IndexesUniqueHeader}" Binding="{Binding Unique}" Width="80" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.IndexesStatusHeader}" Binding="{Binding Status}" Width="100" />
+              <DataGridTextColumn Header="{x:Static v:DatabaseText.IndexesPredicateHeader}" Binding="{Binding Predicate}" Width="*" />
             </DataGrid.Columns>
           </DataGrid>
         </Grid>
@@ -1337,7 +1339,7 @@
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding ConnectionSummary}"
             TextTrimming="CharacterEllipsis"
-            AutomationProperties.Name="Connection summary" />
+            AutomationProperties.Name="{x:Static v:DatabaseText.ConnectionSummaryName}" />
       </Grid>
     </Border>
   </Grid>

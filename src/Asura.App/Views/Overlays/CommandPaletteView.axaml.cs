@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -22,7 +23,7 @@ public sealed partial class CommandPaletteView : UserControl
 
     /// <summary>The keys the palette answers, written as the menus write them.</summary>
     public static string KeyHintText { get; } =
-        $"{Key("ARROWUP")}{Key("ARROWDOWN")} to choose · {Key("ENTER")} to open · {Key("ESCAPE")} to close";
+        ShellText.PaletteKeyHint(Key("ARROWUP") + Key("ARROWDOWN"), Key("ENTER"), Key("ESCAPE"));
 
     public event EventHandler<RoutedEventArgs>? ActivateSearchResultRequested;
 

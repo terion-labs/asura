@@ -2,6 +2,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Media.Imaging;
 using Avalonia.Platform.Storage;
 
@@ -18,7 +19,7 @@ internal static class AgentAttachmentImport
         {
             var files = await pickFiles(new FilePickerOpenOptions
             {
-                Title = "Attach Files",
+                Title = AgentText.AttachFilesTitle,
                 AllowMultiple = true,
                 FileTypeFilter = [FilePickerFileTypes.All],
             });
@@ -66,21 +67,20 @@ internal static class AgentAttachmentImport
         return exception switch
         {
             AgentAttachmentStorageLimitException =>
-                "This workspace’s agent conversations have used all 1 GiB of attachment storage. "
-                + "Delete older conversations from the conversation history, then attach the files again.",
+                AgentText.AttachmentStorageFull,
             FileNotFoundException or DirectoryNotFoundException =>
-                "One of the files is no longer there. Choose it again.",
+                AgentText.AttachmentFileGone,
             UnauthorizedAccessException =>
-                "Asura doesn’t have permission to read one of the files. Check its permissions, then attach it again.",
+                AgentText.AttachmentNoPermission,
             IOException =>
-                "Couldn’t read or save one of the files. Check that it still exists and that the disk has free space, then attach it again.",
+                AgentText.AttachmentIoFailed,
             TimeoutException =>
-                "The clipboard didn’t respond in time. Copy the items again, then paste.",
+                AgentText.AttachmentClipboardTimeout,
             // The import refuses the count and the sizes itself, so what's left
             // of the attachment record's checks is the file's name.
             ArgumentException =>
-                "One of the files can’t be attached because of its name. Rename it to a plain name of up to 255 characters, then attach it again.",
-            _ => "Asura couldn’t attach the files. Try again.",
+                AgentText.AttachmentBadName,
+            _ => AgentText.AttachmentFailed,
         };
     }
 
@@ -92,16 +92,16 @@ internal static class AgentAttachmentImport
         IEnumerable<IStorageItem> files,
         CancellationToken cancellationToken)
     {
-        if (!agent.CanAttachFiles) { throw Refusal("Wait for the current run to finish before attaching files."); }
+        if (!agent.CanAttachFiles) { throw Refusal(AgentText.AttachmentWaitForRun); }
         var images = new List<AgentImageAttachment>();
         var attachments = new List<AgentFileAttachment>();
         foreach (var item in files)
         {
             if (agent.PendingImages.Count + agent.PendingFiles.Count + images.Count + attachments.Count >= AgentFileAttachment.MaximumPerMessage)
             {
-                throw Refusal("At most eight attachments can be added to one prompt.");
+                throw Refusal(AgentText.AttachmentLimit);
             }
-            if (item is not IStorageFile file) { throw Refusal("Choose files, not folders."); }
+            if (item is not IStorageFile file) { throw Refusal(AgentText.AttachmentFilesNotFolders); }
             await using var stream = await file.OpenReadAsync();
             var bytes = await ReadBoundedFileAsync(stream, cancellationToken);
             var mediaType = DetectImageMediaType(bytes);
@@ -114,22 +114,22 @@ internal static class AgentAttachmentImport
                 attachments.Add(await agent.ImportFileAsync(file.Name, bytes, cancellationToken));
             }
         }
-        if (!agent.CanAttachFiles) { throw Refusal("The composer changed while importing files. Attach them again."); }
+        if (!agent.CanAttachFiles) { throw Refusal(AgentText.AttachmentComposerChanged); }
         if (agent.PendingFiles.Concat(attachments).Sum(file => (long)file.ByteCount) > AgentFileAttachment.MaximumTotalBytesPerMessage)
         {
-            throw Refusal("Attachments together can’t be larger than 200 MiB. Remove some, then try again.");
+            throw Refusal(AgentText.AttachmentTotalTooLarge);
         }
         // Validate both batches before changing the draft so a failed mixed selection does not partially attach.
         _ = AgentFileAttachment.CopyBatch(agent.PendingFiles.Concat(attachments));
         if (agent.PendingFiles.Count + agent.PendingImages.Count + attachments.Count + images.Count > AgentFileAttachment.MaximumPerMessage)
         {
-            throw Refusal("At most eight attachments can be added to one prompt.");
+            throw Refusal(AgentText.AttachmentLimit);
         }
         if (agent.PendingImages.Count + images.Count > AgentImageAttachment.MaximumPerMessage
             || agent.PendingImages.Sum(image => (long)image.Content.Length) + images.Sum(image => (long)image.Content.Length)
                 > AgentImageAttachment.MaximumTotalBytesPerMessage)
         {
-            throw Refusal("At most four images totaling 8 MiB can be attached to one prompt.");
+            throw Refusal(AgentText.AttachmentImageLimit);
         }
         if (images.Count > 0) { agent.AddPendingImages(images); }
         if (attachments.Count > 0) { agent.AddPendingFiles(attachments); }
@@ -141,10 +141,10 @@ internal static class AgentAttachmentImport
         {
             throw Refusal(
                 agent.SelectedProvider?.SupportsImageInput != true
-                    ? "The selected provider does not support images. Choose an image-capable provider."
+                    ? AgentText.AttachmentProviderNoImages
                     : agent.IsBusy
-                        ? "Wait for the current run to finish or stop it before attaching images."
-                        : "At most four images can be attached to one prompt.");
+                        ? AgentText.AttachmentWaitForRunImages
+                        : AgentText.ImageLimit);
         }
     }
 
@@ -157,14 +157,14 @@ internal static class AgentAttachmentImport
         if (size.Width <= 0 || size.Height <= 0
             || (long)size.Width * size.Height > OrdinaryImagePreviewDecoder.MaximumSourcePixels)
         {
-            throw Refusal("The pasted image is too large. Resize it before pasting again.");
+            throw Refusal(AgentText.PastedImageTooLarge);
         }
 
         using var output = new PastedImageBuffer();
         bitmap.Save(output);
         if (output.ExceededLimit)
         {
-            throw Refusal("The pasted image exceeds 4 MiB. Resize it or attach it as a file.");
+            throw Refusal(AgentText.PastedImageTooBig);
         }
         return new AgentImageAttachment("Pasted image.png", "image/png",
             output.GetBuffer().AsSpan(0, checked((int)output.Length)));
@@ -240,7 +240,7 @@ internal static class AgentAttachmentImport
 
             if (buffer.Length + read > AgentFileAttachment.MaximumBytes)
             {
-                throw Refusal("An attachment can’t be larger than 50 MiB.");
+                throw Refusal(AgentText.AttachmentTooLarge);
             }
 
             buffer.Write(chunk, 0, read);

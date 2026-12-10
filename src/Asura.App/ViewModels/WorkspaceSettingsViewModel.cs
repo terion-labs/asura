@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -90,12 +91,12 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         if (stored is null)
         {
             identity = null;
-            error = "That workspace no longer exists.";
+            error = WorkspacesText.WorkspaceGone;
             return false;
         }
 
         if (!CanReplaceEditor(
-            "Save or discard the current workspace changes before editing another workspace.",
+            WorkspacesText.SaveBeforeEditingAnother,
             out error))
         {
             identity = null;
@@ -117,7 +118,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
     {
         ThrowIfDisposed();
         if (!CanReplaceEditor(
-            "Save or discard the current workspace changes before creating another workspace.",
+            WorkspacesText.SaveBeforeCreatingAnother,
             out error))
         {
             identity = null;
@@ -127,7 +128,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         var definition = new WorkspaceDefinition(
             WorkspaceId.New(),
             WorkspaceDefinition.CurrentSchemaVersion,
-            "Untitled workspace",
+            WorkspacesText.UntitledWorkspaceName,
             description: null,
             accent: null,
             [],
@@ -185,7 +186,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         if (Editor is null)
         {
-            return Fail("Choose a workspace to edit before saving.");
+            return Fail(WorkspacesText.ChooseWorkspaceBeforeSaving);
         }
 
         WorkspaceEditorSaveRequest request;
@@ -212,7 +213,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
             || Editor.Id != request.Definition.Id
             || Editor.ExpectedRevision != request.ExpectedRevision)
         {
-            return Fail("The workspace editor changed before the save could begin.");
+            return Fail(WorkspacesText.EditorChangedBeforeSave);
         }
 
         var current = _catalog.Snapshot.Workspaces
@@ -235,8 +236,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
             if (blocked)
             {
                 return Fail(
-                    "Close this workspace before changing isolation or host mounts. "
-                    + "Processes that are already running can't move to the new isolation settings.");
+                    WorkspacesText.CloseBeforeIsolationChangeDetail);
             }
         }
 
@@ -263,8 +263,8 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
         var definition = new WorkspaceDefinition(
             WorkspaceId.New(),
             WorkspaceDefinition.CurrentSchemaVersion,
-            string.IsNullOrWhiteSpace(name) ? "Workspace" : name.Trim(),
-            "An Asura workspace.",
+            string.IsNullOrWhiteSpace(name) ? WorkspacesText.DefaultWorkspaceName : name.Trim(),
+            WorkspacesText.DefaultWorkspaceDescription,
             accent: null,
             [],
             browserProfileOverride: WorkspaceBrowserProfileMode.Isolated);
@@ -282,12 +282,12 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
             .SingleOrDefault(item => item.Value.Id == id);
         if (stored is null)
         {
-            return Fail("That workspace no longer exists.");
+            return Fail(WorkspacesText.WorkspaceGone);
         }
 
         if (isIsolated && !_isIsolationAvailable)
         {
-            return Fail("Install a supported workspace isolation runtime before enabling isolation.");
+            return Fail(WorkspacesText.IsolationNeedsRuntime);
         }
 
         if (stored.Value.IsIsolated == isIsolated)
@@ -302,7 +302,7 @@ public sealed class WorkspaceSettingsViewModel : ObservableObject, IDisposable
             : _isWorkspaceOpen(stored.Value.Key);
         if (blocked)
         {
-            return Fail("Close this workspace before changing isolation or host mounts.");
+            return Fail(WorkspacesText.CloseBeforeIsolationChange);
         }
 
         var current = stored.Value;

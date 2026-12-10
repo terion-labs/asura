@@ -38,7 +38,11 @@ public sealed class LocalMcpServerControl(
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException
             or JsonException or ArgumentException or InvalidOperationException)
         {
-            State = State with { Error = "MCP server could not start. Check its settings and try again." };
+            State = State with
+            {
+                Error = "MCP server could not start. Check its settings and try again.",
+                ErrorCode = LocalMcpServerErrorCode.StartFailed,
+            };
         }
         finally
         {
@@ -68,7 +72,11 @@ public sealed class LocalMcpServerControl(
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException
             or InvalidOperationException)
         {
-            State = State with { Error = "MCP settings could not be applied. Check the port and try again." };
+            State = State with
+            {
+                Error = "MCP settings could not be applied. Check the port and try again.",
+                ErrorCode = LocalMcpServerErrorCode.SettingsNotApplied,
+            };
         }
         finally
         {
@@ -99,14 +107,18 @@ public sealed class LocalMcpServerControl(
             ObjectDisposedException.ThrowIf(_disposed, this);
             // Stop authenticated sessions before replacing the credential.
             await server.StopAsync().ConfigureAwait(false);
-            State = State with { IsRunning = false, Error = null };
+            State = State with { IsRunning = false, Error = null, ErrorCode = null };
             await _token.RotateAsync().ConfigureAwait(false);
             await StartIfEnabledAsync().ConfigureAwait(false);
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException
             or InvalidOperationException)
         {
-            State = State with { Error = "The MCP token could not be replaced. Try again." };
+            State = State with
+            {
+                Error = "The MCP token could not be replaced. Try again.",
+                ErrorCode = LocalMcpServerErrorCode.TokenNotReplaced,
+            };
         }
         finally
         {
@@ -141,7 +153,7 @@ public sealed class LocalMcpServerControl(
         {
             var token = await _token.ReadAsync().ConfigureAwait(false);
             await server.StartAsync(State.Port, token, CancellationToken.None).ConfigureAwait(false);
-            State = State with { IsRunning = true, Error = null };
+            State = State with { IsRunning = true, Error = null, ErrorCode = null };
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException
             or InvalidOperationException or ArgumentException)
@@ -150,6 +162,7 @@ public sealed class LocalMcpServerControl(
             {
                 IsRunning = false,
                 Error = "MCP server could not start. The port may be in use or its token may be unreadable. Choose another port or replace the token, then retry.",
+                ErrorCode = LocalMcpServerErrorCode.ListenFailed,
             };
         }
     }

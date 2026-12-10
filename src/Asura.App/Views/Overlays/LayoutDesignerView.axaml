@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.Overlays.LayoutDesignerView"
     x:DataType="vm:MainWindowViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:views="using:Asura.App.Views"
@@ -63,22 +65,22 @@
                 <Button
                     Classes="IconButton"
                     Click="OnLayoutSplitSlotRightClick"
-                    ToolTip.Tip="Split left/right"
-                    AutomationProperties.Name="{Binding OrderLabel, StringFormat={}Split {0} left and right}">
+                    ToolTip.Tip="{x:Static v:WorkspacesText.DesignerSplitLeftRight}"
+                    AutomationProperties.Name="{Binding OrderLabel, Converter={x:Static converters:WorkspacesTextConverters.SplitLeftRight}}">
                   <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="SplitVertical" />
                 </Button>
                 <Button
                     Classes="IconButton"
                     Click="OnLayoutSplitSlotDownClick"
-                    ToolTip.Tip="Split top/bottom"
-                    AutomationProperties.Name="{Binding OrderLabel, StringFormat={}Split {0} top and bottom}">
+                    ToolTip.Tip="{x:Static v:WorkspacesText.DesignerSplitTopBottom}"
+                    AutomationProperties.Name="{Binding OrderLabel, Converter={x:Static converters:WorkspacesTextConverters.SplitTopBottom}}">
                   <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="SplitHorizontal" />
                 </Button>
                 <Button
                     Classes="IconButton"
                     Click="OnLayoutRemoveSlotClick"
-                    ToolTip.Tip="Remove panel"
-                    AutomationProperties.Name="{Binding OrderLabel, StringFormat={}Remove {0}}">
+                    ToolTip.Tip="{x:Static v:WorkspacesText.EditorRemovePanel}"
+                    AutomationProperties.Name="{Binding OrderLabel, Converter={x:Static converters:WorkspacesTextConverters.RemovePanel}}">
                   <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Dismiss" />
                 </Button>
               </StackPanel>
@@ -104,8 +106,8 @@
   <Grid RowDefinitions="Auto,*,Auto">
     <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,0,1">
       <Grid Margin="{controls:Inset Horizontal=Lg, Vertical=Md}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-        <controls:LabeledField Label="Layout name">
-          <TextBox x:Name="NewLayoutName" Text="{Binding LayoutDesignerEditor.Name, Mode=TwoWay}" PlaceholderText="My layout" AutomationProperties.Name="Layout name" />
+        <controls:LabeledField Label="{x:Static v:WorkspacesText.DesignerLayoutName}">
+          <TextBox x:Name="NewLayoutName" Text="{Binding LayoutDesignerEditor.Name, Mode=TwoWay}" PlaceholderText="{x:Static v:WorkspacesText.DesignerLayoutNameWatermark}" AutomationProperties.Name="{x:Static v:WorkspacesText.DesignerLayoutName}" />
         </controls:LabeledField>
         <!-- Only news is worth a badge: "saved" is the resting state, and
              a label saying so was furniture. -->
@@ -136,7 +138,7 @@
                 IsDockingEnabled="{Binding IsLayoutDesignerDockingEnabled}"
                 InitializeFactory="True"
                 InitializeLayout="False"
-                AutomationProperties.Name="Editable layout canvas" />
+                AutomationProperties.Name="{x:Static v:WorkspacesText.DesignerCanvasName}" />
           </Border>
           <Border Grid.Row="1" HorizontalAlignment="Center" Padding="{controls:Inset Horizontal=Md, Vertical=Sm}" Background="{DynamicResource ShellSurfaceRaisedBrush}" CornerRadius="{DynamicResource ShellPillCornerRadius}">
             <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding LayoutDesignerEditor.GridHint}" />
@@ -147,7 +149,7 @@
       <Border Grid.Column="1" Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1,0,0,0">
         <ScrollViewer VerticalScrollBarVisibility="Auto">
           <StackPanel Margin="{controls:Inset Lg}" Spacing="{DynamicResource ShellSpaceMd}">
-            <components:SectionHeader Heading="Panels" Count="{Binding LayoutDesignerEditor.PanelCount}" />
+            <components:SectionHeader Heading="{x:Static v:WorkspacesText.EditorPanelsHeading}" Count="{Binding LayoutDesignerEditor.PanelCount}" />
 
             <ItemsControl ItemsSource="{Binding LayoutDesignerEditor.Slots}">
               <ItemsControl.ItemTemplate>
@@ -185,15 +187,15 @@
                 HorizontalAlignment="Stretch"
                 Classes="SecondaryButton"
                 Click="OnLayoutAddSlotClick"
-                AutomationProperties.Name="Add a panel">
+                AutomationProperties.Name="{x:Static v:WorkspacesText.DesignerAddPanelAccessibleName}">
               <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                 <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
-                <TextBlock Text="Add Panel" />
+                <TextBlock Text="{x:Static v:WorkspacesText.DesignerAddPanel}" />
               </StackPanel>
             </Button>
 
             <controls:SurfaceCard Tone="Notice" Padding="{DynamicResource ShellCardPaddingCompact}">
-              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="A layout's panels start empty. Choose what each one opens when you use the layout in a screen." TextWrapping="Wrap" />
+              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:WorkspacesText.DesignerPanelsNote}" TextWrapping="Wrap" />
             </controls:SurfaceCard>
 
             <components:ErrorNoticesView DataContext="{Binding LayoutDesignerEditor.ErrorNotices}" />
@@ -201,7 +203,7 @@
 
             <!-- The saved layouts, as a list with the one being designed
                  checked: choosing another opens it here. -->
-            <components:SectionHeader Heading="Saved layouts" />
+            <components:SectionHeader Heading="{x:Static v:WorkspacesText.DesignerSavedLayoutsHeading}" />
             <ItemsControl ItemsSource="{Binding Layouts}">
               <ItemsControl.ItemTemplate>
                 <DataTemplate>
@@ -257,9 +259,9 @@
          from Cancel and Save. The panel count is in the Panels heading. -->
     <Border Grid.Row="2" Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
       <Grid Margin="{controls:Inset Horizontal=Lg, Vertical=Md}" ColumnDefinitions="Auto,*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-        <Button x:Name="ResetButton" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnResetLayoutClick" Content="Reset Layout" ToolTip.Tip="Restore the saved layout" />
-        <Button x:Name="CancelButton" Grid.Column="2" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnLayoutDesignerCancelClick" Content="Cancel" IsCancel="True" />
-        <Button x:Name="SaveButton" Grid.Column="3" MinWidth="88" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveLayoutDesignerClick" Content="Save" IsDefault="True" IsEnabled="{Binding LayoutDesignerEditor.CanSave}" />
+        <Button x:Name="ResetButton" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnResetLayoutClick" Content="{x:Static v:WorkspacesText.DesignerResetLayout}" ToolTip.Tip="{x:Static v:WorkspacesText.DesignerResetLayoutTooltip}" />
+        <Button x:Name="CancelButton" Grid.Column="2" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnLayoutDesignerCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button x:Name="SaveButton" Grid.Column="3" MinWidth="88" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveLayoutDesignerClick" Content="{x:Static v:CommonText.Save}" IsDefault="True" IsEnabled="{Binding LayoutDesignerEditor.CanSave}" />
       </Grid>
     </Border>
   </Grid>

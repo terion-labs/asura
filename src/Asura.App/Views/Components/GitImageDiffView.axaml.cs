@@ -1,4 +1,6 @@
+using System.Globalization;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia;
 using Avalonia.Controls;
@@ -24,7 +26,7 @@ public sealed partial class GitImageDiffView : UserControl
     public GitImageDiffView()
     {
         InitializeComponent();
-        Mode.ItemsSource = new[] { "Side by Side", "Onion Skin", "Swipe", "Pixel Difference" };
+        Mode.ItemsSource = new[] { GitText.ImageDiffModeSideBySide, GitText.ImageDiffModeOnionSkin, GitText.ImageDiffModeSwipe, GitText.ImageDiffModePixelDifference };
         Mode.SelectedIndex = 0;
         DetachedFromVisualTree += (_, _) => ClearImages();
     }
@@ -37,7 +39,7 @@ public sealed partial class GitImageDiffView : UserControl
             _before = Decode(pair.Before);
             _after = Decode(pair.After);
             Download.IsVisible = pair.Before.IsLfsPointer || pair.After.IsLfsPointer;
-            Info.Text = $"Before: {Describe(_before, pair.Before)} · After: {Describe(_after, pair.After)}";
+            Info.Text = GitText.ImageDiffInfo(Describe(_before, pair.Before), Describe(_after, pair.After));
             UpdateMode();
             if (Mode.SelectedIndex == 3)
             {
@@ -46,7 +48,7 @@ public sealed partial class GitImageDiffView : UserControl
         }
         catch (Exception exception) when (exception is ArgumentException or InvalidOperationException or NotSupportedException)
         {
-            Info.Text = "This file can’t be shown as an image. If it’s stored in Git LFS, download it with Tools › Git LFS › Download Checkout Objects.";
+            Info.Text = GitText.ImageDiffUnreadable;
         }
     }
 
@@ -77,10 +79,14 @@ public sealed partial class GitImageDiffView : UserControl
         return OrdinaryImagePreviewDecoder.Decode(content);
     }
 
-    private static string Describe(Bitmap? bitmap, GitImageVersion version) => version.IsLfsPointer ? "in Git LFS, not downloaded"
-        : version.IsPreviewUnavailable ? "too large to preview, or not a supported image"
-        : bitmap is null ? "none"
-        : $"{version.PixelWidth ?? bitmap.PixelSize.Width} × {version.PixelHeight ?? bitmap.PixelSize.Height}, {version.OriginalByteLength ?? version.Bytes.Length:N0} bytes · {GitRuntimePanelViewModel.ImageFormatLabel(version.FormatName) ?? "image"}";
+    private static string Describe(Bitmap? bitmap, GitImageVersion version) => version.IsLfsPointer ? GitText.ImageDiffLfsPointer
+        : version.IsPreviewUnavailable ? GitText.ImageDiffNoPreview
+        : bitmap is null ? GitText.ImageDiffNone
+        : GitText.ImageDiffDescription(
+            (version.PixelWidth ?? bitmap.PixelSize.Width).ToString(CultureInfo.InvariantCulture),
+            (version.PixelHeight ?? bitmap.PixelSize.Height).ToString(CultureInfo.InvariantCulture),
+            version.OriginalByteLength ?? version.Bytes.Length,
+            GitRuntimePanelViewModel.ImageFormatLabel(version.FormatName) ?? GitText.ImageDiffFormatFallback);
 
     private static Bitmap? Difference(GitImagePair pair)
     {
@@ -152,7 +158,7 @@ public sealed partial class GitImageDiffView : UserControl
 
         var generation = _generation;
         _differenceLoading = true;
-        Info.Text = "Comparing preview pixels…";
+        Info.Text = GitText.ImageDiffComparing;
         Bitmap? difference = null;
         try
         {
@@ -171,7 +177,7 @@ public sealed partial class GitImageDiffView : UserControl
 
         _differenceLoading = false;
         _difference = difference;
-        Info.Text = difference is null ? "Pixel comparison requires matching dimensions and at most four million pixels." : "Changed pixels in the displayed preview, including transparency";
+        Info.Text = difference is null ? GitText.ImageDiffComparisonUnavailable : GitText.ImageDiffChangedPixels;
         UpdateMode();
     }
 

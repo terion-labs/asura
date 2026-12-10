@@ -34,10 +34,10 @@ public sealed class FileEntryViewModel
     public string Kind => Entry.Kind.ToString();
 
     public string Size => Entry.Kind == FilePanelEntryKind.Directory
-        ? "Folder"
+        ? CommonText.Folder
         : FormatSize(Entry.Size);
 
-    public string Modified => DateText.Format(Entry.LastModifiedAt, "Unknown");
+    public string Modified => DateText.Format(Entry.LastModifiedAt, CommonText.Unknown);
 
     /// <summary>
     /// The modified date for a narrow column, as Finder shortens it: the time
@@ -83,13 +83,13 @@ public sealed class FileEntryViewModel
     public override string ToString() => Name;
 
     internal static string FormatCompactDate(DateTimeOffset? value, DateTimeOffset now) =>
-        value is { } moment ? DateText.FormatDateOrTime(moment, now) : "Unknown";
+        value is { } moment ? DateText.FormatDateOrTime(moment, now) : CommonText.Unknown;
 
     internal static string FormatSize(long? size)
     {
         if (size is null)
         {
-            return "Unknown";
+            return CommonText.Unknown;
         }
 
         return ByteSize.Format(size.Value);
@@ -154,14 +154,14 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
     private string _locationText = string.Empty;
     private string _filter = string.Empty;
     private string? _continuationToken;
-    private string _status = "Preparing file provider";
+    private string _status = FilesText.PreparingProvider;
     private string _shortStatus = "…";
     private FileOperationIssue? _contentIssue;
     private FileOperationIssue? _operationIssue;
     private FileOperationIssue? _metadataIssue;
     private FileOperationIssue? _previewIssue;
     private string? _previewText;
-    private string _previewTitle = "Preview";
+    private string _previewTitle = FilesText.PreviewTitle;
     private Bitmap? _previewImage;
     private bool _showHidden;
     private bool _isLoading;
@@ -262,7 +262,7 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
         KubernetesFileTarget? kubernetesTarget = null,
         IFileTrash? trash = null,
         Func<IReadOnlySet<string>>? profilesListedElsewhere = null)
-        : base(id, PanelKind.FileViewer, title, "Files")
+        : base(id, PanelKind.FileViewer, title, PanelTypes.Files)
     {
         KubernetesTarget = kubernetesTarget;
         _trash = trash;
@@ -424,9 +424,9 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
 
     public string ConnectionDisplayName =>
         SelectedProfile is null
-            ? (_connection.Endpoint is ConnectionEndpoint.Local ? "Local" : _connection.Name)
+            ? (_connection.Endpoint is ConnectionEndpoint.Local ? CommonText.Local : _connection.Name)
             : string.Equals(SelectedProfile.Id, BuiltInFileProviders.HomeId.Value
-, StringComparison.Ordinal) ? "Local"
+, StringComparison.Ordinal) ? CommonText.Local
                 : SelectedProfile.Name;
 
     public bool UsesConnection(ConnectionId connectionId)
@@ -607,7 +607,7 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
 
     private string SortStatus(FileEntrySortField field) => SortField != field
         ? string.Empty
-        : IsSortDescending ? "Sorted descending" : "Sorted ascending";
+        : IsSortDescending ? FilesText.SortedDescending : FilesText.SortedAscending;
 
     private void NotifySortStatusChanged()
     {
@@ -893,7 +893,7 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
     }
 
     public string PreviewVisibilityStatus =>
-        IsPreviewVisible ? "Preview visible" : "Preview hidden";
+        IsPreviewVisible ? FilesText.PreviewVisible : FilesText.PreviewHidden;
 
     public string Status
     {
@@ -944,7 +944,7 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
 
     public string? ErrorMessage => CurrentIssue?.Message;
 
-    public string ErrorTitle => CurrentIssue?.Title ?? "File operation failed";
+    public string ErrorTitle => CurrentIssue?.Title ?? FilesText.FileOperationFailedTitle;
 
     public string? ErrorSuggestedAction => CurrentIssue?.SuggestedAction;
 
@@ -1040,7 +1040,7 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
     /// promises is the number the settings page set, not a hardcoded one.
     /// </summary>
     public string AutoDownloadPreviewLabel =>
-        $"Automatically preview files < {ByteSize.Format(AutoLoadThresholdBytes)}";
+        FilesText.AutoPreviewThreshold(ByteSize.Format(AutoLoadThresholdBytes));
 
     private void OnPreviewPreferencesChanged(object? sender, EventArgs e) =>
         OnPropertyChanged(nameof(AutoDownloadPreviewLabel));
@@ -1073,8 +1073,8 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
     public bool ShowPreviewDownloadPrompt => _deferredPreviewEntry is not null;
 
     public string PreviewDownloadPromptDetail => _deferredPreviewEntry?.Entry.Size is { } size
-        ? $"Preview will download {FileEntryViewModel.FormatSize(size)} to a temporary location."
-        : "Preview will download this file to a temporary location.";
+        ? FilesText.PreviewDownloadSize(FileEntryViewModel.FormatSize(size))
+        : FilesText.PreviewDownloadFile;
 
     /// <summary>
     /// The database viewer bound to the selected file, when that file is a
@@ -1542,7 +1542,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!Profiles.Any(item => string.Equals(item.Id, profile.Id, StringComparison.Ordinal)))
         {
             SetOperationIssue(FileOperationIssue.Configuration(
-                "The selected file-provider profile no longer exists."));
+                FilesText.ProviderProfileMissing));
             return;
         }
 
@@ -1552,8 +1552,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 && !string.Equals(profile.Id, _initialProfileId, StringComparison.Ordinal))
             {
                 SetOperationIssue(FileOperationIssue.Configuration(
-                    "This Files panel is still waiting for its saved file provider. "
-                    + "It won't switch to another file provider while it waits."));
+                    FilesText.WaitingForSavedProviderDetail));
                 return;
             }
 
@@ -1598,7 +1597,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         var next = _continuationToken!;
         if (_listingPages.Take(_listingPageIndex + 1).Contains(next, StringComparer.Ordinal))
         {
-            SetContentIssue(FileOperationIssue.Unexpected("The file provider repeated a continuation token."));
+            SetContentIssue(FileOperationIssue.Unexpected(FilesText.ProviderRepeatedToken));
             return;
         }
 
@@ -1642,7 +1641,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (SelectedProfile is null)
         {
             SetOperationIssue(FileOperationIssue.Validation(
-                "Choose a file-provider profile first."));
+                FilesText.ChooseProviderFirst));
             return;
         }
 
@@ -1732,7 +1731,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!CanCreateFolder || CurrentLocation is null)
         {
             SetOperationIssue(FileOperationIssue.Validation(
-                "You can't create a folder here. Choose another location."));
+                FilesText.CannotCreateFolderHere));
             return false;
         }
 
@@ -1774,7 +1773,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!CanRename || SelectedEntry is null)
         {
             SetOperationIssue(FileOperationIssue.Validation(
-                "Choose an item that this provider can rename."));
+                FilesText.ChooseRenamableItem));
             return false;
         }
 
@@ -1816,7 +1815,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!CanDelete || SelectedEntry is null)
         {
             SetOperationIssue(FileOperationIssue.Validation(
-                "Choose an item that this provider can delete."));
+                FilesText.ChooseDeletableItem));
             return false;
         }
 
@@ -1848,7 +1847,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!CanTransfer || SelectedEntry is null)
         {
             throw new InvalidOperationException(
-                "Choose a file or folder before creating a transfer.");
+                FilesText.ChooseTransferSource);
         }
 
         return new FileTransferEditorViewModel(
@@ -1871,14 +1870,14 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (IsLoading || CurrentLocation is null || SelectedProfile is null)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "Wait for the destination folder to finish loading."));
+                FilesText.WaitForDestinationLoad));
         }
 
         if (source.Kind is not (
             FilePanelEntryKind.File or FilePanelEntryKind.Directory))
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "Only regular files and folders can be transferred."));
+                FilesText.OnlyRegularItemsTransfer));
         }
 
         var requiredCapabilities = source.Kind == FilePanelEntryKind.Directory
@@ -1887,7 +1886,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!SelectedProfile.Capabilities.HasFlag(requiredCapabilities))
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "That destination can't hold this kind of item. Choose another destination."));
+                FilesText.DestinationCannotHoldItem));
         }
 
         var destinationParent = destinationFolder?.WithVersion(null)
@@ -1902,7 +1901,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 StringComparison.Ordinal))
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "The drop folder doesn't belong to the selected destination."));
+                FilesText.DropFolderOutsideDestination));
         }
 
         var destination = FileLocationPresentation.Child(
@@ -1911,14 +1910,14 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (source.Location.WithVersion(null) == destination.WithVersion(null))
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "The item is already in this destination."));
+                FilesText.ItemAlreadyInDestination));
         }
 
         if (source.Kind == FilePanelEntryKind.Directory
             && source.Location.WithVersion(null) == destinationParent)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "A folder can't be copied or moved into itself. Choose another destination."));
+                FilesText.FolderIntoItself));
         }
 
         return new FilePanelTransferRequest(
@@ -1981,7 +1980,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!CanDownload)
         {
             throw new InvalidOperationException(
-                "Choose a regular file before creating a download.");
+                FilesText.ChooseRegularFileForDownload);
         }
 
         return new FileTransferEditorViewModel(
@@ -2019,11 +2018,12 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             var entries = DownloadableEntries();
             if (entries.Count == 0)
             {
-                return "Download selected items";
+                return FilesText.DownloadSelectedItems;
             }
 
-            var name = entries.Count == 1 ? $"\u201c{entries[0].Name}\u201d" : $"{entries.Count} items";
-            return $"Download {name} to a folder";
+            return entries.Count == 1
+                ? FilesText.DownloadNamedToFolder(entries[0].Name)
+                : FilesText.DownloadItemsToFolder(entries.Count);
         }
     }
 
@@ -2039,12 +2039,12 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         var entries = DownloadableEntries();
         if (entries.Count == 0)
         {
-            throw new InvalidOperationException("Select a file or folder to download.");
+            throw new InvalidOperationException(FilesText.SelectItemToDownload);
         }
 
         var localProfile = Profiles.SingleOrDefault(profile => string.Equals(profile.Id, BuiltInFileProviders.HomeId.Value, StringComparison.Ordinal))
             ?? throw new InvalidOperationException(
-                "This session has no local provider to download into.");
+                FilesText.NoLocalProviderForDownload);
         var folder = LocalLocation(localProfile, destinationFolderPath);
         return [.. entries
             .Select(entry => new FilePanelTransferRequest(
@@ -2100,7 +2100,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (!CanUpload || CurrentLocation is null || SelectedProfile is null)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "You can't upload files here. Choose another location."));
+                FilesText.CannotUploadHere));
         }
 
         var homeProfile = Profiles.Single(profile => string.Equals(profile.Id, "builtin.files.home", StringComparison.Ordinal));
@@ -2108,7 +2108,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         var file = new FileInfo(sourcePath);
         if (!file.Exists)
         {
-            throw FailureReason.Readable(new ArgumentException("The selected file no longer exists. Choose it again."));
+            throw FailureReason.Readable(new ArgumentException(FilesText.SelectedFileGone));
         }
 
         // The local provider is rooted at the filesystem root, so any file the
@@ -2157,7 +2157,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (_transferQueue is null)
         {
             SetOperationIssue(FileOperationIssue.Configuration(
-                "The transfer queue is unavailable."));
+                FilesText.TransferQueueUnavailable));
             return false;
         }
 
@@ -2172,8 +2172,8 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         }
 
         Status = result.Value!.State == FilePanelTransferState.Skipped
-            ? "Transfer skipped because the destination exists"
-            : "Transfer queued";
+            ? FilesText.TransferSkippedExists
+            : FilesText.TransferQueued;
         return true;
     }
 
@@ -2221,8 +2221,8 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                         ? PanelNotificationKind.FileTransferCompleted
                         : PanelNotificationKind.FileTransferFailed,
                     transfer.State == FilePanelTransferState.Completed
-                        ? "File Transfer Completed"
-                        : "File Transfer Failed",
+                        ? FilesText.TransferCompletedNotification
+                        : FilesText.TransferFailedNotification,
                     body,
                     transfer.CompletedAt ?? transfer.QueuedAt)
                 {
@@ -2291,9 +2291,9 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         if (Profiles.Count == 0)
         {
-            Status = "No file providers configured";
+            Status = FilesText.NoProvidersConfigured;
             SetContentIssue(FileOperationIssue.Configuration(
-                "Add a file-provider profile before opening the Files panel."));
+                FilesText.AddProviderFirst));
             return;
         }
 
@@ -2302,9 +2302,9 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             : Profiles.FirstOrDefault(item => string.Equals(item.Id, _initialProfileId, StringComparison.Ordinal));
         if (_initialSelectionPending && initial is null)
         {
-            Status = "Waiting for saved file provider";
+            Status = FilesText.WaitingForSavedProvider;
             SetContentIssue(FileOperationIssue.Configuration(
-                "This panel's file provider isn't available right now."));
+                FilesText.SavedProviderNotAvailableNow));
             return;
         }
 
@@ -2366,9 +2366,9 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             ResetListing();
             SelectedProfile = null;
             CurrentLocation = null;
-            Status = "Saved file provider unavailable";
+            Status = FilesText.SavedProviderUnavailable;
             SetContentIssue(FileOperationIssue.Configuration(
-                "This panel's file provider isn't available. Choose another file provider for the saved screen in Settings, or check the file provider's settings."));
+                FilesText.SavedProviderUnavailableDetail));
             return;
         }
 
@@ -2377,9 +2377,9 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             ResetListing();
             SelectedProfile = null;
             CurrentLocation = null;
-            Status = "No file providers configured";
+            Status = FilesText.NoProvidersConfigured;
             SetContentIssue(FileOperationIssue.Configuration(
-                "Add a file-provider profile before opening the Files panel."));
+                FilesText.AddProviderFirst));
             return;
         }
 
@@ -2488,9 +2488,9 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             {
                 SelectedProfile = profile;
                 CurrentLocation = null;
-                Status = "Saved startup location invalid";
+                Status = FilesText.SavedStartupLocationInvalid;
                 SetContentIssue(FileOperationIssue.Configuration(
-                    "This panel's starting folder doesn't exist on its file provider. Choose another starting folder for the saved screen in Settings, then open it again."));
+                    FilesText.SavedStartupLocationInvalidDetail));
                 return;
             }
         }
@@ -2512,7 +2512,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 ? string.Empty
                 : FileLocationPresentation.Display(CurrentLocation);
             SetOperationIssue(FileOperationIssue.Configuration(
-                "This Files panel must bind its exact saved startup location before navigating elsewhere."));
+                FilesText.MustBindStartupLocation));
             return;
         }
 
@@ -2520,7 +2520,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (profile is null)
         {
             SetOperationIssue(FileOperationIssue.Configuration(
-                "The selected file-provider profile no longer exists."));
+                FilesText.ProviderProfileMissing));
             return;
         }
 
@@ -2554,7 +2554,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         var operation = ReplaceNavigation(cancellationToken);
         IsLoading = true;
         ClearError();
-        Status = "Loading folder…";
+        Status = FilesText.LoadingFolder;
         var pageSize = Math.Min(500, SelectedProfile?.MaximumPageSize ?? 250);
         var firstPage = true;
         try
@@ -2580,7 +2580,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                         ResetListing();
                     }
 
-                    Status = "Location unavailable";
+                    Status = FilesText.LocationUnavailableStatus;
                     SetContentIssue(FileOperationIssue.FromProvider(result.Error!));
                     return;
                 }
@@ -2599,8 +2599,8 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 _hasLoadedListing = true;
                 OnPropertyChanged(nameof(HasListingSummary));
                 ApplyFilter();
-                Status = $"{CommonText.ItemCountPlain(_allEntries.Count)} loaded…";
-                ShortStatus = $"{_allEntries.Count.ToString("N0", CultureInfo.CurrentCulture)}+ items";
+                Status = FilesText.ItemsLoaded(_allEntries.Count);
+                ShortStatus = FilesText.ItemCountAtLeast(_allEntries.Count);
                 OnPropertyChanged(nameof(HasMore));
 
             }
@@ -2619,7 +2619,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 }
 
                 SetContentIssue(FileOperationIssue.Unexpected(
-                    "The file provider failed unexpectedly while listing this location."));
+                    FilesText.ListingFailed));
             }
 
             return;
@@ -2700,7 +2700,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                     isStatBacked: false,
                     ProviderKeepsVersions);
                 MetadataIssue = FileOperationIssue.Unexpected(
-                    "The provider failed unexpectedly while reading item metadata.");
+                    FilesText.MetadataFailed);
             }
 
             return;
@@ -2794,7 +2794,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         {
             if (ReferenceEquals(_preview, operation))
             {
-                PreviewText = "Preview failed unexpectedly.";
+                PreviewText = FilesText.PreviewFailed;
                 PreviewIssue = FileOperationIssue.Unexpected(PreviewText);
             }
 
@@ -3148,7 +3148,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             if (ReferenceEquals(_search, operation))
             {
                 SetOperationIssue(FileOperationIssue.Unexpected(
-                    "The file provider failed unexpectedly while searching this location."));
+                    FilesText.SearchFailed));
             }
         }
         finally
@@ -3244,7 +3244,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 // Observation is an enhancement over a valid listing, so its failure is operation
                 // feedback rather than a replacement for files already on screen.
                 SetOperationIssue(FileOperationIssue.Unexpected(
-                    "Automatic file updates stopped unexpectedly. Refresh the location to retry."));
+                    FilesText.WatchStopped));
             }
         }
     }
@@ -3294,8 +3294,8 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
         if (_allEntries.Count == 0)
         {
-            Status = "This location is empty";
-            ShortStatus = "No items";
+            Status = FilesText.LocationEmpty;
+            ShortStatus = FilesText.NoItems;
             return;
         }
 
@@ -3304,7 +3304,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (usesProviderSearch)
         {
             Status = IsSearchLoading
-                ? $"{FilesText.SearchResultCount(Entries.Count)} found…"
+                ? FilesText.SearchResultsFound(Entries.Count)
                 : FilesText.SearchResultCount(Entries.Count);
             ShortStatus = IsSearchLoading
                 ? FilesText.ResultCountAtLeast(Entries.Count)
@@ -3313,20 +3313,19 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         }
 
         var loadedLabel = HasMore
-            ? $"{CommonText.ItemCountPlain(_allEntries.Count)} loaded"
+            ? FilesText.ItemsLoadedSoFar(_allEntries.Count)
             : CommonText.ItemCountPlain(_allEntries.Count);
-        var shownCount = Entries.Count.ToString("N0", CultureInfo.CurrentCulture);
         var unfiltered = string.IsNullOrWhiteSpace(Filter);
         Status = unfiltered
             ? loadedLabel
-            : $"{shownCount} of {loadedLabel}";
+            : FilesText.ShownOfTotal(Entries.Count, loadedLabel);
         // The noun stays, so the pill reads as a count of something rather
         // than a bare number beside a path. A "+" marks a listing that has not
         // been read to the end, so it does not claim exactly this many.
         var loadedItems = HasMore ? FilesText.ItemCountAtLeast(_allEntries.Count) : CommonText.ItemCountPlain(_allEntries.Count);
         ShortStatus = unfiltered
             ? loadedItems
-            : $"{shownCount} of {loadedItems}";
+            : FilesText.ShownOfTotal(Entries.Count, loadedItems);
     }
 
     private int CompareEntries(FilePanelEntry? left, FilePanelEntry? right)
@@ -3418,7 +3417,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         PreviewBinary = null;
         PreviewHex = null;
         PreviewIssue = null;
-        PreviewTitle = "Preview";
+        PreviewTitle = FilesText.PreviewTitle;
         _requestedPreviewEntry = null;
         _pdfContent?.Dispose();
         _pdfContent = null;
@@ -3488,7 +3487,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         if (_archiveReader is null || _contentSource is null)
         {
-            PreviewText = "Archive previews aren't available on this computer.";
+            PreviewText = FilesText.ArchivePreviewUnavailable;
             return;
         }
 
@@ -3531,7 +3530,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
             if (entries is null)
             {
-                PreviewText = "Asura couldn't read this file as an archive. It may be damaged or in a format Asura doesn't support.";
+                PreviewText = FilesText.ArchiveUnreadable;
                 return;
             }
 
@@ -3543,7 +3542,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             // page; an archive that fits on one is just its summary.
             var summary = offset == 0 && !_archiveHasMore
                 ? SummarizeArchive(page)
-                : $"Page {((offset / ArchivePageSize) + 1).ToString(CultureInfo.CurrentCulture)} · {SummarizeArchive(page)}";
+                : FilesText.ArchivePageSummary((offset / ArchivePageSize) + 1, SummarizeArchive(page));
             // The page controls travel with the page: they sit in the
             // listing's footer, under the entries they turn.
             var listing = new PreviewTreeViewModel(
@@ -3566,8 +3565,8 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             {
                 SecretSafeDiagnostics.WriteTrace("files.archive-preview.failed", exception);
                 PreviewText = exception is UnauthorizedAccessException
-                    ? "You don't have permission to read this archive."
-                    : "Asura couldn't read this archive. It may be damaged, or it may have changed. Try again.";
+                    ? FilesText.ArchivePermissionDenied
+                    : FilesText.ArchiveReadFailed;
             }
         }
         finally
@@ -3586,7 +3585,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         var bytes = entries.Sum(entry => entry.Size ?? 0);
         var counted = FilesText.ArchiveFileCount(files);
         return bytes > 0
-            ? $"{counted}, {PreviewTreeBuilder.FormatSize(bytes)} unpacked"
+            ? FilesText.ArchiveSummaryUnpacked(counted, PreviewTreeBuilder.FormatSize(bytes))
             : counted;
     }
 
@@ -3619,7 +3618,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         if (_databaseClient is null || _contentSource is null)
         {
-            PreviewText = "Database previews aren't available in this version of Asura.";
+            PreviewText = FilesText.DatabasePreviewUnavailable;
             return;
         }
 
@@ -3664,7 +3663,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         {
             if (ReferenceEquals(_preview, operation))
             {
-                PreviewText = "Asura couldn't open the database. It may be damaged or in use.";
+                PreviewText = FilesText.DatabaseOpenFailed;
             }
 
             return;
@@ -3700,7 +3699,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
         if (connectionString is null)
         {
-            PreviewText = "Previews of database files on other computers aren't available in this version of Asura.";
+            PreviewText = FilesText.RemoteDatabasePreviewUnavailable;
             return;
         }
 
@@ -3710,7 +3709,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             _databaseClient,
             SqliteDriverId,
             connectionString,
-            forcedReadOnlyReason: "Database file previews are read-only.");
+            forcedReadOnlyReason: FilesText.DatabasePreviewReadOnly);
         _databaseMemoryRegistration = registration;
         _databasePreview = viewer;
         OnPropertyChanged(nameof(DatabasePreview));
@@ -3744,7 +3743,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         if (_contentSource is null)
         {
-            PreviewText = "Image previews aren't available for this location.";
+            PreviewText = FilesText.ImagePreviewUnavailable;
             return;
         }
 
@@ -3787,7 +3786,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
                 if (decoded is null)
                 {
-                    PreviewText = "Asura couldn't show this image. It may be damaged or in a format Asura doesn't support.";
+                    PreviewText = FilesText.ImageUnreadable;
                     return;
                 }
 
@@ -3810,7 +3809,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
             if (bitmap is null)
             {
-                PreviewText = "Asura couldn't show this image. It may be damaged or in a format Asura doesn't support.";
+                PreviewText = FilesText.ImageUnreadable;
                 return;
             }
 
@@ -3824,7 +3823,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         {
             if (ReferenceEquals(_preview, operation))
             {
-                PreviewText = "Asura couldn't open the image. Try again.";
+                PreviewText = FilesText.ImageOpenFailed;
             }
         }
         finally
@@ -3863,7 +3862,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         if (_contentSource is null)
         {
-            PreviewText = "Web page previews aren't available for this location.";
+            PreviewText = FilesText.WebPagePreviewUnavailable;
             return;
         }
 
@@ -3922,7 +3921,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         {
             if (ReferenceEquals(_preview, operation))
             {
-                PreviewText = "Asura couldn't open the web page. Try again.";
+                PreviewText = FilesText.WebPageOpenFailed;
             }
         }
         finally
@@ -3951,7 +3950,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
     public string PdfPageStatus => _pdfPageCount == 0
         ? string.Empty
-        : $"Page {_pdfPageIndex + 1} of {_pdfPageCount}";
+        : FilesText.PdfPageStatus(_pdfPageIndex + 1, _pdfPageCount);
 
     public bool CanTurnPdfPageBack => _pdfPageCount > 0 && _pdfPageIndex > 0;
 
@@ -3978,7 +3977,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         if (_pdfRenderer is null || _contentSource is null)
         {
-            PreviewText = "PDF previews aren't available in this version of Asura.";
+            PreviewText = FilesText.PdfPreviewUnavailable;
             return;
         }
 
@@ -4012,7 +4011,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             _pdfPageCount = await _pdfRenderer.CountPagesAsync(_pdfContent, operation.Token);
             if (_pdfPageCount == 0)
             {
-                PreviewText = "Asura couldn't open this PDF. It may be damaged or password-protected.";
+                PreviewText = FilesText.PdfUnreadable;
                 return;
             }
 
@@ -4025,7 +4024,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         {
             if (ReferenceEquals(_preview, operation))
             {
-                PreviewText = "Asura couldn't open the PDF. Try again.";
+                PreviewText = FilesText.PdfOpenFailed;
             }
         }
         finally
@@ -4056,7 +4055,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
         if (page is null)
         {
-            PreviewText = "Asura couldn't show that page. Try another page.";
+            PreviewText = FilesText.PdfPageFailed;
             return;
         }
 

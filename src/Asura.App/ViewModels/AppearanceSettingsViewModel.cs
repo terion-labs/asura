@@ -54,12 +54,12 @@ public sealed class AppearanceSettingsViewModel : ObservableObject, IDisposable
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             return DefinitionStoreResult<StoredDefinition<ThemePreference>>.Failure(new(
-                DefinitionStoreErrorCode.Cancelled, "Appearance changes weren't saved because saving was canceled."));
+                DefinitionStoreErrorCode.Cancelled, SettingsText.AppearanceSaveCanceled));
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             return DefinitionStoreResult<StoredDefinition<ThemePreference>>.Failure(new(
-                DefinitionStoreErrorCode.StorageFailure, "Asura couldn't save the appearance changes. Try again."));
+                DefinitionStoreErrorCode.StorageFailure, SettingsText.AppearanceSaveChangesFailed));
         }
     }
 
@@ -84,32 +84,32 @@ public sealed class AppearanceSettingsViewModel : ObservableObject, IDisposable
     /// <summary>The saved appearance mode in words, not the enum value.</summary>
     internal static string ModeLabel(AppearanceMode mode) => mode switch
     {
-        AppearanceMode.Light => "Light",
-        AppearanceMode.Dark => "Dark",
-        _ => "Match system",
+        AppearanceMode.Light => SettingsText.AppearanceLightText,
+        AppearanceMode.Dark => SettingsText.AppearanceDarkText,
+        _ => SettingsText.AppearanceModeMatchSystem,
     };
 
     /// <summary>The saved platform style in words ("macOS Liquid Glass", not "MacOsLiquidGlass").</summary>
     internal static string ProfileLabel(PlatformProfile profile) => profile switch
     {
-        PlatformProfile.MacOsClassic => "macOS Classic",
-        PlatformProfile.MacOsLiquidGlass => "macOS Liquid Glass",
+        PlatformProfile.MacOsClassic => SettingsText.AppearanceProfileMacOsClassic,
+        PlatformProfile.MacOsLiquidGlass => SettingsText.AppearanceProfileMacOsLiquidGlass,
         PlatformProfile.Windows11 => "Windows 11",
         PlatformProfile.Gnome => "GNOME",
         PlatformProfile.Kde => "KDE",
         PlatformProfile.Asura => "Asura",
-        PlatformProfile.Custom => "Custom",
-        _ => "Automatic",
+        PlatformProfile.Custom => CommonText.Custom,
+        _ => SettingsText.PlatformProfileAutomatic,
     };
 
     public string ThemeTextScale => ActiveTheme.TextScaleOverride is { } textScale
         ? PercentText.Format(textScale * 100, "0.##")
-        : "Follow host";
+        : SettingsText.AppearanceTextScaleFollowHost;
 
     public string ThemeAccent => ActiveTheme.Accent.Kind == AccentPreferenceKind.Custom
         ? ActiveTheme.Accent.CustomColor?.ToString()
             ?? ThemePreference.BrandAccent.ToString()
-        : "Follow system accent";
+        : SettingsText.AppearanceAccentFollowSystem;
 
     public bool ShowTabBar => ActiveTheme.ShowTabBar;
 

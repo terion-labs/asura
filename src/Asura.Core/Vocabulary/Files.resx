@@ -12,9 +12,352 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Run</value>
+    <comment>Column header for the execute permission bit (noun-like label, not the verb run)</comment>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Privilege</value>
+    <comment>Column header: the permission granted to an account</comment>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Access control list on {connection}</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>This connection reports who has access but doesn't accept changes to it here.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} can run this</value>
+    <comment>Accessibility name of the execute checkbox; name is the account or group</comment>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Copy the selected items, to paste into another folder</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Copy the selected item's name</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Copy Path</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Copy the selected item's path</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Cut the selected items, to move into another folder</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Delete…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Delete the selected item permanently</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Download…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Download the selected items to a folder</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Move to Trash</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Move the selected items to the Trash</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>New Folder…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Create a folder here</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Open the selected item</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Open with Default App</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Open the selected file in its default application</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Paste what was copied or cut into this folder</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Permissions…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Show who can read or change the selected item</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Read this folder again</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Rename…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Rename the selected item</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Transfer…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Transfer the selected item</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Upload…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Upload a file from this machine</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Adapter loaded; credentials resolve only when the provider is used.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Add a file-provider profile before opening the Files panel.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Apply permission changes</value>
+  </data>
   <data name="ArchiveFileCount" xml:space="preserve">
     <value>{count, plural, one {# file} other {# files}}</value>
     <comment>How many files an archive holds, in its summary. # is the number.</comment>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Page {page, number} · {summary}</value>
+    <comment>page is the archive page number; summary is the file count and size of the archive</comment>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>You don't have permission to read this archive.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Archive previews aren't available on this computer.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura couldn't read this archive. It may be damaged, or it may have changed. Try again.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} unpacked</value>
+    <comment>files is a file count such as 12 files; size is the unpacked size</comment>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura couldn't read this file as an archive. It may be damaged or in a format Asura doesn't support.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Automatically preview files under the size threshold</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Automatically preview files &lt; {size}</value>
+    <comment>size is a formatted file size, such as 10 MB</comment>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>The browser preview could not start.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Bucket name is required.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>You can't create a folder here. Choose another location.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>You can't upload files here. Choose another location.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>A panel uses a file provider that no longer exists. Choose another file provider for it.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>An SFTP file provider needs an SSH connection. Choose one, then save again.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Choose another location.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Choose an item that this provider can delete.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Choose a file-provider profile first.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Choose a regular file before creating a download.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Choose an item that this provider can rename.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Choose the SSH connection for SFTP to use.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Choose the saved credential that holds the SMB password.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Choose a file or folder before creating a transfer.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Choose an item that can be moved to the Trash.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Clear or change the filter to see this location's items.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Close Files panel</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Compare both fingerprints before explicitly replacing the trusted key.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Confirm this fingerprint through a separate trusted channel before accepting it.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Keep Both</value>
+    <comment>What to do when the destination exists</comment>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Replace It</value>
+    <comment>What to do when the destination exists</comment>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Skip the Item</value>
+    <comment>What to do when the destination exists</comment>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Stop the Transfer</value>
+    <comment>What to do when the destination exists</comment>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Connected to {connection}</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Connecting to {connection}</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>That file connection no longer exists.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} The connection trust changed; run the test again.</value>
+    <comment>detail is the test result sentence before it</comment>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} unavailable</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>File connections aren’t available in this version of Asura.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura couldn't open the database. It may be damaged or in use.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Database file previews are read-only.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Database previews aren't available in this version of Asura.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>This destination can't hold files or folders. Choose another one.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>That destination can't hold this kind of item. Choose another destination.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>The destination is the item itself. Choose a different destination.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Download this file and preview it</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Download and preview (Space)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {Download # item to a folder} other {Download # items to a folder}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Download “{name}” to a folder</value>
+    <comment>name is the file or folder name</comment>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Download to Folder</value>
+    <comment>Title of the folder picker for a download</comment>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Download selected items</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>From {source}</value>
+    <comment>Drag ghost subtitle; source is the folder or connection the items come from</comment>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>The drop folder doesn't belong to the selected destination.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Edit File Connection</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Editable file location</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>No files or folders are stored here.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Create a folder here, or choose another location.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Files empty location</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Enter a name.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Files and folders, compact list</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Files and folders, grid</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Files and folders</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>The workspace environment could not complete the file operation.</value>
+    <comment>File panel error.</comment>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>The environment returned invalid file metadata.</value>
+    <comment>File panel error.</comment>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>This location does not belong to the workspace environment.</value>
+    <comment>File panel error.</comment>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>The file could not be read from the workspace environment.</value>
+    <comment>File panel error.</comment>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>The workspace environment root cannot be changed.</value>
+    <comment>File panel error.</comment>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>this provider</value>
+    <comment>Stands in for a file provider name inside a sentence when it has none</comment>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>This connection does not describe who can read or change its files.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>The file listing expired when its connection closed. Refresh the folder to continue.</value>
+    <comment>File panel error when loading more of a folder listing after its connection closed.</comment>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>The file listing belongs to an earlier connection. Refresh the folder to continue.</value>
+    <comment>File panel error when loading more of a folder listing opened over an earlier connection.</comment>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>The file backend stopped before confirming the mutation. Changes may have completed. Reload and verify before retrying.</value>
+    <comment>File panel error after the connection's file backend stopped during a change (copy, move, delete, write).</comment>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>The file backend could not complete the read operation.</value>
+    <comment>File panel error after the connection's file backend stopped during a read.</comment>
   </data>
   <data name="FileBrowserViewModeDetails" xml:space="preserve">
     <value>Details</value>
@@ -56,9 +399,1764 @@
     <value>Size</value>
     <comment>An item of a pop-up menu: the FileEntrySortField value Size. Title case, as menu items are.</comment>
   </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>AAC audio</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>AIFF audio</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>AVI video</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Binary data</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>BMP image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>{extension} file</value>
+    <comment>Kind of a file with an unknown extension; {extension} is the extension in capitals, such as PNG</comment>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Bzip2 archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>C# source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>C source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>C++ source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>CSS style sheet</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>CSV document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Disk image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Document</value>
+    <comment>Kind of a file whose name has no extension</comment>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Dynamic library</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Excel spreadsheet</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Executable</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Figma document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>FLAC audio</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>GIF image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>GIMP image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Git pack</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Go source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Gzip archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Gzipped tar archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>HEIC image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>HTML document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Icon</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Illustrator document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Java archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Java source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>JPEG image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>JSON document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>MSBuild project</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Markdown document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Matroska video</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>MP3 audio</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>MPEG-4 movie</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Object file</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Objective-C source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Ogg audio</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>OpenDocument spreadsheet</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>OpenDocument text</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>OpenType font</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>PDF document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Photoshop document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Plain text document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>PNG image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>PowerPoint presentation</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Python script</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>QuickTime movie</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>RAR archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Rich text document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Rust source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>SQLite database</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>7-Zip archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Shell script</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Sketch document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>SQL file</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Static library</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>SVG image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Swift source</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tar archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>TIFF image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>TOML document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>TrueType font</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>TSV document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>WAV audio</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>WebAssembly module</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Web font</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>WebM video</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>WebP image</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Windows Media video</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Word document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>XML document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>XZ archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>YAML document</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>ZIP archive</value>
+    <comment>A kind of file, as in a file list's Kind column</comment>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>The file provider repeated a continuation token while traversing the location.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>This connection does not support this file mutation.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>The location checks the name before anything changes.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>File operation failed</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Binary file</value>
+    <comment>Preview heading for a file with no extension</comment>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>First {size} of the file</value>
+    <comment>Under a hex preview that was cut short; {size} is a size such as 64 KB</comment>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>No preview for this kind of file</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Filter this folder</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Filter</value>
+    <comment>Placeholder of the field that filters the folder already read</comment>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>A folder can't be copied or moved into itself. Choose another destination.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>FTP host is required.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>The FTP adapter failed.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>The FTP server ambiguously rejected the file operation.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>FTP authentication failed.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>The FTP server rejected authentication.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>The FTPS certificate was rejected.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>The FTP folder could not be created.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>The FTP credential is incompatible with the configured control-channel encoding.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>The FTP credential could not be resolved.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>The FTPS handshake failed.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>The FTP network connection failed.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>The FTP server did not establish the required TLS transport.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>The FTP path was not found.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>The FTP server cannot efficiently satisfy the requested range offset.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>The FTP server rejected the operation.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>The FTP server refused to remove the empty folder.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>The FTP folder exceeds the bounded metadata-scan limit.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>The FTP stream failed.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>The FTP server temporarily rejected the operation.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>The FTP operation timed out.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>The FTP server does not support the required TLS mode.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>The FTP server does not support the operation.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>File bytes</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>This location doesn’t support that action.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>The file operation was canceled.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>The connection to these files closed.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura couldn’t finish working with the files.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>The files changed while Asura was working with them.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura can’t open that location on this connection.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH host key changed</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura couldn’t check the server’s host key. {reason}</value>
+    <comment>detail is the test result sentence before it; reason is the error from the connection</comment>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>The host key wasn’t trusted because the review was canceled.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>SSH host-key review</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura can't trust the host key until the provider's settings are complete. Check each value, then try again.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Host key trusted</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>The server’s host key is trusted. Testing the file location again…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Unknown SSH host key</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura isn’t allowed to change these files right now.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>The file operation didn’t finish in time.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura couldn't open the image. Try again.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Image previews aren't available for this location.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura couldn't show this image. It may be damaged or in a format Asura doesn't support.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Destination already exists</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Choose Skip, Replace, or Keep Both, then try again.</value>
+    <comment>Skip, Replace and Keep Both name the choices of the transfer conflict setting</comment>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Authentication failed</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Check how this connection signs in, then try again.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Try again when you're ready.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Item changed</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Refresh, then try again.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>File location unavailable</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Choose a file location, or set one up in Settings.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>File conflict</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Refresh, then choose whether to replace, rename, or skip.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Folder isn't empty</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Remove what's in the folder first, or choose a recursive delete that removes its contents too.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>File is in use</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Quit the app or stop the process that's using the item, then try again.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Location not available</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Check the path, or go up to the enclosing folder and choose the item there.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Name not allowed</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Choose a shorter name without slashes or characters this location doesn't accept.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Item not found</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>It may have been moved or deleted. Refresh to see what's in the folder now.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Connection offline</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Check the connection, then try again.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>Outside this connection</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Choose a location inside the connection's root folder, or edit the connection's root.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Not finished</value>
+    <comment>Title of an error: a transfer stopped partway</comment>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Try again, then check the destination before you continue.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Permission denied</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Check the item's permissions, or choose another location.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Storage limit reached</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Free up space, or choose another destination.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Too large</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Choose fewer or smaller items, then try again.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Trust required</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Review the connection's certificate or host key, then try again.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Check the connection in Settings, then try again.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Try again. If it keeps failing, check the connection in Settings.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>File location not found</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Choose another file location, or set one up in Settings.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Not supported here</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Try another action or location.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Check the file details</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Correct the highlighted value, then try again.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>The item is already in this destination.</value>
+  </data>
   <data name="ItemCountAtLeast" xml:space="preserve">
     <value>{count, plural, other {#+ items}}</value>
     <comment>A count of items in a folder that has not been read to the end, so there may be more. # is the number.</comment>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Files item count</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {# item loaded…} other {# items loaded…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {# item loaded} other {# items loaded}}</value>
+    <comment>A listing read in part</comment>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Alias</value>
+    <comment>File kind: a symbolic link, in Finder's word</comment>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Layout</value>
+    <comment>Label of the list/grid/details choice (noun)</comment>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>The file provider failed unexpectedly while listing this location.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Reading this location from the selected provider.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Loading files</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Loading folder…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Files loading folder</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Files loading</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>You don't have permission to do that with this item.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Atomic folder replacement is not supported.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>The requested buffer exceeds the provider limit.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>The file operation was canceled.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Couldn't change the permissions.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>The list continuation token is invalid.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Couldn't create the folder.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Couldn't delete the item.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>The destination already exists.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>The destination does not exist.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>The destination version cannot match because the destination does not exist.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>The destination version is stale.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>There isn't enough free space.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>The folder no longer exists. It may have been moved or deleted.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>The folder isn't empty.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>A folder cannot replace a link or reparse point.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>A folder cannot be replaced with a file.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura couldn't finish working with the item.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>The item no longer exists. It may have been moved or deleted.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Following symbolic links or reparse points is not allowed by this provider.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Only folders can be listed.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>The items were copied to the destination, but removing the originals was canceled. Delete the originals yourself if you no longer need them.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>The items were copied to the destination, but you don't have permission to remove the originals.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>The items were copied to the destination, but Asura couldn't remove the originals. Check that they aren't open in another app, then delete them.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>An item with that name already exists.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>An item that isn't a folder already exists at the destination.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Couldn't open the enclosing folder.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Couldn't open the location's root folder.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>The location belongs to a different file-provider profile or authority.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>The resolved location is outside the configured provider root.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>The requested page size exceeds the provider limit.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>The destination parent is not a folder.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>The local file provider requires a hierarchical path location.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>The path is too long. Use a shorter name or a folder nearer the top.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>A local filesystem is described by its permission bits, not by a list of grants.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>This account is not allowed to change this item's permissions.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>The file system refused to read or change this item's permissions.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>This item is no longer there.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>This file system doesn't keep permissions.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>A folder cannot be read as a file.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>The requested read offset is beyond the end of the file.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Links and special files cannot be opened by this provider.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>The requested read exceeds the provider's read or buffer limit.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>A folder cannot be renamed into one of its descendants.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>A rename cannot replace a link or reparse point.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>The rename source and destination are the same location.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>The provider root cannot be created or replaced.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>The configured provider root cannot be deleted.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>The provider root cannot be renamed or replaced.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>The provider root cannot be replaced with a file.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>The root folder of this location can't be changed.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Another app is using the item.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>The source changed while it was being read.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>The source ended before its declared content length.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>A folder containing a link or reparse point cannot be transferred.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>A folder cannot be transferred into one of its descendants.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>A file transfer cannot replace a folder.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>A transfer cannot replace a link or reparse point.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>A transfer cannot move or replace the configured provider root.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>The transfer source and destination are the same location.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>The source changed size while it was being transferred.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>The transfer source changed before the destination could be committed.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Links, reparse points, and special files cannot be transferred.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>The requested location version is stale.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>A versioned destination requires the same version-match precondition.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>The location contains a name that is invalid on Windows.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>A link or reparse point cannot be replaced through a write operation.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>The destination is a special file that this provider cannot replace.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Local root is required.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>File location connected</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>This location is empty</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Locations for this provider can’t be typed. Choose a folder in the list instead.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura can’t open that location. A folder in it can’t be named “.” or “..” or contain a null character. Check the location, then try again.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Use Retry to read this location again.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Location unavailable</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Location unavailable</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Copy All Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Markdown document, scroll to read all blocks</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Large block shown as scrollable source. All text is retained.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Next Columns</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Next Rows</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Message shown as plain text</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Previous Columns</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Previous Rows</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Rendering message…</value>
+    <comment>Shown while a Markdown message is being rendered</comment>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Rendering Markdown message</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Scroll horizontally to read every table column.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Scrollable Markdown table</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Table rows {firstRow, number}–{lastRow, number} of {rowCount, number}; columns {firstColumn, number}–{lastColumn, number} of {columnCount, number}.</value>
+    <comment>Which part of a large Markdown table is shown</comment>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Rendered Mermaid diagram</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>The provider failed unexpectedly while reading item metadata.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Missing credential</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Missing · {reference}</value>
+    <comment>Shown in place of a saved credential or connection that no longer exists; reference is its identifier or name</comment>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>More file actions</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>“{name}” couldn't be moved to the Trash because you don't have permission to change it.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>“{name}” couldn't be moved to the Trash. Check that it isn't open in another app, then try again.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Check that you can change this folder, then try again.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Couldn’t move to the Trash</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>This Files panel must bind its exact saved startup location before navigating elsewhere.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>That name can’t be used. A name can’t be “.” or “..” or contain “/” or a null character. Choose another name.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>New File Connection</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Create</value>
+    <comment>Confirm button of the New Folder dialog</comment>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>New Folder</value>
+    <comment>Title of the dialog that names a new folder</comment>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Next archive page</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Next Page</value>
+    <comment>Button that shows the next page of a long folder listing</comment>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Next page</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Next PDF page</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>No hosted file-provider session is available for this panel.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>No items</value>
+    <comment>Short status when a folder is empty</comment>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>This session has no local provider to download into.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>“{name}” is no longer in the Trash.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>No files or folders match “{filter}”.</value>
+    <comment>filter is the text the person typed in the filter field</comment>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>No matching items</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>No file providers configured</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Files search has no results</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>No stored credential</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Only regular files and folders can be transferred.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>The file couldn’t be opened with its default app.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Open more file actions</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Open file sort and view options</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Open the referenced SSH connection to review its host key.</value>
+    <comment>detail is the test result sentence before it</comment>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Opening the saved connection…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Files panel access required</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Container root</value>
+    <comment>Name shown for the top of a storage bucket or container when it has no name of its own.</comment>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>This file is {size} bytes; opening it here is limited to {limit} bytes.</value>
+    <comment>size: the file's size in bytes; limit: the largest size that can be opened. Both are written as plain numbers.</comment>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Item</value>
+    <comment>Name shown for a file entry that has no name of its own.</comment>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>That file location no longer exists.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura can't open that location on this connection.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura lost its place in the folder's list of items.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Opening this file here is limited to {limit} bytes.</value>
+    <comment>limit: the largest size that can be opened, written as a plain number.</comment>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>The requested page size exceeds this provider's limit.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>The file could not be kept in the preview cache.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>The preview is larger than this location allows.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>The location returned a preview Asura couldn't confirm.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>An item can be renamed only within its own location.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura couldn't tell which version of the item to change.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Files panel contents</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Files panel empty location</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Files panel loading</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Files panel search has no results</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Files panel recoverable error</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>The file panel session is closed.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>The transfer does not belong to this file panel session.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Files panel unavailable</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Files panel location unsupported</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Parent folder</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} on {connection}</value>
+    <comment>parties is the owner and group, such as deploy · staff; connection is the connection name</comment>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Authenticated users</value>
+    <comment>Who has access: anyone signed in to the storage service</comment>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Everyone</value>
+    <comment>File permission party: all other accounts</comment>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Group</value>
+    <comment>File permission party: the owning group</comment>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Log delivery</value>
+    <comment>Who has access: the storage service's log delivery group</comment>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Owner</value>
+    <comment>File permission party: the owning account</comment>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Copy or cut a file or folder first.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura couldn't open the PDF. Try again.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura couldn't show that page. Try another page.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Page {page, number} of {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>PDF previews aren't available in this version of Asura.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura couldn't open this PDF. It may be damaged or password-protected.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Permission bits</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Permission bits on {connection}</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Permissions for “{name}”</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Preparing preview</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Preparing file provider</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Press Space to preview</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>{size} on disk right now.</value>
+    <comment>size is the size of the preview cache, such as 12 MB</comment>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Preview will download this file to a temporary location.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Preview will download {size} to a temporary location.</value>
+    <comment>size is a formatted file size</comment>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Preview failed unexpectedly.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Preview hidden</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Show preview or hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Show preview or {label}</value>
+    <comment>label is the name of the other view, in lower case</comment>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Show preview or source</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Preview</value>
+    <comment>Segment of the preview switch that shows the rendered file</comment>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+    <comment>Segment of the preview switch that shows the bytes in hexadecimal</comment>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Source</value>
+    <comment>Segment of the preview switch that shows the file as written</comment>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Column {number, number}</value>
+    <comment>Header of a table column that has no name</comment>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Preview</value>
+    <comment>Default title of the preview pane (noun)</comment>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Preview visible</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Previews aren’t cached.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Previous archive page</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Previous Page</value>
+    <comment>Button that shows the previous page of a long folder listing</comment>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Previous page</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Previous PDF page</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Full control</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>No access</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>What {name} is allowed</value>
+    <comment>Accessibility name of the privilege choice; name is the account or group</comment>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Read only</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Read &amp; Write</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Write only</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>This connection does not describe who can read or change its files.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>The provider credential must contain valid UTF-8 text.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura couldn't read the provider's credential from {store}. Check that it is unlocked, then try again.</value>
+    <comment>store: the system's secret store, such as Keychain, or “the local vault”.</comment>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>The FTP data-connection mode is invalid.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>The FTP transport-security mode is invalid.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>The file-provider kind is not supported.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>The local provider root must be an absolute path.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>The S3 credential is missing ''{property}''.</value>
+    <comment>property: the JSON property name, such as accessKeyId.</comment>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>The S3 credential must be a JSON object containing accessKeyId and secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>An S3 initial prefix cannot contain empty hierarchical segments.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>An S3 initial prefix cannot start with '/'; exact leading-slash keys are not hierarchical browser roots.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>The SFTP provider references an unavailable or non-SSH connection profile.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>The SMB authentication mode is invalid.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>The provider operation was canceled.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>The provider could not be initialized. Review its endpoint and credentials.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>The provider could not be initialized or reached.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Provider name is required.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>The selected file-provider profile no longer exists.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>The file provider repeated a continuation token.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>FTP credentials and file contents are transmitted without TLS.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>The profile ID 'builtin.files.home' is reserved for the built-in Home provider.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura couldn't open this file location. Check its settings, then try again.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura couldn't reload the saved file locations, so it's still using the ones it loaded before.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura doesn't have permission to open the location's root folder. Check its permissions, or choose another folder.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>The location's root folder doesn't exist. Choose another folder in Settings.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>The S3 root prefix selects the initial browser location; bucket-level access is governed by the credential policy.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Some of this file location's settings aren't complete or aren't valid. Check them, then try again.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>The test was canceled.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Connected to {location} and listed its configured root.</value>
+    <comment>Result of testing a saved file location. location: the location's name.</comment>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura couldn't reach this file location. Check its address and sign-in details, then test again.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>The provider test was canceled.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura couldn't finish testing the file provider. Try again.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>You can save without testing.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura can't test the file provider with these settings. Check each value, then test again.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Use Put Back in the Trash, or move the item back by hand.</value>
+    <comment>Put Back names the Trash command</comment>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>“{name}” couldn't be put back because you don't have permission to change the folder it came from. Check the folder's permissions, then choose Undo again.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>“{name}” couldn't be put back from the Trash. Choose Undo again, or open the Trash and put it back from there.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Couldn’t put back from the Trash</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>“{name}” couldn't be put back because an item with that name is already in the folder it came from. Rename or move that item, then choose Undo again.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>“{name}” couldn't be put back because it's no longer in the Trash. Refresh the folder to see whether it's already back.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Choose Undo again to put back the rest, or use Put Back in the Trash.</value>
+    <comment>Undo and Put Back name commands</comment>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Queue Transfer</value>
+    <comment>Button that adds the transfer to the queue</comment>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Reading preview…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Refresh files</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Refresh location</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Previews of database files on other computers aren't available in this version of Asura.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>The requested buffer exceeds the provider limit of {limit} bytes.</value>
+    <comment>limit: the limit in bytes, written as a plain number.</comment>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>The {protocol} operation was canceled.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>The remote server did not expose the committed file.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>A remote path component is a symbolic link.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>A remote path component was not found.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>A remote path component is not a folder.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>The {protocol} continuation token is invalid for this folder.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Symbolic links cannot be copied through the file-provider boundary.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Special remote entries cannot be copied through the file-provider boundary.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>The remote server did not expose the created folder.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Symbolic-link deletion is not supported by this provider.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Special remote entry deletion is not supported by this provider.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>The remote destination already exists.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>The destination is a folder.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>The remote destination does not exist.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>The destination stream is not writable.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>The remote destination version is stale.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>The remote entry was not found.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>The remote file changed or ended during the bounded read.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>The remote file was not found.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>The remote filesystem root is a symbolic link.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>The remote filesystem root was not found.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>The remote filesystem root is not a folder.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>The remote folder is not empty.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>The remote folder was not found.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Folder transfer is not supported by this provider.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>The {protocol} server returned an invalid metadata revision.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>The remote location is a folder.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>The destination committed, but deleting the remote source was canceled.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>The destination committed, but the remote source could not be deleted.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>The {protocol} server did not report a bounded file size.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>The {protocol} server did not report permissions for this item.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>The {protocol} server did not report a bounded source size.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>An item that isn't a folder already exists at the destination.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>The remote location is not a folder.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>The requested offset is beyond the remote file.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>The location does not belong to this {protocol} provider.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>The requested {protocol} list page is too large.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>A {protocol} filesystem is described by its permission bits, not by a list of grants.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Symbolic links cannot be read through the file-provider boundary.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Special remote entries cannot be read through the file-provider boundary.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>The requested read exceeds the provider's bounded-read limit.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Recursive deletion stopped at a symbolic link.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Recursive deletion stopped at a special remote entry.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>The remote server returned an unsafe recursive-delete name.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>A remote entry cannot be renamed into its own descendant.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>A symbolic link cannot be renamed through this provider.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>A remote folder cannot be replaced by rename.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>A symbolic link cannot be replaced by rename.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>A special remote entry cannot be replaced by rename.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>The remote rename source and destination may identify the same entry.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>A special remote entry cannot be renamed through this provider.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>The remote server did not expose the renamed entry.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>The configured remote root cannot be created or replaced.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>The configured remote root cannot be deleted.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>The configured remote root was not found.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>The configured remote root cannot be renamed or replaced.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>The configured remote root cannot be replaced with a file.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>The remote folder exceeds the bounded snapshot limit of {entries} entries or {bytes} UTF-8 name bytes.</value>
+    <comment>entries, bytes: the limits, written as plain numbers.</comment>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>The remote source changed before the destination could be committed.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>The remote source was not found.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>The source stream is not readable.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>The {protocol} stream ended before the declared byte count.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>A symbolic link cannot be replaced by transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>A symbolic link cannot be replaced by a transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>A special remote entry cannot be replaced by transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>A special remote entry cannot be replaced by a transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>The configured remote root cannot be transferred or replaced.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>The remote transfer source and destination must be different paths.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>The {protocol} transport failed.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>The {protocol} server returned an unrepresentable file name.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>The {protocol} server returned an unsafe file name.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>The path contains a name unsupported by this {protocol} provider.</value>
+    <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>The remote location version is stale.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>A versioned destination requires the same version-match precondition.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>A symbolic link cannot be replaced through a write.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>A special remote entry cannot be replaced through a write.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Remote root is required.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service didn't accept this location or request.} other {The WebDAV server didn't accept this location or request.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service is busy and asked Asura to wait.} other {The WebDAV server is busy and asked Asura to wait.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {The connection to the S3 service closed before the transfer finished.} other {The connection to the WebDAV server closed before the transfer finished.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service couldn't make the change because something else changed at the same time, or a parent folder is missing.} other {The WebDAV server couldn't make the change because something else changed at the same time, or a parent folder is missing.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service couldn't complete the request.} other {The WebDAV server couldn't complete the request.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service doesn't allow this action for this account.} other {The WebDAV server doesn't allow this action for this account.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {The connection to the S3 service was interrupted.} other {The connection to the WebDAV server was interrupted.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {The item changed on the S3 service after Asura last read it.} other {The item changed on the WebDAV server after Asura last read it.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {The item isn't on the S3 service anymore.} other {The item isn't on the WebDAV server anymore.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {The item is locked on the S3 service.} other {The item is locked on the WebDAV server.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {An item with that name already exists on the S3 service.} other {An item with that name already exists on the WebDAV server.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service finished only part of the change.} other {The WebDAV server finished only part of the change.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service couldn't return that part of the file.} other {The WebDAV server couldn't return that part of the file.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service had a problem and couldn't complete the request.} other {The WebDAV server had a problem and couldn't complete the request.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service didn't accept the sign-in details.} other {The WebDAV server didn't accept the sign-in details.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service is out of storage space.} other {The WebDAV server is out of storage space.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service didn't respond in time.} other {The WebDAV server didn't respond in time.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura couldn't reach the S3 service.} other {Asura couldn't reach the WebDAV server.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service sent a reply Asura couldn't read.} other {The WebDAV server sent a reply Asura couldn't read.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {The S3 service doesn't support this action.} other {The WebDAV server doesn't support this action.}}</value>
+    <comment>A failure of a file service. service: s3 for Amazon S3, other for a WebDAV server.</comment>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Rename Item</value>
+    <comment>Title of the dialog that renames a file or folder</comment>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Replace Trusted Key…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Replacing the exact reviewed host key…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Resize file name and size columns</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Resize file preview</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Resize file size and modified columns</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>An item named “{name}” is already in that folder.</value>
+    <comment>name is a file or folder name</comment>
   </data>
   <data name="ResultCount" xml:space="preserve">
     <value>{count, plural, one {# result} other {# results}}</value>
@@ -68,17 +2166,546 @@
     <value>{count, plural, other {#+ results}}</value>
     <comment>How many entries a search found so far while it still runs. # is the number.</comment>
   </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Retry reading this location</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>The S3 bucket root is not an object.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>The S3 operation was canceled.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>The S3 continuation token is invalid for this prefix.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>The S3 copy source and destination are the same object key.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>The S3 object exists but the delete required it not to exist.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>An object store is described by who is granted what, not by permission bits.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>The S3 service returned an invalid or missing ETag.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>An S3 object key must be valid Unicode text with an exact UTF-8 representation.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>An S3 object key must contain between 1 and 1,024 UTF-8 bytes.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>An exact S3 object key is not a navigable prefix.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>S3 buckets don't support creating folders.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 move is not claimed because copy-then-delete can commit only one side.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>S3 prefix copies are not supported by the object transfer contract.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Deleting an S3 prefix would require an unbounded multi-object operation.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Portable S3 rename semantics are not available across S3-compatible services.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>The S3 object changed before its requested range was read.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>The location belongs to another S3 profile or bucket authority.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>The requested S3 list page is too large.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>The S3 prefix does not contain any objects.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>The S3 prefix location version is invalid.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>The S3 range response ended before all declared bytes were received.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>The requested read offset is beyond the end of the S3 object.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>An S3 prefix cannot be read as an object.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>The requested read exceeds the provider's bounded-read limit.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>The S3 service repeated a continuation token while listing this prefix.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>The S3 service didn't accept the request because the item is too large or the request goes past a service limit.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>The S3 service returned more entries than requested.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>The S3 service truncated a list response without a continuation token.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>The S3 transport did not consume the declared object content.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>The requested S3 object version is stale.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>This panel's file provider isn't available right now.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Saved file provider unavailable</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>This panel's file provider isn't available. Choose another file provider for the saved screen in Settings, or check the file provider's settings.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Saved startup location invalid</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>This panel's starting folder doesn't exist on its file provider. Choose another starting folder for the saved screen in Settings, then open it again.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>The file provider failed unexpectedly while searching this location.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Search this location</value>
+  </data>
   <data name="SearchResultCount" xml:space="preserve">
     <value>{count, plural, one {# search result} other {# search results}}</value>
     <comment>How many files a search found. # is the number.</comment>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {# search result found…} other {# search results found…}}</value>
+    <comment>Shown while a search is still running</comment>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Search</value>
+    <comment>Placeholder of the field that searches the location on the server</comment>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Select a file to preview it.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Select a file or folder to download.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>The selected file no longer exists. Choose it again.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>The selection includes an item outside this computer's files.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>Service URI must be an absolute URI.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>Service URI is required.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH connection {connection} · {root}</value>
+    <comment>connection is the SSH connection id; root is the remote folder</comment>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>The SFTP adapter failed.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>SFTP authentication failed.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>The SFTP connection failed.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>The SFTP credential could not be resolved.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>The SFTP server denied the operation.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>The SFTP server host key changed. Review the SFTP provider before reconnecting.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>The trusted SSH host-key store is unavailable or malformed.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>The SFTP server host key is not trusted. Review the SFTP provider before reconnecting.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>That item is a folder.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>The SFTP network connection failed.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>No SSH identity is available to the shared connection transport.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>That item isn't a folder.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>The SFTP path was not found.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>The SFTP server rejected the operation.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>The SFTP stream failed.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>The SFTP operation timed out.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>The folder has too many items for Asura to check.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>The SFTP server does not support the operation.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>The SSH profile requires an explicit username for SFTP.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Show hidden files</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} of {total}</value>
+    <comment>Count of items the filter shows; total is a count with its noun, such as 120 items or 500+ items</comment>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>SMB server is required.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>The SMB adapter failed.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>The SMB server rejected authentication.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura couldn't get the sign-in details for this SMB connection.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>The SMB server returned more bytes than requested.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>The SMB server negotiated an invalid transfer size.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>The SMB server reported an invalid write length.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>The SMB network connection failed.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>The SMB adapter failed to open a session.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>The SMB password must be stored as valid UTF-8 text.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>The SMB path is invalid.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>The SMB path exceeds the supported length.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>The SMB transport failed.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>The SMB connection is no longer available.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura couldn't reach the SMB server.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>The SMB server returned an unsupported entry identity.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>The SMB server returned unsupported metadata.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>The SMB path contains a name unsupported by the portable provider boundary.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>SMB share is required.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>SMB username is required.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Sort and view options</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Sort by</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Sort files by modified date</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Sort files by name</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Sort files by size</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>File sort direction</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>File sort field</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Order</value>
+    <comment>Label of the ascending/descending choice (noun)</comment>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Sorted ascending</value>
+    <comment>Accessibility status of a column header</comment>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Sorted descending</value>
+    <comment>Accessibility status of a column header</comment>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>The system SSH agent is unavailable.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>The shared connection transport could not authenticate this SSH connection.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>The SSH server host key changed.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>The SSH server host key is not trusted.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>The shared SSH connection transport is unavailable.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>The shared connection transport could not reach the SSH server.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Testing file location</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Connecting and listing the starting folder…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Show or hide file preview</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Show or hide preview</value>
   </data>
   <data name="TrackedFileCountOrNone" xml:space="preserve">
     <value>{count, plural, =0 {No tracked files} one {# tracked file} other {# tracked files}}</value>
     <comment>How many files Git tracks, over the repository statistics treemap. # is the number.</comment>
   </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>File Transfer Completed</value>
+    <comment>Notification title</comment>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>When destination exists</value>
+  </data>
   <data name="TransferCount" xml:space="preserve">
     <value>{count, plural, one {# transfer} other {# transfers}}</value>
     <comment>How many file transfers are running, in the transfer indicator. # is the number.</comment>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura reads this as a location on the destination, never as part of a command.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Destination location</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Destination provider</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Review and manage file transfers.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Queue File Transfer</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>File transfer drop target</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>File Transfer Failed</value>
+    <comment>Notification title</comment>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Transfer in progress</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Copy</value>
+    <comment>Transfer operation</comment>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Operation</value>
+    <comment>Copy or move</comment>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Move</value>
+    <comment>Transfer operation</comment>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Transfer · {percent}</value>
+    <comment>percent is the progress, such as 42%</comment>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>This transfer has already reached a terminal state.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>The transfer was canceled.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>The destination stream failed before the transfer completed.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>The folder contains too many entries for one queued transfer.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Folder transfer requires listing and reading at the source, plus folder creation and streaming writes at the destination.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura can't transfer files between these two locations.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>A folder cannot be transferred into one of its descendants.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>No available keep-both name could be reserved.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>This destination shape cannot generate a safe keep-both name.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>A listed child does not expose a transferable name.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>The requested transfer is no longer active.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>The requested transfer is no longer in the queue.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Only failed or canceled transfers can be retried.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>The file operation was canceled.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>The source location didn't report the file's size, so Asura can't transfer it.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Between these locations, Asura can transfer only files whose size is known.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>The source stream ended before the reported file size.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>The source stream failed before the transfer completed.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>The destination was written, but the source folder could not be deleted safely.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>The destination was written, but the source could not be deleted safely.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Folder transfer supports regular files and folders only.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>The transfer queue is unavailable.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>The transfer stopped because of an unexpected problem.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>This location doesn't support that transfer.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Transfer queued</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Transfer skipped because the destination exists</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Source</value>
+    <comment>Heading above the files being transferred (noun)</comment>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Canceled</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Canceling</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Completed</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Creating folders</value>
+    <comment>Stage of a file transfer, shown beside its progress.</comment>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Deleting source</value>
+    <comment>Stage of a move, shown beside its progress.</comment>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Failed</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Finishing</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Preparing transfer</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>Queued</value>
+    <comment>Stage of a file transfer waiting to start.</comment>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Reading source</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Skipped existing destination</value>
+    <comment>Stage of a file transfer that did nothing because the destination existed.</comment>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Writing destination</value>
+    <comment>Stage of a file transfer.</comment>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Done</value>
+    <comment>Transfer state</comment>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Failed</value>
+    <comment>Transfer state</comment>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>Queued</value>
+    <comment>Transfer state</comment>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>In progress</value>
+    <comment>Transfer state</comment>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Skipped</value>
+    <comment>Transfer state</comment>
   </data>
   <data name="TransferredBytes" xml:space="preserve">
     <value>{transferred, plural, other {# bytes}}</value>
@@ -91,5 +2718,233 @@
   <data name="TransfersActive" xml:space="preserve">
     <value>{count, plural, one {# file transfer is active.} other {# file transfers are active.}}</value>
     <comment>The Files panel's session detail while transfers run. # is the number.</comment>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Transfers complete</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# transfer failed} other {# transfers failed}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Make the Trash folder yours and private to you, then try again. It is usually in .local/share in your home folder.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>The Trash didn't say where “{name}” went.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>“{name}” couldn't be moved to the Trash. Try again.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>The Trash has no free name for “{name}”.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>“{name}” is on a different disk than the Trash, so it wasn't moved. Delete it instead.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>The Trash belongs to another user, so nothing was moved to it.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>“{name}” couldn't be moved to the Trash. Check its permissions, then try again.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>The Trash refused “{name}”.</value>
+    <comment>name is a file or folder name</comment>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Other people on this computer can change the Trash, so nothing was moved to it.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Trust This Key…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Trusting the exact reviewed host key…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Unsupported provider</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Upload File</value>
+    <comment>Title of the file picker for an upload</comment>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Version</value>
+    <comment>Expander header with the file's version details (noun)</comment>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>File view mode</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>View options</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Wait for the destination folder to finish loading.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Waiting for saved file provider</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>This Files panel is still waiting for its saved file provider. It won't switch to another file provider while it waits.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Automatic file updates stopped unexpectedly. Refresh the location to retry.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>The WebDAV operation was canceled.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>The WebDAV collection required by the precondition does not exist.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>The existing WebDAV collection does not match the requested version.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>The WebDAV collection version cannot match because it does not exist.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>The requested WebDAV collection version is stale.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>The WebDAV continuation token is invalid for this collection.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>The WebDAV resource exists but the delete required it not to exist.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>A WebDAV response href escaped the configured base path.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>A WebDAV response href escaped the configured origin.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>A WebDAV file returned an invalid content length.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>A WebDAV property response omitted its href.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>WebDAV transfer does not claim recursive collection COPY or MOVE.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>The WebDAV collection did not describe itself.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 DELETE is recursive for collections; a race-free shallow delete is unavailable.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>The WebDAV resource did not provide a strong ETag required for safe mutations.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>A non-collection resource already exists at the WebDAV destination.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>The WebDAV location is not a collection.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>The location belongs to another WebDAV profile or authority.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>The requested WebDAV list page is too large.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV requires a hierarchical location address.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>The WebDAV server ignored a nonzero byte range; consuming the full prefix would violate the read bound.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>The WebDAV server returned a partial response for a different byte range.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>A WebDAV collection cannot be read as a file.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>The requested offset is beyond the end of the WebDAV resource.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>The requested read exceeds the provider's bounded-read limit.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>The WebDAV request was redirected outside its configured base path.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>The WebDAV request was redirected outside its configured origin.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>The WebDAV rename source and destination are identical.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>The WebDAV resource changed before its requested range was read.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>The WebDAV resource was not found in its property response.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>The requested WebDAV resource version is stale.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>The WebDAV response ended before all requested bytes were received.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>The WebDAV property response exceeds the configured bound.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>The WebDAV property response contains too many entries.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>The WebDAV provider root cannot be created or replaced.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>The WebDAV provider root cannot be deleted.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>The WebDAV provider root cannot be renamed or replaced.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>The WebDAV provider root cannot be replaced with a file.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>The WebDAV provider root cannot be transferred or replaced.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>The WebDAV collection contains more than {count} bounded entries.</value>
+    <comment>count: the limit, written as a plain number.</comment>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>The WebDAV transfer source and destination are identical.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>The WebDAV path contains text that cannot be encoded as a URI segment.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>The WebDAV server sent a version tag Asura couldn't read. Refresh, then try again.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>A WebDAV href contains a name that cannot be represented safely.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>The WebDAV transport did not consume the declared upload content.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>WebDAV base URI must be an absolute URI.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>WebDAV base URI is required.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura couldn't open the web page. Try again.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Web page previews aren't available for this location.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Web pages can’t be previewed on this computer.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Whole files can't be opened from this location.</value>
   </data>
 </root>

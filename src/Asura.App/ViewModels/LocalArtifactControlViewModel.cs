@@ -15,13 +15,13 @@ public sealed record LocalArtifactItemViewModel
         (Title, Description, ClearAutomationName) = summary.Kind switch
         {
             LocalArtifactKind.Cache => (
-                "App-managed cache",
-                "Temporary files stored in Asura’s dedicated cache location.",
-                "Clear Asura app-managed cache"),
+                SettingsText.StorageCacheTitle,
+                SettingsText.StorageCacheDescription,
+                SettingsText.StorageClearCacheAccessibleName),
             LocalArtifactKind.InactiveApplicationLogs => (
-                "Inactive application logs",
-                "Logs saved by earlier runs of Asura. This version of Asura doesn't keep a log of the current run.",
-                "Clear inactive Asura application logs"),
+                SettingsText.StorageLogsTitle,
+                SettingsText.StorageLogsDescription,
+                SettingsText.StorageClearLogsAccessibleName),
             _ => throw new ArgumentOutOfRangeException(
                 nameof(summary),
                 summary.Kind,
@@ -70,7 +70,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
     private bool _started;
     private bool _isBusy;
     private bool _hasError;
-    private string _statusMessage = "Loading app-managed cache and log metadata…";
+    private string _statusMessage = SettingsText.StorageLoading;
     private bool _disposed;
 
     public LocalArtifactControlViewModel(
@@ -152,7 +152,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
         }
     }
 
-    public string StatusAutomationName => $"App-managed storage status: {StatusMessage}";
+    public string StatusAutomationName => SettingsText.StorageStatusAccessibleName(StatusMessage);
 
     public bool CanRefresh => !IsBusy;
 
@@ -181,7 +181,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
                 {
                     IsBusy = true;
                     HasError = false;
-                    StatusMessage = "Loading app-managed cache and log metadata…";
+                    StatusMessage = SettingsText.StorageLoading;
                 }, token).ConfigureAwait(false);
                 var result = await _control.InspectAsync(token).ConfigureAwait(false);
                 await PublishAsync(() => ApplyInventoryResult(result), token)
@@ -220,7 +220,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
         {
             IsBusy = true;
             HasError = false;
-            StatusMessage = $"Clearing {title.ToLowerInvariant()}…";
+            StatusMessage = SettingsText.StorageClearing(title.ToLowerInvariant());
         }, cancellationToken).ConfigureAwait(false);
         var cleared = await _control.ClearAsync(kind, cancellationToken).ConfigureAwait(false);
         if (!cleared.IsSuccess)
@@ -236,7 +236,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
         await PublishAsync(() =>
         {
             RemoveStaleKind(kind);
-            StatusMessage = $"{clearStatus} Loading current app-managed storage metadata…";
+            StatusMessage = SettingsText.StorageClearedReloading(clearStatus);
         }, CancellationToken.None).ConfigureAwait(false);
 
         LocalArtifactControlResult<LocalArtifactInventory> inventory;
@@ -297,7 +297,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
             await TryPublishAsync(() =>
             {
                 HasError = false;
-                StatusMessage = "The app-managed storage operation was canceled.";
+                StatusMessage = SettingsText.StorageCanceled;
             }).ConfigureAwait(false);
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
@@ -306,7 +306,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
             {
                 HasError = true;
                 StatusMessage =
-                    "App-managed cache and log metadata is unavailable. No further files were removed.";
+                    SettingsText.StorageMetadataUnavailable;
             }).ConfigureAwait(false);
         }
         finally
@@ -330,8 +330,8 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
             HasError = result.Error!.Code != LocalArtifactControlErrorCode.Cancelled;
             Items = [];
             StatusMessage = result.Error.Code == LocalArtifactControlErrorCode.Cancelled
-                ? "The app-managed storage operation was canceled."
-                : "Asura couldn't load details about its caches and logs. Try again.";
+                ? SettingsText.StorageCanceled
+                : SettingsText.StorageLoadFailed;
             return;
         }
 
@@ -356,15 +356,14 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
             RemoveStaleKind(kind);
             HasError = true;
             StatusMessage =
-                $"Removed {FormatFileCount(error.FilesRemoved)}, but cleanup didn't finish. "
-                + "Refresh before trying again.";
+                SettingsText.StoragePartialRemoval(FormatFileCount(error.FilesRemoved));
             return;
         }
 
         HasError = error.Code != LocalArtifactControlErrorCode.Cancelled;
         StatusMessage = error.Code == LocalArtifactControlErrorCode.Cancelled
-            ? "The app-managed storage operation was canceled before any files were removed."
-            : "Asura couldn't clear the selected files. Try again.";
+            ? SettingsText.StorageCanceledBeforeRemoval
+            : SettingsText.StorageClearFailed;
     }
 
     private void ApplyPostClearRefreshFailure(
@@ -372,7 +371,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
     {
         HasError = true;
         StatusMessage =
-            $"{clearStatus} Asura couldn't load the current details about its caches and logs. Refresh to try again.";
+            SettingsText.StorageReloadFailed(clearStatus);
     }
 
     private void RemoveStaleKind(LocalArtifactKind kind)
@@ -385,15 +384,16 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
         var files = inventory.Artifacts.Sum(static item => item.FileCount);
         var bytes = inventory.Artifacts.Sum(static item => item.TotalBytes);
         return files == 0
-            ? "No app-managed cache files or inactive persistent logs are stored."
+            ? SettingsText.StorageNothingStored
             : SettingsText.StorageFilesTakeUp(files, LocalArtifactItemViewModel.FormatBytes(bytes));
     }
 
     private static string ClearStatus(LocalArtifactClearReceipt receipt) =>
         receipt.FilesRemoved == 0
-            ? "The selected app-managed storage was already empty."
-            : $"Cleared {FormatFileCount(receipt.FilesRemoved)} "
-                + $"({LocalArtifactItemViewModel.FormatBytes(receipt.BytesRemoved)}).";
+            ? SettingsText.StorageAlreadyEmpty
+            : SettingsText.StorageCleared(
+                FormatFileCount(receipt.FilesRemoved),
+                LocalArtifactItemViewModel.FormatBytes(receipt.BytesRemoved));
 
     private static string FormatFileCount(long count) => SettingsText.FileCount(count);
 

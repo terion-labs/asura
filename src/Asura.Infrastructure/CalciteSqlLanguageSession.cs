@@ -3,6 +3,7 @@ using System.Diagnostics;
 using System.Globalization;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Asura.Processes;
 
 namespace Asura.Infrastructure;
@@ -122,7 +123,7 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
             catch (SqlLanguageProtocolException)
             {
                 SetRecoverableFailure(
-                    "SQL completion and validation stopped working. Asura will restart them shortly.");
+                    DatabaseText.SqlLanguageWorkerStopped);
                 await StopProcessAsync().ConfigureAwait(false);
                 return EmptyCompletion(cursorOffset);
             }
@@ -168,7 +169,7 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
             catch (SqlLanguageProtocolException)
             {
                 SetRecoverableFailure(
-                    "SQL completion and validation stopped working. Asura will restart them shortly.");
+                    DatabaseText.SqlLanguageWorkerStopped);
                 await StopProcessAsync().ConfigureAwait(false);
                 return [];
             }
@@ -281,7 +282,7 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
         await StopProcessAsync().ConfigureAwait(false);
         if (!StartProcess())
         {
-            SetRecoverableFailure("SQL completion and validation couldn't start. Asura will try again shortly.");
+            SetRecoverableFailure(DatabaseText.SqlLanguageWorkerStartFailed);
             return false;
         }
 
@@ -300,7 +301,7 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
             else if (UnavailableReason is null)
             {
                 SetRecoverableFailure(
-                    "SQL completion and validation couldn't start. Asura will try again shortly.");
+                    DatabaseText.SqlLanguageWorkerStartFailed);
             }
             await StopProcessAsync().ConfigureAwait(false);
             return false;
@@ -348,7 +349,7 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
         if (_process is not { } process || !IsProcessRunning())
         {
             SetRecoverableFailure(
-                "SQL completion and validation stopped working. Asura will restart them shortly.");
+                DatabaseText.SqlLanguageWorkerStopped);
             return null;
         }
 
@@ -398,8 +399,8 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
         {
             SecretSafeDiagnosticProjection.WriteTrace("sql-language.worker.request-failed", exception);
             SetRecoverableFailure(exception is OperationCanceledException
-                ? "SQL completion and validation took too long to respond. Asura will try again shortly."
-                : "SQL completion and validation stopped working. Asura will restart them shortly.");
+                ? DatabaseText.SqlLanguageWorkerTimedOut
+                : DatabaseText.SqlLanguageWorkerStopped);
             await StopProcessAsync().ConfigureAwait(false);
             return null;
         }
@@ -574,8 +575,8 @@ internal sealed class CalciteSqlLanguageSession : ISqlLanguageSession
             WorkerRejectedDiagnosticCode(operation, error.Code),
             SecretSafeDiagnosticKind.Unexpected);
         return permanent
-            ? "SQL completion and validation aren't available for this connection."
-            : "SQL completion and validation stopped working. Asura will restart them shortly.";
+            ? DatabaseText.SqlLanguageWorkerRefused
+            : DatabaseText.SqlLanguageWorkerStopped;
     }
 
     /// <summary>

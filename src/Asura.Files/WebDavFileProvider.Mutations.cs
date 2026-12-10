@@ -1,4 +1,5 @@
 using System.Net;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -53,7 +54,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The WebDAV provider root cannot be created or replaced.");
+                FilesText.WebDavProviderRootCreate);
         }
 
         var precondition = RemoteFileProviderUtilities.MergeLocationVersion(
@@ -73,7 +74,7 @@ public sealed partial class WebDavFileProvider
                 {
                     return Failure<FileEntry>(
                         FileProviderErrorCode.Conflict,
-                        "A non-collection resource already exists at the WebDAV destination.");
+                        FilesText.WebDavProviderNonCollectionExists);
                 }
 
                 if (precondition.Value is FileMutationPrecondition.VersionMatches match
@@ -81,7 +82,7 @@ public sealed partial class WebDavFileProvider
                 {
                     return Failure<FileEntry>(
                         FileProviderErrorCode.PreconditionFailed,
-                        "The existing WebDAV collection does not match the requested version.");
+                        FilesText.WebDavProviderCollectionVersionMismatch);
                 }
 
                 return existing;
@@ -96,14 +97,14 @@ public sealed partial class WebDavFileProvider
             {
                 return Failure<FileEntry>(
                     FileProviderErrorCode.NotFound,
-                    "The WebDAV collection required by the precondition does not exist.");
+                    FilesText.WebDavProviderCollectionMissing);
             }
 
             if (precondition.Value is FileMutationPrecondition.VersionMatches)
             {
                 return Failure<FileEntry>(
                     FileProviderErrorCode.PreconditionFailed,
-                    "The WebDAV collection version cannot match because it does not exist.");
+                    FilesText.WebDavProviderCollectionVersionMissing);
             }
         }
 
@@ -151,14 +152,14 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The WebDAV provider root cannot be renamed or replaced.");
+                FilesText.WebDavProviderRootRename);
         }
 
         if (source.Value.Uri == destination.Value.Uri)
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.Conflict,
-                "The WebDAV rename source and destination are identical.");
+                FilesText.WebDavProviderRenameSame);
         }
 
         var sourceStat = await StatCoreAsync(request.Source, cancellationToken).ConfigureAwait(false);
@@ -226,14 +227,14 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The WebDAV provider root cannot be transferred or replaced.");
+                FilesText.WebDavProviderRootTransfer);
         }
 
         if (source.Value.Uri == destination.Value.Uri)
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.Conflict,
-                "The WebDAV transfer source and destination are identical.");
+                FilesText.WebDavProviderTransferSame);
         }
 
         var sourceStat = await StatCoreAsync(request.Source, cancellationToken).ConfigureAwait(false);
@@ -247,7 +248,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "WebDAV transfer does not claim recursive collection COPY or MOVE.");
+                FilesText.WebDavProviderNoRecursiveTransfer);
         }
 
         var size = sourceEntry.Size!.Value;
@@ -309,7 +310,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The WebDAV provider root cannot be deleted.");
+                FilesText.WebDavProviderRootDelete);
         }
 
         var stat = await StatCoreAsync(request.Location, cancellationToken).ConfigureAwait(false);
@@ -331,14 +332,14 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.Conflict,
-                "The WebDAV resource exists but the delete required it not to exist.");
+                FilesText.WebDavProviderDeleteExists);
         }
 
         if (entry.Kind == FileEntryKind.Directory && !request.Recursive)
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "RFC 4918 DELETE is recursive for collections; a race-free shallow delete is unavailable.");
+                FilesText.WebDavProviderNoShallowDelete);
         }
 
         if (entry.Kind == FileEntryKind.Directory)

@@ -1,4 +1,5 @@
 using System.Windows.Input;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -19,7 +20,7 @@ public sealed class RecoveryWorkspaceNotice
     {
         ArgumentNullException.ThrowIfNull(openProfile);
         Reason = string.IsNullOrWhiteSpace(reason)
-            ? "This recovery workspace was opened on purpose."
+            ? WorkspacesText.RecoveryNoticeOnPurpose
             : reason;
         OpenProfileCommand = new AsyncActionCommand(
             () =>
@@ -30,16 +31,15 @@ public sealed class RecoveryWorkspaceNotice
             static () => true);
     }
 
-    public string Title => "You’re in a Recovery Workspace";
+    public string Title => WorkspacesText.RecoveryNoticeTitle;
 
     public string Message =>
-        "Your workspaces are safe in your profile, which Asura couldn’t open just now. "
-        + "What you do here is kept separately.";
+        WorkspacesText.RecoveryNoticeMessage;
 
     /// <summary>Why the profile did not open, in the person's terms.</summary>
     public string Reason { get; }
 
-    public string OpenProfileLabel => "Open My Workspaces";
+    public string OpenProfileLabel => WorkspacesText.RecoveryNoticeOpenProfile;
 
     /// <summary>Quits this run and starts Asura again on the person's own profile.</summary>
     public ICommand OpenProfileCommand { get; }

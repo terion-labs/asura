@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -12,7 +13,9 @@ internal static class KindBadges
 {
     public static string Connection(ConnectionKind kind) => kind switch
     {
+        ConnectionKind.Local => ShellText.KindBadgeLocal,
         ConnectionKind.Ssh => "SSH",
+        ConnectionKind.Docker => "Docker",
         ConnectionKind.Wsl => "WSL",
         _ => kind.ToString(),
     };
@@ -29,14 +32,14 @@ internal static class KindBadges
 
     /// <summary>A panel type reads as the noun every other screen uses.</summary>
     public static string Panel(PanelKind kind) => kind == PanelKind.Placeholder
-        ? "New panel"
+        ? ShellText.KindBadgeNewPanel
         : PanelTypes.Name(kind);
 
     public static string Panel(ScreenPanelKind kind) => PanelTypes.Name(kind);
 
     public static string FileProvider(FileProviderKind kind) => kind switch
     {
-        FileProviderKind.Local => "Local",
+        FileProviderKind.Local => ShellText.KindBadgeLocal,
         FileProviderKind.S3 => "S3",
         FileProviderKind.Sftp => "SFTP",
         FileProviderKind.Ftp => "FTP/FTPS",

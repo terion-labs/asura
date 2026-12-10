@@ -24,36 +24,38 @@ public sealed class ApplicationUpdateViewModel : ObservableObject, IDisposable
     public string Channel => _snapshot.Distribution.Source switch
     {
         DistributionSource.GitHubRelease =>
-            $"Direct · GitHub · {_snapshot.Distribution.Channel}",
-        DistributionSource.AppleAppStore => "Mac App Store",
-        DistributionSource.MicrosoftStore => "Microsoft Store",
-        DistributionSource.LinuxPackageManager => "Linux package manager",
-        _ => "Development build",
+            SettingsText.AboutChannelGitHub(_snapshot.Distribution.Channel),
+        DistributionSource.AppleAppStore => SettingsText.AboutChannelMacAppStore,
+        DistributionSource.MicrosoftStore => SettingsText.AboutChannelMicrosoftStore,
+        DistributionSource.LinuxPackageManager => SettingsText.AboutChannelLinuxPackageManager,
+        _ => SettingsText.AboutChannelDevelopment,
     };
 
     public string Status => _snapshot.Stage switch
     {
         ApplicationUpdateStage.Unavailable when
             _snapshot.Error == ApplicationUpdateError.NotInstalledByVelopack =>
-            "This copy of Asura wasn't installed with the Asura installer, so it can't update itself. Download the latest version instead.",
+            SettingsText.AboutUpdateNotInstalledByInstaller,
         ApplicationUpdateStage.Unavailable =>
-            "Updates are unavailable for this build.",
+            SettingsText.AboutUpdateUnavailable,
         ApplicationUpdateStage.ManagedExternally =>
-            "Your install source checks, downloads, and applies updates.",
+            SettingsText.AboutUpdateManagedExternally,
         ApplicationUpdateStage.Idle =>
-            "No check has run yet. Asura checks shortly after it starts, then every few hours.",
-        ApplicationUpdateStage.Checking => "Checking for updates…",
-        ApplicationUpdateStage.UpToDate => "Asura is up to date.",
+            SettingsText.AboutUpdateIdle,
+        ApplicationUpdateStage.Checking => SettingsText.AboutUpdateChecking,
+        ApplicationUpdateStage.UpToDate => SettingsText.AboutUpToDate,
         ApplicationUpdateStage.Available =>
-            $"Version {_snapshot.AvailableVersion} is available.",
+            SettingsText.AboutUpdateAvailable(_snapshot.AvailableVersion ?? string.Empty),
         ApplicationUpdateStage.Downloading =>
-            $"Downloading version {_snapshot.AvailableVersion} · {PercentText.Format(_snapshot.DownloadProgress ?? 0)}",
+            SettingsText.AboutUpdateDownloading(
+                _snapshot.AvailableVersion ?? string.Empty,
+                PercentText.Format(_snapshot.DownloadProgress ?? 0)),
         ApplicationUpdateStage.ReadyToRestart =>
-            $"Version {_snapshot.AvailableVersion} is ready. Restart to apply it.",
+            SettingsText.AboutUpdateReady(_snapshot.AvailableVersion ?? string.Empty),
         ApplicationUpdateStage.PreparingToRestart =>
-            "Closing sessions and saving workspace state before restarting…",
+            SettingsText.AboutUpdatePreparingRestart,
         ApplicationUpdateStage.Failed => FailureStatus(_snapshot.Error),
-        _ => "Updates are unavailable for this build.",
+        _ => SettingsText.AboutUpdateUnavailable,
     };
 
     public bool CanCheck => _snapshot.CanCheck;
@@ -94,7 +96,7 @@ public sealed class ApplicationUpdateViewModel : ObservableObject, IDisposable
     public string UpdateNowTip => _snapshot.Stage switch
     {
         ApplicationUpdateStage.Available or ApplicationUpdateStage.ReadyToRestart =>
-            $"Update to version {_snapshot.AvailableVersion} and restart",
+            SettingsText.AboutUpdateNowTooltip(_snapshot.AvailableVersion ?? string.Empty),
         _ => Status,
     };
 
@@ -183,11 +185,11 @@ public sealed class ApplicationUpdateViewModel : ObservableObject, IDisposable
     private static string FailureStatus(ApplicationUpdateError error) => error switch
     {
         ApplicationUpdateError.CheckFailed =>
-            "The update check failed. Check your connection and try again.",
+            SettingsText.AboutUpdateCheckFailed,
         ApplicationUpdateError.DownloadFailed =>
-            "The update download failed. Try the download again.",
+            SettingsText.AboutUpdateDownloadFailed,
         ApplicationUpdateError.ApplyFailed =>
-            "Asura couldn't restart to finish the update, so the update wasn't applied. Try again.",
-        _ => "Asura couldn't update. Try again.",
+            SettingsText.AboutUpdateApplyFailed,
+        _ => SettingsText.AboutUpdateFailed,
     };
 }

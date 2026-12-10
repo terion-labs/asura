@@ -1,6 +1,7 @@
 using System.IO.Pipes;
 using System.Security.Cryptography;
 using System.Text;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Desktop;
 
@@ -686,19 +687,19 @@ internal sealed class SingleInstanceCoordinator : IAsyncDisposable
         new SingleInstanceStartResult.Failure(new SingleInstanceError(
             SingleInstanceErrorCode.Cancelled,
             "single_instance_cancelled",
-            "Application activation was canceled."));
+            ShellText.SingleInstanceActivationCanceled));
 
     private static SingleInstanceStartResult ProfileUnavailable() =>
         new SingleInstanceStartResult.Failure(new SingleInstanceError(
             SingleInstanceErrorCode.ProfileUnavailable,
             "single_instance_profile_unavailable",
-            "Asura couldn’t open the folder that holds your profile. Check that its disk is available, then try again."));
+            ShellText.SingleInstanceProfileUnavailable));
 
     private static SingleInstanceStartResult ActivationUnavailable() =>
         new SingleInstanceStartResult.Failure(new SingleInstanceError(
             SingleInstanceErrorCode.ActivationUnavailable,
             "single_instance_activation_unavailable",
-            "Another Asura process still has your profile open and isn’t responding. Quit it in Activity Monitor, then try again."));
+            ShellText.SingleInstanceActivationUnavailable));
 
     private enum ActivationAttempt
     {

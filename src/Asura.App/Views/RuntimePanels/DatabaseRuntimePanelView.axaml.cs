@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -46,7 +47,7 @@ public sealed partial class DatabaseRuntimePanelView : UserControl, IPanelComman
         }
 
         var dialog = new DatabasePasswordPromptDialog(
-            panel.SavedConnectionName ?? "Database",
+            panel.SavedConnectionName ?? DatabaseText.PasswordPromptFallbackName,
             panel.CanStorePassword,
             panel.PasswordStoreLabel);
         var result = await dialog.ShowDialog<DatabasePasswordPromptResult?>(owner);

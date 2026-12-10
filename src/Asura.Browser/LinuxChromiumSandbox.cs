@@ -1,5 +1,6 @@
 using System.Runtime.InteropServices;
 using System.Runtime.Versioning;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Browser;
 
@@ -62,7 +63,7 @@ public static class LinuxChromiumSandbox
         ArgumentNullException.ThrowIfNull(canCreateUserNamespace);
         if (runningAsRoot)
         {
-            return "The browser can't run while Asura runs as root. Start Asura as a regular user.";
+            return BrowserText.SandboxRunningAsRoot;
         }
 
         if (helperIsSetuidRoot || canCreateUserNamespace())
@@ -71,12 +72,8 @@ public static class LinuxChromiumSandbox
         }
 
         return runningFromAppImage
-            ? "The browser needs unprivileged user namespaces, which this system doesn't allow. "
-                + "Install the .deb or .rpm package instead, or allow user namespaces for Asura; "
-                + "the README's Linux section has both."
-            : "The browser's sandbox helper isn't set up and this system doesn't allow unprivileged user namespaces. "
-                + $"Make {helperPath} owned by root with mode 4755, or allow user namespaces for Asura; "
-                + "the README's Linux section has both.";
+            ? BrowserText.SandboxNoUserNamespaces
+            : BrowserText.SandboxHelperNotSetUp(helperPath);
     }
 
     [SupportedOSPlatform("linux")]

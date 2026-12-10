@@ -510,7 +510,7 @@ internal sealed class QaApplication : Avalonia.Application
                 vm.ShowWorkspace();
                 Files.PublishSampleTransfer();
             },
-            ClickFirst: "Open transfer manager",
+            ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
         // The agent panel's conversation layout is otherwise unreviewable: the
         // harness has no provider and reaches no endpoint, so every other route
@@ -690,7 +690,7 @@ internal sealed class QaApplication : Avalonia.Application
         {
             vm.ShowWorkspace();
             AddSampleKubernetesPanel(vm, narrow: false, selected: true);
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Manifest")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ManifestTab)),
         new("workspace-kubernetes-namespaces", vm =>
         {
             vm.ShowWorkspace();
@@ -706,32 +706,32 @@ internal sealed class QaApplication : Avalonia.Application
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true, nodes: true);
             panel.ReviewNodeDrainAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Actions")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ActionsTab)),
         new("workspace-kubernetes-actions", vm =>
         {
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true, resource: "deployments");
             panel.Replicas = "5";
             panel.ReviewScaleAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Actions")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ActionsTab)),
         new("workspace-kubernetes-ports", vm =>
         {
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true);
             panel.ForwardPort = "8080";
             panel.StartForwardAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Ports")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.PortsTab)),
         new("workspace-kubernetes-shell", vm =>
         {
             vm.ShowWorkspace();
             AddSampleKubernetesPanel(vm, narrow: false, selected: true);
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Actions")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ActionsTab)),
         new("workspace-kubernetes-logs", vm =>
         {
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true);
             panel.LoadLogsAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Logs")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.LogsTab)),
         new("workspace-kubernetes-helm", vm =>
         {
             vm.ShowWorkspace();
@@ -1046,7 +1046,7 @@ internal sealed class QaApplication : Avalonia.Application
             PrepareCapture: SwitchTheEditorToData),
         // Keyboard focus has its own visuals; capturing it keeps the focus ring
         // reviewable instead of only reachable by hand.
-        new("settings-appearance-focused", vm => vm.ShowSettings(SettingsPage.Appearance), FocusFirst: "Search settings"),
+        new("settings-appearance-focused", vm => vm.ShowSettings(SettingsPage.Appearance), FocusFirst: SettingsText.NavSearchSettingsAccessibleName),
         // The whole settings-apply-immediately loop, end to end: the click
         // commits the theme, the catalog change re-publishes the resources, and
         // the capture must visibly loosen against plain settings-appearance.
@@ -1055,7 +1055,7 @@ internal sealed class QaApplication : Avalonia.Application
         new(
             "settings-appearance-density-spacious",
             vm => vm.ShowSettings(SettingsPage.Appearance),
-            ClickFirst: "Spacious density"),
+            ClickFirst: SettingsText.AppearanceSpaciousDensityAccessibleName),
         // Long settings pages are also captured whole, so a section below the
         // fold is reviewable without scrolling by hand.
         new("settings-appearance-full", vm => vm.ShowSettings(SettingsPage.Appearance), Height: 2100),
@@ -1064,7 +1064,7 @@ internal sealed class QaApplication : Avalonia.Application
         new(
             "settings-appearance-override",
             vm => vm.ShowSettings(SettingsPage.Appearance),
-            ClickFirst: "Override system appearance"),
+            ClickFirst: SettingsText.AppearanceOverrideSystemAppearanceAccessibleName),
         new("settings-terminal-full", vm => vm.ShowSettings(SettingsPage.Terminal), Height: 1500),
         // The corner and density settings are only worth having if they visibly
         // reshape the interface. Capturing both extremes makes a regression that
@@ -1357,7 +1357,17 @@ internal sealed class QaApplication : Avalonia.Application
     /// Shows <paramref name="dialog"/> as the product does, over
     /// <paramref name="owner"/>, and leaves it up for the capture.
     /// </summary>
-    private static void OpenSheet(DialogWindow dialog, Window owner) => _ = dialog.ShowDialog(owner);
+    /// <summary>
+    /// Shows a sheet for the route that asked for it, and closes it before
+    /// the next route. Left open, a sheet on the main window covers every
+    /// workspace capture after it, and an editor sheet in Settings keeps
+    /// every later Settings page behind its own header.
+    /// </summary>
+    private static void OpenSheet(DialogWindow dialog, Window owner)
+    {
+        _ = dialog.ShowDialog(owner);
+        s_undoAfterRoute.Add(dialog.Close);
+    }
 
     private static Window OpenAddTabDialog(MainWindowViewModel viewModel)
     {
@@ -1393,7 +1403,7 @@ internal sealed class QaApplication : Avalonia.Application
             .OfType<Control>()
             .Where(control => string.Equals(
                 AutomationProperties.GetName(control),
-                "Reorder this tab",
+                WorkspacesText.EditorReorderTabAccessibleName,
                 StringComparison.Ordinal))
             .ToArray();
         if (handles.Length < 2)
@@ -1526,7 +1536,7 @@ internal sealed class QaApplication : Avalonia.Application
     private static Expander ApprovalDetails(AgentApprovalCardView approval) =>
         approval.GetVisualDescendants()
             .OfType<Expander>()
-            .Single(expander => Equals(expander.Header, "Details"));
+            .Single(expander => Equals(expander.Header, CommonText.Details));
 
     /// <summary>
     /// Opens the close action on the first rail tile that offers one.
@@ -2119,7 +2129,7 @@ internal sealed class QaApplication : Avalonia.Application
                     .OfType<Button>()
                     .First(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Open more file actions",
+                        FilesText.OpenMoreActionsName,
                         StringComparison.Ordinal));
                 button.Flyout?.ShowAt(button);
             };
@@ -2699,7 +2709,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         }), null),
         ("design-system", static () => new DesignSystemGalleryWindow(), null),
         ("dialog-definition-delete", () => Confirmations.DefinitionDelete(
-            "connection",
+            DeletableDefinition.Credential,
             QaData.Connections[0].Value.Name), null),
         // The same gallery at the two density extremes. The spacing scale, the
         // radii, and the control metrics all derive from the settings, so if any
@@ -3076,7 +3086,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         tab.AddPanel(panel);
         _ = tab.ActivatePanel(panel.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
 
         foreach (var candidate in workspace.Tabs)
         {
@@ -3149,7 +3159,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         tab.AddPanel(panel);
         _ = tab.ActivatePanel(panel.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
 
         ActivateTab(workspace, tab);
     }
@@ -3186,7 +3196,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         _ = tab.SplitWithPanel(web.Id, PanelSplitOrientation.TopBottom, container);
         _ = tab.ActivatePanel(api.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
         ActivateTab(workspace, tab);
     }
 
@@ -3220,7 +3230,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         tab.AddPanel(panel);
         _ = tab.ActivatePanel(panel.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
         ActivateTab(workspace, tab);
     }
 
@@ -3240,7 +3250,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         tab.AddPanel(panel);
         _ = tab.ActivatePanel(panel.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
         ActivateTab(workspace, tab);
     }
 
@@ -3260,8 +3270,25 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         tab.AddPanel(panel);
         _ = tab.ActivatePanel(panel.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
         ActivateTab(workspace, tab);
+    }
+
+    /// <summary>
+    /// Adds a sample tab in place of the one an earlier route left under the
+    /// same ID. The fixture workspace is shared across routes, and two tabs
+    /// with one ID are a workspace the product refuses to describe: the first
+    /// panel to take focus after that ended the whole run.
+    /// </summary>
+    private static void AddSampleTab(RuntimeWorkspaceViewModel workspace, RuntimeTabViewModel tab)
+    {
+        foreach (var stale in workspace.Tabs.Where(candidate => candidate.Id == tab.Id).ToArray())
+        {
+            stale.DisposePanels();
+            workspace.Tabs.Remove(stale);
+        }
+
+        workspace.Tabs.Add(tab);
     }
 
     private static void ActivateTab(
@@ -3319,7 +3346,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         }
         _ = tab.ActivatePanel(panel.Id);
         tab.NotifyPanelLayoutChanged();
-        workspace.Tabs.Add(tab);
+        AddSampleTab(workspace, tab);
         foreach (var candidate in workspace.Tabs) { candidate.IsActive = ReferenceEquals(candidate, tab); }
         typeof(RuntimeWorkspaceViewModel).GetProperty(nameof(RuntimeWorkspaceViewModel.ActiveTab))!
             .GetSetMethod(nonPublic: true)!.Invoke(workspace, [tab]);
@@ -3466,14 +3493,14 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
 
     private static void ShowKubernetesHelm(MainWindow window) =>
         window.GetVisualDescendants().OfType<Button>()
-            .Single(button => string.Equals(AutomationProperties.GetName(button), "Helm Releases", StringComparison.Ordinal))
+            .Single(button => string.Equals(AutomationProperties.GetName(button), KubernetesText.HelmReleasesTitle, StringComparison.Ordinal))
             .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
 
     private static void ShowKubernetesHelmChange(MainWindow window)
     {
         ShowKubernetesHelm(window);
         Dispatcher.UIThread.RunJobs();
-        SelectSegment(window, "HelmViewSegments", "Change Release");
+        SelectSegment(window, "HelmViewSegments", KubernetesText.ChangeReleaseTab);
     }
 
     private static void OpenKubernetesNamespaceSelector(MainWindow window)
@@ -3603,7 +3630,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<DataGrid>()
                     .Single(control => string.Equals(
                         AutomationProperties.GetName(control),
-                        "Database rows",
+                        DatabaseText.RowsGridName,
                         StringComparison.Ordinal));
                 var row = viewer.ResultRows[0];
                 var column = grid.Columns.Single(candidate =>
@@ -3641,7 +3668,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<MenuItem>()
                     .Single(item => string.Equals(
                         AutomationProperties.GetName(item),
-                        "Export the current database page",
+                        DatabaseText.ExportPageName,
                         StringComparison.Ordinal));
                 export.IsEnabled = true;
 
@@ -3675,7 +3702,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<Button>()
                     .Single(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Edit service",
+                        DatabaseText.InspectorEditFieldName("service"),
                         StringComparison.Ordinal));
                 edit.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
                 for (var attempt = 0; attempt < 50 && !field.IsEditing; attempt++)
@@ -3725,7 +3752,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<Asura.App.Views.Components.CodeEditBox>()
                     .FirstOrDefault(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Expanded cell editor",
+                        DatabaseText.ExpandedCellEditorName,
                         StringComparison.Ordinal))) ?? throw new InvalidOperationException(
                         "Editing a text cell did not open and focus the expanded editor.");
                 editor.Text = "How automakers are responding to the 25% car tariffs "
@@ -3768,7 +3795,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<MenuItem>()
                     .Single(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Open the active database cell in the cell editor",
+                        DatabaseText.OpenCellEditorName,
                         StringComparison.Ordinal));
                 grid.ContextMenu.Close();
                 window.UpdateLayout();
@@ -3780,7 +3807,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                 if (TopLevel.GetTopLevel(grid)?.FocusManager?.GetFocusedElement() is not TextBox editor
                     || !string.Equals(
                         AutomationProperties.GetName(editor),
-                        "Cell editor value for service",
+                        DatabaseText.CellEditorValueName("service"),
                         StringComparison.Ordinal))
                 {
                     throw new InvalidOperationException(
@@ -3795,19 +3822,19 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<Grid>()
                     .Single(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Database cell editor dialog",
+                        DatabaseText.CellEditorDialogName,
                         StringComparison.Ordinal));
                 var apply = presenter.GetVisualDescendants()
                     .OfType<Button>()
                     .Single(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Apply the database cell editor value",
+                        DatabaseText.ApplyCellEditorName,
                         StringComparison.Ordinal));
                 var cancel = presenter.GetVisualDescendants()
                     .OfType<Button>()
                     .Single(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Close the database cell editor",
+                        DatabaseText.CloseCellEditorName,
                         StringComparison.Ordinal));
                 if (!apply.IsEffectivelyVisible
                     || !cancel.IsEffectivelyVisible
@@ -3863,7 +3890,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<Control>()
                     .SingleOrDefault(candidate => string.Equals(
                         AutomationProperties.GetName(candidate),
-                        "Sort database column service, descending",
+                        DatabaseText.SortHeaderName("descending", "service"),
                         StringComparison.Ordinal));
                 if (descendingHeader is null
                     || viewer.ResultColumns.Single(column => string.Equals(column.Name, "service", StringComparison.Ordinal))
@@ -3898,11 +3925,11 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                 OpenDatabaseProbeContextMenu(window, grid);
                 var mutationItems = new[]
                 {
-                    "Paste a database cell value from the clipboard",
-                    "Add a database row from the context menu",
-                    "Duplicate the selected database row",
-                    "Set the active database cell value",
-                    "Delete the selected database row from the context menu",
+                    DatabaseText.PasteCellName,
+                    DatabaseText.AddRowMenuName,
+                    DatabaseText.DuplicateRowName,
+                    DatabaseText.SetCellValueName,
+                    DatabaseText.DeleteRowMenuName,
                 };
                 foreach (var automationName in mutationItems)
                 {
@@ -3923,7 +3950,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<MenuItem>()
                     .Single(item => string.Equals(
                         AutomationProperties.GetName(item),
-                        "Export the current database page",
+                        DatabaseText.ExportPageName,
                         StringComparison.Ordinal));
                 export.IsEnabled = true;
             });
@@ -3955,13 +3982,13 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     .OfType<TextBox>()
                     .Single(control => string.Equals(
                         AutomationProperties.GetName(control),
-                        "Database page row limit",
+                        DatabaseText.RowsPerPageName,
                         StringComparison.Ordinal));
                 var total = window.GetVisualDescendants()
                     .OfType<TextBlock>()
                     .Single(control => string.Equals(
                         AutomationProperties.GetName(control),
-                        "Total matching database rows",
+                        DatabaseText.TotalRowsName,
                         StringComparison.Ordinal));
                 var expectedTotal = viewer.TotalRowsText;
                 if (!string.Equals(pageLimit.Text, "200"
@@ -4083,7 +4110,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             .OfType<DataGrid>()
             .Single(control => string.Equals(
                 AutomationProperties.GetName(control),
-                "Database rows",
+                DatabaseText.RowsGridName,
                 StringComparison.Ordinal));
 
     private static (DataGrid Grid, DatabaseResultRowViewModel Row, DataGridColumn Column)
@@ -4729,7 +4756,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                 .OfType<DataGrid>()
                 .Single(control => string.Equals(
                     AutomationProperties.GetName(control),
-                    "Database rows",
+                    DatabaseText.RowsGridName,
                     StringComparison.Ordinal));
             contextMenu = grid.ContextMenu
                 ?? throw new InvalidOperationException("The database grid context menu is missing.");

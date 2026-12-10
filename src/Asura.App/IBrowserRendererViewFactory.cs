@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 
 namespace Asura.App;
@@ -62,7 +63,7 @@ public interface IBrowserRendererViewFactory
         BrowserProfileBinding profile,
         CancellationToken cancellationToken) =>
         ValueTask.FromException<BrowserRendererView>(new NotSupportedException(
-            "This browser can't use a SOCKS proxy. Choose another route."));
+            BrowserText.SocksProxyUnsupported));
 }
 
 /// <summary>

@@ -1,5 +1,7 @@
+using System.Globalization;
 using Asura.App.ViewModels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -103,7 +105,7 @@ internal sealed class ShellCommandExecutor(
             presentation.CaptureInvocation(arguments));
         if (routed.Action is not { } action)
         {
-            viewModel.SetError(routed.Error ?? "That command is unavailable.");
+            viewModel.SetError(routed.Error ?? ShellText.CommandUnavailable);
             return;
         }
 
@@ -129,8 +131,7 @@ internal sealed class ShellCommandExecutor(
         }
     }
 
-    internal const string CommandIoFailureMessage =
-        "Asura couldn't finish that command because a file or session it needed wasn't available. Try again.";
+    internal static string CommandIoFailureMessage => ShellText.CommandResourceUnavailable;
 
     private async Task ExecuteAsync(ApplicationCommandAction action)
     {
@@ -230,7 +231,7 @@ internal sealed class ShellCommandExecutor(
                     lifetime))
                 {
                     viewModel.SetError(
-                        $"Tab position {action.TabPosition.Value} isn't open.");
+                        ShellText.CommandTabNotOpen(action.TabPosition.Value.ToString(CultureInfo.InvariantCulture)));
                 }
 
                 presentation.FocusActivePanel();

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -35,7 +36,7 @@ public sealed partial class GitRepositoryClient
 
         if (!Enum.TryParse<GitOperationKind>(Value(result).Text, out var kind))
         {
-            return Failure<GitOperationState>(GitErrorCode.InvalidResponse, "Git operation state could not be read.");
+            return Failure<GitOperationState>(GitErrorCode.InvalidResponse, GitText.ClientOperationUnreadable);
         }
 
         var state = new GitOperationState(kind);
@@ -84,7 +85,7 @@ public sealed partial class GitRepositoryClient
 
         if (((GitResult<GitOperationState>.Success)observed).Value.Kind != kind || kind == GitOperationKind.Normal)
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "The Git operation changed. Refresh before continuing.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientOperationChanged);
         }
 
         var subcommand = kind switch

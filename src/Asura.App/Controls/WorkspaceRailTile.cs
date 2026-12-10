@@ -233,27 +233,27 @@ internal sealed class WorkspaceRailTile : TemplatedControl
             var parts = new List<string>(5);
             if (IsCurrent)
             {
-                parts.Add("Current");
+                parts.Add(WorkspacesText.RailStatusCurrent);
             }
 
             if (IsRunning)
             {
-                parts.Add("Running");
+                parts.Add(WorkspacesText.RailStatusRunning);
             }
 
             if (HasAttention)
             {
-                parts.Add("Needs attention");
+                parts.Add(CommonText.NeedsAttention);
             }
 
             if (HasAgentActivity)
             {
-                parts.Add("Agent working");
+                parts.Add(WorkspacesText.RailStatusAgentWorking);
             }
 
             if (IsIsolated)
             {
-                parts.Add("Isolated");
+                parts.Add(WorkspacesText.RailStatusIsolated);
             }
 
             return ListText.Join(parts);
@@ -477,23 +477,23 @@ internal sealed class WorkspaceRailTile : TemplatedControl
     private void RefreshAutomation()
     {
         var name = AutomationProperties.GetName(this);
-        var workspace = string.IsNullOrWhiteSpace(name) ? "this workspace" : name;
+        var unnamed = string.IsNullOrWhiteSpace(name);
         var status = StatusDescription;
         AutomationProperties.SetItemStatus(this, status);
         if (_open is not null)
         {
-            AutomationProperties.SetName(_open, $"Open {workspace}");
+            AutomationProperties.SetName(_open, unnamed ? WorkspacesText.RailOpenThisWorkspace : WorkspacesText.RailOpenWorkspace(name!));
             AutomationProperties.SetItemStatus(_open, status);
         }
 
         if (_close is not null)
         {
-            AutomationProperties.SetName(_close, $"Terminate {workspace}");
+            AutomationProperties.SetName(_close, unnamed ? WorkspacesText.RailTerminateThisWorkspace : WorkspacesText.RailTerminateWorkspace(name!));
         }
 
         if (_save is not null)
         {
-            AutomationProperties.SetName(_save, $"Save the layout of {workspace}");
+            AutomationProperties.SetName(_save, unnamed ? WorkspacesText.RailSaveThisWorkspaceLayout : WorkspacesText.RailSaveWorkspaceLayout(name!));
         }
     }
 }

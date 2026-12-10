@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using Asura.Core.Vocabulary;
 using Asura.Infrastructure;
 using Asura.Processes;
 using Avalonia;
@@ -112,7 +113,7 @@ internal static class DesktopStartupFailurePresenter
                             },
                             new TextBlock
                             {
-                                Text = "Your saved profile is kept. You can try again or use a separate recovery workspace. Work done there is saved separately.",
+                                Text = ShellText.StartupProfileKeptDetail,
                                 FontSize = 12,
                                 Opacity = 0.82,
                                 TextWrapping = TextWrapping.Wrap,
@@ -167,7 +168,7 @@ internal static class DesktopStartupFailurePresenter
                 catch (Exception error) when (error is not OutOfMemoryException)
                 {
                     Asura.Application.SecretSafeDiagnosticProjection.WriteStandardError("desktop.recovery-launch.failed", error);
-                    failureText.Text = "Asura could not start another window. You can try again after checking available disk space and access to the app.";
+                    failureText.Text = ShellText.StartupRecoveryLaunchFailed;
                     failureText.IsVisible = true;
                 }
             }
@@ -220,19 +221,19 @@ internal static class StartupFailureAlert
     [
         new(
             StartupFailureActionKind.Quit,
-            "Quit",
-            "Quit Asura",
+            ShellText.ConfirmQuitButton,
+            ShellText.StartupQuitAutomationName,
             Column: 0,
             IsCancel: true),
         new(
             StartupFailureActionKind.OpenRecoveryWorkspace,
-            "Open Recovery Workspace",
-            "Open a separate recovery workspace",
+            ShellText.StartupOpenRecoveryButton,
+            ShellText.StartupOpenRecoveryAutomationName,
             Column: 2),
         new(
             StartupFailureActionKind.TryAgain,
-            "Try Again",
-            "Try opening saved profile again",
+            CommonText.TryAgain,
+            ShellText.StartupTryAgainAutomationName,
             Column: 3,
             IsDefault: true),
     ];

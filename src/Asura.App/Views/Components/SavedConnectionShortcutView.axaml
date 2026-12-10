@@ -2,7 +2,9 @@
     x:Class="Asura.App.Views.Components.SavedConnectionShortcutView"
     x:DataType="vm:SavedConnectionShortcutViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
@@ -20,9 +22,9 @@
         AutomationProperties.Name="{Binding Name}">
       <Button.ContextMenu>
         <ContextMenu>
-          <MenuItem Header="Edit Connection…" Click="OnEditClick" />
+          <MenuItem Header="{x:Static v:ConnectionsText.EditConnectionMenuItem}" Click="OnEditClick" />
           <Separator />
-          <MenuItem Header="Delete Connection" Click="OnDeleteClick" />
+          <MenuItem Header="{x:Static v:ConnectionsText.DeleteConnectionMenuItem}" Click="OnDeleteClick" />
         </ContextMenu>
       </Button.ContextMenu>
       <controls:ListItem
@@ -39,7 +41,7 @@
       </controls:ListItem>
     </Button>
     <Button Grid.Column="1" Classes="IconButton" Click="OnEditClick"
-        ToolTip.Tip="Edit connection…" AutomationProperties.Name="{Binding Name, StringFormat=Edit {0}}">
+        ToolTip.Tip="{x:Static v:ConnectionsText.EditConnectionTooltip}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:ConnectionsTextConverters.EditNamedItem}}">
       <icons:SymbolIcon Symbol="Edit" FontSize="{DynamicResource ShellIconSizeSm}" />
     </Button>
     <Button
@@ -47,8 +49,8 @@
         Grid.Column="2"
         IsVisible="{Binding HasAlternatives}"
         Classes="IconButton"
-        ToolTip.Tip="Connection actions"
-        AutomationProperties.Name="{Binding Name, StringFormat={}Actions for {0}}">
+        ToolTip.Tip="{x:Static v:ConnectionsText.ConnectionActionsTooltip}"
+        AutomationProperties.Name="{Binding Name, Converter={x:Static converters:ConnectionsTextConverters.ConnectionActions}}">
       <icons:SymbolIcon Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeSm}" />
       <Button.Flyout>
         <MenuFlyout Placement="BottomEdgeAlignedRight" />

@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Windows.Input;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -89,7 +90,7 @@ public sealed class KubernetesForwardViewModel : ObservableObject
     private readonly TaskCompletionSource _stopped = new(TaskCreationOptions.RunContinuationsAsynchronously);
     private int _stopping;
     private bool _active = true;
-    private string _status = "Active";
+    private string _status = KubernetesText.ForwardStatusActive;
     public KubernetesForwardViewModel(KubernetesConnectionProfile profile, KubernetesResourceReference pod, IKubernetesPortForward handle, IWorkspacePrivateEndpointLease? endpoint = null, IReadOnlyList<DatabaseDriverDescriptor>? databaseDrivers = null)
     {
         DatabaseDrivers = databaseDrivers ?? [];
@@ -123,10 +124,10 @@ public sealed class KubernetesForwardViewModel : ObservableObject
     public void ObserveCompletion() => _ = ObserveCompletionAsync();
     private async Task ObserveCompletionAsync()
     {
-        try { await _handle.Completion.WaitAsync(_endpoint?.Lifetime ?? CancellationToken.None); if (IsActive) { Status = "Connection closed"; } }
+        try { await _handle.Completion.WaitAsync(_endpoint?.Lifetime ?? CancellationToken.None); if (IsActive) { Status = KubernetesText.ForwardStatusConnectionClosed; } }
         catch (OperationCanceledException) { await StopAsync(); }
         catch (KubernetesRequestException exception) { Status = KubernetesErrorText.Describe(exception, KubernetesActivity.PortForward); }
-        catch (IOException) { Status = "Forward connection ended."; }
+        catch (IOException) { Status = KubernetesText.ForwardStatusEnded; }
         finally { IsActive = false; if (_endpoint is not null) { await _endpoint.DisposeAsync(); } }
     }
     public Task StopAsync()
@@ -137,9 +138,9 @@ public sealed class KubernetesForwardViewModel : ObservableObject
     private async Task StopCoreAsync()
     {
         IsActive = false;
-        try { if (_endpoint is not null) { await _endpoint.DisposeAsync(); } await _handle.DisposeAsync(); Status = "Stopped"; }
+        try { if (_endpoint is not null) { await _endpoint.DisposeAsync(); } await _handle.DisposeAsync(); Status = KubernetesText.ForwardStatusStopped; }
         catch (KubernetesRequestException exception) { Status = KubernetesErrorText.Describe(exception, KubernetesActivity.PortForward); }
-        catch (IOException) { Status = "Forward connection ended."; }
+        catch (IOException) { Status = KubernetesText.ForwardStatusEnded; }
         finally { _stopped.TrySetResult(); }
     }
 }

@@ -423,6 +423,72 @@ class Model
         self.assertEqual({"TrustHostKeyLabel", "ShowButtonText"}, lint.axaml_title_bindings(source))
 
 
+RESX = """<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="StashButton" xml:space="preserve">
+    <value>Stash changes</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, one {# file} other {# files}} in the {name} directory</value>
+  </data>
+  <data name="Braces" xml:space="preserve">
+    <value>It''s '{'x'}' {kind, select, a {colour} other {plain}}</value>
+  </data>
+</root>
+"""
+
+
+class VocabularyTests(unittest.TestCase):
+    def vocabulary(self, directory: str):
+        root = Path(directory)
+        folder = root / lint.VOCABULARY_DIRECTORY
+        folder.mkdir(parents=True)
+        (folder / "Git.resx").write_text(RESX, encoding="utf-8")
+        (folder / "Git.ru.resx").write_text(RESX.replace("Stash changes", "A colour..."), encoding="utf-8")
+        return lint.read_vocabulary(root)
+
+    def test_every_branch_of_a_message_is_read(self):
+        self.assertEqual(
+            [f"{lint.HOLE} file in the {lint.HOLE} directory", f"{lint.HOLE} files in the {lint.HOLE} directory"],
+            lint.message_variants("{count, plural, one {# file} other {# files}} in the {name} directory"))
+        self.assertEqual(
+            ["It's {x} colour", "It's {x} plain"],
+            lint.message_variants("It''s '{'x'}' {kind, select, a {colour} other {plain}}"))
+
+    def test_messages_are_checked_and_translations_are_not(self):
+        with tempfile.TemporaryDirectory() as directory:
+            _, messages = self.vocabulary(directory)
+            found = [(f.rule, f.fragment, f.context) for item in messages for f in lint.check(item)]
+            self.assertIn(("spelling", "colour", "vocabulary Git.Braces"), found)
+            self.assertIn(("vocabulary", "directory", "vocabulary Git.FileCount"), found)
+            self.assertTrue(all(item.path.endswith("/Git.resx") for item in messages))
+
+    def test_a_reference_is_read_where_it_is_used(self):
+        with tempfile.TemporaryDirectory() as directory:
+            messages, _ = self.vocabulary(directory)
+            source = axaml(
+                '<Button Content="{x:Static v:GitText.StashButton}" />\n'
+                '<TextBlock Text="{x:Static v:GitText.StashButton}" />\n'
+                '<TextBlock Text="{x:Static v:GitText.Unknown}" />')
+            strings = lint.axaml_strings("src/View.axaml", source, messages)
+            self.assertEqual(["Stash changes", "Stash changes"], [item.text for item in strings])
+            self.assertEqual(
+                [("title-case", "changes")],
+                [(f.rule, f.fragment) for item in strings for f in lint.check(item)])
+            self.assertEqual([], lint.axaml_strings("src/View.axaml", source))
+
+            code = (
+                "class Sample\n{\n"
+                "    string Title => GitText.StashButton;\n"
+                "    string Status => GitText.FileCount(\n        files.Count,\n        folder);\n"
+                "    string Message => \"Colour\";\n"
+                "}\n")
+            strings = lint.csharp_strings("src/Asura.App/Sample.cs", code, frozenset(), messages)
+            self.assertEqual(
+                [(3, "Stash changes", True), (4, f"{lint.HOLE} files in the {lint.HOLE} directory", False), (7, "Colour", False)],
+                [(item.line, item.text, item.title_case) for item in strings])
+
+
 class DriverTests(unittest.TestCase):
     def test_allowlist_paths_and_exit_status(self):
         with tempfile.TemporaryDirectory() as directory:

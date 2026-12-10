@@ -445,7 +445,7 @@ public sealed class FilePanelSession : IFilePanelSession
         new FilePanelError(
             FilePanelErrorCode.Cancelled,
             "file_panel_session_closed",
-            "The file panel session is closed.",
+            FilesText.PanelSessionClosed,
             false));
 
     private static async IAsyncEnumerable<FilePanelResult<FilePanelEntry>>
@@ -461,6 +461,6 @@ public sealed class FilePanelSession : IFilePanelSession
         new FilePanelError(
             FilePanelErrorCode.NotFound,
             "file_transfer_not_owned_by_panel",
-            "The transfer does not belong to this file panel session.",
+            FilesText.PanelSessionTransferNotOwned,
             false));
 }

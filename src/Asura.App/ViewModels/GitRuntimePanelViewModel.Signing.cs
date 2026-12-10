@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -12,7 +13,7 @@ public sealed partial class GitRuntimePanelViewModel
         if (!_disposed && !cancellationToken.IsCancellationRequested && ReferenceEquals(repository, _repository)
             && _comparisonBase is null && string.Equals(SelectedCommit?.Commit.Sha, sha, StringComparison.Ordinal))
         {
-            CommitSignatureSummary = signature is GitResult<GitSignature>.Success success ? success.Value.Summary : "Signature verification unavailable";
+            CommitSignatureSummary = signature is GitResult<GitSignature>.Success success ? success.Value.Summary : GitText.SignatureUnavailable;
         }
     }
 

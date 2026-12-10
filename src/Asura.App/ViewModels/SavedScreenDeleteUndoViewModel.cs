@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -9,8 +10,7 @@ public sealed record SavedScreenDeleteUndoReceipt(
 
 public sealed class SavedScreenDeleteUndoViewModel : ObservableObject
 {
-    private const string InitialStatus =
-        "There's no deleted screen to restore. Deleting a saved screen doesn't change tabs that are already open.";
+    private static string InitialStatus => WorkspacesText.ScreenUndoNothing;
 
     private readonly IDefinitionCatalog _catalog;
     private PendingSavedScreenDeleteState? _pending;
@@ -54,7 +54,7 @@ public sealed class SavedScreenDeleteUndoViewModel : ObservableObject
             deleted.Value.Name);
         _pending = new PendingSavedScreenDeleteState(deleted, receipt);
         Status =
-            $"Deleted “{receipt.ScreenName}”. Running instances weren't changed. Undo restores this saved screen.";
+            WorkspacesText.ScreenUndoDeleted(receipt.ScreenName);
         NotifyPendingChanged();
     }
 
@@ -63,18 +63,18 @@ public sealed class SavedScreenDeleteUndoViewModel : ObservableObject
     {
         if (_pending is not { } pending)
         {
-            return Failure("No saved-screen deletion is available to undo.");
+            return Failure(WorkspacesText.ScreenUndoUnavailable);
         }
 
         if (IsRestoring)
         {
-            return Failure("The saved screen is already being restored.");
+            return Failure(WorkspacesText.ScreenUndoInProgress);
         }
 
         IsRestoring = true;
         if (ReferenceEquals(_pending, pending))
         {
-            Status = $"Restoring “{pending.Receipt.ScreenName}”…";
+            Status = WorkspacesText.ScreenUndoRestoring(pending.Receipt.ScreenName);
         }
 
         try
@@ -87,12 +87,12 @@ public sealed class SavedScreenDeleteUndoViewModel : ObservableObject
             {
                 ClearPending(
                     pending,
-                    $"Restored “{pending.Receipt.ScreenName}”.");
+                    WorkspacesText.ScreenUndoRestored(pending.Receipt.ScreenName));
             }
             else if (ReferenceEquals(_pending, pending))
             {
                 Status =
-                    $"Asura couldn't restore “{pending.Receipt.ScreenName}”. Try again, or dismiss this undo.";
+                    WorkspacesText.ScreenUndoFailed(pending.Receipt.ScreenName);
             }
 
             return result;
@@ -102,7 +102,7 @@ public sealed class SavedScreenDeleteUndoViewModel : ObservableObject
             if (ReferenceEquals(_pending, pending))
             {
                 Status =
-                    $"Restoring “{pending.Receipt.ScreenName}” was canceled. Try again, or dismiss this undo.";
+                    WorkspacesText.ScreenUndoCanceled(pending.Receipt.ScreenName);
             }
 
             throw;
@@ -121,7 +121,7 @@ public sealed class SavedScreenDeleteUndoViewModel : ObservableObject
         }
 
         _pending = null;
-        Status = "Saved-screen delete undo dismissed.";
+        Status = WorkspacesText.ScreenUndoDismissed;
         NotifyPendingChanged();
     }
 

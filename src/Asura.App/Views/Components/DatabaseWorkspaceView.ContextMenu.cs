@@ -1,9 +1,9 @@
 using System.ComponentModel;
-using System.Globalization;
 using System.Text;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -29,14 +29,14 @@ public sealed partial class DatabaseWorkspaceView
         encoderShouldEmitUTF8Identifier: false,
         throwOnInvalidBytes: true);
 
-    private static readonly FilePickerFileType CsvFileType = new("CSV data")
+    private static readonly FilePickerFileType CsvFileType = new(DatabaseText.FileTypeCsv)
     {
         Patterns = ["*.csv"],
         MimeTypes = ["text/csv"],
         AppleUniformTypeIdentifiers = ["public.comma-separated-values-text"],
     };
 
-    private static readonly FilePickerFileType JsonFileType = new("JSON data")
+    private static readonly FilePickerFileType JsonFileType = new(DatabaseText.FileTypeJson)
     {
         Patterns = ["*.json"],
         MimeTypes = ["application/json"],
@@ -291,7 +291,7 @@ public sealed partial class DatabaseWorkspaceView
         // they are unavailable and say why, rather than quietly acting on the
         // clicked row alone while Copy and Delete take the whole selection.
         var oneRowOnly = panel.HasMultipleSelectedRows
-            ? "Select a single row to use this."
+            ? DatabaseText.SingleRowOnly
             : null;
         CopyRowAsMenuItem.IsEnabled = !panel.HasMultipleSelectedRows;
         ToolTip.SetTip(CopyRowAsMenuItem, oneRowOnly);
@@ -299,8 +299,8 @@ public sealed partial class DatabaseWorkspaceView
         ToolTip.SetTip(
             CopyRowInsertMenuItem,
             panel.CanCopySelectedRowAsInsert
-                ? "Copy an executable INSERT for the active database."
-                : "Copying as INSERT needs rows from a single table.");
+                ? DatabaseText.CopyRowAsInsertTooltip
+                : DatabaseText.CopyRowAsInsertUnavailable);
 
         BuildQuickFilterMenu(panel, target);
         QuickFilterMenuItem.IsVisible = panel.CanFilterTable;
@@ -348,8 +348,8 @@ public sealed partial class DatabaseWorkspaceView
         DeleteRowMenuItem.IsVisible = showMutationActions;
         DeleteRowMenuItem.IsEnabled = panel.CanDeleteSelectedRow;
         DeleteRowMenuItem.Header = panel.SelectedRows.Count > 1
-            ? $"Delete {panel.SelectedRows.Count.ToString(CultureInfo.CurrentCulture)} Rows"
-            : "Delete Row";
+            ? DatabaseText.DeleteRowsMenu(panel.SelectedRows.Count)
+            : DatabaseText.DeleteRow;
         ToolTip.SetTip(DeleteRowMenuItem, mutationUnavailableReason);
     }
 
@@ -380,7 +380,7 @@ public sealed partial class DatabaseWorkspaceView
             };
             AutomationProperties.SetName(
                 item,
-                $"Quick-filter {target.Column.Name} using {option.Label}");
+                DatabaseText.QuickFilterItemName(target.Column.Name, option.Label));
             var filterOperator = option.Operator;
             item.Click += async (_, _) =>
             {
@@ -456,10 +456,10 @@ public sealed partial class DatabaseWorkspaceView
             DatabaseFilterOperator.GreaterThan => $"{column} > {value}",
             DatabaseFilterOperator.LessThanOrEqual => $"{column} <= {value}",
             DatabaseFilterOperator.GreaterThanOrEqual => $"{column} >= {value}",
-            DatabaseFilterOperator.Contains => $"{column} Contains {value}",
-            DatabaseFilterOperator.NotContains => $"{column} Not contains {value}",
-            DatabaseFilterOperator.StartsWith => $"{column} Has prefix {value}",
-            DatabaseFilterOperator.EndsWith => $"{column} Has suffix {value}",
+            DatabaseFilterOperator.Contains => DatabaseText.QuickFilterContains(column, value),
+            DatabaseFilterOperator.NotContains => DatabaseText.QuickFilterNotContains(column, value),
+            DatabaseFilterOperator.StartsWith => DatabaseText.QuickFilterHasPrefix(column, value),
+            DatabaseFilterOperator.EndsWith => DatabaseText.QuickFilterHasSuffix(column, value),
             DatabaseFilterOperator.In => $"{column} IN ({value})",
             DatabaseFilterOperator.NotIn => $"{column} NOT IN ({value})",
             _ => $"{column} {filterOperator} {value}",
@@ -547,13 +547,13 @@ public sealed partial class DatabaseWorkspaceView
         ScrollViewer.SetVerticalScrollBarVisibility(
             editor,
             Avalonia.Controls.Primitives.ScrollBarVisibility.Auto);
-        AutomationProperties.SetName(editor, $"Cell editor value for {target.Column.Name}");
+        AutomationProperties.SetName(editor, DatabaseText.CellEditorValueName(target.Column.Name));
 
         var header = new StackPanel { Spacing = 2 };
         header.Children.Add(new TextBlock
         {
             // Not "Quick Look": that is the system's preview, and this edits.
-            Text = "Cell Editor",
+            Text = DatabaseText.CellEditorTitle,
             FontWeight = Avalonia.Media.FontWeight.SemiBold,
         });
         header.Children.Add(new TextBlock
@@ -568,11 +568,11 @@ public sealed partial class DatabaseWorkspaceView
         var actions = new CellEditorActionRow { Spacing = smallSpace };
         var close = new Button
         {
-            Content = canEdit ? "Cancel" : "Close",
+            Content = canEdit ? CommonText.Cancel : CommonText.Close,
             IsCancel = true,
             IsDefault = !canEdit,
         };
-        AutomationProperties.SetName(close, "Close the database cell editor");
+        AutomationProperties.SetName(close, DatabaseText.CloseCellEditorName);
         // Stretched, so stacked on a narrow editor the buttons take its
         // full width; side by side they keep their own.
         close.HorizontalAlignment = HorizontalAlignment.Stretch;
@@ -605,12 +605,12 @@ public sealed partial class DatabaseWorkspaceView
         {
             var apply = new Button
             {
-                Content = "Apply",
+                Content = CommonText.Apply,
                 IsDefault = true,
                 HorizontalAlignment = HorizontalAlignment.Stretch,
             };
             apply.Classes.Add("PrimaryButton");
-            AutomationProperties.SetName(apply, "Apply the database cell editor value");
+            AutomationProperties.SetName(apply, DatabaseText.ApplyCellEditorName);
             apply.Click += (_, _) => ApplyAndClose();
             actions.Children.Add(apply);
         }
@@ -648,7 +648,7 @@ public sealed partial class DatabaseWorkspaceView
             RowDefinitions = new RowDefinitions("Auto,*,Auto"),
             RowSpacing = mediumSpace,
         };
-        AutomationProperties.SetName(content, "Database cell editor dialog");
+        AutomationProperties.SetName(content, DatabaseText.CellEditorDialogName);
         content.Children.Add(header);
         Grid.SetRow(editor, 1);
         content.Children.Add(editor);
@@ -757,13 +757,13 @@ public sealed partial class DatabaseWorkspaceView
             var text = await clipboard.TryGetTextAsync();
             if (text is null)
             {
-                panel.ReportInteractionError("The clipboard doesn’t contain text.");
+                panel.ReportInteractionError(DatabaseText.ClipboardNoText);
                 return;
             }
 
             if (Encoding.UTF8.GetByteCount(text) > MaximumContextFileBytes)
             {
-                panel.ReportInteractionError("The clipboard value is larger than 16 MiB.");
+                panel.ReportInteractionError(DatabaseText.ClipboardValueTooLarge);
                 return;
             }
 
@@ -779,7 +779,7 @@ public sealed partial class DatabaseWorkspaceView
         }
         catch (Exception exception)
         {
-            panel.ReportInteractionError($"Asura couldn’t paste from the clipboard. {FailureReason.Report("database.cell.paste.failed", exception)}");
+            panel.ReportInteractionError(DatabaseText.PasteFailed(FailureReason.Report("database.cell.paste.failed", exception)));
         }
     }
 
@@ -873,7 +873,7 @@ public sealed partial class DatabaseWorkspaceView
 
             var selected = await storage.OpenFilePickerAsync(new FilePickerOpenOptions
             {
-                Title = $"Choose a File for “{target.Column.Name}”",
+                Title = DatabaseText.ChooseFileForColumnTitle(target.Column.Name),
                 AllowMultiple = false,
             });
             if (selected.Count != 1)
@@ -894,7 +894,7 @@ public sealed partial class DatabaseWorkspaceView
         }
         catch (Exception exception)
         {
-            panel.ReportInteractionError($"Asura couldn’t add the selected file. {FailureReason.Report("database.cell.file-add.failed", exception)}");
+            panel.ReportInteractionError(DatabaseText.AddFileFailed(FailureReason.Report("database.cell.file-add.failed", exception)));
         }
     }
 
@@ -973,7 +973,7 @@ public sealed partial class DatabaseWorkspaceView
         catch (Exception exception)
         {
             panel.ReportInteractionError(
-                $"Asura couldn’t copy the selected value. {FailureReason.Report("database.value.copy.failed", exception)}");
+                DatabaseText.CopyValueFailed(FailureReason.Report("database.value.copy.failed", exception)));
         }
     }
 
@@ -999,7 +999,7 @@ public sealed partial class DatabaseWorkspaceView
         }
         catch (Exception exception)
         {
-            panel.ReportInteractionError($"Asura couldn’t copy to the clipboard. {FailureReason.Report("database.clipboard.write.failed", exception)}");
+            panel.ReportInteractionError(DatabaseText.ClipboardWriteFailed(FailureReason.Report("database.clipboard.write.failed", exception)));
             return false;
         }
     }
@@ -1021,7 +1021,7 @@ public sealed partial class DatabaseWorkspaceView
             var sourcePage = CaptureGridPage(panel);
             var selected = await storage.OpenFilePickerAsync(new FilePickerOpenOptions
             {
-                Title = "Import CSV Rows",
+                Title = DatabaseText.ImportCsvDialogTitle,
                 AllowMultiple = false,
                 FileTypeFilter = [CsvFileType],
             });
@@ -1033,7 +1033,7 @@ public sealed partial class DatabaseWorkspaceView
             if (!IsGridPageCurrent(panel, sourcePage) || !panel.CanMutateRows)
             {
                 panel.ReportInteractionError(
-                    "The database page changed while the CSV file was open. Start the import again.");
+                    DatabaseText.ImportPageChangedWhileOpen);
                 return;
             }
 
@@ -1041,7 +1041,7 @@ public sealed partial class DatabaseWorkspaceView
             if (!IsGridPageCurrent(panel, sourcePage) || !panel.CanMutateRows)
             {
                 panel.ReportInteractionError(
-                    "The database page changed while the CSV file was being read. Start the import again.");
+                    DatabaseText.ImportPageChangedWhileReading);
                 return;
             }
 
@@ -1054,7 +1054,7 @@ public sealed partial class DatabaseWorkspaceView
         }
         catch (Exception exception)
         {
-            panel.ReportInteractionError($"Asura couldn’t import the CSV file. {FailureReason.Report("database.csv.import.failed", exception)}");
+            panel.ReportInteractionError(DatabaseText.ImportCsvFailed(FailureReason.Report("database.csv.import.failed", exception)));
         }
     }
 
@@ -1075,7 +1075,7 @@ public sealed partial class DatabaseWorkspaceView
             var sourcePage = CaptureGridPage(panel);
             var selected = await storage.SaveFilePickerAsync(new FilePickerSaveOptions
             {
-                Title = "Export Page",
+                Title = DatabaseText.ExportPageDialogTitle,
                 SuggestedFileName = ExportFileStem(panel) + ".csv",
                 DefaultExtension = "csv",
                 FileTypeChoices = PageExportFileTypes,
@@ -1089,7 +1089,7 @@ public sealed partial class DatabaseWorkspaceView
             if (!IsGridPageCurrent(panel, sourcePage))
             {
                 panel.ReportInteractionError(
-                    "The database page changed while the export destination was open. Start the export again.");
+                    DatabaseText.ExportPageChanged);
                 return;
             }
 
@@ -1104,7 +1104,7 @@ public sealed partial class DatabaseWorkspaceView
         }
         catch (Exception exception)
         {
-            panel.ReportInteractionError($"Asura couldn’t export the page. {FailureReason.Report("database.page.export.failed", exception)}");
+            panel.ReportInteractionError(DatabaseText.ExportPageFailed(FailureReason.Report("database.page.export.failed", exception)));
         }
     }
 
@@ -1116,7 +1116,7 @@ public sealed partial class DatabaseWorkspaceView
             ".json" => DatabaseGridExportFormat.Json,
             ".csv" or "" => DatabaseGridExportFormat.Csv,
             var extension => throw new ReadableFailureException(
-                $"Asura can’t export a page as a “{extension}” file. Use a name that ends in .csv or .json."),
+                DatabaseText.ExportUnsupportedExtension(extension)),
         };
     }
 
@@ -1261,7 +1261,7 @@ public sealed partial class DatabaseWorkspaceView
         await using var source = await file.OpenReadAsync();
         if (source.CanSeek && source.Length > MaximumContextFileBytes)
         {
-            throw new ReadableFailureException("The selected file is larger than 16 MiB.");
+            throw new ReadableFailureException(DatabaseText.SelectedFileTooLarge);
         }
 
         using var content = new MemoryStream();
@@ -1276,7 +1276,7 @@ public sealed partial class DatabaseWorkspaceView
 
             if (content.Length + count > MaximumContextFileBytes)
             {
-                throw new ReadableFailureException("The selected file is larger than 16 MiB.");
+                throw new ReadableFailureException(DatabaseText.SelectedFileTooLarge);
             }
 
             await content.WriteAsync(buffer.AsMemory(0, count));
@@ -1299,8 +1299,7 @@ public sealed partial class DatabaseWorkspaceView
         }
 
         throw new ReadableFailureException(
-            "This location can’t be replaced safely. "
-            + "Choose a folder on this computer so an interrupted export can’t damage an existing file.");
+            DatabaseText.ExportLocationUnsafe);
     }
 
     internal static async Task WriteLocalStorageFileAtomicallyAsync(
@@ -1309,7 +1308,7 @@ public sealed partial class DatabaseWorkspaceView
     {
         var target = Path.GetFullPath(localPath);
         var directory = Path.GetDirectoryName(target)
-            ?? throw new ReadableFailureException("Choose a folder to export the page to.");
+            ?? throw new ReadableFailureException(DatabaseText.ExportChooseFolder);
         var temporaryPath = Path.Combine(
             directory,
             $".{Path.GetFileName(target)}.asura-{Guid.NewGuid():N}.tmp");

@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Automation.Peers;
 using Avalonia.Automation.Provider;
@@ -26,7 +27,7 @@ internal sealed class ManagedTerminalSurfaceAutomationPeer(ManagedTerminalSurfac
 
     public void SetValue(string? value) =>
         throw new InvalidOperationException(
-            "Terminal output is read-only. Type to send input to the session.");
+            TerminalText.OutputReadOnly);
 
     /// <summary>Tells assistive technology the text changed, once per change.</summary>
     internal void NotifyValueChanged()

@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
@@ -159,7 +160,7 @@ public sealed partial class McpServerProfileEditorDialog : DialogWindow
                 ShowValidationError(FailureReason.Refusal(
                     "mcp-server.editor.save.refused",
                     exception,
-                    "Asura can't save the MCP server with these settings. Check each value, then try again."));
+                    AgentText.McpSaveRefused));
             }
         }
     }
@@ -175,7 +176,7 @@ public sealed partial class McpServerProfileEditorDialog : DialogWindow
             ShowValidationError(FailureReason.Refusal(
                 "mcp-server.editor.change.refused",
                 exception,
-                "Asura couldn't make that change to the MCP server. Try again."));
+                AgentText.McpChangeRefused));
         }
     }
 

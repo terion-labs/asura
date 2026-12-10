@@ -2,6 +2,7 @@ using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -45,16 +46,16 @@ public sealed partial class MainWindowViewModel
     {
         SettingsPage.Appearance when CanRetryAppearanceSave => new(
             page,
-            "Discard Appearance Changes?",
-            "Some appearance changes couldn't be saved. If you discard them, the appearance goes back to how it was last saved."),
+            SettingsText.AppearanceDiscardChangesHeading,
+            SettingsText.AppearanceDiscardChangesDetail),
         SettingsPage.Browser when BrowserProfileSettingsEditor.HasUnsavedAuthentication => new(
             page,
-            "Discard HTTP Authentication Changes?",
-            "The HTTP authentication you entered for this browser profile hasn't been saved. If you discard it, the profile keeps the authentication it had."),
+            SettingsText.BrowserDiscardAuthenticationHeading,
+            SettingsText.BrowserDiscardAuthenticationDetail),
         SettingsPage.Keybindings when KeybindingEditorSession?.IsDirty == true => new(
             page,
-            "Discard Keyboard Shortcut Changes?",
-            "The unsaved shortcuts, prefix, and conflict resolutions will be lost."),
+            SettingsText.ShortcutsDiscardChangesHeading,
+            SettingsText.ShortcutsDiscardChangesDetail),
         _ => null,
     };
 
@@ -227,7 +228,7 @@ public sealed partial class MainWindowViewModel
                     SetError(FailureReason.Refusal(
                         "terminal.appearance.save.refused",
                         exception,
-                        "Asura couldn’t save the terminal’s appearance. Check the font, sizes, and colors, then try again."));
+                        SettingsText.AppearanceTerminalSaveRefused));
                     _terminalAppearanceSaveFailed = true;
                     break;
                 }

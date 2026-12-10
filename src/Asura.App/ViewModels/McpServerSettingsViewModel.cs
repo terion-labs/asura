@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -35,7 +36,7 @@ public sealed class McpServerSettingsViewModel : IDisposable
         var stored = _catalog.Snapshot.McpServerProfiles
             .SingleOrDefault(item => item.Value.Id == profileId.Value)
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "That MCP server no longer exists."));
+                AgentText.McpServerNoLongerExists));
         return new McpServerProfileEditorViewModel(
             stored.Value,
             stored.Revision,
@@ -53,7 +54,7 @@ public sealed class McpServerSettingsViewModel : IDisposable
             return ValueTask.FromResult(
                 DefinitionStoreResult<StoredDefinition<McpServerProfile>>.Failure(new(
                     DefinitionStoreErrorCode.InvalidDefinition,
-                    "Confirm the trusted MCP transport details before saving this profile.")));
+                    AgentText.McpConfirmTrustBeforeSaving)));
         }
 
         return _catalog.SaveMcpServerProfileAsync(

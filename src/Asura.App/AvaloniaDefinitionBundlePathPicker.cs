@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 
@@ -10,7 +11,7 @@ namespace Asura.App;
 public sealed class AvaloniaDefinitionBundlePathPicker(Func<Window> owner)
     : IDefinitionBundlePathPicker
 {
-    private static readonly FilePickerFileType BundleFileType = new("Asura Setup")
+    private static readonly FilePickerFileType BundleFileType = new(ShellText.BundlePickerFileType)
     {
         Patterns = ["*.json"],
         MimeTypes = ["application/json"],
@@ -28,7 +29,7 @@ public sealed class AvaloniaDefinitionBundlePathPicker(Func<Window> owner)
         cancellationToken.ThrowIfCancellationRequested();
         var selected = await _owner().StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
         {
-            Title = "Export Asura Setup",
+            Title = ShellText.BundleExportPickerTitle,
             SuggestedFileName = suggestedFileName,
             DefaultExtension = "json",
             FileTypeChoices = [BundleFileType],
@@ -42,7 +43,7 @@ public sealed class AvaloniaDefinitionBundlePathPicker(Func<Window> owner)
 
         return selected.TryGetLocalPath()
             ?? throw new NotSupportedException(
-                "Choose a location on this computer to save the export.");
+                ShellText.BundleExportLocalOnly);
     }
 
     public async ValueTask<string?> PickImportPathAsync(CancellationToken cancellationToken)
@@ -50,7 +51,7 @@ public sealed class AvaloniaDefinitionBundlePathPicker(Func<Window> owner)
         cancellationToken.ThrowIfCancellationRequested();
         var selected = await _owner().StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
         {
-            Title = "Import Asura Setup",
+            Title = ShellText.BundleImportPickerTitle,
             AllowMultiple = false,
             FileTypeFilter = [BundleFileType],
         });
@@ -62,6 +63,6 @@ public sealed class AvaloniaDefinitionBundlePathPicker(Func<Window> owner)
 
         return selected[0].TryGetLocalPath()
             ?? throw new NotSupportedException(
-                "Choose a file on this computer to import.");
+                ShellText.BundleImportLocalOnly);
     }
 }

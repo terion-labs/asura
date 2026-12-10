@@ -368,12 +368,7 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
             }
 
             var count = _capabilities.Count(capability => capability.DiffersFromDefault == true);
-            return count switch
-            {
-                0 => "Every permission matches the app default.",
-                1 => "1 permission differs from the app default, marked with a dot.",
-                _ => $"{count} permissions differ from the app default, marked with a dot.",
-            };
+            return AgentText.PolicyPermissionsDiffer(count);
         }
     }
 
@@ -631,8 +626,8 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
 
         public string DisplayName => this switch
         {
-            { IsAvailable: false } => $"Unavailable · {Id.Value}",
-            { IsEnabled: false } => $"Disabled · {Name}",
+            { IsAvailable: false } => AgentText.PolicyProviderUnavailable(Id.Value),
+            { IsEnabled: false } => AgentText.PolicyProviderDisabled(Name),
             _ => Name,
         };
     }
@@ -684,7 +679,7 @@ public sealed class SavedScreenAgentPolicyEditorViewModel : ObservableObject, ID
 
         /// <summary>"App default: Ask", for the mark that says a row differs.</summary>
         public string DefaultDescription => _inherited is { } inherited
-            ? $"App default: {AgentPolicyPresentation.PermissionName(inherited)}"
+            ? AgentText.PolicyAppDefault(AgentPolicyPresentation.PermissionName(inherited))
             : string.Empty;
 
         // A stored Auto where Auto isn't offered authorizes exactly what Ask

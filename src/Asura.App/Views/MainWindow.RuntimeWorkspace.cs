@@ -5,6 +5,7 @@ using Asura.App.Views.Components;
 using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -146,7 +147,7 @@ public sealed partial class MainWindow
 
         if (ViewModel.RuntimeWorkspace?.ActiveTab is null)
         {
-            ViewModel.SetError("Open a workspace or connection before adding a Files panel.");
+            ViewModel.SetError(WorkspacesText.AddPanelNeedsTabFiles);
             return;
         }
 
@@ -176,7 +177,7 @@ public sealed partial class MainWindow
         ViewModel.ShowWorkspace();
         if (ViewModel.RuntimeWorkspace?.ActiveTab is null)
         {
-            ViewModel.SetError("Open a workspace or connection before adding a Browser panel.");
+            ViewModel.SetError(WorkspacesText.AddPanelNeedsTabBrowser);
             return;
         }
 
@@ -203,7 +204,7 @@ public sealed partial class MainWindow
         ViewModel.ShowWorkspace();
         if (ViewModel.RuntimeWorkspace?.ActiveTab is null)
         {
-            ViewModel.SetError("Open a workspace or connection before adding a Database panel.");
+            ViewModel.SetError(WorkspacesText.AddPanelNeedsTabDatabase);
             return;
         }
 
@@ -235,7 +236,7 @@ public sealed partial class MainWindow
 
         if (ViewModel.RuntimeWorkspace?.ActiveTab is null)
         {
-            ViewModel.SetError("Open a workspace before adding a Docker panel.");
+            ViewModel.SetError(WorkspacesText.AddPanelNeedsWorkspaceDocker);
             return;
         }
 
@@ -267,7 +268,7 @@ public sealed partial class MainWindow
 
         if (ViewModel.RuntimeWorkspace?.ActiveTab is null)
         {
-            ViewModel.SetError("Open a workspace before adding a Git panel.");
+            ViewModel.SetError(WorkspacesText.AddPanelNeedsWorkspaceGit);
             return;
         }
 
@@ -395,11 +396,11 @@ public sealed partial class MainWindow
     private async Task OpenDefaultLocalTerminalAsync()
     {
         var connection = ViewModel.Connections.FirstOrDefault(item =>
-                item.CanOpen && string.Equals(item.Kind, "Local", StringComparison.OrdinalIgnoreCase))
+                item.CanOpen && string.Equals(item.Kind, KindBadges.Connection(ConnectionKind.Local), StringComparison.Ordinal))
             ?? ViewModel.Connections.FirstOrDefault(item => item.CanOpen);
         if (connection is null)
         {
-            ViewModel.SetError("Create an available connection before opening a terminal.");
+            ViewModel.SetError(WorkspacesText.TerminalNeedsConnection);
             await ShowNewItemLauncherAsync();
             return;
         }
@@ -782,7 +783,7 @@ public sealed partial class MainWindow
         _ = e;
         if (!await PlatformLauncher.OpenAsync(new Uri("https://docs.docker.com/engine/install/"), this))
         {
-            ViewModel.SetError("The Docker installation guide couldn’t be opened.");
+            ViewModel.SetError(WorkspacesText.DockerGuideOpenFailed);
         }
     }
 
@@ -1604,7 +1605,7 @@ public sealed partial class MainWindow
 
         var editor = new FileAccessControlEditorViewModel(
             selected.Name,
-            panel.SelectedProfile?.Name ?? "this connection",
+            panel.SelectedProfile?.Name ?? WorkspacesText.FallbackThisConnection,
             accessControl,
             // A connection that describes access does not necessarily accept a
             // change to it, and saying so before an Apply is kinder than after.
@@ -1636,7 +1637,7 @@ public sealed partial class MainWindow
     {
         if (ViewModel.FileTransferClipboard.Payload is not { } clipboard)
         {
-            panel.ReportValidationError("Copy or cut a file or folder first.");
+            panel.ReportValidationError(FilesText.PasteNothing);
             return;
         }
 
@@ -1702,7 +1703,7 @@ public sealed partial class MainWindow
             return;
         }
 
-        var name = await new FileNameDialog("New Folder", "Create")
+        var name = await new FileNameDialog(FilesText.NewFolderTitle, FilesText.NewFolderButton)
             .ShowDialog<string?>(this);
         if (name is not null)
         {
@@ -1740,7 +1741,7 @@ public sealed partial class MainWindow
         // rather than a path typed into a dialog.
         var folders = await StorageProvider.OpenFolderPickerAsync(new FolderPickerOpenOptions
         {
-            Title = "Download to Folder",
+            Title = FilesText.DownloadPickerTitle,
             AllowMultiple = false,
         });
         if (folders.Count != 1 || folders[0].TryGetLocalPath() is not { } destination)
@@ -1765,7 +1766,7 @@ public sealed partial class MainWindow
 
         var selected = await StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
         {
-            Title = "Upload File",
+            Title = FilesText.UploadPickerTitle,
             AllowMultiple = false,
         });
         var path = selected.Count == 1 ? selected[0].TryGetLocalPath() : null;
@@ -1805,7 +1806,7 @@ public sealed partial class MainWindow
         if (!await PlatformLauncher.OpenFileAsync(panel.GetSelectedLocalPath(), this))
         {
             panel.ReportValidationError(
-                "The file couldn’t be opened with its default app.");
+                FilesText.OpenExternallyFailed);
         }
     }
 
@@ -1823,7 +1824,7 @@ public sealed partial class MainWindow
             return;
         }
 
-        var name = await new FileNameDialog("Rename Item", "Rename", selected.Name)
+        var name = await new FileNameDialog(FilesText.RenameTitle, CommonText.Rename, selected.Name)
             .ShowDialog<string?>(this);
         if (name is not null)
         {
@@ -1845,11 +1846,10 @@ public sealed partial class MainWindow
             return;
         }
 
-        var kind = selected.IsDirectory ? "Folder" : "File";
         var confirmed = await Confirmations.FileDelete(
-                kind,
+                selected.IsDirectory,
                 selected.Name,
-                panel.SelectedProfile?.Name ?? "this provider",
+                panel.SelectedProfile?.Name ?? FilesText.FallbackThisProvider,
                 panel.SelectedProfile?.Capabilities.HasFlag(FilePanelCapability.Versioning) == true)
             .ShowDialog<bool>(this);
         if (confirmed)
@@ -1996,10 +1996,10 @@ public sealed partial class MainWindow
         }
 
         var title = await new FileNameDialog(
-            "Rename Tab",
-            "Rename",
+            WorkspacesText.RenameTabTitle,
+            CommonText.Rename,
             tab.Title,
-            "This renames the open tab only. The saved screen keeps its name.")
+            WorkspacesText.RenameTabDescription)
             .ShowDialog<string?>(this);
         if (title is not null)
         {

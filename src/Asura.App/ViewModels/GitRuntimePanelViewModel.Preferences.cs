@@ -1,12 +1,14 @@
+using System.Globalization;
 using System.Text.RegularExpressions;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
 public sealed partial class GitRuntimePanelViewModel
 {
     private GitPanelPreferenceState _gitPreferences = GitPanelPreferenceState.Default;
-    public string CommitSubjectGuide => $"{CommitSubject.Length}/{_gitPreferences.SubjectGuide} characters · guide only";
+    public string CommitSubjectGuide => GitText.CommitSubjectGuide(CommitSubject.Length.ToString(CultureInfo.InvariantCulture), _gitPreferences.SubjectGuide.ToString(CultureInfo.InvariantCulture));
 
     public Task<GitPanelPreferenceState> ReadGitPreferencesAsync() => Task.FromResult(_gitPreferences);
 
@@ -80,26 +82,26 @@ public sealed partial class GitRuntimePanelViewModel
         var dictionary = _gitPreferences.SpellingDictionary;
         if (dictionary.Length == 0)
         {
-            return "Choose a spelling dictionary in Settings ▸ Git. Use a UTF-8 file with one word per line.";
+            return GitText.SpellingNoDictionary;
         }
 
         try
         {
             if (new FileInfo(dictionary).Length > 8 * 1024 * 1024)
             {
-                return "Choose a spelling dictionary smaller than 8 MiB.";
+                return GitText.SpellingDictionaryTooLarge;
             }
 
             var words = (await File.ReadAllLinesAsync(dictionary, _lifetime.Token)).ToHashSet(StringComparer.OrdinalIgnoreCase);
             var unknown = CommitWords().Matches(CommitSubject + "\n" + CommitBody).Select(match => match.Value)
                 .Where(word => word.Length > 2 && !words.Contains(word) && !word.All(char.IsUpper))
                 .Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
-            return unknown.Length == 0 ? "Every word was found in this dictionary." : "Words to review (proper names and code identifiers may be intentional):\n\n" + string.Join("\n", unknown);
+            return unknown.Length == 0 ? GitText.SpellingAllFound : GitText.SpellingWordsToReview(string.Join("\n", unknown));
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or ArgumentException)
         {
             SecretSafeDiagnostics.WriteTrace("git.spelling-dictionary.read.failed", exception);
-            return "Asura couldn't read the spelling dictionary. Check that the dictionary file still exists, then try again.";
+            return GitText.SpellingReadFailed;
         }
     }
 

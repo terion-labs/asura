@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.GitDiffView"
     x:DataType="vm:GitRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:core="using:Asura.Core"
@@ -128,7 +129,7 @@
             VerticalAlignment="Center"
             Classes="Warning"
             Shape="Rounded"
-            Content="Truncated"
+            Content="{x:Static v:GitText.DiffTruncatedChip}"
             IsVisible="{Binding DiffIsTruncated}" />
         <Border Grid.Column="2" Classes="FileToolbarGroup" VerticalAlignment="Center">
           <StackPanel Orientation="Horizontal">
@@ -139,7 +140,7 @@
                 Click="OnDiffNavigate"
                 IsEnabled="{Binding CanSelectPreviousDiffFile}"
                 ToolTip.Tip="{x:Static vm:GitDiffShortcuts.PreviousFileTip}"
-                AutomationProperties.Name="Previous File">
+                AutomationProperties.Name="{x:Static v:GitText.DiffPreviousFileName}">
               <icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
             <Button
@@ -149,7 +150,7 @@
                 Click="OnDiffNavigate"
                 IsEnabled="{Binding CanSelectNextDiffFile}"
                 ToolTip.Tip="{x:Static vm:GitDiffShortcuts.NextFileTip}"
-                AutomationProperties.Name="Next File">
+                AutomationProperties.Name="{x:Static v:GitText.DiffNextFileName}">
               <icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </StackPanel>
@@ -162,7 +163,7 @@
                 Tag="PreviousChange"
                 Click="OnDiffNavigate"
                 ToolTip.Tip="{x:Static vm:GitDiffShortcuts.PreviousChangeTip}"
-                AutomationProperties.Name="Previous Change">
+                AutomationProperties.Name="{x:Static v:GitText.DiffPreviousChangeName}">
               <icons:SymbolIcon Symbol="ChevronUp" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
             <Button
@@ -171,7 +172,7 @@
                 Tag="NextChange"
                 Click="OnDiffNavigate"
                 ToolTip.Tip="{x:Static vm:GitDiffShortcuts.NextChangeTip}"
-                AutomationProperties.Name="Next Change">
+                AutomationProperties.Name="{x:Static v:GitText.DiffNextChangeName}">
               <icons:SymbolIcon Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </StackPanel>
@@ -196,8 +197,8 @@
           HorizontalAlignment="Stretch"
           Classes="Dense"
           Text="{Binding DiffSearch}"
-          PlaceholderText="Find in diff"
-          AutomationProperties.Name="Find in diff" />
+          PlaceholderText="{x:Static v:GitText.DiffFindInDiffWatermark}"
+          AutomationProperties.Name="{x:Static v:GitText.DiffFindInDiffName}" />
       <StackPanel
           Grid.Column="1"
           Orientation="Horizontal"
@@ -208,7 +209,7 @@
             Tag="Previous"
             Click="OnDiffNavigate"
             ToolTip.Tip="{x:Static vm:GitDiffShortcuts.PreviousMatchTip}"
-            AutomationProperties.Name="Previous Match">
+            AutomationProperties.Name="{x:Static v:GitText.DiffPreviousMatchName}">
           <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <Button
@@ -217,7 +218,7 @@
             Tag="Next"
             Click="OnDiffNavigate"
             ToolTip.Tip="{x:Static vm:GitDiffShortcuts.NextMatchTip}"
-            AutomationProperties.Name="Next Match">
+            AutomationProperties.Name="{x:Static v:GitText.DiffNextMatchName}">
           <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
       </StackPanel>
@@ -226,16 +227,16 @@
             x:Name="IgnoreWhitespaceToggle"
             Classes="GitDiffToggle"
             IsChecked="{Binding DiffIgnoresWhitespace, Mode=TwoWay}"
-            ToolTip.Tip="Ignore whitespace changes"
-            AutomationProperties.Name="Ignore whitespace changes">
+            ToolTip.Tip="{x:Static v:GitText.DiffIgnoreWhitespaceChangesTooltip}"
+            AutomationProperties.Name="{x:Static v:GitText.DiffIgnoreWhitespaceChangesName}">
           <icons:SymbolIcon Symbol="Spacebar" FontSize="{DynamicResource ShellIconSizeSm}" />
         </ToggleButton>
         <ToggleButton
             x:Name="SideBySideToggle"
             Classes="GitDiffToggle"
             IsChecked="{Binding DiffIsSplit, Mode=TwoWay}"
-            ToolTip.Tip="Side-by-side comparison"
-            AutomationProperties.Name="Side-by-side comparison">
+            ToolTip.Tip="{x:Static v:GitText.DiffSideBySideComparisonTooltip}"
+            AutomationProperties.Name="{x:Static v:GitText.DiffSideBySideComparisonName}">
           <icons:SymbolIcon Symbol="SplitVertical" FontSize="{DynamicResource ShellIconSizeSm}" />
         </ToggleButton>
       </StackPanel>
@@ -243,19 +244,19 @@
           x:Name="DiffViewMenuButton"
           Grid.Column="3"
           Classes="Dense GitPullDown"
-          ToolTip.Tip="How the comparison is drawn"
-          AutomationProperties.Name="View">
+          ToolTip.Tip="{x:Static v:GitText.DiffHowTheComparisonIsDrawnTooltip}"
+          AutomationProperties.Name="{x:Static v:GitText.DiffViewName}">
         <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-          <TextBlock VerticalAlignment="Center" Text="View" />
+          <TextBlock VerticalAlignment="Center" Text="{x:Static v:GitText.DiffViewLabel}" />
           <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
         </StackPanel>
         <Button.Flyout>
           <MenuFlyout Placement="BottomEdgeAlignedRight">
-            <MenuItem Header="Wrap Lines" ToggleType="CheckBox" IsChecked="{Binding DiffWrap, Mode=TwoWay}" />
-            <MenuItem Header="Show Invisible Characters" ToggleType="CheckBox" IsChecked="{Binding DiffShowsInvisibles, Mode=TwoWay}" />
-            <MenuItem Header="Highlight Word Changes" ToggleType="CheckBox" IsChecked="{Binding DiffHighlightsWords, Mode=TwoWay}" />
+            <MenuItem Header="{x:Static v:GitText.DiffWrapLinesMenu}" ToggleType="CheckBox" IsChecked="{Binding DiffWrap, Mode=TwoWay}" />
+            <MenuItem Header="{x:Static v:GitText.DiffShowInvisibleCharactersMenu}" ToggleType="CheckBox" IsChecked="{Binding DiffShowsInvisibles, Mode=TwoWay}" />
+            <MenuItem Header="{x:Static v:GitText.DiffHighlightWordChangesMenu}" ToggleType="CheckBox" IsChecked="{Binding DiffHighlightsWords, Mode=TwoWay}" />
             <Separator />
-            <MenuItem Header="Show Whole File" ToggleType="CheckBox" IsChecked="{Binding DiffWholeFile, Mode=TwoWay}" />
+            <MenuItem Header="{x:Static v:GitText.DiffShowWholeFileMenu}" ToggleType="CheckBox" IsChecked="{Binding DiffWholeFile, Mode=TwoWay}" />
           </MenuFlyout>
         </Button.Flyout>
       </Button>
@@ -263,9 +264,9 @@
 
     <WrapPanel Grid.Row="2" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}" Margin="{controls:Inset Horizontal=Sm, Vertical=Xs}" IsVisible="{Binding IsLocalChangesSection}">
       <!-- Dense, as the toolbar controls above them are. -->
-      <Button Classes="SecondaryButton Dense" Content="Stage Selection" Tag="Stage" Click="OnApplyPartial" IsEnabled="{Binding CanApplyPartialDiff}" IsVisible="{Binding !SelectedChange.IsStaged}" />
-      <Button Classes="SecondaryButton Dense" Content="Unstage Selection" Tag="Unstage" Click="OnApplyPartial" IsEnabled="{Binding CanApplyPartialDiff}" IsVisible="{Binding SelectedChange.IsStaged}" />
-      <Button Classes="DestructiveButton Dense" Content="Discard Selection…" Tag="Discard" Click="OnApplyPartial" IsEnabled="{Binding CanApplyPartialDiff}" IsVisible="{Binding !SelectedChange.IsStaged}" />
+      <Button Classes="SecondaryButton Dense" Content="{x:Static v:GitText.DiffStageSelectionButton}" Tag="Stage" Click="OnApplyPartial" IsEnabled="{Binding CanApplyPartialDiff}" IsVisible="{Binding !SelectedChange.IsStaged}" />
+      <Button Classes="SecondaryButton Dense" Content="{x:Static v:GitText.DiffUnstageSelectionButton}" Tag="Unstage" Click="OnApplyPartial" IsEnabled="{Binding CanApplyPartialDiff}" IsVisible="{Binding SelectedChange.IsStaged}" />
+      <Button Classes="DestructiveButton Dense" Content="{x:Static v:GitText.DiffDiscardSelectionButton}" Tag="Discard" Click="OnApplyPartial" IsEnabled="{Binding CanApplyPartialDiff}" IsVisible="{Binding !SelectedChange.IsStaged}" />
     </WrapPanel>
     <components:GitImageDiffView Grid.Row="3" ImagePair="{Binding DiffImages}" IsVisible="{Binding HasDiffImages}" />
     <ListBox
@@ -281,7 +282,7 @@
         ItemsSource="{Binding DiffLines}"
         ScrollViewer.HorizontalScrollBarVisibility="{Binding DiffHorizontalScrollBarVisibility}"
         IsVisible="{Binding ShowsUnifiedDiff}"
-        AutomationProperties.Name="Diff lines">
+        AutomationProperties.Name="{x:Static v:GitText.DiffDiffLinesName}">
       <ListBox.ItemsPanel>
         <ItemsPanelTemplate>
           <VirtualizingStackPanel />
@@ -336,7 +337,7 @@
         SelectedItem="{Binding DiffSearchSplitMatch, Mode=OneWay}"
         ScrollViewer.HorizontalScrollBarVisibility="{Binding DiffHorizontalScrollBarVisibility}"
         IsVisible="{Binding ShowsSplitDiff}"
-        AutomationProperties.Name="Side-by-side diff lines">
+        AutomationProperties.Name="{x:Static v:GitText.DiffSideBySideDiffLinesName}">
       <ListBox.ItemsPanel>
         <ItemsPanelTemplate>
           <VirtualizingStackPanel />
@@ -391,21 +392,21 @@
     <controls:StateOverlay
         Grid.Row="3"
         Kind="Empty"
-        Heading="No diff selected"
-        Body="Choose a change to compare its versions."
+        Heading="{x:Static v:GitText.DiffNoDiffSelectedHeading}"
+        Body="{x:Static v:GitText.DiffNoDiffSelectedBody}"
         IsVisible="{Binding ShowsDiffEmptyState}" />
     <controls:Callout
         Grid.Row="3"
         Margin="{controls:Inset Md}"
         VerticalAlignment="Top"
         Tone="Default"
-        Title="Binary file"
-        Text="This change has no line-by-line comparison."
+        Title="{x:Static v:GitText.DiffBinaryFileTitle}"
+        Text="{x:Static v:GitText.DiffBinaryFileDetail}"
         IsVisible="{Binding ShowsBinaryDiffPlaceholder}" />
     <controls:StateOverlay
         Grid.Row="3"
         Kind="Loading"
-        Heading="Reading diff…"
+        Heading="{x:Static v:GitText.DiffReadingDiffHeading}"
         IsVisible="{Binding IsDiffLoading}" />
   </Grid>
 </UserControl>

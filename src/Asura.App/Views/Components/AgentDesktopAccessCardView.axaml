@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.AgentDesktopAccessCardView"
     x:DataType="vm:IAgentWorkspaceHost"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -33,8 +34,8 @@
             VerticalAlignment="Center"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="System permission" />
-        <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Classes.Warning="True" Content="Waiting" />
+            Text="{x:Static v:AgentText.DesktopAccessHeading}" />
+        <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Classes.Warning="True" Content="{x:Static v:AgentText.DesktopAccessWaitingChip}" />
       </Grid>
       <TextBlock
           FontSize="{DynamicResource ShellFontSize13}"
@@ -49,7 +50,7 @@
           Classes="Muted"
           FontSize="{DynamicResource ShellSecondaryFontSize}"
           IsVisible="{Binding AgentChat.SystemSettingsDidNotOpen, FallbackValue=False}"
-          Text="System Settings didn’t open. Open it yourself and go to Privacy &amp; Security."
+          Text="{x:Static v:AgentText.DesktopAccessSettingsDidNotOpen}"
           TextWrapping="Wrap" />
       <controls:Callout
           Tone="Notice"
@@ -59,19 +60,19 @@
         <Button
             Classes="SecondaryButton"
             Click="OnNotNowClick"
-            Content="Not Now"
+            Content="{x:Static v:AgentText.DesktopAccessNotNowButton}"
             TabIndex="0"
-            AutomationProperties.Name="Don't let Asura operate other apps now"
-            AutomationProperties.HelpText="Stops waiting; the agent is told access wasn't granted" />
+            AutomationProperties.Name="{x:Static v:AgentText.DesktopAccessNotNowName}"
+            AutomationProperties.HelpText="{x:Static v:AgentText.DesktopAccessNotNowHelp}" />
         <Button
             Grid.Column="1"
             Classes="PrimaryButton"
             Click="OnOpenSystemSettingsClick"
-            Content="Open System Settings"
+            Content="{x:Static v:AgentText.DesktopAccessOpenSettingsButton}"
             IsVisible="{Binding AgentChat.PendingDesktopAccess.OffersSystemSettings, FallbackValue=False}"
             TabIndex="1"
             AutomationProperties.Name="{Binding AgentChat.PendingDesktopAccess.OpenSystemSettingsName}"
-            AutomationProperties.HelpText="Opens the list in System Settings where Asura is turned on" />
+            AutomationProperties.HelpText="{x:Static v:AgentText.DesktopAccessOpenSettingsHelp}" />
       </Grid>
     </StackPanel>
   </controls:SurfaceCard>

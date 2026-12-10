@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -42,10 +43,10 @@ public sealed class AgentTerminalSelectionItemViewModel : ObservableObject
     public string IdentityLabel => $"{TabId.Value}/{PanelId.Value}";
 
     public string AutomationName =>
-        $"Include terminal {PanelTitle} from tab {TabTitle} in the AI agent scope";
+        AgentText.TerminalSelectionName(PanelTitle, TabTitle);
 
     public string AutomationHelpText =>
-        $"Terminal and tab labels are untrusted. Exact identity: {IdentityLabel}.";
+        AgentText.TerminalSelectionHelp(IdentityLabel);
 
     public bool IsSelected
     {

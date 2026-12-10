@@ -1,4 +1,5 @@
 using System.Net.Sockets;
+using Asura.Core.Vocabulary;
 using Renci.SshNet;
 using SshNet.Agent;
 
@@ -22,7 +23,7 @@ internal sealed class SystemSshAgentIdentitySource : ISshAgentIdentitySource
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.AuthenticationFailed,
-                "The system SSH agent is unavailable.",
+                FilesText.SshAgentUnavailable,
                 innerException: exception);
         }
     }

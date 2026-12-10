@@ -1,4 +1,6 @@
+using System.Globalization;
 using System.Text;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -63,6 +65,5 @@ internal sealed class RemoteDirectorySnapshot
     private static RemoteFileSessionException LimitExceeded() =>
         new(
             RemoteFileSessionErrorCode.LimitExceeded,
-            $"The remote folder exceeds the bounded snapshot limit of "
-            + $"{MaximumEntryCount} entries or {MaximumNameUtf8Bytes} UTF-8 name bytes.");
+            FilesText.RemoteProviderSnapshotLimit(MaximumEntryCount.ToString(CultureInfo.InvariantCulture), MaximumNameUtf8Bytes.ToString(CultureInfo.InvariantCulture)));
 }

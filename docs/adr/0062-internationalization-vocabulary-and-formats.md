@@ -33,7 +33,7 @@ build text once, and avoids a live-switching binding at thousands of sites.
   `Redis`, `Browser`, `Agent`, `Connections`, `Monitor`, `Formats`). English
   is the source and the fallback. Every entry carries a translator comment.
 - `tools/Asura.Vocabulary` writes one typed member per message
-  (`GitText.StashTitle`, `DatabaseText.RowCount(count)`); the generated files
+  (`GitText.StashKeepStagedOption`, `DatabaseText.ObjectCount(count)`); the generated files
   are checked in and an architecture test fails when they are stale. A
   missing key or argument is a compile error.
 - Messages use named placeholders and a small ICU MessageFormat subset

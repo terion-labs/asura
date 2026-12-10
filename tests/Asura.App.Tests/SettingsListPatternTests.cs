@@ -31,7 +31,7 @@ public sealed class SettingsListPatternTests
     public void No_row_carries_a_red_delete_button(string view)
     {
         var path = Path.Combine(Views.RepositoryRoot, "src", "Asura.App", "Views", view.Replace('/', Path.DirectorySeparatorChar));
-        var markup = File.ReadAllText(path);
+        var markup = XamlVocabulary.ReadAllText(path);
 
         Assert.DoesNotContain("IconButton Danger", markup, StringComparison.Ordinal);
         Assert.DoesNotContain("Symbol=\"Delete\"", markup, StringComparison.Ordinal);
@@ -47,7 +47,7 @@ public sealed class SettingsListPatternTests
     public void Delete_comes_last_behind_a_separator_in_every_row_menu(string view, int menusWithEdit)
     {
         var path = Path.Combine(Views.RepositoryRoot, "src", "Asura.App", "Views", view.Replace('/', Path.DirectorySeparatorChar));
-        var menus = XDocument.Load(path).Descendants()
+        var menus = XamlVocabulary.Load(path).Descendants()
             .Where(element => element.Name.LocalName == "ContextMenu")
             .Select(menu => menu.Elements().ToArray())
             .Where(items => items.Any(item => Header(item)?.StartsWith("Delete", StringComparison.Ordinal) == true))

@@ -719,7 +719,7 @@ public sealed class TransientOverlayViewContractTests
     }
 
     private static XDocument LoadView(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -727,7 +727,7 @@ public sealed class TransientOverlayViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadOverlay(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -736,7 +736,7 @@ public sealed class TransientOverlayViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadComponent(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -745,7 +745,7 @@ public sealed class TransientOverlayViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadRuntimePanel(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

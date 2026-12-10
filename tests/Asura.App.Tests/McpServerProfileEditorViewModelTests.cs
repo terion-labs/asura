@@ -672,13 +672,13 @@ public sealed class McpServerProfileEditorViewModelTests
     {
         XNamespace view = "https://github.com/avaloniaui";
         XNamespace x = "http://schemas.microsoft.com/winfx/2006/xaml";
-        var editor = XDocument.Load(Path.Combine(
+        var editor = XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
             "Views",
             "McpServerProfileEditorDialog.axaml"));
-        var confirmation = XDocument.Load(Path.Combine(
+        var confirmation = XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

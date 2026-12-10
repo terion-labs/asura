@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Asura.App.Controls.ManagedTerminalOverlay"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
@@ -30,22 +31,22 @@
              Escape that clears the query before a second one closes the bar. -->
         <controls:SearchField
             x:Name="FindBox"
-            AutomationProperties.Name="Find in terminal"
+            AutomationProperties.Name="{x:Static v:TerminalText.FindInTerminalName}"
             KeyDown="OnFindBoxKeyDown"
-            PlaceholderText="Find"
+            PlaceholderText="{x:Static v:TerminalText.FindWatermark}"
             TextChanged="OnFindTextChanged" />
         <controls:LiveRegionTextBlock
             Grid.Column="1"
             MinWidth="72"
             VerticalAlignment="Center"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Find result"
+            AutomationProperties.Name="{x:Static v:TerminalText.FindResultName}"
             Foreground="{DynamicResource ShellMutedBrush}"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding FindStatusMessage}" />
         <Button
             Grid.Column="2"
-            AutomationProperties.Name="Previous match"
+            AutomationProperties.Name="{x:Static v:TerminalText.PreviousMatch}"
             Classes="IconButton"
             Click="OnFindPreviousClick"
             ToolTip.Tip="{x:Static controls:ManagedTerminalOverlay.FindPreviousTip}">
@@ -53,7 +54,7 @@
         </Button>
         <Button
             Grid.Column="3"
-            AutomationProperties.Name="Next match"
+            AutomationProperties.Name="{x:Static v:TerminalText.NextMatch}"
             Classes="IconButton"
             Click="OnFindNextClick"
             ToolTip.Tip="{x:Static controls:ManagedTerminalOverlay.FindNextTip}">
@@ -61,10 +62,10 @@
         </Button>
         <Button
             Grid.Column="4"
-            AutomationProperties.Name="Done"
+            AutomationProperties.Name="{x:Static v:CommonText.Done}"
             Classes="TextButton"
             Click="OnCloseFindClick"
-            Content="Done"
+            Content="{x:Static v:CommonText.Done}"
             ToolTip.Tip="{x:Static controls:ManagedTerminalOverlay.CloseFindTip}" />
       </Grid>
     </Border>
@@ -82,9 +83,9 @@
         IsVisible="{Binding IsLinkConfirmationVisible}">
       <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
         <StackPanel VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceXs}">
-          <TextBlock Classes="Headline" Text="Open this link?" />
+          <TextBlock Classes="Headline" Text="{x:Static v:TerminalText.OpenLinkPrompt}" />
           <SelectableTextBlock
-              AutomationProperties.Name="Link address"
+              AutomationProperties.Name="{x:Static v:TerminalText.LinkAddressName}"
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               Text="{Binding PendingLinkText}"
@@ -96,16 +97,16 @@
             Orientation="Horizontal"
             Spacing="{DynamicResource ShellSpaceSm}">
           <Button
-              AutomationProperties.Name="Cancel"
+              AutomationProperties.Name="{x:Static v:CommonText.Cancel}"
               Classes="SecondaryButton"
               Click="OnCancelLinkClick"
-              Content="Cancel"
+              Content="{x:Static v:CommonText.Cancel}"
               ToolTip.Tip="{x:Static controls:ManagedTerminalOverlay.EscapeKeyText}" />
           <Button
-              AutomationProperties.Name="Open link"
+              AutomationProperties.Name="{x:Static v:TerminalText.OpenLinkName}"
               Classes="PrimaryButton"
               Click="OnOpenLinkClick"
-              Content="Open"
+              Content="{x:Static v:CommonText.Open}"
               ToolTip.Tip="{x:Static controls:ManagedTerminalOverlay.ReturnKeyText}" />
         </StackPanel>
       </Grid>
@@ -125,7 +126,7 @@
         IsVisible="{Binding CommandStatusMessage, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
       <controls:LiveRegionTextBlock
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Terminal command status"
+          AutomationProperties.Name="{x:Static v:TerminalText.CommandStatusName}"
           FontSize="{DynamicResource ShellFontSize11}"
           Text="{Binding CommandStatusMessage}"
           TextWrapping="Wrap" />
@@ -160,7 +161,7 @@
         HorizontalAlignment="Left"
         VerticalAlignment="Bottom"
         AutomationProperties.LiveSetting="Polite"
-        AutomationProperties.Name="Terminal output"
+        AutomationProperties.Name="{x:Static v:TerminalText.OutputName}"
         IsHitTestVisible="False"
         Opacity="0" />
   </Panel>

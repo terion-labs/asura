@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.WorkspaceEditorView"
     x:Name="WorkspaceEditorRoot"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:components="using:Asura.App.Views.Components"
@@ -61,36 +63,36 @@
           x:Name="SectionTabs"
           HorizontalAlignment="Left"
           SelectedIndex="{Binding SelectedSectionIndex, Mode=TwoWay}"
-          AutomationProperties.Name="Workspace settings">
-        <RadioButton AutomationProperties.Name="General">
+          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorSectionsName}">
+        <RadioButton AutomationProperties.Name="{x:Static v:WorkspacesText.EditorGeneralTab}">
           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock VerticalAlignment="Center" Text="General" />
+            <TextBlock VerticalAlignment="Center" Text="{x:Static v:WorkspacesText.EditorGeneralTab}" />
             <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding GeneralHasProblem}" />
           </StackPanel>
         </RadioButton>
-        <RadioButton AutomationProperties.Name="Tabs">
+        <RadioButton AutomationProperties.Name="{x:Static v:WorkspacesText.EditorTabsTab}">
           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock VerticalAlignment="Center" Text="Tabs" />
+            <TextBlock VerticalAlignment="Center" Text="{x:Static v:WorkspacesText.EditorTabsTab}" />
             <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding TabsHaveProblem}" />
           </StackPanel>
         </RadioButton>
-        <RadioButton AutomationProperties.Name="Connections">
+        <RadioButton AutomationProperties.Name="{x:Static v:WorkspacesText.EditorConnectionsTab}">
           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock VerticalAlignment="Center" Text="Connections" />
-            <Ellipse Classes="CustomMark" IsVisible="{Binding HasOwnConnections}" ToolTip.Tip="This workspace has connections of its own" />
+            <TextBlock VerticalAlignment="Center" Text="{x:Static v:WorkspacesText.EditorConnectionsTab}" />
+            <Ellipse Classes="CustomMark" IsVisible="{Binding HasOwnConnections}" ToolTip.Tip="{x:Static v:WorkspacesText.EditorOwnConnectionsTooltip}" />
           </StackPanel>
         </RadioButton>
-        <RadioButton AutomationProperties.Name="Network">
+        <RadioButton AutomationProperties.Name="{x:Static v:WorkspacesText.EditorNetworkTab}">
           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock VerticalAlignment="Center" Text="Network" />
-            <Ellipse Classes="CustomMark" IsVisible="{Binding OverridesNetworkSettings}" ToolTip.Tip="This workspace has its own network settings" />
+            <TextBlock VerticalAlignment="Center" Text="{x:Static v:WorkspacesText.EditorNetworkTab}" />
+            <Ellipse Classes="CustomMark" IsVisible="{Binding OverridesNetworkSettings}" ToolTip.Tip="{x:Static v:WorkspacesText.EditorOwnNetworkTooltip}" />
             <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding NetworkHasProblem}" />
           </StackPanel>
         </RadioButton>
-        <RadioButton AutomationProperties.Name="AI">
+        <RadioButton AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAiTab}">
           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock VerticalAlignment="Center" Text="AI" />
-            <Ellipse Classes="CustomMark" IsVisible="{Binding AgentPolicy.IsEnabled}" ToolTip.Tip="This workspace has its own AI settings" />
+            <TextBlock VerticalAlignment="Center" Text="{x:Static v:WorkspacesText.EditorAiTab}" />
+            <Ellipse Classes="CustomMark" IsVisible="{Binding AgentPolicy.IsEnabled}" ToolTip.Tip="{x:Static v:WorkspacesText.EditorOwnAiTooltip}" />
             <icons:SymbolIcon Classes="SectionProblem" Symbol="Warning" IsVisible="{Binding AiHasProblem}" />
           </StackPanel>
         </RadioButton>
@@ -115,57 +117,57 @@
                     Symbol="{Binding TileSymbol}" />
                 <!-- The name is a field like any other: labeled, and edited by
                      typing in it, with no pencil to press first. -->
-                <controls:LabeledField Grid.Column="1" VerticalAlignment="Center" Label="Name">
+                <controls:LabeledField Grid.Column="1" VerticalAlignment="Center" Label="{x:Static v:CommonText.Name}">
                   <TextBox
                       x:Name="WorkspaceNameInput"
                       FontSize="{DynamicResource ShellFontSize22}"
                       Text="{Binding Name, Mode=TwoWay}"
-                      PlaceholderText="Operations"
-                      AutomationProperties.Name="Workspace name" />
+                      PlaceholderText="{x:Static v:WorkspacesText.EditorNameWatermark}"
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorNameAccessibleName}" />
                 </controls:LabeledField>
               </Grid>
 
-              <controls:SettingsGroup Heading="Details" ControlWidth="300">
+              <controls:SettingsGroup Heading="{x:Static v:CommonText.Details}" ControlWidth="300">
                 <controls:SettingRow
-                    Label="Description"
-                    Description="What this workspace is for. It shows in the launcher and in settings.">
+                    Label="{x:Static v:CommonText.Description}"
+                    Description="{x:Static v:WorkspacesText.EditorDescriptionDescription}">
                   <TextBox
                       MinHeight="58"
                       AcceptsReturn="True"
                       Text="{Binding Description, Mode=TwoWay}"
                       TextWrapping="Wrap"
-                      PlaceholderText="Release watch for the production API"
-                      AutomationProperties.Name="Workspace description" />
+                      PlaceholderText="{x:Static v:WorkspacesText.EditorDescriptionWatermark}"
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorDescriptionAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Autosave"
-                    Description="Save tab and panel changes back to this workspace while you work."
+                    Label="{x:Static v:WorkspacesText.EditorAutosaveLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorAutosaveDescription}"
                     IsLast="True">
                   <ToggleSwitch
                       IsChecked="{Binding AutoSave, Mode=TwoWay}"
-                      AutomationProperties.Name="Autosave workspace changes" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAutosaveAccessibleName}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
 
               <controls:SettingsGroup
-                  Heading="Appearance"
-                  Description="How this workspace is recognized — on its tab, in the rail, and in the launcher."
+                  Heading="{x:Static v:WorkspacesText.EditorAppearanceHeading}"
+                  Description="{x:Static v:WorkspacesText.EditorAppearanceDescription}"
                   ControlWidth="320">
                 <controls:SettingRow
-                    Label="Color"
-                    Description="The mark this workspace carries wherever it appears.">
+                    Label="{x:Static v:WorkspacesText.EditorColorLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorColorDescription}">
                   <components:SwatchPicker
                       x:Name="ColorPicker"
                       ItemsSource="{Binding ColorChoices}"
                       Value="{Binding Color, Mode=TwoWay}"
                       FallbackValue="{Binding EffectiveColor}"
-                      Purpose="workspace color"
+                      Purpose="WorkspaceColor"
                       CanSample="True"
                       SampleRequested="OnSampleColorRequested" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Icon"
-                    Description="Searchable across the whole set; the shortlist covers what workspaces are usually named after."
+                    Label="{x:Static v:WorkspacesText.EditorIconLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorIconDescription}"
                     IsLast="True">
                   <components:IconPicker
                       x:Name="IconPicker"
@@ -182,17 +184,17 @@
                    pop-up's first choice follows the app, and says what the app
                    is set to. -->
               <controls:SettingsGroup
-                  Heading="Terminals and browser"
-                  Description="Use App Default follows the setting in Settings for every workspace."
+                  Heading="{x:Static v:WorkspacesText.EditorTerminalsBrowserHeading}"
+                  Description="{x:Static v:WorkspacesText.EditorTerminalsBrowserDescription}"
                   ControlWidth="300">
                 <controls:SettingRow
-                    Label="Terminal continuity"
+                    Label="{x:Static v:WorkspacesText.EditorTerminalContinuityLabel}"
                     Description="{Binding TerminalContinuityDescription}">
                   <ComboBox
                       HorizontalAlignment="Stretch"
                       ItemsSource="{Binding TerminalMultiplexingOptions}"
                       SelectedItem="{Binding SelectedTerminalMultiplexing, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace terminal continuity">
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorTerminalContinuityAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding DisplayName}" />
@@ -201,14 +203,14 @@
                   </ComboBox>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Browser profile"
+                    Label="{x:Static v:WorkspacesText.EditorBrowserProfileLabel}"
                     Description="{Binding BrowserProfileDescription}"
                     IsLast="True">
                   <ComboBox
                       HorizontalAlignment="Stretch"
                       ItemsSource="{Binding BrowserProfileOptions}"
                       SelectedItem="{Binding SelectedBrowserProfile, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace browser profile">
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorBrowserProfileAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding DisplayName}" />
@@ -219,16 +221,16 @@
               </controls:SettingsGroup>
 
               <controls:SettingsGroup
-                  Heading="Isolation"
-                  Description="Isolation runs this workspace inside its own persistent environment, separate from the host and other workspaces."
+                  Heading="{x:Static v:WorkspacesText.EditorIsolationHeading}"
+                  Description="{x:Static v:WorkspacesText.EditorIsolationDescription}"
                   ControlWidth="300">
                 <controls:SettingRow
-                    Label="Isolate workspace"
-                    Description="This workspace runs in its own Linux environment that keeps what you install. Its panels, connections, and terminals run there and reach the network from there.">
+                    Label="{x:Static v:WorkspacesText.EditorIsolateLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorIsolateDescription}">
                   <ToggleSwitch
                       IsChecked="{Binding IsIsolated, Mode=TwoWay}"
                       IsEnabled="{Binding CanToggleIsolation}"
-                      AutomationProperties.Name="Isolate workspace" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorIsolateLabel}" />
                 </controls:SettingRow>
                 <controls:SettingRow
                     Label="{Binding IsolationRuntimeRequirementLabel}"
@@ -243,33 +245,33 @@
                       AutomationProperties.Name="{Binding InstallIsolationRuntimeAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Runtime image"
+                    Label="{x:Static v:WorkspacesText.EditorRuntimeImageLabel}"
                     Description="{Binding IsolationImageDescription}"
                     IsVisible="{Binding IsIsolated}">
                   <TextBox
                       HorizontalAlignment="Stretch"
                       FontFamily="{DynamicResource ShellDataFontFamily}"
                       Text="{Binding IsolationImageReference, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace environment image" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorRuntimeImageAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Recreate environment"
-                    Description="Start again from the image above. Everything installed or saved only inside the environment is removed; your folders on this computer are not."
+                    Label="{x:Static v:WorkspacesText.EditorRecreateLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorRecreateDescription}"
                     IsVisible="{Binding IsIsolated}">
                   <Button
                       HorizontalAlignment="Right"
                       Classes="SecondaryButton"
                       Click="OnRecreateWorkspaceIsolationClick"
-                      Content="Recreate Environment…"
+                      Content="{x:Static v:WorkspacesText.EditorRecreateButton}"
                       IsEnabled="{Binding CanRecreateIsolationEnvironment}"
-                      AutomationProperties.Name="Recreate workspace environment" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorRecreateAccessibleName}" />
                 </controls:SettingRow>
                 <!-- A list of editable rows is not a control that fits beside its
                      label. Stacked, each mount gets one line: where it comes from,
                      where it lands, and what the environment may do to it. -->
                 <controls:SettingRow
-                    Label="Shared folders"
-                    Description="Only these folders on this computer are visible inside the environment, each at the path you give it. Saving changes here restarts an open workspace after asking."
+                    Label="{x:Static v:WorkspacesText.EditorSharedFoldersLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorSharedFoldersDescription}"
                     IsStacked="True"
                     IsVisible="{Binding IsIsolated}">
                   <!-- The folders are the row's own lines, not a box inside the
@@ -306,9 +308,9 @@
                                     x:Name="HostPathField"
                                     Classes="ElidedPath"
                                     Text="{Binding HostPath, Mode=TwoWay}"
-                                    PlaceholderText="Folder on this computer, such as /Users/me/projects"
+                                    PlaceholderText="{x:Static v:WorkspacesText.EditorHostFolderWatermark}"
                                     ToolTip.Tip="{Binding HostPath}"
-                                    AutomationProperties.Name="Host folder" />
+                                    AutomationProperties.Name="{x:Static v:WorkspacesText.EditorHostFolderAccessibleName}" />
                                 <TextBlock
                                     Classes="Path"
                                     Margin="{Binding #HostPathField.Padding}"
@@ -322,8 +324,8 @@
                                   Grid.Column="1"
                                   Classes="IconButton"
                                   Click="OnBrowseIsolationMountHostPathClick"
-                                  ToolTip.Tip="Choose a host folder"
-                                  AutomationProperties.Name="Choose a host folder">
+                                  ToolTip.Tip="{x:Static v:WorkspacesText.EditorChooseHostFolder}"
+                                  AutomationProperties.Name="{x:Static v:WorkspacesText.EditorChooseHostFolder}">
                                 <icons:SymbolIcon Symbol="FolderOpen" FontSize="{DynamicResource ShellIconSizeSm}" />
                               </Button>
                               <icons:SymbolIcon
@@ -335,21 +337,21 @@
                               <TextBox
                                   Grid.Column="3"
                                   Text="{Binding GuestPath, Mode=TwoWay}"
-                                  PlaceholderText="Path inside, such as /workspace"
-                                  AutomationProperties.Name="Path inside the environment" />
+                                  PlaceholderText="{x:Static v:WorkspacesText.EditorGuestPathWatermark}"
+                                  AutomationProperties.Name="{x:Static v:WorkspacesText.EditorGuestPathAccessibleName}" />
                               <controls:SegmentedControl
                                   Grid.Column="4"
                                   HorizontalAlignment="Stretch"
                                   SelectedIndex="{Binding IsReadWrite, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
-                                  AutomationProperties.Name="Access to the host folder">
-                                <RadioButton Content="Read-Only" AutomationProperties.Name="Mount host path read only" />
-                                <RadioButton Content="Read &amp; Write" AutomationProperties.Name="Mount host path read and write" />
+                                  AutomationProperties.Name="{x:Static v:WorkspacesText.EditorMountAccessAccessibleName}">
+                                <RadioButton Content="{x:Static v:WorkspacesText.EditorMountReadOnly}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorMountReadOnlyAccessibleName}" />
+                                <RadioButton Content="{x:Static v:WorkspacesText.EditorMountReadWrite}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorMountReadWriteAccessibleName}" />
                               </controls:SegmentedControl>
                               <Button
                                   Grid.Column="5"
                                   Classes="SecondaryButton"
                                   Click="OnRemoveIsolationMountClick"
-                                  ToolTip.Tip="Remove this shared folder"
+                                  ToolTip.Tip="{x:Static v:WorkspacesText.EditorRemoveSharedFolderTooltip}"
                                   AutomationProperties.Name="{Binding RemoveAccessibleName}">
                                 <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                               </Button>
@@ -360,22 +362,22 @@
                       <TextBlock
                           Classes="Muted"
                           FontSize="{DynamicResource ShellSecondaryFontSize}"
-                          Text="No folders are shared. The environment keeps its files to itself until you add one."
+                          Text="{x:Static v:WorkspacesText.EditorNoSharedFolders}"
                           TextWrapping="Wrap"
                           IsVisible="{Binding HasNoIsolationMounts}" />
                       <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
                         <Button
                             Classes="SecondaryButton"
                             Click="OnAddIsolationMountClick"
-                            Content="Add Folder"
+                            Content="{x:Static v:WorkspacesText.EditorAddFolderButton}"
                             IsEnabled="{Binding CanAddIsolationMount}"
-                            AutomationProperties.Name="Add a shared folder" />
+                            AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAddFolderAccessibleName}" />
                         <TextBlock
                             Grid.Column="1"
                             VerticalAlignment="Center"
                             Classes="Muted"
                             FontSize="{DynamicResource ShellSecondaryFontSize}"
-                            Text="Read &amp; Write lets programs in the environment change those files."
+                            Text="{x:Static v:WorkspacesText.EditorReadWriteNote}"
                             TextWrapping="Wrap" />
                       </Grid>
                   </StackPanel>
@@ -392,13 +394,13 @@
                    rows in the plate, and adding one the plate's last row. -->
               <controls:SettingsGroup
                   x:Name="TabsGroup"
-                  Heading="Tabs"
-                  Description="Each tab opens a saved connection or screen, or one created just for this workspace. They open in this order.">
+                  Heading="{x:Static v:WorkspacesText.EditorTabsTab}"
+                  Description="{x:Static v:WorkspacesText.EditorTabsDescription}">
                 <TextBlock
                     Margin="{DynamicResource ShellSettingsRowPadding}"
                     Classes="Muted"
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
-                    Text="This workspace opens empty. Add a connection or a screen below."
+                    Text="{x:Static v:WorkspacesText.EditorNoTabs}"
                     IsVisible="{Binding HasNoEntries}" />
 
                 <ListBox
@@ -408,7 +410,7 @@
                     BorderThickness="0"
                     ItemsSource="{Binding Entries}"
                     SelectionChanged="OnEntrySelectionChanged"
-                    AutomationProperties.Name="Workspace tabs">
+                    AutomationProperties.Name="{x:Static v:WorkspacesText.EditorTabsListName}">
                   <ListBox.ItemTemplate>
                     <DataTemplate x:DataType="vm:WorkspaceEntryEditorViewModel">
                       <controls:ListItem
@@ -423,8 +425,8 @@
                                 PointerPressed="OnEntryDragHandlePressed"
                                 PointerMoved="OnEntryDragHandleMoved"
                                 PointerReleased="OnEntryDragHandleReleased"
-                                ToolTip.Tip="Drag to reorder"
-                                AutomationProperties.Name="Reorder this tab">
+                                ToolTip.Tip="{x:Static v:WorkspacesText.EditorDragToReorderTooltip}"
+                                AutomationProperties.Name="{x:Static v:WorkspacesText.EditorReorderTabAccessibleName}">
                               <icons:SymbolIcon VerticalAlignment="Center" Symbol="ReOrderDotsVertical" FontSize="{DynamicResource ShellIconSizeSm}" Foreground="{DynamicResource ShellMutedBrush}" />
                             </Border>
                             <controls:IdentityTile
@@ -459,8 +461,8 @@
                             <Button
                                 Classes="IconButton"
                                 Click="OnRemoveEntryClick"
-                                ToolTip.Tip="Remove from this workspace"
-                                AutomationProperties.Name="Remove this tab from the workspace">
+                                ToolTip.Tip="{x:Static v:WorkspacesText.EditorRemoveTabTooltip}"
+                                AutomationProperties.Name="{x:Static v:WorkspacesText.EditorRemoveTabAccessibleName}">
                               <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
                             </Button>
                           </StackPanel>
@@ -477,10 +479,10 @@
                       x:Name="AddTabButton"
                       Classes="SecondaryButton"
                       Click="OnAddTabClick"
-                      AutomationProperties.Name="Add a tab to this workspace">
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAddTabAccessibleName}">
                     <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                       <icons:SymbolIcon VerticalAlignment="Center" Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
-                      <TextBlock VerticalAlignment="Center" Text="Add Tab…" />
+                      <TextBlock VerticalAlignment="Center" Text="{x:Static v:WorkspacesText.EditorAddTabButton}" />
                     </StackPanel>
                   </Button>
                   <TextBlock
@@ -488,7 +490,7 @@
                       VerticalAlignment="Center"
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="A saved connection or screen, or a screen that belongs only to this workspace."
+                      Text="{x:Static v:WorkspacesText.EditorAddTabHint}"
                       TextWrapping="Wrap" />
                 </Grid>
               </controls:SettingsGroup>
@@ -496,7 +498,7 @@
               <controls:Callout
                   Tone="Notice"
                   Glyph="Warning"
-                  Text="{Binding MissingReferenceCount, Converter={x:Static views:CountLabel.Tabs}, StringFormat='Choose a replacement for what’s missing in {0}. Select each tab marked with a warning to fix it.'}"
+                  Text="{Binding MissingReferenceCount, Converter={x:Static converters:WorkspacesTextConverters.MissingReferences}}"
                   IsVisible="{Binding HasMissingReferences}" />
 
               <TextBlock
@@ -504,7 +506,7 @@
                   Margin="{DynamicResource ShellSettingsHeadingTextInset}"
                   Classes="Muted"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="Select a tab above to set its name, what it opens, and its panels."
+                  Text="{x:Static v:WorkspacesText.EditorNoTabSelected}"
                   IsVisible="False" />
 
               <!-- The selected tab's own settings. Below the list rather than
@@ -524,31 +526,31 @@
                     </Grid>
 
                     <controls:LabeledField
-                        Label="Tab name in this workspace"
+                        Label="{x:Static v:WorkspacesText.EditorTabNameLabel}"
                         IsVisible="{Binding CanEditAlias}">
-                      <TextBox Text="{Binding Alias, Mode=TwoWay}" PlaceholderText="Optional label used only in this workspace" />
+                      <TextBox Text="{Binding Alias, Mode=TwoWay}" PlaceholderText="{x:Static v:WorkspacesText.EditorTabNameWatermark}" />
                     </controls:LabeledField>
 
                     <controls:LabeledField
-                        Label="Connection"
-                        Hint="Choose any available connection to repair a missing reference."
+                        Label="{x:Static v:CommonText.Connection}"
+                        Hint="{x:Static v:WorkspacesText.EditorEntryConnectionHint}"
                         IsVisible="{Binding IsConnection}">
                       <ComboBox
                           x:Name="EntryConnectionPicker"
                           SelectedItem="{Binding SelectedConnection, Mode=TwoWay}"
-                          AutomationProperties.Name="Workspace entry connection">
+                          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorEntryConnectionAccessibleName}">
                         <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:ScreenConnectionOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                       </ComboBox>
                     </controls:LabeledField>
 
                     <controls:LabeledField
-                        Label="Saved screen"
-                        Hint="The linked screen stays reusable; future screen edits apply when this workspace opens."
+                        Label="{x:Static v:WorkspacesText.EditorSavedScreenLabel}"
+                        Hint="{x:Static v:WorkspacesText.EditorSavedScreenHint}"
                         IsVisible="{Binding IsSavedScreen}">
                       <ComboBox
                           x:Name="EntryScreenPicker"
                           SelectedItem="{Binding SelectedScreen, Mode=TwoWay}"
-                          AutomationProperties.Name="Workspace entry saved screen">
+                          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorSavedScreenAccessibleName}">
                         <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:WorkspaceScreenOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                       </ComboBox>
                     </controls:LabeledField>
@@ -559,15 +561,15 @@
                   <StackPanel x:DataType="vm:WorkspaceTabEditorViewModel" DataContext="{Binding Tab}" Spacing="{DynamicResource ShellSpaceMd}">
                     <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                       <components:SectionHeader
-                          Heading="Workspace-only screen"
-                          Description="This screen belongs to the workspace. Nothing else opens it." />
-                      <TextBlock Grid.Column="1" Foreground="{DynamicResource ShellDangerBrush}" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasMissingDefinition}" Text="Repair required" />
+                          Heading="{x:Static v:WorkspacesText.EditorOwnScreenHeading}"
+                          Description="{x:Static v:WorkspacesText.EditorOwnScreenDescription}" />
+                      <TextBlock Grid.Column="1" Foreground="{DynamicResource ShellDangerBrush}" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasMissingDefinition}" Text="{x:Static v:WorkspacesText.EditorRepairRequired}" />
                     </Grid>
                     <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                      <controls:LabeledField Label="Screen name">
+                      <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorScreenNameLabel}">
                         <TextBox Text="{Binding Name, Mode=TwoWay}" />
                       </controls:LabeledField>
-                      <controls:LabeledField Grid.Column="1" Label="Layout">
+                      <controls:LabeledField Grid.Column="1" Label="{x:Static v:WorkspacesText.EditorLayoutLabel}">
                         <ComboBox ItemsSource="{Binding LayoutOptions}" SelectedItem="{Binding SelectedLayout, Mode=TwoWay}">
                           <ComboBox.ItemTemplate><DataTemplate x:DataType="vm:WorkspaceLayoutOption"><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                         </ComboBox>
@@ -575,17 +577,17 @@
                     </Grid>
 
                     <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                      <components:SectionHeader VerticalAlignment="Center" Heading="Panels" />
+                      <components:SectionHeader VerticalAlignment="Center" Heading="{x:Static v:WorkspacesText.EditorPanelsHeading}" />
                       <WrapPanel Grid.Column="1" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}">
-                        <Button Classes="SecondaryButton" Click="OnAddTerminalPanelClick" Content="Add Terminal" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddFilePanelClick" Content="Add Files" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddBrowserPanelClick" Content="Add Browser" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddStatisticsPanelClick" Content="Add Statistics" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddProcessMonitorPanelClick" Content="Add Processes" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddDatabasePanelClick" Content="Add Database" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddDockerPanelClick" Content="Add Docker" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddKubernetesPanelClick" Content="Add Kubernetes" IsEnabled="{Binding CanAddPanel}" />
-                        <Button Classes="SecondaryButton" Click="OnAddGitPanelClick" Content="Add Git" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddTerminalPanelClick" Content="{x:Static v:WorkspacesText.EditorAddTerminal}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddFilePanelClick" Content="{x:Static v:WorkspacesText.EditorAddFiles}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddBrowserPanelClick" Content="{x:Static v:WorkspacesText.EditorAddBrowser}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddStatisticsPanelClick" Content="{x:Static v:WorkspacesText.EditorAddStatistics}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddProcessMonitorPanelClick" Content="{x:Static v:WorkspacesText.EditorAddProcesses}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddDatabasePanelClick" Content="{x:Static v:WorkspacesText.EditorAddDatabase}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddDockerPanelClick" Content="{x:Static v:WorkspacesText.EditorAddDocker}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddKubernetesPanelClick" Content="{x:Static v:WorkspacesText.EditorAddKubernetes}" IsEnabled="{Binding CanAddPanel}" />
+                        <Button Classes="SecondaryButton" Click="OnAddGitPanelClick" Content="{x:Static v:WorkspacesText.EditorAddGit}" IsEnabled="{Binding CanAddPanel}" />
                       </WrapPanel>
                     </Grid>
 
@@ -601,78 +603,78 @@
                                   <TextBlock Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Id.Value}" />
                                 </StackPanel>
                                 <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-                                  <Button Classes="IconButton" Click="OnMovePanelEarlierClick" ToolTip.Tip="Move panel earlier" AutomationProperties.Name="Move panel earlier"><icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
-                                  <Button Classes="IconButton" Click="OnMovePanelLaterClick" ToolTip.Tip="Move panel later" AutomationProperties.Name="Move panel later"><icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
-                                  <Button Classes="IconButton" Click="OnRemovePanelClick" ToolTip.Tip="Remove panel" AutomationProperties.Name="Remove panel"><icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                                  <Button Classes="IconButton" Click="OnMovePanelEarlierClick" ToolTip.Tip="{x:Static v:WorkspacesText.EditorMovePanelEarlier}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorMovePanelEarlier}"><icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                                  <Button Classes="IconButton" Click="OnMovePanelLaterClick" ToolTip.Tip="{x:Static v:WorkspacesText.EditorMovePanelLater}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorMovePanelLater}"><icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                                  <Button Classes="IconButton" Click="OnRemovePanelClick" ToolTip.Tip="{x:Static v:WorkspacesText.EditorRemovePanel}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorRemovePanel}"><icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
                                 </StackPanel>
                               </Grid>
 
                               <controls:Callout
                                   Tone="Notice"
                                   ShowsGlyph="False"
-                                  Text="Choose an available slot and what the panel opens before saving."
+                                  Text="{x:Static v:WorkspacesText.EditorPanelIncomplete}"
                                   IsVisible="{Binding HasMissingDefinition}" />
 
                               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                                <controls:LabeledField Label="Title">
+                                <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorPanelTitleLabel}">
                                   <TextBox Text="{Binding Title, Mode=TwoWay}" />
                                 </controls:LabeledField>
-                                <controls:LabeledField Grid.Column="1" Label="Layout slot">
+                                <controls:LabeledField Grid.Column="1" Label="{x:Static v:WorkspacesText.EditorLayoutSlotLabel}">
                                   <ComboBox ItemsSource="{Binding SlotOptions}" SelectedItem="{Binding SelectedSlot, Mode=TwoWay}">
                                     <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                                   </ComboBox>
                                 </controls:LabeledField>
                               </Grid>
 
-                              <controls:LabeledField Label="Connection" IsVisible="{Binding SupportsConnection}">
+                              <controls:LabeledField Label="{x:Static v:CommonText.Connection}" IsVisible="{Binding SupportsConnection}">
                                 <ComboBox ItemsSource="{Binding ApplicableConnectionOptions}" SelectedItem="{Binding SelectedConnection, Mode=TwoWay}">
                                   <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                                 </ComboBox>
                               </controls:LabeledField>
 
-                              <controls:LabeledField Label="File provider" IsVisible="{Binding IsFileViewer}">
+                              <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorFileProviderLabel}" IsVisible="{Binding IsFileViewer}">
                                 <ComboBox ItemsSource="{Binding FileProviderOptions}" SelectedItem="{Binding SelectedFileProvider, Mode=TwoWay}">
                                   <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                                 </ComboBox>
                               </controls:LabeledField>
 
-                              <controls:LabeledField Label="Kubernetes connection" IsVisible="{Binding IsKubernetes}">
-                                <ComboBox ItemsSource="{Binding KubernetesOptions}" SelectedItem="{Binding SelectedKubernetes, Mode=TwoWay}" AutomationProperties.Name="Kubernetes connection">
+                              <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorKubernetesConnectionLabel}" IsVisible="{Binding IsKubernetes}">
+                                <ComboBox ItemsSource="{Binding KubernetesOptions}" SelectedItem="{Binding SelectedKubernetes, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorKubernetesConnectionLabel}">
                                   <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                                 </ComboBox>
                               </controls:LabeledField>
-                              <controls:LabeledField Label="Namespace" IsVisible="{Binding IsKubernetes}">
-                                <TextBox Text="{Binding KubernetesNamespace, Mode=TwoWay}" PlaceholderText="All permitted namespaces" AutomationProperties.Name="Kubernetes namespace" />
+                              <controls:LabeledField Label="{x:Static v:CommonText.Namespace}" IsVisible="{Binding IsKubernetes}">
+                                <TextBox Text="{Binding KubernetesNamespace, Mode=TwoWay}" PlaceholderText="{x:Static v:WorkspacesText.EditorNamespaceWatermark}" AutomationProperties.Name="{x:Static v:WorkspacesText.EditorKubernetesNamespaceAccessibleName}" />
                               </controls:LabeledField>
 
-                              <controls:LabeledField Label="Startup location" IsVisible="{Binding SupportsLocation}">
-                                <TextBox Text="{Binding StartupLocation, Mode=TwoWay}" PlaceholderText="Optional working directory or URL" />
+                              <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorStartupLocationLabel}" IsVisible="{Binding SupportsLocation}">
+                                <TextBox Text="{Binding StartupLocation, Mode=TwoWay}" PlaceholderText="{x:Static v:WorkspacesText.EditorStartupLocationWatermark}" />
                               </controls:LabeledField>
 
                               <Grid
                                   ColumnDefinitions="*,Auto"
                                   ColumnSpacing="{DynamicResource ShellSpaceMd}"
                                   IsVisible="{Binding IsTerminal}">
-                                <controls:LabeledField Label="Startup commands">
+                                <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorStartupCommandsLabel}">
                                   <TextBox
                                       MinHeight="76"
                                       AcceptsReturn="True"
                                       Text="{Binding StartupCommands, Mode=TwoWay}"
                                       TextWrapping="NoWrap"
-                                      PlaceholderText="One command per line"
-                                      AutomationProperties.Name="{Binding KindLabel, StringFormat=Startup commands for the {0} panel}" />
+                                      PlaceholderText="{x:Static v:WorkspacesText.EditorStartupCommandsWatermark}"
+                                      AutomationProperties.Name="{Binding KindLabel, Converter={x:Static converters:WorkspacesTextConverters.StartupCommands}}" />
                                 </controls:LabeledField>
                                 <controls:LabeledField
                                     Grid.Column="1"
                                     MinWidth="260"
-                                    Label="On delivery failure"
-                                    Hint="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
+                                    Label="{x:Static v:WorkspacesText.EditorDeliveryFailureLabel}"
+                                    Hint="{x:Static v:WorkspacesText.EditorDeliveryFailureHint}">
                                   <ComboBox
                                       MinWidth="260"
                                       ItemsSource="{Binding DeliveryFailurePolicyOptions}"
                                       SelectedItem="{Binding SelectedDeliveryFailurePolicy, Mode=TwoWay}"
-                                      AutomationProperties.Name="{Binding KindLabel, StringFormat=On delivery failure for the {0} panel}"
-                                      AutomationProperties.HelpText="What happens when a startup command can’t be delivered to the running terminal, or its delivery isn’t confirmed. A command’s own exit status doesn’t count.">
+                                      AutomationProperties.Name="{Binding KindLabel, Converter={x:Static converters:WorkspacesTextConverters.DeliveryFailure}}"
+                                      AutomationProperties.HelpText="{x:Static v:WorkspacesText.EditorDeliveryFailureHint}">
                                     <ComboBox.ItemTemplate>
                                       <DataTemplate>
                                         <TextBlock Text="{Binding DisplayName}" />
@@ -690,7 +692,7 @@
                     <controls:Callout
                         Tone="Notice"
                         ShowsGlyph="False"
-                        Text="The saved layout or one of its panels is missing."
+                        Text="{x:Static v:WorkspacesText.EditorLayoutMissing}"
                         IsVisible="{Binding HasMissingDefinition}" />
                   </StackPanel>
                 </controls:SurfaceCard>
@@ -709,21 +711,21 @@
                 Spacing="{DynamicResource ShellSpaceXl}"
                 IsVisible="{Binding IsConnectionsSection}">
               <controls:SettingsGroup
-                  Heading="This workspace only"
-                  Description="Connections only this workspace lists. Each one is saved as you add or change it, separately from the other tabs.">
+                  Heading="{x:Static v:WorkspacesText.EditorThisWorkspaceOnly}"
+                  Description="{x:Static v:WorkspacesText.EditorOwnConnectionsDescription}">
                 <StackPanel>
                   <Panel>
                     <controls:StateOverlay
                         Margin="{controls:Inset Xl}"
                         Kind="Empty"
-                        Heading="Save the workspace first"
-                        Body="Once it's saved, the workspace can have connections of its own."
+                        Heading="{x:Static v:WorkspacesText.EditorSaveFirstHeading}"
+                        Body="{x:Static v:WorkspacesText.EditorSaveFirstBody}"
                         IsVisible="{Binding IsNew}" />
                     <controls:StateOverlay
                         Margin="{controls:Inset Xl}"
                         Kind="Empty"
-                        Heading="No connections of its own"
-                        Body="Add one here, or right-click a shared connection in Settings › Connections and choose Move to Workspace."
+                        Heading="{x:Static v:WorkspacesText.EditorNoOwnConnectionsHeading}"
+                        Body="{x:Static v:WorkspacesText.EditorNoOwnConnectionsBody}"
                         IsVisible="{Binding ShowNoOwnConnections}" />
                     <ListBox
                         x:Name="OwnConnectionList"
@@ -731,16 +733,16 @@
                         ItemsSource="{Binding OwnConnections}"
                         IsVisible="{Binding HasOwnConnections}"
                         DoubleTapped="OnOwnConnectionListDoubleTapped"
-                        AutomationProperties.Name="This workspace's connections">
+                        AutomationProperties.Name="{x:Static v:WorkspacesText.EditorOwnConnectionsListName}">
                       <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
                           <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Classes="MiddleTruncatedDetail" Title="{Binding Name}" Detail="{Binding AvailabilityDetail}">
                             <controls:ListItem.ContextMenu>
                               <ContextMenu>
-                                <MenuItem Header="Edit…" Click="OnEditOwnConnectionClick" />
-                                <MenuItem Header="Share with All Workspaces" Click="OnShareOwnConnectionClick" />
+                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditOwnConnectionClick" />
+                                <MenuItem Header="{x:Static v:WorkspacesText.EditorShareWithAll}" Click="OnShareOwnConnectionClick" />
                                 <Separator />
-                                <MenuItem Header="Delete" Click="OnDeleteOwnConnectionClick" />
+                                <MenuItem Header="{x:Static v:CommonText.Delete}" Click="OnDeleteOwnConnectionClick" />
                               </ContextMenu>
                             </controls:ListItem.ContextMenu>
                             <controls:ListItem.Leading>
@@ -749,7 +751,7 @@
                             <controls:ListItem.Trailing>
                               <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
                                 <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
-                                <Button Classes="SecondaryButton" Click="OnEditOwnConnectionClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit connection {0}}" />
+                                <Button Classes="SecondaryButton" Click="OnEditOwnConnectionClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditConnection}}" />
                               </StackPanel>
                             </controls:ListItem.Trailing>
                           </controls:ListItem>
@@ -763,8 +765,8 @@
                           x:Name="AddOwnConnectionButton"
                           Classes="IconButton"
                           Click="OnAddOwnConnectionClick"
-                          ToolTip.Tip="Add connection…"
-                          AutomationProperties.Name="Add Connection to This Workspace…">
+                          ToolTip.Tip="{x:Static v:WorkspacesText.EditorAddConnectionTooltip}"
+                          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAddConnectionAccessibleName}">
                         <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                       <!-- Deletes at once and leaves Undo, so no "…". -->
@@ -773,8 +775,8 @@
                           Classes="IconButton"
                           Click="OnDeleteOwnConnectionClick"
                           IsEnabled="False"
-                          ToolTip.Tip="Delete connection"
-                          AutomationProperties.Name="Delete selected connection">
+                          ToolTip.Tip="{x:Static v:WorkspacesText.EditorDeleteConnectionTooltip}"
+                          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorDeleteConnectionAccessibleName}">
                         <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </StackPanel>
@@ -786,23 +788,23 @@
                    or route they are for; here they are renamed, replaced and
                    deleted, as Security & Secrets does for the shared ones. -->
               <controls:SettingsGroup
-                  Heading="Credentials"
-                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Stored in {0} for this workspace’s own connections and routes.'}"
+                  Heading="{x:Static v:WorkspacesText.EditorCredentialsHeading}"
+                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:WorkspacesTextConverters.CredentialsDescription}}"
                   IsVisible="{Binding HasOwnCredentials}">
                 <StackPanel>
                   <ListBox
                       x:Name="OwnCredentialList"
                       Classes="Rows Separated"
                       ItemsSource="{Binding OwnCredentials}"
-                      AutomationProperties.Name="This workspace's credentials">
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorOwnCredentialsListName}">
                     <ListBox.ItemTemplate>
                       <DataTemplate x:DataType="vm:SecretMetadataViewModel">
                         <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Classes="MiddleTruncatedDetail" Title="{Binding Label}" Detail="{Binding Dependencies}">
                           <controls:ListItem.ContextMenu>
                             <ContextMenu>
-                              <MenuItem Header="Edit…" Click="OnEditOwnCredentialClick" />
+                              <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditOwnCredentialClick" />
                               <Separator />
-                              <MenuItem Header="Delete…" Click="OnDeleteOwnCredentialClick" />
+                              <MenuItem Header="{x:Static v:WorkspacesText.EditorDeleteEllipsis}" Click="OnDeleteOwnCredentialClick" />
                             </ContextMenu>
                           </controls:ListItem.ContextMenu>
                           <controls:ListItem.Leading>
@@ -811,7 +813,7 @@
                           <controls:ListItem.Trailing>
                             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
                               <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
-                              <Button Classes="SecondaryButton" Click="OnEditOwnCredentialClick" Content="Edit…" AutomationProperties.Name="{Binding Label, StringFormat={}Edit credential {0}}" />
+                              <Button Classes="SecondaryButton" Click="OnEditOwnCredentialClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Label, Converter={x:Static converters:SettingsTextConverters.EditCredential}}" />
                             </StackPanel>
                           </controls:ListItem.Trailing>
                         </controls:ListItem>
@@ -825,24 +827,24 @@
                         Classes="IconButton"
                         Click="OnDeleteOwnCredentialClick"
                         IsEnabled="False"
-                        ToolTip.Tip="Delete credential…"
-                        AutomationProperties.Name="Delete selected credential">
+                        ToolTip.Tip="{x:Static v:WorkspacesText.EditorDeleteCredentialTooltip}"
+                        AutomationProperties.Name="{x:Static v:WorkspacesText.EditorDeleteCredentialAccessibleName}">
                       <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                     </Button>
                   </Border>
                 </StackPanel>
               </controls:SettingsGroup>
-              <controls:SettingsGroup Heading="Shared by all workspaces">
+              <controls:SettingsGroup Heading="{x:Static v:WorkspacesText.EditorSharedByAllHeading}">
                 <controls:SettingRow
-                    Label="Shared connections"
+                    Label="{x:Static v:WorkspacesText.EditorSharedConnectionsLabel}"
                     Description="{Binding SharedConnectionsSummary}">
                   <Button
                       x:Name="ManageSharedConnectionsButton"
                       HorizontalAlignment="Right"
                       Classes="SecondaryButton"
                       Click="OnManageSharedConnectionsClick"
-                      Content="Manage…"
-                      AutomationProperties.Name="Manage shared connections in Settings" />
+                      Content="{x:Static v:WorkspacesText.EditorManageButton}"
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorManageConnectionsAccessibleName}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
             </StackPanel>
@@ -851,32 +853,32 @@
                 Spacing="{DynamicResource ShellSpaceXl}"
                 IsVisible="{Binding IsNetworkSection}">
               <controls:SettingsGroup
-                  Heading="Network"
-                  Description="The proxy or VPN route this workspace's panels, connections, and terminals use."
+                  Heading="{x:Static v:WorkspacesText.EditorNetworkTab}"
+                  Description="{x:Static v:WorkspacesText.EditorNetworkDescription}"
                   ControlWidth="360">
                 <controls:SettingRow
-                    Label="Network settings"
+                    Label="{x:Static v:WorkspacesText.EditorNetworkSettingsLabel}"
                     Description="{Binding NetworkModeSummary}">
                   <controls:SegmentedControl
                       HorizontalAlignment="Right"
                       SelectedIndex="{Binding OverridesNetworkSettings, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
-                      AutomationProperties.Name="Network settings">
-                    <RadioButton Content="Use App Default" />
-                    <RadioButton Content="Custom" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorNetworkSettingsLabel}">
+                    <RadioButton Content="{x:Static v:WorkspacesText.EditorUseAppDefault}" />
+                    <RadioButton Content="{x:Static v:CommonText.Custom}" />
                   </controls:SegmentedControl>
                 </controls:SettingRow>
                 <!-- One choice, not a switch and a picker: Direct is the first
                      route in the list, and choosing it keeps the route used
                      before it for the title bar's Connect. -->
                 <controls:SettingRow
-                    Label="Route"
-                    Description="Direct, or one of the routes offered below. The workspace's title bar switches between them without opening settings."
+                    Label="{x:Static v:WorkspacesText.EditorRouteLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorRouteDescription}"
                     IsVisible="{Binding OverridesNetworkSettings}">
                   <ComboBox
                       HorizontalAlignment="Stretch"
                       ItemsSource="{Binding NetworkPolicy.RouteChoices}"
                       SelectedItem="{Binding NetworkPolicy.SelectedRoute, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace route">
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorRouteAccessibleName}">
                     <!-- The button shows the route's name alone, as a pop-up
                          button does; the menu says what kind each is. -->
                     <ComboBox.SelectionBoxItemTemplate>
@@ -895,20 +897,20 @@
                   </ComboBox>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Kill switch"
-                    Description="Block routed traffic if the route fails instead of connecting directly. An isolated workspace holds every program to it; other programs can ignore proxy settings."
+                    Label="{x:Static v:WorkspacesText.EditorKillSwitchLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorKillSwitchDescription}"
                     IsVisible="{Binding OverridesNetworkSettings}">
                   <ToggleSwitch
                       IsChecked="{Binding NetworkPolicy.KillSwitchEnabled, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace kill switch" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorKillSwitchAccessibleName}" />
                 </controls:SettingRow>
                 <!-- One list for both kinds of route. A route of the
                      workspace's own is its own saved thing: adding, changing
                      or deleting it takes effect at once, and only ticking it
                      is part of the draft Save stores. -->
                 <controls:SettingRow
-                    Label="Routes offered in this workspace"
-                    Description="The routes this workspace can switch between: the shared ones, and any added here for this workspace only."
+                    Label="{x:Static v:WorkspacesText.EditorOfferedRoutesLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorOfferedRoutesDescription}"
                     IsStacked="True"
                     IsVisible="{Binding OverridesNetworkSettings}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
@@ -931,27 +933,27 @@
                                    over a shared one. -->
                               <controls:ListItem.ContextMenu>
                                 <ContextMenu Opening="OnRouteMenuOpening">
-                                  <MenuItem Header="Edit…" Click="OnEditOwnRouteClick" />
-                                  <MenuItem Header="Share with All Workspaces" Click="OnShareOwnRouteClick" />
+                                  <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditOwnRouteClick" />
+                                  <MenuItem Header="{x:Static v:WorkspacesText.EditorShareWithAll}" Click="OnShareOwnRouteClick" />
                                   <Separator />
-                                  <MenuItem Header="Delete…" Click="OnDeleteOwnRouteClick" />
+                                  <MenuItem Header="{x:Static v:WorkspacesText.EditorDeleteEllipsis}" Click="OnDeleteOwnRouteClick" />
                                 </ContextMenu>
                               </controls:ListItem.ContextMenu>
                               <controls:ListItem.Leading>
                                 <CheckBox
                                     IsChecked="{Binding IsAvailable, Mode=TwoWay}"
-                                    AutomationProperties.Name="{Binding Name, StringFormat=Offer {0} in this workspace}" />
+                                    AutomationProperties.Name="{Binding Name, Converter={x:Static converters:WorkspacesTextConverters.OfferRoute}}" />
                               </controls:ListItem.Leading>
                               <controls:ListItem.Trailing>
                                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-                                  <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="This workspace only" IsVisible="{Binding IsOwn}" />
+                                  <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:WorkspacesText.EditorThisWorkspaceOnly}" IsVisible="{Binding IsOwn}" />
                                   <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding KindLabel}" />
                                   <Button
                                       Classes="SecondaryButton"
                                       Click="OnEditOwnRouteClick"
-                                      Content="Edit…"
+                                      Content="{x:Static v:CommonText.EditEllipsis}"
                                       IsVisible="{Binding IsOwn}"
-                                      AutomationProperties.Name="{Binding Name, StringFormat={}Edit route {0}}" />
+                                      AutomationProperties.Name="{Binding Name, Converter={x:Static converters:WorkspacesTextConverters.EditRoute}}" />
                                 </StackPanel>
                               </controls:ListItem.Trailing>
                             </controls:ListItem>
@@ -961,11 +963,11 @@
                     <controls:Callout
                         Tone="Notice"
                         ShowsGlyph="False"
-                        Text="No routes are saved yet."
+                        Text="{x:Static v:WorkspacesText.EditorNoRoutes}"
                         IsVisible="{Binding NetworkPolicy.HasNoConnections}" />
                     <controls:Callout
                         Classes="Warning"
-                        Text="Deselect the missing routes before saving this workspace."
+                        Text="{x:Static v:WorkspacesText.EditorMissingRoutes}"
                         IsVisible="{Binding NetworkPolicy.HasMissingConnections}" />
                     <!-- A route added here belongs to this workspace; the
                          shared ones are added and edited on their page, one
@@ -975,22 +977,22 @@
                           x:Name="AddOwnRouteButton"
                           Classes="TextButton Accent"
                           Click="OnAddOwnRouteClick"
-                          Content="Add Route to This Workspace…"
+                          Content="{x:Static v:WorkspacesText.EditorAddRouteButton}"
                           IsVisible="{Binding CanHaveOwnRoutes}"
-                          AutomationProperties.Name="Add a route for this workspace only" />
+                          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAddRouteAccessibleName}" />
                       <Button
                           x:Name="ManageRoutesButton"
                           Classes="TextButton Accent"
                           Click="OnManageRoutesClick"
-                          Content="Manage Shared Routes…"
-                          AutomationProperties.Name="Manage shared routes in Networking settings" />
+                          Content="{x:Static v:WorkspacesText.EditorManageRoutesButton}"
+                          AutomationProperties.Name="{x:Static v:WorkspacesText.EditorManageRoutesAccessibleName}" />
                     </StackPanel>
                   </StackPanel>
                 </controls:SettingRow>
                 <!-- Following the default, the way to change it is one click
                      away rather than a page to go and find. -->
                 <controls:SettingRow
-                    Label="Default route"
+                    Label="{x:Static v:WorkspacesText.EditorDefaultRouteLabel}"
                     Description="{Binding InheritedNetworkSummary}"
                     IsVisible="{Binding !OverridesNetworkSettings}">
                   <Button
@@ -998,8 +1000,8 @@
                       HorizontalAlignment="Right"
                       Classes="SecondaryButton"
                       Click="OnManageRoutesClick"
-                      Content="Change Default…"
-                      AutomationProperties.Name="Change the default route in Networking settings" />
+                      Content="{x:Static v:WorkspacesText.EditorChangeDefaultButton}"
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorChangeDefaultRouteAccessibleName}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
             </StackPanel>
@@ -1014,36 +1016,36 @@
                    control at the trailing edge, and the workspace's own rows
                    shown only while it has settings of its own. -->
               <controls:SettingsGroup
-                  Heading="AI"
-                  Description="The provider, model, instructions, and tool permissions the agent uses in this workspace.">
+                  Heading="{x:Static v:WorkspacesText.EditorAiTab}"
+                  Description="{x:Static v:WorkspacesText.EditorAiDescription}">
                 <!-- An option, not the section's master: a switch at the
                      row's trailing edge with its label on the left, as every
                      on/off setting in the editor and in Settings is drawn. -->
                 <controls:SettingRow
-                    Label="Run the AI agent in the workspace environment"
-                    Description="When this is on, the provider is reached through this workspace’s route, and providers available only on this computer can’t be chosen. When it’s off, the provider is reached over this computer’s network."
+                    Label="{x:Static v:WorkspacesText.EditorAgentInEnvironmentLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorAgentInEnvironmentDescription}"
                     IsVisible="{Binding IsIsolated}">
                   <ToggleSwitch
                       IsChecked="{CompiledBinding RunAgentInIsolation, Mode=TwoWay}"
-                      AutomationProperties.Name="Run the AI agent in the workspace environment" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAgentInEnvironmentLabel}" />
                 </controls:SettingRow>
                 <!-- The same choice, in the same words, as the Network tab:
                      follow the app default, or keep settings of its own. -->
                 <controls:SettingRow
-                    Label="AI settings"
+                    Label="{x:Static v:WorkspacesText.EditorAiSettingsLabel}"
                     Description="{Binding AiModeSummary}">
                   <controls:SegmentedControl
                       HorizontalAlignment="Right"
                       SelectedIndex="{Binding AgentPolicy.IsEnabled, Mode=TwoWay, Converter={x:Static controls:SegmentedControl.SecondWhenTrue}}"
-                      AutomationProperties.Name="AI settings">
-                    <RadioButton Content="Use App Default" />
-                    <RadioButton Content="Custom" />
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorAiSettingsLabel}">
+                    <RadioButton Content="{x:Static v:WorkspacesText.EditorUseAppDefault}" />
+                    <RadioButton Content="{x:Static v:CommonText.Custom}" />
                   </controls:SegmentedControl>
                 </controls:SettingRow>
                 <!-- Following the default, the row says what it is and leads
                      to where it is changed. -->
                 <controls:SettingRow
-                    Label="Default provider and model"
+                    Label="{x:Static v:WorkspacesText.EditorDefaultProviderLabel}"
                     Description="{Binding InheritedAiSummary}"
                     IsVisible="{Binding !AgentPolicy.IsEnabled}">
                   <Button
@@ -1051,16 +1053,16 @@
                       HorizontalAlignment="Right"
                       Classes="SecondaryButton"
                       Click="OnAiSettingsClick"
-                      Content="Change Default…"
-                      AutomationProperties.Name="Change the default in AI settings" />
+                      Content="{x:Static v:WorkspacesText.EditorChangeDefaultButton}"
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorChangeDefaultAiAccessibleName}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Provider profile" IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
+                <controls:SettingRow Label="{x:Static v:WorkspacesText.EditorProviderProfileLabel}" IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
                         IsVisible="{Binding AgentPolicy.HasMultipleProviderOptions}"
                         ItemsSource="{Binding AgentPolicy.ProviderOptions}"
                         SelectedItem="{Binding AgentPolicy.SelectedProvider, Mode=TwoWay}"
-                        AutomationProperties.Name="Workspace AI provider profile">
+                        AutomationProperties.Name="{x:Static v:WorkspacesText.EditorProviderProfileAccessibleName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                       </ComboBox.ItemTemplate>
@@ -1074,16 +1076,16 @@
                         VerticalAlignment="Center"
                         Classes="Muted"
                         IsVisible="{Binding !AgentPolicy.HasProviderOptions}"
-                        Text="None set up in AI settings" />
+                        Text="{x:Static v:WorkspacesText.EditorNoProviders}" />
                   </Panel>
                 </controls:SettingRow>
-                <controls:SettingRow Label="Model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
+                <controls:SettingRow Label="{x:Static v:WorkspacesText.EditorModelLabel}" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
                         IsVisible="{Binding AgentPolicy.HasMultipleModelOptions}"
                         ItemsSource="{Binding AgentPolicy.ModelOptions}"
                         SelectedItem="{Binding AgentPolicy.SelectedModel, Mode=TwoWay}"
-                        AutomationProperties.Name="Workspace AI model">
+                        AutomationProperties.Name="{x:Static v:WorkspacesText.EditorModelAccessibleName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                       </ComboBox.ItemTemplate>
@@ -1095,23 +1097,23 @@
                         Text="{Binding AgentPolicy.SelectedModel.DisplayName}" />
                   </Panel>
                 </controls:SettingRow>
-                <controls:SettingRow Label="Compaction model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
+                <controls:SettingRow Label="{x:Static v:WorkspacesText.EditorCompactionModelLabel}" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
                   <ComboBox
                       ItemsSource="{Binding AgentPolicy.AgentTaskModelOptions}"
                       SelectedItem="{Binding AgentPolicy.SelectedCompactionModel, Mode=TwoWay}"
-                      AutomationProperties.Name="Workspace conversation compaction model">
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorCompactionModelAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:SettingRow>
-                <controls:SettingRow Label="Title model" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
+                <controls:SettingRow Label="{x:Static v:WorkspacesText.EditorTitleModelLabel}" IsVisible="{CompiledBinding AgentPolicy.ShowsModelChoices}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
                         IsVisible="{Binding AgentPolicy.HasMultipleTitleModelOptions}"
                         ItemsSource="{Binding AgentPolicy.TitleModelOptions}"
                         SelectedItem="{Binding AgentPolicy.SelectedTitleModel, Mode=TwoWay}"
-                        AutomationProperties.Name="Workspace conversation title model">
+                        AutomationProperties.Name="{x:Static v:WorkspacesText.EditorTitleModelAccessibleName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                       </ComboBox.ItemTemplate>
@@ -1124,8 +1126,8 @@
                   </Panel>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Instructions"
-                    Description="Added for every tab in this workspace, unless a saved screen has instructions of its own."
+                    Label="{x:Static v:WorkspacesText.EditorInstructionsLabel}"
+                    Description="{x:Static v:WorkspacesText.EditorInstructionsDescription}"
                     IsStacked="True"
                     IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
                   <TextBox
@@ -1135,14 +1137,14 @@
                       TextWrapping="Wrap"
                       VerticalContentAlignment="Top"
                       Text="{Binding AgentPolicy.SystemPrompt, Mode=TwoWay}"
-                      PlaceholderText="Leave empty to use the app's instructions."
-                      AutomationProperties.Name="Workspace agent system prompt" />
+                      PlaceholderText="{x:Static v:WorkspacesText.EditorInstructionsWatermark}"
+                      AutomationProperties.Name="{x:Static v:WorkspacesText.EditorInstructionsAccessibleName}" />
                 </controls:SettingRow>
                 <TextBlock
                     Margin="{DynamicResource ShellSettingsRowPadding}"
                     Foreground="{DynamicResource ShellDangerBrush}"
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
-                    Text="Choose an AI provider that’s available and turned on, and enter a model name."
+                    Text="{x:Static v:WorkspacesText.EditorAiIncomplete}"
                     TextWrapping="Wrap"
                     AutomationProperties.LiveSetting="Polite">
                   <!-- Shown only while the workspace's own settings are on
@@ -1160,7 +1162,7 @@
                    copy of the app default, so the heading says how far they
                    have moved from it and each row that has is marked. -->
               <controls:SettingsGroup
-                  Heading="Tool permissions"
+                  Heading="{x:Static v:WorkspacesText.EditorToolPermissionsHeading}"
                   Description="{Binding AgentPolicy.PermissionDifferenceSummary}"
                   IsVisible="{CompiledBinding AgentPolicy.IsEnabled}">
                 <!-- Each capability's Off, Ask, and Auto, a row apiece, with
@@ -1187,12 +1189,12 @@
                               VerticalAlignment="Center"
                               MinWidth="{controls:TextScaled 180}"
                               SelectedIndex="{Binding SelectedOptionIndex, Mode=TwoWay}"
-                              AutomationProperties.Name="{Binding DisplayName, StringFormat={}{0} permission}">
-                            <RadioButton Content="Off" />
-                            <RadioButton Content="Ask" />
+                              AutomationProperties.Name="{Binding DisplayName, Converter={x:Static converters:SettingsTextConverters.CapabilityPermission}}">
+                            <RadioButton Content="{x:Static v:CommonText.Off}" />
+                            <RadioButton Content="{x:Static v:SettingsText.AiAskButton}" />
                             <!-- Disabled, not removed, for a capability that always needs
                                  approval, so the segments of every row line up. -->
-                            <RadioButton Content="Auto" IsEnabled="{Binding OffersAuto}" />
+                            <RadioButton Content="{x:Static v:CommonText.Auto}" IsEnabled="{Binding OffersAuto}" />
                           </controls:SegmentedControl>
                         </Grid>
                       </DataTemplate>
@@ -1229,9 +1231,9 @@
             Click="OnShowProblemClick"
             Content="{CompiledBinding ShowProblemLabel}"
             IsVisible="{CompiledBinding HasProblemElsewhere}" />
-        <Button Grid.Column="3" VerticalAlignment="Center" Classes="TextButton" Click="OnResetClick" Content="Reset" IsEnabled="{CompiledBinding IsDirty}" />
-        <Button Grid.Column="4" x:Name="CancelButton" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button Grid.Column="5" x:Name="SaveButton" MinWidth="88" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveClick" Content="Save" IsEnabled="{CompiledBinding CanSave}" />
+        <Button Grid.Column="3" VerticalAlignment="Center" Classes="TextButton" Click="OnResetClick" Content="{x:Static v:CommonText.Reset}" IsEnabled="{CompiledBinding IsDirty}" />
+        <Button Grid.Column="4" x:Name="CancelButton" MinWidth="88" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button Grid.Column="5" x:Name="SaveButton" MinWidth="88" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveClick" Content="{x:Static v:CommonText.Save}" IsEnabled="{CompiledBinding CanSave}" />
       </Grid>
     </Border>
   </Grid>

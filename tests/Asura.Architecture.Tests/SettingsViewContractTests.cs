@@ -1527,7 +1527,7 @@ public sealed class SettingsViewContractTests
                 StringComparison.Ordinal));
 
     private static XDocument LoadView(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -1535,7 +1535,7 @@ public sealed class SettingsViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadComponent(string component) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -1544,7 +1544,7 @@ public sealed class SettingsViewContractTests
             $"{component}.axaml"));
 
     private static XDocument LoadSettingsPage(string page) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

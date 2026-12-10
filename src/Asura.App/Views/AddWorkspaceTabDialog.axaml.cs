@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -68,10 +69,10 @@ public sealed partial class AddWorkspaceTabDialog : DialogWindow
         _rows =
         [
             new TabSourceRow(
-                "New screen for this workspace",
-                "Pick a layout, then choose a connection for each panel",
+                WorkspacesText.AddTabNewScreenRow,
+                WorkspacesText.AddTabNewScreenRowDetail,
                 Symbol.Add,
-                "Workspace-only",
+                WorkspacesText.EntryBadgeWorkspaceOnly,
                 null),
             .. connections
                 .Where(connection => connection.IsAvailable)
@@ -87,7 +88,7 @@ public sealed partial class AddWorkspaceTabDialog : DialogWindow
                     screen.Name,
                     screen.LayoutName,
                     Symbol.Grid,
-                    "Screen",
+                    WorkspacesText.AddTabScreenBadge,
                     new WorkspaceTabSource.LinkedScreen(screen.Id))),
         ];
 
@@ -160,7 +161,7 @@ public sealed partial class AddWorkspaceTabDialog : DialogWindow
             }
 
             var name = string.IsNullOrWhiteSpace(NewScreenName.Text)
-                ? "New screen"
+                ? WorkspacesText.AddTabNewScreenName
                 : NewScreenName.Text.Trim();
             Close(new WorkspaceTabSource.NewScreen(layout.Id, name));
             return;

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -101,12 +102,12 @@ internal sealed partial class ShellNotificationCenter
 
     private static string DefaultBody(PanelNotificationKind kind) => kind switch
     {
-        PanelNotificationKind.Bell => "The terminal rang its bell.",
-        PanelNotificationKind.AgentCompleted => "The agent finished its work.",
-        PanelNotificationKind.AgentFailed => "The agent run failed.",
-        PanelNotificationKind.FileTransferCompleted => "The file transfer completed.",
-        PanelNotificationKind.FileTransferFailed => "The file transfer failed.",
-        _ => "New notification",
+        PanelNotificationKind.Bell => SettingsText.NotificationsBellBody,
+        PanelNotificationKind.AgentCompleted => SettingsText.NotificationsAgentCompletedBody,
+        PanelNotificationKind.AgentFailed => SettingsText.NotificationsAgentFailedBody,
+        PanelNotificationKind.FileTransferCompleted => SettingsText.NotificationsTransferCompletedBody,
+        PanelNotificationKind.FileTransferFailed => SettingsText.NotificationsTransferFailedBody,
+        _ => SettingsText.NotificationsDefaultBody,
     };
 
     private async Task ObserveNativeDeliveryAsync(ValueTask delivery)

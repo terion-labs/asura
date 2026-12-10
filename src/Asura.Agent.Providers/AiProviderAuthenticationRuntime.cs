@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Providers;
 
@@ -94,7 +95,7 @@ public sealed class AiProviderAuthenticationRuntime : IAiProviderAuthenticationR
         return new AiProviderAuthenticationAvailability(
             false,
             "ai_provider_authentication_method_unavailable",
-            "This provider does not support the selected authentication flow.");
+            AgentText.ProviderAuthenticationFlowUnsupported);
     }
 
     public async ValueTask<AiProviderBrowserAuthorization> StartBrowserAsync(
@@ -310,7 +311,7 @@ public sealed class AiProviderAuthenticationRuntime : IAiProviderAuthenticationR
                 await TryRespondAsync(callback, succeeded: false).ConfigureAwait(false);
                 return AiProviderAuthenticationResult.Failure(
                     "ai_provider_authentication_cancelled",
-                    "Authentication was canceled.");
+                    AgentText.ProviderAuthenticationCanceled);
             }
             catch (Exception exception) when (exception is AiProviderClientException
                 or JsonException
@@ -319,7 +320,7 @@ public sealed class AiProviderAuthenticationRuntime : IAiProviderAuthenticationR
                 await TryRespondAsync(callback, succeeded: false).ConfigureAwait(false);
                 return AiProviderAuthenticationResult.Failure(
                     "ai_provider_authentication_failed",
-                    "Authentication failed.");
+                    AgentText.ProviderAuthenticationFailed);
             }
         }
     }
@@ -383,8 +384,8 @@ string.Equals(error, "access_denied"
 , StringComparison.Ordinal) ? "ai_provider_authentication_denied"
                             : "ai_provider_authentication_failed",
 string.Equals(error, "access_denied"
-, StringComparison.Ordinal) ? "Authentication was denied."
-                            : "Authentication failed.");
+, StringComparison.Ordinal) ? AgentText.ProviderAuthenticationDenied
+                            : AgentText.ProviderAuthenticationFailed);
                 }
 
                 using var document = AiProviderJson.Parse(response.Body);
@@ -407,19 +408,19 @@ string.Equals(error, "access_denied"
 
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_device_code_expired",
-                "The device code expired.");
+                AgentText.ProviderDeviceCodeExpired);
         }
         catch (OperationCanceledException)
         {
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_authentication_cancelled",
-                "Authentication was canceled.");
+                AgentText.ProviderAuthenticationCanceled);
         }
         catch (AiProviderClientException)
         {
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_authentication_failed",
-                "Authentication failed.");
+                AgentText.ProviderAuthenticationFailed);
         }
     }
 
@@ -480,15 +481,15 @@ string.Equals(error, "access_denied"
                     case "expired_token":
                         return AiProviderAuthenticationResult.Failure(
                             "ai_provider_device_code_expired",
-                            "The device code expired.");
+                            AgentText.ProviderDeviceCodeExpired);
                     case "access_denied":
                         return AiProviderAuthenticationResult.Failure(
                             "ai_provider_authentication_denied",
-                            "Authentication was denied.");
+                            AgentText.ProviderAuthenticationDenied);
                     default:
                         return AiProviderAuthenticationResult.Failure(
                             "ai_provider_authentication_failed",
-                            "Authentication failed.");
+                            AgentText.ProviderAuthenticationFailed);
                 }
 
                 await DelayForPollingAsync(interval, cancellationToken).ConfigureAwait(false);
@@ -496,19 +497,19 @@ string.Equals(error, "access_denied"
 
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_device_code_expired",
-                "The device code expired.");
+                AgentText.ProviderDeviceCodeExpired);
         }
         catch (OperationCanceledException)
         {
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_authentication_cancelled",
-                "Authentication was canceled.");
+                AgentText.ProviderAuthenticationCanceled);
         }
         catch (AiProviderClientException)
         {
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_authentication_failed",
-                "Authentication failed.");
+                AgentText.ProviderAuthenticationFailed);
         }
     }
 
@@ -638,14 +639,14 @@ string.Equals(error, "access_denied"
         {
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_oauth_session_store_failed",
-                $"Asura couldn't store the OAuth session in {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.");
+                AgentText.ProviderOAuthStoreFailed(PlatformTerms.SecretStore));
         }
         catch (AiProviderClientException exception)
             when (exception.Code == AiProviderRuntimeErrorCode.Cancelled)
         {
             return AiProviderAuthenticationResult.Failure(
                 "ai_provider_authentication_cancelled",
-                "Authentication was canceled.");
+                AgentText.ProviderAuthenticationCanceled);
         }
     }
 
@@ -841,32 +842,32 @@ string.Equals(error, "access_denied"
                 or AiProviderRuntimeErrorCode.AccessDenied =>
                 AiProviderAuthenticationResult.Failure(
                     "ai_provider_oauth_token_exchange_rejected",
-                    "OpenAI rejected the OAuth token exchange. Start authentication again."),
+                    AgentText.ProviderOAuthExchangeRejected),
             AiProviderRuntimeErrorCode.ProviderUnavailable
                 or AiProviderRuntimeErrorCode.RateLimited =>
                 AiProviderAuthenticationResult.Failure(
                     "ai_provider_oauth_token_exchange_unavailable",
-                    "OpenAI's OAuth token exchange is temporarily unavailable."),
+                    AgentText.ProviderOAuthExchangeUnavailable),
             _ => InvalidOpenAiExchangeResponse(),
         };
 
     private static AiProviderAuthenticationResult InvalidOpenAiExchangeResponse() =>
         AiProviderAuthenticationResult.Failure(
             "ai_provider_oauth_token_exchange_invalid_response",
-            "OpenAI returned an invalid OAuth token response.");
+            AgentText.ProviderOAuthInvalidResponse);
 
     private static AiProviderAuthenticationResult InvalidOpenAiExchangeResponse(
         OpenAiTokenResponseIssue issue) => issue switch
         {
             OpenAiTokenResponseIssue.AccessToken => AiProviderAuthenticationResult.Failure(
                 "ai_provider_oauth_token_response_missing_access_token",
-                "OpenAI's OAuth response did not include a valid access token."),
+                AgentText.ProviderOAuthResponseMissingAccessToken),
             OpenAiTokenResponseIssue.RefreshToken => AiProviderAuthenticationResult.Failure(
                 "ai_provider_oauth_token_response_missing_refresh_token",
-                "OpenAI's OAuth response did not include a refresh token."),
+                AgentText.ProviderOAuthResponseMissingRefreshToken),
             OpenAiTokenResponseIssue.Expiry => AiProviderAuthenticationResult.Failure(
                 "ai_provider_oauth_token_response_invalid_expiry",
-                "OpenAI's OAuth response included an invalid token expiry."),
+                AgentText.ProviderOAuthInvalidExpiry),
             _ => InvalidOpenAiExchangeResponse(),
         };
 
@@ -905,8 +906,8 @@ string.Equals(error, "access_denied"
     {
         var body = Encoding.UTF8.GetBytes(
             succeeded
-                ? "Authentication complete. Return to Asura."
-                : $"{failureMessage ?? "Authentication failed."} Return to Asura.");
+                ? AgentText.ProviderOAuthPageComplete
+                : AgentText.ProviderOAuthPageFailed(failureMessage ?? AgentText.ProviderAuthenticationFailed));
         response.StatusCode = succeeded ? 200 : 400;
         response.ContentType = "text/plain; charset=utf-8";
         response.ContentLength64 = body.Length;

@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -33,7 +34,7 @@ public sealed partial class GitTagCreateDialog : DialogWindow
         var name = this.FindControl<TextBox>("NameInput")?.Text?.Trim() ?? string.Empty;
         if (name.Length == 0)
         {
-            FieldValidation.Show(this.FindControl<DialogShell>("Shell")!, "Name", "Enter a name for the tag.");
+            FieldValidation.Show(this.FindControl<DialogShell>("Shell")!, "Name", GitText.TagCreateNameEmpty);
             return;
         }
 

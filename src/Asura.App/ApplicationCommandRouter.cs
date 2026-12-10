@@ -1,6 +1,7 @@
 using System.Globalization;
 using Asura.App.ViewModels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -178,12 +179,12 @@ internal static class ApplicationCommandRouter
         if (!BuiltInCommands.Registry.TryGet(commandId, out var definition)
             || definition is null)
         {
-            return Failure("Asura doesn't have that command.");
+            return Failure(ShellText.CommandUnknown);
         }
 
         if (!definition.IsAvailable(invocation))
         {
-            return Failure($"“{definition.Title}” isn't available here.");
+            return Failure(ShellText.CommandUnavailableHere(definition.Title));
         }
 
         var arguments = invocation.Arguments;
@@ -274,7 +275,7 @@ internal static class ApplicationCommandRouter
             "Edit" => Forward(ApplicationCommandActionKind.Edit, commandId),
             "Git" => Forward(ApplicationCommandActionKind.Git, commandId),
             "Terminal" => Forward(ApplicationCommandActionKind.Terminal, commandId),
-            _ => Failure($"“{definition.Title}” can't run from here."),
+            _ => Failure(ShellText.CommandCannotRunHere(definition.Title)),
         };
     }
 
@@ -293,7 +294,7 @@ internal static class ApplicationCommandRouter
                     ApplicationCommandActionKind.SplitPanel,
                     SplitOrientation: value),
                 null)
-            : Failure("The split orientation isn't supported.");
+            : Failure(ShellText.CommandSplitOrientationUnsupported);
     }
 
     private static ApplicationCommandRouteResult ParseFocusDirection(
@@ -315,7 +316,7 @@ internal static class ApplicationCommandRouter
                     ApplicationCommandActionKind.FocusPanel,
                     FocusDirection: value),
                 null)
-            : Failure("The panel focus direction isn't supported.");
+            : Failure(ShellText.CommandFocusDirectionUnsupported);
     }
 
     private static ApplicationCommandRouteResult ParseTabPosition(
@@ -328,7 +329,7 @@ internal static class ApplicationCommandRouter
                 out var position)
             || position is < 0 or > 9)
         {
-            return Failure("The tab position must be between 0 and 9.");
+            return Failure(ShellText.CommandTabPositionOutOfRange);
         }
 
         return new ApplicationCommandRouteResult(
@@ -348,7 +349,7 @@ internal static class ApplicationCommandRouter
                 out var position)
             || position is < 0 or > 8)
         {
-            return Failure("The workspace position must be between 0 and 8.");
+            return Failure(ShellText.CommandWorkspacePositionOutOfRange);
         }
 
         return new ApplicationCommandRouteResult(
@@ -369,7 +370,7 @@ internal static class ApplicationCommandRouter
                 out var position)
             || position is < 0 or > 8)
         {
-            return Failure("The open workspace position must be between 0 and 8.");
+            return Failure(ShellText.CommandOpenWorkspacePositionOutOfRange);
         }
 
         return new ApplicationCommandRouteResult(

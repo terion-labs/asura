@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Threading;
 
@@ -65,8 +66,8 @@ public sealed partial class GitRuntimePanelViewModel
     private void RecordActivity(DateTimeOffset started, GitResult<GitUnit> result)
     {
         Activity.Insert(0, result is GitResult<GitUnit>.Failure failure
-            ? new(started, failure.Error.Code.ToString(), failure.Error.Message)
-            : new(started, "Succeeded", "Repository state refreshed."));
+            ? new(started, GitText.ActivityFailureOutcome(failure.Error.Code.ToString(), failure.Error.Code.ToString()), failure.Error.Message)
+            : new(started, GitText.ActivitySucceeded, GitText.ActivityRefreshed));
         while (Activity.Count > 100)
         {
             Activity.RemoveAt(Activity.Count - 1);

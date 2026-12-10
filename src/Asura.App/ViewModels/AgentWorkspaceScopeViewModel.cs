@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -14,10 +15,10 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
     private static readonly IReadOnlyList<AgentRunScopeOption> ScopeOptionsValue =
         Array.AsReadOnly<AgentRunScopeOption>(
         [
-            new(AgentRunScopeKind.ActivePanel, "Active panel"),
-            new(AgentRunScopeKind.CurrentTab, "Current tab"),
-            new(AgentRunScopeKind.Workspace, "Workspace"),
-            new(AgentRunScopeKind.SelectedPanels, "Selected terminals"),
+            new(AgentRunScopeKind.ActivePanel, AgentText.ScopeActivePanel),
+            new(AgentRunScopeKind.CurrentTab, AgentText.ScopeCurrentTab),
+            new(AgentRunScopeKind.Workspace, CommonText.Workspace),
+            new(AgentRunScopeKind.SelectedPanels, AgentText.ScopeSelectedTerminals),
         ]);
 
     private readonly WindowInstanceId _windowId;
@@ -31,7 +32,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
     private bool _selectionStale;
     private bool _hasSelectionError;
     private string _selectionStatus =
-        $"Choose between 1 and {AgentTarget.SelectedPanels.MaximumPanelCount} live terminals from this workspace.";
+        AgentText.ScopeChooseTerminals(AgentTarget.SelectedPanels.MaximumPanelCount);
     private bool _disposed;
 
     public AgentWorkspaceScopeViewModel(
@@ -83,7 +84,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
 
     public int SelectedTerminalCount => TerminalOptions.Count(option => option.IsSelected);
 
-    public string SelectionSummary => $"{SelectedTerminalCount} selected";
+    public string SelectionSummary => AgentText.ScopeSelectedCount(SelectedTerminalCount);
 
     public string SelectionStatus
     {
@@ -136,8 +137,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         {
             target = null!;
             error =
-                "Open a Terminal, Browser, Files, Statistics, or Processes panel "
-                + "before sending a request to the agent.";
+                AgentText.ScopeNoPanelOpen;
             return false;
         }
 
@@ -185,8 +185,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         {
             target = null!;
             error =
-                "Select a Terminal, Browser, Files, Statistics, or Processes panel, "
-                + "or choose a broader agent scope.";
+                AgentText.ScopeSelectCapablePanel;
             return false;
         }
 
@@ -208,7 +207,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         if (_selectionStale)
         {
             error =
-                "A selected terminal is no longer live. Review the selected terminals before sending.";
+                AgentText.ScopeTerminalNotLive;
             SetSelectionError(error, stale: true);
             return false;
         }
@@ -216,7 +215,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         var selected = TerminalOptions.Where(option => option.IsSelected).ToArray();
         if (selected.Length == 0)
         {
-            error = "Select at least one live terminal before sending.";
+            error = AgentText.ScopeSelectAtLeastOne;
             SetSelectionError(error, stale: false);
             return false;
         }
@@ -224,7 +223,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         if (selected.Length > AgentTarget.SelectedPanels.MaximumPanelCount)
         {
             error =
-                $"Select no more than {AgentTarget.SelectedPanels.MaximumPanelCount} terminals.";
+                AgentText.ScopeSelectNoMore(AgentTarget.SelectedPanels.MaximumPanelCount);
             SetSelectionError(error, stale: false);
             return false;
         }
@@ -239,7 +238,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
                 || !IsLiveAgentTerminal(terminal))
             {
                 error =
-                    "A selected terminal is no longer live. Review the selected terminals before sending.";
+                    AgentText.ScopeTerminalNotLive;
                 SetSelectionError(error, stale: true);
                 return false;
             }
@@ -378,7 +377,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         if (lostSelection)
         {
             SetSelectionError(
-                "A selected terminal is no longer live. Review the selected terminals before sending.",
+                AgentText.ScopeTerminalNotLive,
                 stale: true);
         }
         else
@@ -402,7 +401,7 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         if (selected && SelectedTerminalCount >= AgentTarget.SelectedPanels.MaximumPanelCount)
         {
             SetSelectionError(
-                $"Select no more than {AgentTarget.SelectedPanels.MaximumPanelCount} terminals.",
+                AgentText.ScopeSelectNoMore(AgentTarget.SelectedPanels.MaximumPanelCount),
                 stale: false);
             return false;
         }
@@ -430,26 +429,21 @@ public sealed class AgentWorkspaceScopeViewModel : ObservableObject, IDisposable
         {
             HasSelectionError = true;
             SelectionStatus =
-                "A selected terminal is no longer live. Review the selected terminals before sending.";
+                AgentText.ScopeTerminalNotLive;
             return;
         }
 
         if (TerminalOptions.Count == 0)
         {
             HasSelectionError = false;
-            SelectionStatus = "No live terminal sessions are available in this workspace.";
+            SelectionStatus = AgentText.ScopeNoLiveTerminals;
             return;
         }
 
         HasSelectionError = false;
-        SelectionStatus = SelectedTerminalCount switch
-        {
-            0 =>
-                $"Choose between 1 and {AgentTarget.SelectedPanels.MaximumPanelCount} live terminals from this workspace.",
-            1 => "1 terminal selected. The selection locks when the run starts.",
-            var count =>
-                $"{count} terminals selected. The selection locks when the run starts.",
-        };
+        SelectionStatus = SelectedTerminalCount == 0
+            ? AgentText.ScopeChooseTerminals(AgentTarget.SelectedPanels.MaximumPanelCount)
+            : AgentText.ScopeTerminalsSelected(SelectedTerminalCount);
     }
 
     private void SetSelectionError(string message, bool stale)

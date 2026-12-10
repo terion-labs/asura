@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.RuntimePanels.TerminalRuntimePanelView"
     x:Name="TerminalRuntimePanelRoot"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:tc="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:dock="clr-namespace:Dock.Avalonia.Controls;assembly=Dock.Avalonia"
@@ -24,9 +26,9 @@
       IsTitleAdornmentVisible="{CompiledBinding #TerminalRuntimePanelRoot.((vm:ITerminalContinuityState)DataContext).IsContinuityActive}"
       IsZoomed="{Binding IsZoomed}"
       SplitRequested="OnSplitRequested"
-      Title="Terminal">
+      Title="{x:Static v:TerminalText.TerminalPanelTitle}">
     <controls:PanelChrome.TitleAdornment>
-      <Grid ToolTip.Tip="Continuity enabled">
+      <Grid ToolTip.Tip="{x:Static v:TerminalText.ContinuityEnabled}">
         <Grid.RenderTransform>
           <TranslateTransform Y="1" />
         </Grid.RenderTransform>
@@ -143,7 +145,7 @@
               Symbol="Agents" />
         </Border>
         <icons:SymbolIcon
-            AutomationProperties.Name="Continuity enabled"
+            AutomationProperties.Name="{x:Static v:TerminalText.ContinuityEnabled}"
             FontSize="{DynamicResource ShellFontSize13}"
             Foreground="{DynamicResource ShellContinuityGlyphBrush}"
             Symbol="Agents" />
@@ -160,7 +162,7 @@
           AutomationProperties.AccessibilityView="Content"
           AutomationProperties.LiveSetting="Polite"
           Tone="{Binding StatusTone, ElementName=RuntimeTerminal}"
-          Description="{Binding StatusText, ElementName=RuntimeTerminal, StringFormat='Terminal session: {0}'}" />
+          Description="{Binding StatusText, ElementName=RuntimeTerminal, Converter={x:Static tc:FilesEtcTextConverters.TerminalStatusDescription}}" />
     </controls:PanelChrome.Status>
 
     <controls:PanelChrome.Leading>
@@ -228,12 +230,12 @@
                 <Button
                     Classes="PrimaryButton"
                     Click="OnProceedWithoutContinuityClick"
-                    Content="Proceed Without Continuity"
+                    Content="{x:Static v:TerminalText.ProceedWithoutContinuity}"
                     IsVisible="{Binding CanProceedWithoutContinuity}" />
                 <Button
                     Classes="SecondaryButton"
                     Click="OnRetryConnectionClick"
-                    Content="Retry Connection"
+                    Content="{x:Static v:TerminalText.RetryConnection}"
                     IsVisible="{Binding CanRetry}" />
                 <Button
                     Classes="TextButton"

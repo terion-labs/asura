@@ -1,5 +1,6 @@
 using System.Data.Common;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Oracle.ManagedDataAccess.Client;
 
 namespace Asura.Databases;
@@ -75,14 +76,14 @@ internal sealed class DatabaseMetadataReader(DatabaseSqlDialect dialect)
         var reason = canEdit
             ? null
             : descriptor.Kind == DatabaseTableKind.View
-                ? "Views are read-only."
+                ? DatabaseText.EditingViewsReadOnly
                 : !dialect.CanEdit
-                    ? "This database does not advertise safe row editing."
+                    ? DatabaseText.EditingNotAdvertised
                     : !hasKey
-                        ? "A primary key is required for safe row editing."
+                        ? DatabaseText.EditingNeedsPrimaryKey
                         : !hasSafelyParameterizableKey
-                            ? "This primary-key type cannot be parameterized safely."
-                            : "Only transactional InnoDB tables support safe row editing.";
+                            ? DatabaseText.EditingKeyNotParameterizable
+                            : DatabaseText.EditingInnoDbOnly;
         return new DatabaseObjectDetails(descriptor, columns, indexes, canEdit, reason);
     }
 

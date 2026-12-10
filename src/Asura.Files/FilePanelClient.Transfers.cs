@@ -1,6 +1,7 @@
 using System.IO.Pipes;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -73,7 +74,7 @@ public sealed partial class FilePanelClient
                     request,
                     effectiveDestination,
                     FilePanelTransferState.Skipped,
-                    "Skipped existing destination",
+                    FilesText.TransferStageSkipped,
                     cancellationToken: null);
                 skipped.Snapshot = skipped.Snapshot with
                 {
@@ -104,7 +105,7 @@ public sealed partial class FilePanelClient
             request,
             effectiveDestination,
             FilePanelTransferState.Queued,
-            "Queued",
+            FilesText.TransferStageQueued,
             linked);
         AddRecord(record);
         _ = RunTransferAsync(record, sourceProvider, destinationProvider);
@@ -129,7 +130,7 @@ public sealed partial class FilePanelClient
                 return ValueTask.FromResult(Failure<Unit>(
                     FilePanelErrorCode.NotFound,
                     "file_transfer_not_found",
-                    "The requested transfer is no longer in the queue."));
+                    FilesText.TransferQueueNotInQueue));
             }
 
             if (!record.Snapshot.CanCancel || record.Cancellation is null)
@@ -137,13 +138,13 @@ public sealed partial class FilePanelClient
                 return ValueTask.FromResult(Failure<Unit>(
                     FilePanelErrorCode.Conflict,
                     "file_transfer_not_cancellable",
-                    "This transfer has already reached a terminal state."));
+                    FilesText.TransferQueueAlreadyFinished));
             }
 
             record.Snapshot = record.Snapshot with
             {
                 CancellationRequested = true,
-                Stage = "Canceling",
+                Stage = FilesText.TransferStageCanceling,
             };
             cancellation = record.Cancellation;
         }
@@ -170,7 +171,7 @@ public sealed partial class FilePanelClient
             ? Failure<FilePanelTransferSnapshot>(
                 FilePanelErrorCode.Conflict,
                 "file_transfer_not_retryable",
-                "Only failed or canceled transfers can be retried.")
+                FilesText.TransferQueueNotRetryable)
             : await EnqueueAsync(request, cancellationToken).ConfigureAwait(false);
     }
 
@@ -215,11 +216,11 @@ public sealed partial class FilePanelClient
             UpdateRecord(record, snapshot => snapshot with
             {
                 State = FilePanelTransferState.Cancelled,
-                Stage = "Canceled",
+                Stage = FilesText.TransferStageCanceled,
                 Error = new FilePanelError(
                     FilePanelErrorCode.Cancelled,
                     "file_transfer_cancelled",
-                    "The transfer was canceled.",
+                    FilesText.TransferQueueCanceled,
                     true),
                 CompletedAt = _timeProvider.GetUtcNow(),
             });
@@ -249,7 +250,7 @@ public sealed partial class FilePanelClient
         UpdateRecord(record, snapshot => snapshot with
         {
             State = FilePanelTransferState.Running,
-            Stage = "Preparing transfer",
+            Stage = FilesText.TransferStagePreparing,
             StartedAt = _timeProvider.GetUtcNow(),
         });
 
@@ -272,7 +273,7 @@ public sealed partial class FilePanelClient
             result = Failure<long>(
                 FilePanelErrorCode.IoFailure,
                 "file_transfer_unexpected_failure",
-                "The transfer stopped because of an unexpected problem.",
+                FilesText.TransferQueueUnexpected,
                 retryable: true);
         }
 
@@ -282,11 +283,11 @@ public sealed partial class FilePanelClient
             UpdateRecord(record, snapshot => snapshot with
             {
                 State = FilePanelTransferState.Cancelled,
-                Stage = "Canceled",
+                Stage = FilesText.TransferStageCanceled,
                 Error = new FilePanelError(
                     FilePanelErrorCode.Cancelled,
                     "file_transfer_cancelled",
-                    "The transfer was canceled.",
+                    FilesText.TransferQueueCanceled,
                     true),
                 CompletedAt = _timeProvider.GetUtcNow(),
             });
@@ -298,7 +299,7 @@ public sealed partial class FilePanelClient
             UpdateRecord(record, snapshot => snapshot with
             {
                 State = FilePanelTransferState.Failed,
-                Stage = "Failed",
+                Stage = FilesText.TransferStageFailed,
                 Error = result.Error,
                 CompletedAt = _timeProvider.GetUtcNow(),
             });
@@ -308,7 +309,7 @@ public sealed partial class FilePanelClient
         UpdateRecord(record, snapshot => snapshot with
         {
             State = FilePanelTransferState.Completed,
-            Stage = "Completed",
+            Stage = FilesText.TransferStageCompleted,
             BytesTransferred = result.Value,
             TotalBytes = result.Value,
             CompletedAt = _timeProvider.GetUtcNow(),
@@ -405,7 +406,7 @@ public sealed partial class FilePanelClient
             return Failure<long>(
                 FilePanelErrorCode.UnsupportedCapability,
                 "file_transfer_operation_unsupported",
-                "This location doesn't support that transfer.");
+                FilesText.TransferQueueUnsupported);
         }
 
         var progress = new InlineProgress<FileTransferProgress>(value =>
@@ -442,7 +443,7 @@ public sealed partial class FilePanelClient
             return Failure<long>(
                 FilePanelErrorCode.UnsupportedCapability,
                 "file_cross_provider_streaming_unsupported",
-                "Asura can't transfer files between these two locations.");
+                FilesText.TransferQueueIncompatible);
         }
 
         if (sourceEntry.Kind != FileEntryKind.File || sourceEntry.Size is not { } contentLength)
@@ -450,7 +451,7 @@ public sealed partial class FilePanelClient
             return Failure<long>(
                 FilePanelErrorCode.UnsupportedCapability,
                 "file_cross_provider_directory_unsupported",
-                "Between these locations, Asura can transfer only files whose size is known.");
+                FilesText.TransferQueueSizeRequired);
         }
 
         return await StreamFileAsync(
@@ -485,7 +486,7 @@ public sealed partial class FilePanelClient
             return Failure<long>(
                 FilePanelErrorCode.UnsupportedCapability,
                 "file_cross_provider_size_unknown",
-                "The source location didn't report the file's size, so Asura can't transfer it.");
+                FilesText.TransferQueueSizeMissing);
         }
 
         using var operation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
@@ -503,7 +504,7 @@ public sealed partial class FilePanelClient
         var writeProgress = new InlineProgress<FileTransferProgress>(value =>
             ReportProgress(
                 record,
-                "Writing destination",
+                FilesText.TransferStageWriting,
                 progressBase + value.BytesTransferred,
                 aggregateTotalBytes));
         var readTask = ReadFileChunksAsync(
@@ -568,7 +569,7 @@ public sealed partial class FilePanelClient
                 : Failure<long>(
                     FilePanelErrorCode.PartialTransfer,
                     "file_transfer_source_failed",
-                    "The source stream failed before the transfer completed.");
+                    FilesText.TransferQueueSourceFailed);
         }
 
         if (writeResult is null || !writeResult.IsSuccess)
@@ -578,7 +579,7 @@ public sealed partial class FilePanelClient
                 : Failure<long>(
                     FilePanelErrorCode.PartialTransfer,
                     "file_transfer_destination_failed",
-                    "The destination stream failed before the transfer completed.");
+                    FilesText.TransferQueueDestinationFailed);
         }
 
         if (deleteSource)
@@ -595,7 +596,7 @@ public sealed partial class FilePanelClient
                 return Failure<long>(
                     FilePanelErrorCode.PartialTransfer,
                     "file_move_source_delete_failed",
-                    "The destination was written, but the source could not be deleted safely.");
+                    FilesText.TransferQueueSourceNotDeleted);
             }
         }
 
@@ -623,7 +624,7 @@ public sealed partial class FilePanelClient
             var progress = new InlineProgress<FileTransferProgress>(value =>
                 ReportProgress(
                     record,
-                    "Reading source",
+                    FilesText.TransferStageReading,
                     progressBase + chunkOffset + value.BytesTransferred,
                     aggregateTotalBytes));
             var result = await sourceProvider.ReadAsync(
@@ -646,7 +647,7 @@ public sealed partial class FilePanelClient
                 return FileProviderResult<long>.Failure(
                     FileProviderError.Create(
                         FileProviderErrorCode.IoFailure,
-                        "The source stream ended before the reported file size."));
+                        FilesText.TransferQueueSourceEnded));
             }
 
             offset = checked(offset + result.Value.BytesRead);
@@ -692,7 +693,7 @@ public sealed partial class FilePanelClient
                 return Failure<FilePanelLocation>(
                     FilePanelErrorCode.UnsupportedCapability,
                     "file_keep_both_unsupported",
-                    "This destination shape cannot generate a safe keep-both name.");
+                    FilesText.TransferQueueKeepBothUnavailable);
             }
 
             var exists = await DestinationExistsAsync(registration, candidate, cancellationToken)
@@ -711,7 +712,7 @@ public sealed partial class FilePanelClient
         return Failure<FilePanelLocation>(
             FilePanelErrorCode.Conflict,
             "file_keep_both_exhausted",
-            "No available keep-both name could be reserved.");
+            FilesText.TransferQueueKeepBothExhausted);
     }
 
     private static FilePanelLocation? KeepBothCandidate(
@@ -796,11 +797,11 @@ public sealed partial class FilePanelClient
     // rather than as the provider's enum names.
     private static string StageText(FileTransferStage stage) => stage switch
     {
-        FileTransferStage.Reading => "Reading source",
-        FileTransferStage.Writing => "Writing destination",
-        FileTransferStage.Committing => "Finishing",
+        FileTransferStage.Reading => FilesText.TransferStageReading,
+        FileTransferStage.Writing => FilesText.TransferStageWriting,
+        FileTransferStage.Committing => FilesText.TransferStageFinishing,
         FileTransferStage.DeletingSource => "Deleting source",
-        FileTransferStage.Completed => "Completed",
+        FileTransferStage.Completed => FilesText.TransferStageCompleted,
         _ => stage.ToString(),
     };
 
@@ -848,7 +849,7 @@ public sealed partial class FilePanelClient
         Failure<T>(
             FilePanelErrorCode.Cancelled,
             "file_operation_cancelled",
-            "The file operation was canceled.",
+            FilesText.TransferQueueOperationCanceled,
             retryable: true);
 
     private sealed class TransferRecord(

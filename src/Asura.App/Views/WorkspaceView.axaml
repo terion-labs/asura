@@ -4,6 +4,7 @@
     IsSidebarShown="{Binding ShowWorkspacesPanel}"
     CanToggleSidebar="{Binding !IsCompactWindow}"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -115,7 +116,7 @@
             x:Name="WorkspacesMenuButton"
             Classes="IconButton"
             WindowDecorationProperties.ElementRole="User"
-            ToolTip.Tip="Workspaces"
+            ToolTip.Tip="{x:Static v:WorkspacesText.ViewWorkspacesTooltip}"
             Tag="{Binding Workspaces}"
             AutomationProperties.Name="{Binding WorkspacesMenuName}">
           <Panel>
@@ -139,7 +140,7 @@
             ShowsOverflowSeparator="True"
             IsVisible="{Binding IsTabStripVisibleOnTop}"
             WindowDecorationProperties.ElementRole="User"
-            AutomationProperties.Name="Tabs"
+            AutomationProperties.Name="{x:Static v:ShellText.TabStripTabsName}"
             AddTabRequested="OnShowNewItemClick"
             ActivateRequested="OnActivateTabClick"
             CloseRequested="OnCloseRuntimeTabClick"
@@ -207,7 +208,7 @@
               Classes="IconButton"
               Click="OnToggleAgentClick"
               ToolTip.Tip="{Binding ToggleAgentPanel, Source={x:Static vm:ShortcutTips.Current}}"
-              AutomationProperties.Name="Show or hide the agent panel"
+              AutomationProperties.Name="{x:Static v:WorkspacesText.ViewToggleAgentPanel}"
               AutomationProperties.ItemStatus="{Binding AgentToggleStatus}">
             <!-- The pulse says the agent is working; the dot says it is
                  waiting on you, which the pulse alone never did. Both are
@@ -238,7 +239,7 @@
             opens the same menu here. The items are built as it opens, from the
             saved connections in the tag.
           -->
-          <Button x:Name="AddPanelButton" Classes="IconButton" ToolTip.Tip="{Binding AddPanel, Source={x:Static vm:ShortcutTips.Current}}" Tag="{Binding SavedConnectionShortcuts}" AutomationProperties.Name="Add panel">
+          <Button x:Name="AddPanelButton" Classes="IconButton" ToolTip.Tip="{Binding AddPanel, Source={x:Static vm:ShortcutTips.Current}}" Tag="{Binding SavedConnectionShortcuts}" AutomationProperties.Name="{x:Static v:WorkspacesText.ViewAddPanel}">
             <icons:SymbolIcon Symbol="LayoutColumnTwoSplitRight" FontSize="{DynamicResource ShellIconSizeMd}" />
             <Button.Flyout>
               <controls:DynamicMenuFlyout Placement="Bottom" Opening="OnAddPanelMenuOpening" />
@@ -259,7 +260,7 @@
               Classes="TextButton"
               Click="OnToggleFileTransferManagerClick"
               IsVisible="{Binding HasFileTransfers}"
-              AutomationProperties.Name="Open transfer manager">
+              AutomationProperties.Name="{x:Static v:WorkspacesText.ViewOpenTransfers}">
             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
               <icons:SymbolIcon
                   VerticalAlignment="Center"
@@ -279,7 +280,7 @@
                connection is opened from the launcher that a new panel already
                shows — so search keeps its place here rather than losing its
                only visible affordance with it. -->
-          <Button Classes="IconButton" Click="OnShowCommandPaletteClick" ToolTip.Tip="{Binding CommandPaletteAction}" AutomationProperties.Name="Search commands, connections, screens, workspaces, and session history"><icons:SymbolIcon Symbol="Search" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
+          <Button Classes="IconButton" Click="OnShowCommandPaletteClick" ToolTip.Tip="{Binding CommandPaletteAction}" AutomationProperties.Name="{x:Static v:ShellText.LauncherSearchName}"><icons:SymbolIcon Symbol="Search" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
           <!-- Settings lives at the foot of the workspaces rail. While the rail
                is hidden the gear stands here instead, so it never leaves the
                window. -->
@@ -299,8 +300,8 @@
               </Arc>
             </Panel>
           </Button>
-          <Button x:Name="TitleBarSettingsButton" Classes="IconButton" Click="OnShowSettingsClick" ToolTip.Tip="{Binding Settings, Source={x:Static vm:ShortcutTips.Current}}" AutomationProperties.Name="Settings" IsVisible="{Binding !IsWorkspaceRailVisible}"><icons:SymbolIcon Symbol="Settings" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
-          <Button Classes="IconButton" Click="OnLockShellClick" ToolTip.Tip="Lock Asura" AutomationProperties.Name="Lock Asura" IsVisible="{Binding ApplicationSecurityEditor.IsProtectionEnabled}"><icons:SymbolIcon Symbol="LockClosed" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
+          <Button x:Name="TitleBarSettingsButton" Classes="IconButton" Click="OnShowSettingsClick" ToolTip.Tip="{Binding Settings, Source={x:Static vm:ShortcutTips.Current}}" AutomationProperties.Name="{x:Static v:CommonText.Settings}" IsVisible="{Binding !IsWorkspaceRailVisible}"><icons:SymbolIcon Symbol="Settings" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
+          <Button Classes="IconButton" Click="OnLockShellClick" ToolTip.Tip="{x:Static v:WorkspacesText.ViewLockAsura}" AutomationProperties.Name="{x:Static v:WorkspacesText.ViewLockAsura}" IsVisible="{Binding ApplicationSecurityEditor.IsProtectionEnabled}"><icons:SymbolIcon Symbol="LockClosed" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
         </StackPanel>
       </Grid>
     </Border>
@@ -323,7 +324,7 @@
           Tabs="{Binding RuntimeWorkspace.Tabs}"
           Orientation="Horizontal"
           IconPickerPlacement="TopEdgeAlignedLeft"
-          AutomationProperties.Name="Tabs"
+          AutomationProperties.Name="{x:Static v:ShellText.TabStripTabsName}"
           AddTabRequested="OnShowNewItemClick"
           ActivateRequested="OnActivateTabClick"
           CloseRequested="OnCloseRuntimeTabClick"
@@ -430,7 +431,7 @@
                          than the one in front. -->
                     <controls:WorkspaceRailTile.ContextMenu>
                       <ContextMenu>
-                        <MenuItem Header="Open" Click="OnOpenWorkspaceClick" />
+                        <MenuItem Header="{x:Static v:CommonText.Open}" Click="OnOpenWorkspaceClick" />
                         <MenuItem components:PanelMenuCommand.Command="{x:Static core:BuiltInCommands.EditWorkspace}" Click="OnEditWorkspaceClick" />
                         <MenuItem components:PanelMenuCommand.Command="{x:Static core:BuiltInCommands.SaveWorkspaceLayout}" Click="OnSaveWorkspaceLayoutClick" IsEnabled="{Binding CanSaveLayout}" />
                         <Separator />
@@ -454,8 +455,8 @@
                 BorderBrush="{DynamicResource ShellBorderBrush}"
                 Foreground="{DynamicResource ShellMutedBrush}"
                 Click="OnCreateWorkspaceClick"
-                ToolTip.Tip="New workspace…"
-                AutomationProperties.Name="Create a new workspace">
+                ToolTip.Tip="{x:Static v:WorkspacesText.ViewNewWorkspaceTooltip}"
+                AutomationProperties.Name="{x:Static v:WorkspacesText.ViewNewWorkspaceAccessibleName}">
               <icons:SymbolIcon HorizontalAlignment="Center" VerticalAlignment="Center" Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </StackPanel>
@@ -491,7 +492,7 @@
                 HorizontalAlignment="Center"
                 Click="OnShowSettingsClick"
                 ToolTip.Tip="{Binding Settings, Source={x:Static vm:ShortcutTips.Current}}"
-                AutomationProperties.Name="Settings">
+                AutomationProperties.Name="{x:Static v:CommonText.Settings}">
               <icons:SymbolIcon Symbol="Settings" FontSize="{DynamicResource ShellIconSizeMd}" />
             </Button>
           </StackPanel>
@@ -515,7 +516,7 @@
             Tabs="{Binding RuntimeWorkspace.Tabs}"
             Orientation="Vertical"
             IconPickerPlacement="{Binding SideTabIconPickerPlacement}"
-            AutomationProperties.Name="Tabs"
+            AutomationProperties.Name="{x:Static v:ShellText.TabStripTabsName}"
             AddTabRequested="OnShowNewItemClick"
             ActivateRequested="OnActivateTabClick"
             CloseRequested="OnCloseRuntimeTabClick"
@@ -751,8 +752,8 @@
               VerticalContentAlignment="Stretch" />
         </Border>
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}" IsVisible="{Binding !HasRuntimeWorkspace}">
-          <TextBlock Classes="Muted" Text="Open a workspace from the launcher." />
-          <Button Classes="PrimaryButton" Click="OnShowLauncherClick" Content="Open Launcher" />
+          <TextBlock Classes="Muted" Text="{x:Static v:WorkspacesText.ViewNoWorkspace}" />
+          <Button Classes="PrimaryButton" Click="OnShowLauncherClick" Content="{x:Static v:WorkspacesText.ViewOpenLauncher}" />
         </StackPanel>
         <!--
           Where a tab landed, for the people who cannot see it land. Reordering
@@ -773,7 +774,7 @@
             Opacity="0"
             Text="{Binding TabReorderStatus}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="{Binding TabReorderStatus, StringFormat={}Tab order status · {0}}" />
+            AutomationProperties.Name="{Binding TabReorderStatus, Converter={x:Static converters:WorkspacesTextConverters.TabOrderStatus}}" />
         <controls:LiveRegionTextBlock
             Width="1"
             Height="1"
@@ -784,7 +785,7 @@
             Opacity="0"
             Text="{Binding WorkspaceTransferStatus}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="{Binding WorkspaceTransferStatus, StringFormat={}Workspace transfer status · {0}}" />
+            AutomationProperties.Name="{Binding WorkspaceTransferStatus, Converter={x:Static converters:WorkspacesTextConverters.TransferStatus}}" />
       </Grid>
     </DockPanel>
 
@@ -808,7 +809,7 @@
         Opacity="0"
         Text="{Binding AgentChat.Announcement, FallbackValue=''}"
         AutomationProperties.LiveSetting="Polite"
-        AutomationProperties.Name="AI agent announcements" />
+        AutomationProperties.Name="{x:Static v:WorkspacesText.ViewAgentAnnouncements}" />
 
     <!-- The agent panel, floating by default and docked by its pin. It is an
          in-window overlay in both states — when docked, the spacer above
@@ -897,15 +898,15 @@
         ClipsContent="True"
         IsVisible="False"
         KeyboardNavigation.TabNavigation="Cycle"
-        AutomationProperties.Name="File transfer manager">
+        AutomationProperties.Name="{x:Static v:WorkspacesText.ViewTransfersName}">
       <Grid RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
         <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
           <StackPanel MinWidth="0" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock FontWeight="SemiBold" Text="File transfers" />
+            <TextBlock FontWeight="SemiBold" Text="{x:Static v:WorkspacesText.ViewTransfersHeading}" />
             <TextBlock
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
-                Text="Transfers stream through this computer between file providers."
+                Text="{x:Static v:WorkspacesText.ViewTransfersDescription}"
                 TextWrapping="Wrap" />
           </StackPanel>
           <controls:StatusChip
@@ -918,8 +919,8 @@
               Grid.Column="2"
               Classes="IconButton"
               Click="OnToggleFileTransferManagerClick"
-              ToolTip.Tip="Close transfer manager"
-              AutomationProperties.Name="Close transfer manager">
+              ToolTip.Tip="{x:Static v:WorkspacesText.ViewCloseTransfers}"
+              AutomationProperties.Name="{x:Static v:WorkspacesText.ViewCloseTransfers}">
             <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
           </Button>
         </Grid>
@@ -953,11 +954,11 @@
                     </StackPanel>
                     <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceXs}">
                       <controls:StatusChip
-                          Tone="{Binding State, Converter={x:Static views:WorkspaceView.TransferStateTone}}"
+                          Tone="{Binding TransferState, Converter={x:Static views:WorkspaceView.TransferStateTone}}"
                           Content="{Binding State}" />
                       <!-- A stop glyph, not the ×: the × closes the card itself. -->
-                      <Button Classes="IconButton" Click="OnCancelFileTransferClick" IsVisible="{Binding CanCancel}" ToolTip.Tip="Cancel transfer" AutomationProperties.Name="Cancel Transfer"><icons:SymbolIcon Symbol="Stop" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
-                      <Button Classes="IconButton" Click="OnRetryFileTransferClick" IsVisible="{Binding CanRetry}" ToolTip.Tip="Retry transfer" AutomationProperties.Name="Retry Transfer"><icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                      <Button Classes="IconButton" Click="OnCancelFileTransferClick" IsVisible="{Binding CanCancel}" ToolTip.Tip="{x:Static v:WorkspacesText.ViewCancelTransferTooltip}" AutomationProperties.Name="{x:Static v:WorkspacesText.ViewCancelTransferAccessibleName}"><icons:SymbolIcon Symbol="Stop" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
+                      <Button Classes="IconButton" Click="OnRetryFileTransferClick" IsVisible="{Binding CanRetry}" ToolTip.Tip="{x:Static v:WorkspacesText.ViewRetryTransferTooltip}" AutomationProperties.Name="{x:Static v:WorkspacesText.ViewRetryTransferAccessibleName}"><icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeXs}" /></Button>
                     </StackPanel>
                     <ProgressBar
                         Grid.Row="1"

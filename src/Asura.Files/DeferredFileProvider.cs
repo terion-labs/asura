@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 /// <summary>
@@ -113,13 +115,13 @@ internal sealed class DeferredFileProvider : IFileProvider, IDisposable
         {
             return Failure<T>(
                 FileProviderErrorCode.Cancelled,
-                "The provider operation was canceled.");
+                FilesText.ProviderDeferredCanceled);
         }
         catch (FileProviderAdapterConfigurationException)
         {
             return Failure<T>(
                 FileProviderErrorCode.IoFailure,
-                "The provider could not be initialized. Review its endpoint and credentials.");
+                FilesText.ProviderDeferredInitFailed);
         }
         catch (ObjectDisposedException) when (_disposed)
         {
@@ -129,7 +131,7 @@ internal sealed class DeferredFileProvider : IFileProvider, IDisposable
         {
             return Failure<T>(
                 FileProviderErrorCode.IoFailure,
-                "The provider could not be initialized or reached.",
+                FilesText.ProviderDeferredUnreachable,
                 retryable: true);
         }
     }

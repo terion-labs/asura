@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Text.Json;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -33,7 +34,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 .SelectMany(item => item.GetProperty("ports").EnumerateArray())
                 .Where(item => item.TryGetProperty("containerPort", out _))
                 .Select(item => item.GetProperty("containerPort").GetInt32()).Distinct();
-            return $"Declared ports: {string.Join(", ", ports)}";
+            return KubernetesText.DeclaredPorts(string.Join(", ", ports));
         }
     }
     public async Task StartForwardAsync()
@@ -43,13 +44,13 @@ public sealed partial class KubernetesRuntimePanelViewModel
         var parsed = int.TryParse(ForwardPort, NumberStyles.None, CultureInfo.InvariantCulture, out var explicitPort);
         var port = IsServiceForward ? SelectedServiceForward?.TargetPort ?? 0 : explicitPort;
         if (target is null || !IsServiceForward && !parsed || port is < 1 or > 65535)
-        { Issue = "Choose a concrete Service destination or enter a pod port between 1 and 65535."; return; }
+        { Issue = KubernetesText.ForwardDestinationInvalid; return; }
         IsBusy = true;
         Issue = null;
         try { await ForwardState.StartAsync(Profile, target, port); }
         catch (OperationCanceledException) { }
         catch (Asura.Application.KubernetesRequestException exception) { PresentError(exception, KubernetesActivity.Connect); }
-        catch (IOException) { Issue = "The workspace network couldn't open this forward. Check the workspace's network connection, then try again."; }
+        catch (IOException) { Issue = KubernetesText.ForwardOpenFailed; }
         finally { if (!_disposed) { IsBusy = false; } }
     }
 }

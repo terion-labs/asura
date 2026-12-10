@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.HexPreviewView"
     x:DataType="vm:PreviewHexViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:previews="using:Asura.Application.Previews"
@@ -20,7 +21,7 @@
         ItemsSource="{Binding Rows}"
         SelectionMode="Single"
         ScrollViewer.HorizontalScrollBarVisibility="Auto"
-        AutomationProperties.Name="File bytes">
+        AutomationProperties.Name="{x:Static v:FilesText.HexBytesListName}">
       <ListBox.ItemTemplate>
         <DataTemplate x:DataType="previews:HexPreviewRow">
           <!-- One size for the whole row: the offset is muted, not smaller,

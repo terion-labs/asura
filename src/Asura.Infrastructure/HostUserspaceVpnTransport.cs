@@ -6,6 +6,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -130,13 +131,13 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
         {
             return RuntimeMissing(
                 "packet_vpn_host_runtime_missing",
-                $"The bundled {name} engine is missing or invalid. Reinstall or update Asura.");
+                ConnectionsText.NetworkVpnEngineMissingOrInvalid(name));
         }
 
         var resolved = await ResolveSecretAsync(
                 profile.Id,
                 reference,
-                $"{name} configuration",
+                ConnectionsText.NetworkSecretVpnConfiguration(name),
                 isCredential: false,
                 cancellationToken)
             .ConfigureAwait(false);
@@ -157,7 +158,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                 if (openVpn.PasswordSecret is { } passwordReference)
                 {
                     var credentials = await ResolveSecretAsync(profile.Id, passwordReference,
-                        "OpenVPN password", isCredential: true, cancellationToken).ConfigureAwait(false);
+                        ConnectionsText.NetworkSecretOpenVpnPassword, isCredential: true, cancellationToken).ConfigureAwait(false);
                     if (credentials is NetworkConnectionResult<byte[]>.Failure credentialFailure)
                     {
                         return NetworkConnectionResult<INetworkConnectionSession>.Fail(credentialFailure.Error);
@@ -185,7 +186,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                         cancellationToken)
                     .ConfigureAwait(false);
                 progress?.Report(new NetworkConnectionProgress(
-                    $"Connecting {name} through the app-scoped userspace network…"));
+                    ConnectionsText.NetworkVpnConnectingUserspaceProgress(name)));
                 var arguments = new List<string>
                     {
                         openVpn is null ? "wireguard" : "openvpn", "--config", configurationPath,
@@ -272,7 +273,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
         {
             return RuntimeMissing(
                 "anyconnect_host_userspace_windows_unavailable",
-                "App-scoped Cisco AnyConnect requires OpenConnect script-tun and the bundled packet helper, whose userspace socket transport is unavailable on Windows.");
+                ConnectionsText.NetworkAnyConnectWindowsUnavailable);
         }
 
         var openconnect = _executableLocator.Find("openconnect");
@@ -281,7 +282,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
         {
             return RuntimeMissing(
                 "anyconnect_host_userspace_runtime_missing",
-                "The bundled Cisco AnyConnect connection engine is missing or invalid. Reinstall or update Asura to restore the connection engine payload.");
+                ConnectionsText.NetworkAnyConnectEngineMissing);
         }
 
         byte[]? password = null;
@@ -300,7 +301,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                 var resolved = await ResolveSecretAsync(
                         profile.Id,
                         passwordReference,
-                        "Cisco AnyConnect password",
+                        ConnectionsText.NetworkSecretAnyConnectPassword,
                         isCredential: true,
                         cancellationToken)
                     .ConfigureAwait(false);
@@ -330,7 +331,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                 var resolved = await ResolveSecretAsync(
                         profile.Id,
                         certificateReference,
-                        "Cisco AnyConnect client certificate",
+                        ConnectionsText.NetworkSecretAnyConnectCertificate,
                         isCredential: true,
                         cancellationToken)
                     .ConfigureAwait(false);
@@ -392,7 +393,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
 
                 arguments.Add(configuration.Gateway.AbsoluteUri);
                 progress?.Report(new NetworkConnectionProgress(
-                    "Connecting Cisco AnyConnect through an app-scoped SOCKS5 proxy…"));
+                    ConnectionsText.NetworkAnyConnectConnectingProgress));
                 var process = await StartProcessAsync(
                         new HostVpnProcessRequest(
                             openconnect,
@@ -463,7 +464,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
         {
             return RuntimeMissing(
                 "tailscale_host_userspace_windows_unavailable",
-                "A private app-scoped tailscaled control socket is not yet available on Windows in this build. Asura will not reuse the system-wide Tailscale service.");
+                ConnectionsText.NetworkTailscaleWindowsUnavailable);
         }
 
         var tailscaled = _executableLocator.Find("tailscaled");
@@ -472,7 +473,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
         {
             return RuntimeMissing(
                 "tailscale_host_userspace_runtime_missing",
-                "The bundled Tailscale connection engine is missing or invalid. Reinstall or update Asura to restore the connection engine payload.");
+                ConnectionsText.NetworkTailscaleEngineMissing);
         }
 
         var statePath = PersistentTailscaleStatePath(
@@ -484,7 +485,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             var resolved = await ResolveSecretAsync(
                     request.Connection.Id,
                     authReference,
-                    "Tailscale auth key",
+                    ConnectionsText.NetworkSecretTailscaleAuthKey,
                     isCredential: true,
                     cancellationToken)
                 .ConfigureAwait(false);
@@ -513,7 +514,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             var socketPath = temporary.PathFor("tailscaled.sock");
             var port = AllocateLoopbackPort();
             progress?.Report(new NetworkConnectionProgress(
-                "Starting a private Tailscale userspace network…"));
+                ConnectionsText.NetworkTailscaleStartingProgress));
             var daemonResult = await StartProcessAsync(
                     new HostVpnProcessRequest(
                         tailscaled,
@@ -542,7 +543,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             {
                 return Fail(NetworkConnectionErrorCode.ConnectionFailed,
                     "tailscale_control_socket_unavailable",
-                    "The private Tailscale daemon did not create its local control socket.", retryable: true);
+                    ConnectionsText.NetworkTailscaleControlSocketMissing, retryable: true);
             }
 
             ProtectFile(statePath);
@@ -571,7 +572,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             }
 
             progress?.Report(new NetworkConnectionProgress(
-                "Authenticating the private Tailscale network…"));
+                ConnectionsText.NetworkTailscaleAuthenticatingProgress));
             var login = new HostVpnProcessRequest(tailscale, upArguments, ReadOnlyMemory<byte>.Empty);
             HostVpnCommandResult? up;
             if (authPath is null)
@@ -593,7 +594,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
 
             if (up is null)
             {
-                return CommandTimedOut("Tailscale");
+                return CommandTimedOut(ConnectionsText.NetworkVpnStepTimedOut("Tailscale"));
             }
 
             if (up.ExitCode != 0)
@@ -602,13 +603,13 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                     ? AuthenticationFailed("Tailscale")
                     : Fail(NetworkConnectionErrorCode.ConnectionFailed,
                         "tailscale_login_failed",
-                        $"The private Tailscale client could not log in (exit code {up.ExitCode}). Check the auth key, control server, and device approval.",
+                        ConnectionsText.NetworkTailscaleLoginFailed(up.ExitCode.ToString(CultureInfo.InvariantCulture)),
                         retryable: true);
             }
 
             // `up` waits for Running and a network map. Resolve the exit node only
             // then. No workspace session or route is published during this gap.
-            progress?.Report(new NetworkConnectionProgress("Selecting the Tailscale exit node…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkTailscaleSelectingExitNodeProgress));
             var exitNode = await RunCommandAsync(
                     new HostVpnProcessRequest(
                         tailscale,
@@ -623,7 +624,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                 .ConfigureAwait(false);
             if (exitNode is null)
             {
-                return CommandTimedOut("Tailscale exit-node selection");
+                return CommandTimedOut(ConnectionsText.NetworkTailscaleExitNodeTimedOut);
             }
 
             if (exitNode.ExitCode != 0)
@@ -636,22 +637,22 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                     _ when diagnostic.Contains("for --exit-node; must be IP or hostname", StringComparison.Ordinal)
                         || diagnostic.Contains("no node found in netmap with IP", StringComparison.Ordinal) =>
                         ("tailscale_exit_node_not_visible",
-                            "The selected name or IP is absent from this client's peer map. Check device visibility and exit-node access in the tailnet policy, or try the node's Tailscale IP."),
+                            ConnectionsText.NetworkTailscaleExitNodeNotVisible),
                     _ when diagnostic.Contains("is not advertising an exit node", StringComparison.Ordinal) =>
                         ("tailscale_exit_node_not_advertised",
-                            "Tailscale found the device, but it does not offer an exit node to this client. Check exit-node advertisement and route approval."),
+                            ConnectionsText.NetworkTailscaleExitNodeNotAdvertised),
                     _ when diagnostic.Contains("ambiguous exit node name", StringComparison.Ordinal) =>
                         ("tailscale_exit_node_ambiguous",
-                            "More than one visible device matches this exit-node name. Use its Tailscale IP or full MagicDNS name."),
+                            ConnectionsText.NetworkTailscaleExitNodeAmbiguous),
                     _ when diagnostic.Contains("it is a local IP address to this machine", StringComparison.Ordinal) =>
                         ("tailscale_exit_node_is_self",
-                            "The selected address belongs to Asura's private Tailscale client itself. Select a different Tailscale device as the exit node."),
+                            ConnectionsText.NetworkTailscaleExitNodeIsSelf),
                     _ => ("tailscale_exit_node_failed",
-                        "Check that its name matches a visible, approved exit node in this client's tailnet."),
+                        ConnectionsText.NetworkTailscaleExitNodeCheckName),
                 };
                 return Fail(NetworkConnectionErrorCode.ConnectionFailed,
                     stableCode,
-                    $"Tailscale logged in, but could not select the exit node (exit code {exitNode.ExitCode}). {reason}",
+                    ConnectionsText.NetworkTailscaleExitNodeFailed(exitNode.ExitCode.ToString(CultureInfo.InvariantCulture), reason),
                     retryable: true);
             }
 
@@ -668,7 +669,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             {
                 return Fail(NetworkConnectionErrorCode.ConnectionFailed,
                     "tailscale_status_failed",
-                    "Tailscale setup completed, but its local status could not be read.", retryable: true);
+                    ConnectionsText.NetworkTailscaleStatusUnreadable, retryable: true);
             }
 
             if (!HasRunningTailscaleBackend(status.StandardOutput))
@@ -677,7 +678,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                     ? AuthenticationFailed("Tailscale")
                     : Fail(NetworkConnectionErrorCode.ConnectionFailed,
                         "tailscale_backend_not_running",
-                        "Tailscale has not reported a running session. Check device approval in the tailnet admin console, then retry.",
+                        ConnectionsText.NetworkTailscaleNotRunning,
                         retryable: true);
             }
 
@@ -690,7 +691,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             {
                 return Fail(NetworkConnectionErrorCode.ConnectionFailed,
                     "tailscale_socks_listener_unavailable",
-                    "Tailscale reports a running session, but its local SOCKS listener is unavailable.", retryable: true);
+                    ConnectionsText.NetworkTailscaleSocksUnavailable, retryable: true);
             }
 
             var routeNote = RecordTailnet(request.Connection.Id, ReadTailnetName(status.StandardOutput));
@@ -744,7 +745,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             return NetworkConnectionResult<byte[]>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.Cancelled,
                 "host_userspace_vpn_secret_cancelled",
-                $"Access to the {label} was canceled.",
+                ConnectionsText.NetworkSecretAccessCanceled(label),
                 retryable: false));
         }
 
@@ -760,8 +761,8 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                     ? "host_userspace_vpn_secret_access_required"
                     : "host_userspace_vpn_configuration_missing",
                 authentication || isCredential
-                    ? $"Authentication is required to access the {label}."
-                    : $"The {label} is unavailable or invalid.",
+                    ? ConnectionsText.NetworkSecretAuthenticationRequired(label)
+                    : ConnectionsText.NetworkSecretUnavailable(label),
                 failure.Error.Retryable || authentication));
         }
 
@@ -787,7 +788,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             return NetworkConnectionResult<IHostVpnProcess>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.Cancelled,
                 "host_userspace_vpn_cancelled",
-                $"Connecting {displayName} was canceled.",
+                ConnectionsText.NetworkVpnConnectCanceled(displayName),
                 retryable: false));
         }
         catch (IOException)
@@ -795,7 +796,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             return NetworkConnectionResult<IHostVpnProcess>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.ConnectionFailed,
                 "host_userspace_vpn_process_start_failed",
-                $"The {displayName} userspace process could not be started.",
+                ConnectionsText.NetworkVpnProcessStartFailed(displayName),
                 retryable: true));
         }
     }
@@ -909,7 +910,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             : Fail(
                 NetworkConnectionErrorCode.ConnectionFailed,
                 $"{_kind.ToString().ToLowerInvariant()}_host_userspace_connection_failed",
-                $"{displayName} did not expose a ready app-scoped SOCKS5 route.",
+                ConnectionsText.NetworkVpnSocksRouteNotReady(displayName),
                 retryable: true);
 
     private NetworkConnectionResult<INetworkConnectionSession> AuthenticationFailed(
@@ -918,21 +919,21 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             ? NetworkConnectionErrorCode.AuthenticationRequired
             : NetworkConnectionErrorCode.AuthenticationRejected,
         $"{_kind.ToString().ToLowerInvariant()}_host_authentication_failed",
-        $"{displayName} rejected the supplied authentication.",
+        ConnectionsText.NetworkVpnAuthenticationRejected(displayName),
         retryable: false);
 
     private NetworkConnectionResult<INetworkConnectionSession> InvalidConfiguration(
         string displayName) => Fail(
         NetworkConnectionErrorCode.InvalidConfiguration,
         $"{_kind.ToString().ToLowerInvariant()}_host_configuration_invalid",
-        $"The selected connection does not contain a {displayName} configuration.",
+        ConnectionsText.NetworkVpnConfigurationMissing(displayName),
         retryable: false);
 
     private NetworkConnectionResult<INetworkConnectionSession> CommandTimedOut(
-        string displayName) => Fail(
+        string message) => Fail(
         NetworkConnectionErrorCode.ConnectionFailed,
         $"{_kind.ToString().ToLowerInvariant()}_host_command_timed_out",
-        $"{displayName} did not finish the current connection step in time.",
+        message,
         retryable: true);
 
     private static NetworkConnectionResult<INetworkConnectionSession> RuntimeMissing(
@@ -1204,7 +1205,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
             _snapshot = new NetworkConnectionSnapshot(
                 connectionId,
                 NetworkConnectionState.Connected,
-                $"{displayName} established its app-scoped VPN session.");
+                ConnectionsText.NetworkVpnSessionEstablished(displayName));
             Egress = WorkspaceNetworkEgress.ViaProxy(
                 new Uri($"socks5://127.0.0.1:{port}", UriKind.Absolute));
             DnsServers = [.. dnsServers.Select(
@@ -1292,8 +1293,9 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                 Publish(new NetworkConnectionSnapshot(
                     Snapshot.ConnectionId,
                     NetworkConnectionState.Failed,
-                    $"The app-scoped VPN process stopped unexpectedly. Exit code: {exitCode}."
-                    + (rejected ? " The VPN server rejected authentication." : string.Empty)));
+                    rejected
+                        ? ConnectionsText.NetworkVpnProcessStoppedRejected(exitCode)
+                        : ConnectionsText.NetworkVpnProcessStopped(exitCode)));
             }
             catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
             {
@@ -1303,7 +1305,7 @@ internal sealed partial class HostUserspaceVpnTransport : IHostUserspaceVpnTrans
                 Publish(new NetworkConnectionSnapshot(
                     Snapshot.ConnectionId,
                     NetworkConnectionState.Failed,
-                    "The app-scoped VPN process could no longer be monitored."));
+                    ConnectionsText.NetworkVpnProcessUnmonitored));
             }
         }
 

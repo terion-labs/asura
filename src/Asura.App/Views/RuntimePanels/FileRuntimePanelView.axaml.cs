@@ -2,6 +2,7 @@ using System.ComponentModel;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -260,7 +261,7 @@ public sealed partial class FileRuntimePanelView : UserControl
                     Classes = { "Muted" },
                     HorizontalAlignment = HorizontalAlignment.Center,
                     VerticalAlignment = VerticalAlignment.Center,
-                    Text = "Web pages can’t be previewed on this computer.",
+                    Text = FilesText.WebPreviewUnavailable,
                 };
                 return;
             }
@@ -275,7 +276,7 @@ public sealed partial class FileRuntimePanelView : UserControl
             {
                 Asura.Application.SecretSafeDiagnosticProjection.WriteStandardError("browser.preview-start.failed", exception);
                 if (generation != _htmlPreviewGeneration || TopLevel.GetTopLevel(this) is null) { return; }
-                HtmlPreviewHost.Content = new TextBlock { Text = "The browser preview could not start." };
+                HtmlPreviewHost.Content = new TextBlock { Text = FilesText.BrowserPreviewFailed };
                 return;
             }
             HtmlPreviewHost.Content = _htmlPreview.View;
@@ -911,12 +912,12 @@ public sealed partial class FileRuntimePanelView : UserControl
             : null;
         var title = entries.Count == 1
             ? entries[0].Name
-            : $"{entries.Count} items";
+            : CommonText.ItemCountPlain(entries.Count);
         var symbol = entries.Count == 1
             && entries[0].Kind == FilePanelEntryKind.Directory
             ? Symbol.Folder
             : Symbol.DocumentMultiple;
-        return new DragGhostPayload(symbol, title, $"From {source}", icon);
+        return new DragGhostPayload(symbol, title, FilesText.DragFrom(source), icon);
     }
 
     private sealed record FileDropTarget(

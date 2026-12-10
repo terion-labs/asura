@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -72,7 +73,7 @@ internal sealed class StateOverlay : ContentControl
     private Symbol _effectiveGlyph = Symbol.Info;
     private SurfaceTone _presentationTone;
     private AutomationLiveSetting _announcementMode = AutomationLiveSetting.Polite;
-    private string _accessibleStatus = "Empty";
+    private string _accessibleStatus = ShellText.StateEmpty;
 
     static StateOverlay()
     {

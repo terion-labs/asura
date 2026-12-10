@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -60,7 +61,7 @@ public sealed partial class GitRemoteEditorDialog : DialogWindow
             FieldValidation.Show(
                 shell,
                 name.Length == 0 ? "Name" : "Url",
-                name.Length == 0 ? "Enter a name for the remote." : "Enter the remote's URL.");
+                name.Length == 0 ? GitText.RemoteEditorNameEmpty : GitText.RemoteEditorUrlEmpty);
             return;
         }
 

@@ -1,5 +1,6 @@
 using System.Text;
 using System.Text.Json;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -46,7 +47,7 @@ public sealed partial class GitRepositoryClient
         }
         catch (Exception exception) when (exception is JsonException or InvalidOperationException or KeyNotFoundException or FormatException)
         {
-            return Failure<IReadOnlyList<GitLfsLock>>(GitErrorCode.InvalidResponse, "Git LFS returned an invalid lock listing.");
+            return Failure<IReadOnlyList<GitLfsLock>>(GitErrorCode.InvalidResponse, GitText.ClientLfsLocksInvalid);
         }
     }
 
@@ -80,7 +81,7 @@ public sealed partial class GitRepositoryClient
         }
         catch (Exception exception) when (exception is JsonException or InvalidOperationException or KeyNotFoundException or FormatException)
         {
-            return Failure<IReadOnlyList<GitLfsStatusFile>>(GitErrorCode.InvalidResponse, "Git LFS returned an invalid status listing.");
+            return Failure<IReadOnlyList<GitLfsStatusFile>>(GitErrorCode.InvalidResponse, GitText.ClientLfsStatusInvalid);
         }
     }
 
@@ -157,7 +158,7 @@ public sealed partial class GitRepositoryClient
         {
             if (request.Force)
             {
-                return Failure<GitUnit>(GitErrorCode.CommandFailed, "Force applies only to unlocking a reviewed lock.");
+                return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientLfsForceReviewedOnly);
             }
 
             return await MutateAsync(repository, ["lfs", "lock", "--remote=" + name, "--", request.Path],
@@ -171,7 +172,7 @@ public sealed partial class GitRepositoryClient
 
         if (string.IsNullOrEmpty(request.ExpectedLockId) || request.ExpectedLockId.Contains('\0', StringComparison.Ordinal))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "Select and review the current lock before unlocking it.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientLfsReviewLock);
         }
 
         var read = await ReadLfsLocksAsync(repository, name, cancellationToken).ConfigureAwait(false);
@@ -185,12 +186,12 @@ public sealed partial class GitRepositoryClient
             && string.Equals(item.Id, request.ExpectedLockId, StringComparison.Ordinal));
         if (selected is null)
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "The reviewed lock changed. Refresh the locks before unlocking it.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientLfsLockChanged);
         }
 
         if (!request.Force && selected.Ownership != GitLfsLockOwnership.CurrentUser)
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, $"The lock belongs to {selected.OwnerName}. Review a force unlock to remove it.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientLfsLockOwned(selected.OwnerName));
         }
 
         IReadOnlyList<string> forceOption = request.Force ? ["--force"] : [];
@@ -218,7 +219,7 @@ public sealed partial class GitRepositoryClient
             var owner = item.TryGetProperty("owner", out var user) && user.ValueKind == JsonValueKind.Object
                 && user.TryGetProperty("name", out var ownerName) ? ownerName.GetString() : null;
             DateTimeOffset? locked = item.TryGetProperty("locked_at", out var time) && time.TryGetDateTimeOffset(out var value) ? value : null;
-            locks.Add(new(id, path, owner ?? "Unknown owner", ownership, locked));
+            locks.Add(new(id, path, owner ?? GitText.ClientLfsUnknownOwner, ownership, locked));
         }
     }
 
@@ -240,7 +241,7 @@ public sealed partial class GitRepositoryClient
         if (requested is not null)
         {
             return names.Contains(requested, StringComparer.Ordinal) ? new GitResult<string>.Success(requested)
-                : Failure<string>(GitErrorCode.CommandFailed, "The selected LFS remote no longer exists.");
+                : Failure<string>(GitErrorCode.CommandFailed, GitText.ClientLfsRemoteGone);
         }
 
         var revisionRemote = names.OrderByDescending(name => name.Length).FirstOrDefault(name => revision is not null
@@ -289,7 +290,7 @@ public sealed partial class GitRepositoryClient
 
         return names.Length == 1 ? new GitResult<string>.Success(names[0])
             : Failure<string>(GitErrorCode.CommandFailed, names.Length == 0
-                ? "No Git remote is configured for LFS. Add a remote before downloading objects or managing locks."
-                : "The LFS remote is ambiguous. Select a remote or configure remote.lfsdefault.");
+                ? GitText.ClientLfsNoRemote
+                : GitText.ClientLfsRemoteAmbiguous);
     }
 }

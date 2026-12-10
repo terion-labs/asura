@@ -141,7 +141,7 @@ public sealed class DatabaseWorkspaceFileExportTests : IDisposable
 
         Assert.Equal(["JSON", "CSV", "SQL INSERT"], contextMenuFormats);
         Assert.Equal(["JSON", "CSV", "SQL INSERT"], inspectorFormats);
-        Assert.Equal("Copy As", (string?)label.Attribute("Text"));
+        Assert.Equal("Copy As", XamlVocabulary.Resolve((string?)label.Attribute("Text") ?? string.Empty));
     }
 
     public void Dispose()

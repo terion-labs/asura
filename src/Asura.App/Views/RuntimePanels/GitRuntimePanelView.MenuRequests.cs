@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Interactivity;
 
@@ -51,10 +52,10 @@ public sealed partial class GitRuntimePanelView
         }
 
         var values = await ShowGitFormAsync(
-            $"Merge into “{viewModel.BranchName}”",
-            "Merge",
-            "The merge commits into the current branch and rewrites the working tree. Conflicting files stay in the working set marked as conflicts until they are resolved and committed.",
-            new GitWorkflowField("branch", "Branch to merge", branches[0], Choices: branches));
+            GitText.MergeFormTitle(viewModel.BranchName),
+            GitText.MergeAction,
+            GitText.MergeFormDetail,
+            new GitWorkflowField("branch", GitText.MergeBranchField, branches[0], Choices: branches));
         if (values is not null)
         {
             await viewModel.MergeBranchAsync(values["branch"]);
@@ -70,10 +71,10 @@ public sealed partial class GitRuntimePanelView
         }
 
         var values = await ShowGitFormAsync(
-            $"Rebase “{viewModel.BranchName}”",
-            "Rebase",
-            $"The commits unique to “{viewModel.BranchName}” are replayed on top of the chosen branch, rewriting their identities. A rebase that hits conflicts is aborted, leaving the branch as it was.",
-            new GitWorkflowField("onto", "Onto branch", branches[0], Choices: branches));
+            GitText.RebaseFormTitle(viewModel.BranchName),
+            GitText.RebaseAction,
+            GitText.RebaseFormDetail(viewModel.BranchName),
+            new GitWorkflowField("onto", GitText.RebaseOntoField, branches[0], Choices: branches));
         if (values is not null)
         {
             await viewModel.RebaseOntoAsync(values["onto"]);

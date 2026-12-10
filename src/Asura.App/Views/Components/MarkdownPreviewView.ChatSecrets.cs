@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -119,11 +120,11 @@ public sealed partial class MarkdownPreviewView
 
     private Button SecretSpoiler(ChatHiddenReference reference)
     {
-        const string label = "<secret>";
+        var label = AgentText.ChatSecretPlaceholder;
         var display = new TextBlock { Text = label, TextWrapping = TextWrapping.Wrap, FontStyle = FontStyle.Italic };
         var button = new SecretSpoilerButton { Content = display };
         button.Classes.Add("ChatSecret");
-        AutomationProperties.SetName(button, "Reveal hidden content " + reference.Id[..6]);
+        AutomationProperties.SetName(button, AgentText.RevealHiddenContentName(reference.Id[..6]));
         string? revealed = null;
         CancellationTokenSource? pendingReveal = null;
         void Hide()
@@ -133,7 +134,7 @@ public sealed partial class MarkdownPreviewView
             display.Text = label;
             display.FontStyle = FontStyle.Italic;
             button.ContextMenu = null;
-            AutomationProperties.SetName(button, "Reveal hidden content " + reference.Id[..6]);
+            AutomationProperties.SetName(button, AgentText.RevealHiddenContentName(reference.Id[..6]));
         }
         _hideChatReveals.Add(Hide);
         button.Click += async (_, _) =>
@@ -145,7 +146,7 @@ public sealed partial class MarkdownPreviewView
             }
             if (SecretRuntime is not { } runtime)
             {
-                display.Text = "Unavailable";
+                display.Text = CommonText.Unavailable;
                 return;
             }
             var generation = _buildGeneration;
@@ -160,7 +161,7 @@ public sealed partial class MarkdownPreviewView
                 {
                     if (generation == _buildGeneration && revealGeneration == _revealGeneration)
                     {
-                        display.Text = "Unavailable";
+                        display.Text = CommonText.Unavailable;
                     }
                     return;
                 }
@@ -172,8 +173,8 @@ public sealed partial class MarkdownPreviewView
                 // Original text is never parsed as Markdown, a URI, or a control.
                 display.Text = revealed;
                 display.FontStyle = FontStyle.Normal;
-                AutomationProperties.SetName(button, "Hide revealed content");
-                var copy = new MenuItem { Header = "Copy Revealed Content" };
+                AutomationProperties.SetName(button, AgentText.HideRevealedContentName);
+                var copy = new MenuItem { Header = AgentText.CopyRevealedContent };
                 copy.Click += async (_, _) =>
                 {
                     if (revealed is not null && TopLevel.GetTopLevel(button)?.Clipboard is { } clipboard)
@@ -187,7 +188,7 @@ public sealed partial class MarkdownPreviewView
             {
                 if (generation == _buildGeneration && revealGeneration == _revealGeneration)
                 {
-                    display.Text = "Unavailable";
+                    display.Text = CommonText.Unavailable;
                 }
             }
             finally

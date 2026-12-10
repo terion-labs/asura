@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -28,30 +29,30 @@ public sealed partial class GitConflictDialog : DialogWindow
         _fingerprint = conflict.Fingerprint;
         // What Current and Incoming mean is said on their segments, where the
         // choice is made, rather than in a line under the title.
-        var checkout = string.IsNullOrWhiteSpace(currentBranchLabel) ? "the checked-out branch" : $"“{currentBranchLabel}”";
+        var named = !string.IsNullOrWhiteSpace(currentBranchLabel);
         ToolTip.SetTip(CurrentSegment, operationKind == GitOperationKind.Rebase
-            ? $"The branch {checkout} is being rebased onto"
-            : $"The version on {checkout}");
+            ? named ? GitText.ConflictCurrentRebaseTip(currentBranchLabel!) : GitText.ConflictCurrentRebaseTipNoBranch
+            : named ? GitText.ConflictCurrentTip(currentBranchLabel!) : GitText.ConflictCurrentTipNoBranch);
         ToolTip.SetTip(IncomingSegment, operationKind == GitOperationKind.Rebase
-            ? "The commit being replayed"
-            : "The version from the other side of the conflict");
-        PathLabel.Text = conflict.IsBinary ? $"{conflict.Path} · binary file; keep one version or delete it" : conflict.Path;
+            ? GitText.ConflictIncomingRebaseTip
+            : GitText.ConflictIncomingTip);
+        PathLabel.Text = conflict.IsBinary ? GitText.ConflictBinaryPath(conflict.Path) : conflict.Path;
         _fileName = Path.GetFileName(conflict.Path);
-        CurrentIdentity.Text = $"Revision: {conflict.CurrentRevision ?? "not available"}\nFile object, stage 2: {FileObject(conflict.CurrentObjectId, conflict.CurrentExists)}";
-        IncomingIdentity.Text = $"Revision: {conflict.IncomingRevision ?? "not associated with a known incoming commit"}\nFile object, stage 3: {FileObject(conflict.IncomingObjectId, conflict.IncomingExists)}";
-        BaseIdentity.Text = $"Common ancestor file object, stage 1: {FileObject(conflict.BaseObjectId, conflict.BaseExists)}";
-        BaseInput.Text = conflict.BaseExists ? conflict.Base : "This file did not exist in the common ancestor.";
-        CurrentInput.Text = conflict.CurrentExists ? conflict.Current : "This file was deleted in the current version.";
-        IncomingInput.Text = conflict.IncomingExists ? conflict.Incoming : "This file was deleted in the incoming version.";
+        CurrentIdentity.Text = GitText.ConflictCurrentIdentity(conflict.CurrentRevision ?? GitText.ConflictNotAvailable, FileObject(conflict.CurrentObjectId, conflict.CurrentExists));
+        IncomingIdentity.Text = GitText.ConflictIncomingIdentity(conflict.IncomingRevision ?? GitText.ConflictNoIncomingCommit, FileObject(conflict.IncomingObjectId, conflict.IncomingExists));
+        BaseIdentity.Text = GitText.ConflictBaseIdentity(FileObject(conflict.BaseObjectId, conflict.BaseExists));
+        BaseInput.Text = conflict.BaseExists ? conflict.Base : GitText.ConflictBaseMissing;
+        CurrentInput.Text = conflict.CurrentExists ? conflict.Current : GitText.ConflictCurrentDeleted;
+        IncomingInput.Text = conflict.IncomingExists ? conflict.Incoming : GitText.ConflictIncomingDeleted;
         ResultInput.Text = initialResult ?? conflict.Current;
-        CurrentButton.Content = conflict.CurrentExists ? "Keep Current" : "Accept Current Deletion";
-        IncomingButton.Content = conflict.IncomingExists ? "Keep Incoming" : "Accept Incoming Deletion";
+        CurrentButton.Content = conflict.CurrentExists ? GitText.ConflictKeepCurrentButton : GitText.ConflictAcceptCurrentDeletionButton;
+        IncomingButton.Content = conflict.IncomingExists ? GitText.ConflictKeepIncomingButton : GitText.ConflictAcceptIncomingDeletionButton;
         BothButton.IsEnabled = !conflict.IsBinary && conflict.CurrentExists && conflict.IncomingExists;
         ResultInput.IsEnabled = !conflict.IsBinary;
         SaveButton.IsEnabled = !conflict.IsBinary;
     }
 
-    private static string FileObject(string? objectId, bool exists) => !exists ? "absent" : objectId ?? "not available";
+    private static string FileObject(string? objectId, bool exists) => !exists ? GitText.ConflictObjectAbsent : objectId ?? GitText.ConflictNotAvailable;
 
     private void OnCancel(object? sender, RoutedEventArgs e) => Close(null);
     private void OnCurrent(object? sender, RoutedEventArgs e) => Close(new GitConflictRequest(_path, GitConflictResolution.Current, ExpectedFingerprint: _fingerprint));
@@ -60,10 +61,10 @@ public sealed partial class GitConflictDialog : DialogWindow
     {
         if (await new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = $"Delete “{_fileName}”?",
-            Detail = "The file is removed from the working tree and the deletion is marked as the resolution.",
-            Notice = "Both versions stay in the repository’s history.",
-            ConfirmLabel = "Delete File",
+            Heading = GitText.ConflictDeleteHeading(_fileName),
+            Detail = GitText.ConflictDeleteDetail,
+            Notice = GitText.ConflictDeleteNotice,
+            ConfirmLabel = GitText.ConflictDeleteConfirm,
             Intent = ConfirmationIntent.Destructive,
         }).ShowDialog<bool>(this))
         {

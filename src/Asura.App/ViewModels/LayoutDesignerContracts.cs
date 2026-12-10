@@ -1,3 +1,4 @@
+using System.Globalization;
 using Asura.Core;
 using Asura.Core.Vocabulary;
 
@@ -121,7 +122,7 @@ public sealed class LayoutDesignerSlotViewModel : ObservableObject
         internal set => SetProperty(ref _isSelected, value);
     }
 
-    public string OrderLabel => $"Panel {Order}";
+    public string OrderLabel => WorkspacesText.DesignerPanelLabel(Order.ToString(CultureInfo.InvariantCulture));
 
     /// <summary>
     /// The slot's size as the share of the screen it will actually occupy —

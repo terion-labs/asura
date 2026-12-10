@@ -24,7 +24,7 @@ public sealed partial class GitTagDeleteDialog : DialogWindow
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(tagName);
         ArgumentNullException.ThrowIfNull(remoteNames);
-        this.FindControl<DialogShell>("Shell")!.Title = $"Delete Tag “{tagName}”?";
+        this.FindControl<DialogShell>("Shell")!.Title = GitText.TagDeleteTitle(tagName);
         var checkbox = this.FindControl<CheckBox>("RemotesCheckBox")!;
         if (remoteNames.Count == 0)
         {
@@ -32,7 +32,7 @@ public sealed partial class GitTagDeleteDialog : DialogWindow
         }
         else
         {
-            checkbox.Content = $"Also delete on remotes ({ListText.Join(remoteNames)})";
+            checkbox.Content = GitText.TagDeleteRemotesOption(ListText.Join(remoteNames));
         }
     }
 

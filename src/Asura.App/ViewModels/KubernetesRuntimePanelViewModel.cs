@@ -31,7 +31,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
     private string _filter = string.Empty;
     private string _container = string.Empty;
     private string _logs = string.Empty;
-    private string _status = "Select a saved Kubernetes connection.";
+    private string _status = KubernetesText.StatusSelectConnection;
     private string? _issue;
     private bool _busy;
     private bool _disposed;
@@ -55,7 +55,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
         _namespace = target is not null ? target.NamespaceName ?? string.Empty : profile?.DefaultNamespace ?? "default";
         // The view can attach while the first API requests are still pending.
         // Its configured scope must already be selectable before discovery adds choices.
-        _namespaceChoices = string.IsNullOrWhiteSpace(_namespace) ? ["All Namespaces"] : ["All Namespaces", _namespace.Trim()];
+        _namespaceChoices = string.IsNullOrWhiteSpace(_namespace) ? [KubernetesText.AllNamespaces] : [KubernetesText.AllNamespaces, _namespace.Trim()];
         _refreshCommand = new(RefreshAsync, () => !_disposed && !IsBusy && _connect is not null && !HasUnsavedChanges);
         _logsCommand = new(LoadLogsAsync, () => !_disposed && !IsBusy && CanReadLogs);
         _moreCommand = new(LoadMoreAsync, () => !_disposed && !IsBusy && HasMore);
@@ -75,8 +75,8 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
     public ICommand LoadLogsCommand => _logsCommand;
     public ICommand LoadMoreCommand => _moreCommand;
     public bool HasMore => _continuation is not null && _allResources.Count < 10000;
-    public string ConnectionDisplayName => Profile?.Name ?? "Select connection";
-    public string ContextName => Profile?.ContextName ?? "No context selected";
+    public string ConnectionDisplayName => Profile?.Name ?? KubernetesText.SelectConnectionLabel;
+    public string ContextName => Profile?.ContextName ?? KubernetesText.NoContextSelected;
     public bool HasConnection => Profile is not null;
     public bool HasIssue => Issue is not null;
 
@@ -91,11 +91,11 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
 
     public string ConnectionStatusLabel => ConnectionStatusTone switch
     {
-        StatusTone.Success => $"Connected to {ContextName}",
-        StatusTone.Danger => $"Can't reach “{ContextName}”",
-        StatusTone.Warning when _session is null => $"Connecting to {ContextName}",
-        StatusTone.Warning => $"Connected to {ContextName} with a problem",
-        _ => Profile is null ? "No Kubernetes connection" : $"Not connected to {ContextName}",
+        StatusTone.Success => KubernetesText.StatusConnected(ContextName),
+        StatusTone.Danger => KubernetesText.StatusUnreachable(ContextName),
+        StatusTone.Warning when _session is null => KubernetesText.StatusConnectingTo(ContextName),
+        StatusTone.Warning => KubernetesText.StatusConnectedWithProblem(ContextName),
+        _ => Profile is null ? KubernetesText.StatusNoConnection : KubernetesText.StatusNotConnected(ContextName),
     };
 
     public Symbol ConnectionStatusGlyph => StatusToneGlyph.For(ConnectionStatusTone);
@@ -103,8 +103,8 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
     public bool IsEmpty => HasConnection && !IsBusy && Resources.Count == 0 && !HasIssue;
     public bool CanReadLogs => SelectedResource is { Reference.Group: "", Reference.Resource: "pods" };
     public string Manifest => _inspection?.Json ?? SelectedResource?.Json ?? string.Empty;
-    public string Summary => _inspection?.Summary ?? SelectedResource?.Summary ?? "Select a resource to inspect it.";
-    public string SelectionTitle => SelectedResource?.Reference.Name ?? "Resource details";
+    public string Summary => _inspection?.Summary ?? SelectedResource?.Summary ?? KubernetesText.SelectResourcePrompt;
+    public string SelectionTitle => SelectedResource?.Reference.Name ?? KubernetesText.ResourceDetailsTitle;
     public KubernetesPanelTarget? Target => Profile is null ? null : new(
         Profile.Id, EffectiveNamespace, SelectedKind?.Resource ?? "pods", SelectedKind?.Group ?? "", SelectedKind?.Version ?? "v1");
     private string? EffectiveNamespace => string.IsNullOrWhiteSpace(Namespace) ? null : Namespace.Trim();
@@ -114,7 +114,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
         get => _selectedKind;
         set
         {
-            if (HasUnsavedChanges) { Issue = "Discard or apply manifest edits before changing resource type."; OnPropertyChanged(); return; }
+            if (HasUnsavedChanges) { Issue = KubernetesText.DiscardBeforeTypeChange; OnPropertyChanged(); return; }
             if (SetProperty(ref _selectedKind, value))
             {
                 OnPropertyChanged(nameof(Target));
@@ -130,7 +130,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
         set
         {
             if (_updatingResourceRows && value is null || value == _selectedResource) { return; }
-            if (HasUnsavedChanges) { Issue = "Discard or apply manifest edits before changing resource."; OnPropertyChanged(); return; }
+            if (HasUnsavedChanges) { Issue = KubernetesText.DiscardBeforeResourceChange; OnPropertyChanged(); return; }
             if (!SetProperty(ref _selectedResource, value)) { return; }
             _selectionCancellation?.Cancel();
             DiscardManifestChanges();
@@ -151,7 +151,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
     }
 
     /// <summary>Empty means all namespaces. Manual entry works without namespace-list permission.</summary>
-    public string Namespace { get => _namespace; set { if (HasUnsavedChanges) { Issue = "Discard or apply manifest edits before changing namespace."; OnPropertyChanged(); return; } if (SetProperty(ref _namespace, value)) { ClearScope(); OnPropertyChanged(nameof(Target)); OnPropertyChanged(nameof(NamespaceSelection)); } } }
+    public string Namespace { get => _namespace; set { if (HasUnsavedChanges) { Issue = KubernetesText.DiscardBeforeNamespaceChange; OnPropertyChanged(); return; } if (SetProperty(ref _namespace, value)) { ClearScope(); OnPropertyChanged(nameof(Target)); OnPropertyChanged(nameof(NamespaceSelection)); } } }
     public string Filter { get => _filter; set { if (SetProperty(ref _filter, value)) { ApplyFilter(); } } }
     public string Container { get => _container; set { if (SetProperty(ref _container, value)) { OnPropertyChanged(nameof(CanLaunchShell)); } } }
     public bool PreviousLogs { get => _previousLogs; set => SetProperty(ref _previousLogs, value); }
@@ -160,7 +160,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
     public string? Issue
     {
         get => _issue;
-        private set { ReportError(value, "Kubernetes error"); SetProperty(ref _issue, value); OnPropertyChanged(nameof(HasIssue)); OnPropertyChanged(nameof(IsEmpty)); PublishConnectionStatus(); }
+        private set { ReportError(value, KubernetesText.ErrorNoticeTitle); SetProperty(ref _issue, value); OnPropertyChanged(nameof(HasIssue)); OnPropertyChanged(nameof(IsEmpty)); PublishConnectionStatus(); }
     }
     public bool IsBusy
     {
@@ -198,7 +198,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
         var activity = KubernetesActivity.Connect;
         try
         {
-            Status = "Connecting…";
+            Status = KubernetesText.StatusConnecting;
             if (_session is null)
             {
                 var session = await _connect(_lifetime.Token);
@@ -223,12 +223,12 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
                     ?? Kinds.FirstOrDefault();
                 if (discovery.UnavailableGroups.Count > 0)
                 {
-                    Issue = "Asura couldn't list some kinds of resources. The ones it could list are shown.";
+                    Issue = KubernetesText.SomeKindsUnlisted;
                 }
             }
-            if (SelectedKind is not { } kindToLoad) { Status = "No listable resource types were discovered."; return; }
+            if (SelectedKind is not { } kindToLoad) { Status = KubernetesText.NoListableTypes; return; }
             var scope = kindToLoad.Namespaced ? EffectiveNamespace : null;
-            Status = $"Loading {kindToLoad.Kind}…";
+            Status = KubernetesText.StatusLoadingKind(kindToLoad.Kind);
             var request = new KubernetesListRequest(kindToLoad, scope, LabelSelector: string.IsNullOrWhiteSpace(LabelSelector) ? null : LabelSelector.Trim());
             var page = await _session.ListAsync(request, _lifetime.Token);
             if (_disposed || generation != _generation) { return; }
@@ -240,7 +240,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
             OnPropertyChanged(nameof(HasMore));
             ApplyFilter();
             SelectedResource = Resources.FirstOrDefault(item => string.Equals(item.Reference.Uid, selectedUid, StringComparison.Ordinal));
-            Status = TableStatus(page.IsTruncated || page.ContinueToken is not null ? "Results limited" : null);
+            Status = TableStatus(page.IsTruncated || page.ContinueToken is not null ? KubernetesText.ResultsLimited : null);
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
         catch (KubernetesRequestException exception) { PresentError(exception, activity); }
@@ -294,7 +294,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
             if (!_disposed && SelectedResource?.Reference == resource.Reference)
             {
                 Logs = page.Text;
-                Status = page.IsTruncated ? "Showing the most recent log lines · Older lines omitted" : "Showing the most recent log lines";
+                Status = page.IsTruncated ? KubernetesText.LogsRecentTruncated : KubernetesText.LogsRecent;
             }
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
@@ -357,7 +357,7 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
         if (!KubernetesErrorText.IsRefusedChange(exception, activity))
         {
             Status = exception.Code == KubernetesErrorCode.InvalidConfiguration && activity != KubernetesActivity.Connect
-                ? "Request not sent"
+                ? KubernetesText.StatusRequestNotSent
                 : ErrorStatus(exception.Code);
         }
         Issue = KubernetesErrorText.Describe(exception, activity);
@@ -369,30 +369,31 @@ public sealed partial class KubernetesRuntimePanelViewModel : RuntimePanelViewMo
     /// </summary>
     private string TableStatus(string? note)
     {
-        var scope = SelectedKind?.Namespaced == true
-            ? EffectiveNamespace is { Length: > 0 } ns ? $"in {ns}" : "in all namespaces"
-            : "across the cluster";
-        var table = $"{ResourceTitle} {scope}";
+        var table = SelectedKind?.Namespaced == true
+            ? EffectiveNamespace is { Length: > 0 } ns
+                ? KubernetesText.TableStatusInNamespace(ResourceTitle, ns)
+                : KubernetesText.TableStatusAllNamespaces(ResourceTitle)
+            : KubernetesText.TableStatusCluster(ResourceTitle);
         return note is null ? table : $"{table} · {note}";
     }
 
     /// <summary>A request failure in the status bar, in words rather than an error code.</summary>
     internal static string ErrorStatus(KubernetesErrorCode code) => code switch
     {
-        KubernetesErrorCode.InvalidConfiguration => "Connection settings need attention",
-        KubernetesErrorCode.Unauthorized => "Sign-in required",
-        KubernetesErrorCode.Forbidden => "Access denied",
-        KubernetesErrorCode.NotFound => "Not found",
-        KubernetesErrorCode.Conflict => "Changed on the server",
-        KubernetesErrorCode.ResourceExpired => "Out of date",
-        KubernetesErrorCode.TooManyRequests => "The cluster is busy",
-        KubernetesErrorCode.ServerUnavailable => "Cluster unavailable",
-        KubernetesErrorCode.InvalidResponse => "Unexpected response from the cluster",
-        KubernetesErrorCode.ResponseTooLarge => "Response too large",
-        KubernetesErrorCode.TargetChanged => "The cluster changed",
-        KubernetesErrorCode.ConnectionFailed => "Can’t connect to the cluster",
-        KubernetesErrorCode.Unsupported => "Not supported by this cluster",
-        _ => "Request failed",
+        KubernetesErrorCode.InvalidConfiguration => KubernetesText.ErrorStatusConfiguration,
+        KubernetesErrorCode.Unauthorized => KubernetesText.ErrorStatusUnauthorized,
+        KubernetesErrorCode.Forbidden => KubernetesText.ErrorStatusForbidden,
+        KubernetesErrorCode.NotFound => KubernetesText.ErrorStatusNotFound,
+        KubernetesErrorCode.Conflict => KubernetesText.ErrorStatusConflict,
+        KubernetesErrorCode.ResourceExpired => KubernetesText.ErrorStatusExpired,
+        KubernetesErrorCode.TooManyRequests => KubernetesText.ErrorStatusBusy,
+        KubernetesErrorCode.ServerUnavailable => KubernetesText.ErrorStatusUnavailable,
+        KubernetesErrorCode.InvalidResponse => KubernetesText.ErrorStatusInvalidResponse,
+        KubernetesErrorCode.ResponseTooLarge => KubernetesText.ErrorStatusTooLarge,
+        KubernetesErrorCode.TargetChanged => KubernetesText.ErrorStatusTargetChanged,
+        KubernetesErrorCode.ConnectionFailed => KubernetesText.ErrorStatusConnectionFailed,
+        KubernetesErrorCode.Unsupported => KubernetesText.ErrorStatusUnsupported,
+        _ => KubernetesText.ErrorStatusFailed,
     };
 
     public override void Dispose()

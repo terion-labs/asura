@@ -11,7 +11,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private KubernetesResourceDetails _details = KubernetesResourceDetails.Empty;
     private IReadOnlyList<KubernetesDetailEvent> _relatedEvents = [];
     private bool _isDetailsLoading;
-    private string _eventsStatus = "Select a resource to inspect its events.";
+    private string _eventsStatus = KubernetesText.EventsSelectPrompt;
 
     public KubernetesResourceDetails Details => _details;
     public IReadOnlyList<KubernetesDetailProperty> DetailProperties => Details.Properties;
@@ -43,7 +43,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             _detailsGeneration++;
             RelatedEvents = [];
             IsDetailsLoading = false;
-            EventsStatus = resource is null ? "Select a resource to inspect its events." : "Loading related events…";
+            EventsStatus = resource is null ? KubernetesText.EventsSelectPrompt : KubernetesText.EventsLoading;
         }
         var projected = resource is null ? KubernetesResourceDetails.Empty
             : KubernetesResourceDetails.Project(resource, DateTimeOffset.UtcNow, [.. Kinds]);
@@ -69,11 +69,11 @@ public sealed partial class KubernetesRuntimePanelViewModel
         var api = Kinds.FirstOrDefault(item => item.Group.Length == 0 && item.Resource is "events" && item.Version is "v1")
             ?? Kinds.FirstOrDefault(item => item.Group is "events.k8s.io" && item.Resource is "events");
         if (api is null || !api.Verbs.Contains("list", StringComparer.Ordinal))
-        { EventsStatus = "Events aren't available in API discovery."; return; }
+        { EventsStatus = KubernetesText.EventsNotDiscovered; return; }
         if (uid.Length is < 1 or > 128 || uid.Any(character => !char.IsAsciiLetterOrDigit(character) && character != '-'))
-        { EventsStatus = "Events require a valid resource identity."; return; }
+        { EventsStatus = KubernetesText.EventsNeedIdentity; return; }
         IsDetailsLoading = true;
-        EventsStatus = "Loading related events…";
+        EventsStatus = KubernetesText.EventsLoading;
         try
         {
             var field = api.Group.Length == 0 ? "involvedObject.uid" : "regarding.uid";
@@ -83,7 +83,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 .Select(item => KubernetesResourceDetails.ProjectEvent(item, uid, DateTimeOffset.UtcNow))
                 .OfType<KubernetesDetailEvent>().OrderByDescending(item => item.ObservedAt)];
             EventsStatus = page.IsTruncated || page.ContinueToken is not null || page.Items.Count > 100
-                ? "Showing the first 100 related events."
+                ? KubernetesText.EventsFirstHundred
                 : KubernetesText.RelatedEventCount(RelatedEvents.Count);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested || _lifetime.IsCancellationRequested) { }
@@ -93,8 +93,8 @@ public sealed partial class KubernetesRuntimePanelViewModel
             {
                 RelatedEvents = [];
                 EventsStatus = exception.Code == KubernetesErrorCode.Forbidden
-                    ? "Permission to read events is required for this namespace."
-                    : "Related events are unavailable. Refresh the resource to try again.";
+                    ? KubernetesText.EventsForbidden
+                    : KubernetesText.EventsUnavailable;
             }
         }
         finally { if (IsCurrent()) { IsDetailsLoading = false; } }

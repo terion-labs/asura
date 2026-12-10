@@ -6,6 +6,7 @@
 <UserControl x:Class="Asura.App.Views.Components.DefinitionDeleteUndoNoticeView"
              x:DataType="vm:MainWindowViewModel"
              xmlns="https://github.com/avaloniaui"
+             xmlns:v="using:Asura.Core.Vocabulary"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:vm="using:Asura.App.ViewModels"
              xmlns:controls="using:Asura.App.Controls"
@@ -14,7 +15,7 @@
       Padding="{DynamicResource ShellCardPaddingCompact}"
       AutomationProperties.LiveSetting="Polite"
       AutomationProperties.Name="{CompiledBinding DefinitionDeleteUndo.Status}"
-      AutomationProperties.HelpText="Undo restores exactly what was deleted.">
+      AutomationProperties.HelpText="{x:Static v:ShellText.DefinitionDeleteUndoNoticeHelp}">
     <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
       <StackPanel VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceXs}">
         <TextBlock Text="{CompiledBinding DefinitionDeleteUndo.Status}" TextWrapping="Wrap" />
@@ -31,18 +32,18 @@
           VerticalAlignment="Center"
           Classes="SecondaryButton"
           Click="OnUndoClick"
-          Content="Undo"
+          Content="{x:Static v:CommonText.Undo}"
           IsEnabled="{CompiledBinding DefinitionDeleteUndo.CanUndo}"
-          AutomationProperties.Name="Undo delete"
-          AutomationProperties.HelpText="Restore exactly what was just deleted." />
+          AutomationProperties.Name="{x:Static v:ShellText.DefinitionDeleteUndoName}"
+          AutomationProperties.HelpText="{x:Static v:ShellText.DefinitionDeleteUndoHelp}" />
       <Button
           Grid.Column="2"
           VerticalAlignment="Center"
           Classes="TextButton"
           Click="OnDismissClick"
-          Content="Dismiss"
+          Content="{x:Static v:CommonText.Dismiss}"
           IsEnabled="{CompiledBinding DefinitionDeleteUndo.CanUndo}"
-          AutomationProperties.Name="Dismiss delete notice" />
+          AutomationProperties.Name="{x:Static v:ShellText.DefinitionDeleteDismissName}" />
     </Grid>
   </controls:SurfaceCard>
 </UserControl>

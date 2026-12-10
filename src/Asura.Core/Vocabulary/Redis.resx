@@ -12,9 +12,509 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Add Fields</value>
+    <comment>Button that adds fields to a hash.</comment>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>New entry</value>
+    <comment>Heading of the form that appends an entry to a stream.</comment>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>New fields</value>
+    <comment>Heading of the form that adds fields to a hash.</comment>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>New json</value>
+    <comment>Heading of an add form for a JSON key (normally hidden). Kept lowercase as the app shows it.</comment>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>New members</value>
+    <comment>Heading of the form that adds members to a set or sorted set.</comment>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>New sample</value>
+    <comment>Heading of the form that adds a sample to a time series.</comment>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>New value</value>
+    <comment>Heading of the add form for other key types.</comment>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>New values</value>
+    <comment>Heading of the form that appends values to a list.</comment>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Add Members</value>
+    <comment>Button that adds members to a set or sorted set.</comment>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Add Row</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Add another entry</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Add Sample</value>
+    <comment>Button that adds a time-series sample.</comment>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Redis value to add</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Append</value>
+    <comment>Button that appends values to a list (verb).</comment>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Append Entry</value>
+    <comment>Button that appends an entry to a stream.</comment>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Apply the Redis time to live</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Close Redis panel</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster has only database 0. Choose database 0 to continue.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura couldn’t complete that Redis command. Try again; if it keeps failing, reconnect.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>The Redis server is out of memory and refused the write. Free some memory on the server, then try again.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>This Redis user isn’t allowed to run that command. Ask the server’s administrator for access, or connect as another user.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>This Redis server is read-only. Connect to the primary to make changes.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis refused the command. Check the values you entered, then try again.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>The Redis server didn’t answer in time. Try again, or narrow the request.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>The secure connection to the Redis server failed. Reconnect, then try again.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>The connection to the Redis server was lost. Reconnect, then try again.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>That key now holds a different type of value. Refresh the key, then try again.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Confirm Delete</value>
+    <comment>The delete button after its first press; a second press deletes the key.</comment>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Connect to Redis</value>
+    <comment>Accessibility description of the connection button.</comment>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura couldn’t connect to the Redis server. Check the connection settings, then try again.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>This Redis user isn’t allowed to connect. Check the user name, or ask the server’s administrator for access.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>The Redis server refused the connection. Check the connection settings, then try again.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>The Redis server didn’t answer in time. Check the connection and try again.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura couldn’t set up a secure connection to the Redis server. Check the connection’s TLS settings, then try again.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura couldn’t reach the Redis server. Check that it’s running and that the host and port are correct, then try again.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Connected to {name}</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Connecting to {name}</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Couldn't connect to {name}</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>No connection</value>
+    <comment>Tooltip of the connection status mark when no connection is chosen.</comment>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Not connected</value>
+    <comment>Tooltip of the connection status mark.</comment>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} needs a password</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Create Key</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Create Redis key</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>This Redis server has databases 0 through {last}. Choose one of those to continue.</value>
+    <comment>{last} is the highest database number.</comment>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Delete Key</value>
+    <comment>Button that deletes the selected key.</comment>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Delete the selected Redis key</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Disconnect</value>
+    <comment>Button (verb).</comment>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Disconnect from Redis</value>
+    <comment>Accessibility description of the connection button.</comment>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Logical database</value>
+    <comment>Label of the database field in the Redis connection editor</comment>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Edit Redis connection</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Edit connection…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>The Redis JSON document to write back</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>The Redis value to write back</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Enter at least one entry.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Enter a Redis connection string or URL, then connect again.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Enter a database number of 0 or more, then connect again.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Enter a field name.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Enter a field name for every row.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Enter the Redis server’s host name or address, then connect again.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Enter a key name.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Enter a field name for the new key.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Enter a valid time-series sample value.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Enter a valid sorted-set score for every row.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Enter a valid sorted-set score.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Fields</value>
+    <comment>Label of the rows of fields in the add form of a hash.</comment>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Members</value>
+    <comment>Label of the rows of members in the add form of a set.</comment>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Entries of this type can’t be removed one at a time. Delete the whole key instead.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Values</value>
+    <comment>Label of the rows of values in the add form of a list.</comment>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>The Redis entry changed after it was displayed. The value was refreshed without deleting it.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Document</value>
+    <comment>Heading of the form that edits a JSON document key.</comment>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Selected entry</value>
+    <comment>Heading of the form that edits the entry selected in the table.</comment>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Value</value>
+    <comment>Heading of the form that edits a string key's value.</comment>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>This entry can’t be changed in place. Delete it and add it again.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis error</value>
+    <comment>Title of the error notice of the Redis panel.</comment>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Expiry must be a positive number of seconds.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Field</value>
+    <comment>Column header: the field of a hash entry.</comment>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Field</value>
+    <comment>Label of the field box of a hash or stream entry.</comment>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Member</value>
+    <comment>Label of the member box of a set or sorted set.</comment>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Sample</value>
+    <comment>Label of the value box of a time-series sample.</comment>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Score</value>
+    <comment>Label of the score box of a sorted-set member.</comment>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Value</value>
+    <comment>Label of the value box in the add and edit forms.</comment>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Entry</value>
+    <comment>Label of what identifies a stream entry: its id.</comment>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Field</value>
+    <comment>Label of what identifies a hash entry.</comment>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Identity</value>
+    <comment>Column header: what identifies an entry of a key (index, member or stream id).</comment>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Member</value>
+    <comment>Label of what identifies a set member.</comment>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Position</value>
+    <comment>Label of what identifies a list element: its index.</comment>
+  </data>
   <data name="KeyCount" xml:space="preserve">
     <value>{count, plural, one {# key} other {# keys}}</value>
     <comment>How many keys a scan loaded. # is the number.</comment>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Filter Redis keys</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>A glob pattern; Return filters the key list</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Filter keys, e.g. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Resize the Redis keys list</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>persistent</value>
+    <comment>Shown in place of a time to live for a key that never expires. Lowercase: it sits in a list row and in a line of facts.</comment>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis key {name}</value>
+    <comment>Accessibility name of a row in the key list. {name} is the key.</comment>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>size unknown</value>
+    <comment>Shown in the selected key's line of facts when Redis did not report its length.</comment>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>The key no longer exists.</value>
+    <comment>Shown in place of a key's value when it was deleted after the list was read.</comment>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON preview is limited to {limit} characters.</value>
+    <comment>limit: a whole number.</comment>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+    <comment>In the selected key's line of facts. TTL is the Redis term; {remaining} is the time left, such as 00:43:00.</comment>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis key value</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis keys</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Keys</value>
+    <comment>Tab that shows the list of Redis keys.</comment>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Browse Redis keys</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>A list element is addressed by its position.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Load More Keys</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Load more Redis keys</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Redis logical database</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+    <comment>A logical database in the database picker. {index} is its number. DB is the Redis term.</comment>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Channel</value>
+    <comment>Column header: the channel a message arrived on.</comment>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Payload</value>
+    <comment>Column header: the content of a message.</comment>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Time</value>
+    <comment>Column header: when a message arrived.</comment>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis messages</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Add another new key entry</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>New Redis JSON document</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Create a Redis key</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Key</value>
+    <comment>Label of the box for the new key name.</comment>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>New Redis key name</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Remove this new key entry</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>New Key</value>
+    <comment>Title of the sheet that creates a Redis key.</comment>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>New key…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Empty: no deadline.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>New Redis key time to live in seconds</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>New Redis key type</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>New Redis key value</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>No connection — choose one from the connection menu.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>This key holds no value the current page can show.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>No entries</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Values load a page at a time, with editing matched to each key type.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Select a Redis key</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Connect, then scan. Only keys that match the pattern above are read.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>No keys yet</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Newest first. The panel keeps the most recent 500 messages it received.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>No messages</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Choose an index and run a query.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>No results</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>This build of Asura can’t open SSH tunnels. Choose a direct connection to the Redis server instead.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis panel</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>At-most-once: messages sent while unsubscribed are gone.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+    <comment>Tab that shows Redis publish and subscribe. Pub/Sub is the Redis feature name.</comment>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Show Redis publish and subscribe</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publish</value>
+    <comment>Button (verb).</comment>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Redis channel to publish to</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Channel</value>
+    <comment>Placeholder of the box for the channel a message is published to.</comment>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Publish</value>
+    <comment>Heading of the publish section.</comment>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Publish the Redis message</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Redis message payload</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Payload</value>
+    <comment>Placeholder of the box for the message content to publish.</comment>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Sharded</value>
+    <comment>Check box: publish to a shard channel (Redis cluster).</comment>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Publish to the shard channel</value>
   </data>
   <data name="RedisSubscriptionKindChannel" xml:space="preserve">
     <value>Channel</value>
@@ -27,5 +527,263 @@
   <data name="RedisSubscriptionKindShard" xml:space="preserve">
     <value>Shard</value>
     <comment>An item of a pop-up menu: the RedisSubscriptionKind value Shard. Title case, as menu items are.</comment>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Refresh Indexes</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Refresh the Redis search indexes</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Remove Entry</value>
+    <comment>Button that removes the selected stream entry.</comment>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Remove the selected Redis entry</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Remove Field</value>
+    <comment>Button that removes the selected hash field.</comment>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Remove Member</value>
+    <comment>Button that removes the selected set member.</comment>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Remove this entry</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Remove this row</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Remove Value</value>
+    <comment>Button that removes the selected list element.</comment>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Replace Document</value>
+    <comment>Button that writes a JSON document back.</comment>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Replace Member</value>
+    <comment>Button that replaces a set member with the edited one.</comment>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Restart Redis key scan</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Restart scan</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Run the Redis search</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain. Security &amp; secrets is a Settings section.</comment>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Save Field</value>
+    <comment>Button that writes an edited hash field.</comment>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Save Member</value>
+    <comment>Button that writes an edited sorted-set member.</comment>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Save Value</value>
+    <comment>Button that writes an edited list element.</comment>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Scan complete · # key loaded} other {Scan complete · # keys loaded}}</value>
+    <comment>Key scan progress. # is the number of keys loaded.</comment>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# key loaded · live SCAN} other {# keys loaded · live SCAN}}</value>
+    <comment>Key scan progress while scanning. # is the number of keys loaded. SCAN is the Redis command.</comment>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Redis key scan progress</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Score</value>
+    <comment>Column header: the score of a sorted-set member.</comment>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Document</value>
+    <comment>Column header: the key of a document found by a search.</comment>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Index</value>
+    <comment>Label of the box that picks a Redis Search index.</comment>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis search index</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Search matched {total, number}</value>
+    <comment>Status after a search. {total} is the number of matching documents.</comment>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Search matched {total, number}; showing first 200</value>
+    <comment>Status after a search. {total} is the number of matching documents.</comment>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Query</value>
+    <comment>Label of the Redis Search query box (noun).</comment>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis search query</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Result</value>
+    <comment>Column header: the content of a search result.</comment>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis search results</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>This server doesn’t support FT.SEARCH, or your Redis user can’t check which commands it supports.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search is unavailable</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Search</value>
+    <comment>Tab that shows Redis Search (full-text index queries).</comment>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Query a Redis search index</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Select connection</value>
+    <comment>Connection button label when the panel has nothing to connect to yet.</comment>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Select a key to inspect its value.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Select a row above to edit it.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>The selected Redis entry</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Selected Redis key</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+    <comment>Server summary. {version} is the Redis version, {topology} the deployment kind (Standalone, Cluster, …), {database} the logical database number. DB is the Redis term.</comment>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Redis server summary</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Set Value</value>
+    <comment>Button that writes a string key's value.</comment>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis state</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Connected</value>
+    <comment>Panel status.</comment>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Connecting</value>
+    <comment>Panel status.</comment>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Connection failed</value>
+    <comment>Panel status.</comment>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Disconnected</value>
+    <comment>Panel status.</comment>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Password required</value>
+    <comment>Panel status.</comment>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Subscribe</value>
+    <comment>Button (verb).</comment>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Subscribe</value>
+    <comment>Heading of the subscribe section.</comment>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Subscribe to a Redis channel</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis channel or pattern</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Channel or pattern</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Redis subscription kind</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis subscriptions</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura connects to Redis over TCP only. Enter the server’s host and port.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+    <comment>Redis deployment kind in the panel's status line.</comment>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+    <comment>Redis deployment kind in the panel's status line. Sentinel is the Redis term.</comment>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+    <comment>Redis deployment kind in the panel's status line.</comment>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Unknown</value>
+    <comment>Redis deployment kind in the panel's status line, when the server did not say.</comment>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Redis time to live in seconds</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL seconds</value>
+    <comment>Label of the time-to-live box, in seconds. TTL is the Redis term.</comment>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Seconds until the key expires. Empty removes the deadline.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>unknown</value>
+    <comment>Stands in for the Redis version when the server doesn't report one.</comment>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Unsubscribe</value>
+    <comment>Button (verb).</comment>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Unsubscribe from the selected Redis subscription</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura can’t create a key of that type. Choose another type.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis view</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis said: {reply}</value>
+    <comment>An error sentence followed by the server's own reply. {message} is Asura's sentence; {reply} is the server's text, shown as it arrived.</comment>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Write the edited Redis value back</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Write the Redis value</value>
   </data>
 </root>

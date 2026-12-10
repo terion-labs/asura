@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public sealed class WindowsLocalFileProvider : LocalFileProvider
@@ -31,7 +33,7 @@ public sealed class WindowsLocalFileProvider : LocalFileProvider
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.InvalidName,
-                "The location contains a name that is invalid on Windows.");
+                FilesText.LocalProviderWindowsInvalidName);
         }
 
         return null;

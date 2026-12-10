@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.Globalization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -158,23 +159,23 @@ public abstract class ConnectionRuntimeAdapterBase : IConnectionRuntimeAdapter
         var update = stage switch
         {
             ConnectionProgressStage.ValidatingProfile =>
-                new ConnectionProgress(stage, "connection_validating", "Validating connection profile."),
+                new ConnectionProgress(stage, "connection_validating", ConnectionsText.ConnectionProgressValidating),
             ConnectionProgressStage.DetectingRuntime =>
-                new ConnectionProgress(stage, "connection_detecting_runtime", "Detecting connection runtime."),
+                new ConnectionProgress(stage, "connection_detecting_runtime", ConnectionsText.ConnectionProgressDetectingRuntime),
             ConnectionProgressStage.ResolvingCredentials =>
-                new ConnectionProgress(stage, "connection_resolving_credentials", "Resolving scoped credentials."),
+                new ConnectionProgress(stage, "connection_resolving_credentials", ConnectionsText.ConnectionProgressResolvingCredentials),
             ConnectionProgressStage.BuildingLaunchPlan =>
-                new ConnectionProgress(stage, "connection_building_plan", "Building a structured launch plan."),
+                new ConnectionProgress(stage, "connection_building_plan", ConnectionsText.ConnectionProgressBuildingPlan),
             ConnectionProgressStage.InspectingHostKey =>
-                new ConnectionProgress(stage, "connection_inspecting_host_key", "Inspecting the remote SSH host key."),
+                new ConnectionProgress(stage, "connection_inspecting_host_key", ConnectionsText.ConnectionProgressInspectingHostKey),
             ConnectionProgressStage.Authenticating =>
-                new ConnectionProgress(stage, "connection_authenticating", "Authenticating to the connection endpoint."),
+                new ConnectionProgress(stage, "connection_authenticating", ConnectionsText.ConnectionProgressAuthenticating),
             ConnectionProgressStage.ProbingEndpoint =>
-                new ConnectionProgress(stage, "connection_probing_endpoint", "Testing the connection endpoint."),
+                new ConnectionProgress(stage, "connection_probing_endpoint", ConnectionsText.ConnectionProgressProbing),
             ConnectionProgressStage.Reconnecting =>
-                new ConnectionProgress(stage, "connection_reconnecting", "Reconnecting to the endpoint."),
+                new ConnectionProgress(stage, "connection_reconnecting", ConnectionsText.ConnectionProgressReconnecting),
             ConnectionProgressStage.Completed =>
-                new ConnectionProgress(stage, "connection_completed", "Connection operation completed."),
+                new ConnectionProgress(stage, "connection_completed", ConnectionsText.ConnectionProgressCompleted),
             _ => throw new ArgumentOutOfRangeException(nameof(stage), stage, null),
         };
         progress?.Report(update);

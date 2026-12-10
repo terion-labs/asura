@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -59,8 +60,7 @@ public sealed class AppearancePreviewCoordinator
             {
                 return new(
                     null,
-                    "Appearance is already being edited in another window. "
-                    + "Apply or cancel that preview before editing here.");
+                    SettingsText.AppearancePreviewInUse);
             }
 
             var token = Guid.NewGuid();

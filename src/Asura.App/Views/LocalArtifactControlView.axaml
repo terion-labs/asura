@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.LocalArtifactControlView"
     x:DataType="vm:LocalArtifactControlViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -19,8 +20,8 @@
     <components:ErrorNoticesView DataContext="{Binding ErrorNotices}" />
     <controls:SettingsGroup
         x:Name="LocalArtifactGroup"
-        Heading="App-managed cache &amp; logs"
-        Description="Files Asura keeps in its own cache and log folders. The log in use isn’t listed.">
+        Heading="{x:Static v:SettingsText.StorageAppManagedCacheLogsHeading}"
+        Description="{x:Static v:SettingsText.StorageFilesAsuraKeepsOwnDescription}">
       <!-- One state at a time: loading, nothing listed, couldn't check, or
            the list. A refresh with items already listed keeps the list, and
            the summary row says it is reloading. Every state sits in the
@@ -37,22 +38,22 @@
           <controls:StateOverlay
               Margin="{controls:Inset Xl}"
               Kind="Loading"
-              Heading="Loading cache and log details…"
-              Body="Nothing is removed while Asura checks its storage." />
+              Heading="{x:Static v:SettingsText.StorageLoadingCacheLogDetailsHeading}"
+              Body="{x:Static v:SettingsText.StorageNothingRemovedWhileAsuraDescription}" />
         </Panel>
         <controls:StateOverlay
             Margin="{controls:Inset Xl}"
             IsVisible="{Binding HasNoInventory, FallbackValue=False}"
             Kind="Empty"
-            Heading="Nothing listed yet"
-            Body="Click Refresh to see what Asura has stored." />
+            Heading="{x:Static v:SettingsText.StorageNothingListedYetHeading}"
+            Body="{x:Static v:SettingsText.StorageClickRefreshSeeWhatDescription}" />
         <controls:StateOverlay
             Margin="{controls:Inset Xl}"
             IsVisible="{Binding HasError, FallbackValue=False}"
             Kind="Retry"
-            Heading="Storage couldn’t be checked"
-            Body="Nothing was removed. Click Refresh to try again."
-            ActionLabel="Refresh"
+            Heading="{x:Static v:SettingsText.StorageStorageCouldntCheckedHeading}"
+            Body="{x:Static v:SettingsText.StorageNothingWasRemovedClickDescription}"
+            ActionLabel="{x:Static v:CommonText.Refresh}"
             ActionRequested="OnRefreshClick"
             FocusTarget="PrimaryAction" />
         <ItemsControl
@@ -87,7 +88,7 @@
                       VerticalAlignment="Center"
                       Classes="DestructiveButton"
                       Click="OnClearClick"
-                      Content="Clear…"
+                      Content="{x:Static v:SettingsText.StorageClearButton}"
                       IsEnabled="{Binding HasFiles, FallbackValue=False}"
                       AutomationProperties.Name="{Binding ClearAutomationName}" />
                 </Grid>
@@ -115,16 +116,16 @@
               VerticalAlignment="Center"
               Classes="SecondaryButton"
               Click="OnRefreshClick"
-              Content="Refresh"
+              Content="{x:Static v:CommonText.Refresh}"
               IsEnabled="{Binding CanRefresh, FallbackValue=False}"
-              AutomationProperties.Name="Refresh the cache and log list" />
+              AutomationProperties.Name="{x:Static v:SettingsText.StorageRefreshCacheLogListAccessibleName}" />
         </Grid>
       </Border>
       <controls:SettingsGroup.Footer>
         <TextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here."
+            Text="{x:Static v:SettingsText.StorageSavedWorkspacesScreensConnectionsText}"
             TextWrapping="Wrap" />
       </controls:SettingsGroup.Footer>
     </controls:SettingsGroup>
