@@ -19,7 +19,7 @@ public sealed class KubernetesConnectionEditorViewModel : ObservableObject
     private string? _trustedAuthorityFingerprint;
     private IReadOnlyList<KubernetesContextReview> _contexts = [];
     private KubernetesContextReview? _selectedContext;
-    private string _reviewStatus = "Review the file to choose a context and inspect its authentication.";
+    private string _reviewStatus = KubernetesText.ReviewStatusInitial;
     private bool _busy;
 
     public KubernetesConnectionEditorViewModel(KubernetesConnectionProfile? existing = null,
@@ -68,9 +68,12 @@ public sealed class KubernetesConnectionEditorViewModel : ObservableObject
         }
     }
     public string ContextDescription => SelectedContext is { } context
-        ? $"{context.ApiServer} · {context.Authentication}{(context.InsecureTls ? " · TLS verification disabled in configuration" : "")}" : string.Empty;
+        ? context.InsecureTls
+            ? KubernetesText.ContextDescriptionInsecure(context.ApiServer, context.Authentication)
+            : $"{context.ApiServer} · {context.Authentication}"
+        : string.Empty;
     public string CredentialFilesDescription => SelectedContext?.CredentialFilePaths is { Count: > 0 } paths
-        ? "Credential files read when connecting:\n" + string.Join('\n', paths) : "No external credential files.";
+        ? KubernetesText.CredentialFilesList(string.Join('\n', paths)) : KubernetesText.NoCredentialFiles;
     public bool TrustConfiguration
     {
         get => SelectedContext?.AuthorityFingerprint is { } fingerprint && string.Equals(_trustedAuthorityFingerprint, fingerprint, StringComparison.Ordinal);
@@ -78,7 +81,11 @@ public sealed class KubernetesConnectionEditorViewModel : ObservableObject
     }
     public bool HasCredentialCommand => SelectedContext?.ExecFingerprint is not null;
     public string CredentialCommandDescription => SelectedContext is { ExecFingerprint: not null } context
-        ? $"{context.ExecCommand} {string.Join(' ', context.ExecArguments)}\nEnvironment names: {string.Join(", ", context.ExecEnvironmentNames)}\nFingerprint: {context.ExecFingerprint}" : string.Empty;
+        ? KubernetesText.CredentialCommandDetails(
+            $"{context.ExecCommand} {string.Join(' ', context.ExecArguments)}",
+            string.Join(", ", context.ExecEnvironmentNames),
+            context.ExecFingerprint)
+        : string.Empty;
     public bool TrustCredentialCommand
     {
         get => SelectedContext?.ExecFingerprint is { } fingerprint && string.Equals(_trustedFingerprint, fingerprint, StringComparison.Ordinal);
@@ -96,10 +103,10 @@ public sealed class KubernetesConnectionEditorViewModel : ObservableObject
             if (!string.Equals(path, KubeconfigPath, StringComparison.Ordinal)) { return; }
             Contexts = result.Contexts;
             SelectedContext = Contexts.FirstOrDefault(item => string.Equals(item.ContextName, ContextName, StringComparison.Ordinal));
-            ReviewStatus = $"{KubernetesText.ContextsFound(Contexts.Count)}. Reviewing doesn't run credential commands or connect.";
+            ReviewStatus = KubernetesText.ReviewStatusContextsFound(Contexts.Count);
         }
         catch (KubernetesRequestException exception) { ReviewStatus = KubernetesErrorText.Describe(exception, KubernetesActivity.ConfigurationReview); }
-        catch (NotSupportedException) { ReviewStatus = "Configuration review is unavailable in this execution environment."; }
+        catch (NotSupportedException) { ReviewStatus = KubernetesText.ReviewUnavailable; }
         finally { IsReviewing = false; }
     }
 
@@ -108,7 +115,7 @@ public sealed class KubernetesConnectionEditorViewModel : ObservableObject
         var profile = BuildProfile();
         if (!profile.Validate().IsValid)
         {
-            throw new ArgumentException("Enter a name, kubeconfig path, explicit context and valid namespace.");
+            throw new ArgumentException(KubernetesText.ConnectionFieldsInvalid);
         }
         return profile;
     }
@@ -124,6 +131,6 @@ public sealed class KubernetesConnectionEditorViewModel : ObservableObject
         _trustedAuthorityFingerprint = null;
         Contexts = [];
         SelectedContext = null;
-        ReviewStatus = "Configuration changed. Review its endpoint, TLS settings and credential sources before connecting.";
+        ReviewStatus = KubernetesText.ReviewStatusChanged;
     }
 }

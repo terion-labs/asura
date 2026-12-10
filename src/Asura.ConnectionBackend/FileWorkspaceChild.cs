@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Files;
 
 namespace Asura.ConnectionBackend;
@@ -50,8 +51,8 @@ internal static class FileWorkspaceChild
     internal static FileProviderError FailureAfterDispatch(FileWorkspaceOperation operation) => FileProviderError.Create(
         Mutates(operation) ? FileProviderErrorCode.PartialTransfer : FileProviderErrorCode.IoFailure,
         Mutates(operation)
-            ? "The file backend stopped before confirming the mutation. Changes may have completed. Reload and verify before retrying."
-            : "The file backend could not complete the read operation.");
+            ? FilesText.FileBackendMutationUnconfirmed
+            : FilesText.FileBackendReadFailed);
 
     internal static void Validate(FileWorkspaceRequest request)
     {

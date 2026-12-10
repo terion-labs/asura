@@ -1,6 +1,7 @@
 using System.Runtime.CompilerServices;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -241,7 +242,7 @@ public sealed class CatalogFileProviderRuntime :
                 new FilePanelError(
                     FilePanelErrorCode.Conflict,
                     "file_transfer_not_retryable",
-                    "Only failed or canceled transfers can be retried.",
+                    FilesText.TransferQueueNotRetryable,
                     false)));
         }
 
@@ -271,7 +272,7 @@ public sealed class CatalogFileProviderRuntime :
                 ? new FileProviderTestResult(
                     true,
                     "file_provider_test_succeeded",
-                    $"Connected to {profile.Name} and listed its configured root.",
+                    FilesText.ProviderRuntimeTestSucceeded(profile.Name),
                     descriptor)
                 : new FileProviderTestResult(
                     false,
@@ -285,7 +286,7 @@ public sealed class CatalogFileProviderRuntime :
             return new FileProviderTestResult(
                 false,
                 "file_provider_test_cancelled",
-                "The test was canceled.");
+                FilesText.ProviderRuntimeTestCanceled);
         }
         catch (FileProviderAdapterConfigurationException exception)
         {
@@ -632,7 +633,7 @@ public sealed class CatalogFileProviderRuntime :
                         null,
                         FileProviderRuntimeDiagnosticSeverity.Error,
                         "file_provider_refresh_failed",
-                        "Asura couldn't reload the saved file locations, so it's still using the ones it loaded before."),
+                        FilesText.ProviderRuntimeReloadFailed),
                 ];
             }
 
@@ -686,7 +687,7 @@ public sealed class CatalogFileProviderRuntime :
                     stored.Value.Id,
                     FileProviderRuntimeDiagnosticSeverity.Error,
                     "file_provider_id_reserved",
-                    "The profile ID 'builtin.files.home' is reserved for the built-in Home provider."));
+                    FilesText.ProviderRuntimeIdReserved));
                 continue;
             }
 
@@ -822,7 +823,7 @@ public sealed class CatalogFileProviderRuntime :
                 profile.Id,
                 FileProviderRuntimeDiagnosticSeverity.Warning,
                 "ftp_plaintext_transport",
-                "FTP credentials and file contents are transmitted without TLS."));
+                FilesText.ProviderRuntimeFtpPlaintext));
         }
 
         if (profile.Configuration is FileProviderConfiguration.S3
@@ -834,7 +835,7 @@ public sealed class CatalogFileProviderRuntime :
                 profile.Id,
                 FileProviderRuntimeDiagnosticSeverity.Information,
                 "s3_initial_prefix",
-                "The S3 root prefix selects the initial browser location; bucket-level access is governed by the credential policy."));
+                FilesText.ProviderRuntimeS3Prefix));
         }
     }
 
@@ -849,15 +850,15 @@ public sealed class CatalogFileProviderRuntime :
     {
         FileProviderAdapterConfigurationException => exception.Message,
         ArgumentException => InvalidSettingsMessage(exception),
-        DirectoryNotFoundException => "The location's root folder doesn't exist. Choose another folder in Settings.",
-        UnauthorizedAccessException => "Asura doesn't have permission to open the location's root folder. Check its permissions, or choose another folder.",
-        _ => "Asura couldn't open this file location. Check its settings, then try again.",
+        DirectoryNotFoundException => FilesText.ProviderRuntimeRootMissing,
+        UnauthorizedAccessException => FilesText.ProviderRuntimeRootDenied,
+        _ => FilesText.ProviderRuntimeOpenFailed,
     };
 
     private static string InvalidSettingsMessage(Exception exception)
     {
         SecretSafeDiagnosticProjection.WriteTrace("files.provider.configuration.invalid", exception);
-        return "Some of this file location's settings aren't complete or aren't valid. Check them, then try again.";
+        return FilesText.ProviderRuntimeSettingsInvalid;
     }
 
     private static FileProviderTestResult InvalidTest(string message) => new(
@@ -868,13 +869,13 @@ public sealed class CatalogFileProviderRuntime :
     private static FileProviderTestResult UnavailableTest() => new(
         false,
         "file_provider_unavailable",
-        "Asura couldn't reach this file location. Check its address and sign-in details, then test again.");
+        FilesText.ProviderRuntimeUnreachable);
 
     private static FilePanelResult<T> MissingTransfer<T>() => FilePanelResult<T>.Failure(
         new FilePanelError(
             FilePanelErrorCode.NotFound,
             "file_transfer_not_found",
-            "The requested transfer is no longer active.",
+            FilesText.TransferQueueNoLongerActive,
             false));
 
     private static bool IsTerminal(FilePanelTransferState state) => state is

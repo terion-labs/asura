@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public abstract partial class RemoteHierarchicalFileProvider
@@ -10,7 +12,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.LimitExceeded,
-                $"The requested {_protocolName} list page is too large.");
+                FilesText.RemoteProviderPageTooLarge(_protocolName));
         }
 
         var resolved = Resolve(request.Location);
@@ -28,7 +30,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 return Failure<FilePage>(
                     FileProviderErrorCode.InvalidLocation,
-                    $"The {_protocolName} continuation token is invalid for this folder.");
+                    FilesText.RemoteProviderContinuationInvalid(_protocolName));
             }
 
             return FileProviderResult<FilePage>.Success(PageFromSnapshot(
@@ -52,12 +54,12 @@ public abstract partial class RemoteHierarchicalFileProvider
         var directoryEntry = inspection.Leaf;
         if (directoryEntry is null)
         {
-            return Failure<FilePage>(FileProviderErrorCode.NotFound, "The remote folder was not found.");
+            return Failure<FilePage>(FileProviderErrorCode.NotFound, FilesText.RemoteProviderFolderNotFound);
         }
 
         if (directoryEntry.Kind != FileEntryKind.Directory)
         {
-            return Failure<FilePage>(FileProviderErrorCode.NotDirectory, "The remote location is not a folder.");
+            return Failure<FilePage>(FileProviderErrorCode.NotDirectory, FilesText.RemoteProviderNotFolder);
         }
 
         var locationVersionError = CheckLocationVersion(request.Location, directoryEntry);
@@ -86,7 +88,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 return Failure<FilePage>(
                     FileProviderErrorCode.IoFailure,
-                    $"The {_protocolName} server returned an unrepresentable file name.");
+                    FilesText.RemoteProviderUnrepresentableName(_protocolName));
             }
 
             if (remoteEntry.Name.Any(char.IsControl)
@@ -97,7 +99,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 return Failure<FilePage>(
                     FileProviderErrorCode.IoFailure,
-                    $"The {_protocolName} server returned an unsafe file name.");
+                    FilesText.RemoteProviderUnsafeName(_protocolName));
             }
 
             var childLocation = new FileLocation(
@@ -160,7 +162,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             .ConfigureAwait(false);
         if (remoteEntry is null)
         {
-            return Failure<FileEntry>(FileProviderErrorCode.NotFound, "The remote entry was not found.");
+            return Failure<FileEntry>(FileProviderErrorCode.NotFound, FilesText.RemoteProviderEntryNotFound);
         }
 
         var versionError = CheckLocationVersion(location, remoteEntry);
@@ -207,7 +209,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             return RemotePathInspection.Failed(
                 FileProviderError.Create(
                     FileProviderErrorCode.NotFound,
-                    "The remote filesystem root was not found."));
+                    FilesText.RemoteProviderFilesystemRootMissing));
         }
 
         if (root.Kind == FileEntryKind.Link)
@@ -215,7 +217,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             return RemotePathInspection.Failed(
                 FileProviderError.Create(
                     FileProviderErrorCode.LinkNotAllowed,
-                    "The remote filesystem root is a symbolic link."));
+                    FilesText.RemoteProviderFilesystemRootLink));
         }
 
         if (root.Kind != FileEntryKind.Directory)
@@ -223,7 +225,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             return RemotePathInspection.Failed(
                 FileProviderError.Create(
                     FileProviderErrorCode.NotDirectory,
-                    "The remote filesystem root is not a folder."));
+                    FilesText.RemoteProviderFilesystemRootNotFolder));
         }
 
         var components = _remoteRootSegments
@@ -241,8 +243,8 @@ public abstract partial class RemoteHierarchicalFileProvider
                     FileProviderError.Create(
                         FileProviderErrorCode.NotFound,
                         index < _remoteRootSegments.Count
-                            ? "The configured remote root was not found."
-                            : "A remote path component was not found."));
+                            ? FilesText.RemoteProviderRootMissing
+                            : FilesText.RemoteProviderComponentMissing));
             }
 
             if (entry.Kind == FileEntryKind.Link)
@@ -250,7 +252,7 @@ public abstract partial class RemoteHierarchicalFileProvider
                 return RemotePathInspection.Failed(
                     FileProviderError.Create(
                         FileProviderErrorCode.LinkNotAllowed,
-                        "A remote path component is a symbolic link."));
+                        FilesText.RemoteProviderComponentLink));
             }
 
             var isIncludedLeaf = includeLeaf
@@ -261,7 +263,7 @@ public abstract partial class RemoteHierarchicalFileProvider
                 return RemotePathInspection.Failed(
                     FileProviderError.Create(
                         FileProviderErrorCode.NotDirectory,
-                        "A remote path component is not a folder."));
+                        FilesText.RemoteProviderComponentNotFolder));
             }
 
             currentEntry = entry;
@@ -286,7 +288,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             return RemotePathInspection.Failed(
                 FileProviderError.Create(
                     FileProviderErrorCode.NotFound,
-                    "A remote path component was not found."));
+                    FilesText.RemoteProviderComponentMissing));
         }
 
         if (entry.Kind == FileEntryKind.Link)
@@ -294,7 +296,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             return RemotePathInspection.Failed(
                 FileProviderError.Create(
                     FileProviderErrorCode.LinkNotAllowed,
-                    "A remote path component is a symbolic link."));
+                    FilesText.RemoteProviderComponentLink));
         }
 
         if (!includeLeaf && entry.Kind != FileEntryKind.Directory)
@@ -302,7 +304,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             return RemotePathInspection.Failed(
                 FileProviderError.Create(
                     FileProviderErrorCode.NotDirectory,
-                    "A remote path component is not a folder."));
+                    FilesText.RemoteProviderComponentNotFolder));
         }
 
         return new RemotePathInspection(null, includeLeaf ? entry : null);
@@ -341,7 +343,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             ? null
             : FileProviderError.Create(
                 FileProviderErrorCode.PreconditionFailed,
-                "The remote location version is stale.");
+                FilesText.RemoteProviderVersionStale);
     }
 
     private FileProviderResult<FileEntry> ToFileEntry(
@@ -374,7 +376,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileVersion>(
                 FileProviderErrorCode.IoFailure,
-                $"The {_protocolName} server returned an invalid metadata revision.");
+                FilesText.RemoteProviderInvalidRevision(_protocolName));
         }
     }
 
@@ -404,7 +406,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 return FileProviderError.Create(
                     FileProviderErrorCode.PreconditionFailed,
-                    "The remote destination version is stale.");
+                    FilesText.RemoteProviderDestinationVersionStale);
             }
         }
 
@@ -412,13 +414,13 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             FileMutationPrecondition.MustNotExist when existing is not null => FileProviderError.Create(
                 FileProviderErrorCode.Conflict,
-                "The remote destination already exists."),
+                FilesText.RemoteProviderDestinationExists),
             FileMutationPrecondition.MustExist when existing is null => FileProviderError.Create(
                 FileProviderErrorCode.NotFound,
-                "The remote destination does not exist."),
+                FilesText.RemoteProviderDestinationMissing),
             FileMutationPrecondition.VersionMatches when existing is null => FileProviderError.Create(
                 FileProviderErrorCode.PreconditionFailed,
-                "The remote destination does not exist."),
+                FilesText.RemoteProviderDestinationMissing),
             _ => null,
         };
     }

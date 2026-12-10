@@ -46,7 +46,7 @@ public sealed class NetworkPolicyConnectionOptionViewModel : ObservableObject
 
     public string KindLabel => Kind is { } kind
         ? NetworkConnectionPresentation.KindLabel(kind)
-        : "Missing";
+        : ShellText.RouteKindMissing;
 
     public Symbol KindSymbol => Kind is { } kind
         ? NetworkConnectionPresentation.KindSymbol(kind)
@@ -79,7 +79,7 @@ public sealed class NetworkRouteChoiceViewModel
 
     public bool IsDirect => Connection is null;
 
-    public string Name => Connection?.Name ?? "Direct";
+    public string Name => Connection?.Name ?? ShellText.RouteDirect;
 
     public string KindLabel => Connection?.KindLabel ?? string.Empty;
 }
@@ -130,9 +130,9 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
         {
             options.Add(new(
                 missingId,
-                $"Missing route ({missingId.Value})",
+                ShellText.RouteMissingName(missingId.Value),
                 null,
-                "Remove this unavailable route before saving.",
+                ShellText.RouteMissingDetail,
                 isAvailable: true));
         }
 
@@ -300,15 +300,15 @@ public sealed class NetworkPolicyEditorViewModel : ObservableObject, IDisposable
     public bool CanSave => IsDirty && IsValid;
 
     public string Summary => IsEnabled && SelectedConnection is { } selected
-        ? $"Traffic uses {selected.Name}."
-        : "Traffic connects directly.";
+        ? ShellText.RouteSummaryUses(selected.Name)
+        : ShellText.RouteSummaryDirect;
 
     public NetworkPolicy CreatePolicy()
     {
         if (!IsValid)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "Remove the missing routes, then choose one that is available before saving."));
+                ShellText.RouteRemoveMissingFirst));
         }
 
         return new(
@@ -425,7 +425,7 @@ public static class NetworkConnectionPresentation
 
     public static string KindLabel(NetworkConnectionKind kind) => kind switch
     {
-        NetworkConnectionKind.Proxy => "Proxy",
+        NetworkConnectionKind.Proxy => ShellText.RouteKindProxy,
         NetworkConnectionKind.WireGuard => "WireGuard",
         NetworkConnectionKind.OpenVpn => "OpenVPN",
         NetworkConnectionKind.AnyConnect => "AnyConnect",
@@ -436,10 +436,10 @@ public static class NetworkConnectionPresentation
     public static string Summary(NetworkConnectionConfiguration configuration) => configuration switch
     {
         NetworkConnectionConfiguration.Proxy proxy => proxy.Endpoint.AbsoluteUri,
-        NetworkConnectionConfiguration.WireGuard => $"WireGuard configuration from {PlatformTerms.SecretStore}",
-        NetworkConnectionConfiguration.OpenVpn => $"OpenVPN profile from {PlatformTerms.SecretStore}",
+        NetworkConnectionConfiguration.WireGuard => ShellText.RouteWireGuardSummary(PlatformTerms.SecretStore),
+        NetworkConnectionConfiguration.OpenVpn => ShellText.RouteOpenVpnSummary(PlatformTerms.SecretStore),
         NetworkConnectionConfiguration.AnyConnect anyConnect => anyConnect.Gateway.AbsoluteUri,
-        NetworkConnectionConfiguration.Tailscale tailscale => $"Exit node {tailscale.ExitNode}",
+        NetworkConnectionConfiguration.Tailscale tailscale => ShellText.RouteTailscaleSummary(tailscale.ExitNode),
         _ => throw new ArgumentOutOfRangeException(nameof(configuration)),
     };
 }

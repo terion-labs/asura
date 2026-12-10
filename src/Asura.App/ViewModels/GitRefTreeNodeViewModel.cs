@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.App.ViewModels;
 
 /// <summary>A slash-delimited ref tree keeps folder expansion through snapshot refreshes.</summary>
@@ -16,7 +18,7 @@ public sealed class GitRefTreeNodeViewModel(string name, string path, bool expan
     public string AccessibleName => Item?.Name ?? Name;
 
     /// <summary>The current branch's status, said beside its name; nothing for any other row.</summary>
-    public string? AccessibleStatus => Item is { IsCurrent: true } ? "Current branch" : null;
+    public string? AccessibleStatus => Item is { IsCurrent: true } ? GitText.RefCurrentBranch : null;
     public IReadOnlyList<GitRefTreeNodeViewModel> Children => _children;
     internal void Add(GitRefTreeNodeViewModel item) => _children.Add(item);
 

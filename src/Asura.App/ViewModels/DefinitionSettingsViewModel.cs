@@ -107,7 +107,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         var stored = _catalog.Snapshot.Layouts.SingleOrDefault(item => item.Value.Id == id);
         if (stored is null)
         {
-            error = "That layout no longer exists.";
+            error = SettingsText.WorkspacesLayoutMissing;
             return false;
         }
 
@@ -125,7 +125,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         if (LayoutDesignerEditor is null)
         {
             return Fail<StoredDefinition<LayoutDefinition>>(
-                "Open the layout designer before saving a layout.");
+                SettingsText.WorkspacesOpenLayoutDesignerFirst);
         }
 
         LayoutDesignerSaveRequest request;
@@ -138,7 +138,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
             return Fail<StoredDefinition<LayoutDefinition>>(FailureReason.Refusal(
                 "layout.save.refused",
                 exception,
-                "Asura can’t save the layout yet. Check that every slot has a place in the grid, then save again."));
+                SettingsText.WorkspacesLayoutCantSave));
         }
 
         return await _catalog.SaveLayoutAsync(
@@ -158,7 +158,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         if (rows is < 1 or > 4 || columns is < 1 or > 4)
         {
             return Fail<StoredDefinition<LayoutDefinition>>(
-                "Layout rows and columns must be between one and four.");
+                SettingsText.WorkspacesLayoutGridRange);
         }
 
         var slots = new List<LayoutSlotDefinition>();
@@ -176,7 +176,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         var geometry = new LayoutDefinition(
             LayoutId.New(),
             LayoutDefinition.CurrentSchemaVersion,
-            RequireName(name, "Layout"),
+            RequireName(name, SettingsText.WorkspacesLayoutDefaultName),
             new LayoutGrid(columns, rows),
             slots);
         var definition = new LayoutDefinition(
@@ -213,7 +213,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         var stored = _catalog.Snapshot.Keymaps.SingleOrDefault(item => item.Value.Id == profile.Id);
         if (stored is null)
         {
-            error = "That shortcut profile no longer exists.";
+            error = SettingsText.ShortcutsProfileMissing;
             return false;
         }
 
@@ -228,7 +228,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         if (SelectedKeybindingProfile is not { IsBuiltIn: true } selected)
         {
-            error = "Select a built-in shortcut preset to clone.";
+            error = SettingsText.ShortcutsSelectPresetToClone;
             return false;
         }
 
@@ -237,12 +237,12 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
             .SingleOrDefault(item => item.Id == selected.Id);
         if (source is null)
         {
-            error = "That built-in shortcut preset no longer exists.";
+            error = SettingsText.ShortcutsPresetMissing;
             return false;
         }
 
         var cloneId = new KeymapProfileId($"user.keymap.{Guid.NewGuid():N}");
-        var cloneName = $"{source.Name} copy";
+        var cloneName = SettingsText.ShortcutsClonedProfileName(source.Name);
         var editor = KeybindingSettingsEditor.ClonePreset(
             source,
             cloneId,
@@ -271,7 +271,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         if (KeybindingEditorSession is null)
         {
             return Fail<StoredDefinition<KeymapProfile>>(
-                "Select a shortcut profile before saving.");
+                SettingsText.ShortcutsSelectProfileBeforeSaving);
         }
 
         KeybindingSettingsSaveRequest request;
@@ -284,7 +284,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
             return Fail<StoredDefinition<KeymapProfile>>(FailureReason.Refusal(
                 "keyboard-shortcuts.save.refused",
                 exception,
-                "Asura can’t save the shortcuts yet. Resolve any conflicts, then save again."));
+                SettingsText.ShortcutsCantSave));
         }
 
         var result = await _catalog.SaveKeymapAsync(
@@ -418,7 +418,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
             return true;
         }
 
-        error = "Save or discard the current layout changes first.";
+        error = SettingsText.WorkspacesLayoutChangesPending;
         return false;
     }
 
@@ -484,11 +484,11 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
                     && (issue.BindingIndex == bindingIndex
                         || issue.OtherBindingIndex == bindingIndex));
                 rows.Add(new(
-                    command?.Category ?? "Unknown",
+                    command?.CategoryTitle ?? CommonText.Unknown,
                     command?.TitleFor(binding.Arguments) ?? binding.CommandId.Value,
                     KeySequenceDisplay.Format(binding.Sequence),
                     profile.Name,
-                    hasConflict ? "Conflict" : "Active",
+                    hasConflict ? SettingsText.ShortcutsRowStateConflict : SettingsText.ShortcutsRowStateActive,
                     hasConflict));
             }
         }

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -94,7 +95,7 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
         IBrowserRendererViewFactory rendererViewFactory,
         string? connectionDisplayName = null,
         IBrowserHistory? history = null)
-        : base(id, PanelKind.Browser, title, "Browser")
+        : base(id, PanelKind.Browser, title, PanelTypes.Browser)
     {
         ArgumentNullException.ThrowIfNull(owner);
         ArgumentNullException.ThrowIfNull(initialAddress);
@@ -140,11 +141,11 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
 
     public string BrowserProfileDisplayName =>
         _profile.Selection.Partition.Kind == BrowserProfileKind.Workspace
-            ? $"{_profile.Definition.Name} · Isolated workspace"
+            ? BrowserText.ProfileIsolatedWorkspace(_profile.Definition.Name)
             : _profile.Definition.Name;
 
     public string ConnectionDisplayName => _connectionDisplayName ?? (_connection.Endpoint is ConnectionEndpoint.Local
-        ? "Local"
+        ? CommonText.Local
         : _connection.Name);
 
     public BrowserRendererView? RendererView
@@ -162,7 +163,7 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (SetProperty(ref _routeErrorMessage, value))
             {
-                ReportError(value, "Browser connection failed");
+                ReportError(value, BrowserText.ConnectionFailedTitle);
                 OnPropertyChanged(nameof(HasRouteError));
             }
         }
@@ -213,8 +214,8 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
     /// <summary>Why the browser couldn't start, with what to do next.</summary>
     internal static string RouteFailureMessage(Exception exception) => exception switch
     {
-        TimeoutException => "The browser didn’t start in time. Try again, or choose another connection from the connection menu.",
-        _ => "Asura couldn’t start the browser on this connection. Try again, or choose another connection from the connection menu.",
+        TimeoutException => BrowserText.StartTimedOut,
+        _ => BrowserText.StartFailed,
     };
 
     internal bool HasInteractiveAttachment =>
@@ -381,7 +382,7 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
         catch (Exception exception) when (exception is not OperationCanceledException)
         {
             SecretSafeDiagnostics.WriteTrace("browser.history.search.failed", exception);
-            HistoryStatus = "Browsing history isn't available right now. Try again.";
+            HistoryStatus = BrowserText.HistoryUnavailableRetry;
             OnPropertyChanged(nameof(HistoryStatus));
             return [];
         }
@@ -412,7 +413,7 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
         catch (Exception exception) when (exception is not OperationCanceledException)
         {
             SecretSafeDiagnostics.WriteTrace("browser.history.clear.failed", exception);
-            HistoryStatus = "Asura couldn't clear the browsing history. Try again.";
+            HistoryStatus = BrowserText.HistoryClearFailed;
         }
         finally
         {
@@ -518,7 +519,7 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
         catch (Exception exception)
         {
             SecretSafeDiagnostics.WriteTrace("browser.history.record.failed", exception);
-            HistoryStatus = "Browsing history isn't available right now. Pages you visit aren't being saved to it.";
+            HistoryStatus = BrowserText.HistoryUnavailableNotSaving;
             OnPropertyChanged(nameof(HistoryStatus));
         }
     }

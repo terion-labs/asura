@@ -1,7 +1,7 @@
-using System.Globalization;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -40,17 +40,17 @@ internal static class DefinitionExecutionReview
                 case ConnectionProfile connection:
                     {
                         var details = new StringBuilder();
-                        details.AppendLine(CultureInfo.InvariantCulture, $"Connection: {connection.Id.Value}");
-                        details.AppendLine(CultureInfo.InvariantCulture, $"Endpoint: {DescribeEndpoint(connection.Endpoint)}; authentication: {DescribeAuthentication(connection.Authentication)}");
+                        details.AppendLine(ShellText.DefinitionReviewConnectionLine(connection.Id.Value));
+                        details.AppendLine(ShellText.DefinitionReviewEndpointLine(DescribeEndpoint(connection.Endpoint), DescribeAuthentication(connection.Authentication)));
                         if (connection.Startup.Command is { } command)
                         {
-                            details.AppendLine(CultureInfo.InvariantCulture, $"Automatically runs: {command}");
+                            details.AppendLine(ShellText.DefinitionReviewRunsLine(command));
                         }
                         foreach (var variable in connection.Startup.Environment)
                         {
-                            details.AppendLine(CultureInfo.InvariantCulture, $"Environment: {variable.Name}={variable.Value}");
+                            details.AppendLine(ShellText.DefinitionReviewEnvironmentLine(variable.Name, variable.Value.ToString()));
                         }
-                        result.Add(new($"Connection authority and startup — {connection.Name}", details.ToString()));
+                        result.Add(new(ShellText.DefinitionReviewConnectionHeading(connection.Name), details.ToString()));
                         if (connection.HostConnectionId is { } host)
                         {
                             Reference(new(ConnectionProfile.Kind, host.Value));
@@ -58,8 +58,10 @@ internal static class DefinitionExecutionReview
                     }
                     break;
                 case KubernetesConnectionProfile kubernetes:
-                    result.Add(new($"Kubernetes connection - {kubernetes.Name}",
-                        $"Context: {kubernetes.ContextName}\nConfiguration: {kubernetes.KubeconfigPath ?? "managed configuration must be supplied"}\nImported profiles remain disabled. Review credential executables and local file access before connecting."));
+                    result.Add(new(ShellText.DefinitionReviewKubernetesHeading(kubernetes.Name),
+                        ShellText.DefinitionReviewKubernetesDetails(
+                            kubernetes.ContextName,
+                            kubernetes.KubeconfigPath ?? ShellText.DefinitionReviewKubernetesManagedConfiguration)));
                     if (kubernetes.TunnelConnectionId is { } kubernetesTunnel)
                     {
                         Reference(new(ConnectionProfile.Kind, kubernetesTunnel.Value));
@@ -72,13 +74,15 @@ internal static class DefinitionExecutionReview
                     if (workspace.IsIsolated)
                     {
                         var details = new StringBuilder();
-                        details.AppendLine(CultureInfo.InvariantCulture, $"Guest image: {workspace.IsolationImageReference ?? WorkspaceIsolationImages.Default}");
-                        details.AppendLine("Opening this workspace boots code from that image.");
+                        details.AppendLine(ShellText.DefinitionReviewGuestImageLine(workspace.IsolationImageReference ?? WorkspaceIsolationImages.Default));
+                        details.AppendLine(ShellText.DefinitionReviewBootsImage);
                         foreach (var mount in workspace.IsolationMounts)
                         {
-                            details.AppendLine(CultureInfo.InvariantCulture, $"{(mount.IsReadOnly ? "Read-only" : "WRITABLE")} host mount: {mount.HostPath} → {mount.GuestPath}");
+                            details.AppendLine(mount.IsReadOnly
+                                ? ShellText.DefinitionReviewMountReadOnly(mount.HostPath, mount.GuestPath)
+                                : ShellText.DefinitionReviewMountWritable(mount.HostPath, mount.GuestPath));
                         }
-                        result.Add(new($"Isolated workspace — {workspace.Name}", details.ToString()));
+                        result.Add(new(ShellText.DefinitionReviewIsolatedHeading(workspace.Name), details.ToString()));
                     }
                     foreach (var entry in workspace.Entries)
                     {
@@ -98,26 +102,26 @@ internal static class DefinitionExecutionReview
                     break;
                 case DatabaseConnectionProfile database:
                     var databaseDetails = new StringBuilder();
-                    databaseDetails.AppendLine(CultureInfo.InvariantCulture, $"Driver: {database.DriverId}");
-                    databaseDetails.AppendLine(CultureInfo.InvariantCulture, $"Target/options: {database.ConnectionString}");
-                    databaseDetails.AppendLine("Opening a database panel can connect automatically. Integrated authentication uses this computer's account authority when configured.");
+                    databaseDetails.AppendLine(ShellText.DefinitionReviewDriverLine(database.DriverId));
+                    databaseDetails.AppendLine(ShellText.DefinitionReviewTargetLine(database.ConnectionString));
+                    databaseDetails.AppendLine(ShellText.DefinitionReviewDatabaseConnects);
                     if (database.PasswordSecret is { } secret)
                     {
-                        databaseDetails.AppendLine(CultureInfo.InvariantCulture, $"Stored credential reference: {secret.Value}");
+                        databaseDetails.AppendLine(ShellText.DefinitionReviewCredentialLine(secret.Value));
                     }
                     if (database.TunnelConnectionId is { } tunnel)
                     {
-                        databaseDetails.AppendLine(CultureInfo.InvariantCulture, $"Uses saved SSH route: {tunnel.Value}");
+                        databaseDetails.AppendLine(ShellText.DefinitionReviewSshRouteLine(tunnel.Value));
                         if (available.GetValueOrDefault(new(ConnectionProfile.Kind, tunnel.Value)) is ConnectionProfile route)
                         {
-                            databaseDetails.AppendLine(CultureInfo.InvariantCulture, $"SSH endpoint: {DescribeEndpoint(route.Endpoint)}; authentication: {DescribeAuthentication(route.Authentication)}");
+                            databaseDetails.AppendLine(ShellText.DefinitionReviewSshEndpointLine(DescribeEndpoint(route.Endpoint), DescribeAuthentication(route.Authentication)));
                         }
                     }
                     if (database.InlineTunnel is { } inline)
                     {
-                        databaseDetails.AppendLine(CultureInfo.InvariantCulture, $"Inline SSH endpoint: {DescribeEndpoint(inline.Endpoint)}; authentication: {DescribeAuthentication(inline.Authentication)}");
+                        databaseDetails.AppendLine(ShellText.DefinitionReviewInlineSshEndpointLine(DescribeEndpoint(inline.Endpoint), DescribeAuthentication(inline.Authentication)));
                     }
-                    result.Add(new($"Database connection — {database.Name}", databaseDetails.ToString()));
+                    result.Add(new(ShellText.DefinitionReviewDatabaseHeading(database.Name), databaseDetails.ToString()));
                     break;
             }
         }
@@ -128,8 +132,11 @@ internal static class DefinitionExecutionReview
             {
                 if (panel.Startup.Commands.Count > 0)
                 {
-                    result.Add(new($"Panel startup — {owner} / {panel.Title}",
-                        $"Panel: {panel.Id.Value}; connection: {panel.ConnectionId?.Value ?? "local"}\nAutomatically runs:\n{string.Join('\n', panel.Startup.Commands)}"));
+                    result.Add(new(ShellText.DefinitionReviewPanelStartupHeading(owner, panel.Title ?? string.Empty),
+                        ShellText.DefinitionReviewPanelStartupDetails(
+                            panel.Id.Value,
+                            panel.ConnectionId?.Value ?? ShellText.DefinitionReviewLocalConnection,
+                            string.Join('\n', panel.Startup.Commands))));
                 }
                 if (panel.KubernetesTarget is { } kubernetes)
                 {
@@ -141,8 +148,11 @@ internal static class DefinitionExecutionReview
                 }
                 if (panel.Kind == ScreenPanelKind.Browser && panel.Startup.Location is { } address)
                 {
-                    result.Add(new($"Browser startup — {owner} / {panel.Title}",
-                        $"Panel: {panel.Id.Value}; connection: {panel.ConnectionId?.Value ?? "local"}\nDestination: {address}\nOpening this workspace or screen loads this address automatically, including in background tabs before they are selected."));
+                    result.Add(new(ShellText.DefinitionReviewBrowserStartupHeading(owner, panel.Title ?? string.Empty),
+                        ShellText.DefinitionReviewBrowserStartupDetails(
+                            panel.Id.Value,
+                            panel.ConnectionId?.Value ?? ShellText.DefinitionReviewLocalConnection,
+                            address)));
                 }
                 if (panel.Kind == ScreenPanelKind.DatabaseViewer && panel.Startup.Location is { } target)
                 {
@@ -152,13 +162,13 @@ internal static class DefinitionExecutionReview
                     }
                     else if (string.Equals(target, DatabaseRecoveryToken.ReconnectTarget, StringComparison.Ordinal))
                     {
-                        result.Add(new($"Database reconnect required — {owner} / {panel.Title}",
-                            "The device-local confidential target is not imported. Choose this database connection again after opening the workspace. No stored database or SSH credential is accessed by this imported panel."));
+                        result.Add(new(ShellText.DefinitionReviewDatabaseReconnectHeading(owner, panel.Title ?? string.Empty),
+                            ShellText.DefinitionReviewDatabaseReconnectDetails));
                     }
                     else
                     {
-                        result.Add(new($"Database auto-connect — {owner} / {panel.Title}",
-                            $"Target/options: {target}\nOpening this panel connects automatically; integrated authentication may use this computer's account authority."));
+                        result.Add(new(ShellText.DefinitionReviewDatabaseAutoConnectHeading(owner, panel.Title ?? string.Empty),
+                            ShellText.DefinitionReviewDatabaseAutoConnectDetails(target)));
                     }
                 }
             }
@@ -167,16 +177,16 @@ internal static class DefinitionExecutionReview
 
     private static string DescribeAuthentication(ConnectionAuthentication authentication) => authentication switch
     {
-        ConnectionAuthentication.None => "no stored credential",
-        ConnectionAuthentication.SshAgent => "host SSH agent (may authenticate with loaded keys)",
-        ConnectionAuthentication.Password password => $"stored password reference {password.PasswordSecret.Value}",
-        ConnectionAuthentication.PrivateKey key => $"stored private-key reference {key.PrivateKeySecret.Value}",
-        _ => "unknown authentication",
+        ConnectionAuthentication.None => ShellText.DefinitionReviewAuthenticationNone,
+        ConnectionAuthentication.SshAgent => ShellText.DefinitionReviewAuthenticationAgent,
+        ConnectionAuthentication.Password password => ShellText.DefinitionReviewAuthenticationPassword(password.PasswordSecret.Value),
+        ConnectionAuthentication.PrivateKey key => ShellText.DefinitionReviewAuthenticationKey(key.PrivateKeySecret.Value),
+        _ => ShellText.DefinitionReviewAuthenticationUnknown,
     };
 
     private static string DescribeEndpoint(ConnectionEndpoint endpoint) => endpoint switch
     {
-        ConnectionEndpoint.Local local => $"Local shell {local.ShellPath ?? "(system default)"}",
+        ConnectionEndpoint.Local local => ShellText.DefinitionReviewEndpointLocal(local.ShellPath ?? ShellText.DefinitionReviewSystemDefaultShell),
         ConnectionEndpoint.Ssh ssh => $"SSH {ssh.Username}@{ssh.Host}:{ssh.Port}",
         ConnectionEndpoint.Docker docker => $"Docker {docker.Context}/{docker.Container}",
         ConnectionEndpoint.Wsl wsl => $"WSL {wsl.Distribution}/{wsl.Username}",

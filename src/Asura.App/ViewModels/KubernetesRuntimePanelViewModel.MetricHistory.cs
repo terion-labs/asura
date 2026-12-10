@@ -11,7 +11,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private bool _isHistoryLoading;
     public bool IsHistoryLoading { get => _isHistoryLoading; private set => SetProperty(ref _isHistoryLoading, value); }
     public Task MetricHistoryLoading { get; private set; } = Task.CompletedTask;
-    private string _historyStatus = "Choose an in-cluster Prometheus service. History covers this pod name, including replacements.";
+    private string _historyStatus = KubernetesText.HistoryStatusInitial;
     private IReadOnlyList<KubernetesHistoryRow> _metricHistory = [];
     public bool HasMetricHistory => CanReadLogs && _session?.Features.HasFlag(KubernetesSessionFeatures.MetricHistory) == true;
     public bool MemoryHistory { get => _memoryHistory; set { if (SetProperty(ref _memoryHistory, value)) { OnPropertyChanged(nameof(HistorySeriesIndex)); MetricHistoryLoading = LoadSelectedHistoryAsync(); } } }
@@ -33,7 +33,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
         int generation = _generation;
         bool memory = MemoryHistory;
         IsHistoryLoading = true;
-        HistoryStatus = "Loading the past hour…";
+        HistoryStatus = KubernetesText.HistoryLoading;
         try
         {
             await DiscoverMetricsProvidersAsync();
@@ -48,12 +48,12 @@ public sealed partial class KubernetesRuntimePanelViewModel
             MetricHistory = [.. history.Series.Select(series => KubernetesHistoryRow.Create(series, start, metric))];
             HistoryStatus = history.Availability switch
             {
-                KubernetesDataAvailability.Available when history.Series.Count > 0 => $"{DateText.FormatShortTime(start)}–{DateText.FormatShortTime(end)} · 1-minute samples · May include earlier pods with this name.",
-                KubernetesDataAvailability.Forbidden => "History access denied for this service.",
-                _ => "No history available from this service for this pod.",
+                KubernetesDataAvailability.Available when history.Series.Count > 0 => KubernetesText.HistoryRange(DateText.FormatShortTime(start), DateText.FormatShortTime(end)),
+                KubernetesDataAvailability.Forbidden => KubernetesText.HistoryForbidden,
+                _ => KubernetesText.HistoryNone,
             };
         }
-        catch (OperationCanceledException) { if (!_disposed && version == _historyVersion && generation == _generation && SameResourceIdentity(SelectedResource?.Reference, pod.Reference)) { HistoryStatus = "History request canceled or timed out."; } }
+        catch (OperationCanceledException) { if (!_disposed && version == _historyVersion && generation == _generation && SameResourceIdentity(SelectedResource?.Reference, pod.Reference)) { HistoryStatus = KubernetesText.HistoryCanceled; } }
         catch (KubernetesRequestException exception) { if (!_disposed && version == _historyVersion && generation == _generation && SameResourceIdentity(SelectedResource?.Reference, pod.Reference)) { HistoryStatus = KubernetesErrorText.Describe(exception, KubernetesActivity.MetricHistory); } }
         finally { if (!_disposed && version == _historyVersion) { IsHistoryLoading = false; } }
     }
@@ -72,8 +72,8 @@ public sealed record KubernetesHistoryRow(string Container, IReadOnlyList<double
 
     /// <summary>What assistive technology names the chart: the container and the metric.</summary>
     public string AccessibleName => Unit == TimeSeriesUnit.Bytes
-        ? $"Memory history of container {Container} over the past hour"
-        : $"CPU history of container {Container} over the past hour";
+        ? KubernetesText.MemoryHistoryName(Container)
+        : KubernetesText.CpuHistoryName(Container);
 
     public static KubernetesHistoryRow Create(KubernetesMetricSeries series, DateTimeOffset start, KubernetesHistoryMetric metric)
     {

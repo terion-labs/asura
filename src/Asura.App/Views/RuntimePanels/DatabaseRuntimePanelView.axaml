@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.RuntimePanels.DatabaseRuntimePanelView"
     x:DataType="vm:DatabaseRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
@@ -13,9 +14,9 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Database panel">
+    AutomationProperties.Name="{x:Static v:DatabaseText.PanelName}">
   <controls:PanelChrome
-      CloseLabel="Close Database panel"
+      CloseLabel="{x:Static v:DatabaseText.ClosePanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -49,7 +50,7 @@
           FontSize="{DynamicResource ShellSecondaryFontSize}"
           Text="{Binding StatusText}"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Database state" />
+          AutomationProperties.Name="{x:Static v:DatabaseText.StateName}" />
     </controls:PanelChrome.Actions>
 
     <Grid RowDefinitions="Auto,*">
@@ -72,7 +73,7 @@
                 IsVisible="{Binding HasDatabaseChoices}"
                 ItemsSource="{Binding Databases}"
                 SelectedItem="{Binding SelectedDatabase, Mode=TwoWay}"
-                AutomationProperties.Name="Current database" />
+                AutomationProperties.Name="{x:Static v:DatabaseText.CurrentDatabaseName}" />
             <Border
                 VerticalAlignment="Center"
                 Classes="ToolbarGroup"
@@ -80,8 +81,8 @@
               <Button
                   Classes="IconButton ToolbarGroupAction"
                   Click="OnEditConnectionClick"
-                  ToolTip.Tip="Edit connection…"
-                  AutomationProperties.Name="Edit this database connection">
+                  ToolTip.Tip="{x:Static v:DatabaseText.EditConnectionTooltip}"
+                  AutomationProperties.Name="{x:Static v:DatabaseText.EditConnectionName}">
                 <icons:SymbolIcon Symbol="Options" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Button>
             </Border>
@@ -104,7 +105,7 @@
                 <ContextMenu>
                   <MenuItem
                       x:Name="ReconnectMenuItem"
-                      Header="Reconnect"
+                      Header="{x:Static v:DatabaseText.Reconnect}"
                       Command="{Binding ReconnectCommand}" />
                   <MenuItem
                       x:Name="ConnectionMenuItem"
@@ -118,7 +119,7 @@
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding !HasConnectionTarget}"
-                Text="No connection — choose one from the connection menu."
+                Text="{x:Static v:DatabaseText.NoConnectionHint}"
                 TextTrimming="CharacterEllipsis" />
           </StackPanel>
 

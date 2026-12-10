@@ -1,4 +1,5 @@
 using System.Runtime.InteropServices;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Views;
 
@@ -35,7 +36,7 @@ internal sealed class MacOsFileTrash : IFileTrash
             if (!moved)
             {
                 throw new IOException(Describe(error)
-                    ?? $"The Trash refused “{Path.GetFileName(path)}”.");
+                    ?? FilesText.TrashRefused(Path.GetFileName(path)));
             }
 
             var trashedPath = resulting == 0

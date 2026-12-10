@@ -67,7 +67,7 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
         if (IsModifierKey(e.Key))
         {
             this.FindControl<TextBlock>("RecorderStatusText")!.Text =
-                "Add a non-modifier key to complete the stroke.";
+                SettingsText.RecorderAddNonModifierKey;
             e.Handled = true;
             return;
         }
@@ -81,7 +81,7 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
         if (_strokes.Count >= _maximumStrokes)
         {
             this.FindControl<TextBlock>("RecorderStatusText")!.Text =
-                $"A shortcut can’t have more than {_maximumStrokes} strokes.";
+                SettingsText.RecorderTooManyStrokes(_maximumStrokes);
             e.Handled = true;
             return;
         }
@@ -137,7 +137,7 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
         var hasStrokes = _strokes.Count > 0;
         this.FindControl<TextBlock>("RecordedShortcutText")!.Text = hasStrokes
             ? KeySequenceDisplay.Format(_strokes)
-            : "No keys recorded";
+            : SettingsText.RecorderNoKeysRecordedText;
         var warning = hasStrokes ? ReservedWarning(_strokes[0]) : null;
         var warningText = this.FindControl<TextBlock>("ReservedShortcutText")!;
         warningText.Text = warning;
@@ -167,17 +167,17 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
 
         if (strokeCount == 0)
         {
-            return "Press the keys for the shortcut. Escape cancels.";
+            return SettingsText.RecorderPressKeys;
         }
 
         if (nextStrokeReplaces || maximumStrokes == 1)
         {
-            return "Press a new shortcut to replace this one, or choose Use Shortcut.";
+            return SettingsText.RecorderPressToReplace;
         }
 
         return strokeCount == maximumStrokes
-            ? "The shortcut is ready to use."
-            : "Press another key combination to add a stroke, or choose Use Shortcut.";
+            ? SettingsText.RecorderShortcutReady
+            : SettingsText.RecorderPressToAddStroke;
     }
 
     /// <summary>
@@ -193,11 +193,11 @@ public sealed partial class ShortcutRecorderDialog : DialogWindow
 
         if (MacOsStandardShortcuts.TryFindSystem(first, out var system))
         {
-            return $"{KeySequenceDisplay.Format(first)} is reserved by macOS for {system.Owner}. Asura never receives it.";
+            return SettingsText.RecorderReservedBySystem(KeySequenceDisplay.Format(first), system.Owner);
         }
 
         return MacOsStandardShortcuts.TryFindMenu(first, out var menu)
-            ? $"{KeySequenceDisplay.Format(first)} is the menu shortcut for {menu.Owner}."
+            ? SettingsText.RecorderMenuShortcut(KeySequenceDisplay.Format(first), menu.Owner)
             : null;
     }
 

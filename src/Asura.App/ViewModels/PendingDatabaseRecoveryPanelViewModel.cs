@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -12,7 +13,7 @@ public sealed class PendingDatabaseRecoveryPanelViewModel : UnavailableRuntimePa
 
     public PendingDatabaseRecoveryPanelViewModel(PanelInstanceId id, string title, string target,
         Func<PendingDatabaseRecoveryPanelViewModel, CancellationToken, Task<bool>> restore)
-        : base(id, PanelKind.DatabaseViewer, title, "Database", $"Restoring the database connection from {PlatformTerms.SecretStore}…")
+        : base(id, PanelKind.DatabaseViewer, title, DatabaseText.PanelKindLabel, DatabaseText.RecoveryRestoring(PlatformTerms.SecretStore))
     {
         Target = target;
         _restore = restore;
@@ -21,9 +22,9 @@ public sealed class PendingDatabaseRecoveryPanelViewModel : UnavailableRuntimePa
 
     public string Target { get; }
 
-    public override string StateHeading => "Database connection";
+    public override string StateHeading => DatabaseText.RecoveryHeading;
 
-    public override string StateActionLabel => "Retry";
+    public override string StateActionLabel => CommonText.Retry;
 
     public override System.Windows.Input.ICommand StateActionCommand { get; }
 
@@ -38,7 +39,7 @@ public sealed class PendingDatabaseRecoveryPanelViewModel : UnavailableRuntimePa
         {
             if (!await _restore(this, _lifetime.Token) && !_disposed)
             {
-                CapabilityMessage = $"Asura couldn't restore this database connection from {PlatformTerms.SecretStore}. Unlock {PlatformTerms.SecretStore} and try again, or choose the connection again.";
+                CapabilityMessage = DatabaseText.RecoveryFailed(PlatformTerms.SecretStore);
                 OnPropertyChanged(nameof(CapabilityMessage));
             }
         }
@@ -49,7 +50,7 @@ public sealed class PendingDatabaseRecoveryPanelViewModel : UnavailableRuntimePa
         {
             if (!_disposed)
             {
-                CapabilityMessage = $"Asura couldn't restore the database connection. Unlock {PlatformTerms.SecretStore} and try again, or choose the connection again.";
+                CapabilityMessage = DatabaseText.RecoveryError(PlatformTerms.SecretStore);
                 OnPropertyChanged(nameof(CapabilityMessage));
             }
         }

@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -10,10 +11,10 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
     private static readonly IReadOnlyList<AgentRunScopeOption> AgentRunScopeOptionsValue =
         Array.AsReadOnly<AgentRunScopeOption>(
         [
-            new(AgentRunScopeKind.ActivePanel, "Active panel"),
-            new(AgentRunScopeKind.CurrentTab, "Current tab"),
-            new(AgentRunScopeKind.Workspace, "Workspace"),
-            new(AgentRunScopeKind.SelectedPanels, "Selected terminals"),
+            new(AgentRunScopeKind.ActivePanel, TerminalText.AgentScopeActivePanel),
+            new(AgentRunScopeKind.CurrentTab, TerminalText.AgentScopeCurrentTab),
+            new(AgentRunScopeKind.Workspace, TerminalText.AgentScopeWorkspace),
+            new(AgentRunScopeKind.SelectedPanels, TerminalText.AgentScopeSelectedTerminals),
         ]);
 
     private readonly MainWindowViewModel _mainWindow;
@@ -31,7 +32,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
     private bool _isAgentPanelDocked;
     private bool _hasAgentTerminalSelectionError;
     private string _agentTerminalSelectionStatus =
-        $"Choose between 1 and {AgentTarget.SelectedPanels.MaximumPanelCount} terminals from this workspace.";
+        TerminalText.AgentChooseTerminals(AgentTarget.SelectedPanels.MaximumPanelCount);
     private bool _restoringRecovery;
     private readonly AgentPolicyCoordinator? _agentPolicyCoordinator;
     private bool _disposed;
@@ -87,15 +88,15 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         _keymap = terminalKeymap is null
             ? null
             : TerminalKeymapSnapshot.FromProfile(terminalKeymap);
-        ProfileName = terminalProfile?.Name ?? "Platform defaults";
+        ProfileName = terminalProfile?.Name ?? TerminalText.PlatformDefaults;
 
         if (localConnection is null)
         {
-            var emptyTab = new QuickTerminalTabViewModel(null, "No connection");
+            var emptyTab = new QuickTerminalTabViewModel(null, TerminalText.NoConnection);
             AddTabCore(emptyTab);
             emptyTab.SetUnavailable(
-                "No connection",
-                "Choose a saved connection from the selector to start this tab.");
+                TerminalText.NoConnection,
+                TerminalText.ChooseSavedConnection);
             Initialization = SynchronizeWorkspaceGraphAsync(_lifetime.Token);
             return;
         }
@@ -138,7 +139,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
             if (!AgentRunScopeOptionsValue.Contains(value))
             {
                 throw new ArgumentException(
-                    "The selected agent scope isn't available.",
+                    TerminalText.AgentScopeUnavailable,
                     nameof(value));
             }
 
@@ -169,7 +170,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         AgentTerminalSelectionOptions.Count(option => option.IsSelected);
 
     public string AgentTerminalSelectionSummary =>
-        $"{AgentSelectedTerminalCount} selected";
+        TerminalText.AgentSelectedCount(AgentSelectedTerminalCount);
 
     public string AgentTerminalSelectionStatus
     {
@@ -221,8 +222,8 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         MainWindowViewModel.ShownAgentConversation(IsAgentPanelVisible, AgentChat);
 
     public string AgentPanelPinTip => IsAgentPanelDocked
-        ? "Unpin — float over Quick Terminal"
-        : "Pin to the Quick Terminal layout";
+        ? TerminalText.UnpinAgentPanel
+        : TerminalText.PinAgentPanel;
 
     /// <summary>
     /// The current Quick Terminal chrome is a bottom strip. Its Agent drawer
@@ -313,14 +314,14 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
     public bool ShowTerminalPlaceholder => !IsTerminalAvailable;
 
     public string TerminalPlaceholderTitle => IsInitializing
-        ? "Preparing Quick Terminal"
-        : "Quick Terminal unavailable";
+        ? TerminalText.PreparingQuickTerminal
+        : TerminalText.QuickTerminalUnavailable;
 
     public string TerminalUnavailableMessage =>
-        ActiveTab?.TerminalUnavailableMessage ?? "Choose a connection to start a terminal.";
+        ActiveTab?.TerminalUnavailableMessage ?? TerminalText.ChooseConnectionToStart;
 
     public string ConnectionName =>
-        ResolveConnection(ActiveTab?.ConnectionId)?.Name ?? "No connection";
+        ResolveConnection(ActiveTab?.ConnectionId)?.Name ?? TerminalText.NoConnection;
 
     public string ProfileName { get; }
 
@@ -345,21 +346,21 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
             ?? QuickTerminalDefinitionSelection.Resolve(_catalog.Snapshot).Connection?.Value;
         var tab = new QuickTerminalTabViewModel(
             connection?.Id,
-            connection?.Name ?? "No connection");
+            connection?.Name ?? TerminalText.NoConnection);
         AddTabCore(tab);
         if (!await SynchronizeWorkspaceGraphAsync(_lifetime.Token))
         {
             tab.SetUnavailable(
                 tab.Title,
-                "Quick Terminal couldn't open this tab. Close it and try again.");
+                TerminalText.TabOpenFailed);
             return;
         }
 
         if (connection is null)
         {
             tab.SetUnavailable(
-                "No connection",
-                "Choose a saved connection from the selector to start this tab.");
+                TerminalText.NoConnection,
+                TerminalText.ChooseSavedConnection);
             return;
         }
 
@@ -498,7 +499,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
                 var connection = ResolveConnection(connectionId) ?? fallbackConnection;
                 var tab = new QuickTerminalTabViewModel(
                     connection?.Id,
-                    connection?.Name ?? "No connection");
+                    connection?.Name ?? TerminalText.NoConnection);
                 if (recovered.Titles is not null || recovered.Icons is not null)
                 {
                     _ = tab.SetIdentity(
@@ -510,8 +511,8 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
                 if (connection is null)
                 {
                     tab.SetUnavailable(
-                        "No connection",
-                        "The restored connection is no longer available. Choose another connection.");
+                        TerminalText.NoConnection,
+                        TerminalText.RestoredConnectionGone);
                 }
                 else
                 {
@@ -527,7 +528,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
                 {
                     tab.SetUnavailable(
                         tab.Title,
-                        "Quick Terminal couldn't reopen its workspace. Open Quick Terminal again.");
+                        TerminalText.WorkspaceReopenFailed);
                 }
             }
             else
@@ -587,7 +588,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         foreach (var tab in Tabs)
         {
             tab.SetAgentActivity(tab.PanelId == activity?.PanelId
-                ? "AI agent working in this panel"
+                ? TerminalText.AgentWorkingInPanel
                 : null);
         }
     }
@@ -614,14 +615,14 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         if (ActiveTab is not { } activeTab)
         {
             agentChat.ReportTargetUnavailable(
-                "Open a terminal before sending a request to the agent.");
+                TerminalText.OpenTerminalBeforeAgent);
             return;
         }
 
         if (!await SynchronizeWorkspaceGraphAsync(cancellationToken))
         {
             agentChat.ReportTargetUnavailable(
-                "Quick Terminal's workspace context is temporarily unavailable.");
+                TerminalText.WorkspaceContextUnavailable);
             return;
         }
 
@@ -632,7 +633,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
                 if (activeTab.TerminalRequest is null)
                 {
                     agentChat.ReportTargetUnavailable(
-                        "Wait for the active terminal to connect, or choose a broader scope.");
+                        TerminalText.WaitForActiveTerminal);
                     return;
                 }
 
@@ -666,7 +667,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         if (_agentPolicyCoordinator?.Policy is not { } policy)
         {
             agentChat.ReportTargetUnavailable(
-                "Configure the primary, compaction, and title models in AI settings.");
+                TerminalText.ConfigureAgentModels);
             return;
         }
 
@@ -692,7 +693,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         {
             tab.SetUnavailable(
                 tab.Title,
-                "Quick Terminal couldn't start. Hide it, then show it again.");
+                TerminalText.QuickTerminalStartFailed);
             return;
         }
 
@@ -729,7 +730,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
                 tab.CompleteInitialization(
                     generation,
                     null,
-                    "This connection requires secret delivery, which is unavailable until the secure credential broker is installed.");
+                    TerminalText.SecretBrokerRequired);
                 return;
             }
 
@@ -757,7 +758,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
             tab.CompleteInitialization(
                 generation,
                 null,
-                "Asura couldn't connect Quick Terminal. Check its connection in Settings, then try again.");
+                TerminalText.QuickTerminalConnectFailed);
         }
         finally
         {
@@ -958,7 +959,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         {
             HasAgentTerminalSelectionError = true;
             AgentTerminalSelectionStatus =
-                $"Select no more than {AgentTarget.SelectedPanels.MaximumPanelCount} terminals.";
+                TerminalText.AgentSelectNoMore(AgentTarget.SelectedPanels.MaximumPanelCount);
             return false;
         }
 
@@ -984,7 +985,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         {
             HasAgentTerminalSelectionError = false;
             AgentTerminalSelectionStatus =
-                "No connected terminal sessions are available in Quick Terminal.";
+                TerminalText.NoConnectedTerminals;
             return;
         }
 
@@ -992,10 +993,8 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         AgentTerminalSelectionStatus = AgentSelectedTerminalCount switch
         {
             0 =>
-                $"Choose between 1 and {AgentTarget.SelectedPanels.MaximumPanelCount} terminals from this workspace.",
-            1 => "1 terminal selected. The selection locks when the run starts.",
-            var count =>
-                $"{count} terminals selected. The selection locks when the run starts.",
+                TerminalText.AgentChooseTerminals(AgentTarget.SelectedPanels.MaximumPanelCount),
+            var count => TerminalText.AgentTerminalsSelected(count),
         };
     }
 
@@ -1009,7 +1008,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         if (selected.Length == 0)
         {
             target = null!;
-            error = "Select at least one connected terminal before sending.";
+            error = TerminalText.AgentSelectAtLeastOne;
             HasAgentTerminalSelectionError = true;
             AgentTerminalSelectionStatus = error;
             return false;
@@ -1025,7 +1024,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
             {
                 target = null!;
                 error =
-                    "A selected terminal is no longer connected. Review the selection before sending.";
+                    TerminalText.AgentSelectionStale;
                 HasAgentTerminalSelectionError = true;
                 AgentTerminalSelectionStatus = error;
                 return false;

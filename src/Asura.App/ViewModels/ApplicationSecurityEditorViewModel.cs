@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Threading;
 
 namespace Asura.App.ViewModels;
@@ -16,11 +17,11 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
     /// <summary>Timeout choices, in minutes; zero means never.</summary>
     public static IReadOnlyList<LockTimeoutOption> LockTimeoutOptions { get; } =
     [
-        new("Never", 0),
-        new("After 1 Minute", 1),
-        new("After 5 Minutes", 5),
-        new("After 15 Minutes", 15),
-        new("After 1 Hour", 60),
+        new(ShellText.LockTimeoutNever, 0),
+        new(ShellText.LockTimeoutOneMinute, 1),
+        new(ShellText.LockTimeoutFiveMinutes, 5),
+        new(ShellText.LockTimeoutFifteenMinutes, 15),
+        new(ShellText.LockTimeoutOneHour, 60),
     ];
 
     private readonly IApplicationEncryption? _encryption;
@@ -78,20 +79,20 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
     public bool UsesLocalVault => _protection?.RequiresPassphrase == true;
     public bool CanDisableProtection => IsProtectionEnabled && !UsesLocalVault;
     public bool NeedsVaultEnrollment => _protection?.NeedsEnrollment == true;
-    public string LockHeading => NeedsVaultEnrollment ? "Protect your local vault" : "Asura is locked";
-    public string LockAction => NeedsVaultEnrollment ? "Create encrypted vault" : "Unlock";
+    public string LockHeading => NeedsVaultEnrollment ? ShellText.LockEnrollHeading : ShellText.LockHeading;
+    public string LockAction => NeedsVaultEnrollment ? ShellText.LockEnrollAction : ShellText.LockUnlockAction;
     public string LockPrompt => NeedsVaultEnrollment
-        ? $"Asura couldn’t reach {PlatformTerms.SecretStoreFor(HostPlatform.Current)}. Choose a passphrase of at least {IStartupProtection.MinimumLocalVaultPassphraseLength} characters to encrypt this workspace’s credentials. If you lose it, they cannot be recovered."
-        : UsesLocalVault ? "Enter your passphrase to unlock the local vault." : "Enter your PIN to continue.";
-    public string CredentialLabel => UsesLocalVault ? "Vault passphrase" : "Unlock PIN";
+        ? ShellText.LockEnrollPrompt(PlatformTerms.SecretStoreFor(HostPlatform.Current), IStartupProtection.MinimumLocalVaultPassphraseLength)
+        : UsesLocalVault ? ShellText.LockPassphrasePrompt : ShellText.LockPinPrompt;
+    public string CredentialLabel => UsesLocalVault ? ShellText.LockPassphraseLabel : ShellText.LockPinLabel;
 
     public string EncryptionAvailability => _encryption switch
     {
-        _ when UsesLocalVault => "Your vault passphrase protects the encryption keys. Startup protection and encryption are required for this workspace.",
-        null => "Application encryption isn’t available in this version of Asura.",
+        _ when UsesLocalVault => ShellText.EncryptionVaultKeys,
+        null => ShellText.EncryptionUnavailable,
         { IsSupported: false } unsupported => unsupported.UnsupportedReason
-            ?? "Application encryption isn’t available in this version of Asura.",
-        _ => $"The encryption keys are kept in {PlatformTerms.SecretStore}, never beside the data.",
+            ?? ShellText.EncryptionUnavailable,
+        _ => ShellText.EncryptionKeysKeptIn(PlatformTerms.SecretStore),
     };
 
     public bool IsEncryptionEnabled
@@ -106,8 +107,8 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
 
             _busy = true;
             StatusDetail = value
-                ? "Encrypting the configuration database…"
-                : "Decrypting the configuration database…";
+                ? ShellText.EncryptionEncrypting
+                : ShellText.EncryptionDecrypting;
             _ = ApplyEncryptionAsync(value);
         }
     }
@@ -136,8 +137,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
                 // The new keys are sealed under the PIN the moment they
                 // exist; without it they would sit in the keystore, which is
                 // exactly what protection promises they do not.
-                StatusDetail = "Enter your current PIN under Protect startup first: "
-                    + "the new keys are sealed under it.";
+                StatusDetail = ShellText.EncryptionNeedsPin;
                 return;
             }
 
@@ -157,7 +157,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
         catch (Exception exception)
         {
             SecretSafeDiagnostics.WriteTrace("application-encryption.change.failed", exception);
-            StatusDetail = "Asura couldn't change application encryption. Your data is unchanged. Try again.";
+            StatusDetail = ShellText.EncryptionChangeFailed;
         }
         finally
         {
@@ -237,7 +237,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
 
         if (!string.Equals(NewPin, NewPinConfirmation, StringComparison.Ordinal))
         {
-            ProtectionStatus = "The two PIN entries don't match.";
+            ProtectionStatus = ShellText.LockPinMismatch;
             return;
         }
 
@@ -296,7 +296,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
 
         if (_protection.RetryDelaySeconds is > 0 and var wait)
         {
-            UnlockStatus = $"Wait {wait}s before the next attempt.";
+            UnlockStatus = ShellText.LockRetryWait(wait);
             return;
         }
 
@@ -312,7 +312,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
             {
                 if (!string.Equals(UnlockPin, NewPinConfirmation, StringComparison.Ordinal))
                 {
-                    UnlockStatus = "The passphrases don’t match.";
+                    UnlockStatus = ShellText.LockPassphraseMismatch;
                     return;
                 }
                 UnlockStatus = await _protection.EnableAsync(UnlockPin, CancellationToken.None);
@@ -328,8 +328,8 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
             UnlockStatus = unlocked
                 ? null
                 : _protection.RetryDelaySeconds > 0
-                    ? $"Wait {_protection.RetryDelaySeconds}s before the next attempt."
-                    : _protection.UnlockError ?? "That PIN was refused.";
+                    ? ShellText.LockRetryWait(_protection.RetryDelaySeconds)
+                    : _protection.UnlockError ?? ShellText.LockPinRefused;
             if (unlocked)
             {
                 NoteActivity();
@@ -337,7 +337,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
         }
         catch (Exception error) when (error is IOException or UnauthorizedAccessException or System.Security.Cryptography.CryptographicException or FormatException)
         {
-            UnlockStatus = "Asura couldn’t open or save the vault. Check the profile files and try again.";
+            UnlockStatus = ShellText.LockVaultFileFailed;
         }
         finally
         {
@@ -354,7 +354,9 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
         && _encryption is not { AwaitingUnlock: true };
 
     public string BiometricUnlockLabel =>
-        $"Unlock with {_biometrics?.MethodName ?? "biometrics"}";
+        _biometrics?.MethodName is { } method
+            ? ShellText.LockUnlockWith(method)
+            : ShellText.LockUnlockBiometricsName;
 
     public async Task TryUnlockWithBiometricsAsync()
     {
@@ -365,7 +367,7 @@ public sealed class ApplicationSecurityEditorViewModel : ObservableObject
 
         // The OS draws the prompt and verdicts; a pass lifts the curtain the
         // same way the PIN would, meter and all.
-        if (await _biometrics.AuthenticateAsync("unlock Asura", CancellationToken.None))
+        if (await _biometrics.AuthenticateAsync(ShellText.LockBiometricReason, CancellationToken.None))
         {
             _protection.UnlockAuthenticated();
             UnlockStatus = null;

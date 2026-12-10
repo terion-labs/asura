@@ -5,7 +5,7 @@ namespace Asura.App.ViewModels;
 
 public sealed record ScreenKubernetesOption(KubernetesConnectionProfileId Id, string Name, bool IsAvailable)
 {
-    public string DisplayName => IsAvailable ? Name : $"Missing or disabled · {Name}";
+    public string DisplayName => IsAvailable ? Name : KubernetesText.ScreenConnectionMissing(Name);
 
     internal static IReadOnlyList<ScreenKubernetesOption> Build(
         IEnumerable<KubernetesConnectionProfile> profiles,

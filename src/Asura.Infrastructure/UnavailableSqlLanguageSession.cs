@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -12,7 +13,7 @@ internal sealed class UnavailableSqlLanguageSession : ISqlLanguageSession
 
     public bool IsAvailable => false;
 
-    public string? UnavailableReason => "SQL completion and validation aren't installed with this copy of Asura.";
+    public string? UnavailableReason => DatabaseText.SqlLanguageNotInstalled;
 
     public Task<SqlCompletionResult> CompleteAsync(
         string sql,

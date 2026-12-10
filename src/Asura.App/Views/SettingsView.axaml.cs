@@ -4,6 +4,7 @@ using Asura.App.Views.Components;
 using Asura.App.Views.SettingsPages;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -873,8 +874,8 @@ public sealed partial class SettingsView : UserControl
             // An item goes back to the page it was opened from.
             SettingsBackButton.IsEnabled = true;
             SettingsForwardButton.IsEnabled = false;
-            ToolTip.SetTip(SettingsBackButton, $"Back to {SettingsPanes.Title(SettingsPanes.SidebarPage(current))} (⌘[)");
-            ToolTip.SetTip(SettingsForwardButton, "Forward (⌘])");
+            ToolTip.SetTip(SettingsBackButton, SettingsText.NavBackToTooltip(SettingsPanes.Title(SettingsPanes.SidebarPage(current))));
+            ToolTip.SetTip(SettingsForwardButton, SettingsText.NavForwardTooltip);
             return;
         }
 
@@ -882,10 +883,10 @@ public sealed partial class SettingsView : UserControl
         SettingsForwardButton.IsEnabled = _history.CanGoForward;
         ToolTip.SetTip(
             SettingsBackButton,
-            _history.BackTarget is { } back ? $"Back to {SettingsPanes.Title(back)} (⌘[)" : "Back (⌘[)");
+            _history.BackTarget is { } back ? SettingsText.NavBackToTooltip(SettingsPanes.Title(back)) : SettingsText.NavBackTooltip);
         ToolTip.SetTip(
             SettingsForwardButton,
-            _history.ForwardTarget is { } forward ? $"Forward to {SettingsPanes.Title(forward)} (⌘])" : "Forward (⌘])");
+            _history.ForwardTarget is { } forward ? SettingsText.NavForwardToTooltip(SettingsPanes.Title(forward)) : SettingsText.NavForwardTooltip);
     }
 
     /// <summary>The item shown in place of the page, while one is.</summary>
@@ -916,7 +917,7 @@ public sealed partial class SettingsView : UserControl
         {
             var parent = SettingsPanes.Title(SettingsPanes.SidebarPage(current));
             SettingsParentPageButton.Content = parent;
-            AutomationProperties.SetName(SettingsParentPageButton, $"Back to {parent}");
+            AutomationProperties.SetName(SettingsParentPageButton, SettingsText.NavBackToAccessibleName(parent));
             SettingsBreadcrumb.IsVisible = true;
         }
 

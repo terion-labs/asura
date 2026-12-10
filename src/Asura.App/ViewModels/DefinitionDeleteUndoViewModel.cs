@@ -88,7 +88,7 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         var pending = FindConnection(_catalog.Snapshot, key);
         if (pending is null)
         {
-            return Failure(DefinitionStoreErrorCode.NotFound, "That connection no longer exists.");
+            return Failure(DefinitionStoreErrorCode.NotFound, ShellText.DeleteUndoConnectionGone);
         }
 
         return await DeleteAsync(pending, expectedRevision, cancellationToken);
@@ -111,7 +111,7 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         var stored = snapshot.Workspaces.SingleOrDefault(item => item.Value.Id == id);
         if (stored is null)
         {
-            return Failure(DefinitionStoreErrorCode.NotFound, "That workspace no longer exists.");
+            return Failure(DefinitionStoreErrorCode.NotFound, ShellText.DeleteUndoWorkspaceGone);
         }
 
         var order = snapshot.Workspaces
@@ -124,12 +124,12 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
             " ",
             new[]
             {
-                isOpen ? "Its open tabs keep running until they close." : null,
+                isOpen ? ShellText.DeleteUndoTabsKeepRunning : null,
                 ownedConnections + ownedRoutes == 0
                     ? null
                     : SettingsText.OwnedNowShared(ownedConnections, ownedRoutes, ownedConnections),
                 stored.Value.IsIsolated
-                    ? "Its isolate and installed packages are kept; remove them with the platform runtime."
+                    ? ShellText.DeleteUndoIsolateKept
                     : null,
             }.OfType<string>());
         var pending = new PendingDelete(
@@ -149,19 +149,19 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
     {
         if (_pending is not { } pending)
         {
-            return Failure(DefinitionStoreErrorCode.InvalidDefinition, "No deletion is available to undo.");
+            return Failure(DefinitionStoreErrorCode.InvalidDefinition, ShellText.DeleteUndoNothing);
         }
 
         if (IsRestoring)
         {
-            return Failure(DefinitionStoreErrorCode.InvalidDefinition, "The deleted item is already being restored.");
+            return Failure(DefinitionStoreErrorCode.InvalidDefinition, ShellText.DeleteUndoAlreadyRestoring);
         }
 
         var outcome = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
         var restored = false;
         _restore = new RestoreInFlight(pending, outcome.Task);
         IsRestoring = true;
-        Status = $"Restoring “{pending.Receipt.Name}”…";
+        Status = ShellText.DeleteUndoRestoring(pending.Receipt.Name);
         try
         {
             var error = await pending.Restore(cancellationToken);
@@ -170,13 +170,13 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
                 // Restored: its credentials belong to it again, so nothing is
                 // left to remove.
                 restored = true;
-                ClearPending(pending, $"Restored “{pending.Receipt.Name}”.");
+                ClearPending(pending, ShellText.DeleteUndoRestored(pending.Receipt.Name));
                 return DefinitionStoreResult<Unit>.Success(Unit.Value);
             }
 
             if (ReferenceEquals(_pending, pending))
             {
-                Status = $"Asura couldn't restore “{pending.Receipt.Name}”. Try again, or dismiss this undo.";
+                Status = ShellText.DeleteUndoRestoreFailed(pending.Receipt.Name);
             }
 
             return DefinitionStoreResult<Unit>.Failure(error);
@@ -185,7 +185,7 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         {
             if (ReferenceEquals(_pending, pending))
             {
-                Status = $"Restoring “{pending.Receipt.Name}” was canceled. Try again, or dismiss this undo.";
+                Status = ShellText.DeleteUndoRestoreCanceled(pending.Receipt.Name);
             }
 
             throw;
@@ -235,14 +235,14 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         {
             return Failure(
                 DefinitionStoreErrorCode.RevisionConflict,
-                $"“{pending.Receipt.Name}” changed before it could be deleted.");
+                ShellText.DeleteChangedMeanwhile(pending.Receipt.Name));
         }
 
         if (IsRestoring)
         {
             return Failure(
                 DefinitionStoreErrorCode.InvalidDefinition,
-                "Wait for the previous item to be restored before deleting another.");
+                ShellText.DeleteWaitForRestore);
         }
 
         var result = await _catalog.DeleteAsync(pending.Receipt.Key, expectedRevision, cancellationToken);
@@ -255,7 +255,7 @@ public sealed class DefinitionDeleteUndoViewModel : ObservableObject
         // final.
         var superseded = _pending;
         _pending = pending;
-        Status = $"Deleted “{pending.Receipt.Name}”.";
+        Status = ShellText.DeleteUndoDeleted(pending.Receipt.Name);
         Detail = pending.Detail;
         NotifyPendingChanged();
         if (superseded is not null)

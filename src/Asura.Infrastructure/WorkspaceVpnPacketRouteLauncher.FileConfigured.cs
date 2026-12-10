@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -22,14 +23,14 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher
             || (openVpn is not null && string.IsNullOrWhiteSpace(_openVpnExecutable)))
         {
             return Fail(NetworkConnectionErrorCode.RuntimeMissing, "workspace_packet_vpn_engine_missing",
-                $"The bundled {name} engine is missing. Reinstall or update Asura.", retryable: false);
+                ConnectionsText.NetworkVpnEngineMissing(name), retryable: false);
         }
 
         var socket = request.Isolation.Network?.PacketSocketPath;
         if (string.IsNullOrWhiteSpace(socket) || !Path.IsPathFullyQualified(socket))
         {
             return Fail(NetworkConnectionErrorCode.InvalidConfiguration, "workspace_packet_vpn_socket_missing",
-                "The workspace environment does not expose its packet gateway socket.", retryable: false);
+                ConnectionsText.NetworkGatewaySocketMissing, retryable: false);
         }
 
         byte[]? configurationBytes = null;
@@ -39,7 +40,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher
         try
         {
             var resolved = await ResolveSecretAsync(request.Connection.Id, configurationReference,
-                $"{name} configuration", cancellationToken).ConfigureAwait(false);
+                ConnectionsText.NetworkSecretVpnConfiguration(name), cancellationToken).ConfigureAwait(false);
             if (resolved is NetworkConnectionResult<byte[]>.Failure failure)
             {
                 return NetworkConnectionResult<WorkspaceGatewayProcessStart>.Fail(failure.Error);
@@ -64,7 +65,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher
                 }
 
                 var credentials = await ResolvePasswordAsync(request.Connection.Id, openVpn.PasswordSecret,
-                    request.TransientPassword, "OpenVPN password", cancellationToken).ConfigureAwait(false);
+                    request.TransientPassword, ConnectionsText.NetworkSecretOpenVpnPassword, cancellationToken).ConfigureAwait(false);
                 if (credentials is NetworkConnectionResult<byte[]>.Failure credentialFailure)
                 {
                     return NetworkConnectionResult<WorkspaceGatewayProcessStart>.Fail(credentialFailure.Error);
@@ -76,7 +77,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher
                 input[^1] = (byte)'\n';
             }
 
-            progress?.Report(new NetworkConnectionProgress($"Connecting {name} to the workspace packet route…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkVpnConnectingPacketRouteProgress(name)));
             WorkspaceGatewayProcessStart started;
             try
             {
@@ -90,11 +91,11 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher
                 if (openVpn is not null && VpnAuthenticationRejection.IsReported(exception.Message))
                 {
                     return Fail(NetworkConnectionErrorCode.AuthenticationRejected, "workspace_openvpn_authentication_rejected",
-                        "OpenVPN rejected the supplied authentication.", retryable: false);
+                        ConnectionsText.NetworkVpnAuthenticationRejected("OpenVPN"), retryable: false);
                 }
 
                 return Fail(NetworkConnectionErrorCode.ConnectionFailed, "workspace_packet_vpn_start_failed",
-                    $"{name} could not establish the workspace packet route.", retryable: true);
+                    ConnectionsText.NetworkVpnPacketRouteFailed(name), retryable: true);
             }
             finally
             {

@@ -3,6 +3,7 @@ using System.Security.Cryptography;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -42,14 +43,14 @@ public sealed class MacOsKeychainSecretVault : ISecretVault
                 SecretVaultCapabilities.All,
                 "macos-keychain",
                 "macos_keychain_services",
-                $"Credentials are stored in your login {PlatformTerms.SecretStore}.")
+                SettingsText.VaultStoredInLoginStatus(PlatformTerms.SecretStore))
             : new SecretVaultAvailability(
                 SecretVaultAvailabilityState.Unavailable,
                 SecretVaultPersistenceKind.None,
                 SecretVaultCapabilities.None,
                 "macos-keychain",
                 "macos_keychain_wrong_platform",
-                "Keychain Services is available only on macOS.");
+                SettingsText.VaultKeychainUnavailable);
     }
 
     public SecretVaultAvailability Availability { get; }

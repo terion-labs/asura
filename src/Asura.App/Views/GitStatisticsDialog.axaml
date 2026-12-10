@@ -1,10 +1,10 @@
-<controls:DialogWindow x:Class="Asura.App.Views.GitStatisticsDialog" xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="using:Asura.App.Controls" xmlns:views="using:Asura.App.Views" Width="850" Height="650" Presentation="Inspector">
+<controls:DialogWindow x:Class="Asura.App.Views.GitStatisticsDialog" xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:v="using:Asura.Core.Vocabulary" xmlns:controls="using:Asura.App.Controls" xmlns:views="using:Asura.App.Views" Width="850" Height="650" Presentation="Inspector">
   <!-- An inspector: consulted while working, so it opens beside the panel
        without blocking it and closes with ⌘W or Escape, like any window. -->
-  <controls:DialogShell Title="Repository Statistics" Scrolls="False" Subtitle="Tracked blob sizes at HEAD. Each rectangle represents a top-level folder; submodule contents are counted in their own repository.">
+  <controls:DialogShell Title="{x:Static v:GitText.StatisticsRepositoryStatisticsTitle}" Scrolls="False" Subtitle="{x:Static v:GitText.StatisticsSubtitle}">
     <Grid RowDefinitions="Auto,2*,Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
       <TextBlock x:Name="Summary" />
-      <Canvas x:Name="Treemap" Grid.Row="1" SizeChanged="OnTreemapSize" AutomationProperties.Name="Repository size treemap" />
+      <Canvas x:Name="Treemap" Grid.Row="1" SizeChanged="OnTreemapSize" AutomationProperties.Name="{x:Static v:GitText.StatisticsRepositorySizeTreemapName}" />
       <!-- Contributors as a two-column table: the commit count right-aligned
            in a column of its own, then who made them. The counts are set in
            the window's face with tabular lining figures, so the digits line up
@@ -13,10 +13,10 @@
            above and below, as the list's other rows do, so two contributors
            never read as one wrapped line. -->
       <Grid Grid.Row="2" ColumnDefinitions="64,*" ColumnSpacing="{DynamicResource ShellSpaceMd}" Margin="{controls:Inset Horizontal=Sm}">
-        <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextAlignment="Right" Text="Commits" />
-        <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Contributor" />
+        <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextAlignment="Right" Text="{x:Static v:GitText.StatisticsCommitsLabel}" />
+        <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:GitText.StatisticsContributorLabel}" />
       </Grid>
-      <ListBox x:Name="Contributors" Grid.Row="3" Classes="Rows" AutomationProperties.Name="Contributors by commit count">
+      <ListBox x:Name="Contributors" Grid.Row="3" Classes="Rows" AutomationProperties.Name="{x:Static v:GitText.StatisticsContributorsByCommitCountName}">
         <ListBox.ItemTemplate>
           <DataTemplate x:DataType="views:GitContributorRow">
             <Grid ColumnDefinitions="64,*" ColumnSpacing="{DynamicResource ShellSpaceMd}" Margin="{controls:Inset Vertical=Xs}" AutomationProperties.Name="{Binding AccessibleName}">
@@ -26,7 +26,7 @@
           </DataTemplate>
         </ListBox.ItemTemplate>
       </ListBox>
-      <TextBlock x:Name="NoContributors" Grid.Row="3" Classes="Muted" Margin="{controls:Inset Horizontal=Sm}" Text="No commits yet." IsVisible="False" />
+      <TextBlock x:Name="NoContributors" Grid.Row="3" Classes="Muted" Margin="{controls:Inset Horizontal=Sm}" Text="{x:Static v:GitText.StatisticsNoCommitsYetLabel}" IsVisible="False" />
     </Grid>
   </controls:DialogShell>
 </controls:DialogWindow>

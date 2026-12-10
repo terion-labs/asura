@@ -72,6 +72,13 @@
       Link="Shared/TestCulture.cs" />
   </ItemGroup>
 
+  <!-- The projects whose tests read XAML source resolve vocabulary references to English first. -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'Asura.Architecture.Tests' Or '$(MSBuildProjectName)' == 'Asura.App.Tests'">
+    <Compile
+      Include="$(MSBuildThisFileDirectory)tests/XamlVocabulary.cs"
+      Link="Shared/XamlVocabulary.cs" />
+  </ItemGroup>
+
   <!--
     Release packaging must not pass the standard Version properties as global
     MSBuild properties: global values flow through ProjectReference edges and

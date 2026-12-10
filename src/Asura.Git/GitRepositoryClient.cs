@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -62,7 +63,7 @@ public sealed partial class GitRepositoryClient(
         {
             return Failure<GitRepositoryHandle>(
                 GitErrorCode.Unsupported,
-                "Git panels support local and SSH connections.");
+                GitText.ClientPanelConnectionUnsupported);
         }
 
         var result = await ExecuteAsync(
@@ -168,7 +169,7 @@ public sealed partial class GitRepositoryClient(
         {
             return Failure<GitUnit>(
                 GitErrorCode.Unsupported,
-                "Git panels support local and SSH connections.");
+                GitText.ClientPanelConnectionUnsupported);
         }
 
         // Exactly the remedy Git's own refusal recommends, run for the
@@ -216,7 +217,7 @@ public sealed partial class GitRepositoryClient(
         {
             return Failure<GitDirectoryListing>(
                 GitErrorCode.Unsupported,
-                "Git panels support local and SSH connections.");
+                GitText.ClientPanelConnectionUnsupported);
         }
 
         var command = new ConnectionCommand(
@@ -230,7 +231,7 @@ public sealed partial class GitRepositoryClient(
         {
             return Failure<GitDirectoryListing>(
                 GitErrorCode.CommandFailed,
-                "That folder can't be opened on this connection.");
+                GitText.ClientFolderUnavailable);
         }
 
         if (result.Outcome != ConnectionCommandOutcome.Exited || result.ExitCode != 0)
@@ -243,7 +244,7 @@ public sealed partial class GitRepositoryClient(
         {
             return Failure<GitDirectoryListing>(
                 GitErrorCode.InvalidResponse,
-                "Asura couldn't read that folder. Try again.");
+                GitText.ClientFolderUnreadable);
         }
 
         var directories = new List<GitDirectoryEntry>();
@@ -1180,7 +1181,7 @@ public sealed partial class GitRepositoryClient(
             {
                 return Failure<CommandOutput>(
                     GitErrorCode.InvalidResponse,
-                    "Git produced more output than the panel can read.");
+                    GitText.ClientOutputTooLarge);
             }
 
             return new GitResult<CommandOutput>.Success(
@@ -1197,22 +1198,22 @@ public sealed partial class GitRepositoryClient(
             case ConnectionCommandOutcome.StartFailed:
                 return new GitError(
                     GitErrorCode.GitUnavailable,
-                    "Git could not be started on this connection.",
+                    GitText.ClientUnavailable,
                     Retryable: false);
             case ConnectionCommandOutcome.TimedOut:
                 return new GitError(
                     GitErrorCode.TimedOut,
-                    "Git did not answer in time.",
+                    GitText.ClientTimedOut,
                     Retryable: true);
             case ConnectionCommandOutcome.Cancelled:
                 return new GitError(
                     GitErrorCode.Cancelled,
-                    "The operation was canceled.",
+                    GitText.ClientCanceled,
                     Retryable: false);
             case ConnectionCommandOutcome.ConnectionFailed:
                 return new GitError(
                     GitErrorCode.ConnectionFailed,
-                    "The connection failed.",
+                    GitText.ClientConnectionFailed,
                     Retryable: true);
             default:
                 var message = result.StandardError.Length > 0
@@ -1232,7 +1233,7 @@ public sealed partial class GitRepositoryClient(
 
                 return new GitError(
                     GitErrorCode.CommandFailed,
-                    message.Length > 0 ? message : $"Git exited with code {result.ExitCode}.",
+                    message.Length > 0 ? message : GitText.ClientExitCode(result.ExitCode?.ToString(System.Globalization.CultureInfo.InvariantCulture) ?? string.Empty),
                     Retryable: false);
         }
     }
@@ -1258,7 +1259,7 @@ public sealed partial class GitRepositoryClient(
         SecretSafeDiagnosticProjection.WriteTrace("git.output.unreadable", exception);
         return Failure<T>(
             GitErrorCode.InvalidResponse,
-            "Git answered with output Asura couldn't read. Refresh, then try again.");
+            GitText.ClientOutputUnreadable);
     }
 
     private static bool Supports(ConnectionProfile connection) =>

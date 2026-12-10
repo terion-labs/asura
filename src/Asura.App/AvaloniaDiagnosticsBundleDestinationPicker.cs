@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 
@@ -10,7 +11,7 @@ namespace Asura.App;
 public sealed class AvaloniaDiagnosticsBundleDestinationPicker(Func<Window> owner)
     : IDiagnosticsBundleDestinationPicker
 {
-    private static readonly FilePickerFileType BundleFileType = new("Asura diagnostics bundle")
+    private static readonly FilePickerFileType BundleFileType = new(SettingsText.DiagnosticsBundleFileType)
     {
         Patterns = ["*.zip"],
         MimeTypes = ["application/zip"],
@@ -26,7 +27,7 @@ public sealed class AvaloniaDiagnosticsBundleDestinationPicker(Func<Window> owne
         ArgumentException.ThrowIfNullOrWhiteSpace(suggestedFileName);
         var selected = await _owner().StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
         {
-            Title = "Export Diagnostics",
+            Title = SettingsText.DiagnosticsExportDialogTitle,
             SuggestedFileName = suggestedFileName,
             DefaultExtension = "zip",
             FileTypeChoices = [BundleFileType],

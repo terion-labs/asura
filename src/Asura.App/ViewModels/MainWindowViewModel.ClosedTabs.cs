@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -34,7 +35,7 @@ public sealed partial class MainWindowViewModel
             : _closedTabs.FindLastIndex(closed => closed.WorkspaceId == workspace.Id);
         if (workspace is null || index < 0)
         {
-            SetError("There is no closed tab to reopen in this workspace.");
+            SetError(ShellText.ClosedTabNone);
             return false;
         }
 
@@ -48,13 +49,13 @@ public sealed partial class MainWindowViewModel
             ? await AppendRuntimeTabAsync(
                 workspace,
                 target => RestoreTab(target.Id, closed.Definition),
-                "closed tab reopen",
+                RuntimeGraphOperation.ClosedTabReopen,
                 cancellationToken)
             : await ReplaceRuntimeTabAsync(
                 workspace,
                 launcher,
                 target => RestoreTab(target.Id, closed.Definition),
-                "closed tab reopen",
+                RuntimeGraphOperation.ClosedTabReopen,
                 cancellationToken);
         if (!reopened)
         {

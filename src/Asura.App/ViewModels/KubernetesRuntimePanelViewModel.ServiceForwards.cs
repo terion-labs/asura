@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -24,15 +25,17 @@ public sealed partial class KubernetesRuntimePanelViewModel
             using var json = JsonDocument.Parse(service.Json);
             if (!json.RootElement.TryGetProperty("spec", out var spec) || !spec.TryGetProperty("selector", out var selector)
                 || selector.ValueKind != JsonValueKind.Object || !selector.EnumerateObject().Any())
-            { Issue = "This Service has no pod selector. Select its backing pod explicitly to forward a port."; return; }
-            if (!spec.TryGetProperty("ports", out var ports)) { Issue = "This Service declares no ports."; return; }
+            { Issue = KubernetesText.ServiceNoSelector; return; }
+            if (!spec.TryGetProperty("ports", out var ports)) { Issue = KubernetesText.ServiceNoPorts; return; }
             var labelSelector = string.Join(',', selector.EnumerateObject().OrderBy(item => item.Name, StringComparer.Ordinal)
                 .Select(item => $"{item.Name}={item.Value.GetString()}"));
             var pods = await _session.ListAsync(new(new("", "v1", "pods", "Pod", true, ["list"]), service.Reference.Namespace, labelSelector), _lifetime.Token);
             if (_disposed || _inspection?.Reference != service.Reference) { return; }
             ServiceForwardChoices = [.. pods.Items.SelectMany(pod => ResolvePodPorts(pod, ports))];
-            Status = $"{ServiceForwardChoices.Count} ready pod/port choices{(pods.ContinueToken is not null || pods.IsTruncated ? " · First page only" : "")}. Choose the exact destination.";
-            if (ServiceForwardChoices.Count == 0) { Issue = "No ready pod exposes a matching TCP target port for this Service."; }
+            Status = pods.ContinueToken is not null || pods.IsTruncated
+                ? KubernetesText.ServiceForwardChoicesFirstPage(ServiceForwardChoices.Count)
+                : KubernetesText.ServiceForwardChoices(ServiceForwardChoices.Count);
+            if (ServiceForwardChoices.Count == 0) { Issue = KubernetesText.ServiceNoReadyPods; }
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
         catch (KubernetesRequestException exception) { PresentError(exception); }
@@ -69,5 +72,5 @@ public sealed partial class KubernetesRuntimePanelViewModel
 
 public sealed record KubernetesServiceForwardChoice(KubernetesResourceReference Pod, int ServicePort, int TargetPort)
 {
-    public string Label => $"{Pod.Name} · Service {ServicePort.ToString(CultureInfo.InvariantCulture)} → Pod {TargetPort.ToString(CultureInfo.InvariantCulture)}";
+    public string Label => KubernetesText.ServiceForwardChoiceLabel(Pod.Name, ServicePort.ToString(CultureInfo.InvariantCulture), TargetPort.ToString(CultureInfo.InvariantCulture));
 }

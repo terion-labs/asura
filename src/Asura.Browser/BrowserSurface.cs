@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -194,10 +195,10 @@ public sealed partial class BrowserSurface :
         Focusable = true;
         HorizontalContentAlignment = Avalonia.Layout.HorizontalAlignment.Stretch;
         VerticalContentAlignment = Avalonia.Layout.VerticalAlignment.Stretch;
-        AutomationProperties.SetName(this, "Web browser");
+        AutomationProperties.SetName(this, BrowserText.WebBrowserName);
         AutomationProperties.SetHelpText(
             this,
-            "Embedded Chromium content for the active browser panel.");
+            BrowserText.SurfaceHelpText);
 
         State = BrowserSessionState.Initial(BrowserAddress.Blank);
         Content = _nativeView.View;
@@ -352,7 +353,7 @@ public sealed partial class BrowserSurface :
             CompleteRetiredGovernedNavigation(
                 pending,
                 RendererUnavailable(
-                    "The embedded browser surface was disposed before navigation completed."));
+                    BrowserText.SurfaceDisposedBeforeNavigation));
         }
 
         _drainingNativeNavigation = null;
@@ -522,7 +523,7 @@ public sealed partial class BrowserSurface :
                         ? NavigationInProgress()
                         : NavigateHistory(
                             _nativeView.GoBack,
-                            "No previous browser history entry is available."),
+                            BrowserText.HistoryNoPrevious),
             cancellationToken);
 
     public ValueTask<BrowserResult<BrowserSessionState>> GoForwardAsync(
@@ -537,7 +538,7 @@ public sealed partial class BrowserSurface :
                         ? NavigationInProgress()
                         : NavigateHistory(
                             _nativeView.GoForward,
-                            "No next browser history entry is available."),
+                            BrowserText.HistoryNoNext),
             cancellationToken);
 
     public ValueTask<BrowserResult<BrowserSessionState>> ReloadAsync(
@@ -564,7 +565,7 @@ public sealed partial class BrowserSurface :
                 if (!_nativeView.Reload())
                 {
                     return RendererUnavailable(
-                        "The browser cannot reload before its native renderer is ready.");
+                        BrowserText.ReloadNotReady);
                 }
 
                 PublishLoading(State.Address);
@@ -594,7 +595,7 @@ public sealed partial class BrowserSurface :
                         stopNativeView: true)
                         ? BrowserResult<BrowserSessionState>.Success(State)
                         : RendererUnavailable(
-                            "The browser cannot stop before its native renderer is ready.");
+                            BrowserText.StopNotReady);
                 }
 
                 if (PendingInteraction is { } interaction
@@ -603,7 +604,7 @@ public sealed partial class BrowserSurface :
                     return _nativeView.Stop()
                         ? BrowserResult<BrowserSessionState>.Success(State)
                         : RendererUnavailable(
-                            "The browser cannot stop before its native renderer is ready.");
+                            BrowserText.StopNotReady);
                 }
 
                 if (HasPendingElementInteraction)
@@ -614,7 +615,7 @@ public sealed partial class BrowserSurface :
                 if (!_nativeView.Stop())
                 {
                     return RendererUnavailable(
-                        "The browser cannot stop before its native renderer is ready.");
+                        BrowserText.StopNotReady);
                 }
 
                 if (_drainingNativeNavigation is not null)
@@ -2848,14 +2849,14 @@ public sealed partial class BrowserSurface :
                     BrowserOriginConstrainedNavigationRequest.Back =>
                         BrowserError.Create(
                             BrowserErrorCode.HistoryUnavailable,
-                            "No previous browser history entry is available."),
+                            BrowserText.HistoryNoPrevious),
                     BrowserOriginConstrainedNavigationRequest.Forward =>
                         BrowserError.Create(
                             BrowserErrorCode.HistoryUnavailable,
-                            "No next browser history entry is available."),
+                            BrowserText.HistoryNoNext),
                     _ => BrowserError.Create(
                         BrowserErrorCode.RendererUnavailable,
-                        "The browser cannot navigate before its native renderer is ready.",
+                        BrowserText.NavigateNotReady,
                         retryable: true),
                 };
                 CompleteGovernedNavigation(
@@ -3404,7 +3405,7 @@ public sealed partial class BrowserSurface :
 
         var unsupportedError = BrowserError.Create(
             BrowserErrorCode.NavigationFailed,
-            "The browser blocked an unsupported top-level address.");
+            BrowserText.NavigationUnsupportedAddress);
         _drainingNativeNavigation =
             DrainingNativeNavigation.FromRejected(
                 args.NavigationGeneration);
@@ -3424,7 +3425,7 @@ public sealed partial class BrowserSurface :
         {
             var missingAddress = BrowserError.Create(
                 BrowserErrorCode.NavigationFailed,
-                "The browser did not report the completed top-level address.",
+                BrowserText.NavigationAddressMissing,
                 retryable: true);
             PublishGovernedFailure(pending, missingAddress);
             QuarantineCompletedNativeNavigation(
@@ -3461,7 +3462,7 @@ public sealed partial class BrowserSurface :
         {
             var failed = BrowserError.Create(
                 BrowserErrorCode.NavigationFailed,
-                "The browser could not load the requested page.",
+                BrowserText.NavigationLoadFailed,
                 retryable: true);
             PublishGovernedFailure(pending, failed);
             CompleteRetiredGovernedNavigation(
@@ -3732,7 +3733,7 @@ public sealed partial class BrowserSurface :
             State.Address,
             BrowserError.Create(
                 BrowserErrorCode.RendererUnavailable,
-                "The embedded browser process stopped unexpectedly.",
+                BrowserText.ProcessStoppedUnexpectedly,
                 retryable: false));
         ProductEvent?.Invoke(
             this,
@@ -3744,19 +3745,19 @@ public sealed partial class BrowserSurface :
         {
             NativeBrowserLoadFailureKind.NetworkUnavailable => BrowserError.Create(
                 BrowserErrorCode.NetworkUnavailable,
-                "The page is unavailable because the network connection could not be reached.",
+                BrowserText.NavigationNetworkUnavailable,
                 retryable: true),
             NativeBrowserLoadFailureKind.TimedOut => BrowserError.Create(
                 BrowserErrorCode.NavigationTimedOut,
-                "The page took too long to respond.",
+                BrowserText.NavigationTimedOut,
                 retryable: true),
             NativeBrowserLoadFailureKind.CertificateRejected => BrowserError.Create(
                 BrowserErrorCode.CertificateRejected,
-                "The page was blocked because its certificate could not be trusted.",
+                BrowserText.NavigationCertificateRejected,
                 retryable: false),
             _ => BrowserError.Create(
                 BrowserErrorCode.NavigationFailed,
-                "The browser could not load the requested page.",
+                BrowserText.NavigationLoadFailed,
                 retryable: true),
         };
 
@@ -3855,7 +3856,7 @@ public sealed partial class BrowserSurface :
     private static BrowserError EngineFailure() =>
         BrowserError.Create(
             BrowserErrorCode.EngineFailed,
-            "The embedded browser engine failed.",
+            BrowserText.EngineFailed,
             retryable: true);
 
     private static BrowserResult<T> UnsupportedCapability<T>(
@@ -3875,7 +3876,7 @@ public sealed partial class BrowserSurface :
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.Cancelled,
-                "The browser operation was canceled."));
+                BrowserText.OperationCanceled));
 
     private static BrowserResult<BrowserSessionState> RendererUnavailable(
         string message) =>
@@ -3888,25 +3889,25 @@ public sealed partial class BrowserSurface :
     private static BrowserResult<BrowserSessionState>
         SnapshotRecoveryInProgress() =>
         RendererUnavailable(
-            "The embedded browser renderer is recovering from a timed-out document snapshot.");
+            BrowserText.RecoveringFromSnapshot);
 
     private static BrowserResult<BrowserSessionState>
         InteractionRecoveryUnavailable() =>
         RendererUnavailable(
-            "Browser automation is paused after an uncertain or disallowed action. The page has been preserved; open a new tab to continue automation.");
+            BrowserText.AutomationPausedNewTab);
 
     private static BrowserResult<BrowserSessionState> NavigationInProgress() =>
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.NavigationInProgress,
-                "The browser already has a top-level navigation in progress.",
+                BrowserText.NavigationAlreadyInProgress,
                 retryable: true));
 
     private static BrowserResult<BrowserSessionState> NavigationStateChanged() =>
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.NavigationStateChanged,
-                "The browser document changed after navigation was authorized.",
+                BrowserText.DocumentChangedAfterNavigation,
                 retryable: true));
 
     private static BrowserResult<BrowserDocumentSnapshot>
@@ -4097,7 +4098,7 @@ public sealed partial class BrowserSurface :
     private static BrowserError PolicyError() =>
         BrowserError.Create(
             BrowserErrorCode.NavigationPolicyDenied,
-            "The browser blocked a top-level navigation outside the approved destination policy.");
+            BrowserText.NavigationPolicyBlocked);
 
     private void Publish(BrowserSessionState state)
     {

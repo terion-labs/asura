@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -55,7 +56,7 @@ public sealed partial class GitRuntimePanelViewModel
     /// <summary>What the status mark means, for its tooltip and for VoiceOver.</summary>
     public string RepositoryStatusLabel => RepositoryStatus.Label;
 
-    public string RepositoryStatusAccessibleName => $"Repository status: {RepositoryStatusLabel}";
+    public string RepositoryStatusAccessibleName => GitText.RepositoryStatusAccessibleName(RepositoryStatusLabel);
 
     private (StatusTone Tone, string Label) RepositoryStatus
     {
@@ -63,19 +64,19 @@ public sealed partial class GitRuntimePanelViewModel
         {
             if (!IsRepositoryOpen)
             {
-                return _isOpeningRepository ? (StatusTone.Warning, "Opening repository")
-                    : HasIssue ? (StatusTone.Danger, IssueTitle ?? "Repository unavailable")
-                    : (StatusTone.Neutral, "No repository open");
+                return _isOpeningRepository ? (StatusTone.Warning, GitText.RepositoryStatusOpening)
+                    : HasIssue ? (StatusTone.Danger, IssueTitle ?? GitText.RepositoryStatusUnavailable)
+                    : (StatusTone.Neutral, GitText.RepositoryStatusNone);
             }
 
             if (!CanMutateRepository)
             {
-                return (StatusTone.Warning, "Running a Git operation");
+                return (StatusTone.Warning, GitText.RepositoryStatusRunning);
             }
 
             if (HasUnresolvedConflicts)
             {
-                return (StatusTone.Warning, "Unresolved conflicts");
+                return (StatusTone.Warning, GitText.RepositoryStatusConflicts);
             }
 
             if (HasOperation)
@@ -84,8 +85,8 @@ public sealed partial class GitRuntimePanelViewModel
             }
 
             return HasIssue
-                ? (StatusTone.Danger, IssueTitle ?? "Git operation failed")
-                : (StatusTone.Success, "Repository ready");
+                ? (StatusTone.Danger, IssueTitle ?? GitText.IssueOperationFailed)
+                : (StatusTone.Success, GitText.RepositoryStatusReady);
         }
     }
 

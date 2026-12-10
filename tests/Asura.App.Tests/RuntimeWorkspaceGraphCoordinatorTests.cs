@@ -87,7 +87,7 @@ public sealed class RuntimeWorkspaceGraphCoordinatorTests
             graph,
             revision: 4,
             sequence: 7,
-            "workspace event"));
+            RuntimeGraphOperation.WorkspaceEvent));
 
         Assert.Equal(4, runtime.HostRevision);
         Assert.Equal(7, runtime.HostSequence);
@@ -120,14 +120,14 @@ public sealed class RuntimeWorkspaceGraphCoordinatorTests
             graph,
             1,
             1,
-            "workspace event"));
+            RuntimeGraphOperation.WorkspaceEvent));
         Assert.False(coordinator.TryApplyProjection(
             runtime,
             windowId,
             changedGraph,
             1,
             1,
-            "workspace event"));
+            RuntimeGraphOperation.WorkspaceEvent));
         Assert.Equal(0, runtime.HostRevision);
         Assert.Equal(0, runtime.HostSequence);
         Assert.Equal(2, errors.Count);
@@ -145,7 +145,7 @@ public sealed class RuntimeWorkspaceGraphCoordinatorTests
         Assert.True(coordinator.TryApplyValidatedReceipt(
             runtime,
             Success(windowId, graph, revision: 2, sequence: 4),
-            "panel addition"));
+            RuntimeGraphOperation.PanelAddition));
 
         Assert.Equal(3, runtime.HostRevision);
         Assert.Equal(5, runtime.HostSequence);

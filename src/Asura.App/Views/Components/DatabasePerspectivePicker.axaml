@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.DatabasePerspectivePicker"
     x:DataType="vm:DatabaseRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -16,16 +17,16 @@
         x:Name="ModePicker"
         IsVisible="{Binding !IsDatabaseOverview}"
         SelectionChanged="OnModeSelectionChanged"
-        AutomationProperties.Name="Object view">
-      <RadioButton Content="Data" AutomationProperties.Name="Show table data" />
+        AutomationProperties.Name="{x:Static v:DatabaseText.ObjectPerspectiveName}">
+      <RadioButton Content="{x:Static v:DatabaseText.ObjectPerspectiveData}" AutomationProperties.Name="{x:Static v:DatabaseText.ObjectPerspectiveDataName}" />
       <RadioButton
-          Content="Structure"
+          Content="{x:Static v:DatabaseText.ObjectPerspectiveStructure}"
           IsEnabled="{Binding HasSelectedObject}"
-          AutomationProperties.Name="Show table structure" />
+          AutomationProperties.Name="{x:Static v:DatabaseText.ObjectPerspectiveStructureName}" />
       <RadioButton
-          Content="Indexes"
+          Content="{x:Static v:DatabaseText.ObjectPerspectiveIndexes}"
           IsEnabled="{Binding HasSelectedObject}"
-          AutomationProperties.Name="Show table indexes" />
+          AutomationProperties.Name="{x:Static v:DatabaseText.ObjectPerspectiveIndexesName}" />
     </controls:SegmentedControl>
 
     <!-- The diagram is rendered in-app; its portable Mermaid source remains
@@ -34,9 +35,9 @@
         x:Name="OverviewPicker"
         IsVisible="{Binding IsDatabaseOverview}"
         SelectionChanged="OnOverviewSelectionChanged"
-        AutomationProperties.Name="Database view">
-      <RadioButton Content="Objects" AutomationProperties.Name="Show database objects" />
-      <RadioButton Content="ER Diagram" AutomationProperties.Name="Show database Mermaid ER diagram" />
+        AutomationProperties.Name="{x:Static v:DatabaseText.DatabasePerspectiveName}">
+      <RadioButton Content="{x:Static v:DatabaseText.DatabasePerspectiveObjects}" AutomationProperties.Name="{x:Static v:DatabaseText.DatabasePerspectiveObjectsName}" />
+      <RadioButton Content="{x:Static v:DatabaseText.DatabasePerspectiveDiagram}" AutomationProperties.Name="{x:Static v:DatabaseText.DatabasePerspectiveDiagramName}" />
     </controls:SegmentedControl>
   </Panel>
 </UserControl>

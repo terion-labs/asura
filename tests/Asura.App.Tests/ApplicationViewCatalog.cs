@@ -32,7 +32,7 @@ internal sealed class ApplicationViewCatalog
             .Order(StringComparer.Ordinal)
             .Select(path => new ApplicationViewDocument(
                 path,
-                XDocument.Load(path, LoadOptions.SetLineInfo)))
+                XamlVocabulary.Load(path, LoadOptions.SetLineInfo)))
             .ToArray();
         var codeBehindDocuments = Directory
             .EnumerateFiles(viewsRoot, "*.cs", SearchOption.AllDirectories)

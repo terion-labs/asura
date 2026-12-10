@@ -1,5 +1,6 @@
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -20,10 +21,11 @@ public sealed class KubernetesNavigationItem : ObservableObject
     public bool IsVisible { get => _isVisible; internal set => SetProperty(ref _isVisible, value); }
 }
 
-public sealed class KubernetesNavigationGroup(string title, IReadOnlyList<KubernetesNavigationItem> items) : ObservableObject
+public sealed class KubernetesNavigationGroup(string category, IReadOnlyList<KubernetesNavigationItem> items) : ObservableObject
 {
-    private bool _isExpanded = title is "Cluster" or "Workloads";
-    public string Title { get; } = title;
+    private bool _isExpanded = category is "Cluster" or "Workloads";
+    public string Category { get; } = category;
+    public string Title { get; } = KubernetesResourceNames.GroupTitle(category);
     public IReadOnlyList<KubernetesNavigationItem> Items { get; } = items;
     private bool _isFiltering;
     public bool IsExpanded { get => _isExpanded; set { if (SetProperty(ref _isExpanded, value)) { OnPropertyChanged(nameof(IsOpen)); } } }
@@ -51,41 +53,54 @@ internal static class KubernetesResourceNames
 
     internal static string Title(KubernetesApiResource resource) => !IsBuiltIn(resource) ? KindTitle(resource) : resource.Resource switch
     {
-        "nodes" => "Nodes",
-        "namespaces" => "Namespaces",
-        "events" => "Events",
-        "pods" => "Pods",
-        "deployments" => "Deployments",
-        "daemonsets" => "Daemon Sets",
-        "statefulsets" => "Stateful Sets",
-        "replicasets" => "Replica Sets",
-        "replicationcontrollers" => "Replication Controllers",
-        "jobs" => "Jobs",
-        "cronjobs" => "Cron Jobs",
-        "horizontalpodautoscalers" => "Horizontal Pod Autoscalers",
-        "configmaps" => "Config Maps",
-        "secrets" => "Secrets",
-        "resourcequotas" => "Resource Quotas",
-        "limitranges" => "Limit Ranges",
-        "poddisruptionbudgets" => "Pod Disruption Budgets",
-        "services" => "Services",
-        "endpoints" => "Endpoints",
-        "endpointslices" => "Endpoint Slices",
-        "ingresses" => "Ingresses",
-        "ingressclasses" => "Ingress Classes",
-        "networkpolicies" => "Network Policies",
-        "persistentvolumeclaims" => "Persistent Volume Claims",
-        "persistentvolumes" => "Persistent Volumes",
-        "storageclasses" => "Storage Classes",
-        "csidrivers" => "CSI Drivers",
-        "csinodes" => "CSI Nodes",
-        "volumeattachments" => "Volume Attachments",
-        "roles" => "Roles",
-        "rolebindings" => "Role Bindings",
-        "clusterroles" => "Cluster Roles",
-        "clusterrolebindings" => "Cluster Role Bindings",
-        "serviceaccounts" => "Service Accounts",
+        "nodes" => KubernetesText.ResourceTypeNodes,
+        "namespaces" => KubernetesText.ResourceTypeNamespaces,
+        "events" => KubernetesText.ResourceTypeEvents,
+        "pods" => KubernetesText.ResourceTypePods,
+        "deployments" => KubernetesText.ResourceTypeDeployments,
+        "daemonsets" => KubernetesText.ResourceTypeDaemonSets,
+        "statefulsets" => KubernetesText.ResourceTypeStatefulSets,
+        "replicasets" => KubernetesText.ResourceTypeReplicaSets,
+        "replicationcontrollers" => KubernetesText.ResourceTypeReplicationControllers,
+        "jobs" => KubernetesText.ResourceTypeJobs,
+        "cronjobs" => KubernetesText.ResourceTypeCronJobs,
+        "horizontalpodautoscalers" => KubernetesText.ResourceTypeHorizontalPodAutoscalers,
+        "configmaps" => KubernetesText.ResourceTypeConfigMaps,
+        "secrets" => KubernetesText.ResourceTypeSecrets,
+        "resourcequotas" => KubernetesText.ResourceTypeResourceQuotas,
+        "limitranges" => KubernetesText.ResourceTypeLimitRanges,
+        "poddisruptionbudgets" => KubernetesText.ResourceTypePodDisruptionBudgets,
+        "services" => KubernetesText.ResourceTypeServices,
+        "endpoints" => KubernetesText.ResourceTypeEndpoints,
+        "endpointslices" => KubernetesText.ResourceTypeEndpointSlices,
+        "ingresses" => KubernetesText.ResourceTypeIngresses,
+        "ingressclasses" => KubernetesText.ResourceTypeIngressClasses,
+        "networkpolicies" => KubernetesText.ResourceTypeNetworkPolicies,
+        "persistentvolumeclaims" => KubernetesText.ResourceTypePersistentVolumeClaims,
+        "persistentvolumes" => KubernetesText.ResourceTypePersistentVolumes,
+        "storageclasses" => KubernetesText.ResourceTypeStorageClasses,
+        "csidrivers" => KubernetesText.ResourceTypeCSIDrivers,
+        "csinodes" => KubernetesText.ResourceTypeCSINodes,
+        "volumeattachments" => KubernetesText.ResourceTypeVolumeAttachments,
+        "roles" => KubernetesText.ResourceTypeRoles,
+        "rolebindings" => KubernetesText.ResourceTypeRoleBindings,
+        "clusterroles" => KubernetesText.ResourceTypeClusterRoles,
+        "clusterrolebindings" => KubernetesText.ResourceTypeClusterRoleBindings,
+        "serviceaccounts" => KubernetesText.ResourceTypeServiceAccounts,
         _ => KindTitle(resource),
+    };
+
+    /// <summary>The navigator group's title for a category from <see cref="Category"/>.</summary>
+    internal static string GroupTitle(string category) => category switch
+    {
+        "Cluster" => KubernetesText.GroupCluster,
+        "Workloads" => KubernetesText.GroupWorkloads,
+        "Config" => KubernetesText.GroupConfig,
+        "Network" => KubernetesText.GroupNetwork,
+        "Storage" => KubernetesText.GroupStorage,
+        "Access Control" => KubernetesText.GroupAccessControl,
+        "Custom Resources" => KubernetesText.GroupCustomResources,
+        _ => category,
     };
 
     internal static (string Group, int Order) Category(KubernetesApiResource resource) => !IsBuiltIn(resource) ? ("Custom Resources", 0) : resource.Resource switch

@@ -1,5 +1,7 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -20,11 +22,11 @@ public static class GitPreferenceRules
     /// </summary>
     public static string? ExecutableError(string executable) =>
         string.IsNullOrWhiteSpace(executable)
-            ? "Enter a command name, such as git, or a full path."
+            ? GitText.ExecutableEmpty
             : executable.StartsWith('-')
-                ? "Enter a command name or path. It can't start with a hyphen."
+                ? GitText.ExecutableHyphen
                 : executable.IndexOfAny(['\0', '\n', '\r']) >= 0
-                    ? "Enter a command name or path on one line."
+                    ? GitText.ExecutableLineBreak
                     : null;
 
     public static bool IsSubjectGuide(decimal? value) =>
@@ -119,7 +121,7 @@ public sealed class GitSettingsPageViewModel : ObservableObject
             {
                 SubjectGuideError = GitPreferenceRules.IsSubjectGuide(value)
                     ? null
-                    : $"Enter a whole number from {GitPreferenceRules.MinimumSubjectGuide} to {GitPreferenceRules.MaximumSubjectGuide}.";
+                    : GitText.SubjectGuideRange(GitPreferenceRules.MinimumSubjectGuide.ToString(CultureInfo.InvariantCulture), GitPreferenceRules.MaximumSubjectGuide.ToString(CultureInfo.InvariantCulture));
                 if (SubjectGuideError is null)
                 {
                     var guide = decimal.ToInt32(value!.Value);
@@ -157,7 +159,7 @@ public sealed class GitSettingsPageViewModel : ObservableObject
                 var path = _spellingDictionary.Trim();
                 SpellingDictionaryError = path.Length == 0 || File.Exists(path)
                     ? null
-                    : "No file was found at this path. Choose a UTF-8 text file with one word per line.";
+                    : GitText.SpellingDictionaryMissing;
                 if (SpellingDictionaryError is null)
                 {
                     Apply(state => state with { SpellingDictionary = path });

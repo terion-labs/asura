@@ -2,6 +2,7 @@ using System.ComponentModel;
 using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -141,10 +142,10 @@ public sealed partial class GitDiffView : UserControl, IFindTarget, IPanelComman
         if (action == GitPatchAction.Discard && TopLevel.GetTopLevel(this) is Window window
             && !await new ConfirmationDialog(new ConfirmationDialogOptions
             {
-                Heading = "Discard Selected Lines?",
-                Detail = $"The selected edits in “{panel.DiffFileName ?? "this file"}” return to their last staged or committed content.",
-                Notice = "You can’t undo this action.",
-                ConfirmLabel = "Discard Selection",
+                Heading = GitText.DiffDiscardLinesHeading,
+                Detail = panel.DiffFileName is { } diffFileName ? GitText.DiffDiscardLinesDetail(diffFileName) : GitText.DiffDiscardLinesDetailNoName,
+                Notice = GitText.DiffDiscardLinesNotice,
+                ConfirmLabel = GitText.DiffDiscardLinesConfirm,
                 Intent = ConfirmationIntent.Destructive,
             }).ShowDialog<bool>(window))
         {

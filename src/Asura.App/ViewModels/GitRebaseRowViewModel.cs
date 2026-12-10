@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -42,9 +43,9 @@ public sealed class GitRebaseRowViewModel(GitRebaseEntry entry) : ObservableObje
     /// <summary>Whether a step comes after this one, so Move Later has somewhere to go.</summary>
     public bool CanMoveLater { get => _canMoveLater; private set => SetProperty(ref _canMoveLater, value); }
 
-    public string MoveEarlierLabel => $"Move “{Subject}” earlier";
+    public string MoveEarlierLabel => GitText.RebaseMoveEarlierName(Subject);
 
-    public string MoveLaterLabel => $"Move “{Subject}” later";
+    public string MoveLaterLabel => GitText.RebaseMoveLaterName(Subject);
 
     /// <summary>Records where the step stands in a plan of <paramref name="count"/> steps.</summary>
     public void SetPosition(int index, int count)

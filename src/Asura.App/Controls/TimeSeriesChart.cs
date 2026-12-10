@@ -237,22 +237,26 @@ public sealed class TimeSeriesChart : Control
             .ToArray();
         if (samples.Length == 0)
         {
-            return "No samples yet";
+            return ShellText.ChartNoSamples;
         }
 
         var latest = samples[^1];
         if (samples.Length == 1)
         {
-            return $"Latest {Format(latest, unit)}";
+            return ShellText.ChartLatest(Format(latest, unit));
         }
 
-        return $"Latest {Format(latest, unit)}, lowest {Format(samples.Min(), unit)}, "
-            + $"highest {Format(samples.Max(), unit)}, {Trend(samples)}";
+        return ShellText.ChartSummary(
+            Format(latest, unit),
+            Format(samples.Min(), unit),
+            Format(samples.Max(), unit),
+            Trend(samples));
     }
 
     /// <summary>
     /// Rising, falling or steady: the last third of the window against the
     /// first, ignoring a change smaller than a twentieth of the range seen.
+    /// The result is a key of the trend choice in <see cref="ShellText.ChartSummary"/>.
     /// </summary>
     internal static string Trend(IReadOnlyList<double> samples)
     {
@@ -311,7 +315,7 @@ public sealed class TimeSeriesChart : Control
             || change.Property == UnitProperty)
         {
             AutomationProperties.SetItemStatus(this, Describe(Values, Unit));
-            AutomationProperties.SetHelpText(this, $"Scale from 0 to {CeilingLabel}");
+            AutomationProperties.SetHelpText(this, ShellText.ChartScaleHelp(CeilingLabel));
             RefreshHoverTip();
             InvalidateVisual();
         }
@@ -388,7 +392,7 @@ public sealed class TimeSeriesChart : Control
     {
         var value = values[index] is { } sample && double.IsFinite(sample)
             ? Format(sample, Unit)
-            : "No sample";
+            : ShellText.ChartNoSample;
         if (SampleInterval <= TimeSpan.Zero)
         {
             return value;
@@ -396,8 +400,8 @@ public sealed class TimeSeriesChart : Control
 
         var age = TimeSpan.FromTicks(SampleInterval.Ticks * (values.Count - 1 - index));
         return age <= TimeSpan.Zero
-            ? $"{value} · now"
-            : $"{value} · {DurationText.Ago(DurationText.MinutesSeconds(age))}";
+            ? ShellText.ChartReadoutNow(value)
+            : ShellText.ChartReadoutAgo(value, DurationText.Ago(DurationText.MinutesSeconds(age)));
     }
 
     private void DrawGrid(DrawingContext context)

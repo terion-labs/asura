@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -21,7 +22,7 @@ public sealed partial class GitRebaseDialog : DialogWindow
     public GitRebaseDialog(string baseRevision, IReadOnlyList<GitRebaseEntry> entries) : this()
     {
         _baseRevision = baseRevision;
-        BaseLabel.Text = "Rebase onto " + baseRevision;
+        BaseLabel.Text = GitText.RebaseDialogBaseLabel(baseRevision);
         foreach (var entry in entries)
         {
             _rows.Add(new GitRebaseRowViewModel(entry));
@@ -62,7 +63,7 @@ public sealed partial class GitRebaseDialog : DialogWindow
                 ?? hit.GetVisualAncestors().OfType<Control>().Select(control => control.DataContext).OfType<GitRebaseRowViewModel>().FirstOrDefault();
             if (_dropRow is not null)
             {
-                Validation.Text = $"Move “{_dragRow.Subject}” to “{_dropRow.Subject}”. Release to update the plan.";
+                Validation.Text = GitText.RebaseDialogDragHint(_dragRow.Subject, _dropRow.Subject);
             }
         }
     }
@@ -111,7 +112,7 @@ public sealed partial class GitRebaseDialog : DialogWindow
             if ((row.Action is GitRebaseAction.Squash or GitRebaseAction.Fixup && !retained)
                 || (row.Action == GitRebaseAction.Reword && string.IsNullOrWhiteSpace(row.Message)))
             {
-                Validation.Text = "Squash/fixup need a preceding commit. Reword needs a message.";
+                Validation.Text = GitText.RebaseDialogInvalidPlan;
                 return;
             }
             retained |= row.Action != GitRebaseAction.Drop;

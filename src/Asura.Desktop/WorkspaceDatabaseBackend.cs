@@ -3,6 +3,7 @@ using System.Net.Http;
 using System.Security.Cryptography;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Application.Localization;
 using Asura.ConnectionBackend;
 using Asura.Core;
 using Asura.Files;
@@ -127,7 +128,7 @@ internal sealed class WorkspaceDatabaseBackend(IConnectionCommandRuntime command
             try
             {
                 await RunBackendControlAsync("prepare", operationId, cancellationToken).ConfigureAwait(false);
-                var start = await PlanCommandAsync(_executable, [capability, operationId], cancellationToken).ConfigureAwait(false);
+                var start = await PlanOperationAsync(capability, operationId, cancellationToken).ConfigureAwait(false);
                 var completion = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
                 lock (_operationGate) { _operations.Add(completion); }
                 var cleaned = 0;
@@ -201,6 +202,17 @@ internal sealed class WorkspaceDatabaseBackend(IConnectionCommandRuntime command
                 }).ConfigureAwait(false);
         }
     }
+
+    // The guest is reached through the workspace's exec, which carries no
+    // environment of the caller's choosing; the shell sets the language the
+    // app runs in (ProcessLocale) for the backend alone. The value is an
+    // argument, never part of the script.
+    internal const string LocaleScript = $"export {ProcessLocale.EnvironmentVariable}=\"$1\"; exec \"$2\" \"$3\" \"$4\"";
+
+    private Task<ProcessStartInfo> PlanOperationAsync(string capability, string operationId, CancellationToken token) =>
+        ProcessLocale.EnvironmentValue is { } locale
+            ? PlanCommandAsync("/bin/sh", ["-c", LocaleScript, "asura-backend", locale, _executable!, capability, operationId], token)
+            : PlanCommandAsync(_executable!, [capability, operationId], token);
 
     private async Task<ProcessStartInfo> PlanCommandAsync(string executable, IReadOnlyList<string> arguments, CancellationToken token)
     {

@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -36,7 +37,7 @@ public sealed partial class GitRuntimePanelViewModel
         }
         if (selection.Count == 0)
         {
-            PresentFailure(new GitError(GitErrorCode.CommandFailed, "Select changed lines or a hunk header first.", Retryable: false), "Choose lines");
+            PresentFailure(new GitError(GitErrorCode.CommandFailed, GitText.LinesNotSelectedDetail, Retryable: false), GitText.IssueChooseLines);
             return;
         }
         await MutateAsync(repository => _client.ApplyPartialPatchAsync(repository,

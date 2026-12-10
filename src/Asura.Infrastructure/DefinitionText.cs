@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -10,14 +11,13 @@ namespace Asura.Infrastructure;
 internal static class DefinitionText
 {
     /// <summary>The noun for a kind, such as "screen" or "AI provider".</summary>
-    public static string Noun(DefinitionKind kind) => Entry(kind).Noun;
+    public static string Noun(DefinitionKind kind) => ShellText.DefinitionItemNoun(Selector(kind));
 
     /// <summary>The noun with its indefinite article, such as "a screen" or "an AI provider".</summary>
-    public static string WithArticle(DefinitionKind kind)
-    {
-        var (article, noun) = Entry(kind);
-        return $"{article} {noun}";
-    }
+    public static string WithArticle(DefinitionKind kind) => ShellText.DefinitionItemWithArticle(Selector(kind));
+
+    /// <summary>"This screen", at the start of a sentence, for an item without a name.</summary>
+    public static string This(DefinitionKind kind) => ShellText.DefinitionItemThis(Selector(kind));
 
     /// <summary>
     /// The item by kind and name, such as "the screen “Ops”", or "a screen"
@@ -26,7 +26,7 @@ internal static class DefinitionText
     public static string Named(DefinitionKind kind, string? name) =>
         string.IsNullOrWhiteSpace(name)
             ? WithArticle(kind)
-            : $"the {Noun(kind)} {Quoted(name)}";
+            : ShellText.DefinitionItemNamed(Selector(kind), name);
 
     public static string Named(IDurableDefinition definition)
     {
@@ -35,33 +35,36 @@ internal static class DefinitionText
     }
 
     /// <summary><see cref="Named(IDurableDefinition)"/> at the start of a sentence.</summary>
-    public static string NamedAtStart(IDurableDefinition definition) => Capitalize(Named(definition));
-
-    public static string NamedAtStart(DefinitionKind kind, string? name) => Capitalize(Named(kind, name));
-
-    public static string Quoted(string name) => $"“{name}”";
-
-    private static string Capitalize(string value) =>
-        value.Length == 0 ? value : char.ToUpperInvariant(value[0]) + value[1..];
-
-    private static (string Article, string Noun) Entry(DefinitionKind kind) => kind.Value switch
+    public static string NamedAtStart(IDurableDefinition definition)
     {
-        "connection" => ("a", "connection"),
-        "layout" => ("a", "layout"),
-        "screen" => ("a", "screen"),
-        "workspace" => ("a", "workspace"),
-        "theme" => ("a", "theme"),
-        "terminal-profile" => ("a", "terminal profile"),
-        "keymap" => ("a", "keymap"),
-        "file-provider-profile" => ("a", "file provider"),
-        "ai-provider-profile" => ("an", "AI provider"),
-        "mcp-server-profile" => ("an", "MCP server"),
-        "browser-profile" => ("a", "browser profile"),
-        "kubernetes-connection" => ("a", "Kubernetes connection"),
-        "database-connection" => ("a", "database connection"),
-        "quick-terminal-settings" => ("a", "Quick Terminal setting"),
-        "network-connection" => ("a", "route"),
-        "application-network-settings" => ("a", "network setting"),
-        _ => ("an", "item"),
+        ArgumentNullException.ThrowIfNull(definition);
+        return NamedAtStart(definition.Key.Kind, definition.Name);
+    }
+
+    public static string NamedAtStart(DefinitionKind kind, string? name) =>
+        string.IsNullOrWhiteSpace(name)
+            ? ShellText.DefinitionItemWithArticleAtStart(Selector(kind))
+            : ShellText.DefinitionItemNamedAtStart(Selector(kind), name);
+
+    // The select branch the item messages use for each kind.
+    private static string Selector(DefinitionKind kind) => kind.Value switch
+    {
+        "connection" => "connection",
+        "layout" => "layout",
+        "screen" => "screen",
+        "workspace" => "workspace",
+        "theme" => "theme",
+        "terminal-profile" => "terminalProfile",
+        "keymap" => "keymap",
+        "file-provider-profile" => "fileProvider",
+        "ai-provider-profile" => "aiProvider",
+        "mcp-server-profile" => "mcpServer",
+        "browser-profile" => "browserProfile",
+        "kubernetes-connection" => "kubernetesConnection",
+        "database-connection" => "databaseConnection",
+        "quick-terminal-settings" => "quickTerminal",
+        "network-connection" => "route",
+        "application-network-settings" => "networkSettings",
+        _ => "other",
     };
 }

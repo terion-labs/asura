@@ -1,5 +1,6 @@
 using System.Buffers;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -25,7 +26,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested buffer exceeds the provider limit.");
+                FilesText.LocalProviderBufferTooLarge);
         }
 
         var source = ResolveLocation(request.Source, allowLeafLink: false);
@@ -40,14 +41,14 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "A transfer cannot move or replace the configured provider root.");
+                FilesText.LocalProviderTransferRoot);
         }
 
         if (PathsEqual(source.Value!.Path, destination.Value!.Path))
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.Conflict,
-                "The transfer source and destination are the same location.");
+                FilesText.LocalProviderTransferSame);
         }
 
         var sourceEntryResult = ReadEntry(source.Value!);
@@ -61,7 +62,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "Links, reparse points, and special files cannot be transferred.");
+                FilesText.LocalProviderTransferSpecial);
         }
 
         if (sourceEntry.Kind == FileEntryKind.Directory
@@ -69,7 +70,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.InvalidLocation,
-                "A folder cannot be transferred into one of its descendants.");
+                FilesText.LocalProviderTransferIntoDescendant);
         }
 
         var destinationParent = ResolveParentDirectory(request.Destination);
@@ -144,7 +145,7 @@ public abstract partial class LocalFileProvider
             {
                 return Failure<FileTransferReceipt>(
                     FileProviderErrorCode.PreconditionFailed,
-                    "The transfer source changed before the destination could be committed.");
+                    FilesText.LocalProviderTransferSourceChanged);
             }
 
             var commitExisting = ReadEntryIfPresent(destination.Value!);
@@ -279,7 +280,7 @@ public abstract partial class LocalFileProvider
                 {
                     return Failure<long>(
                         FileProviderErrorCode.UnexpectedEndOfStream,
-                        "The source changed size while it was being transferred.");
+                        FilesText.LocalProviderTransferSizeChanged);
                 }
 
                 await destination
@@ -320,7 +321,7 @@ public abstract partial class LocalFileProvider
             {
                 return Failure<long>(
                     FileProviderErrorCode.LinkNotAllowed,
-                    "A folder containing a link or reparse point cannot be transferred.");
+                    FilesText.LocalProviderTransferFolderWithLink);
             }
 
             var childDestination = Path.Combine(destinationPath, Path.GetFileName(childPath));
@@ -381,7 +382,7 @@ public abstract partial class LocalFileProvider
             {
                 return Failure<long>(
                     FileProviderErrorCode.LinkNotAllowed,
-                    "A folder containing a link or reparse point cannot be transferred.");
+                    FilesText.LocalProviderTransferFolderWithLink);
             }
 
             var childKind = attributes.HasFlag(FileAttributes.Directory)
@@ -410,21 +411,21 @@ public abstract partial class LocalFileProvider
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.LinkNotAllowed,
-                "A transfer cannot replace a link or reparse point.");
+                FilesText.LocalProviderTransferOverLink);
         }
 
         if (sourceKind == FileEntryKind.Directory && destination is not null)
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.Conflict,
-                "Atomic folder replacement is not supported.");
+                FilesText.LocalProviderAtomicFolderReplace);
         }
 
         if (sourceKind == FileEntryKind.File && destination?.Kind == FileEntryKind.Directory)
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.IsDirectory,
-                "A file transfer cannot replace a folder.");
+                FilesText.LocalProviderTransferOverFolder);
         }
 
         return null;
@@ -453,20 +454,20 @@ public abstract partial class LocalFileProvider
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.PartialTransfer,
-                "The items were copied to the destination, but removing the originals was canceled. Delete the originals yourself if you no longer need them.");
+                FilesText.LocalProviderMoveDeleteCanceled);
         }
         catch (UnauthorizedAccessException)
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.PartialTransfer,
-                "The items were copied to the destination, but you don't have permission to remove the originals.");
+                FilesText.LocalProviderMoveDeleteDenied);
         }
         catch (IOException exception)
         {
             SecretSafeDiagnosticProjection.WriteTrace("files.local.move-source-delete-failed", exception);
             return FileProviderError.Create(
                 FileProviderErrorCode.PartialTransfer,
-                "The items were copied to the destination, but Asura couldn't remove the originals. Check that they aren't open in another app, then delete them.",
+                FilesText.LocalProviderMoveDeleteFailed,
                 retryable: true);
         }
     }

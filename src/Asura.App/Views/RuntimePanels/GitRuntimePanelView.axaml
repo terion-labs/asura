@@ -3,8 +3,10 @@
     x:DataType="vm:GitRuntimePanelViewModel"
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:core="using:Asura.Core"
     xmlns:git="using:Asura.Git"
     xmlns:components="using:Asura.App.Views.Components"
@@ -16,7 +18,7 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Git panel"
+    AutomationProperties.Name="{x:Static v:GitText.PanelGitPanelName}"
     controls:WidthClasses.AtMost="700 1000"
     Container.Sizing="Width">
   <UserControl.Styles>
@@ -323,7 +325,7 @@
   </UserControl.Styles>
 
   <controls:PanelChrome
-      CloseLabel="Close Git panel"
+      CloseLabel="{x:Static v:GitText.PanelCloseGitPanelCloseName}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -392,79 +394,79 @@
           <Button
               x:Name="GitBranchMenuButton"
               Classes="Dense GitPullDown"
-              ToolTip.Tip="Branch, history and worktree commands"
-              AutomationProperties.Name="Branch">
+              ToolTip.Tip="{x:Static v:GitText.PanelBranchMenuTooltip}"
+              AutomationProperties.Name="{x:Static v:GitText.PanelBranchName}">
             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock VerticalAlignment="Center" Text="Branch" />
+              <TextBlock VerticalAlignment="Center" Text="{x:Static v:GitText.PanelBranchLabel}" />
               <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
             </StackPanel>
             <Button.Flyout>
               <MenuFlyout Placement="BottomEdgeAlignedLeft">
-                <MenuItem Header="New Branch at Revision…" Click="OnCreateBranchAtCommit" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Interactive Rebase…" Click="OnInteractiveRebase" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Restore File from Revision…" Click="OnRestoreFile" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Stash Selected Files…" Click="OnSelectiveStash" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Compare Revisions…" Click="OnCompareRevisions" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelNewBranchAtRevisionMenu}" Click="OnCreateBranchAtCommit" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelInteractiveRebaseMenu}" Click="OnInteractiveRebase" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelRestoreFileFromRevisionMenu}" Click="OnRestoreFile" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelStashSelectedFilesMenu}" Click="OnSelectiveStash" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelCompareRevisionsMenu}" Click="OnCompareRevisions" IsEnabled="{Binding CanReadRepository}" />
                 <Separator />
-                <MenuItem Header="Git Flow">
-                  <MenuItem Header="Initialize…" Tag="Initialize" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Start…" Tag="Start" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Finish…" Tag="Finish" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Publish…" Tag="Publish" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelGitFlowMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelInitializeMenu}" Tag="Initialize" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelStartMenu}" Tag="Start" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelFinishMenu}" Tag="Finish" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelPublishMenu}" Tag="Publish" Click="OnGitFlow" IsEnabled="{Binding CanMutateRepository}" />
                   <Separator />
-                  <MenuItem Header="Resume Pending Finish…" Click="OnGitFlowPending" IsEnabled="{Binding CanResolvePendingGitFlowFinish}" />
-                  <MenuItem Header="Discard Pending Finish…" Tag="CancelFinish" Click="OnGitFlow" IsEnabled="{Binding CanResolvePendingGitFlowFinish}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelResumePendingFinishMenu}" Click="OnGitFlowPending" IsEnabled="{Binding CanResolvePendingGitFlowFinish}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelDiscardPendingFinishMenu}" Tag="CancelFinish" Click="OnGitFlow" IsEnabled="{Binding CanResolvePendingGitFlowFinish}" />
                 </MenuItem>
-                <MenuItem Header="Tracking">
-                  <MenuItem Header="Set Upstream…" Tag="SetUpstream" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Remove Upstream…" Tag="UnsetUpstream" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelTrackingMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelSetUpstreamMenu}" Tag="SetUpstream" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelRemoveUpstreamMenu}" Tag="UnsetUpstream" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
                 </MenuItem>
-                <MenuItem Header="Worktrees">
-                  <MenuItem Header="Add Worktree…" Click="OnAddWorktree" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Lock Worktree…" Tag="Lock" Click="OnWorktreeTool" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Unlock Worktree…" Tag="Unlock" Click="OnWorktreeTool" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelWorktreesMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelAddWorktreeMenu}" Click="OnAddWorktree" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelLockWorktreeMenu}" Tag="Lock" Click="OnWorktreeTool" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelUnlockWorktreeMenu}" Tag="Unlock" Click="OnWorktreeTool" IsEnabled="{Binding CanMutateRepository}" />
                   <Separator />
-                  <MenuItem Header="Remove Worktree…" Tag="Remove" Click="OnWorktreeTool" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelRemoveWorktreeMenu}" Tag="Remove" Click="OnWorktreeTool" IsEnabled="{Binding CanMutateRepository}" />
                 </MenuItem>
                 <Separator />
-                <MenuItem Header="Start Bisect…" Tag="BisectStart" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Recover from Reflog…" Click="OnReflog" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelStartBisectMenu}" Tag="BisectStart" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelRecoverFromReflogMenu}" Click="OnReflog" IsEnabled="{Binding CanMutateRepository}" />
               </MenuFlyout>
             </Button.Flyout>
           </Button>
           <Button
               x:Name="GitRemoteMenuButton"
               Classes="Dense GitPullDown"
-              ToolTip.Tip="Remote and hosting commands"
-              AutomationProperties.Name="Remote">
+              ToolTip.Tip="{x:Static v:GitText.PanelRemoteMenuTooltip}"
+              AutomationProperties.Name="{x:Static v:GitText.PanelRemoteName}">
             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock VerticalAlignment="Center" Text="Remote" />
+              <TextBlock VerticalAlignment="Center" Text="{x:Static v:GitText.PanelRemoteLabel}" />
               <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
             </StackPanel>
             <Button.Flyout>
               <MenuFlyout Placement="BottomEdgeAlignedLeft">
-                <MenuItem Header="Fetch…" Tag="Fetch" Click="OnNetworkOptions" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Pull…" Tag="Pull" Click="OnNetworkOptions" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Push…" Tag="Push" Click="OnNetworkOptions" IsEnabled="{Binding CanMutateRepository}" />
-                <MenuItem Header="Prune Stale Remote Branches…" Tag="PruneRemote" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelFetchMenu}" Tag="Fetch" Click="OnNetworkOptions" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelPullMenu}" Tag="Pull" Click="OnNetworkOptions" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelPushMenu}" Tag="Push" Click="OnNetworkOptions" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelPruneStaleRemoteBranchesMenu}" Tag="PruneRemote" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
                 <Separator />
-                <MenuItem Header="Open Repository on Host" Tag="Repository" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
-                <MenuItem Header="Open Current Branch on Host" Tag="Branch" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
-                <MenuItem Header="Open Selected Commit on Host" Tag="Commit" Click="OnHostingShortcut" IsEnabled="{Binding SelectedCommit, Converter={x:Static ObjectConverters.IsNotNull}}" />
-                <MenuItem Header="Open Pull Request…" Tag="PullRequest" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
-                <MenuItem Header="Open Notifications" Tag="Notifications" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelOpenRepositoryOnHostMenu}" Tag="Repository" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelOpenCurrentBranchOnHostMenu}" Tag="Branch" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelOpenSelectedCommitOnHostMenu}" Tag="Commit" Click="OnHostingShortcut" IsEnabled="{Binding SelectedCommit, Converter={x:Static ObjectConverters.IsNotNull}}" />
+                <MenuItem Header="{x:Static v:GitText.PanelOpenPullRequestMenu}" Tag="PullRequest" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelOpenNotificationsMenu}" Tag="Notifications" Click="OnHostingShortcut" IsEnabled="{Binding CanReadRepository}" />
                 <Separator />
-                <MenuItem Header="Accounts and Repositories…" Click="OnHostingAccounts" />
+                <MenuItem Header="{x:Static v:GitText.PanelAccountsAndRepositoriesMenu}" Click="OnHostingAccounts" />
               </MenuFlyout>
             </Button.Flyout>
           </Button>
           <Button
               x:Name="GitToolsMenuButton"
               Classes="Dense GitPullDown"
-              ToolTip.Tip="Inspection, patch and repository tools"
-              AutomationProperties.Name="Tools">
+              ToolTip.Tip="{x:Static v:GitText.PanelToolsMenuTooltip}"
+              AutomationProperties.Name="{x:Static v:GitText.PanelToolsName}">
             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock VerticalAlignment="Center" Text="Tools" />
+              <TextBlock VerticalAlignment="Center" Text="{x:Static v:GitText.PanelToolsLabel}" />
               <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
             </StackPanel>
             <Button.Flyout>
@@ -474,71 +476,71 @@
                    item keeps its own enablement. The choices every Git panel
                    shares are in Settings, which the last item opens. -->
               <MenuFlyout Placement="BottomEdgeAlignedLeft">
-                <MenuItem x:Name="GitInvestigateMenu" Header="Investigate">
-                  <MenuItem Header="File History and Blame…" Click="OnFileHistory" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Line History…" Tag="RangeHistory" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Commit Signature…" Tag="Signature" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Preview Merge Conflicts…" Tag="ConflictForecast" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Review Selection with Agent" Click="OnReviewSelection" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem x:Name="GitInvestigateMenu" Header="{x:Static v:GitText.PanelInvestigateMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelFileHistoryAndBlameMenu}" Click="OnFileHistory" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelLineHistoryMenu}" Tag="RangeHistory" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelCommitSignatureMenu}" Tag="Signature" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelPreviewMergeConflictsMenu}" Tag="ConflictForecast" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelReviewSelectionWithAgentMenu}" Click="OnReviewSelection" IsEnabled="{Binding CanReadRepository}" />
                   <Separator />
-                  <MenuItem Header="Repository Statistics…" Tag="Statistics" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Activity Log…" Click="OnActivityLog" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem x:Name="GitBenchmarkMenuItem" Header="Measure Status Read Time…" Tag="Benchmark" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelRepositoryStatisticsMenu}" Tag="Statistics" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelActivityLogMenu}" Click="OnActivityLog" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem x:Name="GitBenchmarkMenuItem" Header="{x:Static v:GitText.PanelMeasureStatusReadTimeMenu}" Tag="Benchmark" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
                 </MenuItem>
-                <MenuItem Header="Patches">
-                  <MenuItem Header="Copy Selected Patch" Click="OnCopySelectedPatch" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Save Selected Patch…" Click="OnSaveSelectedPatch" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Export Patch…" Tag="ExportPatch" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelPatchesMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelCopySelectedPatchMenu}" Click="OnCopySelectedPatch" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelSaveSelectedPatchMenu}" Click="OnSaveSelectedPatch" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelExportPatchMenu}" Tag="ExportPatch" Click="OnRepositoryTask" IsEnabled="{Binding CanReadRepository}" />
                   <Separator />
-                  <MenuItem Header="Apply Patch…" Tag="ApplyPatch" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelApplyPatchMenu}" Tag="ApplyPatch" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
                 </MenuItem>
                 <!-- Identity and signing are stored in the repository, so
                      they stay with it here rather than in Settings. -->
-                <MenuItem x:Name="GitRepositorySetupMenu" Header="Repository">
-                  <MenuItem Header="Add Ignore Pattern…" Tag="IgnorePattern" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Run Custom Command…" Click="OnCustomCommand" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem x:Name="GitRepositorySetupMenu" Header="{x:Static v:GitText.PanelRepositoryMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelAddIgnorePatternMenu}" Tag="IgnorePattern" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelRunCustomCommandMenu}" Click="OnCustomCommand" IsEnabled="{Binding CanMutateRepository}" />
                   <Separator />
-                  <MenuItem Header="Repository Identity and Signing…" Click="OnIdentitySettings" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelRepositoryIdentityAndSigningMenu}" Click="OnIdentitySettings" IsEnabled="{Binding CanMutateRepository}" />
                 </MenuItem>
-                <MenuItem Header="Submodules">
-                  <MenuItem Header="Add Submodule…" Tag="Add" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Initialize Submodules…" Tag="Initialize" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Update Submodules…" Tag="Update" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Sync Submodules…" Tag="Sync" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelSubmodulesMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelAddSubmoduleMenu}" Tag="Add" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelInitializeSubmodulesMenu}" Tag="Initialize" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelUpdateSubmodulesMenu}" Tag="Update" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelSyncSubmodulesMenu}" Tag="Sync" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
                   <Separator />
-                  <MenuItem Header="Remove Submodule…" Tag="Remove" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelRemoveSubmoduleMenu}" Tag="Remove" Click="OnSubmoduleTool" IsEnabled="{Binding CanMutateRepository}" />
                 </MenuItem>
-                <MenuItem Header="Git LFS">
-                  <MenuItem Header="Status and Locks…" Click="OnLfsBrowser" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Set Up for Repository" Tag="LfsInstall" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Fetch Objects" Tag="LfsFetch" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Download Checkout Objects" Tag="LfsPull" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelGitLFSMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelStatusAndLocksMenu}" Click="OnLfsBrowser" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelSetUpForRepositoryMenu}" Tag="LfsInstall" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelFetchObjectsMenu}" Tag="LfsFetch" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelDownloadCheckoutObjectsMenu}" Tag="LfsPull" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
                   <Separator />
-                  <MenuItem Header="Track Pattern…" Tag="LfsTrack" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Untrack Pattern…" Tag="LfsUntrack" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Lock File…" Tag="LfsLock" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
-                  <MenuItem Header="Unlock File…" Tag="LfsUnlock" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelTrackPatternMenu}" Tag="LfsTrack" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelUntrackPatternMenu}" Tag="LfsUntrack" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelLockFileMenu}" Tag="LfsLock" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelUnlockFileMenu}" Tag="LfsUnlock" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" />
                 </MenuItem>
-                <MenuItem Header="Open In">
-                  <MenuItem Header="Terminal" Tag="Terminal" Click="OnOpenGitContext" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Files" Tag="Files" Click="OnOpenGitContext" IsEnabled="{Binding CanReadRepository}" />
-                  <MenuItem Header="Selected File" Tag="File" Click="OnOpenGitContext" IsEnabled="{Binding CanReadRepository}" />
+                <MenuItem Header="{x:Static v:GitText.PanelOpenInMenu}">
+                  <MenuItem Header="{x:Static v:GitText.PanelTerminalMenu}" Tag="Terminal" Click="OnOpenGitContext" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelFilesMenu}" Tag="Files" Click="OnOpenGitContext" IsEnabled="{Binding CanReadRepository}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelSelectedFileMenu}" Tag="File" Click="OnOpenGitContext" IsEnabled="{Binding CanReadRepository}" />
                   <Separator />
-                  <MenuItem Header="Diff Tool…" Click="OnSelectedExternalDiff" IsEnabled="{Binding CanMutateRepository}" ToolTip.Tip="Compare the selection in the configured diff tool" />
-                  <MenuItem Header="Merge Tool…" Tag="ExternalMerge" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" ToolTip.Tip="Resolve the selected conflict in the configured merge tool" />
+                  <MenuItem Header="{x:Static v:GitText.PanelDiffToolMenu}" Click="OnSelectedExternalDiff" IsEnabled="{Binding CanMutateRepository}" ToolTip.Tip="{x:Static v:GitText.PanelDiffToolTooltip}" />
+                  <MenuItem Header="{x:Static v:GitText.PanelMergeToolMenu}" Tag="ExternalMerge" Click="OnRepositoryTask" IsEnabled="{Binding CanMutateRepository}" ToolTip.Tip="{x:Static v:GitText.PanelMergeToolTooltip}" />
                 </MenuItem>
                 <Separator />
-                <MenuItem x:Name="GitSettingsMenuItem" Header="Git Settings…" Click="OnGitSettings" ToolTip.Tip="Choices every Git panel shares, in Settings" />
+                <MenuItem x:Name="GitSettingsMenuItem" Header="{x:Static v:GitText.PanelGitSettingsMenu}" Click="OnGitSettings" ToolTip.Tip="{x:Static v:GitText.PanelGitSettingsTooltip}" />
               </MenuFlyout>
             </Button.Flyout>
           </Button>
         </StackPanel>
-        <Button Content="Cancel Operation" Click="OnCancelGitOperation" IsVisible="{Binding IsMutating}" />
-        <Button Classes="IconButton" Tag="Previous" Click="OnNavigateConflict" IsVisible="{Binding HasUnresolvedConflicts}" ToolTip.Tip="Previous conflict" AutomationProperties.Name="Previous conflict">
+        <Button Content="{x:Static v:GitText.PanelCancelOperationButton}" Click="OnCancelGitOperation" IsVisible="{Binding IsMutating}" />
+        <Button Classes="IconButton" Tag="Previous" Click="OnNavigateConflict" IsVisible="{Binding HasUnresolvedConflicts}" ToolTip.Tip="{x:Static v:GitText.PanelPreviousConflictTooltip}" AutomationProperties.Name="{x:Static v:GitText.PanelPreviousConflictName}">
           <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
-        <Button Content="Resolve Conflict…" Click="OnResolveConflict" IsVisible="{Binding IsConflictSelected}" IsEnabled="{Binding CanMutateRepository}" />
-        <Button Classes="IconButton" Tag="Next" Click="OnNavigateConflict" IsVisible="{Binding HasUnresolvedConflicts}" ToolTip.Tip="Next conflict" AutomationProperties.Name="Next conflict">
+        <Button Content="{x:Static v:GitText.PanelResolveConflictButton}" Click="OnResolveConflict" IsVisible="{Binding IsConflictSelected}" IsEnabled="{Binding CanMutateRepository}" />
+        <Button Classes="IconButton" Tag="Next" Click="OnNavigateConflict" IsVisible="{Binding HasUnresolvedConflicts}" ToolTip.Tip="{x:Static v:GitText.PanelNextConflictTooltip}" AutomationProperties.Name="{x:Static v:GitText.PanelNextConflictName}">
           <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <!-- No LineHeight: the status line carries ↑/↓ arrows beside digits,
@@ -554,37 +556,37 @@
             <Button
                 Classes="IconButton FileToolbarAction"
                 Command="{Binding PullCommand}"
-                ToolTip.Tip="Pull"
-                AutomationProperties.Name="Pull">
+                ToolTip.Tip="{x:Static v:GitText.PanelPullTooltip}"
+                AutomationProperties.Name="{x:Static v:GitText.PanelPullName}">
               <icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
             <Button
                 Classes="IconButton FileToolbarAction"
                 Command="{Binding PushCommand}"
-                ToolTip.Tip="Push"
-                AutomationProperties.Name="Push">
+                ToolTip.Tip="{x:Static v:GitText.PanelPushTooltip}"
+                AutomationProperties.Name="{x:Static v:GitText.PanelPushName}">
               <icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
             <Button
                 Classes="IconButton FileToolbarAction"
                 Command="{Binding SyncCommand}"
-                ToolTip.Tip="Pull, then push"
-                AutomationProperties.Name="Pull, then push">
+                ToolTip.Tip="{x:Static v:GitText.PanelPullThenPushTooltip}"
+                AutomationProperties.Name="{x:Static v:GitText.PanelPullThenPushName}">
               <icons:SymbolIcon Symbol="ArrowSync" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
             <Button
                 Classes="IconButton FileToolbarAction"
                 Click="OnStashClick"
                 IsEnabled="{Binding CanMutateRepository}"
-                ToolTip.Tip="Stash working changes"
-                AutomationProperties.Name="Stash working changes">
+                ToolTip.Tip="{x:Static v:GitText.PanelStashWorkingChangesTooltip}"
+                AutomationProperties.Name="{x:Static v:GitText.PanelStashWorkingChangesName}">
               <icons:SymbolIcon Symbol="Archive" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
             <Button
                 Classes="IconButton FileToolbarAction"
                 Command="{Binding RefreshCommand}"
-                ToolTip.Tip="Refresh repository state"
-                AutomationProperties.Name="Refresh repository state">
+                ToolTip.Tip="{x:Static v:GitText.PanelRefreshRepositoryStateTooltip}"
+                AutomationProperties.Name="{x:Static v:GitText.PanelRefreshRepositoryStateName}">
               <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </StackPanel>
@@ -602,7 +604,7 @@
             Grid.Column="1"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding ConnectionDisplayName, StringFormat=Connection · {0}}" />
+            Text="{Binding ConnectionDisplayName, Converter={x:Static converters:GitTextConverters.ConnectionFooter}}" />
         <!-- Impersonation is visible, never silent: when Git runs as the
              repository's owner rather than the signed-in user, the footer
              says so for the panel's whole life. -->
@@ -610,7 +612,7 @@
             Grid.Column="2"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding EffectiveGitUser, StringFormat=· git as {0}}"
+            Text="{Binding EffectiveGitUser, Converter={x:Static converters:GitTextConverters.GitUserFooter}}"
             IsVisible="{Binding HasEffectiveGitUser}" />
       </Grid>
     </controls:PanelChrome.Footer>
@@ -629,42 +631,42 @@
           <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
               <TextBlock Classes="Eyebrow" Text="Git" />
-              <TextBlock Classes="Title3" Text="Open a repository" />
+              <TextBlock Classes="Title3" Text="{x:Static v:GitText.PanelOpenARepositoryLabel}" />
               <TextBlock
                   Classes="Muted"
-                  Text="Choose a repository folder on this connection. Asura uses the Git installed there."
+                  Text="{x:Static v:GitText.PanelOpenRepositoryDescription}"
                   TextWrapping="Wrap" />
             </StackPanel>
-            <controls:LabeledField Label="Repository path">
+            <controls:LabeledField Label="{x:Static v:GitText.PanelRepositoryPathLabel}">
               <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                 <TextBox
                     Text="{Binding RepositoryPathInput, Mode=TwoWay}"
-                    PlaceholderText="/path/to/repository"
+                    PlaceholderText="{x:Static v:GitText.PanelRepositoryPathPlaceholder}"
                     KeyDown="OnRepositoryPathKeyDown"
-                    AutomationProperties.Name="Repository path" />
+                    AutomationProperties.Name="{x:Static v:GitText.PanelRepositoryPathName}" />
                 <Button
                     Grid.Column="1"
                     Classes="SecondaryButton"
                     VerticalAlignment="Stretch"
                     Click="OnBrowseRepositoryClick"
-                    Content="Choose…"
-                    AutomationProperties.Name="Choose repository folder" />
+                    Content="{x:Static v:CommonText.ChooseEllipsis}"
+                    AutomationProperties.Name="{x:Static v:GitText.PanelChooseRepositoryFolderName}" />
               </Grid>
             </controls:LabeledField>
             <Button
                     Classes="SecondaryButton"
                     Click="OnTrustRepositoryClick"
-                    Content="Trust Repository…"
+                    Content="{x:Static v:GitText.PanelTrustRepositoryButton}"
                     IsVisible="{Binding CanTrustRepository}" />
             <Button
                 Classes="PrimaryButton"
                 HorizontalAlignment="Left"
                 Command="{Binding OpenRepositoryCommand}"
-                Content="Open Repository" />
+                Content="{x:Static v:GitText.PanelOpenRepositoryButton}" />
             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-              <Button Content="Accounts and Repositories…" Click="OnHostingAccounts" IsEnabled="{Binding !IsMutating}" />
-              <Button Content="Clone…" Tag="Clone" Click="OnCreateRepository" IsEnabled="{Binding !IsMutating}" />
-              <Button Content="Initialize…" Tag="Initialize" Click="OnCreateRepository" IsEnabled="{Binding !IsMutating}" />
+              <Button Content="{x:Static v:GitText.PanelAccountsAndRepositoriesButton}" Click="OnHostingAccounts" IsEnabled="{Binding !IsMutating}" />
+              <Button Content="{x:Static v:GitText.PanelCloneButton}" Tag="Clone" Click="OnCreateRepository" IsEnabled="{Binding !IsMutating}" />
+              <Button Content="{x:Static v:GitText.PanelInitializeButton}" Tag="Initialize" Click="OnCreateRepository" IsEnabled="{Binding !IsMutating}" />
               <!-- A pull-down of commands, one per recent repository: choosing
                    one opens it. A combo box did the same on selection, which
                    reads as a setting rather than an action. -->
@@ -672,10 +674,10 @@
                   x:Name="GitRecentRepositoriesButton"
                   Classes="GitPullDown"
                   IsEnabled="{Binding HasRecentRepositories}"
-                  ToolTip.Tip="Open a recently used repository"
-                  AutomationProperties.Name="Open Recent">
+                  ToolTip.Tip="{x:Static v:GitText.PanelOpenARecentlyUsedRepositoryTooltip}"
+                  AutomationProperties.Name="{x:Static v:GitText.PanelOpenRecentName}">
                 <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock VerticalAlignment="Center" Text="Open Recent" />
+                  <TextBlock VerticalAlignment="Center" Text="{x:Static v:GitText.PanelOpenRecentLabel}" />
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
                 </StackPanel>
                 <Button.Flyout>
@@ -724,26 +726,26 @@
                   Classes="GitSections"
                   SelectionMode="Single,AlwaysSelected"
                   SelectedIndex="{Binding SectionIndex, Mode=TwoWay}"
-                  AutomationProperties.Name="Repository sections">
-                <ListBoxItem AutomationProperties.Name="Local Changes">
+                  AutomationProperties.Name="{x:Static v:GitText.PanelRepositorySectionsName}">
+                <ListBoxItem AutomationProperties.Name="{x:Static v:GitText.PanelLocalChangesName}">
                   <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <icons:SymbolIcon VerticalAlignment="Center" Symbol="Edit" />
-                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="Local Changes" />
+                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:GitText.PanelLocalChangesLabel}" />
                     <Border Grid.Column="2" HorizontalAlignment="Right" Classes="GitCountBadge">
                       <TextBlock Text="{Binding UnstagedCount}" />
                     </Border>
                   </Grid>
                 </ListBoxItem>
-                <ListBoxItem AutomationProperties.Name="All Commits">
+                <ListBoxItem AutomationProperties.Name="{x:Static v:GitText.PanelAllCommitsName}">
                   <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <icons:SymbolIcon VerticalAlignment="Center" Symbol="History" />
-                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="All Commits" />
+                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:GitText.PanelAllCommitsLabel}" />
                   </Grid>
                 </ListBoxItem>
               </ListBox>
               <controls:SearchField x:Name="GitRefFilter" Classes="GitRefFilter"
                   Margin="{controls:Inset Top=Xs}" Text="{Binding RefFilter}"
-                  PlaceholderText="Filter branches and tags" AutomationProperties.Name="Filter branches and tags" />
+                  PlaceholderText="{x:Static v:GitText.PanelFilterBranchesAndTagsWatermark}" AutomationProperties.Name="{x:Static v:GitText.PanelFilterBranchesAndTagsName}" />
             </StackPanel>
 
             <!-- Every header is one row band (GitSidebarSections' style), so
@@ -756,13 +758,13 @@
                       x:Name="GitBranchesDisclosure"
                       Classes="SectionDisclosure"
                       IsChecked="{Binding IsBranchesSectionExpanded, Mode=TwoWay}"
-                      AutomationProperties.Name="Branches">
-                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="Branches" />
+                      AutomationProperties.Name="{x:Static v:GitText.PanelBranchesName}">
+                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:GitText.PanelBranchesLabel}" />
                   </ToggleButton>
                   <ListBox x:Name="GitLocalBranchTree" Classes="GitSidebarList GitRefTree" controls:TreeList.IsEnabled="True"
                       ItemsSource="{Binding LocalBranchRows}" IsVisible="{Binding IsBranchesSectionExpanded}"
                       ItemContainerTheme="{StaticResource GitRefRowTheme}"
-                      AutomationProperties.Name="Branches">
+                      AutomationProperties.Name="{x:Static v:GitText.PanelBranchesName}">
                     <ListBox.ItemsPanel>
                       <ItemsPanelTemplate>
                         <VirtualizingStackPanel />
@@ -777,8 +779,8 @@
                               <ToggleButton
                                   Classes="TreeDisclosure"
                                   IsChecked="{Binding IsExpanded}"
-                                  ToolTip.Tip="Show or hide this folder's refs"
-                                  AutomationProperties.Name="Expand folder" />
+                                  ToolTip.Tip="{x:Static v:GitText.PanelShowOrHideThisFoldersRefsTooltip}"
+                                  AutomationProperties.Name="{x:Static v:GitText.PanelExpandFolderName}" />
                               <TextBlock Grid.Column="1" Text="{Binding Name}" Classes="GitSidebarRow" VerticalAlignment="Center" />
                             </Grid>
                             <Border IsVisible="{Binding HasRef}">
@@ -820,7 +822,7 @@
                                       Symbol="Checkmark"
                                       FontSize="{DynamicResource ShellIconSizeXs}"
                                       IsVisible="{Binding IsCurrent}"
-                                      ToolTip.Tip="Current branch" />
+                                      ToolTip.Tip="{x:Static v:GitText.PanelCurrentBranchTooltip}" />
                                   <TextBlock
                                       Grid.Column="1"
                                       VerticalAlignment="Center"
@@ -850,22 +852,22 @@
                     <ToggleButton
                         Classes="SectionDisclosure"
                         IsChecked="{Binding IsRemotesSectionExpanded, Mode=TwoWay}"
-                        AutomationProperties.Name="Remotes">
-                      <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="Remotes" />
+                        AutomationProperties.Name="{x:Static v:GitText.PanelRemotesName}">
+                      <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:GitText.PanelRemotesLabel}" />
                     </ToggleButton>
                     <Button
                         Grid.Column="1"
                         Classes="IconButton Compact"
                         Click="OnAddRemoteClick"
-                        ToolTip.Tip="Add remote…"
-                        AutomationProperties.Name="Add remote">
+                        ToolTip.Tip="{x:Static v:GitText.PanelAddRemoteTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelAddRemoteName}">
                       <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                     </Button>
                   </Grid>
                   <ListBox x:Name="GitRemoteBranchTree" Classes="GitSidebarList GitRefTree" controls:TreeList.IsEnabled="True"
                       ItemsSource="{Binding RemoteBranchRows}" IsVisible="{Binding IsRemotesSectionExpanded}"
                       ItemContainerTheme="{StaticResource GitRefRowTheme}"
-                      AutomationProperties.Name="Remotes">
+                      AutomationProperties.Name="{x:Static v:GitText.PanelRemotesName}">
                     <ListBox.ItemsPanel>
                       <ItemsPanelTemplate>
                         <VirtualizingStackPanel />
@@ -880,8 +882,8 @@
                               <ToggleButton
                                   Classes="TreeDisclosure"
                                   IsChecked="{Binding IsExpanded}"
-                                  ToolTip.Tip="Show or hide this folder's refs"
-                                  AutomationProperties.Name="Expand folder" />
+                                  ToolTip.Tip="{x:Static v:GitText.PanelShowOrHideThisFoldersRefsTooltip}"
+                                  AutomationProperties.Name="{x:Static v:GitText.PanelExpandFolderName}" />
                               <TextBlock Grid.Column="1" Text="{Binding Name}" Classes="GitSidebarRow" VerticalAlignment="Center" />
                             </Grid>
                             <Border IsVisible="{Binding HasRef}">
@@ -917,22 +919,22 @@
                     <ToggleButton
                         Classes="SectionDisclosure"
                         IsChecked="{Binding IsTagsSectionExpanded, Mode=TwoWay}"
-                        AutomationProperties.Name="Tags">
-                      <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="Tags" />
+                        AutomationProperties.Name="{x:Static v:GitText.PanelTagsName}">
+                      <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:GitText.PanelTagsLabel}" />
                     </ToggleButton>
                     <Button
                         Grid.Column="1"
                         Classes="IconButton Compact"
                         Click="OnCreateTagClick"
-                        ToolTip.Tip="Create tag…"
-                        AutomationProperties.Name="Create tag">
+                        ToolTip.Tip="{x:Static v:GitText.PanelCreateTagTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelCreateTagName}">
                       <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                     </Button>
                   </Grid>
                   <ListBox x:Name="GitTagTree" Classes="GitSidebarList GitRefTree" controls:TreeList.IsEnabled="True"
                       ItemsSource="{Binding TagRows}" IsVisible="{Binding IsTagsSectionExpanded}"
                       ItemContainerTheme="{StaticResource GitRefRowTheme}"
-                      AutomationProperties.Name="Tags">
+                      AutomationProperties.Name="{x:Static v:GitText.PanelTagsName}">
                     <ListBox.ItemsPanel>
                       <ItemsPanelTemplate>
                         <VirtualizingStackPanel />
@@ -947,8 +949,8 @@
                               <ToggleButton
                                   Classes="TreeDisclosure"
                                   IsChecked="{Binding IsExpanded}"
-                                  ToolTip.Tip="Show or hide this folder's refs"
-                                  AutomationProperties.Name="Expand folder" />
+                                  ToolTip.Tip="{x:Static v:GitText.PanelShowOrHideThisFoldersRefsTooltip}"
+                                  AutomationProperties.Name="{x:Static v:GitText.PanelExpandFolderName}" />
                               <TextBlock Grid.Column="1" Text="{Binding Name}" Classes="GitSidebarRow" VerticalAlignment="Center" />
                             </Grid>
                             <Border IsVisible="{Binding HasRef}">
@@ -982,15 +984,15 @@
                   <ToggleButton
                       Classes="SectionDisclosure"
                       IsChecked="{Binding IsStashesSectionExpanded, Mode=TwoWay}"
-                      AutomationProperties.Name="Stashes">
-                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="Stashes" />
+                      AutomationProperties.Name="{x:Static v:GitText.PanelStashesName}">
+                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:GitText.PanelStashesLabel}" />
                   </ToggleButton>
                   <ListBox
                       x:Name="GitStashList"
                       Classes="GitSidebarList"
                       ItemsSource="{Binding Stashes}"
                       IsVisible="{Binding IsStashesSectionExpanded}"
-                      AutomationProperties.Name="Stashes">
+                      AutomationProperties.Name="{x:Static v:GitText.PanelStashesName}">
                     <ListBox.ItemContainerTheme>
                       <ControlTheme TargetType="ListBoxItem" x:DataType="git:GitStashItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
                         <Setter Property="AutomationProperties.Name" Value="{Binding Subject}" />
@@ -1026,15 +1028,15 @@
                   <ToggleButton
                       Classes="SectionDisclosure"
                       IsChecked="{Binding IsWorktreesSectionExpanded, Mode=TwoWay}"
-                      AutomationProperties.Name="Worktrees">
-                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="Worktrees" />
+                      AutomationProperties.Name="{x:Static v:GitText.PanelWorktreesName}">
+                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:GitText.PanelWorktreesLabel}" />
                   </ToggleButton>
                   <ListBox
                       x:Name="GitWorktreeList"
                       Classes="GitSidebarList"
                       ItemsSource="{Binding Worktrees}"
                       IsVisible="{Binding IsWorktreesSectionExpanded}"
-                      AutomationProperties.Name="Worktrees">
+                      AutomationProperties.Name="{x:Static v:GitText.PanelWorktreesName}">
                     <ListBox.ItemContainerTheme>
                       <ControlTheme TargetType="ListBoxItem" x:DataType="git:GitWorktreeItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
                         <Setter Property="AutomationProperties.Name" Value="{Binding Path}" />
@@ -1070,15 +1072,15 @@
                   <ToggleButton
                       Classes="SectionDisclosure"
                       IsChecked="{Binding IsSubmodulesSectionExpanded, Mode=TwoWay}"
-                      AutomationProperties.Name="Submodules">
-                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="Submodules" />
+                      AutomationProperties.Name="{x:Static v:GitText.PanelSubmodulesName}">
+                    <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{x:Static v:GitText.PanelSubmodulesLabel}" />
                   </ToggleButton>
                   <ListBox
                       x:Name="GitSubmoduleList"
                       Classes="GitSidebarList"
                       ItemsSource="{Binding Submodules}"
                       IsVisible="{Binding IsSubmodulesSectionExpanded}"
-                      AutomationProperties.Name="Submodules">
+                      AutomationProperties.Name="{x:Static v:GitText.PanelSubmodulesName}">
                     <ListBox.ItemContainerTheme>
                       <ControlTheme TargetType="ListBoxItem" x:DataType="git:GitSubmoduleItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
                         <Setter Property="AutomationProperties.Name" Value="{Binding Path}" />
@@ -1130,7 +1132,7 @@
             Background="Transparent"
             ResizeDirection="Columns"
             ResizeBehavior="PreviousAndNext"
-            AutomationProperties.Name="Resize repository sidebar" />
+            AutomationProperties.Name="{x:Static v:GitText.PanelResizeRepositorySidebarName}" />
 
         <Grid Grid.Column="2" RowDefinitions="Auto,Auto,*">
           <!-- Narrow layout keeps the two sections reachable without the sidebar. -->
@@ -1138,26 +1140,26 @@
               x:Name="GitCompactSections"
               Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
               SelectedIndex="{Binding SectionIndex, Mode=TwoWay}"
-              AutomationProperties.Name="Repository section">
-            <RadioButton Content="Local Changes" />
-            <RadioButton Content="All Commits" />
+              AutomationProperties.Name="{x:Static v:GitText.PanelRepositorySectionName}">
+            <RadioButton Content="{x:Static v:GitText.PanelLocalChangesSegment}" />
+            <RadioButton Content="{x:Static v:GitText.PanelAllCommitsSegment}" />
           </controls:SegmentedControl>
 
           <StackPanel Grid.Row="1" Spacing="{DynamicResource ShellSpaceXs}">
                 <WrapPanel ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding HasOperation}" IsEnabled="{Binding CanMutateRepository}">
                   <TextBlock Text="{Binding OperationLabel}" VerticalAlignment="Center" />
-                  <Button Content="Continue" IsVisible="{Binding Operation.CanContinue}" Tag="Continue" Click="OnOperationControl" IsEnabled="{Binding CanContinueOperation}" />
-                  <Button Content="Skip" Tag="Skip" Click="OnOperationControl" IsVisible="{Binding CanSkipOperation}" />
-                  <Button Content="Abort…" Tag="Abort" Click="OnOperationControl" IsVisible="{Binding !IsBisecting}" />
-                  <Button Content="Good" Tag="Good" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
-                  <Button Content="Bad" Tag="Bad" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
-                  <Button Content="Skip Candidate" Tag="BisectSkip" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
-                  <Button Classes="DestructiveButton" Content="Reset Bisect" Tag="BisectReset" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
+                  <Button Content="{x:Static v:CommonText.Continue}" IsVisible="{Binding Operation.CanContinue}" Tag="Continue" Click="OnOperationControl" IsEnabled="{Binding CanContinueOperation}" />
+                  <Button Content="{x:Static v:GitText.PanelSkipButton}" Tag="Skip" Click="OnOperationControl" IsVisible="{Binding CanSkipOperation}" />
+                  <Button Content="{x:Static v:GitText.PanelAbortButton}" Tag="Abort" Click="OnOperationControl" IsVisible="{Binding !IsBisecting}" />
+                  <Button Content="{x:Static v:GitText.PanelGoodButton}" Tag="Good" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
+                  <Button Content="{x:Static v:GitText.PanelBadButton}" Tag="Bad" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
+                  <Button Content="{x:Static v:GitText.PanelSkipCandidateButton}" Tag="BisectSkip" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
+                  <Button Classes="DestructiveButton" Content="{x:Static v:GitText.PanelResetBisectButton}" Tag="BisectReset" Click="OnOperationControl" IsVisible="{Binding IsBisecting}" />
                 </WrapPanel>
                 <WrapPanel ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding HasPendingGitFlowFinish}" IsEnabled="{Binding CanMutateRepository}">
                   <TextBlock Text="{Binding GitFlowPendingLabel}" VerticalAlignment="Center" />
-                  <Button Content="Review and Resume Finish…" Click="OnGitFlowPending" />
-                  <Button Classes="DestructiveButton" Content="Discard Pending Plan…" Tag="Cancel" Click="OnGitFlowPending" />
+                  <Button Content="{x:Static v:GitText.PanelReviewAndResumeFinishButton}" Click="OnGitFlowPending" />
+                  <Button Classes="DestructiveButton" Content="{x:Static v:GitText.PanelDiscardPendingPlanButton}" Tag="Cancel" Click="OnGitFlowPending" />
                 </WrapPanel>
           </StackPanel>
 
@@ -1177,7 +1179,7 @@
                   MinHeight="{DynamicResource ShellControlMinHeight}"
                   Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
                 <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock VerticalAlignment="Center" FontWeight="SemiBold" Text="Unstaged" />
+                  <TextBlock VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static v:GitText.PanelUnstagedLabel}" />
                   <Border Grid.Column="1" Classes="GitCountBadge">
                     <TextBlock Text="{Binding UnstagedCount}" />
                   </Border>
@@ -1197,24 +1199,24 @@
                       Classes="IconButton Danger"
                       Click="OnDiscardClick"
                       IsEnabled="{Binding HasUnstagedSelection}"
-                      ToolTip.Tip="Discard selected changes"
-                      AutomationProperties.Name="Discard selected changes">
+                      ToolTip.Tip="{x:Static v:GitText.PanelDiscardSelectedChangesTooltip}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelDiscardSelectedChangesName}">
                     <icons:SymbolIcon Symbol="Delete" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
                   <Button
                       Grid.Column="5"
                       Classes="SecondaryButton Dense"
                       Command="{Binding StageCommand}"
-                      Content="Stage"
-                      ToolTip.Tip="Stage selected changes"
-                      AutomationProperties.Name="Stage selected changes" />
+                      Content="{x:Static v:GitText.PanelStageButton}"
+                      ToolTip.Tip="{x:Static v:GitText.PanelStageSelectedChangesTooltip}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelStageSelectedChangesName}" />
                   <Button
                       Grid.Column="6"
                       Classes="SecondaryButton Dense"
                       Command="{Binding StageAllCommand}"
-                      Content="Stage All"
-                      ToolTip.Tip="Stage every unstaged change"
-                      AutomationProperties.Name="Stage All" />
+                      Content="{x:Static v:GitText.PanelStageAllButton}"
+                      ToolTip.Tip="{x:Static v:GitText.PanelStageEveryUnstagedChangeTooltip}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelStageAllName}" />
                 </Grid>
               </Border>
               <ListBox
@@ -1226,7 +1228,7 @@
                   SelectionChanged="OnUnstagedSelectionChanged"
                   DoubleTapped="OnUnstagedDoubleTapped"
                   IsVisible="{Binding !UnstagedViewIsTree}"
-                  AutomationProperties.Name="Unstaged changes">
+                  AutomationProperties.Name="{x:Static v:GitText.PanelUnstagedChangesName}">
                 <ListBox.ItemsPanel>
                   <ItemsPanelTemplate>
                     <VirtualizingStackPanel />
@@ -1277,7 +1279,7 @@
                   SelectionChanged="OnUnstagedTreeSelectionChanged"
                   controls:TreeList.IsEnabled="True"
                   IsVisible="{Binding UnstagedViewIsTree}"
-                  AutomationProperties.Name="Unstaged changes tree">
+                  AutomationProperties.Name="{x:Static v:GitText.PanelUnstagedChangesTreeName}">
                 <ListBox.ItemsPanel>
                   <ItemsPanelTemplate>
                     <VirtualizingStackPanel />
@@ -1312,8 +1314,8 @@
                             Classes="TreeDisclosure"
                             IsChecked="{Binding IsExpanded}"
                             IsVisible="{Binding IsDirectory}"
-                            ToolTip.Tip="Show or hide this folder's changes"
-                            AutomationProperties.Name="Expand folder" />
+                            ToolTip.Tip="{x:Static v:GitText.PanelShowOrHideThisFoldersChangesTooltip}"
+                            AutomationProperties.Name="{x:Static v:GitText.PanelExpandFolderName}" />
                       </Panel>
                       <icons:SymbolIcon
                           VerticalAlignment="Center"
@@ -1341,7 +1343,7 @@
                   MinHeight="{DynamicResource ShellControlMinHeight}"
                   Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
                 <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock VerticalAlignment="Center" FontWeight="SemiBold" Text="Staged" />
+                  <TextBlock VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static v:GitText.PanelStagedLabel}" />
                   <Border Grid.Column="1" Classes="GitCountBadge">
                     <TextBlock Text="{Binding StagedCount}" />
                   </Border>
@@ -1360,16 +1362,16 @@
                       Grid.Column="4"
                       Classes="SecondaryButton Dense"
                       Command="{Binding UnstageCommand}"
-                      Content="Unstage"
-                      ToolTip.Tip="Unstage selected changes"
-                      AutomationProperties.Name="Unstage selected changes" />
+                      Content="{x:Static v:GitText.PanelUnstageButton}"
+                      ToolTip.Tip="{x:Static v:GitText.PanelUnstageSelectedChangesTooltip}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelUnstageSelectedChangesName}" />
                   <Button
                       Grid.Column="5"
                       Classes="SecondaryButton Dense"
                       Command="{Binding UnstageAllCommand}"
-                      Content="Unstage All"
-                      ToolTip.Tip="Unstage every staged change"
-                      AutomationProperties.Name="Unstage All" />
+                      Content="{x:Static v:GitText.PanelUnstageAllButton}"
+                      ToolTip.Tip="{x:Static v:GitText.PanelUnstageEveryStagedChangeTooltip}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelUnstageAllName}" />
                 </Grid>
               </Border>
               <ListBox
@@ -1381,7 +1383,7 @@
                   SelectionChanged="OnStagedSelectionChanged"
                   DoubleTapped="OnStagedDoubleTapped"
                   IsVisible="{Binding !StagedViewIsTree}"
-                  AutomationProperties.Name="Staged changes">
+                  AutomationProperties.Name="{x:Static v:GitText.PanelStagedChangesName}">
                 <ListBox.ItemsPanel>
                   <ItemsPanelTemplate>
                     <VirtualizingStackPanel />
@@ -1432,7 +1434,7 @@
                   SelectionChanged="OnStagedTreeSelectionChanged"
                   controls:TreeList.IsEnabled="True"
                   IsVisible="{Binding StagedViewIsTree}"
-                  AutomationProperties.Name="Staged changes tree">
+                  AutomationProperties.Name="{x:Static v:GitText.PanelStagedChangesTreeName}">
                 <ListBox.ItemsPanel>
                   <ItemsPanelTemplate>
                     <VirtualizingStackPanel />
@@ -1467,8 +1469,8 @@
                             Classes="TreeDisclosure"
                             IsChecked="{Binding IsExpanded}"
                             IsVisible="{Binding IsDirectory}"
-                            ToolTip.Tip="Show or hide this folder's changes"
-                            AutomationProperties.Name="Expand folder" />
+                            ToolTip.Tip="{x:Static v:GitText.PanelShowOrHideThisFoldersChangesTooltip}"
+                            AutomationProperties.Name="{x:Static v:GitText.PanelExpandFolderName}" />
                       </Panel>
                       <icons:SymbolIcon
                           VerticalAlignment="Center"
@@ -1499,25 +1501,25 @@
                 <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                   <TextBox
                       Text="{Binding CommitSubject, Mode=TwoWay}"
-                      PlaceholderText="Commit subject"
-                      AutomationProperties.Name="Commit subject" />
+                      PlaceholderText="{x:Static v:GitText.PanelCommitSubjectWatermark}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelCommitSubjectName}" />
                   <TextBox
                       MinHeight="52"
                       AcceptsReturn="True"
                       TextWrapping="Wrap"
                       Text="{Binding CommitBody, Mode=TwoWay}"
-                      PlaceholderText="Description (optional)"
-                      AutomationProperties.Name="Commit description" />
+                      PlaceholderText="{x:Static v:GitText.PanelDescriptionOptionalWatermark}"
+                      AutomationProperties.Name="{x:Static v:GitText.PanelCommitDescriptionName}" />
                   <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <CheckBox
                         VerticalAlignment="Center"
                         IsChecked="{Binding Amend, Mode=TwoWay}"
-                        Content="Amend" />
+                        Content="{x:Static v:GitText.PanelAmendOption}" />
                     <Button
                         Grid.Column="2"
                         Classes="PrimaryButton"
                         Command="{Binding CommitCommand}"
-                        Content="Commit" />
+                        Content="{x:Static v:GitText.PanelCommitButton}" />
                   </Grid>
                 </StackPanel>
               </Border>
@@ -1536,7 +1538,7 @@
                 Background="Transparent"
                 ResizeDirection="Columns"
                 ResizeBehavior="PreviousAndNext"
-                AutomationProperties.Name="Resize diff" />
+                AutomationProperties.Name="{x:Static v:GitText.PanelResizeDiffName}" />
 
             <components:GitDiffView Grid.Column="2" />
           </Grid>
@@ -1562,7 +1564,7 @@
                   SelectionMode="Multiple"
                   SelectionChanged="OnHistorySelection"
                   ItemsSource="{Binding Commits}"
-                  AutomationProperties.Name="Commit history">
+                  AutomationProperties.Name="{x:Static v:GitText.PanelCommitHistoryName}">
                 <ListBox.ContextMenu>
                   <ContextMenu x:Name="CommitContextMenu" Opening="OnHistoryContextMenuOpening">
                     <MenuItem components:PanelMenuCommand.Command="{x:Static core:BuiltInCommands.GitCommitNewBranch}" Click="OnGitMenuCommand" />
@@ -1672,7 +1674,7 @@
                   Classes="TextButton"
                   HorizontalAlignment="Center"
                   Command="{Binding LoadMoreCommitsCommand}"
-                  Content="Load More Commits"
+                  Content="{x:Static v:GitText.PanelLoadMoreCommitsButton}"
                   IsVisible="{Binding HasMoreCommits}" />
             </Grid>
 
@@ -1689,7 +1691,7 @@
                 Background="Transparent"
                 ResizeDirection="Rows"
                 ResizeBehavior="PreviousAndNext"
-                AutomationProperties.Name="Resize commit details" />
+                AutomationProperties.Name="{x:Static v:GitText.PanelResizeCommitDetailsName}" />
 
             <!-- The Commit tab reads full width; only Changes and File Tree
                  split into list-plus-comparison columns. -->
@@ -1698,10 +1700,10 @@
                     x:Name="GitCommitDetailTabs"
                     Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
                     SelectedIndex="{Binding DetailTabIndex, Mode=TwoWay}"
-                    AutomationProperties.Name="Commit detail view">
-                  <RadioButton Content="Commit" />
-                  <RadioButton Content="Changes" />
-                  <RadioButton Content="File Tree" />
+                    AutomationProperties.Name="{x:Static v:GitText.PanelCommitDetailViewName}">
+                  <RadioButton Content="{x:Static v:GitText.PanelCommitSegment}" />
+                  <RadioButton Content="{x:Static v:GitText.PanelChangesSegment}" />
+                  <RadioButton Content="{x:Static v:GitText.PanelFileTreeSegment}" />
                 </controls:SegmentedControl>
 
                 <ScrollViewer Grid.Row="1" IsVisible="{Binding IsCommitTab}">
@@ -1711,13 +1713,13 @@
                         RowDefinitions="Auto,Auto,Auto,Auto"
                         ColumnSpacing="{DynamicResource ShellSpaceSm}"
                         RowSpacing="{DynamicResource ShellSpaceXs}">
-                      <TextBlock Classes="GitMetaLabel" Text="Author" />
+                      <TextBlock Classes="GitMetaLabel" Text="{x:Static v:GitText.PanelAuthorLabel}" />
                       <TextBlock
                           Grid.Column="1"
                           Classes="GitMetaValue"
                           Text="{Binding CommitDetailMeta}"
                           TextWrapping="Wrap" />
-                      <TextBlock Grid.Row="1" Classes="GitMetaLabel" Text="Refs" IsVisible="{Binding SelectedCommit.HasRefs}" />
+                      <TextBlock Grid.Row="1" Classes="GitMetaLabel" Text="{x:Static v:GitText.PanelRefsLabel}" IsVisible="{Binding SelectedCommit.HasRefs}" />
                       <ItemsControl
                           Grid.Row="1"
                           Grid.Column="1"
@@ -1737,14 +1739,14 @@
                           </DataTemplate>
                         </ItemsControl.ItemTemplate>
                       </ItemsControl>
-                      <TextBlock Grid.Row="2" Classes="GitMetaLabel" Text="SHA" />
+                      <TextBlock Grid.Row="2" Classes="GitMetaLabel" Text="{x:Static v:GitText.PanelSHALabel}" />
                       <TextBlock
                           Grid.Row="2"
                           Grid.Column="1"
                           Classes="GitMetaValue MiddleTruncated"
                           FontFamily="{DynamicResource ShellDataFontFamily}"
                           Text="{Binding SelectedCommit.Commit.Sha}" />
-                      <TextBlock Grid.Row="3" Classes="GitMetaLabel" Text="Parents" IsVisible="{Binding HasCommitParents}" />
+                      <TextBlock Grid.Row="3" Classes="GitMetaLabel" Text="{x:Static v:GitText.PanelParentsLabel}" IsVisible="{Binding HasCommitParents}" />
                       <ItemsControl
                           Grid.Row="3"
                           Grid.Column="1"
@@ -1825,7 +1827,7 @@
                     ItemsSource="{Binding CommitTreeRows}"
                     SelectedItem="{Binding SelectedTreeNode, Mode=TwoWay}"
                     IsVisible="{Binding IsFileTreeTab}"
-                    AutomationProperties.Name="Commit file tree">
+                    AutomationProperties.Name="{x:Static v:GitText.PanelCommitFileTreeName}">
                   <ListBox.ItemsPanel>
                     <ItemsPanelTemplate>
                       <VirtualizingStackPanel />
@@ -1848,8 +1850,8 @@
                               Classes="TreeDisclosure"
                               IsChecked="{Binding IsExpanded}"
                               IsVisible="{Binding IsDirectory}"
-                              ToolTip.Tip="Show or hide this folder's files"
-                              AutomationProperties.Name="Expand folder" />
+                              ToolTip.Tip="{x:Static v:GitText.PanelShowOrHideThisFoldersFilesTooltip}"
+                              AutomationProperties.Name="{x:Static v:GitText.PanelExpandFolderName}" />
                         </Panel>
                         <icons:SymbolIcon
                             VerticalAlignment="Center"
@@ -1874,7 +1876,7 @@
                     ItemsSource="{Binding CommitChanges}"
                     SelectedItem="{Binding SelectedCommitChange, Mode=TwoWay}"
                     IsVisible="{Binding IsChangesTab}"
-                    AutomationProperties.Name="Commit changes">
+                    AutomationProperties.Name="{x:Static v:GitText.PanelCommitChangesName}">
                   <ListBox.ItemsPanel>
                     <ItemsPanelTemplate>
                       <VirtualizingStackPanel />
@@ -1926,7 +1928,7 @@
                   Background="Transparent"
                   ResizeDirection="Columns"
                   ResizeBehavior="PreviousAndNext"
-                  AutomationProperties.Name="Resize commit diff" />
+                  AutomationProperties.Name="{x:Static v:GitText.PanelResizeCommitDiffName}" />
 
               <Grid Grid.Column="2">
                 <components:GitDiffView IsVisible="{Binding !IsFileTreeTab}" />
@@ -1955,21 +1957,21 @@
                   <controls:StateOverlay
                       Grid.Row="1"
                       Kind="Empty"
-                      Heading="No file selected"
-                      Body="Choose a file to read it as this commit recorded it."
+                      Heading="{x:Static v:GitText.PanelNoFileSelectedHeading}"
+                      Body="{x:Static v:GitText.PanelNoFileSelectedBody}"
                       IsVisible="{Binding !HasCommitFile}" />
                   <controls:Callout
                       Grid.Row="1"
                       Margin="{controls:Inset Md}"
                       VerticalAlignment="Top"
                       Tone="Default"
-                      Title="Binary file"
-                      Text="This file has no text preview."
+                      Title="{x:Static v:GitText.PanelBinaryFileTitle}"
+                      Text="{x:Static v:GitText.PanelBinaryFileDetail}"
                       IsVisible="{Binding CommitFileIsBinary}" />
                   <controls:StateOverlay
                       Grid.Row="1"
                       Kind="Loading"
-                      Heading="Reading file…"
+                      Heading="{x:Static v:GitText.PanelReadingFileHeading}"
                       IsVisible="{Binding IsCommitFileLoading}" />
                 </Grid>
               </Grid>

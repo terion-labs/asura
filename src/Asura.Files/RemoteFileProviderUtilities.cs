@@ -1,4 +1,6 @@
 using System.Buffers;
+using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -16,7 +18,7 @@ internal static class RemoteFileProviderUtilities
         return requestedBufferSize > maximumBufferSize
             ? FileProviderError.Create(
                 FileProviderErrorCode.LimitExceeded,
-                $"The requested buffer exceeds the provider limit of {maximumBufferSize} bytes.")
+                FilesText.RemoteProviderBufferLimit(maximumBufferSize.ToString(CultureInfo.InvariantCulture)))
             : null;
     }
 
@@ -43,7 +45,7 @@ internal static class RemoteFileProviderUtilities
 
         return Failure<FileMutationPrecondition>(
             FileProviderErrorCode.InvalidLocation,
-            "A versioned destination requires the same version-match precondition.");
+            FilesText.RemoteProviderVersionedDestination);
     }
 
     public static async ValueTask<long> CopyAtMostAsync(

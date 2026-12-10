@@ -1,6 +1,7 @@
 <controls:DialogWindow
     x:Class="Asura.App.Views.FileNameDialog"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     Width="440"
@@ -9,15 +10,15 @@
   <controls:DialogShell
       x:Name="Shell"
       Scrolls="False"
-      Subtitle="The location checks the name before anything changes.">
+      Subtitle="{x:Static v:FilesText.FileNameDialogSubtitle}">
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
+        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
         <Button x:Name="ConfirmButton" Classes="PrimaryButton" Click="OnConfirmClick" IsDefault="True" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
-    <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
+    <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
       <TextBox x:Name="NameInput" />
     </controls:LabeledField>
   </controls:DialogShell>

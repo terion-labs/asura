@@ -58,8 +58,8 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     private bool _followLogs = true;
     private bool _isDownloadingLogs;
     private long _logScrollToEndRequest;
-    private string _statusText = "Connecting to Docker…";
-    private string _shellStateTitle = "Opening container shell…";
+    private string _statusText = DockerText.StatusConnecting;
+    private string _shellStateTitle = DockerText.ShellOpeningTitle;
     private string _shellStateMessage = InlineShellMessage;
     private string? _issueTitle;
     private string? _issueMessage;
@@ -79,8 +79,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     private Task _volumeUsageLoading = Task.CompletedTask;
     private readonly string? _connectionDisplayName;
     // Names the toolbar control by its own tooltip, so the person can find it.
-    private const string InlineShellMessage =
-        "This shell stays in the Docker panel. To keep it beside other work, use “Open shell in new tab” in the toolbar.";
+    private static string InlineShellMessage => DockerText.InlineShellMessage;
     private bool _hasShellFailure;
 
     public DockerRuntimePanelViewModel(
@@ -173,7 +172,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ConnectionDisplayName =>
         _connectionDisplayName
-        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? "Local" : _connection.Name);
+        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? DockerText.ConnectionLocal : _connection.Name);
 
     public DockerPanelSection Section
     {
@@ -239,7 +238,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     public int ResourceCount => Resources.Count;
 
     public string ResourceSummary => IsVolumesSection && IsCalculatingVolumeSizes
-        ? $"{DockerText.ResourceCount(ResourceCount)} · Loading sizes…"
+        ? DockerText.ResourceSummaryLoadingSizes(ResourceCount)
         : DockerText.ResourceCount(ResourceCount);
 
     public bool ShowVolumeSizeLoading => IsVolumesSection && IsCalculatingVolumeSizes;
@@ -405,7 +404,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (SetProperty(ref _logIssueMessage, value))
             {
-                ReportError(value, "Docker logs");
+                ReportError(value, DockerText.LogsErrorTitle);
                 OnPropertyChanged(nameof(HasLogIssue));
             }
         }
@@ -691,16 +690,16 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     /// <summary>Why a dimmed view is dimmed, where starting the container would help.</summary>
     public string ShellTabToolTip => SelectedResource switch
     {
-        { IsContainer: true, IsPaused: true } => "Resume the container to open a shell",
-        { IsContainer: true, IsRunning: false } => "Start the container to open a shell",
-        _ => "Shell",
+        { IsContainer: true, IsPaused: true } => DockerText.ShellNeedsResume,
+        { IsContainer: true, IsRunning: false } => DockerText.ShellNeedsStart,
+        _ => DockerText.ShellView,
     };
 
     public string FilesTabToolTip => SelectedResource switch
     {
-        { IsContainer: true, IsPaused: true } => "Resume the container to browse its files",
-        { IsContainer: true, IsRunning: false } => "Start the container to browse its files",
-        _ => "Files",
+        { IsContainer: true, IsPaused: true } => DockerText.FilesNeedResume,
+        { IsContainer: true, IsRunning: false } => DockerText.FilesNeedStart,
+        _ => DockerText.FilesView,
     };
 
     /// <summary>
@@ -722,11 +721,11 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     /// <summary>The current view's name, which the narrow view pop-up shows.</summary>
     public string DetailTitle => Detail switch
     {
-        DockerPanelDetail.Logs => "Logs",
-        DockerPanelDetail.Shell => "Shell",
-        DockerPanelDetail.Files => "Files",
+        DockerPanelDetail.Logs => DockerText.LogsView,
+        DockerPanelDetail.Shell => DockerText.ShellView,
+        DockerPanelDetail.Files => DockerText.FilesView,
         DockerPanelDetail.Json => "JSON",
-        _ => "Info",
+        _ => DockerText.InfoView,
     };
 
     /// <summary>
@@ -741,10 +740,10 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
     public string EngineStatusLabel => EngineStatusTone switch
     {
-        StatusTone.Success => $"Docker engine connected · {ConnectionDisplayName}",
-        StatusTone.Danger => $"Docker engine unavailable · {ConnectionDisplayName}",
-        StatusTone.Warning => $"Connecting to the Docker engine · {ConnectionDisplayName}",
-        _ => $"Docker engine not connected · {ConnectionDisplayName}",
+        StatusTone.Success => DockerText.EngineConnectedStatus(ConnectionDisplayName),
+        StatusTone.Danger => DockerText.EngineUnavailableStatus(ConnectionDisplayName),
+        StatusTone.Warning => DockerText.EngineConnectingStatus(ConnectionDisplayName),
+        _ => DockerText.EngineNotConnectedStatus(ConnectionDisplayName),
     };
 
     public Symbol EngineStatusGlyph => StatusToneGlyph.For(EngineStatusTone);
@@ -763,7 +762,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
     public string EnginePlatform => Snapshot is { } snapshot
         ? $"{snapshot.Engine.OperatingSystem} · {snapshot.Engine.Architecture}"
-        : "Docker engine";
+        : DockerText.EnginePlatformUnknown;
 
     public ICommand RefreshCommand => _refreshCommand;
 
@@ -822,11 +821,11 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             {
                 PresentFailure(
                     firstFailure,
-                    $"Couldn't {ActionVerb(action)} every container in {stack.Name}");
+                    DockerText.StackActionFailed(ActionVerb(action), stack.Name));
                 return;
             }
 
-            StatusText = $"{stack.Name} {ActionPastTense(action)} · {DockerText.ContainerCount(targets.Length)}";
+            StatusText = DockerText.StackActionDone(ActionVerb(action), stack.Name, targets.Length);
         }
         finally
         {
@@ -920,8 +919,8 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             return;
         }
 
-        ShellStateTitle = "Finding a container shell…";
-        ShellStateMessage = "Checking common interactive shell paths inside this container.";
+        ShellStateTitle = DockerText.ShellFindingTitle;
+        ShellStateMessage = DockerText.ShellFindingMessage;
         HasShellFailure = false;
         IsResolvingShell = true;
     }
@@ -936,8 +935,8 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
         Detail = DockerPanelDetail.Shell;
         ShellStateTitle = error.Code == DockerErrorCode.ShellUnavailable
-            ? "No interactive shell found"
-            : "Container shell unavailable";
+            ? DockerText.ShellNotFoundTitle
+            : DockerText.ShellUnavailableTitle;
         ShellStateMessage = error.Message;
         HasShellFailure = true;
         IsResolvingShell = false;
@@ -971,7 +970,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             if (result is DockerResult<DockerEngineSnapshot>.Failure failure)
             {
                 SetEngineUnavailable(true);
-                PresentFailure(failure.Error, "Docker unavailable");
+                PresentFailure(failure.Error, DockerText.UnavailableTitle);
                 return;
             }
 
@@ -984,7 +983,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                     item.Resource.Kind == selected.Kind
                     && string.Equals(item.Resource.Id, selected.Id, StringComparison.Ordinal))
                     ?? Resources.FirstOrDefault();
-            StatusText = $"{RunningContainerCount} running · Docker {EngineVersion}";
+            StatusText = DockerText.EngineRunningStatus(RunningContainerCount, EngineVersion);
             QueueHostedSessionEnsure();
             if (Section == DockerPanelSection.Volumes)
             {
@@ -1109,11 +1108,11 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             _lifetime.Token);
         if (result is DockerResult<bool>.Failure failure)
         {
-            PresentFailure(failure.Error, $"Couldn't {ActionVerb(action)} container");
+            PresentFailure(failure.Error, DockerText.ContainerActionFailed(ActionVerb(action)));
             return;
         }
 
-        StatusText = $"Container {ActionPastTense(action)}";
+        StatusText = DockerText.ContainerActionDone(ActionVerb(action));
         await RefreshAsync();
     }
 
@@ -1140,7 +1139,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
             if (result is DockerResult<DockerResourceInspection>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't inspect resource");
+                PresentFailure(failure.Error, DockerText.InspectFailedTitle);
                 return;
             }
 
@@ -1264,7 +1263,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         {
             return new DockerResult<bool>.Failure(new DockerError(
                 DockerErrorCode.CommandFailed,
-                "Select a container before downloading logs.",
+                DockerText.DownloadLogsNoSelection,
                 false));
         }
 
@@ -1807,12 +1806,12 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (SelectedResource is { IsContainer: true, IsRunning: false })
         {
-            ShellStateTitle = "Container isn’t running";
-            ShellStateMessage = "Start this container to open a shell in it.";
+            ShellStateTitle = DockerText.ShellNotRunningTitle;
+            ShellStateMessage = DockerText.ShellNotRunningMessage;
         }
         else
         {
-            ShellStateTitle = "Opening container shell…";
+            ShellStateTitle = DockerText.ShellOpeningTitle;
             ShellStateMessage = InlineShellMessage;
         }
 
@@ -1860,7 +1859,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
         browser = new FileRuntimePanelViewModel(
             PanelInstanceId.New(),
-            $"{resource.DisplayName} files",
+            DockerText.FilesBrowserTitle(resource.DisplayName),
             new DockerFilePanelClient(_client, _connection, resource),
             deferInitialization: true,
             connection: _connection);
@@ -1883,7 +1882,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         IssueTitle = title;
         IssueMessage = error.Message;
         ShowsDockerInstallHelp = error.Code == DockerErrorCode.RuntimeUnavailable;
-        StatusText = error.Retryable ? "Retry available" : "Unavailable";
+        StatusText = error.Retryable ? DockerText.StatusRetryAvailable : CommonText.Unavailable;
     }
 
     private void PublishSectionState()
@@ -1976,6 +1975,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         OnPropertyChanged(nameof(EnginePlatform));
     }
 
+    /// <summary>The action as the select key of the Docker action messages.</summary>
     private static string ActionVerb(DockerContainerAction action) => action switch
     {
         DockerContainerAction.Start => "start",
@@ -1997,14 +1997,4 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             DockerContainerAction.Resume => container.IsPaused,
             _ => false,
         };
-
-    private static string ActionPastTense(DockerContainerAction action) => action switch
-    {
-        DockerContainerAction.Start => "started",
-        DockerContainerAction.Stop => "stopped",
-        DockerContainerAction.Restart => "restarted",
-        DockerContainerAction.Pause => "paused",
-        DockerContainerAction.Resume => "resumed",
-        _ => "updated",
-    };
 }

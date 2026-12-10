@@ -58,7 +58,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
     private IReadOnlyList<double?> _networkSentHistory = [];
     private SystemStatisticsSnapshot? _snapshot;
     private SystemMonitorPanelState _state = SystemMonitorPanelState.Waiting;
-    private string _statusText = "Waiting for first sample…";
+    private string _statusText = MonitorText.WaitingForFirstSample;
     private string? _issueTitle;
     private string? _issueMessage;
     private bool _isRefreshing;
@@ -130,7 +130,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ConnectionDisplayName =>
         _connectionDisplayName
-        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? "Local" : _connection.Name);
+        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? CommonText.Local : _connection.Name);
 
     public Task Initialization { get; private set; } = Task.CompletedTask;
 
@@ -274,7 +274,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
 
     public string CpuText => Snapshot?.ObservedCpuPercent is { } value
         ? PercentText.Format(value, "0.0")
-        : "Unavailable";
+        : CommonText.Unavailable;
 
     public string MemoryText => MonitorPanelPresentation.FormatBytes(
         Snapshot?.ObservedWorkingSetBytes);
@@ -287,25 +287,25 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ProcessCountText => Snapshot is { } snapshot
         ? snapshot.EnumeratedProcessCount.ToString("N0", CultureInfo.CurrentCulture)
-        : "Unavailable";
+        : CommonText.Unavailable;
 
     public string ProcessDetailText => Snapshot is { } snapshot
         ? snapshot.ObservedProcessCount == snapshot.EnumeratedProcessCount
-            ? "Resource details available for all processes"
-            : $"Resource details available for {snapshot.ObservedProcessCount:N0} of {snapshot.EnumeratedProcessCount:N0}"
-        : "Process details unavailable";
+            ? MonitorText.ResourceDetailsForAll
+            : MonitorText.ResourceDetailsForSome(snapshot.ObservedProcessCount, snapshot.EnumeratedProcessCount)
+        : MonitorText.ProcessDetailsUnavailable;
 
     public string UptimeText => Snapshot is { } snapshot
         ? DurationText.Compact(snapshot.HostUptime)
-        : "Unavailable";
+        : CommonText.Unavailable;
 
     public string ProcessorCountText => Snapshot is { } snapshot
         ? snapshot.LogicalProcessorCount.ToString(CultureInfo.CurrentCulture)
-        : "Unavailable";
+        : CommonText.Unavailable;
 
     public string CapturedAtText => Snapshot is { } snapshot
-        ? $"Captured {DateText.FormatTime(snapshot.CapturedAtUtc)}"
-        : "No sample captured";
+        ? MonitorText.CapturedAt(DateText.FormatTime(snapshot.CapturedAtUtc))
+        : MonitorText.NoSampleCaptured;
 
     /// <summary>
     /// How far apart the history's samples are, so a chart can say how long
@@ -346,7 +346,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
         _disposed = true;
         _lifetime.Cancel();
         State = SystemMonitorPanelState.Disposed;
-        StatusText = "Monitoring stopped";
+        StatusText = MonitorText.MonitoringStopped;
         _refreshCommand.RaiseCanExecuteChanged();
         base.Dispose();
     }
@@ -370,8 +370,8 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
         catch (Exception)
         {
             await ApplyHostFailureAsync(
-                "Statistics unavailable",
-                $"Asura couldn't start Statistics for “{ConnectionDisplayName}”. Check the connection, then try again.");
+                MonitorText.StatisticsUnavailableTitle,
+                MonitorText.StatisticsStartFailed(ConnectionDisplayName));
             return;
         }
 
@@ -382,8 +382,8 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
             SecretSafeDiagnosticProjection.WriteTrace(
                 $"monitor.host.{failure.Error.Code.ToString().ToLowerInvariant()}", SecretSafeDiagnosticKind.Unexpected);
             await ApplyHostFailureAsync(
-                "Statistics unavailable",
-                $"Asura couldn't start Statistics for “{ConnectionDisplayName}”. Check the connection, then try again.");
+                MonitorText.StatisticsUnavailableTitle,
+                MonitorText.StatisticsStartFailed(ConnectionDisplayName));
             return;
         }
 
@@ -413,7 +413,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
                 IssueTitle = null;
                 IssueMessage = null;
                 State = SystemMonitorPanelState.Waiting;
-                StatusText = $"Starting statistics · {ConnectionDisplayName}…";
+                StatusText = MonitorText.StartingStatistics(ConnectionDisplayName);
             },
             CancellationToken.None);
         Initialization = InitializeAsync();
@@ -480,8 +480,8 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
             catch (Exception)
             {
                 await ApplyCaptureFailureAsync(
-                    "Statistics refresh failed",
-                    $"Asura couldn't read statistics from “{ConnectionDisplayName}”. Check the connection, then try again.",
+                    MonitorText.StatisticsRefreshFailed,
+                    MonitorText.StatisticsReadFailed(ConnectionDisplayName),
                     linked.Token);
                 return;
             }
@@ -499,8 +499,8 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
                 SecretSafeDiagnosticProjection.WriteTrace(
                     $"monitor.host.{failure.Error.Code.ToString().ToLowerInvariant()}", SecretSafeDiagnosticKind.Unexpected);
                 await ApplyCaptureFailureAsync(
-                    "Statistics refresh failed",
-                    $"Asura couldn't read statistics from “{ConnectionDisplayName}”. Check the connection, then try again.",
+                    MonitorText.StatisticsRefreshFailed,
+                    MonitorText.StatisticsReadFailed(ConnectionDisplayName),
                     linked.Token);
                 return;
             }
@@ -512,7 +512,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
                 if (monitorResult.Error!.Code != MonitorPanelErrorCode.Cancelled)
                 {
                     await ApplyCaptureFailureAsync(
-                        "Statistics refresh failed",
+                        MonitorText.StatisticsRefreshFailed,
                         monitorResult.Error.Message,
                         linked.Token);
                 }
@@ -527,7 +527,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
                     IssueTitle = null;
                     IssueMessage = null;
                     State = SystemMonitorPanelState.Live;
-                    StatusText = $"Live · {ConnectionDisplayName}";
+                    StatusText = MonitorText.LiveStatus(ConnectionDisplayName);
                 },
                 linked.Token);
         }
@@ -575,7 +575,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
                 State = HasSnapshot
                     ? SystemMonitorPanelState.Stale
                     : SystemMonitorPanelState.Failed;
-                StatusText = HasSnapshot ? "Stale · retry available" : "Unavailable";
+                StatusText = HasSnapshot ? MonitorText.StaleStatus : CommonText.Unavailable;
             },
             cancellationToken);
 
@@ -627,11 +627,15 @@ public sealed class ProcessMonitorEntryViewModel : ObservableObject
 
     public string Memory => MonitorPanelPresentation.FormatBytes(Entry.WorkingSetBytes);
 
-    public string Started => DateText.Format(Entry.StartedAtUtc, "Unknown");
+    public string Started => DateText.Format(Entry.StartedAtUtc, CommonText.Unknown);
 
     public string AccessibleSummary =>
-        $"PID {ProcessId}, {Name}, CPU {MonitorPanelPresentation.AccessiblePercent(Entry.CpuPercent)}, "
-        + $"memory {Memory}, started {Started}.";
+        MonitorText.ProcessAccessibleSummary(
+            ProcessId.ToString(CultureInfo.InvariantCulture),
+            Name,
+            MonitorPanelPresentation.AccessiblePercent(Entry.CpuPercent),
+            Memory,
+            Started);
 
     /// <summary>Type-to-select and plain copies read a process as its name.</summary>
     public override string ToString() => Name;
@@ -677,7 +681,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     private ProcessMonitorSort _sort = ProcessMonitorSort.CpuDescending;
     private SystemMonitorPanelState _state = SystemMonitorPanelState.Waiting;
     private string _filter = string.Empty;
-    private string _statusText = "Waiting for first sample…";
+    private string _statusText = MonitorText.WaitingForFirstSample;
     private string? _issueTitle;
     private string? _issueMessage;
     private bool _isRefreshing;
@@ -751,7 +755,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ConnectionDisplayName =>
         _connectionDisplayName
-        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? "Local" : _connection.Name);
+        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? CommonText.Local : _connection.Name);
 
     public Task Initialization { get; private set; } = Task.CompletedTask;
 
@@ -969,12 +973,12 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     public bool ShowNoProcesses => HasSnapshot && Processes.Count == 0;
 
     public string NoProcessesHeading => string.IsNullOrWhiteSpace(Filter)
-        ? "No processes"
-        : "No processes match";
+        ? MonitorText.NoProcesses
+        : MonitorText.NoProcessesMatch;
 
     public string NoProcessesBody => string.IsNullOrWhiteSpace(Filter)
-        ? "The host reported no processes Asura can read."
-        : "Check the spelling, or search by another name or process ID.";
+        ? MonitorText.NoReadableProcesses
+        : MonitorText.NoProcessesMatchBody;
 
     public StatusTone StatusTone => State switch
     {
@@ -985,8 +989,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     };
 
     public string CapturedAtText => Snapshot is { } snapshot
-        ? $"Captured {DateText.FormatTime(snapshot.CapturedAtUtc)}"
-        : "No sample captured";
+        ? MonitorText.CapturedAt(DateText.FormatTime(snapshot.CapturedAtUtc))
+        : MonitorText.NoSampleCaptured;
 
     /// <summary>
     /// How many are in the list. It used to also say how the sample was taken
@@ -1023,7 +1027,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
         _disposed = true;
         _lifetime.Cancel();
         State = SystemMonitorPanelState.Disposed;
-        StatusText = "Monitoring stopped";
+        StatusText = MonitorText.MonitoringStopped;
         _refreshCommand.RaiseCanExecuteChanged();
         base.Dispose();
     }
@@ -1047,8 +1051,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
         catch (Exception)
         {
             await ApplyFailureAsync(
-                "Processes unavailable",
-                $"Asura couldn't start Processes for “{ConnectionDisplayName}”. Check the connection, then try again.",
+                MonitorText.ProcessesUnavailableTitle,
+                MonitorText.ProcessesStartFailed(ConnectionDisplayName),
                 CancellationToken.None);
             return;
         }
@@ -1060,8 +1064,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
             SecretSafeDiagnosticProjection.WriteTrace(
                 $"monitor.host.{failure.Error.Code.ToString().ToLowerInvariant()}", SecretSafeDiagnosticKind.Unexpected);
             await ApplyFailureAsync(
-                "Processes unavailable",
-                $"Asura couldn't start Processes for “{ConnectionDisplayName}”. Check the connection, then try again.",
+                MonitorText.ProcessesUnavailableTitle,
+                MonitorText.ProcessesStartFailed(ConnectionDisplayName),
                 CancellationToken.None);
             return;
         }
@@ -1092,7 +1096,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 IssueTitle = null;
                 IssueMessage = null;
                 State = SystemMonitorPanelState.Waiting;
-                StatusText = $"Starting processes · {ConnectionDisplayName}…";
+                StatusText = MonitorText.StartingProcesses(ConnectionDisplayName);
             },
             CancellationToken.None);
         Initialization = InitializeAsync();
@@ -1163,8 +1167,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
             catch (Exception)
             {
                 await ApplyFailureAsync(
-                    "Process refresh failed",
-                    $"Asura couldn't load the processes on “{ConnectionDisplayName}”. Check the connection, then try again.",
+                    MonitorText.ProcessRefreshFailed,
+                    MonitorText.ProcessesLoadFailed(ConnectionDisplayName),
                     linked.Token);
                 return;
             }
@@ -1182,8 +1186,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 SecretSafeDiagnosticProjection.WriteTrace(
                     $"monitor.host.{failure.Error.Code.ToString().ToLowerInvariant()}", SecretSafeDiagnosticKind.Unexpected);
                 await ApplyFailureAsync(
-                    "Process refresh failed",
-                    $"Asura couldn't load the processes on “{ConnectionDisplayName}”. Check the connection, then try again.",
+                    MonitorText.ProcessRefreshFailed,
+                    MonitorText.ProcessesLoadFailed(ConnectionDisplayName),
                     linked.Token);
                 return;
             }
@@ -1195,7 +1199,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 if (monitorResult.Error!.Code != MonitorPanelErrorCode.Cancelled)
                 {
                     await ApplyFailureAsync(
-                        "Process refresh failed",
+                        MonitorText.ProcessRefreshFailed,
                         monitorResult.Error.Message,
                         linked.Token);
                 }
@@ -1212,7 +1216,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                     IssueTitle = null;
                     IssueMessage = null;
                     State = SystemMonitorPanelState.Live;
-                    StatusText = $"Live · {ConnectionDisplayName}";
+                    StatusText = MonitorText.LiveStatus(ConnectionDisplayName);
                 },
                 linked.Token);
         }
@@ -1251,7 +1255,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 State = HasSnapshot
                     ? SystemMonitorPanelState.Stale
                     : SystemMonitorPanelState.Failed;
-                StatusText = HasSnapshot ? "Stale · retry available" : "Unavailable";
+                StatusText = HasSnapshot ? MonitorText.StaleStatus : CommonText.Unavailable;
             },
             cancellationToken);
 
@@ -1342,13 +1346,13 @@ internal static class MonitorPanelPresentation
     // Sizes and rates are written by the application's one size formatter, so
     // a process's memory reads in the same units as a file in the Files panel.
     public static string FormatBytes(long? bytes) =>
-        bytes is { } value ? ByteSize.Format(Math.Max(0, value)) : "Unavailable";
+        bytes is { } value ? ByteSize.Format(Math.Max(0, value)) : CommonText.Unavailable;
 
     public static string FormatBytesPerSecond(double? bytesPerSecond)
     {
         if (bytesPerSecond is not { } rate || !double.IsFinite(rate))
         {
-            return "Unavailable";
+            return CommonText.Unavailable;
         }
 
         var bytes = (long)Math.Min(Math.Round(Math.Max(0, rate)), long.MaxValue);
@@ -1357,5 +1361,5 @@ internal static class MonitorPanelPresentation
 
     public static string AccessiblePercent(double? value) => value is { } percent
         ? PercentText.Spoken(percent, "0.0")
-        : "unavailable";
+        : MonitorText.SpokenUnavailable;
 }

@@ -1,5 +1,6 @@
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Input;
 using FluentIcons.Common;
 
@@ -146,22 +147,22 @@ internal static class FilePanelActionPresentation
 {
     public static string Label(FilePanelAction action, bool movesToTrash = false) => action switch
     {
-        FilePanelAction.Open => "Open",
-        FilePanelAction.OpenExternally => "Open with Default App",
-        FilePanelAction.Download => "Download…",
-        FilePanelAction.Upload => "Upload…",
-        FilePanelAction.Transfer => "Transfer…",
-        FilePanelAction.Copy => "Copy",
-        FilePanelAction.Cut => "Cut",
-        FilePanelAction.Paste => "Paste",
-        FilePanelAction.NewFolder => "New Folder…",
-        FilePanelAction.Rename => "Rename…",
+        FilePanelAction.Open => CommonText.Open,
+        FilePanelAction.OpenExternally => FilesText.ActionOpenExternally,
+        FilePanelAction.Download => FilesText.ActionDownload,
+        FilePanelAction.Upload => FilesText.ActionUpload,
+        FilePanelAction.Transfer => FilesText.ActionTransfer,
+        FilePanelAction.Copy => CommonText.Copy,
+        FilePanelAction.Cut => CommonText.Cut,
+        FilePanelAction.Paste => CommonText.Paste,
+        FilePanelAction.NewFolder => FilesText.ActionNewFolder,
+        FilePanelAction.Rename => FilesText.ActionRename,
         // Moving to the Trash acts at once; a permanent delete asks first.
-        FilePanelAction.Delete => movesToTrash ? "Move to Trash" : "Delete…",
-        FilePanelAction.CopyName => "Copy Name",
-        FilePanelAction.CopyPath => "Copy Path",
-        FilePanelAction.AccessControl => "Permissions…",
-        FilePanelAction.Refresh => "Refresh",
+        FilePanelAction.Delete => movesToTrash ? FilesText.ActionMoveToTrash : FilesText.ActionDelete,
+        FilePanelAction.CopyName => CommonText.CopyName,
+        FilePanelAction.CopyPath => FilesText.ActionCopyPath,
+        FilePanelAction.AccessControl => FilesText.ActionPermissions,
+        FilePanelAction.Refresh => CommonText.Refresh,
         _ => throw new ArgumentOutOfRangeException(nameof(action), action, null),
     };
 
@@ -228,24 +229,24 @@ internal static class FilePanelActionPresentation
 
     public static string Description(FilePanelAction action, bool movesToTrash = false) => action switch
     {
-        FilePanelAction.Open => "Open the selected item",
-        FilePanelAction.OpenExternally => "Open the selected file in its default application",
-        FilePanelAction.Download => "Download the selected items to a folder",
-        FilePanelAction.Upload => "Upload a file from this machine",
-        FilePanelAction.Transfer => "Transfer the selected item",
-        FilePanelAction.NewFolder => "Create a folder here",
-        FilePanelAction.Rename => "Rename the selected item",
+        FilePanelAction.Open => FilesText.ActionOpenDescription,
+        FilePanelAction.OpenExternally => FilesText.ActionOpenExternallyDescription,
+        FilePanelAction.Download => FilesText.ActionDownloadDescription,
+        FilePanelAction.Upload => FilesText.ActionUploadDescription,
+        FilePanelAction.Transfer => FilesText.ActionTransferDescription,
+        FilePanelAction.NewFolder => FilesText.ActionNewFolderDescription,
+        FilePanelAction.Rename => FilesText.ActionRenameDescription,
         FilePanelAction.Delete => movesToTrash
-            ? "Move the selected items to the Trash"
-            : "Delete the selected item permanently",
-        FilePanelAction.Copy => "Copy the selected items, to paste into another folder",
-        FilePanelAction.Cut => "Cut the selected items, to move into another folder",
-        FilePanelAction.Paste => "Paste what was copied or cut into this folder",
-        FilePanelAction.CopyName => "Copy the selected item's name",
-        FilePanelAction.CopyPath => "Copy the selected item's path",
+            ? FilesText.ActionMoveToTrashDescription
+            : FilesText.ActionDeleteDescription,
+        FilePanelAction.Copy => FilesText.ActionCopyDescription,
+        FilePanelAction.Cut => FilesText.ActionCutDescription,
+        FilePanelAction.Paste => FilesText.ActionPasteDescription,
+        FilePanelAction.CopyName => FilesText.ActionCopyNameDescription,
+        FilePanelAction.CopyPath => FilesText.ActionCopyPathDescription,
         FilePanelAction.AccessControl =>
-            "Show who can read or change the selected item",
-        FilePanelAction.Refresh => "Read this folder again",
+            FilesText.ActionPermissionsDescription,
+        FilePanelAction.Refresh => FilesText.ActionRefreshDescription,
         _ => throw new ArgumentOutOfRangeException(nameof(action), action, null),
     };
 }

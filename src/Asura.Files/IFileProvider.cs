@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 /// <summary>
@@ -84,5 +86,5 @@ internal static class FileProviderErrors
     public static FileProviderError UnsupportedAccessControl { get; } =
         FileProviderError.Create(
             FileProviderErrorCode.UnsupportedCapability,
-            "This connection does not describe who can read or change its files.");
+            FilesText.ProviderAccessControlUnsupported);
 }

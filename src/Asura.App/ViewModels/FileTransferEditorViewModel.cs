@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -123,7 +124,7 @@ public sealed class FileTransferEditorViewModel : ObservableObject
         if (destination == Source.Location.WithVersion(null))
         {
             throw FailureReason.Readable(new ArgumentException(
-                "The destination is the item itself. Choose a different destination."));
+                FilesText.DestinationIsItself));
         }
 
         return new FilePanelTransferRequest(
@@ -147,28 +148,28 @@ internal static class FileTransferText
 {
     public static string Operation(FilePanelTransferOperation operation) => operation switch
     {
-        FilePanelTransferOperation.Copy => "Copy",
-        FilePanelTransferOperation.Move => "Move",
+        FilePanelTransferOperation.Copy => FilesText.TransferOperationCopy,
+        FilePanelTransferOperation.Move => FilesText.TransferOperationMove,
         _ => throw new ArgumentOutOfRangeException(nameof(operation), operation, null),
     };
 
     public static string ConflictPolicy(FilePanelConflictPolicy policy) => policy switch
     {
-        FilePanelConflictPolicy.Fail => "Stop the Transfer",
-        FilePanelConflictPolicy.Skip => "Skip the Item",
-        FilePanelConflictPolicy.Replace => "Replace It",
-        FilePanelConflictPolicy.KeepBoth => "Keep Both",
+        FilePanelConflictPolicy.Fail => FilesText.ConflictStop,
+        FilePanelConflictPolicy.Skip => FilesText.ConflictSkip,
+        FilePanelConflictPolicy.Replace => FilesText.ConflictReplace,
+        FilePanelConflictPolicy.KeepBoth => FilesText.ConflictKeepBoth,
         _ => throw new ArgumentOutOfRangeException(nameof(policy), policy, null),
     };
 
     public static string State(FilePanelTransferState state) => state switch
     {
-        FilePanelTransferState.Queued => "Queued",
-        FilePanelTransferState.Running => "In progress",
-        FilePanelTransferState.Completed => "Done",
-        FilePanelTransferState.Failed => "Failed",
-        FilePanelTransferState.Cancelled => "Canceled",
-        FilePanelTransferState.Skipped => "Skipped",
+        FilePanelTransferState.Queued => FilesText.TransferStateQueued,
+        FilePanelTransferState.Running => FilesText.TransferStateRunning,
+        FilePanelTransferState.Completed => FilesText.TransferStateDone,
+        FilePanelTransferState.Failed => FilesText.TransferStateFailed,
+        FilePanelTransferState.Cancelled => CommonText.Canceled,
+        FilePanelTransferState.Skipped => FilesText.TransferStateSkipped,
         _ => throw new ArgumentOutOfRangeException(nameof(state), state, null),
     };
 }

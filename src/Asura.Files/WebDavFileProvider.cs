@@ -1,5 +1,6 @@
 using System.Net;
 using System.Net.Http.Headers;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -65,7 +66,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         {
             return Failure<ResolvedWebDavLocation>(
                 FileProviderErrorCode.InvalidLocation,
-                "The location belongs to another WebDAV profile or authority.");
+                FilesText.WebDavProviderOtherLocation);
         }
 
         var path = location.Address switch
@@ -78,7 +79,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         {
             return Failure<ResolvedWebDavLocation>(
                 FileProviderErrorCode.InvalidLocation,
-                "WebDAV requires a hierarchical location address.");
+                FilesText.WebDavProviderPathRequired);
         }
 
         string relative;
@@ -92,7 +93,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         {
             return Failure<ResolvedWebDavLocation>(
                 FileProviderErrorCode.InvalidName,
-                "The WebDAV path contains text that cannot be encoded as a URI segment.");
+                FilesText.WebDavProviderUnencodablePath);
         }
         if (appendDirectorySlash && !path.IsRoot)
         {
@@ -110,7 +111,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         {
             return Failure<FileVersion>(
                 FileProviderErrorCode.IoFailure,
-                "The WebDAV resource did not provide a strong ETag required for safe mutations.");
+                FilesText.WebDavProviderNoStrongETag);
         }
 
         try
@@ -121,7 +122,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         {
             return Failure<FileVersion>(
                 FileProviderErrorCode.IoFailure,
-                "The WebDAV server sent a version tag Asura couldn't read. Refresh, then try again.");
+                FilesText.WebDavProviderUnreadableVersion);
         }
     }
 
@@ -142,7 +143,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            return Failure<T>(FileProviderErrorCode.Cancelled, "The WebDAV operation was canceled.");
+            return Failure<T>(FileProviderErrorCode.Cancelled, FilesText.WebDavProviderCanceled);
         }
         catch (OperationCanceledException exception)
         {
@@ -166,7 +167,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         }
     }
 
-    private const string ServiceName = "the WebDAV server";
+    private const string ServiceName = "webdav";
 
     private const string DiagnosticPrefix = "files.webdav";
 
@@ -225,7 +226,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.OutsideRoot,
-                "The WebDAV request was redirected outside its configured origin.");
+                FilesText.WebDavProviderRedirectOrigin);
         }
 
         var rootPath = _options.BaseUri.AbsolutePath;
@@ -235,7 +236,7 @@ public sealed partial class WebDavFileProvider : IFileProvider
             ? null
             : FileProviderError.Create(
                 FileProviderErrorCode.OutsideRoot,
-                "The WebDAV request was redirected outside its configured base path.");
+                FilesText.WebDavProviderRedirectBasePath);
     }
 
     private sealed record ResolvedWebDavLocation(

@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Providers;
 
@@ -83,7 +84,7 @@ internal sealed class AiProviderModelDiscovery(
                 throw new AiProviderClientException(
                     AiProviderRuntimeErrorCode.InvalidConfiguration,
                     "ai_provider_codex_version_unavailable",
-                    "Could not read the installed Codex version. Install Codex and make it available on PATH, then retry.");
+                    AgentText.ProviderCodexVersionUnavailable);
             }
 
             using var request = await transport.CreateRequestAsync(

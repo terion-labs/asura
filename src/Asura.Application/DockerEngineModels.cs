@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Docker;
 
@@ -68,7 +69,7 @@ public sealed record DockerContainerSummary(
     public bool IsStandalone => string.IsNullOrWhiteSpace(ComposeProject);
 
     public string StackName => IsStandalone
-        ? "Standalone containers"
+        ? DockerText.StackStandaloneContainers
         : ComposeProject!;
 }
 

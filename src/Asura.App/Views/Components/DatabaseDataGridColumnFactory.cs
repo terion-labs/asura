@@ -1,6 +1,7 @@
 using System.Globalization;
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -133,14 +134,14 @@ internal static class DatabaseDataGridColumnFactory
         {
             false => "ascending",
             true => "descending",
-            null => "not sorted",
+            null => "none",
         };
         AutomationProperties.SetName(
             header,
-            $"Sort database column {column.Name}, {sortState}");
+            DatabaseText.SortHeaderName(sortState, column.Name));
         AutomationProperties.SetHelpText(
             header,
-            $"{column.DataTypeName}; {sortState}");
+            DatabaseText.SortHeaderHelp(sortState, column.DataTypeName));
         ToolTip.SetTip(header, column.DataTypeName);
         return header;
     }
@@ -196,7 +197,7 @@ internal static class DatabaseDataGridColumnFactory
                 (DatabaseResultCellViewModel viewModel) => viewModel.BooleanValue,
                 mode: BindingMode.TwoWay,
                 updateSourceTrigger: UpdateSourceTrigger.PropertyChanged));
-        AutomationProperties.SetName(editor, $"Edit {cell.Column.Name}");
+        AutomationProperties.SetName(editor, DatabaseText.InspectorEditFieldName(cell.Column.Name));
         return AddValidationState(cell, editor);
     }
 
@@ -219,7 +220,7 @@ internal static class DatabaseDataGridColumnFactory
                 (DatabaseResultCellViewModel viewModel) => viewModel.EditText,
                 mode: BindingMode.TwoWay,
                 updateSourceTrigger: UpdateSourceTrigger.PropertyChanged));
-        AutomationProperties.SetName(editor, $"Edit {cell.Column.Name}");
+        AutomationProperties.SetName(editor, DatabaseText.InspectorEditFieldName(cell.Column.Name));
         return AddValidationState(cell, editor);
     }
 

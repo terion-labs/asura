@@ -20,8 +20,8 @@
   -->
   <StackPanel Classes="SettingsPage">
     <components:SettingsPageHeader
-        Heading="Appearance"
-        Description="Customize how the app looks — color scheme, accent, and window style." />
+        Heading="{x:Static v:SettingsText.NavAppearanceLabel}"
+        Description="{x:Static v:SettingsText.AppearanceCustomizeHowAppLooksDescription}" />
 
     <!-- Theme -->
     <!--
@@ -38,14 +38,14 @@
       as three equal choices.
     -->
     <controls:SettingsGroup
-        Heading="Theme"
-        Description="Asura follows the system's appearance. Override it only when this app has to differ.">
+        Heading="{x:Static v:SettingsText.AppearanceThemeHeading}"
+        Description="{x:Static v:SettingsText.AppearanceAsuraFollowsSystemsAppearanceDescription}">
       <StackPanel Margin="{DynamicResource ShellSettingsGroupContentPadding}">
         <RadioButton
             x:Name="AppearanceModeSystem"
             Classes="PresetCard ModeTile"
             IsCheckedChanged="OnAppearanceModeChanged"
-            AutomationProperties.Name="Color mode System">
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceColorModeSystemAccessibleName}">
           <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
             <Border MinHeight="72" CornerRadius="{DynamicResource ShellControlCornerRadius}" ClipToBounds="True">
               <Grid ColumnDefinitions="*,*">
@@ -56,7 +56,7 @@
               </Grid>
             </Border>
             <Grid ColumnDefinitions="*,Auto">
-              <TextBlock Classes="PresetName" Text="System" />
+              <TextBlock Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceSystemText}" />
               <icons:SymbolIcon Grid.Column="1" Classes="PresetCheck" Symbol="Checkmark" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Grid>
           </StackPanel>
@@ -69,17 +69,17 @@
       <Expander
           x:Name="AppearanceOverrideExpander"
           IsExpanded="False"
-          AutomationProperties.Name="Override system appearance">
+          AutomationProperties.Name="{x:Static v:SettingsText.AppearanceOverrideSystemAppearanceAccessibleName}">
         <!-- Wraps at a large text size rather than running off the plate. -->
         <Expander.Header>
-          <TextBlock Text="Override system appearance" TextWrapping="Wrap" />
+          <TextBlock Text="{x:Static v:SettingsText.AppearanceOverrideSystemAppearanceAccessibleName}" TextWrapping="Wrap" />
         </Expander.Header>
         <WrapPanel ItemSpacing="{DynamicResource ShellSpaceMd}" LineSpacing="{DynamicResource ShellSpaceMd}">
           <RadioButton
               x:Name="AppearanceModeDark"
               Classes="PresetCard ModeTile"
               IsCheckedChanged="OnAppearanceModeChanged"
-              AutomationProperties.Name="Color mode Dark">
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceColorModeDarkAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border MinHeight="72" Background="{DynamicResource ShellThemePreviewDarkBackgroundBrush}" BorderBrush="{DynamicResource ShellThemePreviewDarkBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" ClipToBounds="True">
                 <StackPanel Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceXs}">
@@ -89,7 +89,7 @@
                 </StackPanel>
               </Border>
               <Grid ColumnDefinitions="*,Auto">
-                <TextBlock Classes="PresetName" Text="Dark" />
+                <TextBlock Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceDarkText}" />
                 <icons:SymbolIcon Grid.Column="1" Classes="PresetCheck" Symbol="Checkmark" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Grid>
             </StackPanel>
@@ -98,7 +98,7 @@
               x:Name="AppearanceModeLight"
               Classes="PresetCard ModeTile"
               IsCheckedChanged="OnAppearanceModeChanged"
-              AutomationProperties.Name="Color mode Light">
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceColorModeLightAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border MinHeight="72" Background="{DynamicResource ShellThemePreviewLightBackgroundBrush}" BorderBrush="{DynamicResource ShellThemePreviewLightBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" ClipToBounds="True">
                 <StackPanel Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceXs}">
@@ -108,7 +108,7 @@
                 </StackPanel>
               </Border>
               <Grid ColumnDefinitions="*,Auto">
-                <TextBlock Classes="PresetName" Text="Light" />
+                <TextBlock Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceLightText}" />
                 <icons:SymbolIcon Grid.Column="1" Classes="PresetCheck" Symbol="Checkmark" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Grid>
             </StackPanel>
@@ -118,18 +118,18 @@
       <!-- A setting, not a theme: a row under the tiles rather than a card
            beside them that read as a fourth tile. -->
       <controls:SettingRow
-          Label="Platform profile"
-          Description="Which system’s look to match: window controls, corner radius, and density.">
+          Label="{x:Static v:SettingsText.AppearancePlatformProfileLabel}"
+          Description="{x:Static v:SettingsText.AppearanceWhichSystemsLookMatchDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-          <ComboBox x:Name="PlatformProfilePicker" SelectionChanged="OnPlatformProfileChanged" AutomationProperties.Name="Platform profile" />
+          <ComboBox x:Name="PlatformProfilePicker" SelectionChanged="OnPlatformProfileChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearancePlatformProfileLabel}" />
           <TextBlock
               x:Name="ProfileDepartureMarker"
               VerticalAlignment="Center"
               FontWeight="SemiBold"
               Text="*"
               IsVisible="False"
-              ToolTip.Tip="Density or translucency has been changed from what this profile arrives with."
-              AutomationProperties.Name="Profile settings changed" />
+              ToolTip.Tip="{x:Static v:SettingsText.AppearanceDensityTranslucencyHasBeenTooltip}"
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceProfileSettingsChangedAccessibleName}" />
         </StackPanel>
       </controls:SettingRow>
     </controls:SettingsGroup>
@@ -139,19 +139,19 @@
          changes, like every other setting here. Revert puts back the palette
          and font this page opened with. -->
     <controls:SettingsGroup
-        Heading="Terminal palette"
-        Description="Pick a preset or start from a custom palette. Every terminal shows a change as it’s made.">
-      <controls:SettingRow Label="Palette">
+        Heading="{x:Static v:SettingsText.AppearanceTerminalPaletteHeading}"
+        Description="{x:Static v:SettingsText.AppearancePickPresetStartCustomDescription}">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearancePaletteLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <Button
               x:Name="RevertTerminalButton"
               VerticalAlignment="Center"
               Classes="TextButton"
               Click="OnRevertTerminalClick"
-              Content="Revert"
+              Content="{x:Static v:SettingsText.AppearanceRevertButton}"
               IsEnabled="{Binding CanRevertTerminalAppearance}"
-              AutomationProperties.Name="Revert the terminal palette and font"
-              AutomationProperties.HelpText="Puts back the terminal palette and font as they were when this page opened." />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceRevertTerminalPaletteFontAccessibleName}"
+              AutomationProperties.HelpText="{x:Static v:SettingsText.AppearancePutsBackTerminalPaletteHelpText}" />
           <controls:StatusChip Shape="Rounded" Tone="Default" IsOutlined="False" VerticalAlignment="Center" Content="{Binding TerminalSettingsEditor.PaletteName}" />
         </StackPanel>
       </controls:SettingRow>
@@ -172,7 +172,7 @@
                 Click="OnSelectTerminalPaletteClick"
                 IsCheckedChanged="OnTerminalAppearanceChanged"
                 IsChecked="{Binding IsSelected, Mode=OneWay}"
-                AutomationProperties.Name="{Binding Name, StringFormat=Use the {0} palette}">
+                AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.UsePalette}}">
               <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
                 <Border Height="72" Background="{Binding Background, Converter={StaticResource HexColorBrushConverter}}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" ClipToBounds="True">
                   <StackPanel Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceXs}">
@@ -195,100 +195,100 @@
     <!-- Colors: one row per colour of the palette, its well, its value and
          the sampler at the trailing edge. -->
     <controls:SettingsGroup
-        Heading="Colors"
-        Description="Fine-tune the terminal palette and review its ANSI colors.">
-      <controls:SettingRow Label="Background">
+        Heading="{x:Static v:SettingsText.AppearanceColorsHeading}"
+        Description="{x:Static v:SettingsText.AppearanceFineTuneTerminalPaletteDescription}">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceBackgroundLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <ColorPicker
               Classes="Swatch"
               Color="{Binding TerminalSettingsEditor.BackgroundColor, Mode=TwoWay}"
               ColorChanged="OnColorChanged"
-              AutomationProperties.Name="Pick the terminal background color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearancePickTerminalBackgroundColorAccessibleName}" />
           <TextBox
               Width="{controls:TextScaled 96}"
               FontFamily="{DynamicResource ShellDataFontFamily}"
               Text="{Binding TerminalSettingsEditor.Background}"
               LostFocus="OnTerminalAppearanceChanged"
               KeyDown="OnCommitKeyDown"
-              AutomationProperties.Name="Terminal background color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalBackgroundColorAccessibleName}" />
           <Button
               Classes="IconButton"
               Tag="Background"
               Click="OnPickColorClick"
-              ToolTip.Tip="Sample a color from the window"
-              AutomationProperties.Name="Sample the terminal background color from the window">
+              ToolTip.Tip="{x:Static v:SettingsText.AppearanceSampleColorWindowTooltip}"
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceSampleTerminalBackgroundColorWindowAccessibleName}">
             <icons:SymbolIcon Symbol="Eyedropper" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
         </StackPanel>
       </controls:SettingRow>
-      <controls:SettingRow Label="Foreground">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceForegroundLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <ColorPicker
               Classes="Swatch"
               Color="{Binding TerminalSettingsEditor.ForegroundColor, Mode=TwoWay}"
               ColorChanged="OnColorChanged"
-              AutomationProperties.Name="Pick the terminal foreground color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearancePickTerminalForegroundColorAccessibleName}" />
           <TextBox
               Width="{controls:TextScaled 96}"
               FontFamily="{DynamicResource ShellDataFontFamily}"
               Text="{Binding TerminalSettingsEditor.Foreground}"
               LostFocus="OnTerminalAppearanceChanged"
               KeyDown="OnCommitKeyDown"
-              AutomationProperties.Name="Terminal foreground color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalForegroundColorAccessibleName}" />
           <Button
               Classes="IconButton"
               Tag="Foreground"
               Click="OnPickColorClick"
-              ToolTip.Tip="Sample a color from the window"
-              AutomationProperties.Name="Sample the terminal foreground color from the window">
+              ToolTip.Tip="{x:Static v:SettingsText.AppearanceSampleColorWindowTooltip}"
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceSampleTerminalForegroundColorWindowAccessibleName}">
             <icons:SymbolIcon Symbol="Eyedropper" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
         </StackPanel>
       </controls:SettingRow>
-      <controls:SettingRow Label="Cursor">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceCursorLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <ColorPicker
               Classes="Swatch"
               Color="{Binding TerminalSettingsEditor.CursorColor, Mode=TwoWay}"
               ColorChanged="OnColorChanged"
-              AutomationProperties.Name="Pick the terminal cursor color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearancePickTerminalCursorColorAccessibleName}" />
           <TextBox
               Width="{controls:TextScaled 96}"
               FontFamily="{DynamicResource ShellDataFontFamily}"
               Text="{Binding TerminalSettingsEditor.Cursor}"
               LostFocus="OnTerminalAppearanceChanged"
               KeyDown="OnCommitKeyDown"
-              AutomationProperties.Name="Terminal cursor color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalCursorColorAccessibleName}" />
           <Button
               Classes="IconButton"
               Tag="Cursor"
               Click="OnPickColorClick"
-              ToolTip.Tip="Sample a color from the window"
-              AutomationProperties.Name="Sample the terminal cursor color from the window">
+              ToolTip.Tip="{x:Static v:SettingsText.AppearanceSampleColorWindowTooltip}"
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceSampleTerminalCursorColorWindowAccessibleName}">
             <icons:SymbolIcon Symbol="Eyedropper" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
         </StackPanel>
       </controls:SettingRow>
-      <controls:SettingRow Label="Selection">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceSelectionLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <ColorPicker
               Classes="Swatch"
               Color="{Binding TerminalSettingsEditor.SelectionColor, Mode=TwoWay}"
               ColorChanged="OnColorChanged"
-              AutomationProperties.Name="Pick the terminal selection color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearancePickTerminalSelectionColorAccessibleName}" />
           <TextBox
               Width="{controls:TextScaled 96}"
               FontFamily="{DynamicResource ShellDataFontFamily}"
               Text="{Binding TerminalSettingsEditor.Selection}"
               LostFocus="OnTerminalAppearanceChanged"
               KeyDown="OnCommitKeyDown"
-              AutomationProperties.Name="Terminal selection color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalSelectionColorAccessibleName}" />
           <Button
               Classes="IconButton"
               Tag="Selection"
               Click="OnPickColorClick"
-              ToolTip.Tip="Sample a color from the window"
-              AutomationProperties.Name="Sample the terminal selection color from the window">
+              ToolTip.Tip="{x:Static v:SettingsText.AppearanceSampleColorWindowTooltip}"
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceSampleTerminalSelectionColorWindowAccessibleName}">
             <icons:SymbolIcon Symbol="Eyedropper" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
         </StackPanel>
@@ -297,7 +297,7 @@
         <controls:LiveRegionTextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            AutomationProperties.Name="Terminal contrast status"
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalContrastStatusAccessibleName}"
             AutomationProperties.LiveSetting="Polite"
             IsVisible="{Binding TerminalSettingsEditor.HasContrastWarning}"
             Text="{Binding TerminalSettingsEditor.ContrastWarning}"
@@ -306,17 +306,17 @@
     </controls:SettingsGroup>
 
     <controls:SettingsGroup
-        Heading="Accent"
-        Description="Where the interface accent comes from.">
-      <controls:SettingRow Label="Source">
+        Heading="{x:Static v:SettingsText.AppearanceAccentHeading}"
+        Description="{x:Static v:SettingsText.AppearanceWhereInterfaceAccentComesDescription}">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceSourceLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <ComboBox
               x:Name="AccentModePicker"
               SelectionChanged="OnAccentModeSelectionChanged"
-              AutomationProperties.Name="Accent mode">
-            <ComboBoxItem Content="Follow System" />
-            <ComboBoxItem Content="Asura Orange" />
-            <ComboBoxItem Content="Custom" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceAccentModeAccessibleName}">
+            <ComboBoxItem Content="{x:Static v:SettingsText.AppearanceFollowSystemButton}" />
+            <ComboBoxItem Content="{x:Static v:SettingsText.AppearanceAsuraOrangeButton}" />
+            <ComboBoxItem Content="{x:Static v:CommonText.Custom}" />
           </ComboBox>
           <Border
               Width="{DynamicResource ShellSettingsChevronBoxSize}"
@@ -326,27 +326,27 @@
               Background="{DynamicResource ShellAccentBrush}" />
         </StackPanel>
       </controls:SettingRow>
-      <controls:SettingRow Label="Custom color" Description="Applies only when the source is Custom.">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceCustomColorLabel}" Description="{x:Static v:SettingsText.AppearanceAppliesOnlyWhenSourceCustomDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <ColorPicker
               x:Name="CustomAccentPicker"
               Classes="Swatch"
               ColorChanged="OnCustomAccentPicked"
-              AutomationProperties.Name="Pick a custom accent color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearancePickCustomAccentColorAccessibleName}" />
           <TextBox
               x:Name="CustomAccentText"
               Width="{controls:TextScaled 96}"
               TextChanged="OnCustomAccentTextChanged"
               LostFocus="OnAppearanceChanged"
               KeyDown="OnCommitKeyDown"
-              AutomationProperties.Name="Custom accent color" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceCustomAccentColorAccessibleName}" />
           <Button
               x:Name="CustomAccentEyedropper"
               Classes="IconButton"
               Tag="Accent"
               Click="OnPickColorClick"
-              ToolTip.Tip="Sample a color from the screen"
-              AutomationProperties.Name="Sample the accent color from the screen">
+              ToolTip.Tip="{x:Static v:SettingsText.AppearanceSampleColorScreenTooltip}"
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceSampleAccentColorScreenAccessibleName}">
             <icons:SymbolIcon Symbol="Eyedropper" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
         </StackPanel>
@@ -358,16 +358,16 @@
          the invariant culture, as the Scrollback and Timeout fields group
          "100,000", whatever the region's number format. -->
     <controls:SettingsGroup
-        Heading="Font"
-        Description="The terminal profile's typeface, size, and line height.">
-      <controls:SettingRow Label="Family">
+        Heading="{x:Static v:SettingsText.AppearanceFontHeading}"
+        Description="{x:Static v:SettingsText.AppearanceTerminalProfilesTypefaceSizeDescription}">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceFamilyLabel}">
         <ComboBox
             ItemsSource="{Binding TerminalSettingsEditor.FontFamilies}"
             SelectedItem="{Binding TerminalSettingsEditor.FontFamily, Mode=TwoWay}"
             SelectionChanged="OnTerminalAppearanceChanged"
-            AutomationProperties.Name="Terminal font family" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalFontFamilyAccessibleName}" />
       </controls:SettingRow>
-      <controls:SettingRow Label="Size">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceSizeLabel}">
         <NumericUpDown
             Width="{controls:TextScaled 96}"
             HorizontalAlignment="Right"
@@ -377,9 +377,9 @@
             FormatString="0"
             Value="{Binding TerminalSettingsEditor.FontSize, Mode=TwoWay}"
             ValueChanged="OnTerminalAppearanceChanged"
-            AutomationProperties.Name="Terminal font size" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalFontSizeAccessibleName}" />
       </controls:SettingRow>
-      <controls:SettingRow Label="Line height" Value="{Binding TerminalSettingsEditor.LineHeightText}" IsStacked="True">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceLineHeightLabel}" Value="{Binding TerminalSettingsEditor.LineHeightText}" IsStacked="True">
         <controls:SliderEndLabels StartLabel="Tight" EndLabel="Loose">
           <Slider
               Minimum="1"
@@ -388,22 +388,22 @@
               IsSnapToTickEnabled="True"
               Value="{Binding TerminalSettingsEditor.LineHeight, Mode=TwoWay}"
               ValueChanged="OnTerminalAppearanceChanged"
-              AutomationProperties.Name="Terminal line height" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalLineHeightAccessibleName}" />
         </controls:SliderEndLabels>
       </controls:SettingRow>
     </controls:SettingsGroup>
 
     <!-- The terminal's font is set once, in Font above. -->
     <controls:SettingsGroup
-        Heading="Typography"
-        Description="Scale application text across every Asura window.">
+        Heading="{x:Static v:SettingsText.AppearanceTypographyHeading}"
+        Description="{x:Static v:SettingsText.AppearanceScaleApplicationTextAcrossDescription}">
       <controls:SettingRow
-          Label="Application text size"
-          Description="Follow System uses the system’s text size. Changes apply right away.">
+          Label="{x:Static v:SettingsText.AppearanceApplicationTextSizeLabel}"
+          Description="{x:Static v:SettingsText.AppearanceFollowSystemUsesSystemsDescription}">
         <ComboBox
             x:Name="ApplicationTextScalePicker"
             SelectionChanged="OnAppearanceChanged"
-            AutomationProperties.Name="Application text size">
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceApplicationTextSizeLabel}">
           <ComboBox.ItemTemplate>
             <DataTemplate x:DataType="pages:AppearanceTextScaleOption">
               <TextBlock Text="{Binding DisplayName}" />
@@ -418,49 +418,49 @@
          cursor's settings moved to the Terminal page, beside the rest of
          the cursor. -->
     <controls:SettingsGroup
-        Heading="Corners &amp; UI"
-        Description="Window corners, density, and interface behavior.">
+        Heading="{x:Static v:SettingsText.AppearanceCornersUIHeading}"
+        Description="{x:Static v:SettingsText.AppearanceWindowCornersDensityInterfaceBehaviorDescription}">
       <controls:SettingRow
-          Label="Density"
-          Description="Padding, spacing, and corner rounding across the interface.">
+          Label="{x:Static v:SettingsText.AppearanceDensityLabel}"
+          Description="{x:Static v:SettingsText.AppearancePaddingSpacingCornerRoundingDescription}">
         <!-- Compact, Normal, Spacious: the segment order is the
              InterfaceDensity order, Compact first. -->
         <controls:SegmentedControl
             x:Name="DensityPicker"
-            AutomationProperties.Name="Density">
-          <RadioButton Content="Compact" AutomationProperties.Name="Compact density" />
-          <RadioButton Content="Normal" AutomationProperties.Name="Normal density" />
-          <RadioButton Content="Spacious" AutomationProperties.Name="Spacious density" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceDensityLabel}">
+          <RadioButton Content="{x:Static v:SettingsText.AppearanceCompactButton}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceCompactDensityAccessibleName}" />
+          <RadioButton Content="{x:Static v:SettingsText.AppearanceNormalButton}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceNormalDensityAccessibleName}" />
+          <RadioButton Content="{x:Static v:SettingsText.AppearanceSpaciousButton}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceSpaciousDensityAccessibleName}" />
         </controls:SegmentedControl>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Translucency"
-          Description="Show the desktop through the window’s sidebars and title bar.">
+          Label="{x:Static v:SettingsText.AppearanceTranslucencyLabel}"
+          Description="{x:Static v:SettingsText.AppearanceShowDesktopThroughWindowsDescription}">
         <ToggleSwitch
             x:Name="TranslucencyToggle"
             IsCheckedChanged="OnAppearanceChanged"
-            AutomationProperties.Name="Translucency" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTranslucencyLabel}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Glass panels"
-          Description="Let the desktop show through the panels too, not only the sidebars and title bar.">
+          Label="{x:Static v:SettingsText.AppearanceGlassPanelsLabel}"
+          Description="{x:Static v:SettingsText.AppearanceLetDesktopShowThroughDescription}">
         <ToggleSwitch
             x:Name="GlassPanelsToggle"
             IsEnabled="{Binding #TranslucencyToggle.IsChecked}"
             IsCheckedChanged="OnAppearanceChanged"
-            AutomationProperties.Name="Glass panels" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceGlassPanelsLabel}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Set background opacity"
-          Description="Off leaves the material’s own translucency alone. On paints the window’s color over it: lower values let more of the desktop through; at full, it reads as a frame around the panels rather than as glass.">
+          Label="{x:Static v:SettingsText.AppearanceSetBackgroundOpacityLabel}"
+          Description="{x:Static v:SettingsText.AppearanceOffLeavesMaterialsOwnDescription}">
         <ToggleSwitch
             x:Name="OverrideOpacityToggle"
             IsEnabled="{Binding #TranslucencyToggle.IsChecked}"
             IsCheckedChanged="OnAppearanceChanged"
-            AutomationProperties.Name="Override background opacity" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceOverrideBackgroundOpacityAccessibleName}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Background opacity"
+          Label="{x:Static v:SettingsText.AppearanceBackgroundOpacityLabel}"
           Value="{Binding #BackdropOpacitySlider.Value, Converter={x:Static converters:PercentTextConverter.WholeNumber}}"
           IsStacked="True">
         <controls:SliderEndLabels StartLabel="Clear" EndLabel="Opaque">
@@ -472,7 +472,7 @@
               Maximum="100"
               TickFrequency="2"
               IsSnapToTickEnabled="True"
-              AutomationProperties.Name="Background opacity" />
+              AutomationProperties.Name="{x:Static v:SettingsText.AppearanceBackgroundOpacityLabel}" />
         </controls:SliderEndLabels>
       </controls:SettingRow>
       <!-- Terminal output is content and stays opaque unless asked. The
@@ -480,30 +480,30 @@
            has no material to show: translucency off, Reduce Transparency,
            Increase Contrast, or a host without it. -->
       <controls:SettingRow
-          Label="Translucent terminal background"
+          Label="{x:Static v:SettingsText.AppearanceTranslucentTerminalBackgroundLabel}"
           Description="{DynamicResource ShellTerminalTranslucencyStatus}">
         <ToggleSwitch
             x:Name="TranslucentTerminalToggle"
             IsEnabled="{DynamicResource ShellTerminalTranslucencyAvailable}"
             IsCheckedChanged="OnAppearanceChanged"
-            AutomationProperties.Name="Translucent terminal background" />
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTranslucentTerminalBackgroundLabel}" />
       </controls:SettingRow>
-      <controls:SettingRow Label="Show tab bar">
-        <ToggleSwitch x:Name="ShowTabBarSwitch" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Show tab bar" />
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceShowTabBarLabel}">
+        <ToggleSwitch x:Name="ShowTabBarSwitch" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceShowTabBarLabel}" />
       </controls:SettingRow>
     </controls:SettingsGroup>
 
     <!-- Tabs & Workspaces: where the tab strip and the workspaces panel
          sit, each chosen from pictures of the window in a row of its own. -->
     <controls:SettingsGroup
-        Heading="Tabs &amp; Workspaces"
-        Description="Where the tab strip sits, plus how the workspaces panel is arranged.">
-      <controls:SettingRow Label="Show workspaces panel">
-        <ToggleSwitch x:Name="ShowWorkspacesPanelSwitch" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Show workspaces panel" />
+        Heading="{x:Static v:SettingsText.AppearanceTabsWorkspacesHeading}"
+        Description="{x:Static v:SettingsText.AppearanceWhereTabStripSitsDescription}">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceShowWorkspacesPanelLabel}">
+        <ToggleSwitch x:Name="ShowWorkspacesPanelSwitch" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceShowWorkspacesPanelLabel}" />
       </controls:SettingRow>
-      <controls:SettingRow Label="Tab placement" Description="Where the tab strip sits" IsStacked="True">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceTabPlacementLabel}" Description="{x:Static v:SettingsText.AppearanceWhereTabStripSitsDescription2}" IsStacked="True">
         <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-          <RadioButton x:Name="TabPlacementTop" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Tab strip at the top">
+          <RadioButton x:Name="TabPlacementTop" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripTopAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel VerticalAlignment="Top" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
@@ -512,10 +512,10 @@
                   <Border Width="16" Height="7" Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellInnerCornerRadius}" />
                 </StackPanel>
               </Border>
-              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="Top" />
+              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceTopText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="TabPlacementBottom" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Tab strip at the bottom">
+          <RadioButton x:Name="TabPlacementBottom" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripBottomAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel VerticalAlignment="Bottom" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
@@ -524,10 +524,10 @@
                   <Border Width="16" Height="7" Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellInnerCornerRadius}" />
                 </StackPanel>
               </Border>
-              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="Bottom" />
+              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceBottomText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="TabPlacementLeft" Grid.Column="2" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Tab strip on the left">
+          <RadioButton x:Name="TabPlacementLeft" Grid.Column="2" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripOnLeftAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Left" Spacing="{DynamicResource ShellSpaceXs}">
@@ -536,10 +536,10 @@
                   <Border Width="26" Height="7" Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellInnerCornerRadius}" />
                 </StackPanel>
               </Border>
-              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="Left" />
+              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceLeftText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="TabPlacementRight" Grid.Column="3" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Tab strip on the right">
+          <RadioButton x:Name="TabPlacementRight" Grid.Column="3" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripOnRightAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
@@ -548,14 +548,14 @@
                   <Border Width="26" Height="7" Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellInnerCornerRadius}" />
                 </StackPanel>
               </Border>
-              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="Right" />
+              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceRightText}" />
             </StackPanel>
           </RadioButton>
         </Grid>
       </controls:SettingRow>
-      <controls:SettingRow Label="Workspaces panel placement" Description="Which edge the workspaces panel sits on" IsStacked="True">
+      <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceWorkspacesPanelPlacementLabel}" Description="{x:Static v:SettingsText.AppearanceWhichEdgeWorkspacesPanelDescription}" IsStacked="True">
         <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-          <RadioButton x:Name="WorkspacePanelLeft" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Workspaces panel on the left">
+          <RadioButton x:Name="WorkspacePanelLeft" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnLeftAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Left" Spacing="{DynamicResource ShellSpaceXs}">
@@ -564,10 +564,10 @@
                   <Border Width="8" Height="8" Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellInnerCornerRadius}" />
                 </StackPanel>
               </Border>
-              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="Left" />
+              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceLeftText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="WorkspacePanelRight" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="Workspaces panel on the right">
+          <RadioButton x:Name="WorkspacePanelRight" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnRightAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
@@ -576,7 +576,7 @@
                   <Border Width="8" Height="8" Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellInnerCornerRadius}" />
                 </StackPanel>
               </Border>
-              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="Right" />
+              <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceRightText}" />
             </StackPanel>
           </RadioButton>
         </Grid>
@@ -585,8 +585,8 @@
 
     <!-- Preview -->
     <controls:SettingsGroup
-        Heading="Preview"
-        Description="The saved profile as the shell renders it right now.">
+        Heading="{x:Static v:SettingsText.AppearancePreviewHeading}"
+        Description="{x:Static v:SettingsText.AppearanceSavedProfileShellRendersDescription}">
       <Border Padding="{DynamicResource ShellSettingsGroupContentPadding}">
         <Border
             Height="168"
@@ -608,14 +608,14 @@
               <Border Background="{DynamicResource ShellSurfaceBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,1,0">
                 <StackPanel Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceXs}">
                   <Border Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Sm}">
-                    <TextBlock FontSize="{DynamicResource ShellSecondaryFontSize}" FontWeight="SemiBold" Text="Home" />
+                    <TextBlock FontSize="{DynamicResource ShellSecondaryFontSize}" FontWeight="SemiBold" Text="{x:Static v:CommonText.Home}" />
                   </Border>
-                  <Border Padding="{controls:Inset Sm}"><TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Screens" /></Border>
-                  <Border Padding="{controls:Inset Sm}"><TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Settings" /></Border>
+                  <Border Padding="{controls:Inset Sm}"><TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:SettingsText.AppearanceScreensText}" /></Border>
+                  <Border Padding="{controls:Inset Sm}"><TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:SettingsText.AppearanceSettingsText}" /></Border>
                 </StackPanel>
               </Border>
               <StackPanel Grid.Column="1" Margin="{controls:Inset Md}" Spacing="{DynamicResource ShellSpaceSm}">
-                <TextBlock FontSize="{DynamicResource ShellFontSize13}" FontWeight="Bold" Text="Saved Connections" />
+                <TextBlock FontSize="{DynamicResource ShellFontSize13}" FontWeight="Bold" Text="{x:Static v:SettingsText.AppearanceSavedConnectionsText}" />
                 <Border Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellCardCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Sm}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                     <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
@@ -627,10 +627,10 @@
                 </Border>
                 <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                   <Border Background="{DynamicResource ShellAccentFillBrush}" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
-                    <TextBlock FontSize="{DynamicResource ShellFontSize11}" FontWeight="SemiBold" Foreground="{DynamicResource ShellAccentForegroundBrush}" Text="New Tab" />
+                    <TextBlock FontSize="{DynamicResource ShellFontSize11}" FontWeight="SemiBold" Foreground="{DynamicResource ShellAccentForegroundBrush}" Text="{x:Static v:CommonText.NewTab}" />
                   </Border>
                   <Border Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
-                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellFontSize11}" Text="Cancel" />
+                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellFontSize11}" Text="{x:Static v:CommonText.Cancel}" />
                   </Border>
                 </StackPanel>
               </StackPanel>
@@ -641,7 +641,7 @@
     </controls:SettingsGroup>
 
     <!-- Stored profile -->
-    <controls:SettingsGroup Heading="Saved appearance">
+    <controls:SettingsGroup Heading="{x:Static v:SettingsText.AppearanceSavedAppearanceHeading}">
       <Border Padding="{DynamicResource ShellSettingsRowPadding}">
       <!-- What is saved, then what can be done with it at the trailing
            edge under it, then the validation line the full width: beside
@@ -651,12 +651,12 @@
           RowDefinitions="Auto,Auto,Auto"
           RowSpacing="{DynamicResource ShellSpaceSm}">
         <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-          <TextBlock Text="{Binding ThemeMode, StringFormat={}Mode: {0}}" />
-          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeProfile, StringFormat={}Platform: {0}}" />
-          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeTextScale, StringFormat={}Text size: {0}}" />
-          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAppearanceStatus}" AutomationProperties.Name="Effective appearance status" AutomationProperties.LiveSetting="Polite" />
-          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAccentStatus}" AutomationProperties.Name="Effective accent status" AutomationProperties.LiveSetting="Polite" />
-          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellMaterialStatus}" AutomationProperties.Name="Effective material status" AutomationProperties.LiveSetting="Polite" />
+          <TextBlock Text="{Binding ThemeMode, Converter={x:Static converters:SettingsTextConverters.AppearanceMode}}" />
+          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeProfile, Converter={x:Static converters:SettingsTextConverters.AppearancePlatform}}" />
+          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeTextScale, Converter={x:Static converters:SettingsTextConverters.AppearanceTextSize}}" />
+          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAppearanceStatus}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveAppearanceStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
+          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAccentStatus}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveAccentStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
+          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellMaterialStatus}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveMaterialStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
         </StackPanel>
         <WrapPanel
             Grid.Row="1"
@@ -664,16 +664,16 @@
             Orientation="Horizontal"
             ItemSpacing="{DynamicResource ShellSpaceSm}"
             LineSpacing="{DynamicResource ShellSpaceSm}">
-          <Button Classes="SecondaryButton" Click="OnImportClick" Content="Import…" />
-          <Button Classes="SecondaryButton" Click="OnExportClick" Content="Export…" />
-          <Button Classes="DestructiveButton" Click="OnResetClick" Content="Reset App Defaults" AutomationProperties.Name="Reset application appearance to defaults" />
-          <Button Classes="DestructiveButton" Click="OnCancelClick" Content="Discard Changes" IsVisible="{Binding CanRetryAppearanceSave}" AutomationProperties.Name="Discard unsaved appearance changes" />
-          <Button Classes="PrimaryButton" Click="OnApplyClick" Content="Try Again" IsVisible="{Binding CanRetryAppearanceSave}" AutomationProperties.Name="Retry saving appearance changes" />
+          <Button Classes="SecondaryButton" Click="OnImportClick" Content="{x:Static v:SettingsText.WorkspacesImportButton}" />
+          <Button Classes="SecondaryButton" Click="OnExportClick" Content="{x:Static v:SettingsText.WorkspacesExportButton}" />
+          <Button Classes="DestructiveButton" Click="OnResetClick" Content="{x:Static v:SettingsText.AppearanceResetAppDefaultsButton}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceResetApplicationAppearanceDefaultsAccessibleName}" />
+          <Button Classes="DestructiveButton" Click="OnCancelClick" Content="{x:Static v:SettingsText.AppearanceDiscardChangesButton}" IsVisible="{Binding CanRetryAppearanceSave}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceDiscardUnsavedAppearanceChangesAccessibleName}" />
+          <Button Classes="PrimaryButton" Click="OnApplyClick" Content="{x:Static v:SettingsText.AppearanceTryAgainButton}" IsVisible="{Binding CanRetryAppearanceSave}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceRetrySavingAppearanceChangesAccessibleName}" />
         </WrapPanel>
         <controls:LiveRegionTextBlock
             x:Name="AppearanceValidationStatus"
             Grid.Row="2"
-            AutomationProperties.Name="Appearance validation status"
+            AutomationProperties.Name="{x:Static v:SettingsText.AppearanceAppearanceValidationStatusAccessibleName}"
             AutomationProperties.LiveSetting="Polite"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"

@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
@@ -68,7 +69,7 @@ public sealed partial class AiProviderProfileEditorDialog : DialogWindow
 
             if (!await PlatformLauncher.OpenAsync(launch.AuthorizationUri, this))
             {
-                ShowValidationError("Couldn’t open the sign-in page. Try again.");
+                ShowValidationError(AgentText.ProviderSignInPageFailed);
                 return;
             }
 
@@ -79,7 +80,7 @@ public sealed partial class AiProviderProfileEditorDialog : DialogWindow
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
-            ShowValidationError("Couldn’t open the sign-in page. Try again.");
+            ShowValidationError(AgentText.ProviderSignInPageFailed);
         }
     }
 
@@ -111,7 +112,7 @@ public sealed partial class AiProviderProfileEditorDialog : DialogWindow
             {
                 ShowValidationError(AiProviderProfileEditorViewModel.DescribeRefusal(
                     exception,
-                    "Asura can't save the provider with these settings. Check each value, then try again."));
+                    AgentText.ProviderSaveRefused));
             }
         }
     }

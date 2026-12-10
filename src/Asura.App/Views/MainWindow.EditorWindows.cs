@@ -2,6 +2,7 @@ using System.ComponentModel;
 using Asura.App.ViewModels;
 using Asura.App.Views.Overlays;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Templates;
@@ -265,10 +266,12 @@ public sealed partial class MainWindow
         }
 
         var answer = await Confirmations.SaveChanges(
-                editor.IsNew ? "the new workspace" : $"the workspace “{editor.Name}”",
+                editor.IsNew
+                    ? ShellText.ConfirmSaveNewWorkspaceHeading
+                    : ShellText.ConfirmSaveWorkspaceHeading(editor.Name),
                 editor.IsValid
-                    ? "Your changes will be lost if you don't save them."
-                    : "These changes can’t be saved yet: " + editor.ValidationSummary)
+                    ? ShellText.SaveChangesLostDetail
+                    : ShellText.SaveChangesInvalidDetail(editor.ValidationSummary))
             .AskAsync(WorkspaceEditorDialogOwner);
         switch (answer)
         {
@@ -299,10 +302,12 @@ public sealed partial class MainWindow
         }
 
         var answer = await Confirmations.SaveChanges(
-                designer.IsNew ? "the new layout" : $"the layout “{designer.Name}”",
+                designer.IsNew
+                    ? ShellText.ConfirmSaveNewLayoutHeading
+                    : ShellText.ConfirmSaveLayoutHeading(designer.Name),
                 designer.CanSave
-                    ? "Your changes will be lost if you don't save them."
-                    : "These changes can’t be saved yet: " + designer.ValidationSummary)
+                    ? ShellText.SaveChangesLostDetail
+                    : ShellText.SaveChangesInvalidDetail(designer.ValidationSummary))
             .AskAsync(LayoutDesignerDialogOwner);
         switch (answer)
         {
@@ -365,12 +370,12 @@ public sealed partial class MainWindow
 
     /// <summary>The workspace being edited, by name, in the title band.</summary>
     private string WorkspaceEditorTitle() => ViewModel.WorkspaceEditor is { } editor
-        ? editor.IsNew ? "New Workspace" : string.IsNullOrWhiteSpace(editor.Name) ? "Workspace" : editor.Name.Trim()
-        : "Workspace";
+        ? editor.IsNew ? ShellText.EditorTitleNewWorkspace : string.IsNullOrWhiteSpace(editor.Name) ? ShellText.EditorTitleWorkspace : editor.Name.Trim()
+        : ShellText.EditorTitleWorkspace;
 
     private string LayoutDesignerTitle() => ViewModel.LayoutDesignerEditor is { } designer
-        ? designer.IsNew ? "New Layout" : string.IsNullOrWhiteSpace(designer.Name) ? "Layout" : designer.Name.Trim()
-        : "Layout Designer";
+        ? designer.IsNew ? ShellText.EditorTitleNewLayout : string.IsNullOrWhiteSpace(designer.Name) ? ShellText.EditorTitleLayout : designer.Name.Trim()
+        : ShellText.EditorTitleLayoutDesigner;
 
     private void RefreshWorkspaceEditorTitle()
     {

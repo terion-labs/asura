@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -110,7 +111,7 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
 
     public ConnectionSecretEditorViewModel CreateSecretEditor(SecretKind kind, SecretScope scope) =>
         new(_secretVault ?? throw FailureReason.Readable(new InvalidOperationException(
-                $"Asura can't reach {PlatformTerms.SecretStore}, so it can't store the credential. Try again later.")),
+                ConnectionsText.SecretStoreUnreachable(PlatformTerms.SecretStore))),
             scope, kind, $"{Name} {kind}");
 
     public ConnectionEditorViewModel Terminal { get; }
@@ -202,7 +203,7 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
         : TestDetail;
 
     /// <summary>One name for the action in every family.</summary>
-    public string TestLabel => IsTesting ? "Testing…" : "Test";
+    public string TestLabel => IsTesting ? ConnectionsText.TestingEllipsis : ConnectionsText.TestButton;
 
     /// <summary>
     /// What the Name field suggests, for the kind of connection being made:
@@ -210,14 +211,14 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
     /// </summary>
     public string NamePlaceholder => SelectedType switch
     {
-        { Family: SavedConnectionFamily.Files, FileKind: FileProviderKind.Local } => "Project files",
-        { Family: SavedConnectionFamily.Files } => "Shared files",
-        { Family: SavedConnectionFamily.Database } => "Production database",
-        { Family: SavedConnectionFamily.Kubernetes } => "Production cluster",
-        { GitRepository: true } => "Project repository",
-        { TerminalKind: ConnectionKind.Docker } => "Development container",
-        { TerminalKind: ConnectionKind.Local } => "Local shell",
-        _ => "Production server",
+        { Family: SavedConnectionFamily.Files, FileKind: FileProviderKind.Local } => ConnectionsText.NamePlaceholderProjectFiles,
+        { Family: SavedConnectionFamily.Files } => ConnectionsText.NamePlaceholderSharedFiles,
+        { Family: SavedConnectionFamily.Database } => ConnectionsText.NamePlaceholderProductionDatabase,
+        { Family: SavedConnectionFamily.Kubernetes } => ConnectionsText.NamePlaceholderProductionCluster,
+        { GitRepository: true } => ConnectionsText.NamePlaceholderProjectRepository,
+        { TerminalKind: ConnectionKind.Docker } => ConnectionsText.NamePlaceholderDevelopmentContainer,
+        { TerminalKind: ConnectionKind.Local } => ConnectionsText.NamePlaceholderLocalShell,
+        _ => ConnectionsText.NamePlaceholderProductionServer,
     };
 
     /// <summary>
@@ -244,7 +245,7 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
         _ => false,
     };
 
-    public string EditorTitle => IsEditing ? "Edit Connection" : "New Connection";
+    public string EditorTitle => IsEditing ? ConnectionsText.EditConnectionTitle : ConnectionsText.NewConnectionTitle;
 
     /// <summary>
     /// One name for whichever definition the dialog produces. Writing through
@@ -403,11 +404,11 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
         {
             options.AddRange(
             [
-                new(SavedConnectionFamily.Terminal, "Terminal", "Local", ConnectionKind.Local),
-                new(SavedConnectionFamily.Terminal, "Terminal", "SSH", ConnectionKind.Ssh),
-                new(SavedConnectionFamily.Terminal, "Terminal", "Docker", ConnectionKind.Docker),
-                new(SavedConnectionFamily.Terminal, "Terminal", "WSL", ConnectionKind.Wsl),
-                new(SavedConnectionFamily.Terminal, "Git", "Local repository", ConnectionKind.Local, GitRepository: true),
+                new(SavedConnectionFamily.Terminal, ConnectionsText.ConnectionFamilyTerminal, ConnectionsText.ConnectionTypeLocal, ConnectionKind.Local),
+                new(SavedConnectionFamily.Terminal, ConnectionsText.ConnectionFamilyTerminal, "SSH", ConnectionKind.Ssh),
+                new(SavedConnectionFamily.Terminal, ConnectionsText.ConnectionFamilyTerminal, "Docker", ConnectionKind.Docker),
+                new(SavedConnectionFamily.Terminal, ConnectionsText.ConnectionFamilyTerminal, "WSL", ConnectionKind.Wsl),
+                new(SavedConnectionFamily.Terminal, "Git", ConnectionsText.ConnectionTypeLocalRepository, ConnectionKind.Local, GitRepository: true),
                 new(SavedConnectionFamily.Terminal, "Git", "SSH", ConnectionKind.Ssh, GitRepository: true),
             ]);
         }
@@ -416,12 +417,12 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
         {
             options.AddRange(
             [
-                new(SavedConnectionFamily.Files, "Files", "Local folder", FileKind: FileProviderKind.Local),
-                new(SavedConnectionFamily.Files, "Files", "SFTP", FileKind: FileProviderKind.Sftp),
-                new(SavedConnectionFamily.Files, "Files", "FTP / FTPS", FileKind: FileProviderKind.Ftp),
-                new(SavedConnectionFamily.Files, "Files", "S3", FileKind: FileProviderKind.S3),
-                new(SavedConnectionFamily.Files, "Files", "SMB", FileKind: FileProviderKind.Smb),
-                new(SavedConnectionFamily.Files, "Files", "WebDAV", FileKind: FileProviderKind.WebDav),
+                new(SavedConnectionFamily.Files, ConnectionsText.ConnectionFamilyFiles, ConnectionsText.ConnectionTypeLocalFolder, FileKind: FileProviderKind.Local),
+                new(SavedConnectionFamily.Files, ConnectionsText.ConnectionFamilyFiles, "SFTP", FileKind: FileProviderKind.Sftp),
+                new(SavedConnectionFamily.Files, ConnectionsText.ConnectionFamilyFiles, "FTP / FTPS", FileKind: FileProviderKind.Ftp),
+                new(SavedConnectionFamily.Files, ConnectionsText.ConnectionFamilyFiles, "S3", FileKind: FileProviderKind.S3),
+                new(SavedConnectionFamily.Files, ConnectionsText.ConnectionFamilyFiles, "SMB", FileKind: FileProviderKind.Smb),
+                new(SavedConnectionFamily.Files, ConnectionsText.ConnectionFamilyFiles, "WebDAV", FileKind: FileProviderKind.WebDav),
             ]);
         }
 
@@ -430,14 +431,14 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
             options.AddRange(Database.Drivers.Select(driver =>
                 new UnifiedConnectionTypeOption(
                     SavedConnectionFamily.Database,
-                    "Database",
+                    ConnectionsText.ConnectionFamilyDatabase,
                     driver.DisplayName,
                     DatabaseDriverId: driver.Id)));
         }
 
         if (Kubernetes is not null && lockedFamily is null or SavedConnectionFamily.Kubernetes)
         {
-            options.Add(new(SavedConnectionFamily.Kubernetes, "Kubernetes", "Kubeconfig context"));
+            options.Add(new(SavedConnectionFamily.Kubernetes, "Kubernetes", ConnectionsText.ConnectionTypeKubeconfigContext));
         }
 
         return options.AsReadOnly();

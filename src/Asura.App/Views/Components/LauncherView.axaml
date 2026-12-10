@@ -3,6 +3,8 @@
     x:DataType="vm:MainWindowViewModel"
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
@@ -16,7 +18,7 @@
           Classes="SearchButton"
           HorizontalContentAlignment="Stretch"
           Click="OnShowCommandPaletteClick"
-          AutomationProperties.Name="Search commands, connections, screens, workspaces, and session history">
+          AutomationProperties.Name="{x:Static v:ShellText.LauncherSearchName}">
         <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
           <icons:SymbolIcon Symbol="Search" FontSize="{DynamicResource ShellIconSizeMd}" />
           <TextBlock
@@ -24,7 +26,7 @@
               VerticalAlignment="Center"
               Classes="Muted"
               FontSize="{DynamicResource ShellFontSize13}"
-              Text="Search…"
+              Text="{x:Static v:ShellText.LauncherSearchPrompt}"
               TextTrimming="CharacterEllipsis" />
           <Border Grid.Column="2" Classes="Keycap">
             <TextBlock Text="{Binding CommandPaletteShortcut}" />
@@ -37,8 +39,8 @@
           Classes="IconButton Large"
           Click="OnCloseClick"
           IsVisible="{Binding ShowCloseAction, ElementName=Root}"
-          ToolTip.Tip="Close launcher"
-          AutomationProperties.Name="Close new tab or session launcher">
+          ToolTip.Tip="{x:Static v:ShellText.LauncherCloseTooltip}"
+          AutomationProperties.Name="{x:Static v:ShellText.LauncherCloseName}">
         <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeSm}" />
       </Button>
     </Grid>
@@ -49,7 +51,7 @@
     <controls:SurfaceCard
         Grid.Row="1"
         IsVisible="{Binding Onboarding.IsVisible, FallbackValue=False}"
-        AutomationProperties.Name="Getting started">
+        AutomationProperties.Name="{x:Static v:ShellText.LauncherGettingStartedName}">
       <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
         <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
           <TextBlock Classes="Title3" Text="{Binding Onboarding.Title}" />
@@ -60,7 +62,7 @@
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
               <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                 <icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeMd}" />
-                <TextBlock Grid.Column="1" FontWeight="SemiBold" Text="Default terminal" />
+                <TextBlock Grid.Column="1" FontWeight="SemiBold" Text="{x:Static v:ShellText.LauncherDefaultTerminal}" />
               </Grid>
               <TextBlock Classes="Eyebrow" Text="{Binding Onboarding.LocalTerminalState}" />
               <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Onboarding.LocalTerminalDetail}" TextWrapping="Wrap" />
@@ -70,7 +72,7 @@
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
               <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                 <icons:SymbolIcon Symbol="Shield" FontSize="{DynamicResource ShellIconSizeMd}" />
-                <TextBlock Grid.Column="1" FontWeight="SemiBold" Text="Secure password storage" />
+                <TextBlock Grid.Column="1" FontWeight="SemiBold" Text="{x:Static v:ShellText.LauncherSecurePasswordStorage}" />
               </Grid>
               <TextBlock Classes="Eyebrow" Text="{Binding Onboarding.CredentialVaultState}" />
               <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Onboarding.CredentialVaultDetail}" TextWrapping="Wrap" />
@@ -86,9 +88,9 @@
               TextWrapping="Wrap"
               IsVisible="{Binding !Onboarding.IsBusy}"
               AutomationProperties.LiveSetting="Polite"
-              AutomationProperties.Name="Getting started status" />
+              AutomationProperties.Name="{x:Static v:ShellText.LauncherGettingStartedStatusName}" />
           <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-            <Button Classes="PrimaryButton" Click="OnFinishOnboardingClick" Content="Continue" />
+            <Button Classes="PrimaryButton" Click="OnFinishOnboardingClick" Content="{x:Static v:CommonText.Continue}" />
           </StackPanel>
         </Grid>
         <controls:StateOverlay
@@ -97,9 +99,9 @@
             IsVisible="{Binding Onboarding.IsBusy}" />
         <controls:StateOverlay
             Kind="Retry"
-            Heading="Setup check failed"
+            Heading="{x:Static v:ShellText.LauncherSetupCheckFailed}"
             Body="{Binding Onboarding.StatusMessage}"
-            ActionLabel="Retry"
+            ActionLabel="{x:Static v:CommonText.Retry}"
             ActionRequested="OnRetryOnboardingClick"
             FocusTarget="PrimaryAction"
             IsVisible="{Binding Onboarding.CanRetry, FallbackValue=False}" />
@@ -107,7 +109,7 @@
     </controls:SurfaceCard>
 
     <StackPanel Grid.Row="2" Spacing="{DynamicResource ShellSpaceSm}">
-      <TextBlock Classes="Headline" Text="Start something new" />
+      <TextBlock Classes="Headline" Text="{x:Static v:ShellText.LauncherStartSomethingNew}" />
       <controls:CardGridPanel MinItemWidth="150" Spacing="{DynamicResource ShellSpaceSm}">
         <!-- Each type by its one name and sentence, the ones the Add Panel
              chooser, the palette and Settings use. A tile is named by its
@@ -129,7 +131,7 @@
         ColumnDefinitions="Auto,*"
         ColumnSpacing="{DynamicResource ShellSpaceMd}">
       <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-        <TextBlock VerticalAlignment="Center" Classes="Headline" Text="Workspaces" />
+        <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:ShellText.LauncherWorkspacesHeading}" />
         <components:CountPill Value="{Binding Workspaces.Count}" />
       </StackPanel>
       <ScrollViewer
@@ -137,7 +139,7 @@
           HorizontalScrollBarVisibility="Auto"
           VerticalScrollBarVisibility="Disabled"
           IsVisible="{Binding HasWorkspaces}"
-          AutomationProperties.Name="Saved workspaces">
+          AutomationProperties.Name="{x:Static v:ShellText.LauncherSavedWorkspacesName}">
         <ItemsControl ItemsSource="{Binding Workspaces}">
           <ItemsControl.ItemsPanel><ItemsPanelTemplate><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}" /></ItemsPanelTemplate></ItemsControl.ItemsPanel>
           <ItemsControl.ItemTemplate>
@@ -159,19 +161,19 @@
           </ItemsControl.ItemTemplate>
         </ItemsControl>
       </ScrollViewer>
-      <TextBlock Grid.Column="1" VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasNoWorkspaces}" Text="No saved workspaces yet." />
+      <TextBlock Grid.Column="1" VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasNoWorkspaces}" Text="{x:Static v:ShellText.LauncherNoSavedWorkspaces}" />
     </Grid>
 
     <Grid Grid.Row="4" VerticalAlignment="Top" ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceLg}">
       <Grid RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
         <Grid ColumnDefinitions="*,Auto">
           <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-            <TextBlock VerticalAlignment="Center" Classes="Headline" Text="Saved connections" />
+            <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:ShellText.LauncherSavedConnectionsHeading}" />
             <components:CountPill Value="{Binding SavedConnectionShortcutCount}" />
           </StackPanel>
           <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceMd}">
-            <Button Classes="TextButton" Click="OnManageConnectionsClick" Content="Manage Connections…" AutomationProperties.Name="Manage Connections…" />
-            <Button Classes="TextButton" Click="OnAddConnectionClick" Content="Add Connection…" AutomationProperties.Name="Add Connection…" />
+            <Button Classes="TextButton" Click="OnManageConnectionsClick" Content="{x:Static v:ShellText.LauncherManageConnections}" AutomationProperties.Name="{x:Static v:ShellText.LauncherManageConnections}" />
+            <Button Classes="TextButton" Click="OnAddConnectionClick" Content="{x:Static v:ShellText.LauncherAddConnection}" AutomationProperties.Name="{x:Static v:ShellText.LauncherAddConnection}" />
           </StackPanel>
         </Grid>
         <controls:SurfaceCard Tone="Sunken" ClipsContent="True" Padding="0" Grid.Row="1" VerticalAlignment="Top" MaxHeight="420">
@@ -193,10 +195,10 @@
       <Grid Grid.Column="1" RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
         <Grid ColumnDefinitions="*,Auto">
           <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-            <TextBlock VerticalAlignment="Center" Classes="Headline" Text="Saved screens" />
+            <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:ShellText.LauncherSavedScreensHeading}" />
             <components:CountPill Value="{Binding Screens.Count}" />
           </StackPanel>
-          <Button Grid.Column="1" VerticalAlignment="Center" MinHeight="0" Padding="0" Classes="TextButton" Click="OnShowLayoutDesignerClick" Content="Layout Designer…" AutomationProperties.Name="Layout Designer…" />
+          <Button Grid.Column="1" VerticalAlignment="Center" MinHeight="0" Padding="0" Classes="TextButton" Click="OnShowLayoutDesignerClick" Content="{x:Static v:ShellText.LauncherLayoutDesigner}" AutomationProperties.Name="{x:Static v:ShellText.LauncherLayoutDesigner}" />
         </Grid>
         <controls:SurfaceCard Tone="Sunken" ClipsContent="True" Padding="0" Grid.Row="1" VerticalAlignment="Top" MaxHeight="420">
           <ScrollViewer HorizontalScrollBarVisibility="Disabled">
@@ -206,7 +208,7 @@
                   <Button
                       Classes="ListRow LauncherListRow"
                       Click="OnOpenScreenClick"
-                      AutomationProperties.Name="{Binding Name, StringFormat=Open saved screen {0} in a tab}">
+                      AutomationProperties.Name="{Binding Name, Converter={x:Static converters:ShellTextConverters.OpenSavedScreen}}">
                     <Grid Margin="{controls:Inset Horizontal=Md, Vertical=Sm}" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                       <Border
                           Width="44"
@@ -245,16 +247,16 @@
     <Grid Grid.Row="5" RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}" IsVisible="{Binding HasHistorySessions}">
       <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
         <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-          <TextBlock VerticalAlignment="Center" Classes="Headline" Text="History" />
+          <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:CommonText.History}" />
           <components:CountPill Value="{Binding HistoryResultCount}" />
         </StackPanel>
         <controls:SearchField
             x:Name="HistorySearchBox"
             Grid.Column="1"
-            PlaceholderText="Filter history"
-            ToolTip.Tip="Filter by title, source, kind, outcome, or session ID"
-            AutomationProperties.Name="Filter session history"
-            AutomationProperties.HelpText="Matches title, source, kind, outcome, or session ID."
+            PlaceholderText="{x:Static v:ShellText.LauncherHistoryFilterWatermark}"
+            ToolTip.Tip="{x:Static v:ShellText.LauncherHistoryFilterTooltip}"
+            AutomationProperties.Name="{x:Static v:ShellText.LauncherHistoryFilterName}"
+            AutomationProperties.HelpText="{x:Static v:ShellText.LauncherHistoryFilterHelp}"
             KeyDown="OnHistorySearchKeyDown"
             Text="{Binding HistorySearchQuery}" />
       </Grid>
@@ -275,7 +277,7 @@
                       Click="OnOpenRecentSessionClick"
                       IsEnabled="{Binding CanOpen}"
                       HorizontalContentAlignment="Stretch"
-                      AutomationProperties.Name="{Binding Title, StringFormat=Reopen session {0}}">
+                      AutomationProperties.Name="{Binding Title, Converter={x:Static converters:ShellTextConverters.ReopenSession}}">
                     <controls:ListItem
                         ContentPadding="{controls:Inset Horizontal=Md, Vertical=Sm}"
                         Title="{Binding Title}"
@@ -296,7 +298,7 @@
               Kind="NoResults"
               Margin="{controls:Inset Lg}"
               IsVisible="{Binding HasNoFilteredHistorySessions}"
-              Heading="No history results"
+              Heading="{x:Static v:ShellText.LauncherNoHistoryResults}"
               Body="{Binding HistorySearchEmptyState}" />
         </Panel>
       </controls:SurfaceCard>

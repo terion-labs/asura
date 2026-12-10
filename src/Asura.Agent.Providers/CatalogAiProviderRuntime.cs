@@ -134,7 +134,7 @@ public sealed class CatalogAiProviderRuntime :
                 return new AiProviderTestResult(
                     false,
                     "ai_provider_model_unavailable",
-                    "The endpoint is reachable, but the configured default model was not returned.",
+                    AgentText.ProviderDefaultModelNotReturned,
                     models,
                     AiProviderRuntimeErrorCode.ModelUnavailable);
             }
@@ -142,9 +142,7 @@ public sealed class CatalogAiProviderRuntime :
             return new AiProviderTestResult(
                 true,
                 "ai_provider_test_succeeded",
-                models.Count == 1
-                    ? $"Connected to {profile.Name}. 1 model is available."
-                    : $"Connected to {profile.Name}. {models.Count:N0} models are available.",
+                AgentText.ProviderConnectedModels(profile.Name, models.Count),
                 models);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
@@ -181,7 +179,7 @@ public sealed class CatalogAiProviderRuntime :
             return new AiProviderModelDiscoveryResult(
                 false,
                 "ai_provider_profile_unavailable",
-                "The selected AI-provider profile is unavailable.",
+                AgentText.ProviderSelectedProfileUnavailable,
                 []);
         }
 
@@ -247,7 +245,7 @@ public sealed class CatalogAiProviderRuntime :
             return new AiProviderModelDiscoveryResult(
                 false,
                 "ai_provider_model_discovery_failed",
-                "Models could not be loaded from this provider.",
+                AgentText.ProviderModelsNotLoaded,
                 []);
         }
     }
@@ -419,7 +417,7 @@ public sealed class CatalogAiProviderRuntime :
             return new AgentChatSendResult(
                 false,
                 "agent_chat_prompt_too_large",
-                "The prompt exceeds the chat input limit.");
+                AgentText.ProviderChatPromptTooLarge);
         }
 
         var profile = _catalog.Snapshot.AiProviderProfiles
@@ -430,7 +428,7 @@ public sealed class CatalogAiProviderRuntime :
             return new AgentChatSendResult(
                 false,
                 "agent_chat_provider_unavailable",
-                "Choose an enabled AI-provider profile.");
+                AgentText.RuntimeChooseProvider);
         }
 
         CancellationTokenSource turnCancellation;
@@ -444,7 +442,7 @@ public sealed class CatalogAiProviderRuntime :
                 return new AgentChatSendResult(
                     false,
                     "agent_chat_busy",
-                    "Wait for the current response or cancel it.");
+                    AgentText.ProviderChatBusy);
             }
 
             if (_chatSnapshot.ProviderId is { } currentProvider
@@ -454,7 +452,7 @@ public sealed class CatalogAiProviderRuntime :
                 return new AgentChatSendResult(
                     false,
                     "agent_chat_provider_changed",
-                    "Clear the current chat before switching providers.");
+                    AgentText.ProviderChatClearBeforeSwitching);
             }
 
             turnCancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
@@ -470,7 +468,7 @@ public sealed class CatalogAiProviderRuntime :
                         .Append(new AgentChatMessage(AgentChatMessageRole.User, prompt))
                         .ToArray()),
                 ProvisionalAssistantText = string.Empty,
-                Status = $"Waiting for {profile.Name}…",
+                Status = AgentText.ProviderChatWaiting(profile.Name),
             };
         }
 
@@ -527,7 +525,7 @@ public sealed class CatalogAiProviderRuntime :
                 sendResult = new AgentChatSendResult(
                     false,
                     "agent_chat_cancelled",
-                    "The chat response was canceled.");
+                    AgentText.ProviderChatResponseCanceled);
             }
             else
             {
@@ -541,11 +539,11 @@ public sealed class CatalogAiProviderRuntime :
                         providerId,
                         messages,
                         string.Empty,
-                        $"Ready · {profile.Name}");
+                        AgentText.ProviderChatReady(profile.Name));
                     sendResult = new AgentChatSendResult(
                         true,
                         "agent_chat_completed",
-                        "The response completed.");
+                        AgentText.ProviderChatResponseCompleted);
                 }
                 else
                 {
@@ -558,7 +556,7 @@ public sealed class CatalogAiProviderRuntime :
                         baseMessages,
                         string.Empty,
                         cancelled
-                            ? "Response canceled."
+                            ? AgentText.ProviderChatCanceledStatus
                             : FailureStatus(errorCode));
                     sendResult = new AgentChatSendResult(
                         false,
@@ -593,7 +591,7 @@ public sealed class CatalogAiProviderRuntime :
             {
                 State = AgentChatState.Cancelling,
                 ProvisionalAssistantText = string.Empty,
-                Status = "Canceling response…",
+                Status = AgentText.ProviderChatCancelingStatus,
             };
         }
 
@@ -696,12 +694,12 @@ public sealed class CatalogAiProviderRuntime :
                     profile.Id,
                     AiProviderRuntimeDiagnosticSeverity.Error,
                     "ai_provider_runtime_unavailable",
-                    "This AI-provider protocol is not implemented and will not be selected.")
+                    AgentText.ProviderProtocolNotImplemented)
                 : new AiProviderRuntimeDiagnostic(
                     profile.Id,
                     AiProviderRuntimeDiagnosticSeverity.Information,
                     "ai_provider_disabled",
-                    "This AI-provider profile is disabled and will not be selected."))
+                    AgentText.ProviderProfileDisabledNotSelected))
             .ToArray();
         lock (_gate)
         {
@@ -872,18 +870,18 @@ public sealed class CatalogAiProviderRuntime :
         null,
         [],
         string.Empty,
-        "Choose a provider to start a chat-only session.");
+        AgentText.ProviderChatChooseProvider);
 
     private static string FailureStatus(AgentTurnErrorCode? errorCode) => errorCode switch
     {
         AgentTurnErrorCode.LimitExceeded =>
-            "The response exceeded the native agent safety limits.",
+            AgentText.ProviderChatLimitExceeded,
         AgentTurnErrorCode.InvalidProviderStream =>
-            "The provider returned an invalid streaming response.",
+            AgentText.ProviderChatInvalidStream,
         AgentTurnErrorCode.ProviderFailure =>
-            "The provider request failed. Review its endpoint and credential.",
+            AgentText.ProviderChatRequestFailed,
         AgentTurnErrorCode.AlreadyRunning or AgentTurnErrorCode.ProviderOperationLimit =>
-            "The native agent is already processing a response.",
-        _ => "The native chat response could not be completed.",
+            AgentText.ProviderChatAlreadyRunning,
+        _ => AgentText.ProviderChatNotCompleted,
     };
 }

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -20,8 +21,7 @@ public sealed partial class FilePanelClient
             return Failure<long>(
                 FilePanelErrorCode.UnsupportedCapability,
                 "file_directory_transfer_unsupported",
-                "Folder transfer requires listing and reading at the source, "
-                + "plus directory creation and streaming writes at the destination.");
+                FilesText.TransferQueueFolderUnsupported);
         }
 
         if (IsDescendant(source, destination))
@@ -29,7 +29,7 @@ public sealed partial class FilePanelClient
             return Failure<long>(
                 FilePanelErrorCode.InvalidLocation,
                 "file_directory_destination_descendant",
-                "A folder cannot be transferred into one of its descendants.");
+                FilesText.TransferQueueIntoDescendant);
         }
 
         var plan = await BuildDirectoryTransferPlanAsync(
@@ -43,7 +43,7 @@ public sealed partial class FilePanelClient
             return FilePanelResult<long>.Failure(plan.Error!);
         }
 
-        ReportProgress(record, "Creating folders", 0, plan.Value!.TotalBytes);
+        ReportProgress(record, FilesText.TransferStageCreatingFolders, 0, plan.Value!.TotalBytes);
         foreach (var directory in plan.Value.Directories)
         {
             var create = await destinationProvider.CreateDirectoryAsync(
@@ -87,7 +87,7 @@ public sealed partial class FilePanelClient
         {
             ReportProgress(
                 record,
-                "Deleting source",
+                FilesText.TransferStageDeletingSource,
                 transferred,
                 plan.Value.TotalBytes);
             var delete = await sourceProvider.DeleteAsync(
@@ -102,7 +102,7 @@ public sealed partial class FilePanelClient
                 return Failure<long>(
                     FilePanelErrorCode.PartialTransfer,
                     "file_directory_move_source_delete_failed",
-                    "The destination was written, but the source folder could not be deleted safely.");
+                    FilesText.TransferQueueSourceFolderNotDeleted);
             }
         }
 
@@ -150,7 +150,7 @@ public sealed partial class FilePanelClient
                         return Failure<DirectoryTransferPlan>(
                             FilePanelErrorCode.LimitExceeded,
                             "file_directory_entry_limit_exceeded",
-                            "The folder contains too many entries for one queued transfer.");
+                            FilesText.TransferQueueFolderTooLarge);
                     }
 
                     var name = EntryName(entry.Location);
@@ -159,7 +159,7 @@ public sealed partial class FilePanelClient
                         return Failure<DirectoryTransferPlan>(
                             FilePanelErrorCode.InvalidLocation,
                             "file_directory_child_name_invalid",
-                            "A listed child does not expose a transferable name.");
+                            FilesText.TransferQueueNameless);
                     }
 
                     var childDestination = AppendChild(current.Destination, name);
@@ -175,7 +175,7 @@ public sealed partial class FilePanelClient
                         return Failure<DirectoryTransferPlan>(
                             FilePanelErrorCode.UnsupportedCapability,
                             "file_directory_entry_unsupported",
-                            "Folder transfer supports regular files and folders only.");
+                            FilesText.TransferQueueSpecialEntries);
                     }
 
                     totalBytes = checked(totalBytes + size);

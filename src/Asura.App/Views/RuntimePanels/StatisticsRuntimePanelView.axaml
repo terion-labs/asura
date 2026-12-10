@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.RuntimePanels.StatisticsRuntimePanelView"
     x:DataType="vm:StatisticsRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:tc="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -13,9 +15,9 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Statistics panel">
+    AutomationProperties.Name="{x:Static v:MonitorText.StatisticsPanelName}">
   <controls:PanelChrome
-      CloseLabel="Close Statistics panel"
+      CloseLabel="{x:Static v:MonitorText.CloseStatisticsPanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -44,12 +46,12 @@
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding StatusText}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Statistics state" />
+            AutomationProperties.Name="{x:Static v:MonitorText.StatisticsStateName}" />
         <Button
             Classes="IconButton"
             Command="{Binding RefreshCommand}"
-            ToolTip.Tip="Refresh statistics"
-            AutomationProperties.Name="Refresh statistics">
+            ToolTip.Tip="{x:Static v:MonitorText.RefreshStatistics}"
+            AutomationProperties.Name="{x:Static v:MonitorText.RefreshStatistics}">
           <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeMd}" />
         </Button>
       </StackPanel>
@@ -72,9 +74,9 @@
             Text="{Binding IssueMessage}"
             IsVisible="{Binding ShowStaleNotice, FallbackValue=False}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Statistics refresh status">
+            AutomationProperties.Name="{x:Static v:MonitorText.StatisticsRefreshStatusName}">
           <controls:Callout.Action>
-            <Button Classes="SecondaryButton" Command="{Binding RefreshCommand}" Content="Retry" AutomationProperties.Name="Retry statistics" />
+            <Button Classes="SecondaryButton" Command="{Binding RefreshCommand}" Content="{x:Static v:CommonText.Retry}" AutomationProperties.Name="{x:Static v:MonitorText.RetryStatisticsName}" />
           </controls:Callout.Action>
         </controls:Callout>
 
@@ -90,9 +92,9 @@
             <controls:CardGridPanel MinItemWidth="236" MaxColumns="2" Spacing="{DynamicResource ShellSpaceMd}">
               <controls:SurfaceCard Padding="{DynamicResource ShellCardPadding}">
                 <Grid RowDefinitions="Auto,Auto,Auto,108,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="Eyebrow" Text="CPU usage" />
+                  <TextBlock Classes="Eyebrow" Text="{x:Static v:MonitorText.CpuUsageHeading}" />
                   <TextBlock Grid.Row="1" FontSize="{DynamicResource ShellFontSize24}" FontWeight="SemiBold" Text="{Binding CpuText}" />
-                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Normalized across logical processors" TextWrapping="Wrap" />
+                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.CpuUsageDescription}" TextWrapping="Wrap" />
                   <controls:TimeSeriesChart
                       Grid.Row="3"
                       Margin="{controls:Inset Top=Md}"
@@ -106,18 +108,18 @@
                       LineBrush="{DynamicResource ShellChartSeries1Brush}"
                       AreaBrush="{DynamicResource ShellChartSeries1FillBrush}"
                       GridBrush="{DynamicResource ShellBorderBrush}"
-                      AutomationProperties.Name="CPU usage history over the last two minutes" />
+                      AutomationProperties.Name="{x:Static v:MonitorText.CpuHistoryName}" />
                   <Grid Grid.Row="4" ColumnDefinitions="*,Auto">
-                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Last 2 min" />
-                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Now" />
+                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartLastTwoMinutes}" />
+                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartNow}" />
                   </Grid>
                 </Grid>
               </controls:SurfaceCard>
               <controls:SurfaceCard Padding="{DynamicResource ShellCardPadding}">
                 <Grid RowDefinitions="Auto,Auto,Auto,108,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="Eyebrow" Text="Process memory" />
+                  <TextBlock Classes="Eyebrow" Text="{x:Static v:MonitorText.ProcessMemoryHeading}" />
                   <TextBlock Grid.Row="1" FontSize="{DynamicResource ShellFontSize24}" FontWeight="SemiBold" Text="{Binding MemoryText}" />
-                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Memory in use by the processes Asura can read" TextWrapping="Wrap" />
+                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ProcessMemoryDescription}" TextWrapping="Wrap" />
                   <controls:TimeSeriesChart
                       Grid.Row="3"
                       Margin="{controls:Inset Top=Md}"
@@ -130,18 +132,18 @@
                       LineBrush="{DynamicResource ShellChartSeries2Brush}"
                       AreaBrush="{DynamicResource ShellChartSeries2FillBrush}"
                       GridBrush="{DynamicResource ShellBorderBrush}"
-                      AutomationProperties.Name="Process memory history over the last two minutes" />
+                      AutomationProperties.Name="{x:Static v:MonitorText.ProcessMemoryHistoryName}" />
                   <Grid Grid.Row="4" ColumnDefinitions="*,Auto">
-                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Last 2 min" />
-                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Now" />
+                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartLastTwoMinutes}" />
+                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartNow}" />
                   </Grid>
                 </Grid>
               </controls:SurfaceCard>
               <controls:SurfaceCard Padding="{DynamicResource ShellCardPadding}">
                 <Grid RowDefinitions="Auto,Auto,Auto,108,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="Eyebrow" Text="Network receive" />
+                  <TextBlock Classes="Eyebrow" Text="{x:Static v:MonitorText.NetworkReceiveHeading}" />
                   <TextBlock Grid.Row="1" FontSize="{DynamicResource ShellFontSize24}" FontWeight="SemiBold" Text="{Binding NetworkReceivedText}" />
-                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Across non-loopback interfaces" TextWrapping="Wrap" />
+                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.NetworkAcrossInterfaces}" TextWrapping="Wrap" />
                   <controls:TimeSeriesChart
                       Grid.Row="3"
                       Margin="{controls:Inset Top=Md}"
@@ -154,18 +156,18 @@
                       LineBrush="{DynamicResource ShellChartSeries3Brush}"
                       AreaBrush="{DynamicResource ShellChartSeries3FillBrush}"
                       GridBrush="{DynamicResource ShellBorderBrush}"
-                      AutomationProperties.Name="Network receive history over the last two minutes" />
+                      AutomationProperties.Name="{x:Static v:MonitorText.NetworkReceiveHistoryName}" />
                   <Grid Grid.Row="4" ColumnDefinitions="*,Auto">
-                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Last 2 min" />
-                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Now" />
+                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartLastTwoMinutes}" />
+                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartNow}" />
                   </Grid>
                 </Grid>
               </controls:SurfaceCard>
               <controls:SurfaceCard Padding="{DynamicResource ShellCardPadding}">
                 <Grid RowDefinitions="Auto,Auto,Auto,108,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="Eyebrow" Text="Network send" />
+                  <TextBlock Classes="Eyebrow" Text="{x:Static v:MonitorText.NetworkSendHeading}" />
                   <TextBlock Grid.Row="1" FontSize="{DynamicResource ShellFontSize24}" FontWeight="SemiBold" Text="{Binding NetworkSentText}" />
-                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Across non-loopback interfaces" TextWrapping="Wrap" />
+                  <TextBlock Grid.Row="2" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.NetworkAcrossInterfaces}" TextWrapping="Wrap" />
                   <controls:TimeSeriesChart
                       Grid.Row="3"
                       Margin="{controls:Inset Top=Md}"
@@ -178,10 +180,10 @@
                       LineBrush="{DynamicResource ShellChartSeries4Brush}"
                       AreaBrush="{DynamicResource ShellChartSeries4FillBrush}"
                       GridBrush="{DynamicResource ShellBorderBrush}"
-                      AutomationProperties.Name="Network send history over the last two minutes" />
+                      AutomationProperties.Name="{x:Static v:MonitorText.NetworkSendHistoryName}" />
                   <Grid Grid.Row="4" ColumnDefinitions="*,Auto">
-                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Last 2 min" />
-                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Now" />
+                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartLastTwoMinutes}" />
+                    <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:MonitorText.ChartNow}" />
                   </Grid>
                 </Grid>
               </controls:SurfaceCard>
@@ -190,16 +192,16 @@
             <controls:CardGridPanel MinItemWidth="236" MaxColumns="2" Spacing="{DynamicResource ShellSpaceMd}">
               <controls:SurfaceCard Padding="{DynamicResource ShellCardPadding}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="Eyebrow" Text="Running processes" />
+                  <TextBlock Classes="Eyebrow" Text="{x:Static v:MonitorText.RunningProcessesLabel}" />
                   <TextBlock FontSize="{DynamicResource ShellFontSize20}" FontWeight="SemiBold" Text="{Binding ProcessCountText}" TextWrapping="Wrap" />
                   <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ProcessDetailText}" TextWrapping="Wrap" />
                 </StackPanel>
               </controls:SurfaceCard>
               <controls:SurfaceCard Padding="{DynamicResource ShellCardPadding}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="Eyebrow" Text="Host uptime" />
+                  <TextBlock Classes="Eyebrow" Text="{x:Static v:MonitorText.HostUptimeLabel}" />
                   <TextBlock FontSize="{DynamicResource ShellFontSize20}" FontWeight="SemiBold" Text="{Binding UptimeText}" />
-                  <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ProcessorCountText, StringFormat={}{0} logical processors}" TextWrapping="Wrap" />
+                  <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ProcessorCountText, Converter={x:Static tc:FilesEtcTextConverters.LogicalProcessorCount}}" TextWrapping="Wrap" />
                 </StackPanel>
               </controls:SurfaceCard>
             </controls:CardGridPanel>
@@ -210,11 +212,11 @@
         <controls:StateOverlay
             Grid.Row="1"
             Kind="Loading"
-            Heading="Waiting for first sample…"
-            Body="Collecting resource statistics…"
+            Heading="{x:Static v:MonitorText.WaitingForFirstSample}"
+            Body="{x:Static v:MonitorText.CollectingStatistics}"
             IsVisible="{Binding ShowLoading, FallbackValue=False}"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Statistics loading" />
+            AutomationProperties.Name="{x:Static v:MonitorText.StatisticsLoadingName}" />
 
         <!-- The failure's own reason, not a generic line: what went wrong
              and what to do is the message the panel was given. -->
@@ -224,21 +226,21 @@
             Glyph="ErrorCircle"
             Heading="{Binding IssueTitle, TargetNullValue='Statistics unavailable', FallbackValue='Statistics unavailable'}"
             Body="{Binding IssueMessage}"
-            ActionLabel="Retry"
+            ActionLabel="{x:Static v:CommonText.Retry}"
             ActionCommand="{Binding RefreshCommand}"
             Background="{DynamicResource ShellSurfaceBrush}"
             IsVisible="{Binding ShowTerminalError, FallbackValue=False}"
             AutomationProperties.LiveSetting="Assertive"
-            AutomationProperties.Name="Statistics unavailable" />
+            AutomationProperties.Name="{x:Static v:MonitorText.StatisticsUnavailableName}" />
 
         <controls:StateOverlay
             Grid.Row="1"
             Kind="Empty"
             Glyph="DataArea"
-            Heading="Statistics stopped"
-            Body="This panel stopped before its first sample. Open a new Statistics panel to start again."
+            Heading="{x:Static v:MonitorText.StatisticsStopped}"
+            Body="{x:Static v:MonitorText.StatisticsStoppedBody}"
             IsVisible="{Binding ShowUnavailable, FallbackValue=False}"
-            AutomationProperties.Name="Statistics stopped" />
+            AutomationProperties.Name="{x:Static v:MonitorText.StatisticsStopped}" />
     </Grid>
   </controls:PanelChrome>
 </UserControl>

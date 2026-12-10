@@ -22,7 +22,7 @@ public sealed partial class MainWindow
     /// </summary>
     internal Task<bool> ConfirmDiscardPendingEditsForQuitAsync() =>
         DataContext is MainWindowViewModel
-            ? CloseCoordinator.ConfirmDiscardPendingEditsAsync("Asura quits")
+            ? CloseCoordinator.ConfirmDiscardPendingEditsAsync(isQuitting: true)
             : Task.FromResult(true);
 
     /// <summary>Closes this window for a quit that was confirmed once for all.</summary>

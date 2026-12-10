@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -69,8 +70,8 @@ internal sealed partial class HostUserspaceVpnTransport
         }
 
         return string.IsNullOrEmpty(previous) || string.Equals(previous, tailnet, StringComparison.Ordinal)
-            ? $"Signed in to tailnet “{tailnet}”."
-            : $"Signed in to tailnet “{tailnet}”, not “{previous}”, which this route used before.";
+            ? ConnectionsText.NetworkTailscaleSignedIn(tailnet)
+            : ConnectionsText.NetworkTailscaleSignedInDifferent(tailnet, previous);
     }
 
     private string TailnetRecordPath(NetworkConnectionId connectionId)

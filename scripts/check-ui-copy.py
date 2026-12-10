@@ -42,6 +42,14 @@ Monitor", "Stats", and "Database Viewer"). The vocabulary rule reads AXAML
 and the desktop app's C# (src/Asura.App), and skips exception messages,
 which name invariants for developers rather than speak to people.
 
+* The vocabulary: every message in src/Asura.Core/Vocabulary/*.resx (the
+  English files), each plural and select branch on its own, with
+  placeholders treated like interpolation holes. A reference to a message is
+  read as the message's text in the place it is used, so the rules that
+  depend on the place (title case for a button label) still apply:
+  "{x:Static v:GitText.StashButton}" in AXAML, and "GitText.StashButton" or
+  "GitText.FileCount(n)" in C#.
+
 True exceptions go in scripts/ui-copy-allowlist.txt, one per line:
 
     rule | path glob | text | reason
@@ -60,6 +68,7 @@ import os
 from pathlib import Path
 import re
 import sys
+from xml.etree import ElementTree
 import xml.parsers.expat
 
 
@@ -304,6 +313,139 @@ def check(item: UiString) -> list[Finding]:
     return found
 
 
+# --- Vocabulary -------------------------------------------------------------
+
+VOCABULARY_DIRECTORY = "src/Asura.Core/Vocabulary"
+XAML_REFERENCE = re.compile(r"^\{x:Static\s+\w+:(\w+)Text\.(\w+)\}$")
+CSHARP_REFERENCE = re.compile(r"(?<![\w.])([A-Z]\w*)Text\.([A-Z]\w*)\b")
+RESX_ENTRY = re.compile(r'<data\s+name="([^"]+)"')
+MAXIMUM_VARIANTS = 64
+
+Vocabulary = dict[str, dict[str, str]]
+
+
+def read_vocabulary(root: Path) -> tuple[Vocabulary, list[UiString]]:
+    """The English messages by area and key, and every branch of each as a string to check."""
+    messages: Vocabulary = {}
+    strings: list[UiString] = []
+    directory = root / VOCABULARY_DIRECTORY
+    if not directory.is_dir():
+        return messages, strings
+    for file in sorted(directory.glob("*.resx")):
+        if "." in file.stem:
+            continue  # A translation, such as Git.ru.resx.
+        relative = file.relative_to(root).as_posix()
+        source = file.read_text(encoding="utf-8-sig")
+        lines = {match.group(1): source.count("\n", 0, match.start()) + 1 for match in RESX_ENTRY.finditer(source)}
+        area = messages.setdefault(file.stem, {})
+        for data in ElementTree.fromstring(source.encode("utf-8")).findall("data"):
+            key = data.get("name", "")
+            value = data.findtext("value") or ""
+            area[key] = value
+            for variant in message_variants(value):
+                if variant.replace(HOLE, " ").strip():
+                    strings.append(UiString(relative, lines.get(key, 1), variant, f"vocabulary {file.stem}.{key}"))
+    return messages, strings
+
+
+def message_variants(message: str) -> list[str]:
+    """What a message can read as: one string per combination of plural and select branches."""
+    try:
+        return _message_branch(message, 0, False)[0]
+    except (IndexError, ValueError):
+        return [message]
+
+
+def _message_branch(text: str, i: int, in_plural: bool) -> tuple[list[str], int]:
+    variants = [""]
+
+    def append(piece: str) -> None:
+        variants[:] = [variant + piece for variant in variants]
+
+    while i < len(text) and text[i] != "}":
+        c = text[i]
+        following = text[i + 1] if i + 1 < len(text) else ""
+        if c == "'" and following == "'":
+            append("'")
+            i += 2
+        elif c == "'" and (following in "{}" or (in_plural and following == "#")):
+            end = text.find("'", i + 1)
+            end = len(text) if end < 0 else end
+            append(text[i + 1:end])
+            i = end + 1
+        elif c == "#" and in_plural:
+            append(HOLE)
+            i += 1
+        elif c == "{":
+            end = i + 1
+            while text[end] not in ",}":
+                end += 1
+            if text[end] == "}":
+                append(HOLE)
+                i = end + 1
+                continue
+            kind_end = end + 1
+            while text[kind_end] not in ",}":
+                kind_end += 1
+            kind = text[end + 1:kind_end].strip()
+            if text[kind_end] == "}":
+                append(HOLE)
+                i = kind_end + 1
+                continue
+            i = kind_end + 1
+            branches: list[str] = []
+            while True:
+                while text[i].isspace():
+                    i += 1
+                if text[i] == "}":
+                    i += 1
+                    break
+                i = text.index("{", i)
+                inner, i = _message_branch(text, i + 1, kind == "plural")
+                i += 1
+                branches.extend(inner)
+            variants[:] = [variant + branch for variant in variants for branch in branches][:MAXIMUM_VARIANTS]
+        else:
+            append(c)
+            i += 1
+    return variants, i
+
+
+def _referenced(vocabulary: Vocabulary | None, area: str, key: str) -> str | None:
+    """The text a reference shows, with the last branch of each plural and select."""
+    if not vocabulary or key not in vocabulary.get(area, {}):
+        return None
+    return message_variants(vocabulary[area][key])[-1]
+
+
+def inline_vocabulary(source: str, vocabulary: Vocabulary) -> str:
+    """C# with each vocabulary reference written as the string literal it stands for.
+
+    "GitText.StashButton" and "GitText.FileCount(count)" become literals in
+    place, so the literal reader sees the text where it is used. Line numbers
+    are kept: a call that spans lines leaves its line breaks behind the literal.
+    """
+    _, blanked = scan_csharp(source)
+    edits: list[tuple[int, int, str]] = []
+    covered = 0
+    for match in CSHARP_REFERENCE.finditer(blanked):
+        if match.start() < covered:
+            continue
+        text = _referenced(vocabulary, match.group(1), match.group(2))
+        if text is None:
+            continue
+        end = match.end()
+        call = re.compile(r"\s*\(").match(blanked, end)
+        if call:
+            end = _closer(blanked, call.end() - 1) + 1
+        escaped = text.replace("\\", "\\\\").replace("\"", "\\\"").replace("\r", "").replace("\n", "\\n")
+        edits.append((match.start(), end, f'"{escaped}"' + "\n" * source.count("\n", match.start(), end)))
+        covered = end
+    for start, end, replacement in reversed(edits):
+        source = source[:start] + replacement + source[end:]
+    return source
+
+
 # --- AXAML ------------------------------------------------------------------
 
 XAML_ATTRIBUTES = {
@@ -352,15 +494,16 @@ def _xaml_context(element: dict, attribute: str, stack: list[dict]) -> tuple[str
     return label, False
 
 
-def _xaml_value(value: str) -> str | None:
+def _xaml_value(value: str, vocabulary: Vocabulary | None = None) -> str | None:
     if value.startswith("{}"):
         return value[2:]
     if value.startswith("{"):
-        return None
+        reference = XAML_REFERENCE.match(value.strip())
+        return _referenced(vocabulary, reference.group(1), reference.group(2)) if reference else None
     return value
 
 
-def axaml_strings(path: str, source: bytes) -> list[UiString]:
+def axaml_strings(path: str, source: bytes, vocabulary: Vocabulary | None = None) -> list[UiString]:
     parser = xml.parsers.expat.ParserCreate()
     parser.buffer_text = True
     stack: list[dict] = []
@@ -393,7 +536,7 @@ def axaml_strings(path: str, source: bytes) -> list[UiString]:
         for attribute, raw in attributes.items():
             if attribute not in XAML_ATTRIBUTES:
                 continue
-            value = _xaml_value(raw)
+            value = _xaml_value(raw, vocabulary)
             if value is None:
                 continue
             match = re.compile(rb"\s" + re.escape(attribute.encode()) + rb"\s*=").search(source, offset)
@@ -945,7 +1088,14 @@ def _property_extents(blanked: str, names: set[str]) -> list[tuple[int, int, str
     return extents
 
 
-def csharp_strings(path: str, source: str, title_properties: set[str] | frozenset[str] = frozenset()) -> list[UiString]:
+def csharp_strings(
+    path: str,
+    source: str,
+    title_properties: set[str] | frozenset[str] = frozenset(),
+    vocabulary: Vocabulary | None = None,
+) -> list[UiString]:
+    if vocabulary:
+        source = inline_vocabulary(source, vocabulary)
     literals, blanked = scan_csharp(source)
     label_bodies = _property_extents(blanked, set(title_properties)) if title_properties else []
     pop_ups, pop_up_methods = pop_up_extents(blanked)
@@ -1089,7 +1239,13 @@ def _under(relative: str, prefix: str) -> bool:
     return relative == prefix or relative.startswith(prefix + "/")
 
 
-def lint(root: Path, files: list[str], allowlist: list[AllowEntry]) -> list[Finding]:
+def lint(
+    root: Path,
+    files: list[str],
+    allowlist: list[AllowEntry],
+    prefixes: list[str] | tuple[str, ...] = (),
+    excludes: list[str] | tuple[str, ...] = (),
+) -> list[Finding]:
     findings = []
     # Every view's bindings, not only the linted files': a view model's label
     # is a button label because some view, anywhere, binds it as one.
@@ -1097,14 +1253,21 @@ def lint(root: Path, files: list[str], allowlist: list[AllowEntry]) -> list[Find
     for relative in source_files(root, ["src"], []):
         if relative.endswith(".axaml"):
             title_properties |= axaml_title_bindings((root / relative).read_bytes())
+    vocabulary, messages = read_vocabulary(root)
     for relative in files:
         data = (root / relative).read_bytes()
         if relative.endswith(".axaml"):
-            strings = axaml_strings(relative, data)
+            strings = axaml_strings(relative, data, vocabulary)
         else:
-            strings = csharp_strings(relative, data.decode("utf-8-sig"), title_properties)
+            strings = csharp_strings(relative, data.decode("utf-8-sig"), title_properties, vocabulary)
         for item in strings:
             findings.extend(f for f in check(item) if not any(e.allows(f) for e in allowlist))
+    for item in messages:
+        if prefixes and not any(_under(item.path, prefix) for prefix in prefixes):
+            continue
+        if any(_under(item.path, prefix) for prefix in excludes):
+            continue
+        findings.extend(f for f in check(item) if not any(e.allows(f) for e in allowlist))
     return findings
 
 
@@ -1120,7 +1283,7 @@ def main(argv: list[str] | None = None) -> int:
     arguments = parser.parse_args(argv)
 
     files = source_files(arguments.root, arguments.paths, arguments.exclude)
-    findings = lint(arguments.root, files, read_allowlist(arguments.allowlist))
+    findings = lint(arguments.root, files, read_allowlist(arguments.allowlist), arguments.paths, arguments.exclude)
     if not arguments.summary:
         for finding in findings:
             print(finding.render())

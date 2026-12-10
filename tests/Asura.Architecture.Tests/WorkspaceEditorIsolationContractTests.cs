@@ -1,4 +1,5 @@
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.Architecture.Tests;
@@ -192,7 +193,10 @@ public sealed class WorkspaceEditorIsolationContractTests
         // Isolation is read from the list and changed in the editor, beside the
         // mounts and image it governs: flipping it restarts a running workspace,
         // which is not something a list row should do on one click.
-        var chip = FindAccessibleElement(root, "{Binding Name, StringFormat={}{0} is isolated}");
+        var chip = FindAccessibleElement(
+            root,
+            "{Binding Name, Converter={x:Static converters:SettingsTextConverters.IsolatedWorkspace}}");
+        Assert.Equal("Build is isolated", SettingsText.WorkspacesIsolatedWorkspaceAccessibleName("Build"));
         Assert.Equal("{Binding IsIsolated}", AttributeValue(chip, "IsVisible"));
         Assert.DoesNotContain(
             root.Descendants(),
@@ -235,9 +239,12 @@ public sealed class WorkspaceEditorIsolationContractTests
         var editorHandler = File.ReadAllText(Path.Combine(views, "MainWindow.axaml.cs"));
 
         Assert.Contains(
-            "The workspace restarts to apply the new isolation settings.",
+            "Detail = ShellText.ConfirmWorkspaceRestartDetail,",
             confirmation,
             StringComparison.Ordinal);
+        Assert.Equal(
+            "The workspace restarts to apply the new isolation settings.",
+            ShellText.ConfirmWorkspaceRestartDetail);
         Assert.Contains(
             "Confirmations.WorkspaceIsolationRestart(",
             editorHandler,
@@ -257,7 +264,7 @@ public sealed class WorkspaceEditorIsolationContractTests
                 StringComparison.Ordinal));
 
     private static XDocument LoadWorkspaceEditor() =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -265,7 +272,7 @@ public sealed class WorkspaceEditorIsolationContractTests
             "WorkspaceEditorView.axaml"));
 
     private static XDocument LoadSettings() =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

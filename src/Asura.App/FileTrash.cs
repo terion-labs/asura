@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Runtime.InteropServices;
 using System.Runtime.Versioning;
 using System.Text;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -102,13 +103,13 @@ public static class FileTrash
         if (item.TrashedPath is not { } trashed)
         {
             throw new IOException(
-                $"The Trash didn't say where “{Path.GetFileName(item.OriginalPath)}” went.");
+                FilesText.TrashLostItem(Path.GetFileName(item.OriginalPath)));
         }
 
         if (File.Exists(item.OriginalPath) || Directory.Exists(item.OriginalPath))
         {
             throw new IOException(
-                $"An item named “{Path.GetFileName(item.OriginalPath)}” is already in that folder.");
+                FilesText.RestoreNameTaken(Path.GetFileName(item.OriginalPath)));
         }
 
         if (Directory.Exists(trashed))
@@ -122,7 +123,7 @@ public static class FileTrash
         else
         {
             throw new IOException(
-                $"“{Path.GetFileName(item.OriginalPath)}” is no longer in the Trash.");
+                FilesText.NoLongerInTrash(Path.GetFileName(item.OriginalPath)));
         }
     }
 }
@@ -238,7 +239,7 @@ internal sealed class FreedesktopFileTrash : IFileTrash
             if ((mode & OthersWrite) != 0)
             {
                 throw new TrashUnavailableException(
-                    "Other people on this computer can change the Trash, so nothing was moved to it.");
+                    FilesText.TrashWritableByOthers);
             }
 
             if ((mode & OthersAccess) == 0)
@@ -253,7 +254,7 @@ internal sealed class FreedesktopFileTrash : IFileTrash
             catch (UnauthorizedAccessException exception)
             {
                 throw new TrashUnavailableException(
-                    "The Trash belongs to another user, so nothing was moved to it.",
+                    FilesText.TrashOwnedByOther,
                     exception);
             }
         }
@@ -280,11 +281,11 @@ internal sealed class FreedesktopFileTrash : IFileTrash
         throw error switch
         {
             ErrorCrossDevice => new IOException(
-                $"“{name}” is on a different disk than the Trash, so it wasn't moved. Delete it instead."),
+                FilesText.TrashOtherDisk(name)),
             ErrorPermission or ErrorAccess => new UnauthorizedAccessException(
-                $"“{name}” couldn't be moved to the Trash. Check its permissions, then try again."),
+                FilesText.TrashPermissionDenied(name)),
             _ => new IOException(
-                $"“{name}” couldn't be moved to the Trash. Try again.",
+                FilesText.TrashMoveFailed(name),
                 error),
         };
     }
@@ -344,7 +345,7 @@ internal sealed class FreedesktopFileTrash : IFileTrash
             }
         }
 
-        throw new IOException($"The Trash has no free name for “{fileName}”.");
+        throw new IOException(FilesText.TrashNoFreeName(fileName));
     }
 
     /// <summary>The path as the info file records it: each segment URL-escaped.</summary>

@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -27,7 +28,7 @@ public sealed class InMemorySecretVault : ISecretVault
             SecretVaultCapabilities.All,
             "memory",
             "memory_only",
-            "Credentials are available only for the current process and will not survive restart.");
+            SettingsText.VaultMemoryOnlyStatus);
     }
 
     public SecretVaultAvailability Availability { get; }

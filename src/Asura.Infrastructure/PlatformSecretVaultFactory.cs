@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -21,7 +22,7 @@ public static class PlatformSecretVaultFactory
                 SecretVaultPlatform.Linux => CreateLinux(options),
                 _ => new UnavailableSecretVault(
                     "platform_not_supported",
-                    "Asura can't store passwords and keys on this operating system.",
+                    SettingsText.VaultPlatformUnsupported,
                     accessPolicy: options.AccessPolicy),
             };
 
@@ -54,7 +55,7 @@ public static class PlatformSecretVaultFactory
         {
             return new UnavailableSecretVault(
                 "macos_keychain_unavailable",
-                $"Asura couldn't open {PlatformTerms.SecretStoreFor(HostOperatingSystem.MacOS)}. Restart Asura, then try again.",
+                SettingsText.VaultOpenFailed(PlatformTerms.SecretStoreFor(HostOperatingSystem.MacOS)),
                 "macos-keychain",
                 accessPolicy);
         }
@@ -66,7 +67,7 @@ public static class PlatformSecretVaultFactory
         {
             return new UnavailableSecretVault(
                 "windows_dpapi_wrong_platform",
-                $"{PlatformTerms.SecretStoreFor(HostOperatingSystem.Windows)} is available only on Windows.",
+                SettingsText.VaultWindowsOnly(PlatformTerms.SecretStoreFor(HostOperatingSystem.Windows)),
                 "windows-dpapi",
                 options.AccessPolicy);
         }
@@ -84,7 +85,7 @@ public static class PlatformSecretVaultFactory
         {
             return new UnavailableSecretVault(
                 "linux_secret_service_tool_missing",
-                $"To store passwords in {PlatformTerms.SecretStoreFor(HostOperatingSystem.Linux)}, install the secret-tool command from libsecret, then restart Asura.",
+                SettingsText.VaultInstallSecretTool(PlatformTerms.SecretStoreFor(HostOperatingSystem.Linux)),
                 "linux-secret-service",
                 options.AccessPolicy);
         }

@@ -46,7 +46,7 @@ public sealed class UnsupportedConnectionParameterException : ArgumentException
         ArgumentNullException.ThrowIfNull(engine);
         ArgumentNullException.ThrowIfNull(parameters);
         return parameters.Count == 0
-            ? $"This build's {engine} driver can't use a parameter in the URL. Write the connection out as keyword=value pairs instead."
+            ? ConnectionsText.UnsupportedUrlParameterUnnamed(engine)
             : ConnectionsText.UnsupportedUrlParameters(engine, ListText.Join(parameters), parameters.Count);
     }
 }

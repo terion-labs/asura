@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -25,15 +26,15 @@ public static class GitDiffShortcuts
 
     public static KeyStroke NextMatch { get; } = new("ENTER");
 
-    public static string PreviousChangeTip { get; } = KeySequenceDisplay.WithShortcut("Previous Change", PreviousChange);
+    public static string PreviousChangeTip { get; } = KeySequenceDisplay.WithShortcut(GitText.DiffPreviousChangeName, PreviousChange);
 
-    public static string NextChangeTip { get; } = KeySequenceDisplay.WithShortcut("Next Change", NextChange);
+    public static string NextChangeTip { get; } = KeySequenceDisplay.WithShortcut(GitText.DiffNextChangeName, NextChange);
 
-    public static string PreviousFileTip { get; } = KeySequenceDisplay.WithShortcut("Previous File", PreviousFile);
+    public static string PreviousFileTip { get; } = KeySequenceDisplay.WithShortcut(GitText.DiffPreviousFileName, PreviousFile);
 
-    public static string NextFileTip { get; } = KeySequenceDisplay.WithShortcut("Next File", NextFile);
+    public static string NextFileTip { get; } = KeySequenceDisplay.WithShortcut(GitText.DiffNextFileName, NextFile);
 
-    public static string PreviousMatchTip { get; } = KeySequenceDisplay.WithShortcut("Previous Match", PreviousMatch);
+    public static string PreviousMatchTip { get; } = KeySequenceDisplay.WithShortcut(GitText.DiffPreviousMatchName, PreviousMatch);
 
-    public static string NextMatchTip { get; } = KeySequenceDisplay.WithShortcut("Next Match", NextMatch);
+    public static string NextMatchTip { get; } = KeySequenceDisplay.WithShortcut(GitText.DiffNextMatchName, NextMatch);
 }

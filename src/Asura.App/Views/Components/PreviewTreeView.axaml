@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.PreviewTreeView"
     x:DataType="vm:PreviewTreeViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -74,16 +75,16 @@
             x:Name="PreviousPageButton"
             Classes="IconButton"
             Command="{Binding Paging.Previous, FallbackValue={x:Null}}"
-            ToolTip.Tip="Previous page"
-            AutomationProperties.Name="Previous archive page">
+            ToolTip.Tip="{x:Static v:FilesText.PreviousPageTooltip}"
+            AutomationProperties.Name="{x:Static v:FilesText.PreviousArchivePageName}">
           <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
         <Button
             x:Name="NextPageButton"
             Classes="IconButton"
             Command="{Binding Paging.Next, FallbackValue={x:Null}}"
-            ToolTip.Tip="Next page"
-            AutomationProperties.Name="Next archive page">
+            ToolTip.Tip="{x:Static v:FilesText.NextPageTooltip}"
+            AutomationProperties.Name="{x:Static v:FilesText.NextArchivePageName}">
           <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeSm}" />
         </Button>
       </StackPanel>

@@ -5,6 +5,7 @@ using System.Security.Authentication;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentFTP;
 using FluentFTP.Exceptions;
 
@@ -29,7 +30,7 @@ internal sealed class FluentFtpSessionFactory(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.AuthenticationFailed,
-                "The FTP credential is incompatible with the configured control-channel encoding.");
+                FilesText.FtpSessionCredentialEncoding);
         }
 
         var config = CreateConfig(options);
@@ -51,7 +52,7 @@ internal sealed class FluentFtpSessionFactory(
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.AuthenticationFailed,
-                    "FTP authentication failed.");
+                    FilesText.FtpSessionAuthenticationFailed);
             }
 
             var requiresTls = options.TransportSecurity != FtpTransportSecurity.Plaintext;
@@ -59,7 +60,7 @@ internal sealed class FluentFtpSessionFactory(
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.SecureTransportUnavailable,
-                    "The FTP server did not establish the required TLS transport.");
+                    FilesText.FtpSessionNoTls);
             }
 
             var snapshot = new FtpConnectionSnapshot(
@@ -158,7 +159,7 @@ internal sealed class FluentFtpSessionFactory(
                 ? new OperationCanceledException(cancellationToken)
                 : new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.AuthenticationFailed,
-                    "The FTP credential could not be resolved.");
+                    FilesText.FtpSessionCredentialUnresolved);
         }
 
         using var material = ((SecretVaultResult<SecretMaterial>.Success)result).Value;
@@ -329,7 +330,7 @@ internal sealed class FluentFtpSessionFactory(
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.LimitExceeded,
-                        "The FTP server cannot efficiently satisfy the requested range offset.");
+                        FilesText.FtpSessionRangeOffset);
                 }
 
                 var remoteOffset = supportsRestart ? offset : 0;
@@ -381,7 +382,7 @@ internal sealed class FluentFtpSessionFactory(
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.AlreadyExists,
-                        "The FTP folder could not be created.");
+                        FilesText.FtpSessionCreateFolderFailed);
                 }
             }
             catch (Exception exception) when (ShouldMap(exception))
@@ -426,7 +427,7 @@ internal sealed class FluentFtpSessionFactory(
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.IoFailure,
-                    "The FTP server refused to remove the empty folder.");
+                    FilesText.FtpSessionRemoveFolderRefused);
             }
             catch (Exception exception) when (ShouldMap(exception))
             {
@@ -455,23 +456,23 @@ internal sealed class FluentFtpSessionFactory(
 
         internal static RemoteFileSessionException MapException(Exception exception) => exception switch
         {
-            FtpAuthenticationException => Error(RemoteFileSessionErrorCode.AuthenticationFailed, "FTP authentication failed."),
-            FtpInvalidCertificateException => Error(RemoteFileSessionErrorCode.CertificateRejected, "The FTPS certificate was rejected."),
-            AuthenticationException => Error(RemoteFileSessionErrorCode.CertificateRejected, "The FTPS handshake failed."),
-            FtpSecurityNotAvailableException => Error(RemoteFileSessionErrorCode.SecureTransportUnavailable, "The FTP server does not support the required TLS mode."),
-            FtpMissingObjectException => Error(RemoteFileSessionErrorCode.NotFound, "The FTP path was not found."),
+            FtpAuthenticationException => Error(RemoteFileSessionErrorCode.AuthenticationFailed, FilesText.FtpSessionAuthenticationFailed),
+            FtpInvalidCertificateException => Error(RemoteFileSessionErrorCode.CertificateRejected, FilesText.FtpSessionCertificateRejected),
+            AuthenticationException => Error(RemoteFileSessionErrorCode.CertificateRejected, FilesText.FtpSessionHandshakeFailed),
+            FtpSecurityNotAvailableException => Error(RemoteFileSessionErrorCode.SecureTransportUnavailable, FilesText.FtpSessionTlsModeUnsupported),
+            FtpMissingObjectException => Error(RemoteFileSessionErrorCode.NotFound, FilesText.FtpSessionPathNotFound),
             FtpCommandException command when command.CompletionCode.StartsWith("530", StringComparison.Ordinal) =>
-                Error(RemoteFileSessionErrorCode.AuthenticationFailed, "The FTP server rejected authentication."),
+                Error(RemoteFileSessionErrorCode.AuthenticationFailed, FilesText.FtpSessionAuthenticationRejected),
             FtpCommandException command when command.CompletionCode.StartsWith("550", StringComparison.Ordinal) =>
-                Error(RemoteFileSessionErrorCode.IoFailure, "The FTP server ambiguously rejected the file operation."),
+                Error(RemoteFileSessionErrorCode.IoFailure, FilesText.FtpSessionAmbiguousRejection),
             FtpCommandException command when command.CompletionCode.StartsWith('4') =>
-                Error(RemoteFileSessionErrorCode.Transient, "The FTP server temporarily rejected the operation.", true),
-            TimeoutException => Error(RemoteFileSessionErrorCode.Transient, "The FTP operation timed out.", true),
-            SocketException => Error(RemoteFileSessionErrorCode.Transient, "The FTP network connection failed.", true),
-            IOException => Error(RemoteFileSessionErrorCode.Transient, "The FTP stream failed.", true),
-            NotSupportedException => Error(RemoteFileSessionErrorCode.Unsupported, "The FTP server does not support the operation."),
-            FtpException => Error(RemoteFileSessionErrorCode.IoFailure, "The FTP server rejected the operation."),
-            _ => Error(RemoteFileSessionErrorCode.IoFailure, "The FTP adapter failed."),
+                Error(RemoteFileSessionErrorCode.Transient, FilesText.FtpSessionTemporaryRejection, true),
+            TimeoutException => Error(RemoteFileSessionErrorCode.Transient, FilesText.FtpSessionTimedOut, true),
+            SocketException => Error(RemoteFileSessionErrorCode.Transient, FilesText.FtpSessionNetworkFailed, true),
+            IOException => Error(RemoteFileSessionErrorCode.Transient, FilesText.FtpSessionStreamFailed, true),
+            NotSupportedException => Error(RemoteFileSessionErrorCode.Unsupported, FilesText.FtpSessionUnsupported),
+            FtpException => Error(RemoteFileSessionErrorCode.IoFailure, FilesText.FtpSessionRejected),
+            _ => Error(RemoteFileSessionErrorCode.IoFailure, FilesText.FtpSessionAdapterFailed),
         };
 
         private static RemoteFileEntry SyntheticDirectory(string path)
@@ -503,7 +504,7 @@ internal sealed class FluentFtpSessionFactory(
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.LimitExceeded,
-                        "The FTP folder exceeds the bounded metadata-scan limit.");
+                        FilesText.FtpSessionScanLimit);
                 }
 
                 if (string.Equals(entry.Name, name, StringComparison.Ordinal))

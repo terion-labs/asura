@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -121,7 +122,7 @@ internal sealed class RuntimeTabDragController(
             new DragGhostPayload(
                 Symbol.WindowConsole,
                 candidate.Payload.Title,
-                "Move tab"),
+                ShellText.TabDragGhostAction),
             e.GetPosition(window));
         Update(e, activeDrag);
     }
@@ -297,7 +298,7 @@ internal sealed class RuntimeTabDragController(
         catch (Exception exception) when (
             exception is InvalidOperationException or IOException)
         {
-            viewModel.SetError("The tab couldn’t be moved there. Try again.");
+            viewModel.SetError(ShellText.TabMoveFailed);
         }
     }
 

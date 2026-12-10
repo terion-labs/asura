@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -56,8 +57,8 @@ public sealed class WorkspaceIsolationMountEditorViewModel : ObservableObject
     }
 
     public string RemoveAccessibleName => string.IsNullOrWhiteSpace(GuestPath)
-        ? "Remove host mount"
-        : $"Remove host mount at {GuestPath}";
+        ? WorkspacesText.MountRemoveAccessibleName
+        : WorkspacesText.MountRemoveAtAccessibleName(GuestPath);
 
     internal WorkspaceIsolationMountDefinition Build() => new(
         HostPath.Trim(),

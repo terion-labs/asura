@@ -1,6 +1,7 @@
 using System.Collections.Concurrent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -37,7 +38,7 @@ public sealed class ContainerRelayIsolationProvider : IWorkspaceConnectionServic
         CMD ["sleep", "infinity"]
         """;
 
-    public WorkspaceIsolationProviderDescriptor Descriptor { get; } = new(new("container-relay"), "Container relay",
+    public WorkspaceIsolationProviderDescriptor Descriptor { get; } = new(new("container-relay"), WorkspacesText.IsolationProviderContainerRelay,
         WorkspaceIsolationCapability.DedicatedNetworkNamespace | WorkspaceIsolationCapability.StructuredProcessExecution);
 
     public async ValueTask<WorkspaceIsolationResult<WorkspaceIsolationBinding>> PrepareAsync(

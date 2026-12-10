@@ -1,6 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -23,14 +24,14 @@ public sealed partial class GitRepositoryClient
 
         if (progress.Request is null)
         {
-            return Failure<GitFlowPendingFinish?>(GitErrorCode.InvalidResponse, "The saved Git Flow finish request is invalid.");
+            return Failure<GitFlowPendingFinish?>(GitErrorCode.InvalidResponse, GitText.ClientFlowRequestInvalid);
         }
 
         var total = progress.Request.Kind == GitFlowBranchKind.Feature ? 3 : 6;
         if (progress.Request.Action != GitFlowAction.Finish || progress.CompletedSteps < 0 || progress.CompletedSteps > total
             || progress.SourceSha is not { Length: 40 or 64 } || !progress.SourceSha.All(char.IsAsciiHexDigit))
         {
-            return Failure<GitFlowPendingFinish?>(GitErrorCode.InvalidResponse, "The saved Git Flow finish plan is invalid.");
+            return Failure<GitFlowPendingFinish?>(GitErrorCode.InvalidResponse, GitText.ClientFlowPlanInvalid);
         }
 
         return new GitResult<GitFlowPendingFinish?>.Success(new(progress.Request, progress.CompletedSteps, total, progress.SourceSha));
@@ -61,7 +62,7 @@ public sealed partial class GitRepositoryClient
         }
         catch (JsonException)
         {
-            return Failure<GitFlowProgress?>(GitErrorCode.InvalidResponse, "The saved Git Flow finish plan could not be read.");
+            return Failure<GitFlowProgress?>(GitErrorCode.InvalidResponse, GitText.ClientFlowPlanUnreadable);
         }
     }
 

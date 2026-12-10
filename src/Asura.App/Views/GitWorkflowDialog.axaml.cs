@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -192,11 +193,11 @@ public sealed partial class GitWorkflowDialog : DialogWindow
 
         var button = new Button
         {
-            Content = "Choose…",
+            Content = CommonText.ChooseEllipsis,
             VerticalAlignment = Avalonia.Layout.VerticalAlignment.Stretch,
         };
         button.Classes.Add("SecondaryButton");
-        AutomationProperties.SetName(button, $"Choose {field.Label}");
+        AutomationProperties.SetName(button, GitText.WorkflowChooseFieldName(field.Label));
         button.Click += async (_, _) =>
         {
             if (await choose(this, text.Text ?? "", ReadValues()) is { } chosen)
@@ -265,7 +266,7 @@ public sealed partial class GitWorkflowDialog : DialogWindow
         var missing = _inputs.FirstOrDefault(input =>
             input.Field.Required && string.IsNullOrWhiteSpace(values[input.Field.Key]));
         var error = missing.Field is { } field
-            ? new GitWorkflowFieldError(field.Key, "Enter a value to continue.")
+            ? new GitWorkflowFieldError(field.Key, GitText.WorkflowValueRequired)
             : _form?.Validate?.Invoke(values);
         if (error is null)
         {

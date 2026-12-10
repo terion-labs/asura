@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -15,7 +16,7 @@ public sealed partial class GitRuntimePanelViewModel
 
     public string? ReviewedRebaseHead { get; private set; }
     private CancellationTokenSource? _comparisonCancellation;
-    public string ComparisonLabel => _comparisonBase is null ? "" : $"Comparing {_comparisonBase} → {_comparisonTarget ?? "local changes"}";
+    public string ComparisonLabel => _comparisonBase is null ? "" : GitText.ComparisonLabel(_comparisonBase, _comparisonTarget ?? GitText.ComparisonLocalChanges);
 
     public async Task<GitFlowSettings?> ReadGitFlowSettingsAsync()
     {
@@ -31,7 +32,7 @@ public sealed partial class GitRuntimePanelViewModel
             {
                 return success.Value;
             }
-            PresentFailure(((GitResult<GitFlowSettings>.Failure)result).Error, "Couldn't read Git Flow settings");
+            PresentFailure(((GitResult<GitFlowSettings>.Failure)result).Error, GitText.IssueReadGitFlowSettings);
             return null;
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { return null; }
@@ -52,7 +53,7 @@ public sealed partial class GitRuntimePanelViewModel
             var head = await _client.ReadWorkingSetAsync(repository, _generation, cancellation.Token);
             if (head is GitResult<GitWorkingSet>.Failure headFailure)
             {
-                PresentFailure(headFailure.Error, "Couldn't read rebase HEAD");
+                PresentFailure(headFailure.Error, GitText.IssueReadRebaseHead);
                 return [];
             }
             var reviewedHead = ((GitResult<GitWorkingSet>.Success)head).Value.Head.CommitSha;
@@ -64,13 +65,13 @@ public sealed partial class GitRuntimePanelViewModel
                 new GitHistoryQuery(AllRefs: false, Revision: baseRevision + ".." + reviewedHead), 0, 1000, cancellation.Token);
             if (result is GitResult<GitCommitPage>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't read rebase range");
+                PresentFailure(failure.Error, GitText.IssueReadRebaseRange);
                 return [];
             }
             var page = ((GitResult<GitCommitPage>.Success)result).Value;
             if (page.HasMore || page.Commits.Any(commit => commit.ParentShas.Count > 1))
             {
-                PresentFailure(new GitError(GitErrorCode.Unsupported, "Choose up to 1,000 commits with no merge commits among them. To rebase merge commits, run the rebase in Terminal.", Retryable: false), "Can't prepare rebase");
+                PresentFailure(new GitError(GitErrorCode.Unsupported, GitText.RebaseRangeUnsupported, Retryable: false), GitText.IssuePrepareRebase);
                 return [];
             }
             var entries = new List<GitRebaseEntry>();
@@ -79,7 +80,7 @@ public sealed partial class GitRuntimePanelViewModel
                 var detailResult = await _client.ReadCommitDetailAsync(repository, commit.Sha, cancellation.Token);
                 if (detailResult is GitResult<GitCommitDetail>.Failure detailFailure)
                 {
-                    PresentFailure(detailFailure.Error, "Couldn't read rebase commit message");
+                    PresentFailure(detailFailure.Error, GitText.IssueReadRebaseMessage);
                     return [];
                 }
                 var detail = ((GitResult<GitCommitDetail>.Success)detailResult).Value;
@@ -96,7 +97,7 @@ public sealed partial class GitRuntimePanelViewModel
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested) { return []; }
         catch (ArgumentException exception)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RebaseRange), "Couldn't plan rebase");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RebaseRange), GitText.IssuePlanRebase);
             return [];
         }
         finally
@@ -134,7 +135,7 @@ public sealed partial class GitRuntimePanelViewModel
             }
             if (result is GitResult<GitComparison>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't compare revisions");
+                PresentFailure(failure.Error, GitText.IssueCompareRevisions);
                 return;
             }
             var comparison = ((GitResult<GitComparison>.Success)result).Value;
@@ -169,7 +170,7 @@ public sealed partial class GitRuntimePanelViewModel
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested) { }
         catch (ArgumentException exception)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Comparison), "Couldn't compare revisions");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Comparison), GitText.IssueCompareRevisions);
         }
         finally
         {

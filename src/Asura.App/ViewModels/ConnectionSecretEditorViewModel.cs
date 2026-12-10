@@ -1,6 +1,7 @@
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -48,19 +49,19 @@ public sealed class ConnectionSecretEditorViewModel(
     }
 
     public string StorageHint => vault.Availability.CanPersist
-        ? $"Saved credentials stay in {PlatformTerms.SecretStore} if you cancel the connection. Manage them in Settings › Security & Secrets, or in the workspace’s settings when the connection belongs to one."
+        ? ConnectionsText.ConnectionCredentialStorageHint(PlatformTerms.SecretStore)
         : vault.Availability.Message;
 
-    public string Title => kind == SecretKind.PrivateKey ? "Add Private Key" : "Add Credential";
+    public string Title => kind == SecretKind.PrivateKey ? ConnectionsText.AddPrivateKeyTitle : ConnectionsText.AddCredentialTitle;
 
     public bool IsMultiline => kind is SecretKind.PrivateKey or SecretKind.Other;
 
     public string ValueHint => kind switch
     {
-        SecretKind.PrivateKey => "Paste the complete private key, including its BEGIN and END lines.",
-        SecretKind.Other => "For S3, enter JSON with accessKeyId, secretAccessKey, and optional sessionToken.",
-        SecretKind.Passphrase => "Enter the passphrase that unlocks the private key.",
-        _ => "Enter the password for this connection.",
+        SecretKind.PrivateKey => ConnectionsText.PrivateKeyValueHint,
+        SecretKind.Other => ConnectionsText.S3CredentialValueHint,
+        SecretKind.Passphrase => ConnectionsText.PassphraseValueHint,
+        _ => ConnectionsText.PasswordValueHint,
     };
 
     public async Task<SecretMetadata?> SaveAsync(CancellationToken cancellationToken)
@@ -73,7 +74,7 @@ public sealed class ConnectionSecretEditorViewModel(
         Error = string.Empty;
         if (string.IsNullOrWhiteSpace(Label) || string.IsNullOrEmpty(Value))
         {
-            Error = "Enter a label and a credential value.";
+            Error = ConnectionsText.CredentialLabelAndValueRequired;
             return null;
         }
 
@@ -100,7 +101,7 @@ public sealed class ConnectionSecretEditorViewModel(
         catch (Exception)
         {
             // Provider exceptions can include input values; only show a fixed message.
-            Error = $"Asura couldn't save the credential. Check that {PlatformTerms.SecretStore} is unlocked, then try again.";
+            Error = ConnectionsText.CredentialSaveFailed(PlatformTerms.SecretStore);
             return null;
         }
         finally

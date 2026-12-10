@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -44,7 +45,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested WebDAV list page is too large.");
+                FilesText.WebDavProviderPageTooLarge);
         }
 
         var resolved = ResolveLocation(request.Location, appendDirectorySlash: true);
@@ -60,7 +61,7 @@ public sealed partial class WebDavFileProvider
             {
                 return Failure<FilePage>(
                     FileProviderErrorCode.InvalidLocation,
-                    "The WebDAV continuation token is invalid for this collection.");
+                    FilesText.WebDavProviderContinuationInvalid);
             }
 
             return FileProviderResult<FilePage>.Success(PageFromSnapshot(
@@ -86,21 +87,21 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.NotFound,
-                "The WebDAV collection did not describe itself.");
+                FilesText.WebDavProviderNoSelfDescription);
         }
 
         if (self.Kind != FileEntryKind.Directory)
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.NotDirectory,
-                "The WebDAV location is not a collection.");
+                FilesText.WebDavProviderNotCollection);
         }
 
         if (request.Location.Version is { } expected && self.Version != expected)
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The requested WebDAV collection version is stale.");
+                FilesText.WebDavProviderCollectionVersionStale);
         }
 
         var children = resourceEntries
@@ -112,7 +113,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FilePage>(
                 FileProviderErrorCode.LimitExceeded,
-                $"The WebDAV collection contains more than {MaximumListedEntries} bounded entries.");
+                FilesText.WebDavProviderTooManyEntries(MaximumListedEntries.ToString(CultureInfo.InvariantCulture)));
         }
 
         return FileProviderResult<FilePage>.Success(
@@ -144,14 +145,14 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.NotFound,
-                "The WebDAV resource was not found in its property response.");
+                FilesText.WebDavProviderResourceMissing);
         }
 
         if (location.Version is { } expected && entry.Version != expected)
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The requested WebDAV resource version is stale.");
+                FilesText.WebDavProviderResourceVersionStale);
         }
 
         return FileProviderResult<FileEntry>.Success(entry with
@@ -223,7 +224,7 @@ public sealed partial class WebDavFileProvider
                 {
                     return Failure<IReadOnlyList<FileEntry>>(
                         FileProviderErrorCode.LimitExceeded,
-                        "The WebDAV property response contains too many entries.");
+                        FilesText.WebDavProviderResponseTooManyEntries);
                 }
             }
         }
@@ -253,7 +254,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<ParsedPropertyEntry>(
                 FileProviderErrorCode.IoFailure,
-                "A WebDAV property response omitted its href.");
+                FilesText.WebDavProviderNoHref);
         }
 
         var successfulProperty = responseElement
@@ -289,7 +290,7 @@ public sealed partial class WebDavFileProvider
             {
                 return Failure<ParsedPropertyEntry>(
                     FileProviderErrorCode.IoFailure,
-                    "A WebDAV file returned an invalid content length.");
+                    FilesText.WebDavProviderInvalidLength);
             }
 
             size = parsedSize;
@@ -320,7 +321,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FilePath>(
                 FileProviderErrorCode.InvalidLocation,
-                "A WebDAV response href escaped the configured origin.");
+                FilesText.WebDavProviderHrefOrigin);
         }
 
         var basePath = _options.BaseUri.AbsolutePath;
@@ -329,7 +330,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<FilePath>(
                 FileProviderErrorCode.OutsideRoot,
-                "A WebDAV response href escaped the configured base path.");
+                FilesText.WebDavProviderHrefBasePath);
         }
 
         var relative = resourcePath[basePath.Length..].TrimEnd('/');
@@ -349,7 +350,7 @@ public sealed partial class WebDavFileProvider
             {
                 return Failure<FilePath>(
                     FileProviderErrorCode.InvalidName,
-                    "A WebDAV href contains a name that cannot be represented safely.");
+                    FilesText.WebDavProviderUnsafeName);
             }
         }
 
@@ -379,7 +380,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<byte[]>(
                 FileProviderErrorCode.LimitExceeded,
-                "The WebDAV property response exceeds the configured bound.");
+                FilesText.WebDavProviderResponseTooLarge);
         }
 
         await using var source = await response.Content
@@ -399,7 +400,7 @@ public sealed partial class WebDavFileProvider
         {
             return Failure<byte[]>(
                 FileProviderErrorCode.LimitExceeded,
-                "The WebDAV property response exceeds the configured bound.");
+                FilesText.WebDavProviderResponseTooLarge);
         }
 
         return FileProviderResult<byte[]>.Success(destination.ToArray());

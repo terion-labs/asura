@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -14,47 +15,47 @@ internal static class AgentPolicyPresentation
     public static string CapabilityName(AgentCapability capability) =>
         capability switch
         {
-            AgentCapability.TerminalRead => "Terminal read",
-            AgentCapability.RunCommands => "Run commands",
-            AgentCapability.EditFiles => "Edit files",
-            AgentCapability.ReadFiles => "Read files",
-            AgentCapability.Search => "Search",
-            AgentCapability.GitData => "Git data",
+            AgentCapability.TerminalRead => AgentText.CapabilityTerminalRead,
+            AgentCapability.RunCommands => AgentText.CapabilityRunCommands,
+            AgentCapability.EditFiles => AgentText.CapabilityEditFiles,
+            AgentCapability.ReadFiles => AgentText.CapabilityReadFiles,
+            AgentCapability.Search => AgentText.CapabilitySearch,
+            AgentCapability.GitData => AgentText.CapabilityGitData,
             AgentCapability.Git => "Git",
-            AgentCapability.WebFetch => "Web search and fetch",
+            AgentCapability.WebFetch => AgentText.CapabilityWebFetch,
             AgentCapability.Docker => "Docker",
-            AgentCapability.DestructiveTerminalActions => "Destructive terminal actions",
-            AgentCapability.BrowserNavigation => "Browser navigation",
-            AgentCapability.BrowserData => "Browser data",
-            AgentCapability.ProcessControl => "Process control",
-            AgentCapability.McpTools => "MCP tools",
-            AgentCapability.SecretUse => "Secret use",
-            AgentCapability.BrowserInteraction => "Browser interaction",
-            AgentCapability.BrowserScripting => "Browser scripting",
-            AgentCapability.BrowserDiagnostics => "Browser diagnostics",
-            AgentCapability.DatabaseRead => "Database read",
-            AgentCapability.DatabaseWrite => "Database write",
-            AgentCapability.DockerData => "Docker data",
-            AgentCapability.KubernetesData => "Kubernetes data",
-            AgentCapability.KubernetesExec => "Kubernetes pod commands",
-            AgentCapability.KubernetesControl => "Kubernetes changes",
-            AgentCapability.SystemData => "System data",
-            AgentCapability.ProcessData => "Process data",
-            AgentCapability.ArtifactTransfer => "Artifact transfer",
-            AgentCapability.WorkspaceLayout => "Workspace layout",
-            AgentCapability.DesktopData => "Desktop app data",
-            AgentCapability.DesktopInteraction => "Desktop app interaction",
-            AgentCapability.DesktopControl => "Desktop app control",
+            AgentCapability.DestructiveTerminalActions => AgentText.CapabilityDestructiveTerminalActions,
+            AgentCapability.BrowserNavigation => AgentText.CapabilityBrowserNavigation,
+            AgentCapability.BrowserData => AgentText.CapabilityBrowserData,
+            AgentCapability.ProcessControl => AgentText.CapabilityProcessControl,
+            AgentCapability.McpTools => AgentText.CapabilityMcpTools,
+            AgentCapability.SecretUse => AgentText.CapabilitySecretUse,
+            AgentCapability.BrowserInteraction => AgentText.CapabilityBrowserInteraction,
+            AgentCapability.BrowserScripting => AgentText.CapabilityBrowserScripting,
+            AgentCapability.BrowserDiagnostics => AgentText.CapabilityBrowserDiagnostics,
+            AgentCapability.DatabaseRead => AgentText.CapabilityDatabaseRead,
+            AgentCapability.DatabaseWrite => AgentText.CapabilityDatabaseWrite,
+            AgentCapability.DockerData => AgentText.CapabilityDockerData,
+            AgentCapability.KubernetesData => AgentText.CapabilityKubernetesData,
+            AgentCapability.KubernetesExec => AgentText.CapabilityKubernetesExec,
+            AgentCapability.KubernetesControl => AgentText.CapabilityKubernetesControl,
+            AgentCapability.SystemData => AgentText.CapabilitySystemData,
+            AgentCapability.ProcessData => AgentText.CapabilityProcessData,
+            AgentCapability.ArtifactTransfer => AgentText.CapabilityArtifactTransfer,
+            AgentCapability.WorkspaceLayout => AgentText.CapabilityWorkspaceLayout,
+            AgentCapability.DesktopData => AgentText.CapabilityDesktopData,
+            AgentCapability.DesktopInteraction => AgentText.CapabilityDesktopInteraction,
+            AgentCapability.DesktopControl => AgentText.CapabilityDesktopControl,
             _ => throw new ArgumentOutOfRangeException(nameof(capability)),
         };
 
     public static string PermissionName(AgentPermission permission) =>
         permission switch
         {
-            AgentPermission.Off => "Off",
-            AgentPermission.Ask => "Ask",
-            AgentPermission.Auto => "Auto",
-            AgentPermission.Yolo => "Full access",
+            AgentPermission.Off => AgentText.PermissionOff,
+            AgentPermission.Ask => AgentText.PermissionAsk,
+            AgentPermission.Auto => AgentText.PermissionAuto,
+            AgentPermission.Yolo => AgentText.PolicyModeFullAccess,
             _ => throw new ArgumentOutOfRangeException(nameof(permission)),
         };
 
@@ -72,13 +73,13 @@ internal static class AgentPolicyPresentation
     public static string OutcomeName(AuditOutcome outcome) =>
         outcome switch
         {
-            AuditOutcome.Requested => "Requested",
-            AuditOutcome.Approved => "Approved",
-            AuditOutcome.Started => "Started",
-            AuditOutcome.Succeeded => "Succeeded",
-            AuditOutcome.Denied => "Denied",
-            AuditOutcome.Failed => "Failed",
-            AuditOutcome.Cancelled => "Canceled",
+            AuditOutcome.Requested => AgentText.AuditOutcomeRequested,
+            AuditOutcome.Approved => AgentText.AuditOutcomeApproved,
+            AuditOutcome.Started => AgentText.AuditOutcomeStarted,
+            AuditOutcome.Succeeded => AgentText.AuditOutcomeSucceeded,
+            AuditOutcome.Denied => AgentText.AuditOutcomeDenied,
+            AuditOutcome.Failed => AgentText.AuditOutcomeFailed,
+            AuditOutcome.Cancelled => CommonText.Canceled,
             _ => throw new ArgumentOutOfRangeException(nameof(outcome)),
         };
 
@@ -86,9 +87,9 @@ internal static class AgentPolicyPresentation
     public static string AuthorizationSourceName(AgentAuthorizationSource source) =>
         source switch
         {
-            AgentAuthorizationSource.AutoPolicy => "Allowed automatically",
-            AgentAuthorizationSource.YoloPolicy => "Allowed by full access",
-            AgentAuthorizationSource.HumanApproval => "Approved by you",
+            AgentAuthorizationSource.AutoPolicy => AgentText.AuthorizedByAutoPolicy,
+            AgentAuthorizationSource.YoloPolicy => AgentText.AuthorizedByYoloPolicy,
+            AgentAuthorizationSource.HumanApproval => AgentText.AuthorizedByHumanApproval,
             _ => throw new ArgumentOutOfRangeException(nameof(source)),
         };
 
@@ -99,29 +100,29 @@ internal static class AgentPolicyPresentation
     public static string ErrorName(AgentAuthorizationErrorCode code) =>
         code switch
         {
-            AgentAuthorizationErrorCode.InvalidRequest => "The request couldn't be read",
-            AgentAuthorizationErrorCode.RunNotFound => "The conversation had ended",
-            AgentAuthorizationErrorCode.RunAlreadyRegistered => "The conversation was started twice",
-            AgentAuthorizationErrorCode.RunCancelled => "The conversation was stopped",
-            AgentAuthorizationErrorCode.RunSuspended => "The conversation was paused",
-            AgentAuthorizationErrorCode.RunActorMismatch => "The request came from another conversation",
-            AgentAuthorizationErrorCode.TargetOutsideRunScope => "It was outside what the agent can use",
-            AgentAuthorizationErrorCode.YoloConfirmationRequired => "Full access wasn't confirmed",
-            AgentAuthorizationErrorCode.CapacityExceeded => "Too many actions were waiting",
-            AgentAuthorizationErrorCode.DuplicateAction => "The same action was already requested",
-            AgentAuthorizationErrorCode.UnknownTool => "The agent asked for a tool Asura doesn't have",
-            AgentAuthorizationErrorCode.PolicyDenied => "The agent's permissions don't allow it",
-            AgentAuthorizationErrorCode.ApprovalDenied => "You denied it",
-            AgentAuthorizationErrorCode.ApprovalActorMismatch => "The answer came from outside this conversation",
-            AgentAuthorizationErrorCode.ApprovalNotFound => "The approval was no longer waiting",
-            AgentAuthorizationErrorCode.ApprovalExpired => "The approval expired",
-            AgentAuthorizationErrorCode.AuthorizationNotFound => "Its permission was no longer available",
-            AgentAuthorizationErrorCode.AuthorizationExpired => "Its permission expired",
-            AgentAuthorizationErrorCode.AuthorizationMismatch => "The action changed after it was allowed",
-            AgentAuthorizationErrorCode.PolicyChanged => "The agent's permissions changed before it ran",
-            AgentAuthorizationErrorCode.AuditUnavailable => "Asura couldn't record it",
-            AgentAuthorizationErrorCode.AlreadyCompleted => "It repeated an action that had already finished",
-            AgentAuthorizationErrorCode.Cancelled => "It was canceled",
+            AgentAuthorizationErrorCode.InvalidRequest => AgentText.AuthorizationErrorInvalidRequest,
+            AgentAuthorizationErrorCode.RunNotFound => AgentText.AuthorizationErrorRunNotFound,
+            AgentAuthorizationErrorCode.RunAlreadyRegistered => AgentText.AuthorizationErrorRunAlreadyRegistered,
+            AgentAuthorizationErrorCode.RunCancelled => AgentText.AuthorizationErrorRunCancelled,
+            AgentAuthorizationErrorCode.RunSuspended => AgentText.AuthorizationErrorRunSuspended,
+            AgentAuthorizationErrorCode.RunActorMismatch => AgentText.AuthorizationErrorRunActorMismatch,
+            AgentAuthorizationErrorCode.TargetOutsideRunScope => AgentText.AuthorizationErrorTargetOutsideRunScope,
+            AgentAuthorizationErrorCode.YoloConfirmationRequired => AgentText.AuthorizationErrorYoloConfirmationRequired,
+            AgentAuthorizationErrorCode.CapacityExceeded => AgentText.AuthorizationErrorCapacityExceeded,
+            AgentAuthorizationErrorCode.DuplicateAction => AgentText.AuthorizationErrorDuplicateAction,
+            AgentAuthorizationErrorCode.UnknownTool => AgentText.AuthorizationErrorUnknownTool,
+            AgentAuthorizationErrorCode.PolicyDenied => AgentText.AuthorizationErrorPolicyDenied,
+            AgentAuthorizationErrorCode.ApprovalDenied => AgentText.AuthorizationErrorApprovalDenied,
+            AgentAuthorizationErrorCode.ApprovalActorMismatch => AgentText.AuthorizationErrorApprovalActorMismatch,
+            AgentAuthorizationErrorCode.ApprovalNotFound => AgentText.AuthorizationErrorApprovalNotFound,
+            AgentAuthorizationErrorCode.ApprovalExpired => AgentText.AuthorizationErrorApprovalExpired,
+            AgentAuthorizationErrorCode.AuthorizationNotFound => AgentText.AuthorizationErrorAuthorizationNotFound,
+            AgentAuthorizationErrorCode.AuthorizationExpired => AgentText.AuthorizationErrorAuthorizationExpired,
+            AgentAuthorizationErrorCode.AuthorizationMismatch => AgentText.AuthorizationErrorAuthorizationMismatch,
+            AgentAuthorizationErrorCode.PolicyChanged => AgentText.AuthorizationErrorPolicyChanged,
+            AgentAuthorizationErrorCode.AuditUnavailable => AgentText.AuthorizationErrorAuditUnavailable,
+            AgentAuthorizationErrorCode.AlreadyCompleted => AgentText.AuthorizationErrorAlreadyCompleted,
+            AgentAuthorizationErrorCode.Cancelled => AgentText.AuthorizationErrorCancelled,
             _ => throw new ArgumentOutOfRangeException(nameof(code)),
         };
 
@@ -129,10 +130,10 @@ internal static class AgentPolicyPresentation
     public static string PolicyTransitionName(AgentRunPolicyTransition transition) =>
         transition switch
         {
-            AgentRunPolicyTransition.YoloEnabled => "Full access turned on",
-            AgentRunPolicyTransition.YoloDisabled => "Full access turned off",
-            AgentRunPolicyTransition.YoloExpired => "Full access ended",
-            AgentRunPolicyTransition.Updated => "Permissions changed",
+            AgentRunPolicyTransition.YoloEnabled => AgentText.PolicyTransitionYoloEnabled,
+            AgentRunPolicyTransition.YoloDisabled => AgentText.PolicyTransitionYoloDisabled,
+            AgentRunPolicyTransition.YoloExpired => AgentText.PolicyTransitionYoloExpired,
+            AgentRunPolicyTransition.Updated => AgentText.PolicyTransitionUpdated,
             _ => throw new ArgumentOutOfRangeException(nameof(transition)),
         };
 
@@ -144,62 +145,62 @@ internal static class AgentPolicyPresentation
     public static string RiskName(AgentActionRisk risk) =>
         risk switch
         {
-            AgentActionRisk.Observation => "Read only",
-            AgentActionRisk.Routine => "Routine",
-            AgentActionRisk.Mutation => "Makes changes",
-            AgentActionRisk.Destructive => "Can delete data",
-            AgentActionRisk.Privileged => "Needs elevated access",
+            AgentActionRisk.Observation => AgentText.RiskObservation,
+            AgentActionRisk.Routine => AgentText.RiskRoutine,
+            AgentActionRisk.Mutation => AgentText.RiskMutation,
+            AgentActionRisk.Destructive => AgentText.RiskDestructive,
+            AgentActionRisk.Privileged => AgentText.RiskPrivileged,
             _ => throw new ArgumentOutOfRangeException(nameof(risk)),
         };
 
     public static string CapabilityDescription(AgentCapability capability) =>
         capability switch
         {
-            AgentCapability.TerminalRead => "Read visible terminal output.",
-            AgentCapability.RunCommands => "Send commands to terminal sessions.",
-            AgentCapability.EditFiles => "Create, modify, and delete files.",
-            AgentCapability.ReadFiles => "Read files and list folders.",
-            AgentCapability.Search => "Search file contents and paths.",
-            AgentCapability.GitData => "Inspect Git repositories without changing them.",
-            AgentCapability.Git => "Change Git repositories.",
-            AgentCapability.WebFetch => "Search and fetch internet resources.",
-            AgentCapability.Docker => "Manage Docker workload lifecycle.",
+            AgentCapability.TerminalRead => AgentText.CapabilityDescriptionTerminalRead,
+            AgentCapability.RunCommands => AgentText.CapabilityDescriptionRunCommands,
+            AgentCapability.EditFiles => AgentText.CapabilityDescriptionEditFiles,
+            AgentCapability.ReadFiles => AgentText.CapabilityDescriptionReadFiles,
+            AgentCapability.Search => AgentText.CapabilityDescriptionSearch,
+            AgentCapability.GitData => AgentText.CapabilityDescriptionGitData,
+            AgentCapability.Git => AgentText.CapabilityDescriptionGit,
+            AgentCapability.WebFetch => AgentText.CapabilityDescriptionWebFetch,
+            AgentCapability.Docker => AgentText.CapabilityDescriptionDocker,
             AgentCapability.DestructiveTerminalActions =>
-                "Run terminal actions classified as destructive.",
-            AgentCapability.BrowserNavigation => "Navigate browser panels.",
-            AgentCapability.BrowserData => "Read browser page state.",
-            AgentCapability.BrowserInteraction => "Interact with page controls.",
+                AgentText.CapabilityDescriptionDestructiveTerminalActions,
+            AgentCapability.BrowserNavigation => AgentText.CapabilityDescriptionBrowserNavigation,
+            AgentCapability.BrowserData => AgentText.CapabilityDescriptionBrowserData,
+            AgentCapability.BrowserInteraction => AgentText.CapabilityDescriptionBrowserInteraction,
             AgentCapability.ProcessControl =>
-                "Control local processes when mutation tools are available.",
-            AgentCapability.McpTools => "Use tools exposed by configured MCP servers.",
-            AgentCapability.SecretUse => "Resolve approved secret references for tools.",
+                AgentText.CapabilityDescriptionProcessControl,
+            AgentCapability.McpTools => AgentText.CapabilityDescriptionMcpTools,
+            AgentCapability.SecretUse => AgentText.CapabilityDescriptionSecretUse,
             AgentCapability.BrowserScripting =>
-                "Evaluate JavaScript in an exact browser document.",
+                AgentText.CapabilityDescriptionBrowserScripting,
             AgentCapability.BrowserDiagnostics =>
-                "Use browser console, network, and approved DevTools diagnostics.",
+                AgentText.CapabilityDescriptionBrowserDiagnostics,
             AgentCapability.DatabaseRead =>
-                "Read bounded relational database and Redis data.",
+                AgentText.CapabilityDescriptionDatabaseRead,
             AgentCapability.DatabaseWrite =>
-                "Modify relational database and Redis data.",
-            AgentCapability.KubernetesControl => "Dry run and commit reviewed resource changes.",
-            AgentCapability.KubernetesExec => "Send input to explicitly opened pod terminals.",
-            AgentCapability.KubernetesData => "Read Kubernetes resources and bounded logs without changing the cluster.",
+                AgentText.CapabilityDescriptionDatabaseWrite,
+            AgentCapability.KubernetesControl => AgentText.CapabilityDescriptionKubernetesControl,
+            AgentCapability.KubernetesExec => AgentText.CapabilityDescriptionKubernetesExec,
+            AgentCapability.KubernetesData => AgentText.CapabilityDescriptionKubernetesData,
             AgentCapability.DockerData =>
-                "Inspect Docker workloads without lifecycle control.",
+                AgentText.CapabilityDescriptionDockerData,
             AgentCapability.SystemData =>
-                "Read aggregate local system statistics.",
+                AgentText.CapabilityDescriptionSystemData,
             AgentCapability.ProcessData =>
-                "Read bounded local process information.",
+                AgentText.CapabilityDescriptionProcessData,
             AgentCapability.ArtifactTransfer =>
-                "Transfer approved browser and cross-panel artifacts.",
+                AgentText.CapabilityDescriptionArtifactTransfer,
             AgentCapability.WorkspaceLayout =>
-                "Create, split, and close tabs and panels in this workspace.",
+                AgentText.CapabilityDescriptionWorkspaceLayout,
             AgentCapability.DesktopData =>
-                "Read the controls of other apps on this computer through accessibility.",
+                AgentText.CapabilityDescriptionDesktopData,
             AgentCapability.DesktopInteraction =>
-                "Click, type into, and scroll controls in other apps without moving your pointer.",
+                AgentText.CapabilityDescriptionDesktopInteraction,
             AgentCapability.DesktopControl =>
-                "Press keys in, focus, open, and quit other apps.",
+                AgentText.CapabilityDescriptionDesktopControl,
             _ => throw new ArgumentOutOfRangeException(nameof(capability)),
         };
 }

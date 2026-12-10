@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -14,15 +15,14 @@ internal static class FileLocationPresentation
         FailureReason.Refusal(
             "files.location.parse.refused",
             exception,
-            "Asura can’t open that location. A folder in it can’t be named “.” or “..” or contain a null character. "
-            + "Check the location, then try again.");
+            FilesText.LocationRefused);
 
     /// <summary>Why a new or changed file or folder name can't be used.</summary>
     public static string DescribeNameRefusal(Exception exception) =>
         FailureReason.Refusal(
             "files.name.refused",
             exception,
-            "That name can’t be used. A name can’t be “.” or “..” or contain “/” or a null character. Choose another name.");
+            FilesText.NameRefused);
 
     public static FilePanelLocation Parse(
         FileProviderProfileDescriptor profile,
@@ -50,7 +50,7 @@ internal static class FileLocationPresentation
                 profile.Root.Authority,
                 new FilePanelAddress.ObjectKey(value)),
             _ => throw FailureReason.Readable(new ArgumentException(
-                "Locations for this provider can’t be typed. Choose a folder in the list instead.")),
+                FilesText.LocationNotTypeable)),
         };
     }
 
@@ -102,7 +102,7 @@ internal static class FileLocationPresentation
                 parent.Authority,
                 new FilePanelAddress.ObjectKey(name)),
             _ => throw FailureReason.Readable(new ArgumentException(
-                "This destination can't hold files or folders. Choose another one.")),
+                FilesText.DestinationCannotHold)),
         };
     }
 }

@@ -28,7 +28,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
     private readonly Action<SecretRef> _invalidateMcpTests;
     private readonly Action _clearError;
     private readonly Action<string> _setError;
-    private string _status = $"Checking {PlatformTerms.SecretStore}…";
+    private string _status = ConnectionsText.CheckingSecretStore(PlatformTerms.SecretStore);
     private IReadOnlyList<SecretMetadata> _metadata = [];
     private bool _disposed;
 
@@ -114,7 +114,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         _clearError();
         if (_catalog.Snapshot.Connections.All(item => item.Value.Id != connectionId))
         {
-            return Fail("Choose an existing connection for this credential.");
+            return Fail(ConnectionsText.ChooseExistingConnectionForCredential);
         }
 
         return await CreateAsync(
@@ -137,7 +137,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         _clearError();
         if (_catalog.Snapshot.FileProviderProfiles.All(item => item.Value.Id != profileId))
         {
-            return Fail("Choose an existing file-provider profile for this credential.");
+            return Fail(ConnectionsText.ChooseExistingFileProviderForCredential);
         }
 
         return await CreateAsync(
@@ -185,12 +185,12 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             .SingleOrDefault(item => item.Id == profileId);
         if (profile is null)
         {
-            return Fail("Choose an existing AI-provider profile for this credential.");
+            return Fail(ConnectionsText.ChooseExistingAiProviderForCredential);
         }
 
         if (profile.Authentication is not AiProviderAuthentication.ApiKey apiKey)
         {
-            return Fail("This provider is configured for local unauthenticated access.");
+            return Fail(ConnectionsText.AiProviderUnauthenticated);
         }
 
         var created = await CreateAsync(
@@ -233,7 +233,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
                     && binding.Reference == target.Reference);
         if (!bindingStillExists)
         {
-            return Fail("That MCP credential binding changed. Reopen the server settings.");
+            return Fail(ConnectionsText.McpCredentialBindingChanged);
         }
 
         return await CreateAsync(
@@ -255,7 +255,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         var dependents = Dependencies(_catalog.Snapshot, secret.Reference);
         if (dependents.Length > 0)
         {
-            return Fail($"This credential is still referenced by: {ListText.Join(dependents)}. Replace the reference before deleting it.");
+            return Fail(ConnectionsText.CredentialStillReferenced(ListText.Join(dependents)));
         }
 
         var result = await _vault.DeleteAsync(
@@ -280,8 +280,8 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
     /// <see cref="ArgumentOutOfRangeException"/> only for the length.
     /// </summary>
     internal static string RelabelRefusal(ArgumentException exception) => exception is ArgumentOutOfRangeException
-        ? "That label is too long. Use 256 characters or fewer, then try again."
-        : "Enter a label for the credential, then try again.";
+        ? ConnectionsText.CredentialLabelTooLong
+        : ConnectionsText.CredentialLabelRequiredTryAgain;
 
     public async ValueTask<bool> RelabelAsync(
         SecretMetadataViewModel secret,
@@ -379,7 +379,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         }
         catch (Exception) when (!_disposed)
         {
-            Status = $"Asura couldn't read {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.";
+            Status = ConnectionsText.SecretStoreReadFailed(PlatformTerms.SecretStore);
             OnPropertyChanged(nameof(HasNoSecrets));
         }
     }
@@ -412,7 +412,7 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
     {
         if (string.IsNullOrWhiteSpace(label) || string.IsNullOrEmpty(value))
         {
-            return Fail("Credential label and value are required.");
+            return Fail(ConnectionsText.CredentialLabelAndValueRequiredShort);
         }
 
         var bytes = Encoding.UTF8.GetBytes(value);
@@ -537,11 +537,11 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
             // In the reader's own date style, as Files, Git and the agent
             // write a moment.
             DateText.Format(metadata.UpdatedAt),
-            DateText.Format(metadata.LastUsedAt, "Never"),
+            DateText.Format(metadata.LastUsedAt, ConnectionsText.CredentialNeverUsed),
             metadata.Scope,
             dependencies.Length == 0
-                ? "Not used by any saved item"
-                : $"Used by: {ListText.Join(dependencies)}",
+                ? ConnectionsText.CredentialNotUsedBySavedItem
+                : ConnectionsText.CredentialUsedBy(ListText.Join(dependencies)),
             dependencies.Length,
             WorkspaceOf(metadata.Scope, snapshot));
     }
@@ -549,13 +549,13 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
     /// <summary>A credential's kind in words, not the enum value ("ApiKey").</summary>
     internal static string KindLabel(SecretKind kind) => kind switch
     {
-        SecretKind.Password => "Password",
-        SecretKind.PrivateKey => "Private key",
-        SecretKind.Passphrase => "Passphrase",
-        SecretKind.Token => "Token",
-        SecretKind.ApiKey => "API key",
-        SecretKind.Certificate => "Certificate",
-        _ => "Other",
+        SecretKind.Password => CommonText.Password,
+        SecretKind.PrivateKey => ConnectionsText.CredentialKindPrivateKey,
+        SecretKind.Passphrase => ConnectionsText.CredentialKindPassphrase,
+        SecretKind.Token => ConnectionsText.CredentialKindToken,
+        SecretKind.ApiKey => ConnectionsText.CredentialKindApiKey,
+        SecretKind.Certificate => ConnectionsText.CredentialKindCertificate,
+        _ => ConnectionsText.CredentialKindOther,
     };
 
     /// <summary>
@@ -565,18 +565,18 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
     /// </summary>
     internal static string ScopeLabel(SecretScopeKind kind) => kind switch
     {
-        SecretScopeKind.Global => "Global",
-        SecretScopeKind.Connection => "For a connection",
-        SecretScopeKind.AiProvider => "For an AI provider",
-        SecretScopeKind.McpServer => "For an MCP server",
-        SecretScopeKind.BrowserProfile => "For a browser profile",
-        SecretScopeKind.FileProvider => "For a file connection",
-        SecretScopeKind.DatabaseConnection => "For a database connection",
-        SecretScopeKind.NetworkConnection => "For a route",
-        SecretScopeKind.DatabaseRecovery => "For database recovery",
-        SecretScopeKind.KubernetesConnection => "For a Kubernetes connection",
-        SecretScopeKind.WorkspaceChat => "For a workspace chat",
-        _ => "For another item",
+        SecretScopeKind.Global => ConnectionsText.CredentialScopeGlobal,
+        SecretScopeKind.Connection => ConnectionsText.CredentialScopeConnection,
+        SecretScopeKind.AiProvider => ConnectionsText.CredentialScopeAiProvider,
+        SecretScopeKind.McpServer => ConnectionsText.CredentialScopeMcpServer,
+        SecretScopeKind.BrowserProfile => ConnectionsText.CredentialScopeBrowserProfile,
+        SecretScopeKind.FileProvider => ConnectionsText.CredentialScopeFileProvider,
+        SecretScopeKind.DatabaseConnection => ConnectionsText.CredentialScopeDatabaseConnection,
+        SecretScopeKind.NetworkConnection => ConnectionsText.CredentialScopeNetworkConnection,
+        SecretScopeKind.DatabaseRecovery => ConnectionsText.CredentialScopeDatabaseRecovery,
+        SecretScopeKind.KubernetesConnection => ConnectionsText.CredentialScopeKubernetesConnection,
+        SecretScopeKind.WorkspaceChat => ConnectionsText.CredentialScopeWorkspaceChat,
+        _ => ConnectionsText.CredentialScopeOther,
     };
 
     private static string[] Dependencies(
@@ -586,35 +586,35 @@ public sealed class SecretSettingsViewModel : ObservableObject, IDisposable
         var connections = snapshot.Connections
             .Select(item => item.Value)
             .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
-            .Select(connection => $"connection {connection.Name}");
+            .Select(connection => ConnectionsText.CredentialDependentConnection(connection.Name));
         var fileProviders = snapshot.FileProviderProfiles
             .Select(item => item.Value)
             .Where(profile => SecretDefinitionReferences.Uses(profile, reference))
-            .Select(profile => $"file provider {profile.Name}");
+            .Select(profile => ConnectionsText.CredentialDependentFileProvider(profile.Name));
         var aiProviders = snapshot.AiProviderProfiles
             .Select(item => item.Value)
             .Where(profile => SecretDefinitionReferences.Uses(profile, reference))
-            .Select(profile => $"AI provider {profile.Name}");
+            .Select(profile => ConnectionsText.CredentialDependentAiProvider(profile.Name));
         var mcpServers = snapshot.McpServerProfiles
             .Select(item => item.Value)
             .Where(profile => SecretDefinitionReferences.Uses(profile, reference))
-            .Select(profile => $"MCP server {profile.Name}");
+            .Select(profile => ConnectionsText.CredentialDependentMcpServer(profile.Name));
         var browserProfiles = snapshot.BrowserProfiles
             .Select(item => item.Value)
             .Where(profile => SecretDefinitionReferences.Uses(profile, reference))
-            .Select(profile => $"browser profile {profile.Name}");
+            .Select(profile => ConnectionsText.CredentialDependentBrowserProfile(profile.Name));
         var routes = snapshot.NetworkConnections
             .Select(item => item.Value)
             .Where(route => SecretDefinitionReferences.Uses(route, reference))
-            .Select(route => $"route {route.Name}");
+            .Select(route => ConnectionsText.CredentialDependentRoute(route.Name));
         var databases = snapshot.DatabaseConnections
             .Select(item => item.Value)
             .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
-            .Select(connection => $"database {connection.Name}");
+            .Select(connection => ConnectionsText.CredentialDependentDatabase(connection.Name));
         var clusters = snapshot.KubernetesConnections
             .Select(item => item.Value)
             .Where(connection => SecretDefinitionReferences.Uses(connection, reference))
-            .Select(connection => $"Kubernetes connection {connection.Name}");
+            .Select(connection => ConnectionsText.CredentialDependentKubernetesConnection(connection.Name));
         return [.. connections
             .Concat(fileProviders)
             .Concat(aiProviders)

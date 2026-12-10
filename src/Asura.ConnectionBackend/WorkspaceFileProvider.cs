@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Security.Cryptography;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Files;
 using Asura.Processes;
 using ProviderId = Asura.Files.FileProviderProfileId;
@@ -71,7 +72,7 @@ internal sealed partial class WorkspaceFileProvider(FileProviderProfile profile,
                 if (request.List?.ContinuationToken is not null)
                 {
                     return FileProviderResult<T>.Failure(FileProviderError.Create(FileProviderErrorCode.InvalidLocation,
-                        "The file listing expired when its connection closed. Refresh the folder to continue."));
+                        FilesText.FileBackendListingExpired));
                 }
                 _session = await FileWorkspaceSession.OpenAsync(launch,
                     new FileWorkspaceHostCredentials(profile, connection, vault, knownHosts, connectionRuntime),
@@ -83,7 +84,7 @@ internal sealed partial class WorkspaceFileProvider(FileProviderProfile profile,
                 if (!continuation.Value.StartsWith(_cursorPrefix, StringComparison.Ordinal))
                 {
                     return FileProviderResult<T>.Failure(FileProviderError.Create(FileProviderErrorCode.InvalidLocation,
-                        "The file listing belongs to an earlier connection. Refresh the folder to continue."));
+                        FilesText.FileBackendListingStale));
                 }
                 request = request with { List = new(listing.Location, listing.PageSize, new FilePageToken(continuation.Value[_cursorPrefix.Length..])) };
             }

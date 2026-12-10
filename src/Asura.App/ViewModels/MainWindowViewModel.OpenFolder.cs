@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -18,19 +19,19 @@ public sealed partial class MainWindowViewModel
         var workspace = RuntimeWorkspace;
         if (workspace is null)
         {
-            SetError("Open a workspace before opening a folder.");
+            SetError(ShellText.OpenFolderNoWorkspace);
             return false;
         }
 
         if (!Directory.Exists(path))
         {
-            SetError($"There is no folder at {path}.");
+            SetError(ShellText.OpenFolderMissing(path));
             return false;
         }
 
         if (view == OpenFolderView.Git && OpenFolderRequest.FindRepositoryRoot(path) is null)
         {
-            SetError($"{path} is not in a Git repository.");
+            SetError(ShellText.OpenFolderNotRepository(path));
             return false;
         }
 
@@ -74,7 +75,7 @@ public sealed partial class MainWindowViewModel
                 AddPanelOrDispose(tab, panel);
                 return tab;
             },
-            "folder tab creation",
+            RuntimeGraphOperation.FolderTabCreation,
             cancellationToken);
     }
 }

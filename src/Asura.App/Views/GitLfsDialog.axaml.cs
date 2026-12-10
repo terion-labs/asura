@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -64,7 +65,7 @@ public sealed partial class GitLfsDialog : DialogWindow
             Summary.Text = summary is GitResult<GitTaskOutput>.Success text ? text.Value.Text : ((GitResult<GitTaskOutput>.Failure)summary).Error.Message;
             ShowMessage(locks is GitResult<IReadOnlyList<GitLfsLock>>.Failure failure ? failure.Error.Message
                 : status is GitResult<IReadOnlyList<GitLfsStatusFile>>.Failure statusFailure ? statusFailure.Error.Message
-                : locks is GitResult<IReadOnlyList<GitLfsLock>>.Success { Value.Count: 0 } ? "No locks on this remote." : "");
+                : locks is GitResult<IReadOnlyList<GitLfsLock>>.Success { Value.Count: 0 } ? GitText.LfsNoLocks : "");
         }
         finally { if (!_lifetime.IsCancellationRequested) { SetBusy(false); } }
 
@@ -73,7 +74,7 @@ public sealed partial class GitLfsDialog : DialogWindow
     private async void OnLock(object? sender, RoutedEventArgs e)
     {
         var path = PathInput.Text?.Trim();
-        if (string.IsNullOrEmpty(path)) { ShowMessage("Enter the file path to lock."); PathInput.Focus(); return; }
+        if (string.IsNullOrEmpty(path)) { ShowMessage(GitText.LfsEnterPath); PathInput.Focus(); return; }
         await ApplyAsync(new(GitLfsLockAction.Lock, path, Remote));
     }
     private async void OnUnlock(object? sender, RoutedEventArgs e)
@@ -88,10 +89,10 @@ public sealed partial class GitLfsDialog : DialogWindow
         if (LocksList.SelectedItem is not GitLfsLockItemViewModel { Item: { } selected }) { return; }
         if (await new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = $"Force Unlock “{selected.Path}”?",
-            Detail = $"Owner: {selected.OwnerName}\nLock ID: {selected.Id}\nRemote: {Remote}",
-            Notice = "This removes the lock even when another account owns it, and that person's work on the file is no longer protected.",
-            ConfirmLabel = "Force Unlock",
+            Heading = GitText.LfsForceUnlockHeading(selected.Path),
+            Detail = GitText.LfsForceUnlockDetail(selected.OwnerName, selected.Id, Remote ?? ""),
+            Notice = GitText.LfsForceUnlockNotice,
+            ConfirmLabel = GitText.LfsForceUnlockConfirm,
             Intent = ConfirmationIntent.Destructive,
         }).ShowDialog<bool>(this))
         {
@@ -106,6 +107,6 @@ public sealed partial class GitLfsDialog : DialogWindow
         if (_lifetime.IsCancellationRequested) { return; }
         SetBusy(false);
         if (success) { await ReloadAsync(); }
-        else { ShowMessage(panel.IssueMessage ?? "The lock couldn’t be changed. Refresh, then try again."); }
+        else { ShowMessage(panel.IssueMessage ?? GitText.LfsLockChangeFailed); }
     }
 }

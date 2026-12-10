@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -15,7 +16,9 @@ public sealed record KeybindingProfileItemViewModel(
 {
     public string LayerLabel => Layer.ToString();
 
-    public string StateLabel => IsUnsaved ? "Unsaved" : IsBuiltIn ? "Preset" : "Custom";
+    public string StateLabel => IsUnsaved
+        ? SettingsText.ShortcutsProfileStateUnsaved
+        : IsBuiltIn ? SettingsText.ShortcutsProfileStatePreset : CommonText.Custom;
 }
 
 public sealed record KeybindingEditorRowItemViewModel(
@@ -59,16 +62,16 @@ public sealed record KeybindingEditorRowItemViewModel(
     public bool HasIssue => Row.Issues.Count > 0;
 
     public string Status => Row.HasBlockingConflict
-        ? "Conflict"
+        ? SettingsText.ShortcutsRowStateConflict
         : Row.IsUnknownCommand
-            ? "Unknown"
+            ? CommonText.Unknown
             : Row.Issues.Any(issue => issue.Kind
                 is KeymapIssueKind.SystemShortcut
                 or KeymapIssueKind.MenuShortcut)
-                ? "Never fires"
+                ? SettingsText.ShortcutsRowStateNeverFires
                 : Row.IsBound
-                    ? "Active"
-                    : "Unbound";
+                    ? SettingsText.ShortcutsRowStateActive
+                    : SettingsText.ShortcutsRowStateUnbound;
 
     public string IssueSummary => string.Join(' ', Row.Issues.Select(issue => issue.Message));
 }
@@ -147,7 +150,7 @@ public sealed class KeybindingEditorSessionViewModel : ObservableObject, IDispos
 
     public string PrefixShortcut => _editor.Prefix is { } prefix
         ? KeySequenceDisplay.Format(prefix.Stroke)
-        : "No prefix";
+        : SettingsText.ShortcutsNoPrefix;
 
     public double PrefixTimeoutMilliseconds => _editor.Prefix?.Timeout.TotalMilliseconds ?? 750;
 
@@ -157,16 +160,14 @@ public sealed class KeybindingEditorSessionViewModel : ObservableObject, IDispos
         _editor.Prefix?.FailedSequenceBehavior ?? FailedSequenceBehavior.DiscardAndShowHint;
 
     public string StateSummary => IsReadOnly
-        ? "Built-in presets are read-only. Clone this preset to customize it."
+        ? SettingsText.ShortcutsPresetReadOnly
         : HasConflicts
-            ? ConflictCount == 1
-                ? "Resolve 1 conflict before saving."
-                : $"Resolve {ConflictCount:N0} conflicts before saving."
+            ? SettingsText.ShortcutsResolveConflicts(ConflictCount)
             : IsDirty
-                ? "Unsaved shortcut changes."
+                ? SettingsText.ShortcutsUnsavedChanges
                 : IsNew
-                    ? "The new shortcut profile hasn't been saved."
-                : "Saved shortcut profile.";
+                    ? SettingsText.ShortcutsNewProfileUnsaved
+                : SettingsText.ShortcutsProfileSaved;
 
     public void RecordShortcut(
         KeybindingEditorRowId rowId,
@@ -298,7 +299,7 @@ public sealed class KeybindingEditorSessionViewModel : ObservableObject, IDispos
         if (IsReadOnly)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "Choose Clone Preset to edit a copy of the built-in shortcuts."));
+                SettingsText.ShortcutsClonePresetToEdit));
         }
     }
 

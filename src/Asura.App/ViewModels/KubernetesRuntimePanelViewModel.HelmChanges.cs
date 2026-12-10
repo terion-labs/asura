@@ -14,7 +14,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private string _rollbackRevision = string.Empty;
     private bool _allowHooks;
     private bool _reuseValues = true;
-    private string _helmChangeStatus = "Review the exact release change before confirming.";
+    private string _helmChangeStatus = KubernetesText.HelmChangeStatusInitial;
     private int _helmEditGeneration;
     /// <summary>The Change pop-up's items, named in words rather than enum values.</summary>
     public IReadOnlyList<KubernetesHelmChangeKindOption> HelmChangeKindOptions { get; } =
@@ -45,7 +45,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
         if (IsHelmRollback)
         {
             if (!int.TryParse(RollbackRevision, NumberStyles.None, CultureInfo.InvariantCulture, out var number) || number < 1)
-            { Issue = "Enter a positive rollback revision from this release history."; return; }
+            { Issue = KubernetesText.HelmRollbackRevisionInvalid; return; }
             revision = number;
         }
         ClearHelmReview();
@@ -96,31 +96,33 @@ internal static class KubernetesHelmChangeText
     /// <summary>The change as a pop-up item and review heading, in title case: "Roll Back", not "Rollback".</summary>
     public static string Kind(KubernetesHelmChangeKind kind) => kind switch
     {
-        KubernetesHelmChangeKind.Upgrade => "Upgrade",
-        KubernetesHelmChangeKind.Rollback => "Roll Back",
-        KubernetesHelmChangeKind.Uninstall => "Uninstall",
-        _ => "Helm change",
+        KubernetesHelmChangeKind.Upgrade => KubernetesText.HelmChangeUpgrade,
+        KubernetesHelmChangeKind.Rollback => KubernetesText.HelmChangeRollBack,
+        KubernetesHelmChangeKind.Uninstall => KubernetesText.HelmChangeUninstall,
+        _ => KubernetesText.HelmChangeOther,
     };
 
     public static string Review(KubernetesHelmChangeReview review, string contextName)
     {
         ArgumentNullException.ThrowIfNull(review);
-        var rollback = review.RollbackRevision is { } target
-            ? $" · Roll back to revision {target.ToString(CultureInfo.InvariantCulture)}"
-            : string.Empty;
-        var hooks = review.AllowHooks ? "Hooks run" : "Hooks skipped";
-        var values = review.ReuseValues ? "Current values kept" : "Current values replaced";
-        return $"{Kind(review.Kind)}: {contextName} · {review.Namespace}/{review.Release} · revision {review.ExpectedRevision.ToString(CultureInfo.InvariantCulture)}.\n"
-            + $"Chart: {review.PinnedChartReference ?? "unchanged"} · version {review.ChartVersion ?? "unchanged"}{rollback}\n"
-            + $"Values SHA256: {review.ValuesSha256 ?? "none"}\n"
-            + $"{hooks} · {values} · Expires {DateText.FormatTime(review.ExpiresAt)}. Helm checks the revision before dispatch; concurrent release changes can still race.";
+        var chart = review.PinnedChartReference ?? KubernetesText.HelmUnchanged;
+        var version = review.ChartVersion ?? KubernetesText.HelmUnchanged;
+        var chartLine = review.RollbackRevision is { } target
+            ? KubernetesText.HelmReviewChartRollback(chart, version, target.ToString(CultureInfo.InvariantCulture))
+            : KubernetesText.HelmReviewChart(chart, version);
+        var hooks = review.AllowHooks ? KubernetesText.HelmHooksRun : KubernetesText.HelmHooksSkipped;
+        var values = review.ReuseValues ? KubernetesText.HelmValuesKept : KubernetesText.HelmValuesReplaced;
+        return KubernetesText.HelmReviewHeader(Kind(review.Kind), $"{contextName} · {review.Namespace}/{review.Release}", review.ExpectedRevision.ToString(CultureInfo.InvariantCulture)) + "\n"
+            + chartLine + "\n"
+            + KubernetesText.HelmValuesHash(review.ValuesSha256 ?? KubernetesText.HelmNoValues) + "\n"
+            + KubernetesText.HelmReviewFooter(hooks, values, DateText.FormatTime(review.ExpiresAt));
     }
 
     public static string Outcome(KubernetesMutationOutcome outcome) => outcome switch
     {
-        KubernetesMutationOutcome.Applied => "The Helm change was applied. Reload releases to inspect the result.",
-        KubernetesMutationOutcome.NotDispatched => "The Helm change wasn’t sent to the cluster. Review it again to retry.",
-        KubernetesMutationOutcome.OutcomeUnknown => "Helm outcome unknown. Reload release history before any retry.",
-        _ => "The Helm change was checked but not applied. Review it again to apply it.",
+        KubernetesMutationOutcome.Applied => KubernetesText.HelmApplied,
+        KubernetesMutationOutcome.NotDispatched => KubernetesText.HelmNotDispatched,
+        KubernetesMutationOutcome.OutcomeUnknown => KubernetesText.HelmOutcomeUnknown,
+        _ => KubernetesText.HelmCheckedNotApplied,
     };
 }

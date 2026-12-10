@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -67,7 +68,7 @@ public sealed partial class GitSettingsPageView : UserControl
 
         var selected = await storage.OpenFilePickerAsync(new FilePickerOpenOptions
         {
-            Title = "Choose Spelling Dictionary",
+            Title = GitText.SpellingDictionaryPickerTitle,
             AllowMultiple = false,
             FileTypeFilter = [FilePickerFileTypes.TextPlain, FilePickerFileTypes.All],
         });

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -23,7 +24,7 @@ public sealed partial class MainWindowViewModel
         if (!SharesExecutionScope(source, destination))
         {
             SetError(
-                "Open tabs and panels can't move between workspaces that are isolated differently. Open the item again in the other workspace.");
+                WorkspacesText.TransferIsolationMismatch);
             return false;
         }
 
@@ -59,7 +60,7 @@ public sealed partial class MainWindowViewModel
                 || sourceBefore.Workspace.Tabs.SingleOrDefault(
                     tab => tab.Id == movedTab.Id) is not { } movedGraph)
             {
-                SetError("The runtime workspaces changed before the tab transfer could start.");
+                SetError(WorkspacesText.TabTransferWorkspacesChanged);
                 return false;
             }
 
@@ -112,8 +113,7 @@ public sealed partial class MainWindowViewModel
                     destination.Tabs.Add(movedTab);
                     destination.ActiveTab = movedTab;
                     WorkspaceTransferStatus =
-                        $"Moved tab “{movedTab.Title}” from “{source.Name}” "
-                        + $"to “{destination.Name}”.";
+                        WorkspacesText.TabMovedBetweenWorkspaces(movedTab.Title, source.Name, destination.Name);
                     Launcher.RefreshSearchResults();
                 },
                 linkedCancellation.Token);
@@ -146,7 +146,7 @@ public sealed partial class MainWindowViewModel
         if (!SharesExecutionScope(source, destination))
         {
             SetError(
-                "Open tabs and panels can't move between workspaces that are isolated differently. Open the item again in the other workspace.");
+                WorkspacesText.TransferIsolationMismatch);
             return false;
         }
 
@@ -195,7 +195,7 @@ public sealed partial class MainWindowViewModel
                     CaptureRuntimeWorkspaceGraph(destination),
                     destinationBefore.Workspace))
             {
-                SetError("The runtime workspaces changed before the panel transfer could start.");
+                SetError(WorkspacesText.PanelTransferWorkspacesChanged);
                 return false;
             }
 
@@ -254,8 +254,7 @@ public sealed partial class MainWindowViewModel
                     destination.ActiveTab = destinationTab;
                     StartTrackingRecovery(destination);
                     WorkspaceTransferStatus =
-                        $"Moved panel “{movedPanel.Title}” from “{source.Name}” "
-                        + $"to “{destination.Name}”.";
+                        WorkspacesText.PanelMovedBetweenWorkspaces(movedPanel.Title, source.Name, destination.Name);
                     Launcher.RefreshSearchResults();
                 },
                 linkedCancellation.Token);

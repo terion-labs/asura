@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Core;
 
 public static class LayoutValidator
@@ -12,7 +14,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidGrid,
-                "A layout grid must have at least one column and one row.",
+                WorkspacesText.LayoutValidationGridEmpty,
                 definition.Id.Value));
         }
 
@@ -20,7 +22,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.Required,
-                "A layout must contain at least one slot.",
+                WorkspacesText.LayoutValidationNoSlots,
                 definition.Id.Value));
         }
 
@@ -45,14 +47,14 @@ public static class LayoutValidator
     {
         if (string.IsNullOrWhiteSpace(definition.Id.Value))
         {
-            issues.Add(new(DefinitionValidationCode.Required, "A layout ID is required."));
+            issues.Add(new(DefinitionValidationCode.Required, WorkspacesText.LayoutValidationIdRequired));
         }
 
         if (definition.SchemaVersion < 1)
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidSchemaVersion,
-                "A layout schema version must be at least one.",
+                WorkspacesText.LayoutValidationSchemaVersion,
                 definition.Id.Value));
         }
 
@@ -60,7 +62,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.Required,
-                "A layout name is required.",
+                WorkspacesText.LayoutNameRequired,
                 definition.Id.Value));
         }
     }
@@ -75,7 +77,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.DuplicateId,
-                "Layout slot IDs must be present and unique.",
+                WorkspacesText.LayoutValidationSlotIdsUnique,
                 duplicate.Key));
         }
     }
@@ -94,7 +96,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidBounds,
-                "Slot bounds require non-negative origins and positive spans.",
+                WorkspacesText.LayoutValidationSlotBounds,
                 slot.Id.Value));
             return false;
         }
@@ -109,7 +111,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.OutOfBounds,
-                "A layout slot extends beyond the logical grid.",
+                WorkspacesText.LayoutValidationSlotOutsideGrid,
                 slot.Id.Value));
         }
 
@@ -121,7 +123,7 @@ public static class LayoutValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidMinimumSize,
-                "A layout slot minimum size must be finite and positive.",
+                WorkspacesText.LayoutValidationSlotMinimumSize,
                 slot.Id.Value));
         }
 
@@ -145,7 +147,7 @@ public static class LayoutValidator
 
                 issues.Add(new(
                     DefinitionValidationCode.Overlap,
-                    $"The slots “{left.Id}” and “{right.Id}” overlap.",
+                    WorkspacesText.LayoutValidationSlotsOverlap(left.Id.Value, right.Id.Value),
                     right.Id.Value));
             }
         }

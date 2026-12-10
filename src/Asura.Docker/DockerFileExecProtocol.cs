@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Docker;
 
@@ -160,7 +161,7 @@ internal static class DockerFileExecProtocol
     private static DockerResult<T> Invalid<T>() =>
         new DockerResult<T>.Failure(new DockerError(
             DockerErrorCode.InvalidResponse,
-            "The container filesystem probe returned an invalid response.",
+            DockerText.EngineFileProbeInvalid,
             true));
 
     private const string EmitEntryFunction = """

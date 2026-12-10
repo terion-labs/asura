@@ -18,12 +18,12 @@ public sealed record GitLfsLockItemViewModel(GitLfsLock Item)
     public string DetailLine => string.Join(" · ", new[] { OwnerName, OwnershipLabel, LockedAtText }.Where(part => part.Length > 0));
 
     /// <summary>The lock's id, which only the server needs: kept to the row's tooltip.</summary>
-    public string IdTip => $"Lock ID {Id}";
+    public string IdTip => GitText.LfsLockIdTooltip(Id);
 
     public string OwnershipLabel => Item.Ownership switch
     {
-        GitLfsLockOwnership.CurrentUser => "Your lock",
-        GitLfsLockOwnership.OtherUser => "Another account’s lock",
-        _ => "Owner unknown",
+        GitLfsLockOwnership.CurrentUser => GitText.LfsLockYours,
+        GitLfsLockOwnership.OtherUser => GitText.LfsLockOther,
+        _ => GitText.LfsLockOwnerUnknown,
     };
 }

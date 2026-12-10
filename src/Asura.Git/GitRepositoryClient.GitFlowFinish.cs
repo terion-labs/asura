@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Git;
 
 public sealed partial class GitRepositoryClient
@@ -15,12 +17,12 @@ public sealed partial class GitRepositoryClient
         if (progress is not null && progress.Request != request)
         {
             return Failure<GitUnit>(GitErrorCode.CommandFailed,
-                "Another Git Flow finish is pending in this worktree. Resume that finish or discard its finish plan first.");
+                GitText.ClientFlowFinishPending);
         }
 
         if (progress is not null && (progress.SourceSha is not { Length: 40 or 64 } || !progress.SourceSha.All(char.IsAsciiHexDigit)))
         {
-            return Failure<GitUnit>(GitErrorCode.InvalidResponse, "The saved Git Flow source commit is invalid.");
+            return Failure<GitUnit>(GitErrorCode.InvalidResponse, GitText.ClientFlowSourceInvalid);
         }
 
         if (progress is null)
@@ -64,7 +66,7 @@ public sealed partial class GitRepositoryClient
         if (((GitResult<GitOperationState>.Success)operation).Value.Kind != GitOperationKind.Normal)
         {
             return Failure<GitUnit>(GitErrorCode.CommandFailed,
-                "Resolve and continue or abort the current Git operation before resuming this Git Flow finish.");
+                GitText.ClientFlowResolveFirst);
         }
 
         List<IReadOnlyList<string>> steps = [];
@@ -81,7 +83,7 @@ public sealed partial class GitRepositoryClient
         steps.Add(["branch", "-d", "--", branch]);
         if (progress.CompletedSteps < 0 || progress.CompletedSteps > steps.Count)
         {
-            return Failure<GitUnit>(GitErrorCode.InvalidResponse, "The saved Git Flow finish plan is invalid.");
+            return Failure<GitUnit>(GitErrorCode.InvalidResponse, GitText.ClientFlowPlanInvalid);
         }
 
         for (var index = progress.CompletedSteps; index < steps.Count; index++)
@@ -118,7 +120,7 @@ public sealed partial class GitRepositoryClient
             {
                 return new GitResult<GitUnit>.Failure(failure.Error with
                 {
-                    Message = $"Git Flow finish stopped after {index} completed steps. Resume the same finish after resolving the problem. {failure.Error.Message}",
+                    Message = GitText.ClientFlowFinishStopped(index, failure.Error.Message),
                 });
             }
 
@@ -154,7 +156,7 @@ public sealed partial class GitRepositoryClient
         {
             if (tagTargetSha is not { Length: 40 or 64 } || !tagTargetSha.All(char.IsAsciiHexDigit))
             {
-                return Failure<GitUnit>(GitErrorCode.InvalidResponse, "The saved Git Flow version target is invalid.");
+                return Failure<GitUnit>(GitErrorCode.InvalidResponse, GitText.ClientFlowVersionTargetInvalid);
             }
 
             var tag = await ExecuteAsync(repository, ["rev-parse", "--verify", "refs/tags/" + step[2] + "^{commit}"],
@@ -163,7 +165,7 @@ public sealed partial class GitRepositoryClient
             {
                 return string.Equals(existing.Value.Text.TrimEnd('\r', '\n'), tagTargetSha, StringComparison.Ordinal)
                     ? new GitResult<GitUnit>.Success(GitUnit.Value)
-                    : Failure<GitUnit>(GitErrorCode.CommandFailed, "The version tag already points to a different commit. It was preserved.");
+                    : Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientFlowTagMoved);
             }
 
             if (tag is GitResult<CommandOutput>.Failure { Error.Code: not GitErrorCode.CommandFailed } tagFailure)
@@ -189,7 +191,7 @@ public sealed partial class GitRepositoryClient
 
             if (!string.Equals(Value(branch).Text.TrimEnd('\r', '\n'), sourceSha, StringComparison.Ordinal))
             {
-                return Failure<GitUnit>(GitErrorCode.CommandFailed, "The Git Flow source branch moved after finish started. It was preserved.");
+                return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientFlowSourceMoved);
             }
         }
 
@@ -201,7 +203,7 @@ public sealed partial class GitRepositoryClient
     {
         if (originalHead is not { Length: 40 or 64 } || !originalHead.All(char.IsAsciiHexDigit))
         {
-            return Failure<GitUnit>(GitErrorCode.InvalidResponse, "The saved Git Flow target commit is invalid.");
+            return Failure<GitUnit>(GitErrorCode.InvalidResponse, GitText.ClientFlowTargetInvalid);
         }
 
         var target = await ExecuteAsync(repository, ["show", "--no-patch", "--format=%H %P", "refs/heads/" + targetBranch],
@@ -217,6 +219,6 @@ public sealed partial class GitRepositoryClient
             && string.Equals(commits[2], sourceSha, StringComparison.Ordinal);
         return unchanged || continuedMerge ? new GitResult<GitUnit>.Success(GitUnit.Value)
             : Failure<GitUnit>(GitErrorCode.CommandFailed,
-                "The Git Flow target branch moved outside the pending merge. Discard the finish plan and review a new finish before continuing.");
+                GitText.ClientFlowTargetMoved);
     }
 }

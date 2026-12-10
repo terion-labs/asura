@@ -28,7 +28,7 @@ public sealed record ConnectionEditorSaveRequest(
 /// </summary>
 public sealed record SavedSshSourceOption(string DisplayName, ConnectionProfile? Profile)
 {
-    public static SavedSshSourceOption Manual { get; } = new("Enter manually", null);
+    public static SavedSshSourceOption Manual { get; } = new(ConnectionsText.SavedSshSourceManual, null);
 }
 
 public sealed record ConnectionCredentialOption(SecretRef? Reference, string DisplayName);
@@ -69,8 +69,8 @@ public sealed class ConnectionEditorViewModel : ObservableObject
     private bool _opensGitRepository;
     private SavedSshSourceOption _selectedSavedSshSource = SavedSshSourceOption.Manual;
     private bool _isTesting;
-    private string _testStatus = "Not tested";
-    private string _testDetail = "You can save without testing.";
+    private string _testStatus = CommonText.NotTested;
+    private string _testDetail = ConnectionsText.ConnectionTestNotTestedDetail;
     private SshHostKeyReview? _hostKeyReview;
 
     public ConnectionEditorViewModel(
@@ -142,10 +142,8 @@ public sealed class ConnectionEditorViewModel : ObservableObject
                 return;
             }
 
-            _testStatus = "Referenced connection missing";
-            _testDetail =
-                "The saved SSH connection this profile referenced no longer exists. "
-                + "Enter the endpoint manually or choose another saved connection.";
+            _testStatus = ConnectionsText.ReferencedConnectionMissingStatus;
+            _testDetail = ConnectionsText.ReferencedConnectionMissingDetail;
             return;
         }
 
@@ -160,7 +158,7 @@ public sealed class ConnectionEditorViewModel : ObservableObject
 
     public bool IsEditing => ExpectedRevision is not null;
 
-    public string EditorTitle => IsEditing ? "Edit Connection" : "New Connection";
+    public string EditorTitle => IsEditing ? ConnectionsText.EditConnectionTitle : ConnectionsText.NewConnectionTitle;
 
     public IReadOnlyList<ConnectionKind> ConnectionKinds { get; }
 
@@ -214,8 +212,8 @@ public sealed class ConnectionEditorViewModel : ObservableObject
     /// the fields below.
     /// </summary>
     public string SavedSshSourceHint => SelectedSavedSshSource.Profile is null
-        ? "Enter the host and credentials below."
-        : "Uses this connection’s host and credentials. Changes to it apply here too.";
+        ? ConnectionsText.SavedSshSourceManualHint
+        : ConnectionsText.SavedSshSourceReferenceHint;
 
     /// <summary>
     /// The referenced connection's current endpoint — the options carry the
@@ -471,8 +469,8 @@ public sealed class ConnectionEditorViewModel : ObservableObject
     {
         CredentialOptions = BuildCredentialOptions(
             Authentication == ConnectionAuthenticationChoice.PrivateKey ? SecretKind.PrivateKey : SecretKind.Password,
-            SecretReference, "Choose a credential");
-        PassphraseOptions = BuildCredentialOptions(SecretKind.Passphrase, PassphraseSecretReference, "No passphrase");
+            SecretReference, ConnectionsText.ChooseCredentialOption);
+        PassphraseOptions = BuildCredentialOptions(SecretKind.Passphrase, PassphraseSecretReference, ConnectionsText.NoPassphraseOption);
         // Replacing a ComboBox source can temporarily clear its selection.
         _refreshingCredentials = true;
         try
@@ -501,7 +499,7 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         if (Optional(reference) is { } savedReference
             && options.All(option => !string.Equals(option.Reference?.Value, savedReference, StringComparison.Ordinal)))
         {
-            options.Add(new ConnectionCredentialOption(new SecretRef(savedReference), "Saved credential unavailable"));
+            options.Add(new ConnectionCredentialOption(new SecretRef(savedReference), ConnectionsText.SavedCredentialUnavailableOption));
         }
 
         return options;
@@ -606,19 +604,19 @@ public sealed class ConnectionEditorViewModel : ObservableObject
 
     public string HostKeyReviewTitle => HostKeyReview?.Disposition switch
     {
-        SshHostKeyDisposition.Unknown => "Unknown SSH host key",
-        SshHostKeyDisposition.Changed => "SSH host key changed",
-        SshHostKeyDisposition.Trusted => "SSH host key trusted",
-        SshHostKeyDisposition.VerificationDisabled => "SSH host-key verification disabled",
+        SshHostKeyDisposition.Unknown => ConnectionsText.HostKeyReviewUnknownTitle,
+        SshHostKeyDisposition.Changed => ConnectionsText.HostKeyReviewChangedTitle,
+        SshHostKeyDisposition.Trusted => ConnectionsText.HostKeyReviewTrustedTitle,
+        SshHostKeyDisposition.VerificationDisabled => ConnectionsText.HostKeyReviewVerificationDisabledTitle,
         _ => string.Empty,
     };
 
     public string TrustedHostKeyFingerprint => HostKeyReview?.Trusted?.Sha256Fingerprint
-        ?? "No previously trusted key";
+        ?? ConnectionsText.NoPreviouslyTrustedKey;
 
     public string TrustHostKeyLabel => HostKeyReview?.Disposition == SshHostKeyDisposition.Changed
-        ? "Replace Trusted Key…"
-        : "Trust Host Key…";
+        ? ConnectionsText.ReplaceTrustedKeyButton
+        : ConnectionsText.TrustHostKeyButton;
 
     public bool CanTrustHostKey => !IsTesting
         && HostKeyReview?.Disposition is SshHostKeyDisposition.Unknown or SshHostKeyDisposition.Changed;
@@ -640,10 +638,10 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         }
         catch (Exception exception) when (exception is ArgumentException or OverflowException)
         {
-            TestStatus = "Validation failed";
+            TestStatus = CommonText.ValidationFailed;
             TestDetail = DescribeRefusal(
                 exception,
-                "Asura can't test the connection with these settings. Check each value, then test again.");
+                ConnectionsText.ConnectionTestRefusedFallback);
             ReportError(TestDetail, TestStatus);
             return;
         }
@@ -656,8 +654,8 @@ public sealed class ConnectionEditorViewModel : ObservableObject
                 id => _savedConnections.FirstOrDefault(saved => saved.Id == id));
             if (resolved is null)
             {
-                TestStatus = "Validation failed";
-                TestDetail = "The referenced connection no longer exists.";
+                TestStatus = CommonText.ValidationFailed;
+                TestDetail = ConnectionsText.ReferencedConnectionNoLongerExists;
                 return;
             }
 
@@ -666,8 +664,8 @@ public sealed class ConnectionEditorViewModel : ObservableObject
 
         IsTesting = true;
         OnPropertyChanged(nameof(CanTrustHostKey));
-        TestStatus = "Testing connection";
-        TestDetail = "Validating profile…";
+        TestStatus = ConnectionsText.TestingConnectionStatus;
+        TestDetail = ConnectionsText.ValidatingProfileDetail;
         Diagnostics.Clear();
         HostKeyReview = null;
         var progress = new Progress<ConnectionProgress>(item =>
@@ -691,26 +689,26 @@ public sealed class ConnectionEditorViewModel : ObservableObject
             {
                 case ConnectionRuntimeResult<ConnectionTestReport>.Success success:
                     TestStatus = success.Value.EndpointReached
-                        ? "Connection succeeded"
-                        : "Configuration validated";
+                        ? ConnectionsText.ConnectionSucceededStatus
+                        : ConnectionsText.ConfigurationValidatedStatus;
                     TestDetail = success.Value.Verification switch
                     {
                         ConnectionTestVerification.RuntimeAvailable =>
-                            "The required local runtime is available.",
+                            ConnectionsText.VerificationRuntimeAvailable,
                         ConnectionTestVerification.ConfigurationValidated =>
-                            "Runtime and credential references are valid. The stored credential is claimed only when a terminal starts.",
+                            ConnectionsText.VerificationConfigurationValidatedTerminal,
                         ConnectionTestVerification.EndpointAuthenticated =>
-                            "The SSH endpoint accepted authentication.",
+                            ConnectionsText.VerificationEndpointAuthenticated,
                         ConnectionTestVerification.ContainerReachable =>
-                            "The Docker container is reachable.",
+                            ConnectionsText.VerificationContainerReachable,
                         ConnectionTestVerification.DistributionReachable =>
-                            "The WSL distribution is reachable.",
+                            ConnectionsText.VerificationDistributionReachable,
                         _ => throw new ArgumentOutOfRangeException(nameof(result)),
                     };
                     await ProbeGitRepositoryAsync(profile, cancellationToken);
                     break;
                 case ConnectionRuntimeResult<ConnectionTestReport>.Failure failure:
-                    TestStatus = "Test failed";
+                    TestStatus = CommonText.TestFailed;
                     TestDetail = $"{failure.Error.Message} {RecoveryText(failure.Error.RecoveryAction)}".Trim();
                     ReportError(TestDetail, TestStatus);
                     break;
@@ -720,13 +718,13 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            TestStatus = "Test canceled";
-            TestDetail = "The connection test was canceled.";
+            TestStatus = CommonText.TestCanceled;
+            TestDetail = ConnectionsText.ConnectionTestCanceledDetail;
         }
         catch (Exception)
         {
-            TestStatus = "Test failed";
-            TestDetail = "Asura couldn't finish testing the connection. Try again.";
+            TestStatus = CommonText.TestFailed;
+            TestDetail = ConnectionsText.ConnectionTestCouldNotFinish;
         }
         finally
         {
@@ -754,25 +752,25 @@ public sealed class ConnectionEditorViewModel : ObservableObject
                 cancellationToken);
             if (result is ConnectionRuntimeResult<SshHostKeyReview>.Failure failure)
             {
-                TestStatus = "Host key not trusted";
+                TestStatus = ConnectionsText.HostKeyNotTrustedStatus;
                 TestDetail = $"{failure.Error.Message} {RecoveryText(failure.Error.RecoveryAction)}".Trim();
                 ReportError(TestDetail, TestStatus);
                 return;
             }
 
             HostKeyReview = ((ConnectionRuntimeResult<SshHostKeyReview>.Success)result).Value;
-            TestStatus = "Host key trusted";
-            TestDetail = "The host key is trusted. Test again to check the connection.";
+            TestStatus = ConnectionsText.HostKeyTrustedStatus;
+            TestDetail = ConnectionsText.HostKeyTrustedDetail;
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            TestStatus = "Host-key review canceled";
-            TestDetail = "The trusted host key wasn't changed.";
+            TestStatus = ConnectionsText.HostKeyReviewCanceledStatus;
+            TestDetail = ConnectionsText.HostKeyReviewCanceledDetail;
         }
         catch (Exception)
         {
-            TestStatus = "Host key not trusted";
-            TestDetail = "Asura couldn't save your choice to trust this host key. Try again.";
+            TestStatus = ConnectionsText.HostKeyNotTrustedStatus;
+            TestDetail = ConnectionsText.HostKeyTrustCouldNotSave;
         }
         finally
         {
@@ -789,7 +787,7 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         var result = await _securityRuntime!.DiagnoseAsync(profile, progress, cancellationToken);
         if (result is ConnectionRuntimeResult<ConnectionDiagnosticsReport>.Failure failure)
         {
-            TestStatus = "Test failed";
+            TestStatus = CommonText.TestFailed;
             TestDetail = $"{failure.Error.Message} {RecoveryText(failure.Error.RecoveryAction)}".Trim();
             ReportError(TestDetail, TestStatus);
             return;
@@ -806,30 +804,30 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         {
             TestStatus = diagnosticFailure.Code switch
             {
-                ConnectionRuntimeErrorCode.UnknownHostKey => "Unknown host key",
-                ConnectionRuntimeErrorCode.HostKeyChanged => "Host key changed",
-                ConnectionRuntimeErrorCode.AuthenticationRequired => "Authentication required",
-                ConnectionRuntimeErrorCode.AuthenticationFailed => "Authentication failed",
-                ConnectionRuntimeErrorCode.PermissionDenied => "Permission denied",
-                ConnectionRuntimeErrorCode.Timeout => "Connection timed out",
-                ConnectionRuntimeErrorCode.Offline => "Connection unavailable",
-                _ => "The test found a problem",
+                ConnectionRuntimeErrorCode.UnknownHostKey => ConnectionsText.FailureUnknownHostKey,
+                ConnectionRuntimeErrorCode.HostKeyChanged => ConnectionsText.FailureHostKeyChanged,
+                ConnectionRuntimeErrorCode.AuthenticationRequired => ConnectionsText.FailureAuthenticationRequired,
+                ConnectionRuntimeErrorCode.AuthenticationFailed => ConnectionsText.FailureAuthenticationFailed,
+                ConnectionRuntimeErrorCode.PermissionDenied => ConnectionsText.FailurePermissionDenied,
+                ConnectionRuntimeErrorCode.Timeout => ConnectionsText.FailureTimeout,
+                ConnectionRuntimeErrorCode.Offline => ConnectionsText.FailureOffline,
+                _ => ConnectionsText.FailureOther,
             };
             TestDetail = $"{diagnosticFailure.Message} {RecoveryText(diagnosticFailure.RecoveryAction)}".Trim();
             return;
         }
 
         TestStatus = report.Verification == ConnectionTestVerification.EndpointAuthenticated
-            ? "Connection succeeded"
-            : "Test passed";
+            ? ConnectionsText.ConnectionSucceededStatus
+            : ConnectionsText.TestPassedStatus;
         TestDetail = report.Verification switch
         {
-            ConnectionTestVerification.EndpointAuthenticated => "The SSH endpoint accepted authentication.",
-            ConnectionTestVerification.ContainerReachable => "The Docker container is reachable.",
-            ConnectionTestVerification.DistributionReachable => "The WSL distribution is reachable.",
-            ConnectionTestVerification.RuntimeAvailable => "The required local runtime is available.",
-            ConnectionTestVerification.ConfigurationValidated => "The connection configuration is valid.",
-            null => "All completed checks passed.",
+            ConnectionTestVerification.EndpointAuthenticated => ConnectionsText.VerificationEndpointAuthenticated,
+            ConnectionTestVerification.ContainerReachable => ConnectionsText.VerificationContainerReachable,
+            ConnectionTestVerification.DistributionReachable => ConnectionsText.VerificationDistributionReachable,
+            ConnectionTestVerification.RuntimeAvailable => ConnectionsText.VerificationRuntimeAvailable,
+            ConnectionTestVerification.ConfigurationValidated => ConnectionsText.VerificationConfigurationValid,
+            null => ConnectionsText.VerificationAllChecksPassed,
             _ => throw new ArgumentOutOfRangeException(nameof(report.Verification)),
         };
         await ProbeGitRepositoryAsync(profile, cancellationToken);
@@ -869,12 +867,12 @@ public sealed class ConnectionEditorViewModel : ObservableObject
                 KeepAliveFailures)
             : ConnectionKeepAlive.Disabled;
         var directory = OpensGitRepository
-            ? Required(RepositoryPath, "Repository path")
+            ? Required(RepositoryPath, ConnectionsText.RepositoryPathRequired)
             : Optional(StartupDirectory);
         return new ConnectionProfile(
             _id,
             _schemaVersion,
-            Required(Name, "Connection name"),
+            Required(Name, ConnectionsText.ConnectionNameRequired),
             endpoint,
             authentication,
             new ConnectionStartup(directory, _environment, SingleLineCommand()),
@@ -893,14 +891,14 @@ public sealed class ConnectionEditorViewModel : ObservableObject
     {
         ConnectionKind.Local => new ConnectionEndpoint.Local(Optional(LocalShell)),
         ConnectionKind.Ssh => new ConnectionEndpoint.Ssh(
-            Required(Host, "SSH host"),
+            Required(Host, ConnectionsText.SshHostRequired),
             ValidPort(),
             Optional(Username)),
         ConnectionKind.Docker => new ConnectionEndpoint.Docker(
-            Required(Container, "Docker container"),
+            Required(Container, ConnectionsText.DockerContainerRequired),
             Optional(DockerContext)),
         ConnectionKind.Wsl => new ConnectionEndpoint.Wsl(
-            Required(Distribution, "WSL distribution"),
+            Required(Distribution, ConnectionsText.WslDistributionRequired),
             Optional(Username)),
         _ => throw new ArgumentOutOfRangeException(nameof(Kind), Kind, null),
     };
@@ -916,7 +914,7 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         if (_gitClient is null)
         {
             throw FailureReason.Readable(new InvalidOperationException(
-                "Git isn't available in this version of Asura, so repositories can't be browsed."));
+                ConnectionsText.GitUnavailableForBrowsing));
         }
 
         // A chosen saved connection is the endpoint: the browse probe uses it
@@ -954,20 +952,20 @@ public sealed class ConnectionEditorViewModel : ObservableObject
             return;
         }
 
-        TestStatus = "Opening repository";
-        TestDetail = $"Resolving {path} on the target…";
+        TestStatus = ConnectionsText.OpeningRepositoryStatus;
+        TestDetail = ConnectionsText.ResolvingRepositoryDetail(path);
         var result = await _gitClient.OpenRepositoryAsync(profile, path, cancellationToken);
         if (result is GitResult<GitRepositoryHandle>.Failure failure)
         {
-            TestStatus = "Repository not opened";
+            TestStatus = ConnectionsText.RepositoryNotOpenedStatus;
             TestDetail = failure.Error.Message;
             ReportError(TestDetail, TestStatus);
             return;
         }
 
         var handle = ((GitResult<GitRepositoryHandle>.Success)result).Value;
-        TestStatus = "Repository opened";
-        TestDetail = $"Git repository at {handle.WorkingTreeRoot}.";
+        TestStatus = ConnectionsText.RepositoryOpenedStatus;
+        TestDetail = ConnectionsText.RepositoryOpenedDetail(handle.WorkingTreeRoot);
     }
 
     private ConnectionAuthentication BuildAuthentication() => Authentication switch
@@ -976,9 +974,9 @@ public sealed class ConnectionEditorViewModel : ObservableObject
             new ConnectionAuthentication.None(),
         ConnectionAuthenticationChoice.SshAgent => new ConnectionAuthentication.SshAgent(),
         ConnectionAuthenticationChoice.Password => new ConnectionAuthentication.Password(
-            new SecretRef(Required(SecretReference, "Password secret reference"))),
+            new SecretRef(Required(SecretReference, ConnectionsText.PasswordSecretReferenceRequired))),
         ConnectionAuthenticationChoice.PrivateKey => new ConnectionAuthentication.PrivateKey(
-            new SecretRef(Required(SecretReference, "Private-key secret reference")),
+            new SecretRef(Required(SecretReference, ConnectionsText.PrivateKeySecretReferenceRequired)),
             Optional(PassphraseSecretReference) is { } passphrase
                 ? new SecretRef(passphrase)
                 : null),
@@ -1056,12 +1054,12 @@ public sealed class ConnectionEditorViewModel : ObservableObject
     /// </summary>
     private static string Required(
         string value,
-        string label,
+        string requiredMessage,
         [CallerArgumentExpression(nameof(value))] string field = "")
     {
         if (string.IsNullOrWhiteSpace(value))
         {
-            throw InvalidField.Exception(field, $"{label} is required.");
+            throw InvalidField.Exception(field, requiredMessage);
         }
 
         return value.Trim();
@@ -1074,7 +1072,7 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         && command.Any(char.IsControl)
             ? throw InvalidField.Exception(
                 nameof(StartupCommand),
-                "The startup command must be one line. Remove the line breaks and tabs from it.")
+                ConnectionsText.StartupCommandSingleLine)
             : Optional(StartupCommand);
 
     private int ValidPort() => _unparsedPort is null && Port is >= 1 and <= 65535
@@ -1083,29 +1081,29 @@ public sealed class ConnectionEditorViewModel : ObservableObject
 
     private static string ProgressTitle(ConnectionProgressStage stage) => stage switch
     {
-        ConnectionProgressStage.ValidatingProfile => "Validating profile",
-        ConnectionProgressStage.DetectingRuntime => "Detecting runtime",
-        ConnectionProgressStage.ResolvingCredentials => "Checking credentials",
-        ConnectionProgressStage.BuildingLaunchPlan => "Building launch plan",
-        ConnectionProgressStage.InspectingHostKey => "Inspecting host key",
-        ConnectionProgressStage.Authenticating => "Authenticating",
-        ConnectionProgressStage.ProbingEndpoint => "Probing endpoint",
-        ConnectionProgressStage.Reconnecting => "Reconnecting",
-        ConnectionProgressStage.Completed => "Test complete",
-        _ => "Testing connection",
+        ConnectionProgressStage.ValidatingProfile => ConnectionsText.ProgressValidatingProfile,
+        ConnectionProgressStage.DetectingRuntime => ConnectionsText.ProgressDetectingRuntime,
+        ConnectionProgressStage.ResolvingCredentials => ConnectionsText.ProgressCheckingCredentials,
+        ConnectionProgressStage.BuildingLaunchPlan => ConnectionsText.ProgressBuildingLaunchPlan,
+        ConnectionProgressStage.InspectingHostKey => ConnectionsText.ProgressInspectingHostKey,
+        ConnectionProgressStage.Authenticating => ConnectionsText.ProgressAuthenticating,
+        ConnectionProgressStage.ProbingEndpoint => ConnectionsText.ProgressProbingEndpoint,
+        ConnectionProgressStage.Reconnecting => ConnectionsText.ProgressReconnecting,
+        ConnectionProgressStage.Completed => ConnectionsText.ProgressTestComplete,
+        _ => ConnectionsText.TestingConnectionStatus,
     };
 
     private static string RecoveryText(ConnectionRecoveryAction action) => action switch
     {
-        ConnectionRecoveryAction.EditProfile => "Edit the connection, then try again.",
-        ConnectionRecoveryAction.InstallRuntime => "Install it, then try again.",
-        ConnectionRecoveryAction.UnlockSecretVault => $"Unlock {PlatformTerms.SecretStore}, then try again.",
-        ConnectionRecoveryAction.ProvideAuthentication => "Check the sign-in settings, then try again.",
-        ConnectionRecoveryAction.ReviewHostKey => "Review the host key, then connect again.",
-        ConnectionRecoveryAction.GrantPermission => "Allow access in the system settings, then try again.",
-        ConnectionRecoveryAction.Retry or ConnectionRecoveryAction.Reconnect => "Try again.",
-        ConnectionRecoveryAction.SelectContainer => "Choose a running container, then try again.",
-        ConnectionRecoveryAction.SelectDistribution => "Choose an installed WSL distribution, then try again.",
+        ConnectionRecoveryAction.EditProfile => ConnectionsText.RecoveryEditProfile,
+        ConnectionRecoveryAction.InstallRuntime => ConnectionsText.RecoveryInstallRuntime,
+        ConnectionRecoveryAction.UnlockSecretVault => ConnectionsText.RecoveryUnlockSecretStore(PlatformTerms.SecretStore),
+        ConnectionRecoveryAction.ProvideAuthentication => ConnectionsText.RecoveryProvideAuthentication,
+        ConnectionRecoveryAction.ReviewHostKey => ConnectionsText.RecoveryReviewHostKey,
+        ConnectionRecoveryAction.GrantPermission => ConnectionsText.RecoveryGrantPermission,
+        ConnectionRecoveryAction.Retry or ConnectionRecoveryAction.Reconnect => CommonText.TryAgainSentence,
+        ConnectionRecoveryAction.SelectContainer => ConnectionsText.RecoverySelectContainer,
+        ConnectionRecoveryAction.SelectDistribution => ConnectionsText.RecoverySelectDistribution,
         _ => string.Empty,
     };
 }

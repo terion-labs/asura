@@ -1,6 +1,7 @@
 using System.Net.Sockets;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Renci.SshNet.Common;
 
 namespace Asura.Files;
@@ -12,17 +13,21 @@ namespace Asura.Files;
 /// </summary>
 internal static class SshTunnelFailureText
 {
+    public const string BrowserRoute = "browser";
+
+    public const string DatabaseTunnel = "database";
+
     public static string Describe(string what, ConnectionProfile connection, Exception exception)
     {
         SecretSafeDiagnosticProjection.WriteTrace("ssh.tunnel.open-failed", exception);
         var reason = exception switch
         {
             SshAuthenticationException =>
-                "The server didn't accept the credentials. Check the username and password or key in the connection, then try again.",
+                ConnectionsText.SshTunnelCredentialsRejected,
             SshOperationTimeoutException or SocketException or SshConnectionException =>
-                "The server didn't respond. Check that the host is reachable, then try again.",
-            _ => "Try again. If it keeps failing, test the connection in Settings.",
+                ConnectionsText.SshTunnelNoResponse,
+            _ => ConnectionsText.SshTunnelRetry,
         };
-        return $"Asura couldn't open {what} through “{connection.Name}”. {reason}";
+        return $"{ConnectionsText.SshTunnelOpenFailed(what, connection.Name)} {reason}";
     }
 }

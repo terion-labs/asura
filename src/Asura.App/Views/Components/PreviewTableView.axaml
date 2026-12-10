@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.PreviewTableView"
     x:DataType="vm:PreviewTableViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
@@ -56,7 +57,7 @@
             Classes="Dense"
             ItemsSource="{Binding Rows}"
             SelectionMode="Single"
-            AutomationProperties.Name="Rows">
+            AutomationProperties.Name="{x:Static v:FilesText.PreviewTableRowsName}">
           <ListBox.ItemTemplate>
               <DataTemplate>
                 <Border Classes="PreviewRow" Classes.even="{Binding IsEven}">

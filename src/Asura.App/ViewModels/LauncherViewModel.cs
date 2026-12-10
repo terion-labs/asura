@@ -180,8 +180,8 @@ public sealed class LauncherViewModel : ObservableObject, IDisposable
     public bool HasNoSearchResults => !HasSearchResults;
 
     public string SearchEmptyState => string.IsNullOrWhiteSpace(SearchQuery)
-        ? "No commands or saved launch targets are available."
-        : $"No commands or launch targets match ‘{SearchQuery.Trim()}’.";
+        ? ShellText.PaletteNoTargets
+        : ShellText.PaletteNoMatch(SearchQuery.Trim());
 
     public string SearchQuery
     {

@@ -6,6 +6,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Templates;
@@ -416,8 +417,8 @@ internal sealed record ProcessColumnHeader(string Title, ListSortDirection? Dire
 {
     public override string ToString() => Direction switch
     {
-        ListSortDirection.Ascending => $"{Title}, sorted ascending",
-        ListSortDirection.Descending => $"{Title}, sorted descending",
+        ListSortDirection.Ascending => MonitorText.ProcessColumnSortedAscending(Title),
+        ListSortDirection.Descending => MonitorText.ProcessColumnSortedDescending(Title),
         _ => Title,
     };
 }

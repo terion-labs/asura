@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -43,47 +44,47 @@ internal static class WorkspaceIsolationText
     public static string? ReasonBeforeRetry(WorkspaceIsolationError error)
     {
         ArgumentNullException.ThrowIfNull(error);
-        return IsDefaultMessage(error) && Parts(error.Code) is (var reason, TryAgain) ? reason : null;
+        return IsDefaultMessage(error) && Parts(error.Code) is (var reason, _, true) ? reason : null;
     }
 
-    internal static string Curated(WorkspaceIsolationErrorCode code)
-    {
-        var (reason, step) = Parts(code);
-        return step.Length == 0 ? reason : $"{reason} {step}";
-    }
+    internal static string Curated(WorkspaceIsolationErrorCode code) => Parts(code).Full;
 
-    private const string TryAgain = "Try again.";
-
-    private static (string Reason, string Step) Parts(WorkspaceIsolationErrorCode code) => code switch
+    /// <summary>
+    /// The reason alone, the whole message with its step, and whether that
+    /// step is only "Try again.". Each is a message of its own, so a
+    /// translation never joins a reason to a step.
+    /// </summary>
+    private static (string Reason, string Full, bool StepIsRetry) Parts(WorkspaceIsolationErrorCode code) => code switch
     {
         WorkspaceIsolationErrorCode.RuntimeMissing =>
-            ("Isolated workspaces need a runtime that isn’t installed.", "Install it from the workspace’s settings, then try again."),
+            (WorkspacesText.IsolationRuntimeMissing, WorkspacesText.IsolationRuntimeMissingWithStep, false),
         WorkspaceIsolationErrorCode.RuntimeVersionTooOld =>
-            ("The runtime for isolated workspaces is out of date.", "Update it from the workspace’s settings, then try again."),
+            (WorkspacesText.IsolationRuntimeVersionTooOld, WorkspacesText.IsolationRuntimeVersionTooOldWithStep, false),
         WorkspaceIsolationErrorCode.RuntimeUnavailable =>
-            ("The runtime for isolated workspaces isn’t running.", "Start it, then try again."),
+            (WorkspacesText.IsolationRuntimeUnavailable, WorkspacesText.IsolationRuntimeUnavailableWithStep, false),
         WorkspaceIsolationErrorCode.PrepareFailed =>
-            ("Asura couldn’t prepare the workspace environment.", TryAgain),
+            (WorkspacesText.IsolationPrepareFailed, WorkspacesText.IsolationPrepareFailedWithStep, true),
         WorkspaceIsolationErrorCode.StopFailed =>
-            ("Asura couldn’t stop the workspace environment.", TryAgain),
+            (WorkspacesText.IsolationStopFailed, WorkspacesText.IsolationStopFailedWithStep, true),
         WorkspaceIsolationErrorCode.WorkingDirectoryNotMounted =>
-            ("This folder isn’t shared with the workspace environment.", "Choose a shared folder, or add this one under Shared folders in the workspace’s settings."),
+            (WorkspacesText.IsolationWorkingDirectoryNotMounted, WorkspacesText.IsolationWorkingDirectoryNotMountedWithStep, false),
         WorkspaceIsolationErrorCode.UnsupportedConnectionKind =>
-            ("This type of connection can’t run in an isolated workspace.", "To use it, turn off isolation for this workspace."),
+            (WorkspacesText.IsolationUnsupportedConnectionKind, WorkspacesText.IsolationUnsupportedConnectionKindWithStep, false),
         WorkspaceIsolationErrorCode.HostCredentialBrokerUnavailable =>
-            ("This connection signs in with a helper on this computer that the workspace environment can’t use.", "To use it, turn off isolation for this workspace."),
+            (WorkspacesText.IsolationHostCredentialBrokerUnavailable, WorkspacesText.IsolationHostCredentialBrokerUnavailableWithStep, false),
         WorkspaceIsolationErrorCode.Cancelled =>
-            ("Starting the workspace environment was canceled.", string.Empty),
+            (WorkspacesText.IsolationCancelled, WorkspacesText.IsolationCancelled, false),
         WorkspaceIsolationErrorCode.Timeout =>
-            ("The workspace environment didn’t respond in time.", TryAgain),
+            (WorkspacesText.IsolationTimeout, WorkspacesText.IsolationTimeoutWithStep, true),
         WorkspaceIsolationErrorCode.ExecutableMappingUnavailable =>
-            ("This program isn’t available in the workspace environment.", "To run it, turn off isolation for this workspace."),
+            (WorkspacesText.IsolationExecutableMappingUnavailable, WorkspacesText.IsolationExecutableMappingUnavailableWithStep, false),
         WorkspaceIsolationErrorCode.PersistentEnvironmentResetRequired =>
-            ("The workspace environment was made with older settings.", "Choose Recreate Environment in the workspace’s settings. Recreating removes packages and files installed in the environment, but not folders shared from this computer."),
+            (WorkspacesText.IsolationPersistentEnvironmentResetRequired, WorkspacesText.IsolationPersistentEnvironmentResetRequiredWithStep, false),
         WorkspaceIsolationErrorCode.SshHostKeyTrustUnavailable =>
-            ("SSH connections that check the server’s host key can’t run in an isolated workspace yet.", "To use this connection, turn off isolation for this workspace."),
+            (WorkspacesText.IsolationSshHostKeyTrustUnavailable, WorkspacesText.IsolationSshHostKeyTrustUnavailableWithStep, false),
         WorkspaceIsolationErrorCode.ImageNotBootable =>
-            ("The chosen image can’t start as a workspace environment.", "Choose an image that boots a full Linux system."),
-        _ => ("Asura couldn’t start the workspace environment.", TryAgain),
+            (WorkspacesText.IsolationImageNotBootable, WorkspacesText.IsolationImageNotBootableWithStep, false),
+        _ =>
+            (WorkspacesText.IsolationDefault, WorkspacesText.IsolationDefaultWithStep, true),
     };
 }

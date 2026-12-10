@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -120,7 +121,7 @@ public sealed partial class SavedScreenEditorDialog : DialogWindow
                 ViewModel.ErrorNotices.Report(FailureReason.Refusal(
                     "saved-screen.editor.save.refused",
                     exception,
-                    "Asura couldn’t save the screen. Check its layout and panels, then save again."));
+                    WorkspacesText.ScreenEditorSaveRefused));
                 this.FindControl<Control>("FormErrors")?.BringIntoView();
             }
         }
@@ -144,8 +145,8 @@ public sealed partial class SavedScreenEditorDialog : DialogWindow
         try
         {
             var discard = await Confirmations.DiscardChanges(
-                    "Discard Saved Screen Changes?",
-                    "The unsaved name, description, panel assignments, and startup settings will be lost.")
+                    WorkspacesText.ScreenEditorDiscardTitle,
+                    WorkspacesText.ScreenEditorDiscardDetail)
                 .ShowDialog<bool>(this);
             if (!discard)
             {

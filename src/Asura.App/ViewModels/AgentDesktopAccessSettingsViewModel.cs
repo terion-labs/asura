@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -19,11 +20,14 @@ public sealed class AgentDesktopAccessSettingsViewModel : ObservableObject
     internal static readonly Uri MacAccessibilitySettings =
         new("x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility");
 
-    /// <summary>The list's name in System Settings through macOS 26.</summary>
-    internal const string MacAccessibilityList = "Accessibility";
+    /// <summary>
+    /// The list's name in System Settings through macOS 26, as Apple's own
+    /// translation of System Settings writes it.
+    /// </summary>
+    internal static string MacAccessibilityList => AgentText.MacAccessibilityListName;
 
-    /// <summary>The same list's name in System Settings from macOS 27.</summary>
-    internal const string MacDeviceControlList = "Device Control and Data Access";
+    /// <summary>The same list's name in System Settings from macOS 27, as Apple writes it.</summary>
+    internal static string MacDeviceControlList => AgentText.MacDeviceControlListName;
 
     private readonly IAgentDesktopSessionHost? _host;
     private readonly IUiThreadDispatcher _dispatcher;
@@ -43,14 +47,16 @@ public sealed class AgentDesktopAccessSettingsViewModel : ObservableObject
     /// </param>
     /// <param name="macSystemSettingsList">
     /// What this Mac's System Settings calls the list the grant is given in:
-    /// <see cref="MacAccessibilityList"/> or <see cref="MacDeviceControlList"/>.
+    /// <see cref="MacAccessibilityList"/> or <see cref="MacDeviceControlList"/>;
+    /// null means <see cref="MacAccessibilityList"/>.
     /// </param>
     public AgentDesktopAccessSettingsViewModel(
         IAgentDesktopSessionHost? host,
         IUiThreadDispatcher? dispatcher = null,
         Func<Uri, Task<bool>>? openMacSystemSettings = null,
-        string macSystemSettingsList = MacAccessibilityList)
+        string? macSystemSettingsList = null)
     {
+        macSystemSettingsList ??= MacAccessibilityList;
         ArgumentException.ThrowIfNullOrWhiteSpace(macSystemSettingsList);
         _host = host;
         _dispatcher = dispatcher ?? AvaloniaUiThreadDispatcher.Instance;
@@ -106,25 +112,25 @@ public sealed class AgentDesktopAccessSettingsViewModel : ObservableObject
 
     public string StateLabel => State switch
     {
-        AgentDesktopAccessState.Granted => "Ready",
-        AgentDesktopAccessState.NotGranted => "Access not granted",
-        AgentDesktopAccessState.Unavailable => "Unavailable",
-        _ => "Checking…",
+        AgentDesktopAccessState.Granted => CommonText.Ready,
+        AgentDesktopAccessState.NotGranted => AgentText.DesktopAccessAccessNotGranted,
+        AgentDesktopAccessState.Unavailable => CommonText.Unavailable,
+        _ => AgentText.DesktopAccessChecking,
     };
 
     public string StateDetail => State switch
     {
         AgentDesktopAccessState.Granted =>
-            "The system lets Asura operate other apps. The agent also needs the desktop app permissions under Tool permissions.",
+            AgentText.DesktopAccessGrantedDetail,
         AgentDesktopAccessState.NotGranted when _systemSettingsDidNotOpen =>
-            $"Asura couldn’t open System Settings. Open it, go to Privacy & Security › {_macSystemSettingsList}, and turn on Asura.",
+            AgentText.DesktopAccessSettingsFailedDetail(_macSystemSettingsList),
         AgentDesktopAccessState.NotGranted when OffersSystemSettings =>
-            $"Turn on Asura in Privacy & Security › {_macSystemSettingsList} in System Settings. Until then, the agent asks you for it when it needs another app.",
+            AgentText.DesktopAccessTurnOnDetail(_macSystemSettingsList),
         AgentDesktopAccessState.NotGranted =>
-            "The system hasn’t given Asura accessibility access yet. The agent asks you for it when it needs another app.",
+            AgentText.DesktopAccessNotGrantedDetail,
         AgentDesktopAccessState.Unavailable =>
-            "This copy of Asura can’t operate other apps on this computer, so the agent isn’t offered the desktop app tools.",
-        _ => "Asura is reading the system’s accessibility setting.",
+            AgentText.DesktopAccessUnavailableDetail,
+        _ => AgentText.DesktopAccessCheckingDetail,
     };
 
     public StatusTone StateTone => State switch
@@ -143,7 +149,7 @@ public sealed class AgentDesktopAccessSettingsViewModel : ObservableObject
 
     /// <summary>The System Settings action as a screen reader names it.</summary>
     public string OpenSystemSettingsName =>
-        $"Open {_macSystemSettingsList} in System Settings";
+        AgentText.DesktopAccessOpenListName(_macSystemSettingsList);
 
     /// <summary>
     /// Reads the state again. The person can change the grant while Asura

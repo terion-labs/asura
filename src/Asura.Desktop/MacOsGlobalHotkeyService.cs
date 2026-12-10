@@ -1,6 +1,7 @@
 using System.Runtime.InteropServices;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Desktop;
 
@@ -78,7 +79,7 @@ internal sealed class MacOsGlobalHotkeyService : IGlobalHotkeyService
                 EventHotKeyExistsError => Failure(
                     GlobalHotkeyRegistrationErrorCode.Conflict,
                     "global_hotkey_conflict",
-                    "Another app already uses this shortcut."),
+                    TerminalText.ShortcutInUse),
                 EventHotKeyInvalidError => Failure(
                     GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                     "global_hotkey_invalid_gesture",

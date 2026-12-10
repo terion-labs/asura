@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Controls;
 
@@ -32,7 +33,7 @@ public sealed record TerminalCommandDispatchResult(
     internal static TerminalCommandDispatchResult Pending() => new(
         Outcome.Pending,
         CommandId: null,
-        "Waiting for the rest of the terminal shortcut.");
+        TerminalText.ShortcutPending);
 
     internal static TerminalCommandDispatchResult PassedThrough() => new(
         Outcome.PassedThrough,
@@ -61,6 +62,6 @@ public sealed record TerminalCommandDispatchResult(
         ? new(
             Outcome.Rejected,
             CommandId: null,
-            "That key sequence isn’t assigned to a command.")
+            TerminalText.KeySequenceUnassigned)
         : NotMatched();
 }

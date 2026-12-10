@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input.Platform;
 using Exclr8Cef;
@@ -16,25 +17,25 @@ internal sealed partial class CefBrowserView
 
         if (BrowserAddress.TryParse(args.LinkUrl, out var link))
         {
-            args.InsertCommand(1, "Open Link in New Panel", () =>
+            args.InsertCommand(1, BrowserText.ContextOpenLinkInNewPanel, () =>
             {
                 RequestNewTab(link.Value.AbsoluteUri, true, BrowserOpenTarget.NewPanel);
                 return Task.CompletedTask;
             });
-            args.InsertCommand(2, "Copy Link Address", () => CopyAddressAsync(args.LinkUrl));
+            args.InsertCommand(2, BrowserText.ContextCopyLinkAddress, () => CopyAddressAsync(args.LinkUrl));
         }
 
         if (BrowserAddress.TryParse(args.SourceUrl, out var image))
         {
-            args.InsertCommand(0, "Open Image in New Tab", () =>
+            args.InsertCommand(0, BrowserText.ContextOpenImageInNewTab, () =>
             {
                 RequestNewTab(image.Value.AbsoluteUri, true);
                 return Task.CompletedTask;
             });
-            args.InsertCommand(1, "Copy Image Address", () => CopyAddressAsync(args.SourceUrl));
+            args.InsertCommand(1, BrowserText.ContextCopyImageAddress, () => CopyAddressAsync(args.SourceUrl));
         }
 
-        args.InsertCommand(args.Items.Count, "Developer Tools", () =>
+        args.InsertCommand(args.Items.Count, BrowserText.ContextDeveloperTools, () =>
         {
             if (!_disposed)
             {

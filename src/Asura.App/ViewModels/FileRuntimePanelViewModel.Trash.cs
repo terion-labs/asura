@@ -1,5 +1,6 @@
 using System.Runtime.ExceptionServices;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -47,7 +48,7 @@ public sealed partial class FileRuntimePanelViewModel
         if (!CanMoveToTrash || !CanDelete || _trash is not { } trash || _isTrashBusy)
         {
             SetOperationIssue(FileOperationIssue.Validation(
-                "Choose an item that can be moved to the Trash."));
+                FilesText.ChooseTrashableItem));
             return false;
         }
 
@@ -57,7 +58,7 @@ public sealed partial class FileRuntimePanelViewModel
         if (paths.Length == 0 || paths.Any(path => path is null))
         {
             SetOperationIssue(FileOperationIssue.Validation(
-                "The selection includes an item outside this computer's files."));
+                FilesText.SelectionOutsideComputer));
             return false;
         }
 
@@ -205,11 +206,11 @@ public sealed partial class FileRuntimePanelViewModel
             var canUndoAgain = remaining > 0;
             ReportTrashIssue(operation, new FileOperationIssue(
                 FileOperationIssueKind.Conflict,
-                "Couldn’t put back from the Trash",
+                FilesText.PutBackFailedTitle,
                 failure,
                 canUndoAgain
-                    ? "Choose Undo again to put back the rest, or use Put Back in the Trash."
-                    : "Use Put Back in the Trash, or move the item back by hand.",
+                    ? FilesText.PutBackRestAction
+                    : FilesText.PutBackByHandAction,
                 CanRetry: canUndoAgain));
         }
 
@@ -241,20 +242,20 @@ public sealed partial class FileRuntimePanelViewModel
         {
             return new FileOperationIssue(
                 FileOperationIssueKind.Configuration,
-                "Couldn’t move to the Trash",
+                FilesText.MoveToTrashFailedTitle,
                 exception.Message,
-                "Make the Trash folder yours and private to you, then try again. It is usually in .local/share in your home folder.",
+                FilesText.TrashFolderAction,
                 CanRetry: true);
         }
 
         var name = Path.GetFileName(path);
         return new FileOperationIssue(
             FileOperationIssueKind.Unexpected,
-            "Couldn’t move to the Trash",
+            FilesText.MoveToTrashFailedTitle,
             exception is UnauthorizedAccessException
-                ? $"“{name}” couldn't be moved to the Trash because you don't have permission to change it."
-                : $"“{name}” couldn't be moved to the Trash. Check that it isn't open in another app, then try again.",
-            "Check that you can change this folder, then try again.",
+                ? FilesText.MoveToTrashDenied(name)
+                : FilesText.MoveToTrashFailed(name),
+            FilesText.MoveToTrashFailedAction,
             CanRetry: true);
     }
 
@@ -274,19 +275,19 @@ public sealed partial class FileRuntimePanelViewModel
         var name = Path.GetFileName(item.OriginalPath);
         if (exception is UnauthorizedAccessException)
         {
-            return $"“{name}” couldn't be put back because you don't have permission to change the folder it came from. Check the folder's permissions, then choose Undo again.";
+            return FilesText.PutBackDenied(name);
         }
 
         if (File.Exists(item.OriginalPath) || Directory.Exists(item.OriginalPath))
         {
-            return $"“{name}” couldn't be put back because an item with that name is already in the folder it came from. Rename or move that item, then choose Undo again.";
+            return FilesText.PutBackNameTaken(name);
         }
 
         if (!IsInTrash(item))
         {
-            return $"“{name}” couldn't be put back because it's no longer in the Trash. Refresh the folder to see whether it's already back.";
+            return FilesText.PutBackNotInTrash(name);
         }
 
-        return $"“{name}” couldn't be put back from the Trash. Choose Undo again, or open the Trash and put it back from there.";
+        return FilesText.PutBackFailed(name);
     }
 }

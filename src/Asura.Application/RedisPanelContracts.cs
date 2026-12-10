@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -11,7 +12,7 @@ public static class RedisDatabase
         "Redis",
         "host:port,ssl=false,defaultDatabase=0",
         DefaultPort: 6379,
-        DatabaseLabel: "Logical database",
+        DatabaseLabel: RedisText.DriverDatabaseLabel,
         CanListDatabases: true);
 }
 

@@ -1,6 +1,7 @@
 using System.Runtime.CompilerServices;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Browser;
 
@@ -1373,7 +1374,7 @@ public sealed partial class BrowserPanelSession : IBrowserPanelSession
         {
             var error = BrowserError.Create(
                 BrowserErrorCode.EngineFailed,
-                "The browser renderer failed.",
+                BrowserText.RendererFailed,
                 retryable: true);
             ApplyFailure(renderer, error);
             return BrowserResult<BrowserSessionState>.Failure(error);
@@ -1902,26 +1903,26 @@ public sealed partial class BrowserPanelSession : IBrowserPanelSession
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.RendererUnavailable,
-                "The browser renderer is detached.",
+                BrowserText.RendererDetached,
                 retryable: true));
 
     private static BrowserResult<BrowserSessionState> SessionClosed() =>
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.SessionClosed,
-                "The browser session is closed."));
+                BrowserText.SessionClosed));
 
     private static BrowserResult<BrowserSessionState> Cancelled() =>
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.Cancelled,
-                "The browser operation was canceled."));
+                BrowserText.OperationCanceled));
 
     private static BrowserResult<BrowserSessionState> NavigationStateChanged() =>
         BrowserResult<BrowserSessionState>.Failure(
             BrowserError.Create(
                 BrowserErrorCode.NavigationStateChanged,
-                "The browser document changed after navigation was authorized.",
+                BrowserText.DocumentChangedAfterNavigation,
                 retryable: true));
 
     private static BrowserResult<BrowserDocumentSnapshot>

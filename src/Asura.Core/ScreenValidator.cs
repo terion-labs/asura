@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Core;
 
 public static class ScreenValidator
@@ -18,17 +20,17 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.LayoutMismatch,
-                "The supplied layout does not match the screen's layout ID.",
+                WorkspacesText.ScreenValidationLayoutMismatch,
                 definition.LayoutId.Value));
         }
 
         AddDuplicateIssues(
             definition.Panels.Select(panel => panel.Id.Value),
-            "Screen panel IDs must be present and unique.",
+            WorkspacesText.ScreenValidationPanelIdsUnique,
             issues);
         AddDuplicateIssues(
             definition.Panels.Select(panel => panel.SlotId.Value),
-            "Each layout slot can be mapped by only one screen panel.",
+            WorkspacesText.ScreenValidationSlotMappedOnce,
             issues);
 
         var knownSlots = layout.Slots
@@ -42,7 +44,7 @@ public static class ScreenValidator
             {
                 issues.Add(new(
                     DefinitionValidationCode.UnknownSlot,
-                    "A panel uses a slot that isn't in the selected layout.",
+                    WorkspacesText.ScreenValidationSlotNotInLayout,
                     panel.SlotId.Value));
                 continue;
             }
@@ -54,7 +56,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.MissingSlot,
-                "Every layout slot must have a screen panel mapping.",
+                WorkspacesText.ScreenValidationSlotUnmapped,
                 missingSlot.Value));
         }
 
@@ -70,7 +72,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "A screen panel requires both a panel ID and a layout slot ID.",
+                WorkspacesText.ScreenValidationPanelIdentity,
                 panel.Id.Value));
         }
 
@@ -78,7 +80,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "A screen panel kind is not recognized.",
+                WorkspacesText.ScreenValidationPanelKindUnknown,
                 panel.Id.Value));
         }
 
@@ -87,7 +89,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "A panel connection reference cannot be empty.",
+                WorkspacesText.ScreenValidationConnectionEmpty,
                 panel.Id.Value));
         }
 
@@ -96,7 +98,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "A panel file-provider profile reference cannot be empty.",
+                WorkspacesText.ScreenValidationFileProviderEmpty,
                 panel.Id.Value));
         }
 
@@ -105,7 +107,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "Only Files panels can bind a file-provider profile.",
+                WorkspacesText.ScreenValidationFileProviderKind,
                 panel.Id.Value));
         }
 
@@ -114,7 +116,7 @@ public static class ScreenValidator
             : panel.KubernetesTarget is not null)
         {
             issues.Add(new(DefinitionValidationCode.InvalidPanel,
-                "Only Kubernetes panels can bind a Kubernetes target, and they require a valid target without a shell connection.",
+                WorkspacesText.ScreenValidationKubernetesTarget,
                 panel.Id.Value));
         }
 
@@ -122,7 +124,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "A screen panel requires startup behavior.",
+                WorkspacesText.ScreenValidationStartupRequired,
                 panel.Id.Value));
             return;
         }
@@ -131,7 +133,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "Panel startup commands cannot be empty.",
+                WorkspacesText.ScreenValidationStartupCommandsEmpty,
                 panel.Id.Value));
         }
 
@@ -140,7 +142,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "Only terminal panels support startup commands.",
+                WorkspacesText.ScreenValidationStartupCommandsKind,
                 panel.Id.Value));
         }
 
@@ -150,7 +152,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "Only terminal panels support a non-default startup-command delivery failure policy.",
+                WorkspacesText.ScreenValidationDeliveryPolicyKind,
                 panel.Id.Value));
         }
 
@@ -165,7 +167,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidPanel,
-                "This panel kind does not support a startup location.",
+                WorkspacesText.ScreenValidationStartupLocationKind,
                 panel.Id.Value));
         }
     }
@@ -176,14 +178,14 @@ public static class ScreenValidator
     {
         if (string.IsNullOrWhiteSpace(definition.Id.Value))
         {
-            issues.Add(new(DefinitionValidationCode.Required, "A screen ID is required."));
+            issues.Add(new(DefinitionValidationCode.Required, WorkspacesText.ScreenValidationIdRequired));
         }
 
         if (definition.SchemaVersion < 1)
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidSchemaVersion,
-                "A screen schema version must be at least one.",
+                WorkspacesText.ScreenValidationSchemaVersion,
                 definition.Id.Value));
         }
 
@@ -191,7 +193,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.Required,
-                "A screen name is required.",
+                WorkspacesText.ScreenValidationNameRequired,
                 definition.Id.Value));
         }
 
@@ -199,7 +201,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.MissingDependency,
-                "A screen requires a layout reference.",
+                WorkspacesText.ScreenValidationLayoutRequired,
                 definition.Id.Value));
         }
 
@@ -208,7 +210,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.Required,
-                "Screen tags must be non-empty and unique.",
+                WorkspacesText.ScreenValidationTagsUnique,
                 definition.Id.Value));
         }
 
@@ -217,8 +219,7 @@ public static class ScreenValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidAgentPolicy,
-                "A saved screen agent policy must be structurally valid. "
-                    + "YOLO is run-local and cannot be persisted.",
+                WorkspacesText.ScreenValidationAgentPolicy,
                 definition.Id.Value));
         }
     }

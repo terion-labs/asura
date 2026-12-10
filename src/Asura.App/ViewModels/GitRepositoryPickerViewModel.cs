@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -16,7 +17,7 @@ public sealed class GitDirectoryEntryViewModel(GitDirectoryEntry entry, string p
             : $"{parentPath}/{entry.Name}";
 
     public string AccessibleSummary =>
-        IsRepository ? $"Repository {Name}" : $"Folder {Name}";
+        IsRepository ? GitText.PickerRepositoryRow(Name) : GitText.PickerFolderRow(Name);
 }
 
 /// <summary>
@@ -53,7 +54,7 @@ public sealed class GitRepositoryPickerViewModel : ObservableObject
 
     public string ConnectionDisplayName =>
         _connectionDisplayName
-        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? "Local" : _connection.Name);
+        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? GitText.LocalConnectionName : _connection.Name);
 
     /// <summary>
     /// The dialog's line under its title, naming the place being browsed as a
@@ -61,9 +62,9 @@ public sealed class GitRepositoryPickerViewModel : ObservableObject
     /// connection by its name in quotation marks.
     /// </summary>
     public string Subtitle =>
-        $"Browsing {(_connection.Endpoint is ConnectionEndpoint.Local ? ThisComputer : $"“{ConnectionDisplayName}”")}."
-        + (!ChoosesFolder ? " Folders that hold a repository are marked."
-            : NewFolderName is { } name ? $" A new folder named “{name}” is made inside the folder you choose."
+        (_connection.Endpoint is ConnectionEndpoint.Local ? ThisComputer : GitText.PickerBrowsingConnection(ConnectionDisplayName))
+        + (!ChoosesFolder ? " " + GitText.PickerRepositoriesMarked
+            : NewFolderName is { } name ? " " + GitText.PickerNewFolderNote(name)
             : "");
 
     /// <summary>
@@ -101,7 +102,7 @@ public sealed class GitRepositoryPickerViewModel : ObservableObject
         }
     }
 
-    private static string ThisComputer => OperatingSystem.IsMacOS() ? "this Mac" : "this computer";
+    private static string ThisComputer => OperatingSystem.IsMacOS() ? GitText.PickerBrowsingThisMac : GitText.PickerBrowsingThisComputer;
 
     public string CurrentPath
     {
@@ -160,7 +161,7 @@ public sealed class GitRepositoryPickerViewModel : ObservableObject
         {
             if (SetProperty(ref _issueMessage, value))
             {
-                ReportError(value, "Couldn't browse repositories");
+                ReportError(value, GitText.IssueBrowseRepositories);
                 OnPropertyChanged(nameof(HasIssue));
             }
         }

@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -52,13 +53,13 @@ internal sealed class WorkspaceNetworkConnectionRuntime(
                 ? new ConnectionRuntimeError(
                     ConnectionRuntimeErrorCode.Offline,
                     "workspace_network_kill_switch_blocked",
-                    "The workspace network kill switch is blocking traffic.",
+                    ConnectionsText.KillSwitchBlockingTraffic,
                     Retryable: true,
                     ConnectionRecoveryAction.Reconnect)
                 : new ConnectionRuntimeError(
                     ConnectionRuntimeErrorCode.UnsupportedPlatform,
                     "workspace_network_route_test_unavailable",
-                    "Connection tests are unavailable until they can use the active workspace network route.",
+                    ConnectionsText.RouteConnectionTestUnavailable,
                     Retryable: false,
                     ConnectionRecoveryAction.None)));
     }
@@ -79,7 +80,7 @@ internal sealed class WorkspaceNetworkConnectionRuntime(
                 new ConnectionRuntimeError(
                     ConnectionRuntimeErrorCode.Offline,
                     "workspace_network_kill_switch_blocked",
-                    "The workspace network kill switch is blocking traffic.",
+                    ConnectionsText.KillSwitchBlockingTraffic,
                     Retryable: true,
                     ConnectionRecoveryAction.Reconnect));
         }

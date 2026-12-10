@@ -26,7 +26,7 @@ public sealed partial class MainWindow
 
     internal static IReadOnlyList<AppearanceTextScaleOption> AppearanceTextScaleOptions { get; } =
     [
-        new("Follow System", null),
+        new(SettingsText.AppearanceFollowSystemButton, null),
         new(PercentText.Format(100), 1),
         new(PercentText.Format(125), 1.25),
         new(PercentText.Format(150), 1.5),
@@ -557,7 +557,7 @@ public sealed partial class MainWindow
         var editor = ViewModel.BrowserProfileSettingsEditor;
         editor.SelectedProfile = profile;
         if (!editor.DeleteCommand.CanExecute(null)
-            || !await Confirmations.DefinitionDelete("Browser Profile", profile.Name)
+            || !await Confirmations.DefinitionDelete(DeletableDefinition.BrowserProfile, profile.Name)
                 .ShowDialog<bool>(SettingsDialogOwner))
         {
             return;
@@ -810,8 +810,8 @@ public sealed partial class MainWindow
 
         if (ViewModel.KeybindingEditorSession?.IsDirty == true
             && !await Confirmations.DiscardChanges(
-                    "Discard Keyboard Shortcut Changes?",
-                    "The unsaved shortcuts, prefix, and conflict resolutions will be lost.")
+                    SettingsText.ShortcutsDiscardChangesHeading,
+                    SettingsText.ShortcutsDiscardChangesDetail)
                 .ShowDialog<bool>(SettingsDialogOwner))
         {
             _changingKeybindingProfile = true;
@@ -886,7 +886,7 @@ public sealed partial class MainWindow
 
         if (recorded.Count != 1)
         {
-            ViewModel.SetError("The prefix must be a single keystroke.");
+            ViewModel.SetError(SettingsText.ShortcutsPrefixSingleKeystroke);
             return;
         }
 
@@ -962,7 +962,7 @@ public sealed partial class MainWindow
             return;
         }
 
-        var confirmed = await Confirmations.DefinitionDelete("AI Provider", profile.Name)
+        var confirmed = await Confirmations.DefinitionDelete(DeletableDefinition.AiProvider, profile.Name)
             .ShowDialog<bool>(SettingsDialogOwner);
         if (!confirmed)
         {
@@ -1040,7 +1040,7 @@ public sealed partial class MainWindow
         }
 
         var confirmed = await Confirmations.DefinitionDelete(
-                "MCP Server",
+                DeletableDefinition.McpServer,
                 profile.Name)
             .ShowDialog<bool>(SettingsDialogOwner);
         if (!confirmed)
@@ -1114,7 +1114,7 @@ public sealed partial class MainWindow
         _pendingColorSampleField = field;
         Cursor = new Cursor(StandardCursorType.Cross);
         ViewModel.ShowApplicationKeySequenceHint(
-            $"Click anywhere to sample the {field.ToLowerInvariant()} color · Esc to cancel");
+            SettingsText.AppearanceSampleColorHint(field.ToLowerInvariant()));
         AddHandler(PointerPressedEvent, OnColorSamplePointerPressed, RoutingStrategies.Tunnel);
         AddHandler(KeyDownEvent, OnColorSampleKeyDown, RoutingStrategies.Tunnel);
     }
@@ -1240,7 +1240,7 @@ public sealed partial class MainWindow
                 return;
             }
 
-            var status = AppearanceContrastStatus(theme, terminal: null);
+            var (status, isWarning) = AppearanceContrastStatus(theme, terminal: null);
             var result = await ViewModel.SaveAppearanceThemeChangeAsync(theme, _lifetime.Token);
             if (!result.IsSuccess)
             {
@@ -1250,9 +1250,7 @@ public sealed partial class MainWindow
             AdvanceAppearanceControlsRevision(controlsGeneration, result.Value!.Revision);
             SettingsRoute.SetAppearanceValidationStatus(
                 status,
-                isWarning: status.StartsWith(
-                    "Contrast warning",
-                    StringComparison.Ordinal));
+                isWarning: isWarning);
         }
         catch (Exception exception) when (exception is
             ArgumentException or FormatException or InvalidOperationException)
@@ -1260,7 +1258,7 @@ public sealed partial class MainWindow
             SettingsRoute.SetAppearanceValidationStatus(
                 AppearanceValueFailure(
                     exception,
-                    "Can’t preview these settings. Check the values and try again."),
+                    SettingsText.AppearancePreviewFailed),
                 isWarning: true);
         }
     }
@@ -1277,7 +1275,7 @@ public sealed partial class MainWindow
         if (ViewModel.TerminalSettingsEditor is not { } editor)
         {
             SettingsRoute.SetAppearanceValidationStatus(
-                "There’s no terminal profile to preview.",
+                SettingsText.AppearanceNoTerminalProfile,
                 isWarning: true);
             return;
         }
@@ -1293,12 +1291,10 @@ public sealed partial class MainWindow
                 return;
             }
 
-            var status = AppearanceContrastStatus(theme: null, terminal);
+            var (status, isWarning) = AppearanceContrastStatus(theme: null, terminal);
             SettingsRoute.SetAppearanceValidationStatus(
                 status,
-                isWarning: status.StartsWith(
-                    "Contrast warning",
-                    StringComparison.Ordinal));
+                isWarning: isWarning);
         }
         catch (Exception exception) when (exception is
             ArgumentException or FormatException or InvalidOperationException)
@@ -1306,7 +1302,7 @@ public sealed partial class MainWindow
             SettingsRoute.SetAppearanceValidationStatus(
                 AppearanceValueFailure(
                     exception,
-                    "Can’t preview these settings. Check the values and try again."),
+                    SettingsText.AppearancePreviewFailed),
                 isWarning: true);
             return;
         }
@@ -1329,7 +1325,7 @@ public sealed partial class MainWindow
         }
 
         SettingsRoute.SetAppearanceValidationStatus(
-            ViewModel.OperationError ?? "The terminal appearance couldn’t be saved.",
+            ViewModel.OperationError ?? SettingsText.AppearanceTerminalSaveFailed,
             isWarning: true);
         return false;
     }
@@ -1344,15 +1340,16 @@ public sealed partial class MainWindow
     internal static string AppearanceValueFailure(Exception exception, string fallback) =>
         exception switch
         {
-            FormatException => "Enter each color as six hex digits, like #FF8800.",
-            ArgumentException { ParamName: "fontSize" } => "The font size must be from 6 to 96 points.",
-            ArgumentException { ParamName: "lineHeight" } => "The line height must be from 0.8 to 3.",
-            ArgumentException { ParamName: "scrollbackLines" } => "Scrollback must be from 0 to 10,000,000 lines.",
-            ArgumentException { ParamName: "fontFamily" } => "Enter a font family name on one line.",
-            ArgumentException { ParamName: "textScaleOverride" } => "Text size must be from 50% to 400%.",
+            FormatException => SettingsText.AppearanceColorFormatInvalid,
+            ArgumentException { ParamName: "fontSize" } => SettingsText.AppearanceFontSizeRange,
+            ArgumentException { ParamName: "lineHeight" } => SettingsText.AppearanceLineHeightRange,
+            ArgumentException { ParamName: "scrollbackLines" } => SettingsText.AppearanceScrollbackRange,
+            ArgumentException { ParamName: "fontFamily" } => SettingsText.AppearanceFontFamilyInvalid,
+            ArgumentException { ParamName: "textScaleOverride" } => SettingsText.AppearanceTextSizeRange,
             ArgumentException { ParamName: "backdropOpacityPercent" } =>
-                $"Background opacity must be from {ThemePreference.MinimumBackdropOpacityPercent}% to "
-                + $"{ThemePreference.MaximumBackdropOpacityPercent}%.",
+                SettingsText.AppearanceBackgroundOpacityRange(
+                    ThemePreference.MinimumBackdropOpacityPercent.ToString(CultureInfo.InvariantCulture),
+                    ThemePreference.MaximumBackdropOpacityPercent.ToString(CultureInfo.InvariantCulture)),
             _ => fallback,
         };
 
@@ -1378,7 +1375,7 @@ public sealed partial class MainWindow
             selection.HasTranslucentTerminal);
     }
 
-    private static string AppearanceContrastStatus(
+    private static (string Status, bool IsWarning) AppearanceContrastStatus(
         ThemePreference? theme,
         TerminalProfile? terminal)
     {
@@ -1399,7 +1396,7 @@ public sealed partial class MainWindow
             if (modes.Select(mode => AppearanceContrast.Accent(customAccent, mode))
                 .Any(result => !result.MeetsRequirement))
             {
-                warnings.Add("custom accent may be hard to distinguish in one color mode");
+                warnings.Add(SettingsText.AppearanceContrastAccentWarning);
             }
         }
 
@@ -1414,41 +1411,39 @@ public sealed partial class MainWindow
                 .Count(result => !result.MeetsRequirement);
             if (!foreground.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"terminal text contrast is {foreground.Ratio:0.00}:1 (4.5:1 recommended)"));
+                warnings.Add(SettingsText.AppearanceContrastTextWarning(ContrastRatio(foreground.Ratio)));
             }
 
             if (!cursor.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"terminal cursor contrast is {cursor.Ratio:0.00}:1 (3:1 recommended)"));
+                warnings.Add(SettingsText.AppearanceContrastCursorWarning(ContrastRatio(cursor.Ratio)));
             }
 
             if (!selectionBackground.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"terminal selection edge contrast is {selectionBackground.Ratio:0.00}:1 (3:1 recommended)"));
+                warnings.Add(SettingsText.AppearanceContrastSelectionEdgeWarning(ContrastRatio(selectionBackground.Ratio)));
             }
 
             if (!selectionText.MeetsRequirement)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"selected terminal text contrast is {selectionText.Ratio:0.00}:1 (4.5:1 recommended)"));
+                warnings.Add(SettingsText.AppearanceContrastSelectedTextWarning(ContrastRatio(selectionText.Ratio)));
             }
 
             if (failingAnsi > 0)
             {
-                warnings.Add(FormattableString.Invariant(
-                    $"{failingAnsi} ANSI colors are below 4.5:1 against the terminal background"));
+                warnings.Add(SettingsText.AppearanceContrastAnsiWarning(failingAnsi));
             }
         }
 
         return warnings.Count == 0
-            ? theme is not null
-                ? "Application appearance saves automatically."
-                : "Terminal appearance saves automatically. Revert puts back the palette and font this page opened with."
-            : "Contrast warning: " + string.Join("; ", warnings) + ".";
+            ? (theme is not null
+                ? SettingsText.AppearanceApplicationSavesAutomatically
+                : SettingsText.AppearanceTerminalSavesAutomatically, false)
+            : (SettingsText.AppearanceContrastWarning(string.Join("; ", warnings)), true);
     }
+
+    private static string ContrastRatio(double ratio) =>
+        ratio.ToString("0.00", CultureInfo.InvariantCulture);
 
     private async void OnAppearanceApplyClick(object? sender, RoutedEventArgs e)
     {
@@ -1480,7 +1475,7 @@ public sealed partial class MainWindow
             }
 
             SettingsRoute.SetAppearanceValidationStatus(
-                "Appearance saved.",
+                SettingsText.AppearanceSaved,
                 isWarning: false);
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
@@ -1491,7 +1486,7 @@ public sealed partial class MainWindow
         {
             ViewModel.SetError(AppearanceValueFailure(
                 exception,
-                "Can’t save the appearance. Check the values and try again."));
+                SettingsText.AppearanceSaveFailed));
         }
     }
 
@@ -1503,7 +1498,7 @@ public sealed partial class MainWindow
         _appearanceControlsSource = null;
         RefreshAppearanceControlsFromStoredProfile();
         SettingsRoute.SetAppearanceValidationStatus(
-            "Saved appearance restored.",
+            SettingsText.AppearanceSavedRestored,
             isWarning: false);
     }
 
@@ -1535,7 +1530,7 @@ public sealed partial class MainWindow
     }
 
     private static FilePickerFileType AppearanceThemeFileType { get; } = new(
-        "Asura Appearance Theme")
+        SettingsText.AppearanceThemeFileType)
     {
         Patterns = ["*.json"],
         MimeTypes = ["application/json"],
@@ -1551,7 +1546,7 @@ public sealed partial class MainWindow
             if (ViewModel.HasUnresolvedAppearanceDrafts)
             {
                 SettingsRoute.SetAppearanceValidationStatus(
-                    "Wait for the appearance to finish saving, then export it.",
+                    SettingsText.AppearanceExportWaitForSave,
                     isWarning: true);
                 return;
             }
@@ -1559,7 +1554,7 @@ public sealed partial class MainWindow
             var destination = await SettingsDialogOwner.StorageProvider.SaveFilePickerAsync(
                 new FilePickerSaveOptions
                 {
-                    Title = "Export Appearance",
+                    Title = SettingsText.AppearanceExportDialogTitle,
                     SuggestedFileName = PortableAppearanceThemeFile.SuggestedFileName,
                     DefaultExtension = "json",
                     FileTypeChoices = [AppearanceThemeFileType],
@@ -1577,7 +1572,7 @@ public sealed partial class MainWindow
                 PortableAppearanceTheme.Create(theme, palette),
                 _lifetime.Token);
             SettingsRoute.SetAppearanceValidationStatus(
-                "Portable appearance theme exported.",
+                SettingsText.AppearanceExported,
                 isWarning: false);
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
@@ -1600,7 +1595,7 @@ public sealed partial class MainWindow
             var selected = await SettingsDialogOwner.StorageProvider.OpenFilePickerAsync(
                 new FilePickerOpenOptions
                 {
-                    Title = "Import Appearance",
+                    Title = SettingsText.AppearanceImportDialogTitle,
                     AllowMultiple = false,
                     FileTypeFilter = [AppearanceThemeFileType],
                 });
@@ -1658,12 +1653,10 @@ public sealed partial class MainWindow
                 return;
             }
 
-            var status = AppearanceContrastStatus(theme, terminal);
+            var (status, isWarning) = AppearanceContrastStatus(theme, terminal);
             SettingsRoute.SetAppearanceValidationStatus(
                 status,
-                isWarning: status.StartsWith(
-                    "Contrast warning",
-                    StringComparison.Ordinal));
+                isWarning: isWarning);
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
         {
@@ -1693,11 +1686,11 @@ public sealed partial class MainWindow
     {
         UnauthorizedAccessException or IOException or NotSupportedException when exporting =>
             SaveFailure.Describe(exception),
-        UnauthorizedAccessException => "Asura doesn’t have permission to open that file.",
-        IOException => "The appearance theme couldn’t be read. Check that the file is still there, then try again.",
+        UnauthorizedAccessException => SettingsText.AppearanceFileNoPermission,
+        IOException => SettingsText.AppearanceFileUnreadable,
         _ => exporting
-            ? "The appearance theme couldn’t be exported."
-            : "This file isn’t an Asura appearance theme, or it’s damaged.",
+            ? SettingsText.AppearanceExportFailed
+            : SettingsText.AppearanceFileInvalid,
     };
 
     /// <summary>
@@ -1751,7 +1744,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.Connection,
                 CredentialFormField.Owner,
-                "Choose the connection this credential is for.");
+                SettingsText.SecurityChooseConnectionError);
             return;
         }
 
@@ -1760,7 +1753,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.Connection,
                 CredentialFormField.Kind,
-                "Choose what kind of credential this is.");
+                SettingsText.SecurityChooseKindError);
             return;
         }
 
@@ -1787,7 +1780,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.FileProvider,
                 CredentialFormField.Owner,
-                "Choose the file provider this credential is for.");
+                SettingsText.SecurityChooseFileProviderError);
             return;
         }
 
@@ -1796,7 +1789,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.FileProvider,
                 CredentialFormField.Kind,
-                "Choose what kind of credential this is.");
+                SettingsText.SecurityChooseKindError);
             return;
         }
 
@@ -1823,7 +1816,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.AiProvider,
                 CredentialFormField.Owner,
-                "Choose the provider this API key is for.");
+                SettingsText.AiChooseProviderError);
             return;
         }
 
@@ -1849,7 +1842,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.McpServer,
                 CredentialFormField.Owner,
-                "Choose the server setting this credential fills.");
+                SettingsText.AiChooseServerSettingError);
             return;
         }
 
@@ -1858,7 +1851,7 @@ public sealed partial class MainWindow
             SettingsRoute.ShowCredentialFormError(
                 CredentialForm.McpServer,
                 CredentialFormField.Kind,
-                "Choose what kind of credential this is.");
+                SettingsText.SecurityChooseKindError);
             return;
         }
 
@@ -1883,7 +1876,7 @@ public sealed partial class MainWindow
             return;
         }
 
-        var confirmed = await Confirmations.DefinitionDelete("Credential", secret.Label)
+        var confirmed = await Confirmations.DefinitionDelete(DeletableDefinition.Credential, secret.Label)
             .ShowDialog<bool>(SettingsDialogOwner);
         if (confirmed)
         {

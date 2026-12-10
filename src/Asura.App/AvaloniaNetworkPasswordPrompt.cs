@@ -2,6 +2,7 @@ using System.Text;
 using Asura.App.Views;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Threading;
@@ -20,10 +21,10 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
         NetworkPasswordPromptRequest request, CancellationToken cancellationToken) =>
         ShowConfirmationAsync(new ConfirmationDialogOptions
         {
-            Heading = $"Update the stored password for “{request.ConnectionName}”?",
-            Detail = "The replacement password worked.",
-            Notice = "The stored password otherwise stays as it is, and this route uses the replacement until it disconnects.",
-            ConfirmLabel = "Update Password",
+            Heading = ConnectionsText.UpdateStoredPasswordHeading(request.ConnectionName),
+            Detail = ConnectionsText.UpdateStoredPasswordDetail,
+            Notice = ConnectionsText.UpdateStoredPasswordNotice,
+            ConfirmLabel = ConnectionsText.UpdatePasswordButton,
             Intent = ConfirmationIntent.Confirm,
         }, cancellationToken);
 
@@ -32,10 +33,10 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
     {
         _ = await ShowConfirmationAsync(new ConfirmationDialogOptions
         {
-            Heading = "Stored Password Not Updated",
-            Detail = $"Asura couldn't update the password for “{request.ConnectionName}”. The route may have changed while this window was open, or {PlatformTerms.SecretStore} may be locked.",
-            Notice = "The route stays connected. You can replace the stored password in Settings › Networking.",
-            ConfirmLabel = "OK",
+            Heading = ConnectionsText.StoredPasswordNotUpdatedHeading,
+            Detail = ConnectionsText.StoredPasswordNotUpdatedDetail(request.ConnectionName, PlatformTerms.SecretStore),
+            Notice = ConnectionsText.StoredPasswordNotUpdatedNotice,
+            ConfirmLabel = CommonText.Ok,
             ShowsCancel = false,
             Intent = ConfirmationIntent.Acknowledge,
         }, cancellationToken).ConfigureAwait(false);
@@ -107,7 +108,7 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
                 new NetworkConnectionError(
                     NetworkConnectionErrorCode.AuthenticationRequired,
                     "network_password_prompt_failed",
-                    "Asura couldn't show the password prompt. Try connecting again.",
+                    ConnectionsText.PasswordPromptFailed,
                     retryable: true));
         }
         finally
@@ -129,13 +130,13 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
                 new NetworkConnectionError(
                     NetworkConnectionErrorCode.AuthenticationRequired,
                     "network_password_window_unavailable",
-                    $"“{request.ConnectionName}” needs a password, but no Asura window is open to ask for it. Open a window, then connect again.",
+                    ConnectionsText.PasswordPromptNoWindow(request.ConnectionName),
                     retryable: true));
         }
 
         var dialog = new DatabasePasswordPromptDialog(request.ConnectionName,
             description: request.StoredPasswordRejected
-                ? "The stored password was rejected. Enter a replacement to retry. After it works, you can choose whether to update the stored password."
+                ? ConnectionsText.StoredPasswordRejected
                 : null);
         using var cancellationRegistration = cancellationToken.Register(() =>
             Dispatcher.UIThread.Post(() =>
@@ -158,7 +159,7 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
                 new NetworkConnectionError(
                     NetworkConnectionErrorCode.AuthenticationRequired,
                     "network_password_empty",
-                    $"Enter a password to connect to “{request.ConnectionName}”.",
+                    ConnectionsText.PasswordRequiredToConnect(request.ConnectionName),
                     retryable: true));
         }
 
@@ -192,6 +193,6 @@ public sealed class AvaloniaNetworkPasswordPrompt : INetworkPasswordPrompt
             new NetworkConnectionError(
                 NetworkConnectionErrorCode.Cancelled,
                 "network_password_prompt_cancelled",
-                "The password prompt was canceled.",
+                ConnectionsText.PasswordPromptCanceled,
                 retryable: true));
 }

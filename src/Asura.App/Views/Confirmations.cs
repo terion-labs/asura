@@ -1,3 +1,4 @@
+using System.Globalization;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core.Vocabulary;
@@ -16,73 +17,82 @@ namespace Asura.App.Views;
 /// reading the deletions. Where the action can be undone — a saved screen's
 /// delete — there is no question at all.
 /// </summary>
+/// <summary>A saved item whose deletion <see cref="Confirmations.DefinitionDelete"/> asks about.</summary>
+internal enum DeletableDefinition
+{
+    BrowserProfile,
+    AiProvider,
+    McpServer,
+    Credential,
+    Route,
+}
+
 internal static class Confirmations
 {
     public static ConfirmationDialog FileDelete(
-        string kind,
+        bool isFolder,
         string name,
         string provider,
         bool hasVersionHistory) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Delete {kind}?",
-            Detail = $"“{name}” will be removed from {provider}.",
+            Heading = isFolder
+                ? ShellText.ConfirmDeleteFolderHeading
+                : ShellText.ConfirmDeleteFileHeading,
+            Detail = ShellText.ConfirmFileDeleteDetail(name, provider),
             Notice = hasVersionHistory
-                ? "Asura can’t undo this. The location keeps version history, so an administrator may be able to recover an older version."
-                : "This location has no Trash or version history, so the deletion is permanent. Asura can’t undo it.",
-            ConfirmLabel = "Delete Permanently",
+                ? ShellText.ConfirmFileDeleteNoticeVersioned
+                : ShellText.ConfirmFileDeleteNoticePermanent,
+            ConfirmLabel = ShellText.ConfirmFileDeleteButton,
             Intent = ConfirmationIntent.Destructive,
         });
 
-    public static ConfirmationDialog DefinitionDelete(string definitionKind, string name) =>
-        DefinitionDelete(
-            $"Delete {definitionKind}?",
-            $"“{name}” will be deleted permanently. Asura can’t undo this.",
-            "Anything still in use elsewhere is kept and isn’t deleted.",
-            "Delete");
-
-    public static ConfirmationDialog DefinitionDelete(
-        string heading,
-        string detail,
-        string notice,
-        string confirmLabel) =>
+    public static ConfirmationDialog DefinitionDelete(DeletableDefinition definition, string name) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = heading,
-            Detail = detail,
-            Notice = notice,
-            ConfirmLabel = confirmLabel,
+            Heading = definition switch
+            {
+                DeletableDefinition.BrowserProfile => ShellText.ConfirmDeleteBrowserProfileHeading,
+                DeletableDefinition.AiProvider => ShellText.ConfirmDeleteAiProviderHeading,
+                DeletableDefinition.McpServer => ShellText.ConfirmDeleteMcpServerHeading,
+                DeletableDefinition.Credential => ShellText.ConfirmDeleteCredentialHeading,
+                DeletableDefinition.Route => ShellText.ConfirmDeleteRouteHeading,
+                _ => throw new ArgumentOutOfRangeException(nameof(definition), definition, null),
+            },
+            Detail = ShellText.ConfirmDefinitionDeleteDetail(name),
+            Notice = ShellText.ConfirmDefinitionDeleteNotice,
+            ConfirmLabel = CommonText.Delete,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm delete",
-            CancelAutomationName = "Cancel delete",
+            ConfirmAutomationName = ShellText.ConfirmDeleteAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelDeleteAccessibleName,
         });
 
     public static ConfirmationDialog DiscardChanges(
-        string heading = "Discard Layout Changes?",
-        string detail = "Unsaved changes to the grid, panel sizes, order, and minimum sizes will be lost.") =>
+        string? heading = null,
+        string? detail = null) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = heading,
-            Detail = detail,
-            ConfirmLabel = "Discard Changes",
+            Heading = heading ?? ShellText.ConfirmDiscardLayoutHeading,
+            Detail = detail ?? ShellText.ConfirmDiscardLayoutDetail,
+            ConfirmLabel = CommonText.DiscardChanges,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Discard unsaved changes",
+            ConfirmAutomationName = ShellText.ConfirmDiscardAccessibleName,
         });
 
     /// <summary>
     /// The save alert a window with unsaved edits asks as it closes: Save,
     /// Don't Save, or Cancel to keep editing.
     /// </summary>
-    public static ConfirmationDialog SaveChanges(string subject, string detail) =>
+    public static ConfirmationDialog SaveChanges(string heading, string detail) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Do you want to save the changes to {subject}?",
+            Heading = heading,
             Detail = detail,
-            ConfirmLabel = "Save",
-            AlternateLabel = "Don't Save",
+            ConfirmLabel = CommonText.Save,
+            AlternateLabel = ShellText.ConfirmDontSave,
             Intent = ConfirmationIntent.Confirm,
-            ConfirmAutomationName = "Save changes",
-            CancelAutomationName = "Keep editing",
+            ConfirmAutomationName = ShellText.ConfirmSaveChangesAccessibleName,
+            CancelAutomationName = ShellText.ConfirmKeepEditingAccessibleName,
         });
 
     public static ConfirmationDialog WorkspaceIsolationRestart(
@@ -90,28 +100,28 @@ internal static class Confirmations
         bool rebuildsIsolate = false) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Restart “{workspaceName}”?",
-            Detail = "The workspace restarts to apply the new isolation settings.",
+            Heading = ShellText.ConfirmWorkspaceRestartHeading(workspaceName),
+            Detail = ShellText.ConfirmWorkspaceRestartDetail,
             Notice = rebuildsIsolate
-                ? "All workspace connections will stop. Changing the runtime image removes installed packages and guest-only files before the workspace reopens. Host-mounted files are not removed."
-                : "All connections and local terminals running in this workspace will stop. The workspace reopens with its saved settings.",
-            ConfirmLabel = "Restart Workspace",
+                ? ShellText.ConfirmWorkspaceRestartNoticeRebuild
+                : ShellText.ConfirmWorkspaceRestartNotice,
+            ConfirmLabel = ShellText.ConfirmWorkspaceRestartButton,
             // Running terminals end, and whatever they held ends with them.
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm workspace restart",
-            CancelAutomationName = "Cancel workspace restart",
+            ConfirmAutomationName = ShellText.ConfirmWorkspaceRestartAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelWorkspaceRestartAccessibleName,
         });
 
     public static ConfirmationDialog RecreateWorkspaceIsolation(string workspaceName) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Recreate the “{workspaceName}” Environment?",
-            Detail = "The workspace will close and start again in a new environment.",
-            Notice = "Installed packages and guest-only files will be permanently removed. Host-mounted files are not removed.",
-            ConfirmLabel = "Recreate Environment",
+            Heading = ShellText.ConfirmRecreateEnvironmentHeading(workspaceName),
+            Detail = ShellText.ConfirmRecreateEnvironmentDetail,
+            Notice = ShellText.ConfirmRecreateEnvironmentNotice,
+            ConfirmLabel = ShellText.ConfirmRecreateEnvironmentButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm recreate workspace environment",
-            CancelAutomationName = "Cancel recreate workspace environment",
+            ConfirmAutomationName = ShellText.ConfirmRecreateEnvironmentAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelRecreateEnvironmentAccessibleName,
         });
 
     public static ConfirmationDialog GitDiscardChange(int count, string firstPath)
@@ -122,71 +132,71 @@ internal static class Confirmations
         {
             Heading = GitText.DiscardChangesHeading(count),
             Detail = GitText.DiscardChangesDetail(count, firstPath, count - 1),
-            Notice = "Asura can’t undo a discarded working-tree change.",
+            Notice = ShellText.ConfirmGitDiscardNotice,
             ConfirmLabel = GitText.DiscardChangesButton(count),
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm discard change",
-            CancelAutomationName = "Cancel discard change",
+            ConfirmAutomationName = ShellText.ConfirmGitDiscardAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitDiscardAccessibleName,
         });
     }
 
     public static ConfirmationDialog GitMergeBranch(string sourceBranch, string targetBranch) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Merge “{sourceBranch}” into “{targetBranch}”?",
-            Detail = "The merge commits into the current branch and rewrites the working tree.",
-            Notice = "Conflicting files stay in the working set marked as conflicts until they are resolved and committed.",
-            ConfirmLabel = "Merge",
+            Heading = ShellText.ConfirmGitMergeHeading(sourceBranch, targetBranch),
+            Detail = ShellText.ConfirmGitMergeDetail,
+            Notice = ShellText.ConfirmGitMergeNotice,
+            ConfirmLabel = ShellText.ConfirmGitMergeButton,
             Intent = ConfirmationIntent.Confirm,
-            ConfirmAutomationName = "Confirm merge branch",
-            CancelAutomationName = "Cancel merge branch",
+            ConfirmAutomationName = ShellText.ConfirmGitMergeAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitMergeAccessibleName,
         });
 
     public static ConfirmationDialog GitPushBranch(string branch, string remote) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Push “{branch}” to “{remote}”?",
-            Detail = "The branch's local commits upload to the remote and its remote-tracking ref moves with them.",
-            ConfirmLabel = "Push",
+            Heading = ShellText.ConfirmGitPushHeading(branch, remote),
+            Detail = ShellText.ConfirmGitPushDetail,
+            ConfirmLabel = ShellText.ConfirmGitPushButton,
             Intent = ConfirmationIntent.Confirm,
-            ConfirmAutomationName = "Confirm push branch",
-            CancelAutomationName = "Cancel push branch",
+            ConfirmAutomationName = ShellText.ConfirmGitPushAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitPushAccessibleName,
         });
 
     public static ConfirmationDialog GitRebaseBranch(string currentBranch, string ontoBranch) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Rebase “{currentBranch}” on “{ontoBranch}”?",
-            Detail = $"The commits unique to “{currentBranch}” are replayed on top of “{ontoBranch}”, rewriting their identities.",
-            Notice = "A rebase that hits conflicts is aborted automatically, leaving the branch as it was.",
-            ConfirmLabel = "Rebase",
+            Heading = ShellText.ConfirmGitRebaseHeading(currentBranch, ontoBranch),
+            Detail = ShellText.ConfirmGitRebaseDetail(currentBranch, ontoBranch),
+            Notice = ShellText.ConfirmGitRebaseNotice,
+            ConfirmLabel = ShellText.ConfirmGitRebaseButton,
             Intent = ConfirmationIntent.Confirm,
-            ConfirmAutomationName = "Confirm rebase branch",
-            CancelAutomationName = "Cancel rebase branch",
+            ConfirmAutomationName = ShellText.ConfirmGitRebaseAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitRebaseAccessibleName,
         });
 
     public static ConfirmationDialog GitDropStash(string subject) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = "Drop This Stash?",
-            Detail = $"“{subject}” is removed from the stash list without being applied.",
-            Notice = "Asura can’t undo a dropped stash; its record survives only until Git prunes it.",
-            ConfirmLabel = "Drop Stash",
+            Heading = ShellText.ConfirmGitDropStashHeading,
+            Detail = ShellText.ConfirmGitDropStashDetail(subject),
+            Notice = ShellText.ConfirmGitDropStashNotice,
+            ConfirmLabel = ShellText.ConfirmGitDropStashButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm drop stash",
-            CancelAutomationName = "Cancel drop stash",
+            ConfirmAutomationName = ShellText.ConfirmGitDropStashAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitDropStashAccessibleName,
         });
 
     public static ConfirmationDialog GitDeleteBranch(string name) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Delete Branch “{name}”?",
-            Detail = "The branch is deleted even when unmerged, so commits reachable only from it are left behind.",
-            Notice = "Asura can’t undo this deletion; an unmerged tip survives only in the reflog until Git prunes it.",
-            ConfirmLabel = "Delete Branch",
+            Heading = ShellText.ConfirmGitDeleteBranchHeading(name),
+            Detail = ShellText.ConfirmGitDeleteBranchDetail,
+            Notice = ShellText.ConfirmGitDeleteBranchNotice,
+            ConfirmLabel = ShellText.ConfirmGitDeleteBranchButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm delete branch",
-            CancelAutomationName = "Cancel delete branch",
+            ConfirmAutomationName = ShellText.ConfirmGitDeleteBranchAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitDeleteBranchAccessibleName,
         });
 
     public static ConfirmationDialog GitTrustRepository(string path)
@@ -194,30 +204,26 @@ internal static class Confirmations
         ArgumentException.ThrowIfNullOrWhiteSpace(path);
         return new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = "Trust This Repository?",
-            Detail = $"“{path}” belongs to a different user than this connection signs in as, "
-                + "so Git refuses to open it. Asura runs "
-                + $"git config --global --add safe.directory {path} "
-                + "for the signed-in user on that machine.",
-            Notice = "Git will then trust the repository's local configuration. "
-                + "Trust only repositories you control.",
-            ConfirmLabel = "Trust Repository",
+            Heading = ShellText.ConfirmGitTrustHeading,
+            Detail = ShellText.ConfirmGitTrustDetail(path),
+            Notice = ShellText.ConfirmGitTrustNotice,
+            ConfirmLabel = ShellText.ConfirmGitTrustButton,
             Intent = ConfirmationIntent.Confirm,
-            ConfirmAutomationName = "Confirm trust repository",
-            CancelAutomationName = "Cancel trust repository",
+            ConfirmAutomationName = ShellText.ConfirmGitTrustAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitTrustAccessibleName,
         });
     }
 
     public static ConfirmationDialog GitRemoveRemote(string name) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = $"Remove Remote “{name}”?",
-            Detail = "The remote and its remote-tracking branches are removed from this repository.",
-            Notice = "Nothing on the remote server itself is touched; adding the remote again restores it.",
-            ConfirmLabel = "Remove Remote",
+            Heading = ShellText.ConfirmGitRemoveRemoteHeading(name),
+            Detail = ShellText.ConfirmGitRemoveRemoteDetail,
+            Notice = ShellText.ConfirmGitRemoveRemoteNotice,
+            ConfirmLabel = ShellText.ConfirmGitRemoveRemoteButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm remove remote",
-            CancelAutomationName = "Cancel remove remote",
+            ConfirmAutomationName = ShellText.ConfirmGitRemoveRemoteAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelGitRemoveRemoteAccessibleName,
         });
 
     /// <summary>
@@ -230,7 +236,7 @@ internal static class Confirmations
         {
             Heading = heading,
             Detail = detail,
-            ConfirmLabel = "OK",
+            ConfirmLabel = CommonText.Ok,
             ShowsCancel = false,
             Intent = ConfirmationIntent.Acknowledge,
         });
@@ -238,25 +244,25 @@ internal static class Confirmations
     public static ConfirmationDialog HistoryClear() =>
         new(new ConfirmationDialogOptions
         {
-            Heading = "Clear Recent Sessions?",
-            Detail = "The list of recently opened workspaces, screens, and connections will be cleared.",
-            Notice = "This doesn’t close active sessions or delete saved connections, screens, or workspaces. Terminal content and commands were never stored here.",
-            ConfirmLabel = "Clear",
+            Heading = ShellText.ConfirmHistoryClearHeading,
+            Detail = ShellText.ConfirmHistoryClearDetail,
+            Notice = ShellText.ConfirmHistoryClearNotice,
+            ConfirmLabel = CommonText.Clear,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm clear history",
-            CancelAutomationName = "Cancel clear history",
+            ConfirmAutomationName = ShellText.ConfirmHistoryClearAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelHistoryClearAccessibleName,
         });
 
     public static ConfirmationDialog HistoryReset() =>
         new(new ConfirmationDialogOptions
         {
-            Heading = "Reset Unreadable History?",
-            Detail = "Asura couldn’t read the saved session history. Resetting removes all of it, including the damaged entries, so history can start fresh.",
-            Notice = "This doesn’t close active sessions or delete saved connections, screens, or workspaces. It can’t be limited to the entries shown, because the damaged entries can’t be shown.",
-            ConfirmLabel = "Reset History",
+            Heading = ShellText.ConfirmHistoryResetHeading,
+            Detail = ShellText.ConfirmHistoryResetDetail,
+            Notice = ShellText.ConfirmHistoryResetNotice,
+            ConfirmLabel = ShellText.ConfirmHistoryResetButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm reset unreadable history",
-            CancelAutomationName = "Cancel history reset",
+            ConfirmAutomationName = ShellText.ConfirmHistoryResetAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelHistoryResetAccessibleName,
         });
 
     public static ConfirmationDialog HistoryRetentionChange(HistoryRetentionOption option)
@@ -264,13 +270,13 @@ internal static class Confirmations
         ArgumentNullException.ThrowIfNull(option);
         return new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = "Apply Stricter History Retention?",
+            Heading = ShellText.ConfirmHistoryRetentionHeading,
             Detail = $"{option.DisplayName}: {option.Description}",
-            Notice = "History outside the new limit is removed right away and can’t be restored. Active sessions stay open, and saved connections, screens, and workspaces don’t change.",
-            ConfirmLabel = "Apply and Prune",
+            Notice = ShellText.ConfirmHistoryRetentionNotice,
+            ConfirmLabel = ShellText.ConfirmApplyAndPruneButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm history retention change",
-            CancelAutomationName = "Cancel history retention change",
+            ConfirmAutomationName = ShellText.ConfirmHistoryRetentionAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelHistoryRetentionAccessibleName,
         });
     }
 
@@ -280,26 +286,26 @@ internal static class Confirmations
         ArgumentNullException.ThrowIfNull(option);
         return new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = "Apply and Prune Agent History?",
+            Heading = ShellText.ConfirmAgentRetentionHeading,
             Detail = option.Description + ".",
-            Notice = "Saved conversations and their activity records outside the new limit are removed right away. The run in progress is kept. Exports never include prompts or tool content.",
-            ConfirmLabel = "Apply and Prune",
+            Notice = ShellText.ConfirmAgentRetentionNotice,
+            ConfirmLabel = ShellText.ConfirmApplyAndPruneButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm agent history retention change",
-            CancelAutomationName = "Cancel agent history retention change",
+            ConfirmAutomationName = ShellText.ConfirmAgentRetentionAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelAgentRetentionAccessibleName,
         });
     }
 
     public static ConfirmationDialog AgentConversationDelete(string title) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = "Delete This Conversation?",
-            Detail = $"“{title}” and its activity record will be deleted.",
-            Notice = "A conversation can’t be deleted while it’s running. Asura can’t undo the deletion.",
-            ConfirmLabel = "Delete Conversation",
+            Heading = ShellText.ConfirmAgentConversationDeleteHeading,
+            Detail = ShellText.ConfirmAgentConversationDeleteDetail(title),
+            Notice = ShellText.ConfirmAgentConversationDeleteNotice,
+            ConfirmLabel = ShellText.ConfirmAgentConversationDeleteButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm delete agent conversation",
-            CancelAutomationName = "Cancel delete agent conversation",
+            ConfirmAutomationName = ShellText.ConfirmAgentConversationDeleteAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelAgentConversationDeleteAccessibleName,
         });
 
     public static ConfirmationDialog AgentSavedScreenTarget(
@@ -308,60 +314,69 @@ internal static class Confirmations
         ArgumentNullException.ThrowIfNull(target);
         return new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = $"Let the agent use the tab “{target.TabName}”?",
-            Detail = $"This open tab has {CommonText.PanelCountInSentence(target.PanelCount)} in “{target.WorkspaceName}”. It was opened from the saved screen “{target.TemplateName}” (version {target.TemplateRevision}).",
-            Notice = "Only this open tab is allowed. The saved screen allows nothing by itself, and later edits to it can’t point this permission at another tab.",
-            ConfirmLabel = "Allow This Tab",
+            Heading = ShellText.ConfirmAgentTabHeading(target.TabName),
+            Detail = ShellText.ConfirmAgentTabDetail(
+                CommonText.PanelCountInSentence(target.PanelCount),
+                target.WorkspaceName,
+                target.TemplateName,
+                target.TemplateRevision.ToString(CultureInfo.InvariantCulture)),
+            Notice = ShellText.ConfirmAgentTabNotice,
+            ConfirmLabel = ShellText.ConfirmAgentTabButton,
             Intent = ConfirmationIntent.Confirm,
-            ConfirmAutomationName = "Allow the agent to use this open tab",
-            CancelAutomationName = "Don’t allow the agent to use this tab yet",
+            ConfirmAutomationName = ShellText.ConfirmAgentTabAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelAgentTabAccessibleName,
         });
     }
 
     public static ConfirmationDialog LocalArtifactClear(LocalArtifactItemViewModel item)
     {
         ArgumentNullException.ThrowIfNull(item);
+        var (heading, confirmAutomationName) = item.Kind switch
+        {
+            LocalArtifactKind.Cache => (
+                ShellText.ConfirmClearCacheHeading,
+                ShellText.ConfirmClearCacheAccessibleName),
+            LocalArtifactKind.InactiveApplicationLogs => (
+                ShellText.ConfirmClearLogsHeading,
+                ShellText.ConfirmClearLogsAccessibleName),
+            _ => (
+                ShellText.ConfirmClearFilesHeading,
+                ShellText.ConfirmClearSelectedAccessibleName),
+        };
         return LocalArtifactClear(
-            item.Kind switch
-            {
-                LocalArtifactKind.Cache => "Clear App-Managed Cache?",
-                LocalArtifactKind.InactiveApplicationLogs => "Clear Inactive Application Logs?",
-                _ => "Clear These Files?",
-            },
-            $"Now: {item.FileCountLabel}, {item.SizeLabel}. "
-            + "Every file in this category when clearing starts "
-            + "will be deleted permanently from Asura’s own storage folder.",
-            $"Confirm {LowerFirst(item.ClearAutomationName)}");
+            heading,
+            ShellText.ConfirmClearArtifactDetail(item.FileCountLabel, item.SizeLabel),
+            confirmAutomationName);
     }
 
     public static ConfirmationDialog LocalArtifactClear(
-        string heading = "Clear Selected App-Managed Files?",
-        string detail = "The selected files will be permanently removed.",
-        string confirmAutomationName = "Confirm clearing selected app-managed files") =>
+        string? heading = null,
+        string? detail = null,
+        string? confirmAutomationName = null) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = heading,
-            Detail = detail,
-            Notice = "Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, data the system manages, and active sessions aren’t affected.",
-            ConfirmLabel = "Clear Files",
+            Heading = heading ?? ShellText.ConfirmClearSelectedHeading,
+            Detail = detail ?? ShellText.ConfirmClearSelectedDetail,
+            Notice = ShellText.ConfirmClearArtifactNotice,
+            ConfirmLabel = ShellText.ConfirmClearFilesButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = confirmAutomationName,
-            CancelAutomationName = "Cancel clearing app-managed storage",
+            ConfirmAutomationName = confirmAutomationName ?? ShellText.ConfirmClearSelectedAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelClearArtifactAccessibleName,
         });
 
     public static ConfirmationDialog RecoveryDataClear(
-        string heading = "Clear Saved Crash Recovery Data?",
-        string detail = "Recovery snapshots from previous runs will be deleted permanently.",
-        string confirmLabel = "Clear Recovery Data") =>
+        string? heading = null,
+        string? detail = null,
+        string? confirmLabel = null) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = heading,
-            Detail = detail,
-            Notice = "Saved connections, screens, workspaces, secrets, session history, active sessions, and this run’s own recovery snapshot aren’t affected.",
-            ConfirmLabel = confirmLabel,
+            Heading = heading ?? ShellText.ConfirmRecoveryClearHeading,
+            Detail = detail ?? ShellText.ConfirmRecoveryClearDetail,
+            Notice = ShellText.ConfirmRecoveryClearNotice,
+            ConfirmLabel = confirmLabel ?? ShellText.ConfirmRecoveryClearButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm clearing crash recovery data",
-            CancelAutomationName = "Cancel clearing crash recovery data",
+            ConfirmAutomationName = ShellText.ConfirmRecoveryClearAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelRecoveryClearAccessibleName,
         });
 
     public static ConfirmationDialog TerminateWorkspace(string workspaceName, int tabCount) =>
@@ -376,21 +391,15 @@ internal static class Confirmations
         string workspaceName,
         int tabCount)
     {
-        var detail = tabCount switch
-        {
-            0 => "The workspace stops.",
-            1 => "Its tab closes and every session running in it ends.",
-            _ => $"Its {tabCount} tabs close and every session running in them ends.",
-        };
         return new ConfirmationDialogOptions
         {
-            Heading = $"Terminate “{workspaceName}”?",
-            Detail = detail + " The workspace stays in the sidebar and can be opened again.",
-            ConfirmLabel = "Terminate",
+            Heading = ShellText.ConfirmTerminateWorkspaceHeading(workspaceName),
+            Detail = ShellText.ConfirmTerminateWorkspaceDetail(tabCount),
+            ConfirmLabel = ShellText.ConfirmTerminateButton,
             // Ending sessions that may still be working loses that work.
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm terminate workspace",
-            CancelAutomationName = "Cancel terminate workspace",
+            ConfirmAutomationName = ShellText.ConfirmTerminateWorkspaceAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelTerminateWorkspaceAccessibleName,
         };
     }
 
@@ -408,38 +417,33 @@ internal static class Confirmations
         {
             Heading = confirmation.Scope switch
             {
-                CloseScopeKind.Panel => "Close This Panel?",
-                CloseScopeKind.Tab => "Close This Tab?",
+                CloseScopeKind.Panel => ShellText.ConfirmClosePanelHeading,
+                CloseScopeKind.Tab => ShellText.ConfirmCloseTabHeading,
                 // Terminate, not close: a tab or a window is put away and its
                 // sessions happen to end, while this is asked for in order to
                 // end them. The word should say which one you are doing.
-                CloseScopeKind.Workspace => "Terminate This Workspace?",
+                CloseScopeKind.Workspace => ShellText.ConfirmTerminateThisWorkspaceHeading,
                 // The window, not the app: other windows, Quick Terminal and,
                 // on macOS, the app itself keep running after this one closes.
                 // Quitting asks its own question.
-                CloseScopeKind.Window => "Close This Window?",
-                CloseScopeKind.Session => "Close This Session?",
-                _ => "Close Active Sessions?",
+                CloseScopeKind.Window => ShellText.ConfirmCloseWindowHeading,
+                CloseScopeKind.Session => ShellText.ConfirmCloseSessionHeading,
+                _ => ShellText.ConfirmCloseSessionsHeading,
             },
             // Not "has active work" — that claims more than the signal
             // supports; idleness is inferred from prompt shape and can only be
             // confirmed, never refuted.
-            Detail = confirmation.Sessions.Count switch
-            {
-                0 => "Closing ends active sessions. Unsaved work may be lost.",
-                1 => "Asura couldn’t confirm that this session is idle. Closing it ends the session.",
-                _ => $"Asura couldn’t confirm that {confirmation.Sessions.Count} sessions are idle. Closing ends them.",
-            },
+            Detail = ShellText.ConfirmCloseDetail(confirmation.Sessions.Count),
             Notice = string.Join(
                 Environment.NewLine,
                 confirmation.Sessions.Select(item => $"• {item.Title} — {item.Detail}")),
             ConfirmLabel = confirmation.Scope == CloseScopeKind.Window
-                ? "Close Window"
-                : "Close Anyway",
+                ? ShellText.ConfirmCloseWindowButton
+                : ShellText.ConfirmCloseAnywayButton,
             // Ending a session that may still be working loses that work.
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Confirm force close",
-            CancelAutomationName = "Cancel close",
+            ConfirmAutomationName = ShellText.ConfirmForceCloseAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelCloseAccessibleName,
             SuppressionLabel = DontAskAgain,
         };
     }
@@ -456,36 +460,29 @@ internal static class Confirmations
         ArgumentNullException.ThrowIfNull(census);
         return new ConfirmationDialogOptions
         {
-            Heading = "Quit Asura?",
+            Heading = ShellText.ConfirmQuitHeading,
             Detail = census.Describe(),
             Notice = string.Join(
                 Environment.NewLine,
                 census.Sessions.Select(item => $"• {item.Title} — {item.Detail}")),
-            ConfirmLabel = "Quit",
+            ConfirmLabel = ShellText.ConfirmQuitButton,
             Intent = ConfirmationIntent.Destructive,
-            ConfirmAutomationName = "Quit Asura and end running sessions",
-            CancelAutomationName = "Cancel quitting",
+            ConfirmAutomationName = ShellText.ConfirmQuitAccessibleName,
+            CancelAutomationName = ShellText.ConfirmCancelQuitAccessibleName,
             SuppressionLabel = DontAskAgain,
         };
     }
 
-    private const string DontAskAgain = "Don't ask again";
-
-    /// <summary>
-    /// A label used inside a sentence: its first letter lowered, and nothing
-    /// else, so a name such as Asura keeps its capital.
-    /// </summary>
-    private static string LowerFirst(string label) =>
-        label.Length == 0 ? label : char.ToLowerInvariant(label[0]) + label[1..];
+    private static string DontAskAgain => ShellText.ConfirmDontAskAgain;
 
     public static ConfirmationDialog OperationError(string message) =>
         new(new ConfirmationDialogOptions
         {
-            Heading = "Couldn’t Finish Closing",
+            Heading = ShellText.ConfirmCloseErrorHeading,
             Detail = message,
-            ConfirmLabel = "OK",
+            ConfirmLabel = CommonText.Ok,
             ShowsCancel = false,
             Intent = ConfirmationIntent.Acknowledge,
-            ConfirmAutomationName = "Dismiss error",
+            ConfirmAutomationName = ShellText.ConfirmDismissErrorAccessibleName,
         });
 }

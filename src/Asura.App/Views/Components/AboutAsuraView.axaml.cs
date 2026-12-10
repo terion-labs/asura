@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -112,7 +113,7 @@ public sealed partial class AboutAsuraView : UserControl
         if (path is null)
         {
             ViewModel?.SetError(
-                "Asura couldn’t find its acknowledgments file. Reinstall Asura to restore it.");
+                SettingsText.AboutAcknowledgmentsMissing);
             return;
         }
 
@@ -120,7 +121,7 @@ public sealed partial class AboutAsuraView : UserControl
             && !await topLevel.Launcher.LaunchFileInfoAsync(new FileInfo(path)))
         {
             ViewModel?.SetError(
-                "Asura couldn’t find an app to open the acknowledgments file.");
+                SettingsText.AboutAcknowledgmentsNoApp);
         }
     }
 

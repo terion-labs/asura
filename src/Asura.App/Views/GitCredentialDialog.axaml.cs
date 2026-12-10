@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Interactivity;
 
 namespace Asura.App.Views;
@@ -11,8 +12,8 @@ public sealed partial class GitCredentialDialog : DialogWindow
     public GitCredentialDialog(Uri remote, bool canSave, bool rejected) : this()
     {
         Shell.Subtitle = rejected
-            ? $"The saved credentials for {remote.Scheme}://{remote.Authority} did not work. Enter a username and password or access token to retry."
-            : $"Enter your username and password or personal access token for {remote.Scheme}://{remote.Authority} to continue.";
+            ? GitText.CredentialRejectedSubtitle($"{remote.Scheme}://{remote.Authority}")
+            : GitText.CredentialSubtitle($"{remote.Scheme}://{remote.Authority}");
         UsernameInput.Text = Uri.UnescapeDataString(remote.UserInfo);
         SaveCredentials.IsVisible = canSave;
         Opened += (_, _) => (string.IsNullOrEmpty(UsernameInput.Text) ? UsernameInput : PasswordInput).Focus();
@@ -33,21 +34,21 @@ public sealed partial class GitCredentialDialog : DialogWindow
         {
             // Say which field to fix, under that field, and keep both values.
             FieldValidation.Clear(Shell);
-            if (Problem(UsernameInput.Text, "a username") is { } username)
+            if (Problem(UsernameInput.Text, GitText.CredentialUsernameEmpty, GitText.CredentialUsernameLineBreak) is { } username)
             {
                 FieldValidation.Show(Shell, "Username", username);
             }
-            else if (Problem(PasswordInput.Text, "a password or token") is { } password)
+            else if (Problem(PasswordInput.Text, GitText.CredentialPasswordEmpty, GitText.CredentialPasswordLineBreak) is { } password)
             {
                 FieldValidation.Show(Shell, "Password", password);
             }
         }
     }
 
-    private static string? Problem(string? value, string what) =>
+    private static string? Problem(string? value, string empty, string lineBreak) =>
         string.IsNullOrWhiteSpace(value)
-            ? $"Enter {what}."
+            ? empty
             : value.IndexOfAny(['\r', '\n', '\0']) >= 0
-                ? $"Enter {what} without line breaks."
+                ? lineBreak
                 : null;
 }

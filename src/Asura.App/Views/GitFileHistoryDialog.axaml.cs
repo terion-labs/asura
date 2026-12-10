@@ -1,6 +1,7 @@
 using System.Globalization;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Input.Platform;
@@ -74,10 +75,10 @@ public sealed partial class GitFileHistoryDialog : DialogWindow
 
         var range = FileContent.SelectedLineRange;
         var values = await new GitWorkflowDialog(new GitWorkflowForm(
-            "Line History",
-            $"Trace these lines in {viewModel.Path} from the selected revision.",
-            new GitWorkflowAction("Show History"),
-            [new("start", "First line", range.Start.ToString(CultureInfo.InvariantCulture)), new("end", "Last line", range.End.ToString(CultureInfo.InvariantCulture))])
+            GitText.LineHistoryFormTitle,
+            GitText.LineHistoryFormDetail(viewModel.Path),
+            new GitWorkflowAction(GitText.FileHistoryAction),
+            [new("start", GitText.FirstLineField, range.Start.ToString(CultureInfo.InvariantCulture)), new("end", GitText.LastLineField, range.End.ToString(CultureInfo.InvariantCulture))])
         {
             // Checked in the form, beside the number that is wrong.
             Validate = current => GitRuntimePanelViewModel.ValidateLineRange(current["start"], current["end"]) is { } error
@@ -113,7 +114,7 @@ public sealed partial class GitFileHistoryDialog : DialogWindow
         {
             var destination = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
             {
-                Title = "Save Revision",
+                Title = GitText.SaveRevisionPickerTitle,
                 SuggestedFileName = System.IO.Path.GetFileName(viewModel.Path),
             });
             if (destination is null || await viewModel.ReadSelectedBytesAsync() is not { } bytes)
@@ -127,7 +128,7 @@ public sealed partial class GitFileHistoryDialog : DialogWindow
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or NotSupportedException)
         {
-            await Confirmations.Problem("Couldn’t Save the Revision", SaveFailure.Describe(exception)).ShowDialog(this);
+            await Confirmations.Problem(GitText.SaveRevisionFailed, SaveFailure.Describe(exception)).ShowDialog(this);
         }
     }
 }

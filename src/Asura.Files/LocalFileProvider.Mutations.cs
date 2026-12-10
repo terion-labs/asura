@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public abstract partial class LocalFileProvider
@@ -21,7 +23,7 @@ public abstract partial class LocalFileProvider
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.RootMutationNotAllowed,
-                        "The provider root cannot be created or replaced."));
+                        FilesText.LocalProviderRootCreate));
                 }
 
                 var parent = ResolveParentDirectory(request.Location);
@@ -41,14 +43,14 @@ public abstract partial class LocalFileProvider
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.LinkNotAllowed,
-                        "A folder cannot replace a link or reparse point."));
+                        FilesText.LocalProviderFolderOverLink));
                 }
 
                 if (existing is { Kind: not FileEntryKind.Directory })
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.Conflict,
-                        "An item that isn't a folder already exists at the destination."));
+                        FilesText.LocalProviderNonFolderExists));
                 }
 
                 var preconditionError = CheckPrecondition(
@@ -99,14 +101,14 @@ public abstract partial class LocalFileProvider
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.RootMutationNotAllowed,
-                        "The provider root cannot be renamed or replaced."));
+                        FilesText.LocalProviderRootRename));
                 }
 
                 if (PathsEqual(source.Value!.Path, destination.Value!.Path))
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.Conflict,
-                        "The rename source and destination are the same location."));
+                        FilesText.LocalProviderRenameSame));
                 }
 
                 var sourceEntry = ReadEntry(source.Value!);
@@ -120,7 +122,7 @@ public abstract partial class LocalFileProvider
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.InvalidLocation,
-                        "A folder cannot be renamed into one of its descendants."));
+                        FilesText.LocalProviderRenameIntoDescendant));
                 }
 
                 var parent = ResolveParentDirectory(request.Destination);
@@ -140,7 +142,7 @@ public abstract partial class LocalFileProvider
                 {
                     return ValueTask.FromResult(Failure<FileEntry>(
                         FileProviderErrorCode.LinkNotAllowed,
-                        "A rename cannot replace a link or reparse point."));
+                        FilesText.LocalProviderRenameOverLink));
                 }
 
                 var preconditionError = CheckPrecondition(
@@ -158,7 +160,7 @@ public abstract partial class LocalFileProvider
                     {
                         return ValueTask.FromResult(Failure<FileEntry>(
                             FileProviderErrorCode.Conflict,
-                            "Atomic folder replacement is not supported."));
+                            FilesText.LocalProviderAtomicFolderReplace));
                     }
 
                     Directory.Move(source.Value!.Path, destination.Value!.Path);
@@ -194,7 +196,7 @@ public abstract partial class LocalFileProvider
                 {
                     return ValueTask.FromResult(Failure<FileDeleteReceipt>(
                         FileProviderErrorCode.RootMutationNotAllowed,
-                        "The configured provider root cannot be deleted."));
+                        FilesText.LocalProviderRootDelete));
                 }
 
                 var entryResult = ReadEntry(resolved.Value!);

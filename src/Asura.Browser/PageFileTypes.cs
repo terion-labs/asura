@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Platform.Storage;
 
 namespace Asura.Browser;
@@ -17,13 +18,13 @@ internal static class PageFileTypes
         new(StringComparer.OrdinalIgnoreCase)
         {
             ["image/*"] = FilePickerFileTypes.ImageAll,
-            ["video/*"] = new("Videos")
+            ["video/*"] = new(BrowserText.FileTypeVideos)
             {
                 Patterns = ["*.mp4", "*.mov", "*.m4v", "*.webm", "*.mkv", "*.avi"],
                 AppleUniformTypeIdentifiers = ["public.movie"],
                 MimeTypes = ["video/*"],
             },
-            ["audio/*"] = new("Audio")
+            ["audio/*"] = new(BrowserText.FileTypeAudio)
             {
                 Patterns = ["*.mp3", "*.m4a", "*.wav", "*.aac", "*.flac", "*.ogg"],
                 AppleUniformTypeIdentifiers = ["public.audio"],

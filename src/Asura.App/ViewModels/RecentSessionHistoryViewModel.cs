@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -23,10 +24,10 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
     private StoredRecentSessionRetentionPolicy? _storedRetention;
     private string _searchQuery = string.Empty;
     private string _recentSessionStatus =
-        "Sessions you open will appear here without storing terminal content or commands.";
+        ShellText.HistoryStatusEmpty;
     private string _exportStatus =
-        "History exports contain only names, times, and similar details. Terminal commands and output are left out.";
-    private string _retentionStatus = "Loading local history privacy settings…";
+        ShellText.HistoryExportPrivacyNote;
+    private string _retentionStatus = ShellText.HistoryRetentionLoading;
     private bool _hasFailure;
     private bool _hasUnreadableHistory;
     private bool _isLoading;
@@ -77,24 +78,24 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
     public ObservableCollection<HistoryRetentionOption> RetentionOptions { get; } =
     [
         new(
-            "Off",
-            "Don't retain session metadata. Existing history is removed.",
+            CommonText.Off,
+            ShellText.HistoryRetentionOffDescription,
             new RecentSessionRetentionPolicy(0, TimeSpan.FromDays(30))),
         new(
-            "Private · 20 / 7 Days",
-            "Keep at most 20 records for up to 7 days.",
+            ShellText.HistoryRetentionPrivate,
+            ShellText.HistoryRetentionPrivateDescription,
             new RecentSessionRetentionPolicy(20, TimeSpan.FromDays(7))),
         new(
-            "Standard · 100 / 30 Days",
-            "Keep at most 100 records for up to 30 days.",
+            ShellText.HistoryRetentionStandard,
+            ShellText.HistoryRetentionStandardDescription,
             RecentSessionRetentionPolicy.Default),
         new(
-            "Extended · 500 / 90 Days",
-            "Keep at most 500 records for up to 90 days.",
+            ShellText.HistoryRetentionExtended,
+            ShellText.HistoryRetentionExtendedDescription,
             new RecentSessionRetentionPolicy(500, TimeSpan.FromDays(90))),
         new(
-            "Maximum · 1,000 / 365 Days",
-            "Keep at most 1,000 records for up to 365 days.",
+            ShellText.HistoryRetentionMaximum,
+            ShellText.HistoryRetentionMaximumDescription,
             new RecentSessionRetentionPolicy(1_000, TimeSpan.FromDays(365))),
     ];
 
@@ -187,11 +188,11 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         HasFilteredSessions && !IsLoading && !IsMutating && !IsExporting;
 
     public string ResultCount => string.IsNullOrWhiteSpace(SearchQuery)
-        ? $"{FilteredSessions.Count} retained"
-        : $"{FilteredSessions.Count} matched";
+        ? ShellText.HistoryResultCountRetained(FilteredSessions.Count)
+        : ShellText.HistoryResultCountMatched(FilteredSessions.Count);
 
     public string SearchEmptyState => HasListedSessions
-        ? $"No retained sessions match ‘{SearchQuery.Trim()}’."
+        ? ShellText.HistorySearchNoMatch(SearchQuery.Trim())
         : RecentSessionStatus;
 
     public string RecentSessionStatus
@@ -512,7 +513,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         {
             return Failure(
                 RecentSessionStoreErrorCode.StorageUnavailable,
-                "Recent-session retention settings are unavailable.");
+                ShellText.HistoryRetentionSettingsUnavailable);
         }
 
         if (selected.Policy == stored.Policy)
@@ -526,7 +527,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         {
             return Failure(
                 RecentSessionStoreErrorCode.Conflict,
-                "Another session-history change is already running.");
+                ShellText.HistoryChangeAlreadyRunning);
         }
 
         IsMutating = true;
@@ -542,7 +543,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                 if (!saved.IsSuccess)
                 {
                     RetentionStatus =
-                        "Asura couldn't save the history privacy settings. Try again.";
+                        ShellText.HistoryRetentionSaveFailed;
                     if (saved.Error!.Code == RecentSessionStoreErrorCode.Conflict)
                     {
                         await RefreshCoreAsync(token, replaceRetentionSelection: true);
@@ -550,7 +551,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                             && revision != stored.Revision)
                         {
                             RetentionStatus =
-                                "History privacy settings changed elsewhere; the current policy was reloaded.";
+                                ShellText.HistoryRetentionChangedElsewhere;
                         }
                     }
                     else
@@ -564,8 +565,8 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                 HasPendingRetentionChange = false;
                 ApplyStoredRetention(saved.Value!.StoredPolicy, replaceSelection: true);
                 var completionStatus = saved.Value.PrunedSessionCount == 0
-                    ? "History privacy settings saved."
-                    : $"History privacy settings saved; {SettingsText.RetainedRecordCount(saved.Value.PrunedSessionCount)} removed.";
+                    ? ShellText.HistoryRetentionSaved
+                    : ShellText.HistoryRetentionSavedPruned(saved.Value.PrunedSessionCount);
                 await RefreshCoreAsync(token);
                 if (_storedRetention?.Revision == saved.Value.StoredPolicy.Revision)
                 {
@@ -576,13 +577,13 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
             await operation.WaitAsync(cancellationToken);
             return saved ?? Failure(
                 RecentSessionStoreErrorCode.Cancelled,
-                "Saving recent-session retention was canceled.");
+                ShellText.HistoryRetentionSaveCanceled);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             return Failure(
                 RecentSessionStoreErrorCode.Cancelled,
-                "Saving recent-session retention was canceled.");
+                ShellText.HistoryRetentionSaveCanceled);
         }
         finally
         {
@@ -616,7 +617,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
 
         SelectedExportScope = scope;
         IsExporting = true;
-        ExportStatus = "Preparing the metadata-only history export…";
+        ExportStatus = ShellText.HistoryExportPreparing;
         return true;
     }
 
@@ -670,13 +671,13 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         {
             return ApplicationRunResult<Unit>.Failure(new ApplicationRunError(
                 ApplicationRunErrorCode.Cancelled,
-                "Waiting for recent-session persistence was canceled."));
+                ShellText.HistoryPersistenceWaitCanceled));
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             return ApplicationRunResult<Unit>.Failure(new ApplicationRunError(
                 ApplicationRunErrorCode.StorageFailure,
-                "Asura couldn't finish saving recent history. Try again."));
+                ShellText.HistoryPersistenceFailed));
         }
 
         RecentSessionStoreError? error;
@@ -691,7 +692,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                 error.Code == RecentSessionStoreErrorCode.StorageUnavailable
                     ? ApplicationRunErrorCode.StorageUnavailable
                     : ApplicationRunErrorCode.StorageFailure,
-                $"Asura couldn't save the list of recent sessions. {error.Message}"));
+                ShellText.HistorySaveListFailed(error.Message)));
     }
 
     private Task QueueOperation(Func<CancellationToken, Task> operation)
@@ -727,7 +728,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         {
             var error = new RecentSessionStoreError(
                 RecentSessionStoreErrorCode.StorageFailure,
-                $"Recent-session metadata is temporarily unavailable ({exception.GetType().Name}).");
+                ShellText.HistoryTemporarilyUnavailable(exception.GetType().Name));
             SecretSafeDiagnostics.WriteTraceAndStandardError(
                 "history.queued-operation.failed",
                 exception);
@@ -757,7 +758,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                 ClearRetentionSelection();
                 ApplyFailure(retention.Error!);
                 RetentionStatus =
-                    $"History privacy settings are unavailable ({retention.Error!.Code}).";
+                    ShellText.HistoryRetentionUnavailable(retention.Error!.Code.ToString());
                 OnPropertyChanged(nameof(CanManageRetention));
                 return;
             }
@@ -788,10 +789,10 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         ReplaceIfChanged(Sessions, items);
         ReplaceIfChanged(RecentSessions, [.. Listed(items).Take(8)]);
         RecentSessionStatus = Sessions.Count > 0
-            ? "Recent sessions keep only names, times, and similar details. Terminal commands and output aren't stored."
+            ? ShellText.HistoryStatusListed
             : _storedRetention is { Policy.IsEnabled: false }
-                ? "Session history is disabled in the local privacy settings."
-                : "Sessions you open will appear here without storing terminal content or commands.";
+                ? ShellText.HistoryStatusDisabled
+                : ShellText.HistoryStatusEmpty;
         NotifyCollectionStateChanged();
         RefreshSearchResults();
         SnapshotChanged?.Invoke(this, EventArgs.Empty);
@@ -821,8 +822,8 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         if (option is null)
         {
             option = new HistoryRetentionOption(
-                $"Custom · {stored.Policy.MaximumEntries:N0} / {stored.Policy.MaximumAge.TotalDays:0} Days",
-                $"Keep at most {stored.Policy.MaximumEntries:N0} records for up to {stored.Policy.MaximumAge.TotalDays:0} days.",
+                ShellText.HistoryRetentionCustom(stored.Policy.MaximumEntries, stored.Policy.MaximumAge.TotalDays.ToString("0", CultureInfo.CurrentCulture)),
+                ShellText.HistoryRetentionCustomDescription(stored.Policy.MaximumEntries, stored.Policy.MaximumAge.TotalDays.ToString("0", CultureInfo.CurrentCulture)),
                 stored.Policy);
             RetentionOptions.Add(option);
         }
@@ -848,8 +849,8 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         }
 
         RetentionStatus = stored.Policy.IsEnabled
-            ? $"Local metadata retention: up to {stored.Policy.MaximumEntries:N0} records for {stored.Policy.MaximumAge.TotalDays:0} days."
-            : "Session history is disabled; newly opened sessions won't be retained.";
+            ? ShellText.HistoryRetentionSummary(stored.Policy.MaximumEntries, stored.Policy.MaximumAge.TotalDays.ToString("0", CultureInfo.CurrentCulture))
+            : ShellText.HistoryRetentionDisabledSummary;
         OnPropertyChanged(nameof(CanManageRetention));
         OnPropertyChanged(nameof(RequiresRetentionConfirmation));
     }
@@ -884,7 +885,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         HasUnreadableHistory = error.Code == RecentSessionStoreErrorCode.InvalidHistoryData;
         Sessions.Clear();
         RecentSessions.Clear();
-        RecentSessionStatus = $"Recent-session metadata is unavailable ({error.Code}).";
+        RecentSessionStatus = ShellText.HistoryUnavailable(error.Code.ToString());
         NotifyCollectionStateChanged();
         RefreshSearchResults();
         SnapshotChanged?.Invoke(this, EventArgs.Empty);

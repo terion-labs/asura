@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.McpServerProfileEditorDialog"
     x:DataType="vm:McpServerProfileEditorViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:ac="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -16,48 +18,48 @@
   <controls:DialogShell
       Chrome="Editor"
       Title="{Binding EditorTitle}"
-      FooterHint="Server settings and saved credentials are managed separately.">
+      FooterHint="{x:Static v:AgentText.McpEditorFooterHint}">
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
         <Button
             MinWidth="88"
             Classes="SecondaryButton"
             Click="OnCancelClick"
-            Content="Cancel"
+            Content="{x:Static v:CommonText.Cancel}"
             IsCancel="True"
-            AutomationProperties.Name="Cancel MCP-server changes" />
+            AutomationProperties.Name="{x:Static v:AgentText.McpEditorCancelName}" />
         <!-- Saving opens the trust review first, so the button says so. -->
         <Button
             MinWidth="88"
             Classes="PrimaryButton"
             Click="OnSaveClick"
-            Content="Review and Save…"
+            Content="{x:Static v:AgentText.McpEditorReviewAndSaveButton}"
             IsDefault="True"
-            AutomationProperties.Name="Review and save MCP server" />
+            AutomationProperties.Name="{x:Static v:AgentText.McpEditorReviewAndSaveName}" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
     <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
       <!-- A failure about one field is shown under that field; what is left
            is read here, at the top, where the dialog scrolls to it. -->
-      <components:ErrorNoticesView x:Name="ValidationError" DataContext="{Binding ErrorNotices}" Focusable="True" AutomationProperties.Name="MCP server validation errors" />
+      <components:ErrorNoticesView x:Name="ValidationError" DataContext="{Binding ErrorNotices}" Focusable="True" AutomationProperties.Name="{x:Static v:AgentText.McpEditorErrorsName}" />
       <controls:SurfaceCard>
         <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
-          <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
+          <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
             <TextBox
                 x:Name="McpServerNameInput"
                 Text="{Binding Name}"
-                PlaceholderText="Local tools"
-                AutomationProperties.Name="MCP server name" />
+                PlaceholderText="{x:Static v:AgentText.McpNameWatermark}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpNameFieldName}" />
           </controls:LabeledField>
           <controls:LabeledField
-              Label="Transport"
-              Hint="Choose a directly launched local process or one remote Streamable HTTP endpoint.">
+              Label="{x:Static v:AgentText.McpTransportLabel}"
+              Hint="{x:Static v:AgentText.McpTransportHint}">
             <ComboBox
                 x:Name="McpServerTransportPicker"
                 ItemsSource="{Binding TransportOptions}"
                 SelectedItem="{Binding SelectedTransport}"
-                AutomationProperties.Name="MCP server transport">
+                AutomationProperties.Name="{x:Static v:AgentText.McpTransportComboName}">
               <ComboBox.ItemTemplate>
                 <DataTemplate>
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
@@ -70,38 +72,38 @@
           </controls:LabeledField>
           <StackPanel IsVisible="{Binding IsStdio}" Spacing="{DynamicResource ShellSpaceMd}">
             <controls:LabeledField
-                Label="Executable"
-                Hint="Enter one fully qualified executable path. Asura launches it directly; this field is not a shell command."
+                Label="{x:Static v:AgentText.McpExecutableLabel}"
+                Hint="{x:Static v:AgentText.McpExecutableHint}"
                 controls:FieldValidation.For="Executable">
               <controls:PathField
                   Path="{Binding Executable}"
-                  PlaceholderText="/absolute/path/to/server"
+                  PlaceholderText="{x:Static v:AgentText.McpExecutableWatermark}"
                   PickerTitle="Choose MCP Server"
-                  AutomationProperties.Name="MCP server executable path" />
+                  AutomationProperties.Name="{x:Static v:AgentText.McpExecutableFieldName}" />
             </controls:LabeledField>
-            <controls:LabeledField Label="Working directory" controls:FieldValidation.For="WorkingDirectory">
+            <controls:LabeledField Label="{x:Static v:AgentText.McpWorkingDirectoryLabel}" controls:FieldValidation.For="WorkingDirectory">
               <controls:PathField
                   Kind="Folder"
                   Path="{Binding WorkingDirectory}"
-                  PlaceholderText="Optional absolute path"
+                  PlaceholderText="{x:Static v:AgentText.McpWorkingDirectoryWatermark}"
                   PickerTitle="Choose Working Directory"
-                  AutomationProperties.Name="MCP server working directory" />
+                  AutomationProperties.Name="{x:Static v:AgentText.McpWorkingDirectoryFieldName}" />
             </controls:LabeledField>
           </StackPanel>
           <StackPanel IsVisible="{Binding IsStreamableHttp}" Spacing="{DynamicResource ShellSpaceMd}">
             <controls:LabeledField
-                Label="Streamable HTTP endpoint"
-                Hint="Use HTTPS. Plaintext HTTP is accepted only for localhost or an exact loopback IP address."
+                Label="{x:Static v:AgentText.McpEndpointLabel}"
+                Hint="{x:Static v:AgentText.McpEndpointHint}"
                 controls:FieldValidation.For="Endpoint">
               <TextBox
                   Text="{Binding Endpoint}"
                   PlaceholderText="https://mcp.example.com/mcp"
-                  AutomationProperties.Name="MCP Streamable HTTP endpoint" />
+                  AutomationProperties.Name="{x:Static v:AgentText.McpEndpointFieldName}" />
             </controls:LabeledField>
           </StackPanel>
           <CheckBox
               x:Name="EnabledCheckBox"
-              Content="Enable this server"
+              Content="{x:Static v:AgentText.McpEnableCheckBox}"
               IsChecked="{Binding IsEnabled}" />
         </StackPanel>
       </controls:SurfaceCard>
@@ -110,19 +112,19 @@
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
           <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock Classes="Headline" Text="Ordered arguments" />
+              <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpArgumentsHeading}" />
               <TextBlock
                   Classes="Muted"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="Each row is passed to the server as one argument, exactly as written. Rows are never joined into a shell command."
+                  Text="{x:Static v:AgentText.McpArgumentsNote}"
                   TextWrapping="Wrap" />
             </StackPanel>
             <Button
                 Grid.Column="1"
                 Classes="SecondaryButton"
                 Click="OnAddArgumentClick"
-                Content="Add Argument"
-                AutomationProperties.Name="Add MCP server argument" />
+                Content="{x:Static v:AgentText.McpAddArgumentButton}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpAddArgumentName}" />
           </Grid>
           <ItemsControl ItemsSource="{Binding Arguments}">
             <ItemsControl.ItemTemplate>
@@ -136,30 +138,30 @@
                   <TextBox
                       Grid.Column="1"
                       Text="{Binding Value}"
-                      PlaceholderText="One argument"
+                      PlaceholderText="{x:Static v:AgentText.McpArgumentWatermark}"
                       AutomationProperties.Name="{Binding AccessibleName}" />
                   <Button
                       Grid.Column="2"
                       Classes="IconButton"
                       Click="OnMoveArgumentUpClick"
-                      ToolTip.Tip="Move argument up"
-                      AutomationProperties.Name="{Binding AccessibleName, StringFormat={}Move {0} up}">
+                      ToolTip.Tip="{x:Static v:AgentText.McpMoveArgumentUpTooltip}"
+                      AutomationProperties.Name="{Binding AccessibleName, Converter={x:Static ac:AgentTextConverters.McpMoveRowUpName}}">
                     <icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
                   <Button
                       Grid.Column="3"
                       Classes="IconButton"
                       Click="OnMoveArgumentDownClick"
-                      ToolTip.Tip="Move argument down"
-                      AutomationProperties.Name="{Binding AccessibleName, StringFormat={}Move {0} down}">
+                      ToolTip.Tip="{x:Static v:AgentText.McpMoveArgumentDownTooltip}"
+                      AutomationProperties.Name="{Binding AccessibleName, Converter={x:Static ac:AgentTextConverters.McpMoveRowDownName}}">
                     <icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
                   <Button
                       Grid.Column="4"
                       Classes="IconButton"
                       Click="OnRemoveArgumentClick"
-                      ToolTip.Tip="Remove argument"
-                      AutomationProperties.Name="{Binding AccessibleName, StringFormat={}Remove {0}}">
+                      ToolTip.Tip="{x:Static v:AgentText.McpRemoveArgumentTooltip}"
+                      AutomationProperties.Name="{Binding AccessibleName, Converter={x:Static ac:AgentTextConverters.McpRemoveRowName}}">
                     <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
                 </Grid>
@@ -173,19 +175,19 @@
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
           <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock Classes="Headline" Text="Environment bindings" />
+              <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpEnvironmentHeading}" />
               <TextBlock
                   Classes="Muted"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="Choose an environment variable name and the saved credential it should use."
+                  Text="{x:Static v:AgentText.McpEnvironmentNote}"
                   TextWrapping="Wrap" />
             </StackPanel>
             <Button
                 Grid.Column="1"
                 Classes="SecondaryButton"
                 Click="OnAddEnvironmentBindingClick"
-                Content="Add Binding"
-                AutomationProperties.Name="Add MCP environment binding" />
+                Content="{x:Static v:AgentText.McpAddBindingButton}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpAddBindingName}" />
           </Grid>
           <ItemsControl ItemsSource="{Binding Environment}">
             <ItemsControl.ItemTemplate>
@@ -193,19 +195,19 @@
                 <Grid Margin="{controls:Inset Top=Xs}" ColumnDefinitions="2*,3*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <TextBox
                       Text="{Binding Name}"
-                      PlaceholderText="VARIABLE_NAME"
+                      PlaceholderText="{x:Static v:AgentText.McpEnvironmentVariableNamePlaceholder}"
                       AutomationProperties.Name="{Binding NameAccessibleName}" />
                   <TextBox
                       Grid.Column="1"
                       Text="{Binding SecretReference}"
-                      PlaceholderText="Saved credential ID"
+                      PlaceholderText="{x:Static v:AgentText.McpCredentialIdWatermark}"
                       AutomationProperties.Name="{Binding SecretReferenceAccessibleName}"
-                      AutomationProperties.HelpText="Select a saved credential; do not enter the secret value." />
+                      AutomationProperties.HelpText="{x:Static v:AgentText.McpEnvironmentCredentialHelp}" />
                   <Button
                       Grid.Column="2"
                       Classes="IconButton"
                       Click="OnRemoveEnvironmentBindingClick"
-                      ToolTip.Tip="Remove environment binding"
+                      ToolTip.Tip="{x:Static v:AgentText.McpRemoveBindingTooltip}"
                       AutomationProperties.Name="{Binding RemoveAccessibleName}">
                     <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
@@ -220,19 +222,19 @@
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
           <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock Classes="Headline" Text="Secret HTTP headers" />
+              <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpHeadersHeading}" />
               <TextBlock
                   Classes="Muted"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="Choose an HTTP header name and the saved credential it should use."
+                  Text="{x:Static v:AgentText.McpHeadersNote}"
                   TextWrapping="Wrap" />
             </StackPanel>
             <Button
                 Grid.Column="1"
                 Classes="SecondaryButton"
                 Click="OnAddHttpHeaderBindingClick"
-                Content="Add Header"
-                AutomationProperties.Name="Add MCP HTTP header binding" />
+                Content="{x:Static v:AgentText.McpAddHeaderButton}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpAddHeaderName}" />
           </Grid>
           <ItemsControl ItemsSource="{Binding HttpHeaders}">
             <ItemsControl.ItemTemplate>
@@ -245,14 +247,14 @@
                   <TextBox
                       Grid.Column="1"
                       Text="{Binding SecretReference}"
-                      PlaceholderText="Saved credential ID"
+                      PlaceholderText="{x:Static v:AgentText.McpCredentialIdWatermark}"
                       AutomationProperties.Name="{Binding SecretReferenceAccessibleName}"
-                      AutomationProperties.HelpText="Select a saved credential; do not enter the HTTP header value." />
+                      AutomationProperties.HelpText="{x:Static v:AgentText.McpHeaderCredentialHelp}" />
                   <Button
                       Grid.Column="2"
                       Classes="IconButton"
                       Click="OnRemoveHttpHeaderBindingClick"
-                      ToolTip.Tip="Remove HTTP header binding"
+                      ToolTip.Tip="{x:Static v:AgentText.McpRemoveHeaderTooltip}"
                       AutomationProperties.Name="{Binding RemoveAccessibleName}">
                     <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>
@@ -267,19 +269,19 @@
         <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
           <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock Classes="Headline" Text="Enabled tools" />
+              <TextBlock Classes="Headline" Text="{x:Static v:AgentText.McpEnabledToolsHeading}" />
               <TextBlock
                   Classes="Muted"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="The agent is offered only tools named here, spelled exactly and with matching case."
+                  Text="{x:Static v:AgentText.McpEnabledToolsNote}"
                   TextWrapping="Wrap" />
             </StackPanel>
             <Button
                 Grid.Column="1"
                 Classes="SecondaryButton"
                 Click="OnAddEnabledToolClick"
-                Content="Add Tool"
-                AutomationProperties.Name="Add enabled MCP tool" />
+                Content="{x:Static v:AgentText.McpAddToolButton}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpAddToolName}" />
           </Grid>
           <ItemsControl ItemsSource="{Binding EnabledTools}">
             <ItemsControl.ItemTemplate>
@@ -287,13 +289,13 @@
                 <Grid Margin="{controls:Inset Top=Xs}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <TextBox
                       Text="{Binding Name}"
-                      PlaceholderText="exact.tool.name"
+                      PlaceholderText="{x:Static v:AgentText.McpToolNamePlaceholder}"
                       AutomationProperties.Name="{Binding NameAccessibleName}" />
                   <Button
                       Grid.Column="1"
                       Classes="IconButton"
                       Click="OnRemoveEnabledToolClick"
-                      ToolTip.Tip="Remove enabled tool"
+                      ToolTip.Tip="{x:Static v:AgentText.McpRemoveToolTooltip}"
                       AutomationProperties.Name="{Binding RemoveAccessibleName}">
                     <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                   </Button>

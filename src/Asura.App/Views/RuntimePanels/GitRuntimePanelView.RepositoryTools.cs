@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -45,24 +46,24 @@ public sealed partial class GitRuntimePanelView
         }
 
         var clone = string.Equals(kind, "Clone", StringComparison.Ordinal);
-        GitWorkflowField destination = new("path", "Destination path", viewModel.RepositoryPathInput)
+        GitWorkflowField destination = new("path", GitText.CloneDestinationField, viewModel.RepositoryPathInput)
         {
             // A clone usually goes in the folder that holds other repositories,
             // so a chosen folder that already has files gets a new folder
             // inside it named after the repository, as git clone itself does.
             ChooseFolder = clone
-                ? FolderChooser("Choose a Folder for the Clone", values => RepositoryFolderName(values.GetValueOrDefault("source") ?? ""))
-                : FolderChooser("Choose a Folder to Initialize"),
+                ? FolderChooser(GitText.CloneChooseFolderTitle, values => RepositoryFolderName(values.GetValueOrDefault("source") ?? ""))
+                : FolderChooser(GitText.InitChooseFolderTitle),
         };
 
         // The URL comes first when cloning: it names the folder the clone goes in.
         var values = await ShowGitFormAsync(new GitWorkflowForm(
-            clone ? "Clone Repository" : "Initialize Repository",
-            $"Connection: {viewModel.ConnectionDisplayName}",
-            new GitWorkflowAction(clone ? "Clone" : "Initialize"),
+            clone ? GitText.CloneFormTitle : GitText.InitFormTitle,
+            GitText.CreateRepositoryConnectionDetail(viewModel.ConnectionDisplayName),
+            new GitWorkflowAction(clone ? GitText.CloneAction : GitText.InitAction),
             clone
-                ? [new("source", "Repository URL"), destination]
-                : [destination, new("source", "Initial branch", "main")])
+                ? [new("source", GitText.RepositoryUrlField), destination]
+                : [destination, new("source", GitText.InitialBranchField, "main")])
         {
             Validate = clone && viewModel.UsesSystemFolderPicker
                 ? values => ValidateCloneDestination(values["path"], RepositoryFolderName(values["source"]))
@@ -105,8 +106,8 @@ public sealed partial class GitRuntimePanelView
         }
 
         return folderName is not null && !string.Equals(Path.GetFileName(path.TrimEnd('/', '\\')), folderName, StringComparison.Ordinal)
-            ? new("path", $"This folder isn’t empty. To clone into a new folder inside it, use {Path.Combine(path, folderName)}.")
-            : new("path", "This folder isn’t empty. Choose an empty folder or a new folder name.");
+            ? new("path", GitText.CloneDestinationNotEmptyUseFolder(Path.Combine(path, folderName)))
+            : new("path", GitText.CloneDestinationNotEmpty);
     }
 
     /// <summary>
@@ -152,7 +153,7 @@ public sealed partial class GitRuntimePanelView
                 return local is null ? null : ChosenDestination(local, name);
             }
 
-            var remote = await new GitRepositoryPickerDialog(viewModel.CreateRepositoryPicker(current), title, "Choose", name)
+            var remote = await new GitRepositoryPickerDialog(viewModel.CreateRepositoryPicker(current), title, GitText.FolderPickerChooseButton, name)
                 .ShowDialog<string?>(owner);
             return remote is null ? null : RemoteChosenDestination(remote, name);
         };
@@ -174,41 +175,41 @@ public sealed partial class GitRuntimePanelView
             return;
         }
 
-        var action = networkAction.ToString();
+        var action = GitText.NetworkAction(networkAction.ToString());
 
-        List<GitWorkflowField> fields = [GitWorkflowField.ChoiceOrText("remote", "Remote", RemoteNames(viewModel), "origin"),
-            new("source", networkAction == GitNetworkAction.Push ? "Source branch or revision (optional)" : "Remote branch (optional)", Required: false)];
+        List<GitWorkflowField> fields = [GitWorkflowField.ChoiceOrText("remote", GitText.RemoteField, RemoteNames(viewModel), "origin"),
+            new("source", networkAction == GitNetworkAction.Push ? GitText.PushSourceField : GitText.PullSourceField, Required: false)];
         if (networkAction == GitNetworkAction.Pull)
         {
-            fields.Add(new("strategy", "Pull strategy", PullStrategyLabel(GitPullStrategy.FastForward),
+            fields.Add(new("strategy", GitText.PullStrategyField, PullStrategyLabel(GitPullStrategy.FastForward),
                 Choices: [.. Enum.GetValues<GitPullStrategy>().Select(PullStrategyLabel)]));
-            fields.Add(GitWorkflowField.CheckBox("autostash", "Stash local edits first and restore them afterward", false));
+            fields.Add(GitWorkflowField.CheckBox("autostash", GitText.PullAutostashOption, false));
         }
         if (networkAction == GitNetworkAction.Fetch)
         {
-            fields.Add(GitWorkflowField.CheckBox("prune", "Prune deleted remote branches", true));
+            fields.Add(GitWorkflowField.CheckBox("prune", GitText.FetchPruneOption, true));
         }
 
         if (networkAction == GitNetworkAction.Push)
         {
-            fields.Add(new("destination", "Destination branch (optional)", Required: false));
-            fields.Add(GitWorkflowField.CheckBox("force", "Force with lease", false));
+            fields.Add(new("destination", GitText.PushDestinationField, Required: false));
+            fields.Add(GitWorkflowField.CheckBox("force", GitText.PushForceOption, false));
         }
-        fields.Add(GitWorkflowField.CheckBox("tags", "Include tags", false));
+        fields.Add(GitWorkflowField.CheckBox("tags", GitText.NetworkIncludeTagsOption, false));
         var values = await ShowGitFormAsync(new GitWorkflowForm(
             action,
-            $"Repository: {viewModel.RepositoryRoot}. Review the source and destination before continuing.",
+            GitText.NetworkFormDetail(viewModel.RepositoryRoot),
             new GitWorkflowAction(action),
             fields)
         {
             // A forced push rewrites the remote branch, so it says so on its
             // button and is never the default.
             ActionFor = current => GitWorkflowDialog.IsChecked(current, "force")
-                ? new GitWorkflowAction("Force Push…", IsDestructive: true)
+                ? new GitWorkflowAction(GitText.ForcePushEllipsisAction, IsDestructive: true)
                 : new GitWorkflowAction(action),
             Validate = current => GitWorkflowDialog.IsChecked(current, "force")
                 && current.GetValueOrDefault("destination") is not { Length: > 0 }
-                    ? new GitWorkflowFieldError("destination", "Force with lease needs a destination branch, so the remote revision it expects can be reviewed.")
+                    ? new GitWorkflowFieldError("destination", GitText.ForcePushNeedsDestination)
                     : null,
         });
         if (values is null)
@@ -225,12 +226,12 @@ public sealed partial class GitRuntimePanelView
             lease = viewModel.GetReviewedRemoteSha(values["remote"], destinationBranch) ?? "";
             var confirmed = await new ConfirmationDialog(new ConfirmationDialogOptions
             {
-                Heading = $"Force Push to “{values["remote"]}/{destinationBranch}”?",
-                Detail = $"{source ?? "HEAD"} replaces the remote branch. Commits on the remote that aren’t in it are dropped from the branch.",
+                Heading = GitText.ForcePushHeading(values["remote"], destinationBranch),
+                Detail = GitText.ForcePushDetail(source ?? "HEAD"),
                 Notice = lease.Length == 0
-                    ? "The branch doesn’t exist on the remote yet. Git rejects the push if it appears before then."
-                    : $"Expected remote revision: {lease}. Git rejects the push if that revision changes.",
-                ConfirmLabel = "Force Push",
+                    ? GitText.ForcePushNewBranchNotice
+                    : GitText.ForcePushExpectedNotice(lease),
+                ConfirmLabel = GitText.ForcePushConfirm,
                 Intent = ConfirmationIntent.Destructive,
             }).ShowDialog<bool>(window);
             if (!confirmed)
@@ -254,9 +255,9 @@ public sealed partial class GitRuntimePanelView
     /// <summary>What the pull strategy pop-up shows for each strategy, in place of its enum name.</summary>
     private static string PullStrategyLabel(GitPullStrategy strategy) => strategy switch
     {
-        GitPullStrategy.FastForward => "Fast-Forward Only",
-        GitPullStrategy.Merge => "Merge",
-        GitPullStrategy.Rebase => "Rebase",
+        GitPullStrategy.FastForward => GitText.PullStrategyFastForward,
+        GitPullStrategy.Merge => GitText.PullStrategyMerge,
+        GitPullStrategy.Rebase => GitText.PullStrategyRebase,
         _ => throw new ArgumentOutOfRangeException(nameof(strategy), strategy, null),
     };
 
@@ -280,19 +281,19 @@ public sealed partial class GitRuntimePanelView
             : [.. viewModel.Worktrees.Where(worktree => !worktree.IsMain).Select(worktree => worktree.Path)];
         if (linked.Length == 0)
         {
-            await Confirmations.Problem("No Linked Worktrees",
-                "This repository has only its main worktree, which Git doesn’t lock or remove. Add a worktree first.").ShowDialog(window);
+            await Confirmations.Problem(GitText.NoLinkedWorktreesTitle,
+                GitText.NoLinkedWorktreesDetail).ShowDialog(window);
             return;
         }
 
         var verb = WorktreeVerb(kind);
         var values = await ShowGitFormAsync(new GitWorkflowForm(
-            $"{verb} Worktree",
+            GitText.WorktreeFormTitle(kind.ToString()),
             kind == GitWorktreeAction.Remove
-                ? "Git removes only a clean worktree. It keeps a worktree with local edits or a lock."
-                : "A locked worktree stays registered even when its folder is on a drive that isn’t connected.",
-            new GitWorkflowAction(kind == GitWorktreeAction.Remove ? "Remove Worktree" : verb, IsDestructive: kind == GitWorktreeAction.Remove),
-            [new("path", "Worktree", linked[0], Choices: linked)]));
+                ? GitText.WorktreeRemoveDetail
+                : GitText.WorktreeLockDetail,
+            new GitWorkflowAction(kind == GitWorktreeAction.Remove ? GitText.WorktreeRemoveAction : verb, IsDestructive: kind == GitWorktreeAction.Remove),
+            [new("path", GitText.WorktreeField, linked[0], Choices: linked)]));
         if (values is null)
         {
             return;
@@ -303,9 +304,9 @@ public sealed partial class GitRuntimePanelView
 
     private static string WorktreeVerb(GitWorktreeAction action) => action switch
     {
-        GitWorktreeAction.Lock => "Lock",
-        GitWorktreeAction.Unlock => "Unlock",
-        GitWorktreeAction.Remove => "Remove",
+        GitWorktreeAction.Lock => GitText.WorktreeLockAction,
+        GitWorktreeAction.Unlock => GitText.WorktreeUnlockAction,
+        GitWorktreeAction.Remove => GitText.WorktreeRemoveVerb,
         _ => throw new ArgumentOutOfRangeException(nameof(action), action, null),
     };
 
@@ -325,14 +326,14 @@ public sealed partial class GitRuntimePanelView
         // only a new one is typed.
         var item = (sender as MenuItem)?.DataContext as GitSubmoduleItem;
         List<GitWorkflowField> fields = kind == GitSubmoduleAction.Add
-            ? [new("path", "Submodule path"), new("url", "Repository URL")]
-            : [GitWorkflowField.ChoiceOrText("path", "Submodule",
+            ? [new("path", GitText.SubmodulePathField), new("url", GitText.RepositoryUrlField)]
+            : [GitWorkflowField.ChoiceOrText("path", GitText.SubmoduleField,
                 item is not null ? [item.Path] : [.. viewModel.Submodules.Select(submodule => submodule.Path)], "")];
 
         var values = await ShowGitFormAsync(new GitWorkflowForm(
-            $"{kind} Submodule",
-            "Update and initialize operate recursively. Removal stages deletion in the parent repository.",
-            new GitWorkflowAction(kind.ToString(), IsDestructive: kind == GitSubmoduleAction.Remove),
+            GitText.SubmoduleFormTitle(kind.ToString()),
+            GitText.SubmoduleFormDetail,
+            new GitWorkflowAction(GitText.SubmoduleAction(kind.ToString()), IsDestructive: kind == GitSubmoduleAction.Remove),
             fields));
         if (values is null)
         {
@@ -350,16 +351,11 @@ public sealed partial class GitRuntimePanelView
         }
 
         var selected = viewModel.SelectedUnstagedItems.Concat(viewModel.SelectedStagedItems).Select(item => item.Path).Distinct(StringComparer.Ordinal).ToArray();
-        var values = await ShowGitFormAsync("Save Stash", "Save Stash",
-            selected.Length switch
-            {
-                0 => "Stash all working changes.",
-                1 => "Stash 1 selected file.",
-                var count => $"Stash {count:N0} selected files.",
-            },
-            new("message", "Message", Required: false),
-            GitWorkflowField.CheckBox("untracked", "Include new files", true),
-            GitWorkflowField.CheckBox("index", "Keep staged changes", false));
+        var values = await ShowGitFormAsync(GitText.SaveStashTitle, GitText.SaveStashAction,
+            GitText.SaveStashDetail(selected.Length),
+            new("message", GitText.MessageField, Required: false),
+            GitWorkflowField.CheckBox("untracked", GitText.StashIncludeNewFilesOption, true),
+            GitWorkflowField.CheckBox("index", GitText.StashKeepStagedOption, false));
         if (values is null)
         {
             return;
@@ -383,20 +379,20 @@ public sealed partial class GitRuntimePanelView
         }
 
         var keys = await viewModel.ReadSigningKeysAsync();
-        const string manualKey = "Enter a Key Below";
+        var manualKey = GitText.SigningKeyManualChoice;
         var keyChoices = new[] { manualKey }.Concat(keys.Select(key => key.Fingerprint + " · " + key.Identity)).ToArray();
-        var values = await ShowGitFormAsync("Repository Identity and Signing", "Save",
-            "These are the Git settings in effect, including global values. Repository overrides apply only to this repository. If signing fails, your commit message is kept.",
-            new("mode", "Settings source", "Repository Overrides", Choices: ["Repository Overrides", "Inherit Global Settings"]),
-            new("name", "Author name", identity.Name), new("email", "Author email", identity.Email),
-            GitWorkflowField.CheckBox("sign", "Sign commits", identity.SignCommits),
-            new("selectedKey", "Available signing keys", manualKey, Choices: keyChoices),
-            new("key", "Signing key fingerprint or identifier", identity.SigningKey, Required: false));
+        var values = await ShowGitFormAsync(GitText.IdentityFormTitle, CommonText.Save,
+            GitText.IdentityFormDetail,
+            new("mode", GitText.IdentitySourceField, GitText.IdentityRepositoryOverrides, Choices: [GitText.IdentityRepositoryOverrides, GitText.IdentityInheritGlobal]),
+            new("name", GitText.AuthorNameField, identity.Name), new("email", GitText.AuthorEmailField, identity.Email),
+            GitWorkflowField.CheckBox("sign", GitText.SignCommitsOption, identity.SignCommits),
+            new("selectedKey", GitText.SigningKeysField, manualKey, Choices: keyChoices),
+            new("key", GitText.SigningKeyField, identity.SigningKey, Required: false));
         if (values is null)
         {
             return;
         }
-        if (string.Equals(values["mode"], "Inherit Global Settings", StringComparison.Ordinal))
+        if (string.Equals(values["mode"], GitText.IdentityInheritGlobal, StringComparison.Ordinal))
         {
             await viewModel.ResetIdentityAsync();
             return;

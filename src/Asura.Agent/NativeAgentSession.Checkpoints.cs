@@ -3,6 +3,7 @@ using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent;
 
@@ -99,7 +100,7 @@ public sealed partial class NativeAgentSession
                 message.Role == AgentMessageRole.User
                 && !string.IsNullOrWhiteSpace(message.Content));
             var title = _conversationTitle ?? (firstUserMessage is null
-                ? "Untitled conversation"
+                ? AgentText.RuntimeConversationTitleUntitled
                 : CreateConversationTitle(firstUserMessage.Content));
             var binding = _transcript
                 .Select(message => message.ProviderReplayState?.Binding)

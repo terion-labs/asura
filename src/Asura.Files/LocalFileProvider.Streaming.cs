@@ -1,4 +1,5 @@
 using System.Buffers;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -51,7 +52,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested read exceeds the provider's read or buffer limit.");
+                FilesText.LocalProviderReadTooLarge);
         }
 
         var resolved = ResolveLocation(request.Location, allowLeafLink: false);
@@ -69,14 +70,14 @@ public abstract partial class LocalFileProvider
         var entry = entryResult.Value!;
         if (entry.Kind == FileEntryKind.Directory)
         {
-            return Failure<FileReadReceipt>(FileProviderErrorCode.IsDirectory, "A folder cannot be read as a file.");
+            return Failure<FileReadReceipt>(FileProviderErrorCode.IsDirectory, FilesText.LocalProviderReadFolder);
         }
 
         if (entry.Kind != FileEntryKind.File)
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "Links and special files cannot be opened by this provider.");
+                FilesText.LocalProviderReadSpecial);
         }
 
         var fileLength = entry.Size!.Value;
@@ -84,7 +85,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.RangeNotSatisfiable,
-                "The requested read offset is beyond the end of the file.");
+                FilesText.LocalProviderReadOffset);
         }
 
         var remainingInFile = fileLength - request.Offset;
@@ -135,7 +136,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The source changed while it was being read.");
+                FilesText.LocalProviderSourceChanged);
         }
 
         return FileProviderResult<FileReadReceipt>.Success(new FileReadReceipt(
@@ -155,7 +156,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileWriteReceipt>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested buffer exceeds the provider limit.");
+                FilesText.LocalProviderBufferTooLarge);
         }
 
         var resolved = ResolveLocation(request.Location, allowLeafLink: true);
@@ -168,7 +169,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<FileWriteReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The provider root cannot be replaced with a file.");
+                FilesText.LocalProviderRootReplaceFile);
         }
 
         var parentResult = ResolveParentDirectory(request.Location);
@@ -224,7 +225,7 @@ public abstract partial class LocalFileProvider
                     {
                         return Failure<FileWriteReceipt>(
                             FileProviderErrorCode.UnexpectedEndOfStream,
-                            "The source ended before its declared content length.");
+                            FilesText.LocalProviderSourceEnded);
                     }
 
                     headroom.BeforeWrite(read);
@@ -304,7 +305,7 @@ public abstract partial class LocalFileProvider
         {
             return Failure<ResolvedLocalLocation>(
                 FileProviderErrorCode.InvalidLocation,
-                "The local file provider requires a hierarchical path location.");
+                FilesText.LocalProviderPathRequired);
         }
 
         var parentLocation = new FileLocation(
@@ -327,20 +328,20 @@ public abstract partial class LocalFileProvider
             ? parent
             : Failure<ResolvedLocalLocation>(
                 FileProviderErrorCode.NotDirectory,
-                "The destination parent is not a folder.");
+                FilesText.LocalProviderParentNotFolder);
     }
 
     private static FileProviderError? RejectNonFileDestination(FileEntry? existing) => existing?.Kind switch
     {
         FileEntryKind.Directory => FileProviderError.Create(
             FileProviderErrorCode.IsDirectory,
-            "A folder cannot be replaced with a file."),
+            FilesText.LocalProviderFolderReplaceFile),
         FileEntryKind.Link => FileProviderError.Create(
             FileProviderErrorCode.LinkNotAllowed,
-            "A link or reparse point cannot be replaced through a write operation."),
+            FilesText.LocalProviderWriteOverLink),
         FileEntryKind.Other => FileProviderError.Create(
             FileProviderErrorCode.UnsupportedCapability,
-            "The destination is a special file that this provider cannot replace."),
+            FilesText.LocalProviderWriteOverSpecial),
         _ => null,
     };
 }

@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -56,7 +57,7 @@ public sealed partial class GitRepositoryClient
 
         var sha = Value(result).Text.TrimEnd('\r', '\n');
         return sha is { Length: 40 or 64 } && sha.All(char.IsAsciiHexDigit) ? new GitResult<string>.Success(sha)
-            : Failure<string>(GitErrorCode.InvalidResponse, "Git returned an invalid comparison commit.");
+            : Failure<string>(GitErrorCode.InvalidResponse, GitText.ClientComparisonCommitInvalid);
     }
 
     public async ValueTask<GitResult<GitCommitPage>> ReadHistoryAsync(
@@ -227,7 +228,7 @@ public sealed partial class GitRepositoryClient
             var columns = row.Split('\0');
             if (columns.Length != 3)
             {
-                return Failure<IReadOnlyList<GitReflogEntry>>(GitErrorCode.InvalidResponse, "Malformed reflog entry.");
+                return Failure<IReadOnlyList<GitReflogEntry>>(GitErrorCode.InvalidResponse, GitText.ClientReflogMalformed);
             }
 
             entries.Add(new GitReflogEntry(columns[0], columns[1], columns[2]));

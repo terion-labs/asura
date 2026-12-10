@@ -3,8 +3,10 @@
     x:DataType="vm:DockerRuntimePanelViewModel"
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:conv="using:Asura.App.Converters"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:panelViews="using:Asura.App.Views.RuntimePanels"
     xmlns:controls="using:Asura.App.Controls"
@@ -15,7 +17,7 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Docker panel">
+    AutomationProperties.Name="{x:Static v:DockerText.PanelName}">
   <UserControl.Resources>
     <DataTemplate x:Key="DockerResourceItemTemplate" x:DataType="vm:DockerResourceItemViewModel">
       <!-- An image reference — a repository and its tag — keeps both ends
@@ -256,7 +258,7 @@
   </UserControl.Styles>
 
   <controls:PanelChrome
-      CloseLabel="Close Docker panel"
+      CloseLabel="{x:Static v:DockerText.ClosePanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -301,8 +303,8 @@
         <Button
             Classes="IconButton"
             Command="{Binding RefreshCommand}"
-            ToolTip.Tip="Refresh Docker resources"
-            AutomationProperties.Name="Refresh Docker resources">
+            ToolTip.Tip="{x:Static v:DockerText.RefreshResources}"
+            AutomationProperties.Name="{x:Static v:DockerText.RefreshResources}">
           <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeMd}" />
         </Button>
       </StackPanel>
@@ -311,7 +313,7 @@
     <controls:PanelChrome.Footer>
       <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" LineHeight="{DynamicResource ShellSecondaryLineHeight}" Text="{Binding EnginePlatform}" />
-        <TextBlock Grid.Column="2" Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" LineHeight="{DynamicResource ShellSecondaryLineHeight}" Text="{Binding ConnectionDisplayName, StringFormat=Connection · {0}}" />
+        <TextBlock Grid.Column="2" Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" LineHeight="{DynamicResource ShellSecondaryLineHeight}" Text="{Binding ConnectionDisplayName, Converter={x:Static conv:DockerTextConverters.Connection}}" />
       </Grid>
     </controls:PanelChrome.Footer>
 
@@ -327,32 +329,32 @@
                 Classes="DockerFamilyList"
                 SelectionMode="Single,AlwaysSelected"
                 SelectedIndex="{Binding SectionIndex, Mode=TwoWay}"
-                AutomationProperties.Name="Docker resource types">
-              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding ContainerCount, StringFormat='Containers, {0}'}">
+                AutomationProperties.Name="{x:Static v:DockerText.ResourceTypesName}">
+              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding ContainerCount, Converter={x:Static conv:DockerTextConverters.ContainersNavName}}">
                 <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="Box" FontSize="{DynamicResource ShellIconSizeMd}" />
-                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="Containers" />
+                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:DockerText.ContainersSection}" />
                   <controls:StatusChip Grid.Column="2" MinWidth="28" HorizontalAlignment="Right" VerticalAlignment="Center" Shape="Rounded" Tone="Default" IsOutlined="False" Content="{Binding ContainerCount}" />
                 </Grid>
               </ListBoxItem>
-              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding ImageCount, StringFormat='Images, {0}'}">
+              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding ImageCount, Converter={x:Static conv:DockerTextConverters.ImagesNavName}}">
                 <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="Archive" FontSize="{DynamicResource ShellIconSizeMd}" />
-                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="Images" />
+                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:DockerText.ImagesSection}" />
                   <controls:StatusChip Grid.Column="2" MinWidth="28" HorizontalAlignment="Right" VerticalAlignment="Center" Shape="Rounded" Tone="Default" IsOutlined="False" Content="{Binding ImageCount}" />
                 </Grid>
               </ListBoxItem>
-              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding VolumeCount, StringFormat='Volumes, {0}'}">
+              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding VolumeCount, Converter={x:Static conv:DockerTextConverters.VolumesNavName}}">
                 <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="HardDrive" FontSize="{DynamicResource ShellIconSizeMd}" />
-                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="Volumes" />
+                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:DockerText.VolumesSection}" />
                   <controls:StatusChip Grid.Column="2" MinWidth="28" HorizontalAlignment="Right" VerticalAlignment="Center" Shape="Rounded" Tone="Default" IsOutlined="False" Content="{Binding VolumeCount}" />
                 </Grid>
               </ListBoxItem>
-              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding NetworkCount, StringFormat='Networks, {0}'}">
+              <ListBoxItem Classes="DockerNav" AutomationProperties.Name="{Binding NetworkCount, Converter={x:Static conv:DockerTextConverters.NetworksNavName}}">
                 <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="Globe" FontSize="{DynamicResource ShellIconSizeMd}" />
-                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="Networks" />
+                  <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:DockerText.NetworksSection}" />
                   <controls:StatusChip Grid.Column="2" MinWidth="28" HorizontalAlignment="Right" VerticalAlignment="Center" Shape="Rounded" Tone="Default" IsOutlined="False" Content="{Binding NetworkCount}" />
                 </Grid>
               </ListBoxItem>
@@ -361,9 +363,9 @@
 
           <controls:SurfaceCard Grid.Row="2" Tone="Sunken" Padding="{controls:Inset Sm}">
             <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-              <TextBlock Classes="Eyebrow" Text="Engine" />
-              <TextBlock FontWeight="SemiBold" Text="{Binding EngineVersion, StringFormat=Docker {0}}" />
-              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" LineHeight="{DynamicResource ShellSecondaryLineHeight}" Text="{Binding RunningContainerCount, StringFormat={}{0} running}" />
+              <TextBlock Classes="Eyebrow" Text="{x:Static v:DockerText.EngineHeading}" />
+              <TextBlock FontWeight="SemiBold" Text="{Binding EngineVersion, Converter={x:Static conv:DockerTextConverters.EngineVersion}}" />
+              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" LineHeight="{DynamicResource ShellSecondaryLineHeight}" Text="{Binding RunningContainerCount, Converter={x:Static conv:DockerTextConverters.RunningContainers}}" />
             </StackPanel>
           </controls:SurfaceCard>
         </Grid>
@@ -379,17 +381,17 @@
               Grid.Column="0"
               Classes="DockerCompactSections"
               SelectedIndex="{Binding SectionIndex, Mode=TwoWay}"
-              AutomationProperties.Name="Docker resource types">
-            <RadioButton ToolTip.Tip="Containers" AutomationProperties.Name="Containers">
+              AutomationProperties.Name="{x:Static v:DockerText.ResourceTypesName}">
+            <RadioButton ToolTip.Tip="{x:Static v:DockerText.ContainersSection}" AutomationProperties.Name="{x:Static v:DockerText.ContainersSection}">
               <icons:SymbolIcon Symbol="Box" FontSize="{DynamicResource ShellIconSizeSm}" />
             </RadioButton>
-            <RadioButton ToolTip.Tip="Images" AutomationProperties.Name="Images">
+            <RadioButton ToolTip.Tip="{x:Static v:DockerText.ImagesSection}" AutomationProperties.Name="{x:Static v:DockerText.ImagesSection}">
               <icons:SymbolIcon Symbol="Archive" FontSize="{DynamicResource ShellIconSizeSm}" />
             </RadioButton>
-            <RadioButton ToolTip.Tip="Volumes" AutomationProperties.Name="Volumes">
+            <RadioButton ToolTip.Tip="{x:Static v:DockerText.VolumesSection}" AutomationProperties.Name="{x:Static v:DockerText.VolumesSection}">
               <icons:SymbolIcon Symbol="HardDrive" FontSize="{DynamicResource ShellIconSizeSm}" />
             </RadioButton>
-            <RadioButton ToolTip.Tip="Networks" AutomationProperties.Name="Networks">
+            <RadioButton ToolTip.Tip="{x:Static v:DockerText.NetworksSection}" AutomationProperties.Name="{x:Static v:DockerText.NetworksSection}">
               <icons:SymbolIcon Symbol="Globe" FontSize="{DynamicResource ShellIconSizeSm}" />
             </RadioButton>
           </controls:SegmentedControl>
@@ -398,7 +400,7 @@
               Classes="WorkingStripe"
               VerticalAlignment="Bottom"
               IsVisible="{Binding ShowResourceProgress}"
-              AutomationProperties.Name="Loading Docker resources" />
+              AutomationProperties.Name="{x:Static v:DockerText.LoadingResourcesName}" />
         </Grid>
         <Grid Grid.Row="1">
           <ScrollViewer
@@ -423,21 +425,21 @@
                         </StackPanel>
                         <StackPanel Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding HasLifecycleControls}">
                           <Grid Width="28" Height="28">
-                            <Button Classes="IconButton DockerStackAction" Click="OnStartStackClick" IsVisible="{Binding !CanStop}" ToolTip.Tip="{Binding Name, StringFormat='Start every container in {0}'}" AutomationProperties.Name="{Binding Name, StringFormat='Start {0}'}">
+                            <Button Classes="IconButton DockerStackAction" Click="OnStartStackClick" IsVisible="{Binding !CanStop}" ToolTip.Tip="{Binding Name, Converter={x:Static conv:DockerTextConverters.StartStackTooltip}}" AutomationProperties.Name="{Binding Name, Converter={x:Static conv:DockerTextConverters.StartStackName}}">
                               <icons:SymbolIcon Symbol="Play" FontSize="{DynamicResource ShellIconSizeSm}" />
                             </Button>
-                            <Button Classes="IconButton DockerStackAction" Click="OnStopStackClick" IsVisible="{Binding CanStop}" ToolTip.Tip="{Binding Name, StringFormat='Stop every container in {0}'}" AutomationProperties.Name="{Binding Name, StringFormat='Stop {0}'}">
+                            <Button Classes="IconButton DockerStackAction" Click="OnStopStackClick" IsVisible="{Binding CanStop}" ToolTip.Tip="{Binding Name, Converter={x:Static conv:DockerTextConverters.StopStackTooltip}}" AutomationProperties.Name="{Binding Name, Converter={x:Static conv:DockerTextConverters.StopStackName}}">
                               <icons:SymbolIcon Symbol="Stop" FontSize="{DynamicResource ShellIconSizeSm}" />
                             </Button>
                           </Grid>
-                          <Button Classes="IconButton DockerStackAction" Click="OnRestartStackClick" IsVisible="{Binding CanRestart}" ToolTip.Tip="{Binding Name, StringFormat='Restart the running containers in {0}'}" AutomationProperties.Name="{Binding Name, StringFormat='Restart {0}'}">
+                          <Button Classes="IconButton DockerStackAction" Click="OnRestartStackClick" IsVisible="{Binding CanRestart}" ToolTip.Tip="{Binding Name, Converter={x:Static conv:DockerTextConverters.RestartStackTooltip}}" AutomationProperties.Name="{Binding Name, Converter={x:Static conv:DockerTextConverters.RestartStackName}}">
                             <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeSm}" />
                           </Button>
                           <Grid Width="28" Height="28" IsVisible="{Binding CanStop}">
-                            <Button Classes="IconButton DockerStackAction" Click="OnPauseStackClick" IsVisible="{Binding CanPause}" ToolTip.Tip="{Binding Name, StringFormat='Pause the running containers in {0}'}" AutomationProperties.Name="{Binding Name, StringFormat='Pause {0}'}">
+                            <Button Classes="IconButton DockerStackAction" Click="OnPauseStackClick" IsVisible="{Binding CanPause}" ToolTip.Tip="{Binding Name, Converter={x:Static conv:DockerTextConverters.PauseStackTooltip}}" AutomationProperties.Name="{Binding Name, Converter={x:Static conv:DockerTextConverters.PauseStackName}}">
                               <icons:SymbolIcon Symbol="Pause" FontSize="{DynamicResource ShellIconSizeSm}" />
                             </Button>
-                            <Button Classes="IconButton DockerStackAction" Click="OnResumeStackClick" IsVisible="{Binding !CanPause}" ToolTip.Tip="{Binding Name, StringFormat='Resume the paused containers in {0}'}" AutomationProperties.Name="{Binding Name, StringFormat='Resume {0}'}">
+                            <Button Classes="IconButton DockerStackAction" Click="OnResumeStackClick" IsVisible="{Binding !CanPause}" ToolTip.Tip="{Binding Name, Converter={x:Static conv:DockerTextConverters.ResumeStackTooltip}}" AutomationProperties.Name="{Binding Name, Converter={x:Static conv:DockerTextConverters.ResumeStackName}}">
                               <icons:SymbolIcon Symbol="PauseOff" FontSize="{DynamicResource ShellIconSizeSm}" />
                             </Button>
                           </Grid>
@@ -474,7 +476,7 @@
               ItemTemplate="{StaticResource DockerResourceItemTemplate}"
               SelectedItem="{Binding SelectedResource}"
               ContextRequested="OnResourceContextRequested"
-              AutomationProperties.Name="{Binding Section, StringFormat='Docker {0}'}">
+              AutomationProperties.Name="{Binding Section, Converter={x:Static conv:DockerTextConverters.SectionListName}}">
           </ListBox>
         </Grid>
       </Grid>
@@ -492,28 +494,28 @@
                 IsEnabled="{Binding HasSelection}"
                 SelectedIndex="{Binding DetailIndex, Mode=OneWay}"
                 SelectionChanged="OnDetailSegmentSelectionChanged"
-                AutomationProperties.Name="Resource view">
-              <RadioButton Classes="DockerTab" ToolTip.Tip="Info" AutomationProperties.Name="Info"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="Info" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="Info" /></StackPanel></RadioButton>
-              <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowLogs}" ToolTip.Tip="Logs" AutomationProperties.Name="Logs"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="DocumentText" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="Logs" /></StackPanel></RadioButton>
-              <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowShell}" ToolTip.Tip="{Binding ShellTabToolTip}" ToolTip.ShowOnDisabled="True" AutomationProperties.Name="Shell"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="Shell" /></StackPanel></RadioButton>
-              <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowFiles}" ToolTip.Tip="{Binding FilesTabToolTip}" ToolTip.ShowOnDisabled="True" AutomationProperties.Name="Files"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="Folder" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="Files" /></StackPanel></RadioButton>
+                AutomationProperties.Name="{x:Static v:DockerText.ResourceViewName}">
+              <RadioButton Classes="DockerTab" ToolTip.Tip="{x:Static v:DockerText.InfoView}" AutomationProperties.Name="{x:Static v:DockerText.InfoView}"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="Info" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="{x:Static v:DockerText.InfoView}" /></StackPanel></RadioButton>
+              <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowLogs}" ToolTip.Tip="{x:Static v:DockerText.LogsView}" AutomationProperties.Name="{x:Static v:DockerText.LogsView}"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="DocumentText" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="{x:Static v:DockerText.LogsView}" /></StackPanel></RadioButton>
+              <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowShell}" ToolTip.Tip="{Binding ShellTabToolTip}" ToolTip.ShowOnDisabled="True" AutomationProperties.Name="{x:Static v:DockerText.ShellView}"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="{x:Static v:DockerText.ShellView}" /></StackPanel></RadioButton>
+              <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowFiles}" ToolTip.Tip="{Binding FilesTabToolTip}" ToolTip.ShowOnDisabled="True" AutomationProperties.Name="{x:Static v:DockerText.FilesView}"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="Folder" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="{x:Static v:DockerText.FilesView}" /></StackPanel></RadioButton>
               <RadioButton Classes="DockerTab" IsEnabled="{Binding CanShowJson}" ToolTip.Tip="JSON" AutomationProperties.Name="JSON"><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}"><icons:SymbolIcon Symbol="Code" FontSize="{DynamicResource ShellIconSizeSm}" /><TextBlock Classes="DockerTabLabel" Text="JSON" /></StackPanel></RadioButton>
             </controls:SegmentedControl>
             <Button
                 Classes="SecondaryButton DockerDetailMenuButton"
                 Classes.hasSelection="{Binding HasSelection}"
-                ToolTip.Tip="Choose a view"
-                AutomationProperties.Name="Resource view">
+                ToolTip.Tip="{x:Static v:DockerText.ChooseViewTooltip}"
+                AutomationProperties.Name="{x:Static v:DockerText.ResourceViewName}">
               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                 <TextBlock VerticalAlignment="Center" Text="{Binding DetailTitle}" />
                 <icons:SymbolIcon VerticalAlignment="Center" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" Foreground="{DynamicResource ShellMutedBrush}" />
               </StackPanel>
               <Button.Flyout>
                 <MenuFlyout Placement="BottomEdgeAlignedLeft">
-                  <MenuItem Classes="DockerDetailMenuItem" Header="Info" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsInfoDetail, Mode=OneWay}" Click="OnInfoClick" />
-                  <MenuItem Classes="DockerDetailMenuItem" Header="Logs" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsLogsDetail, Mode=OneWay}" IsEnabled="{Binding CanShowLogs}" Click="OnLogsClick" />
-                  <MenuItem Classes="DockerDetailMenuItem" Header="Shell" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsShellDetail, Mode=OneWay}" IsEnabled="{Binding CanShowShell}" Click="OnShellClick" />
-                  <MenuItem Classes="DockerDetailMenuItem" Header="Files" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsFilesDetail, Mode=OneWay}" IsEnabled="{Binding CanShowFiles}" Click="OnFilesClick" />
+                  <MenuItem Classes="DockerDetailMenuItem" Header="{x:Static v:DockerText.InfoView}" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsInfoDetail, Mode=OneWay}" Click="OnInfoClick" />
+                  <MenuItem Classes="DockerDetailMenuItem" Header="{x:Static v:DockerText.LogsView}" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsLogsDetail, Mode=OneWay}" IsEnabled="{Binding CanShowLogs}" Click="OnLogsClick" />
+                  <MenuItem Classes="DockerDetailMenuItem" Header="{x:Static v:DockerText.ShellView}" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsShellDetail, Mode=OneWay}" IsEnabled="{Binding CanShowShell}" Click="OnShellClick" />
+                  <MenuItem Classes="DockerDetailMenuItem" Header="{x:Static v:DockerText.FilesView}" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsFilesDetail, Mode=OneWay}" IsEnabled="{Binding CanShowFiles}" Click="OnFilesClick" />
                   <MenuItem Classes="DockerDetailMenuItem" Header="JSON" ToggleType="Radio" GroupName="DockerDetailView" IsChecked="{Binding IsJsonDetail, Mode=OneWay}" IsEnabled="{Binding CanShowJson}" Click="OnJsonClick" />
                 </MenuFlyout>
               </Button.Flyout>
@@ -525,21 +527,21 @@
           <Border Grid.Column="1" Classes="ToolbarGroup" VerticalAlignment="Center" IsVisible="{Binding SelectedResource.IsContainer}">
           <StackPanel Classes="DockerContainerActions" Orientation="Horizontal">
             <Grid Width="32" Height="32">
-              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding StartCommand}" IsEnabled="{Binding CanStartSelectedContainer}" IsVisible="{Binding SelectedContainerIsStopped}" ToolTip.Tip="Start container" AutomationProperties.Name="Start container">
+              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding StartCommand}" IsEnabled="{Binding CanStartSelectedContainer}" IsVisible="{Binding SelectedContainerIsStopped}" ToolTip.Tip="{x:Static v:DockerText.StartContainer}" AutomationProperties.Name="{x:Static v:DockerText.StartContainer}">
                 <icons:SymbolIcon Symbol="Play" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
-              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding StopCommand}" IsEnabled="{Binding CanStopSelectedContainer}" IsVisible="{Binding SelectedContainerIsActive}" ToolTip.Tip="Stop container" AutomationProperties.Name="Stop container">
+              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding StopCommand}" IsEnabled="{Binding CanStopSelectedContainer}" IsVisible="{Binding SelectedContainerIsActive}" ToolTip.Tip="{x:Static v:DockerText.StopContainer}" AutomationProperties.Name="{x:Static v:DockerText.StopContainer}">
                 <icons:SymbolIcon Symbol="Stop" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
             </Grid>
-            <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding RestartCommand}" IsEnabled="{Binding CanRestartSelectedContainer}" ToolTip.Tip="Restart container" AutomationProperties.Name="Restart container">
+            <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding RestartCommand}" IsEnabled="{Binding CanRestartSelectedContainer}" ToolTip.Tip="{x:Static v:DockerText.RestartContainer}" AutomationProperties.Name="{x:Static v:DockerText.RestartContainer}">
               <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeMd}" />
             </Button>
             <Grid Width="32" Height="32">
-              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding PauseCommand}" IsEnabled="{Binding CanPauseSelectedContainer}" IsVisible="{Binding !SelectedResource.IsPaused}" ToolTip.Tip="Pause container" AutomationProperties.Name="Pause container">
+              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding PauseCommand}" IsEnabled="{Binding CanPauseSelectedContainer}" IsVisible="{Binding !SelectedResource.IsPaused}" ToolTip.Tip="{x:Static v:DockerText.PauseContainer}" AutomationProperties.Name="{x:Static v:DockerText.PauseContainer}">
                 <icons:SymbolIcon Symbol="Pause" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
-              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding ResumeCommand}" IsEnabled="{Binding CanResumeSelectedContainer}" IsVisible="{Binding SelectedResource.IsPaused}" ToolTip.Tip="Resume container" AutomationProperties.Name="Resume container">
+              <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Command="{Binding ResumeCommand}" IsEnabled="{Binding CanResumeSelectedContainer}" IsVisible="{Binding SelectedResource.IsPaused}" ToolTip.Tip="{x:Static v:DockerText.ResumeContainer}" AutomationProperties.Name="{x:Static v:DockerText.ResumeContainer}">
                 <icons:SymbolIcon Symbol="PauseOff" FontSize="{DynamicResource ShellIconSizeMd}" />
               </Button>
             </Grid>
@@ -554,8 +556,8 @@
                 Click="OnOpenShellClick"
                 IsEnabled="{Binding CanOpenShell}"
                 IsVisible="{Binding IsShellDetail}"
-                ToolTip.Tip="Open shell in new tab"
-                AutomationProperties.Name="Open shell in new tab">
+                ToolTip.Tip="{x:Static v:DockerText.OpenShellInNewTab}"
+                AutomationProperties.Name="{x:Static v:DockerText.OpenShellInNewTab}">
               <icons:SymbolIcon Symbol="Open" FontSize="{DynamicResource ShellIconSizeMd}" />
             </Button>
           </StackPanel>
@@ -577,25 +579,25 @@
               <controls:CardGridPanel MinItemWidth="160" MaxColumns="2" Spacing="{DynamicResource ShellSpaceMd}" IsVisible="{Binding SelectedResource.IsContainer}">
                 <controls:SurfaceCard Padding="{controls:Inset Md}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="CPU" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Cpu}" />
                     <TextBlock FontSize="{DynamicResource ShellFontSize16}" FontWeight="SemiBold" LineHeight="{DynamicResource ShellLineHeight16}" Text="{Binding SelectedResource.CpuText}" TextWrapping="Wrap" />
                   </StackPanel>
                 </controls:SurfaceCard>
                 <controls:SurfaceCard Padding="{controls:Inset Md}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Memory" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Memory}" />
                     <TextBlock FontSize="{DynamicResource ShellFontSize16}" FontWeight="SemiBold" LineHeight="{DynamicResource ShellLineHeight16}" Text="{Binding SelectedResource.MemoryText}" TextWrapping="Wrap" />
                   </StackPanel>
                 </controls:SurfaceCard>
                 <controls:SurfaceCard Padding="{controls:Inset Md}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Network I/O" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:DockerText.NetworkIo}" />
                     <TextBlock FontSize="{DynamicResource ShellFontSize16}" FontWeight="SemiBold" LineHeight="{DynamicResource ShellLineHeight16}" Text="{Binding SelectedResource.NetworkIoText}" TextWrapping="Wrap" />
                   </StackPanel>
                 </controls:SurfaceCard>
                 <controls:SurfaceCard Padding="{controls:Inset Md}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Block I/O" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:DockerText.BlockIo}" />
                     <TextBlock FontSize="{DynamicResource ShellFontSize16}" FontWeight="SemiBold" LineHeight="{DynamicResource ShellLineHeight16}" Text="{Binding SelectedResource.BlockIoText}" TextWrapping="Wrap" />
                   </StackPanel>
                 </controls:SurfaceCard>
@@ -625,11 +627,11 @@
                     MinWidth="180"
                     Text="{Binding LogSearchText, Mode=TwoWay}"
                     KeyDown="OnLogSearchKeyDown"
-                    PlaceholderText="Search this container’s logs"
-                    ToolTip.Tip="Search this container’s logs on the Docker host. Press Return to search."
-                    AutomationProperties.Name="Search this container’s logs" />
+                    PlaceholderText="{x:Static v:DockerText.LogSearchWatermark}"
+                    ToolTip.Tip="{x:Static v:DockerText.LogSearchTooltip}"
+                    AutomationProperties.Name="{x:Static v:DockerText.LogSearchWatermark}" />
                 <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}" VerticalAlignment="Center">
-                  <TextBlock Classes="Muted" Text="Context" VerticalAlignment="Center" />
+                  <TextBlock Classes="Muted" Text="{x:Static v:DockerText.LogSearchContextLabel}" VerticalAlignment="Center" />
                   <NumericUpDown
                       x:Name="LogSearchContextInput"
                       Width="72"
@@ -641,7 +643,7 @@
                       ShowButtonSpinner="False"
                       Value="{Binding LogSearchContextInput, Mode=TwoWay}"
                       TextAlignment="Center"
-                      AutomationProperties.Name="Search context lines" />
+                      AutomationProperties.Name="{x:Static v:DockerText.LogSearchContextName}" />
                 </StackPanel>
                 <!-- Following is an on-off state of the log view, so it is a
                      toggle button in the toolbar, not a settings switch. -->
@@ -650,15 +652,15 @@
                     Classes="DockerFollowToggle"
                     IsChecked="{Binding FollowLogs, Mode=TwoWay}"
                     IsEnabled="{Binding CanFollowLogs}"
-                    ToolTip.Tip="Keep showing new log lines as they arrive"
-                    AutomationProperties.Name="Follow container logs">
+                    ToolTip.Tip="{x:Static v:DockerText.FollowLogsTooltip}"
+                    AutomationProperties.Name="{x:Static v:DockerText.FollowLogsName}">
                   <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                     <icons:SymbolIcon Symbol="ArrowDown" FontSize="{DynamicResource ShellIconSizeSm}" />
-                    <TextBlock Classes="DockerFollowLabel" Text="Follow" />
+                    <TextBlock Classes="DockerFollowLabel" Text="{x:Static v:DockerText.FollowLogs}" />
                   </StackPanel>
                 </ToggleButton>
                 <Border Grid.Column="3" Classes="ToolbarGroup" VerticalAlignment="Center">
-                  <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Click="OnDownloadLogsClick" IsEnabled="{Binding !IsDownloadingLogs}" ToolTip.Tip="Download all container logs" AutomationProperties.Name="Download all container logs">
+                  <Button Width="32" Height="32" Classes="IconButton ToolbarGroupAction" Click="OnDownloadLogsClick" IsEnabled="{Binding !IsDownloadingLogs}" ToolTip.Tip="{x:Static v:DockerText.DownloadLogs}" AutomationProperties.Name="{x:Static v:DockerText.DownloadLogs}">
                     <icons:SymbolIcon Symbol="DocumentArrowDown" FontSize="{DynamicResource ShellIconSizeMd}" />
                   </Button>
                 </Border>
@@ -724,15 +726,15 @@
 
               <controls:StateOverlay
                   Kind="Empty"
-                  Heading="No log rows"
-                  Body="This container has no logs for the current view."
+                  Heading="{x:Static v:DockerText.NoLogRowsHeading}"
+                  Body="{x:Static v:DockerText.NoLogRowsBody}"
                   IsVisible="{Binding !HasLogs}" />
             </Grid>
 
             <Grid Grid.Row="2" MinHeight="28" Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="*,Auto">
 
               <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}" VerticalAlignment="Center">
-                <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Loading…" IsVisible="{Binding IsLoadingLogs}" />
+                <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:CommonText.LoadingEllipsis}" IsVisible="{Binding IsLoadingLogs}" />
                 <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding LogResultSummary}" />
               </StackPanel>
             </Grid>
@@ -760,7 +762,7 @@
                 Glyph="ErrorCircle"
                 Heading="{Binding ShellStateTitle}"
                 Body="{Binding ShellStateMessage}"
-                ActionLabel="Retry"
+                ActionLabel="{x:Static v:CommonText.Retry}"
                 ActionRequested="OnOpenInlineShellClick"
                 IsVisible="{Binding ShowShellFailure}"
                 AutomationProperties.LiveSetting="Assertive" />
@@ -797,22 +799,22 @@
 
           <controls:StateOverlay
               Kind="Loading"
-              Heading="Reading Docker resources…"
-              Body="Docker works the same way on this computer and over a saved SSH connection."
+              Heading="{x:Static v:DockerText.ReadingResourcesHeading}"
+              Body="{x:Static v:DockerText.ReadingResourcesBody}"
               IsVisible="{Binding ShowLoading}" />
 
           <controls:StateOverlay
               Kind="Empty"
-              Heading="No resources in this section"
-              Body="Choose another resource type or refresh the engine."
+              Heading="{x:Static v:DockerText.EmptySectionHeading}"
+              Body="{x:Static v:DockerText.EmptySectionBody}"
               IsVisible="{Binding ShowEmptyState}" />
 
           <controls:StateOverlay
               Kind="TerminalError"
               Glyph="ErrorCircle"
-              Heading="Docker resources unavailable"
-              Body="Use Retry to request the current state."
-              ActionLabel="Retry"
+              Heading="{x:Static v:DockerText.UnavailableHeading}"
+              Body="{x:Static v:DockerText.UnavailableBody}"
+              ActionLabel="{x:Static v:CommonText.Retry}"
               ActionCommand="{Binding RefreshCommand}"
               IsVisible="{Binding HasIssue}"
               AutomationProperties.LiveSetting="Assertive">
@@ -821,9 +823,9 @@
                 HorizontalAlignment="Left"
                 Classes="SecondaryButton"
                 Click="OnDockerInstallGuideClick"
-                Content="Install Docker"
+                Content="{x:Static v:DockerText.InstallDocker}"
                 IsVisible="{Binding ShowsDockerInstallHelp}"
-                AutomationProperties.Name="Open the Docker installation guide" />
+                AutomationProperties.Name="{x:Static v:DockerText.InstallGuideName}" />
           </controls:StateOverlay>
         </Grid>
       </Grid>

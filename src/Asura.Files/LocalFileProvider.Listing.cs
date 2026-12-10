@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public abstract partial class LocalFileProvider
@@ -14,7 +16,7 @@ public abstract partial class LocalFileProvider
                 {
                     return Failure<FilePage>(
                         FileProviderErrorCode.LimitExceeded,
-                        "The requested page size exceeds the provider limit.");
+                        FilesText.LocalProviderPageTooLarge);
                 }
 
                 var resolved = ResolveLocation(request.Location, allowLeafLink: false);
@@ -33,7 +35,7 @@ public abstract partial class LocalFileProvider
                 {
                     return Failure<FilePage>(
                         FileProviderErrorCode.NotDirectory,
-                        "Only folders can be listed.");
+                        FilesText.LocalProviderListFoldersOnly);
                 }
 
                 var scope = resolved.Value!.Path;
@@ -110,5 +112,5 @@ public abstract partial class LocalFileProvider
 
     private static FileProviderResult<FilePage> InvalidPageToken() => Failure<FilePage>(
             FileProviderErrorCode.InvalidLocation,
-            "The list continuation token is invalid.");
+            FilesText.LocalProviderContinuationInvalid);
 }

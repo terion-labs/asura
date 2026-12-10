@@ -5,6 +5,7 @@ using Asura.App.Views;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
@@ -597,7 +598,7 @@ public sealed partial class App : Avalonia.Application
         bool hasTranslucentTerminal,
         MaterialDisposition material) =>
         hasTranslucentTerminal && material == MaterialDisposition.Enabled
-            ? $"{windowMaterialStatus}, terminal translucent"
+            ? ShellText.AppearanceMaterialWithTerminal(windowMaterialStatus)
             : windowMaterialStatus;
 
     /// <summary>
@@ -607,14 +608,14 @@ public sealed partial class App : Avalonia.Application
     internal static string TerminalTranslucencyStatus(MaterialDisposition material) => material switch
     {
         MaterialDisposition.Enabled =>
-            "Let the window's material show through terminals, at the background opacity.",
+            ShellText.TerminalTranslucencyEnabled,
         MaterialDisposition.NotRequested =>
-            "Unavailable while window translucency is off.",
+            ShellText.TerminalTranslucencyNotRequested,
         MaterialDisposition.DisabledByHighContrast =>
-            "Unavailable while Increase Contrast is on.",
+            ShellText.TerminalTranslucencyHighContrast,
         MaterialDisposition.DisabledByReducedTransparency =>
-            "Unavailable while Reduce Transparency is on.",
-        _ => "Unavailable because this system does not offer window translucency.",
+            ShellText.TerminalTranslucencyReducedTransparency,
+        _ => ShellText.TerminalTranslucencyUnsupported,
     };
 
     /// <summary>

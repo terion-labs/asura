@@ -1,4 +1,5 @@
 using System.Text;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -54,7 +55,7 @@ public sealed partial class GitRepositoryClient
         var observedHead = Value(head).Text.TrimEnd('\r', '\n');
         if (request.ExpectedHead is { } expectedHead && !string.Equals(observedHead, expectedHead, StringComparison.Ordinal))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "HEAD changed after the rebase plan was opened. Reopen the plan before applying it.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientRebaseHeadChanged);
         }
 
         // Replacing Git's todo must never silently drop commits added while the editor was open.
@@ -69,7 +70,7 @@ public sealed partial class GitRepositoryClient
         var liveCommits = Value(range).Text.Split('\n', StringSplitOptions.RemoveEmptyEntries).Select(sha => sha.TrimEnd('\r'));
         if (!seen.SetEquals(liveCommits))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "The rebase range changed after the plan was opened. Reopen the plan before applying it.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientRebaseRangeChanged);
         }
 
         var editor = "/bin/sh -c 'printf %s \"$1\" > \"$2\"' asura-rebase " + QuoteShellOperand(plan.ToString());

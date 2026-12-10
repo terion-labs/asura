@@ -62,7 +62,7 @@ public sealed class AiProviderSettingsViewModel : ObservableObject, IDisposable
         ThrowIfDisposed();
         var runtime = _runtime
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "AI providers aren’t available in this version of Asura."));
+                AgentText.ProvidersUnavailable));
         var secrets = _secretMetadata();
         if (profileId is null)
         {
@@ -77,7 +77,7 @@ public sealed class AiProviderSettingsViewModel : ObservableObject, IDisposable
         var stored = _catalog.Snapshot.AiProviderProfiles
             .SingleOrDefault(item => item.Value.Id == profileId.Value)
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "That AI provider no longer exists."));
+                AgentText.ProviderNoLongerExists));
         return new AiProviderProfileEditorViewModel(
             runtime,
             secrets,
@@ -172,14 +172,14 @@ public sealed class AiProviderSettingsViewModel : ObservableObject, IDisposable
         var needsCredential = item.Value.Authentication is AiProviderAuthentication.ApiKey apiKey
             && secrets.All(secret => secret.Reference != apiKey.Secret);
         var status = !item.Value.IsEnabled
-            ? "Disabled"
+            ? CommonText.Disabled
             : error is not null
-                ? "Unavailable"
+                ? CommonText.Unavailable
                 : needsCredential
-                    ? "Credential missing"
+                    ? AgentText.ProviderCredentialMissingStatus
                     : descriptor is null
-                        ? "Loading"
-                        : "Ready";
+                        ? CommonText.Loading
+                        : CommonText.Ready;
         return new(
             item.Value.Id,
             item.Revision,
@@ -192,10 +192,10 @@ public sealed class AiProviderSettingsViewModel : ObservableObject, IDisposable
             error?.Message
                 ?? warning?.Message
                 ?? (needsCredential
-                    ? $"Store the API key in {PlatformTerms.SecretStore} before testing."
+                    ? AgentText.ProviderStoreKeyBeforeTesting(PlatformTerms.SecretStore)
                     : item.Value.IsEnabled
-                        ? "Ready."
-                        : "This provider is disabled."),
+                        ? AgentText.ProviderReadyDetail
+                        : AgentText.ProviderDisabledDetail),
             item.Value.IsEnabled,
             error is not null || needsCredential,
             warning is not null,
@@ -230,7 +230,7 @@ public sealed class AiProviderSettingsViewModel : ObservableObject, IDisposable
         }
 
         throw FailureReason.Readable(new InvalidOperationException(
-            "Asura can’t add more AI providers. Delete one you don’t use, then add the new one."));
+            AgentText.ProviderLimitReached));
     }
 
     private void ThrowIfDisposed() => ObjectDisposedException.ThrowIf(_disposed, this);

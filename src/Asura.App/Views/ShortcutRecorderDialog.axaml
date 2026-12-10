@@ -1,6 +1,7 @@
 <controls:DialogWindow
     x:Class="Asura.App.Views.ShortcutRecorderDialog"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     Width="560"
@@ -8,12 +9,12 @@
     CanResize="False">
   <controls:DialogShell
       x:Name="Shell"
-      Title="Record Shortcut"
-      Subtitle="Conflicts are checked before the profile can be saved.">
+      Title="{x:Static v:SettingsText.RecorderRecordShortcutTitle}"
+      Subtitle="{x:Static v:SettingsText.RecorderConflictsCheckedBeforeProfileSubtitle}">
     <controls:DialogShell.Footer>
       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button x:Name="UseShortcutButton" Classes="PrimaryButton" Click="OnUseShortcutClick" Content="Use Shortcut" IsDefault="True" IsEnabled="False" />
+        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button x:Name="UseShortcutButton" Classes="PrimaryButton" Click="OnUseShortcutClick" Content="{x:Static v:SettingsText.RecorderUseShortcutButton}" IsDefault="True" IsEnabled="False" />
       </StackPanel>
     </controls:DialogShell.Footer>
 
@@ -24,14 +25,14 @@
           Padding="{controls:Inset Lg}"
           Focusable="True"
           KeyDown="OnCaptureKeyDown"
-          AutomationProperties.Name="Shortcut capture area">
+          AutomationProperties.Name="{x:Static v:SettingsText.RecorderShortcutCaptureAreaAccessibleName}">
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
-          <TextBlock Classes="Muted" Text="Click here, then press the shortcut" TextAlignment="Center" />
-          <TextBlock x:Name="RecordedShortcutText" Classes="Shortcut" FontSize="{DynamicResource ShellFontSize17}" FontWeight="SemiBold" Text="No keys recorded" TextAlignment="Center" TextWrapping="Wrap" />
-          <TextBlock x:Name="StrokeCountText" Classes="Eyebrow" HorizontalAlignment="Center" Text="0 of 8 strokes" />
+          <TextBlock Classes="Muted" Text="{x:Static v:SettingsText.RecorderClickHereThenPressShortcutText}" TextAlignment="Center" />
+          <TextBlock x:Name="RecordedShortcutText" Classes="Shortcut" FontSize="{DynamicResource ShellFontSize17}" FontWeight="SemiBold" Text="{x:Static v:SettingsText.RecorderNoKeysRecordedText}" TextAlignment="Center" TextWrapping="Wrap" />
+          <TextBlock x:Name="StrokeCountText" Classes="Eyebrow" HorizontalAlignment="Center" />
         </StackPanel>
       </controls:SurfaceCard>
-      <TextBlock x:Name="RecorderStatusText" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Tab moves to the controls; Escape cancels." TextAlignment="Center" />
+      <TextBlock x:Name="RecorderStatusText" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:SettingsText.RecorderTabMovesControlsEscapeCancelsText}" TextAlignment="Center" />
       <TextBlock
           x:Name="ReservedShortcutText"
           FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -41,8 +42,8 @@
           TextWrapping="Wrap"
           AutomationProperties.LiveSetting="Polite" />
       <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-        <Button x:Name="RemoveLastButton" Classes="SecondaryButton" Click="OnRemoveLastClick" Content="Remove Last" IsEnabled="False" />
-        <Button x:Name="ClearButton" Classes="TextButton" Click="OnClearClick" Content="Clear" IsEnabled="False" />
+        <Button x:Name="RemoveLastButton" Classes="SecondaryButton" Click="OnRemoveLastClick" Content="{x:Static v:SettingsText.RecorderRemoveLastButton}" IsEnabled="False" />
+        <Button x:Name="ClearButton" Classes="TextButton" Click="OnClearClick" Content="{x:Static v:CommonText.Clear}" IsEnabled="False" />
       </StackPanel>
     </StackPanel>
   </controls:DialogShell>

@@ -10,27 +10,1600 @@ public static partial class KubernetesText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Kubernetes", typeof(KubernetesText).Assembly);
 
+    /// <summary>Actions</summary>
+    public static string ActionsTab => Catalog.Get(nameof(ActionsTab));
+
+    /// <summary>Add Kubernetes Connection…</summary>
+    public static string AddConnection => Catalog.Get(nameof(AddConnection));
+
+    /// <summary>Age</summary>
+    public static string AgeColumn => Catalog.Get(nameof(AgeColumn));
+
     /// <summary>just now</summary>
     public static string AgeJustNow => Catalog.Get(nameof(AgeJustNow));
 
-    /// <summary>{count, plural, =0 {No contexts found} one {# context found} other {# contexts found}}</summary>
-    public static string ContextsFound(long count) => Catalog.Format(nameof(ContextsFound), MessageArgument.Of(count));
+    /// <summary>All Namespaces</summary>
+    public static string AllNamespaces => Catalog.Get(nameof(AllNamespaces));
+
+    /// <summary>Allow deletion of emptyDir data</summary>
+    public static string AllowEmptyDirDeletion => Catalog.Get(nameof(AllowEmptyDirDeletion));
+
+    /// <summary>Allow unmanaged pods</summary>
+    public static string AllowUnmanagedPods => Catalog.Get(nameof(AllowUnmanagedPods));
+
+    /// <summary>Annotations</summary>
+    public static string AnnotationsToggle => Catalog.Get(nameof(AnnotationsToggle));
+
+    /// <summary>Apply or discard your manifest edits before changing namespace.</summary>
+    public static string ApplyOrDiscardBeforeNamespace => Catalog.Get(nameof(ApplyOrDiscardBeforeNamespace));
+
+    /// <summary>Apply or discard your manifest edits before navigating.</summary>
+    public static string ApplyOrDiscardBeforeNavigating => Catalog.Get(nameof(ApplyOrDiscardBeforeNavigating));
+
+    /// <summary>Back to resources</summary>
+    public static string BackToResources => Catalog.Get(nameof(BackToResources));
+
+    /// <summary>Browse Container Files</summary>
+    public static string BrowseContainerFiles => Catalog.Get(nameof(BrowseContainerFiles));
+
+    /// <summary>A panel uses a Kubernetes connection that no longer exists. Choose another connection for it.</summary>
+    public static string CatalogPanelConnectionMissing => Catalog.Get(nameof(CatalogPanelConnectionMissing));
+
+    /// <summary>The SSH tunnel for Kubernetes must be an SSH connection that doesn't go through another host.</summary>
+    public static string CatalogTunnelInvalid => Catalog.Get(nameof(CatalogTunnelInvalid));
+
+    /// <summary>Change Release</summary>
+    public static string ChangeReleaseTab => Catalog.Get(nameof(ChangeReleaseTab));
+
+    /// <summary>An OCI reference pinned with @sha256:…</summary>
+    public static string ChartReferenceHint => Catalog.Get(nameof(ChartReferenceHint));
+
+    /// <summary>Chart reference</summary>
+    public static string ChartReferenceLabel => Catalog.Get(nameof(ChartReferenceLabel));
+
+    /// <summary>Pinned Helm OCI chart</summary>
+    public static string ChartReferenceName => Catalog.Get(nameof(ChartReferenceName));
+
+    /// <summary>The exact version to install.</summary>
+    public static string ChartVersionHint => Catalog.Get(nameof(ChartVersionHint));
+
+    /// <summary>Chart version</summary>
+    public static string ChartVersionLabel => Catalog.Get(nameof(ChartVersionLabel));
+
+    /// <summary>Helm chart version</summary>
+    public static string ChartVersionName => Catalog.Get(nameof(ChartVersionName));
+
+    /// <summary>Choose container</summary>
+    public static string ChooseContainerWatermark => Catalog.Get(nameof(ChooseContainerWatermark));
+
+    /// <summary>Choose namespace</summary>
+    public static string ChooseNamespaceTooltip => Catalog.Get(nameof(ChooseNamespaceTooltip));
+
+    /// <summary>Close resource details</summary>
+    public static string CloseDetailsName => Catalog.Get(nameof(CloseDetailsName));
+
+    /// <summary>Close details</summary>
+    public static string CloseDetailsTooltip => Catalog.Get(nameof(CloseDetailsTooltip));
+
+    /// <summary>Close Kubernetes panel</summary>
+    public static string ClosePanel => Catalog.Get(nameof(ClosePanel));
+
+    /// <summary>Conditions</summary>
+    public static string ConditionsHeading => Catalog.Get(nameof(ConditionsHeading));
+
+    /// <summary>Confirm Helm Change</summary>
+    public static string ConfirmHelmChange => Catalog.Get(nameof(ConfirmHelmChange));
+
+    /// <summary>Confirm</summary>
+    public static string ConfirmNodeButton => Catalog.Get(nameof(ConfirmNodeButton));
+
+    /// <summary>Confirm</summary>
+    public static string ConfirmOperationButton => Catalog.Get(nameof(ConfirmOperationButton));
+
+    /// <summary>The resource changed on the cluster after you loaded it. Refresh, review it again, then try again.</summary>
+    public static string ConflictError => Catalog.Get(nameof(ConflictError));
+
+    /// <summary>Choose a saved connection from the connection menu, or add an explicit kubeconfig context. Your current kubectl context stays unchanged.</summary>
+    public static string ConnectBody => Catalog.Get(nameof(ConnectBody));
+
+    /// <summary>Connect a Kubernetes cluster</summary>
+    public static string ConnectHeading => Catalog.Get(nameof(ConnectHeading));
+
+    /// <summary>Asura can’t connect with this connection’s Kubernetes settings. Edit the connection to check its context, credentials, and server, then refresh.</summary>
+    public static string ConnectSettingsError => Catalog.Get(nameof(ConnectSettingsError));
+
+    /// <summary>Asura couldn’t reach the cluster. Check the workspace’s network connection and the cluster’s address, then refresh.</summary>
+    public static string ConnectionFailedError => Catalog.Get(nameof(ConnectionFailedError));
+
+    /// <summary>Enter a name, kubeconfig path, explicit context and valid namespace.</summary>
+    public static string ConnectionFieldsInvalid => Catalog.Get(nameof(ConnectionFieldsInvalid));
+
+    /// <summary>That Kubernetes connection no longer exists.</summary>
+    public static string ConnectionGone => Catalog.Get(nameof(ConnectionGone));
+
+    /// <summary>Container</summary>
+    public static string ContainerLabel => Catalog.Get(nameof(ContainerLabel));
+
+    /// <summary>Not ready</summary>
+    public static string ContainerNotReady => Catalog.Get(nameof(ContainerNotReady));
+
+    /// <summary>Ready</summary>
+    public static string ContainerReady => Catalog.Get(nameof(ContainerReady));
+
+    /// <summary>Restarts: {count}</summary>
+    public static string ContainerRestarts(string count) => Catalog.Format(nameof(ContainerRestarts), MessageArgument.Of(count));
+
+    /// <summary>{state} · Exit {code}</summary>
+    public static string ContainerStateExit(string state, string code) => Catalog.Format(nameof(ContainerStateExit), MessageArgument.Of(state), MessageArgument.Of(code));
+
+    /// <summary>Containers</summary>
+    public static string ContainersHeading => Catalog.Get(nameof(ContainersHeading));
+
+    /// <summary>{server} · {authentication} · TLS verification disabled in configuration</summary>
+    public static string ContextDescriptionInsecure(string server, string authentication) => Catalog.Format(nameof(ContextDescriptionInsecure), MessageArgument.Of(server), MessageArgument.Of(authentication));
+
+    /// <summary>Kubernetes context</summary>
+    public static string ContextName => Catalog.Get(nameof(ContextName));
+
+    /// <summary>Controlled By</summary>
+    public static string ControlledByColumn => Catalog.Get(nameof(ControlledByColumn));
+
+    /// <summary>Cordon Node</summary>
+    public static string CordonNodeButton => Catalog.Get(nameof(CordonNodeButton));
+
+    /// <summary>Cordon {node}. Server dry run succeeded.</summary>
+    public static string CordonReviewed(string node) => Catalog.Format(nameof(CordonReviewed), MessageArgument.Of(node));
+
+    /// <summary>CPU history of container {container} over the past hour</summary>
+    public static string CpuHistoryName(string container) => Catalog.Format(nameof(CpuHistoryName), MessageArgument.Of(container));
+
+    /// <summary>
+    /// {command}<br/>
+    /// Environment names: {names}<br/>
+    /// Fingerprint: {fingerprint}<br/>
+    /// </summary>
+    public static string CredentialCommandDetails(string command, string names, string fingerprint) => Catalog.Format(nameof(CredentialCommandDetails), MessageArgument.Of(command), MessageArgument.Of(names), MessageArgument.Of(fingerprint));
+
+    /// <summary>
+    /// Credential files read when connecting:<br/>
+    /// {paths}<br/>
+    /// </summary>
+    public static string CredentialFilesList(string paths) => Catalog.Format(nameof(CredentialFilesList), MessageArgument.Of(paths));
+
+    /// <summary>Current resource</summary>
+    public static string CurrentResourceHeading => Catalog.Get(nameof(CurrentResourceHeading));
+
+    /// <summary>Current Kubernetes resource</summary>
+    public static string CurrentResourceName => Catalog.Get(nameof(CurrentResourceName));
+
+    /// <summary>Current usage unavailable. {reason}</summary>
+    public static string CurrentUsageUnavailable(string reason) => Catalog.Format(nameof(CurrentUsageUnavailable), MessageArgument.Of(reason));
+
+    /// <summary>Declared ports: {ports}</summary>
+    public static string DeclaredPorts(string ports) => Catalog.Format(nameof(DeclaredPorts), MessageArgument.Of(ports));
+
+    /// <summary>default container</summary>
+    public static string DefaultContainer => Catalog.Get(nameof(DefaultContainer));
+
+    /// <summary>Delete</summary>
+    public static string DeleteDescription => Catalog.Get(nameof(DeleteDescription));
+
+    /// <summary>Secret values are hidden.</summary>
+    public static string DetailsSecretHidden => Catalog.Get(nameof(DetailsSecretHidden));
+
+    /// <summary>Select a resource to inspect its properties.</summary>
+    public static string DetailsSelectPrompt => Catalog.Get(nameof(DetailsSelectPrompt));
+
+    /// <summary>Resource is too large for the properties view.</summary>
+    public static string DetailsTooLarge => Catalog.Get(nameof(DetailsTooLarge));
+
+    /// <summary>Structured properties are unavailable for this resource.</summary>
+    public static string DetailsUnavailable => Catalog.Get(nameof(DetailsUnavailable));
+
+    /// <summary>Discard</summary>
+    public static string Discard => Catalog.Get(nameof(Discard));
+
+    /// <summary>Discard or apply manifest edits before changing namespace.</summary>
+    public static string DiscardBeforeNamespaceChange => Catalog.Get(nameof(DiscardBeforeNamespaceChange));
+
+    /// <summary>Discard or apply manifest edits before changing resource.</summary>
+    public static string DiscardBeforeResourceChange => Catalog.Get(nameof(DiscardBeforeResourceChange));
+
+    /// <summary>Discard or apply manifest edits before changing resource type.</summary>
+    public static string DiscardBeforeTypeChange => Catalog.Get(nameof(DiscardBeforeTypeChange));
+
+    /// <summary>Disk</summary>
+    public static string DiskColumn => Catalog.Get(nameof(DiskColumn));
+
+    /// <summary>Disk · root filesystem (/)</summary>
+    public static string DiskRootFilesystem => Catalog.Get(nameof(DiskRootFilesystem));
+
+    /// <summary>{used} / {capacity} used · Root filesystem (/)</summary>
+    public static string DiskUsageDetail(string used, string capacity) => Catalog.Format(nameof(DiskUsageDetail), MessageArgument.Of(used), MessageArgument.Of(capacity));
+
+    /// <summary>Root filesystem (/) usage unavailable</summary>
+    public static string DiskUsageUnavailable => Catalog.Get(nameof(DiskUsageUnavailable));
+
+    /// <summary>Blocked: uses emptyDir data</summary>
+    public static string DrainBlockEmptyDir => Catalog.Get(nameof(DrainBlockEmptyDir));
+
+    /// <summary>Blocked: not managed by a controller</summary>
+    public static string DrainBlockUnmanaged => Catalog.Get(nameof(DrainBlockUnmanaged));
+
+    /// <summary>Drain didn’t start: some pods block it.</summary>
+    public static string DrainBlocked => Catalog.Get(nameof(DrainBlocked));
+
+    /// <summary>Drain complete. Every pod was evicted or skipped.</summary>
+    public static string DrainCompleted => Catalog.Get(nameof(DrainCompleted));
+
+    /// <summary>Drain</summary>
+    public static string DrainHeading => Catalog.Get(nameof(DrainHeading));
+
+    /// <summary>Drain Node</summary>
+    public static string DrainNodeButton => Catalog.Get(nameof(DrainNodeButton));
+
+    /// <summary>Drain didn’t start: the node couldn’t be cordoned.</summary>
+    public static string DrainNotDispatched => Catalog.Get(nameof(DrainNotDispatched));
+
+    /// <summary>Drain outcome unknown. Inspect the node before retrying.</summary>
+    public static string DrainOutcomeUnknown => Catalog.Get(nameof(DrainOutcomeUnknown));
+
+    /// <summary>Drain stopped partway. Review each pod below before another operation.</summary>
+    public static string DrainPartial => Catalog.Get(nameof(DrainPartial));
+
+    /// <summary>Blocked</summary>
+    public static string DrainPodBlocked => Catalog.Get(nameof(DrainPodBlocked));
+
+    /// <summary>Evicted</summary>
+    public static string DrainPodEvicted => Catalog.Get(nameof(DrainPodEvicted));
+
+    /// <summary>Eviction accepted</summary>
+    public static string DrainPodEvictionAccepted => Catalog.Get(nameof(DrainPodEvictionAccepted));
+
+    /// <summary>Not evicted</summary>
+    public static string DrainPodNotEvicted => Catalog.Get(nameof(DrainPodNotEvicted));
+
+    /// <summary>Outcome unknown</summary>
+    public static string DrainPodOutcomeUnknown => Catalog.Get(nameof(DrainPodOutcomeUnknown));
+
+    /// <summary>{outcome}: {reason}</summary>
+    public static string DrainPodOutcomeWithReason(string outcome, string reason) => Catalog.Format(nameof(DrainPodOutcomeWithReason), MessageArgument.Of(outcome), MessageArgument.Of(reason));
+
+    /// <summary>Skipped</summary>
+    public static string DrainPodSkipped => Catalog.Get(nameof(DrainPodSkipped));
+
+    /// <summary>the preview has pods that block the drain</summary>
+    public static string DrainReasonBlockers => Catalog.Get(nameof(DrainReasonBlockers));
+
+    /// <summary>a disruption budget or rate limit refused the eviction</summary>
+    public static string DrainReasonBudget => Catalog.Get(nameof(DrainReasonBudget));
+
+    /// <summary>the drain was canceled or timed out</summary>
+    public static string DrainReasonCanceled => Catalog.Get(nameof(DrainReasonCanceled));
+
+    /// <summary>changed on the server</summary>
+    public static string DrainReasonConflict => Catalog.Get(nameof(DrainReasonConflict));
+
+    /// <summary>the final check of the node couldn't run</summary>
+    public static string DrainReasonFinalCheck => Catalog.Get(nameof(DrainReasonFinalCheck));
+
+    /// <summary>access denied</summary>
+    public static string DrainReasonForbidden => Catalog.Get(nameof(DrainReasonForbidden));
+
+    /// <summary>the connection ended before the cluster answered</summary>
+    public static string DrainReasonNoAnswer => Catalog.Get(nameof(DrainReasonNoAnswer));
+
+    /// <summary>no longer exists</summary>
+    public static string DrainReasonNotFound => Catalog.Get(nameof(DrainReasonNotFound));
+
+    /// <summary>the cluster reported an error</summary>
+    public static string DrainReasonOther => Catalog.Get(nameof(DrainReasonOther));
+
+    /// <summary>the cluster is rate limiting requests</summary>
+    public static string DrainReasonRateLimited => Catalog.Get(nameof(DrainReasonRateLimited));
+
+    /// <summary>still running on the node</summary>
+    public static string DrainReasonStillOnNode => Catalog.Get(nameof(DrainReasonStillOnNode));
+
+    /// <summary>the node was uncordoned during the drain</summary>
+    public static string DrainReasonUncordoned => Catalog.Get(nameof(DrainReasonUncordoned));
+
+    /// <summary>the cluster couldn't be reached</summary>
+    public static string DrainReasonUnreachable => Catalog.Get(nameof(DrainReasonUnreachable));
+
+    /// <summary>{result} Reason: {reason}.</summary>
+    public static string DrainResultWithReason(string result, string reason) => Catalog.Format(nameof(DrainResultWithReason), MessageArgument.Of(result), MessageArgument.Of(reason));
+
+    /// <summary>Drain {node}. Preview expires {time}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.</summary>
+    public static string DrainReviewed(string node, string time) => Catalog.Format(nameof(DrainReviewed), MessageArgument.Of(node), MessageArgument.Of(time));
+
+    /// <summary>Skipped (already finished)</summary>
+    public static string DrainSkipCompleted => Catalog.Get(nameof(DrainSkipCompleted));
+
+    /// <summary>Skipped (daemon set)</summary>
+    public static string DrainSkipDaemonSet => Catalog.Get(nameof(DrainSkipDaemonSet));
+
+    /// <summary>Skipped (static pod)</summary>
+    public static string DrainSkipStaticPod => Catalog.Get(nameof(DrainSkipStaticPod));
+
+    /// <summary>{summary} {cordon}</summary>
+    public static string DrainSummaryWithCordon(string summary, string cordon) => Catalog.Format(nameof(DrainSummaryWithCordon), MessageArgument.Of(summary), MessageArgument.Of(cordon));
+
+    /// <summary>Will be evicted</summary>
+    public static string DrainWillEvict => Catalog.Get(nameof(DrainWillEvict));
+
+    /// <summary>Dry Run</summary>
+    public static string DryRun => Catalog.Get(nameof(DryRun));
+
+    /// <summary>Server dry run result</summary>
+    public static string DryRunResultHeading => Catalog.Get(nameof(DryRunResultHeading));
+
+    /// <summary>Choose another namespace or clear the filter.</summary>
+    public static string EmptyScopeBody => Catalog.Get(nameof(EmptyScopeBody));
+
+    /// <summary>No resources in this scope</summary>
+    public static string EmptyScopeHeading => Catalog.Get(nameof(EmptyScopeHeading));
+
+    /// <summary>Ephemeral · {name}</summary>
+    public static string EphemeralContainerName(string name) => Catalog.Format(nameof(EphemeralContainerName), MessageArgument.Of(name));
+
+    /// <summary>Kubernetes error</summary>
+    public static string ErrorNoticeTitle => Catalog.Get(nameof(ErrorNoticeTitle));
+
+    /// <summary>The cluster is busy</summary>
+    public static string ErrorStatusBusy => Catalog.Get(nameof(ErrorStatusBusy));
+
+    /// <summary>Connection settings need attention</summary>
+    public static string ErrorStatusConfiguration => Catalog.Get(nameof(ErrorStatusConfiguration));
+
+    /// <summary>Changed on the server</summary>
+    public static string ErrorStatusConflict => Catalog.Get(nameof(ErrorStatusConflict));
+
+    /// <summary>Can’t connect to the cluster</summary>
+    public static string ErrorStatusConnectionFailed => Catalog.Get(nameof(ErrorStatusConnectionFailed));
+
+    /// <summary>Out of date</summary>
+    public static string ErrorStatusExpired => Catalog.Get(nameof(ErrorStatusExpired));
+
+    /// <summary>Request failed</summary>
+    public static string ErrorStatusFailed => Catalog.Get(nameof(ErrorStatusFailed));
+
+    /// <summary>Access denied</summary>
+    public static string ErrorStatusForbidden => Catalog.Get(nameof(ErrorStatusForbidden));
+
+    /// <summary>Unexpected response from the cluster</summary>
+    public static string ErrorStatusInvalidResponse => Catalog.Get(nameof(ErrorStatusInvalidResponse));
+
+    /// <summary>Not found</summary>
+    public static string ErrorStatusNotFound => Catalog.Get(nameof(ErrorStatusNotFound));
+
+    /// <summary>The cluster changed</summary>
+    public static string ErrorStatusTargetChanged => Catalog.Get(nameof(ErrorStatusTargetChanged));
+
+    /// <summary>Response too large</summary>
+    public static string ErrorStatusTooLarge => Catalog.Get(nameof(ErrorStatusTooLarge));
+
+    /// <summary>Sign-in required</summary>
+    public static string ErrorStatusUnauthorized => Catalog.Get(nameof(ErrorStatusUnauthorized));
+
+    /// <summary>Cluster unavailable</summary>
+    public static string ErrorStatusUnavailable => Catalog.Get(nameof(ErrorStatusUnavailable));
+
+    /// <summary>Not supported by this cluster</summary>
+    public static string ErrorStatusUnsupported => Catalog.Get(nameof(ErrorStatusUnsupported));
+
+    /// <summary>Showing the first 100 related events.</summary>
+    public static string EventsFirstHundred => Catalog.Get(nameof(EventsFirstHundred));
+
+    /// <summary>Permission to read events is required for this namespace.</summary>
+    public static string EventsForbidden => Catalog.Get(nameof(EventsForbidden));
+
+    /// <summary>Events</summary>
+    public static string EventsHeading => Catalog.Get(nameof(EventsHeading));
+
+    /// <summary>Loading related events…</summary>
+    public static string EventsLoading => Catalog.Get(nameof(EventsLoading));
+
+    /// <summary>Events require a valid resource identity.</summary>
+    public static string EventsNeedIdentity => Catalog.Get(nameof(EventsNeedIdentity));
+
+    /// <summary>Events aren't available in API discovery.</summary>
+    public static string EventsNotDiscovered => Catalog.Get(nameof(EventsNotDiscovered));
+
+    /// <summary>Select a resource to inspect its events.</summary>
+    public static string EventsSelectPrompt => Catalog.Get(nameof(EventsSelectPrompt));
+
+    /// <summary>Related events are unavailable. Refresh the resource to try again.</summary>
+    public static string EventsUnavailable => Catalog.Get(nameof(EventsUnavailable));
+
+    /// <summary>The container's user can't read this location.</summary>
+    public static string FilesAccessDenied => Catalog.Get(nameof(FilesAccessDenied));
+
+    /// <summary>The container file command failed. Check the path and required container tools.</summary>
+    public static string FilesCommandFailed => Catalog.Get(nameof(FilesCommandFailed));
+
+    /// <summary>Asura can't read this container. Check that the pod still exists, that you're allowed to run commands in it, and that the workspace is connected.</summary>
+    public static string FilesExecUnavailable => Catalog.Get(nameof(FilesExecUnavailable));
+
+    /// <summary>This folder exceeds the 10,000-entry browsing limit.</summary>
+    public static string FilesFolderTooLarge => Catalog.Get(nameof(FilesFolderTooLarge));
+
+    /// <summary>The file location or response doesn't belong to this container.</summary>
+    public static string FilesLocationOutside => Catalog.Get(nameof(FilesLocationOutside));
+
+    /// <summary>The path is missing or isn't a regular file or folder.</summary>
+    public static string FilesPathMissing => Catalog.Get(nameof(FilesPathMissing));
+
+    /// <summary>Kubernetes container browsing is read-only.</summary>
+    public static string FilesReadOnly => Catalog.Get(nameof(FilesReadOnly));
+
+    /// <summary>Container file read timed out. Check the container and retry.</summary>
+    public static string FilesReadTimedOut => Catalog.Get(nameof(FilesReadTimedOut));
+
+    /// <summary>The container file stream failed or exceeded its size limit.</summary>
+    public static string FilesStreamFailed => Catalog.Get(nameof(FilesStreamFailed));
+
+    /// <summary>Container files require /bin/sh and head in the selected container.</summary>
+    public static string FilesToolsMissing => Catalog.Get(nameof(FilesToolsMissing));
+
+    /// <summary>Find Ready Backing Pods</summary>
+    public static string FindBackingPods => Catalog.Get(nameof(FindBackingPods));
+
+    /// <summary>Follow</summary>
+    public static string FollowLogs => Catalog.Get(nameof(FollowLogs));
+
+    /// <summary>Follow pod logs</summary>
+    public static string FollowLogsName => Catalog.Get(nameof(FollowLogsName));
+
+    /// <summary>Keep showing new log lines as they arrive</summary>
+    public static string FollowLogsTooltip => Catalog.Get(nameof(FollowLogsTooltip));
+
+    /// <summary>Access denied for this scope. Enter an allowed namespace and refresh, or review your Kubernetes permissions.</summary>
+    public static string ForbiddenError => Catalog.Get(nameof(ForbiddenError));
+
+    /// <summary>Force field ownership</summary>
+    public static string ForceOwnership => Catalog.Get(nameof(ForceOwnership));
+
+    /// <summary>Explicitly replace conflicting field ownership. A new dry run is required.</summary>
+    public static string ForceOwnershipTooltip => Catalog.Get(nameof(ForceOwnershipTooltip));
+
+    /// <summary>Forward local address</summary>
+    public static string ForwardAddressName => Catalog.Get(nameof(ForwardAddressName));
+
+    /// <summary>The forward stopped because the connection to the cluster was lost. Start it again.</summary>
+    public static string ForwardConnectionLostError => Catalog.Get(nameof(ForwardConnectionLostError));
+
+    /// <summary>Review the database name and username for this driver.</summary>
+    public static string ForwardDatabaseCredentialsInvalid => Catalog.Get(nameof(ForwardDatabaseCredentialsInvalid));
+
+    /// <summary>Forwarded database driver</summary>
+    public static string ForwardDatabaseDriverName => Catalog.Get(nameof(ForwardDatabaseDriverName));
+
+    /// <summary>Forwarded database name</summary>
+    public static string ForwardDatabaseName => Catalog.Get(nameof(ForwardDatabaseName));
+
+    /// <summary>Temporary connection. Reopen the forward after restarting Asura. Credentials aren’t saved.</summary>
+    public static string ForwardDatabaseNote => Catalog.Get(nameof(ForwardDatabaseNote));
+
+    /// <summary>Database</summary>
+    public static string ForwardDatabaseWatermark => Catalog.Get(nameof(ForwardDatabaseWatermark));
+
+    /// <summary>Choose a concrete Service destination or enter a pod port between 1 and 65535.</summary>
+    public static string ForwardDestinationInvalid => Catalog.Get(nameof(ForwardDestinationInvalid));
+
+    /// <summary>The forward stopped because the cluster denied access to the pod. Check your permissions, then start it again.</summary>
+    public static string ForwardForbiddenError => Catalog.Get(nameof(ForwardForbiddenError));
+
+    /// <summary>Asura picks a free local port. Forwards stay active until you stop them or close the workspace.</summary>
+    public static string ForwardHint => Catalog.Get(nameof(ForwardHint));
+
+    /// <summary>The workspace network couldn't open this forward. Check the workspace's network connection, then try again.</summary>
+    public static string ForwardOpenFailed => Catalog.Get(nameof(ForwardOpenFailed));
+
+    /// <summary>Forwarded database session password</summary>
+    public static string ForwardPasswordName => Catalog.Get(nameof(ForwardPasswordName));
+
+    /// <summary>Session password</summary>
+    public static string ForwardPasswordWatermark => Catalog.Get(nameof(ForwardPasswordWatermark));
+
+    /// <summary>Active</summary>
+    public static string ForwardStatusActive => Catalog.Get(nameof(ForwardStatusActive));
+
+    /// <summary>Connection closed</summary>
+    public static string ForwardStatusConnectionClosed => Catalog.Get(nameof(ForwardStatusConnectionClosed));
+
+    /// <summary>Forward connection ended.</summary>
+    public static string ForwardStatusEnded => Catalog.Get(nameof(ForwardStatusEnded));
+
+    /// <summary>Stopped</summary>
+    public static string ForwardStatusStopped => Catalog.Get(nameof(ForwardStatusStopped));
+
+    /// <summary>The forward stopped. Start it again.</summary>
+    public static string ForwardStoppedError => Catalog.Get(nameof(ForwardStoppedError));
+
+    /// <summary>The forward stopped because its pod was replaced or removed. Start a new forward.</summary>
+    public static string ForwardTargetGoneError => Catalog.Get(nameof(ForwardTargetGoneError));
+
+    /// <summary>Forwarded database username</summary>
+    public static string ForwardUsernameName => Catalog.Get(nameof(ForwardUsernameName));
+
+    /// <summary>Forwarded database</summary>
+    public static string ForwardedDatabaseTitle => Catalog.Get(nameof(ForwardedDatabaseTitle));
+
+    /// <summary>Access Control</summary>
+    public static string GroupAccessControl => Catalog.Get(nameof(GroupAccessControl));
+
+    /// <summary>Cluster</summary>
+    public static string GroupCluster => Catalog.Get(nameof(GroupCluster));
+
+    /// <summary>Config</summary>
+    public static string GroupConfig => Catalog.Get(nameof(GroupConfig));
+
+    /// <summary>Custom Resources</summary>
+    public static string GroupCustomResources => Catalog.Get(nameof(GroupCustomResources));
+
+    /// <summary>Network</summary>
+    public static string GroupNetwork => Catalog.Get(nameof(GroupNetwork));
+
+    /// <summary>Storage</summary>
+    public static string GroupStorage => Catalog.Get(nameof(GroupStorage));
+
+    /// <summary>Workloads</summary>
+    public static string GroupWorkloads => Catalog.Get(nameof(GroupWorkloads));
+
+    /// <summary>The Helm change was applied. Reload releases to inspect the result.</summary>
+    public static string HelmApplied => Catalog.Get(nameof(HelmApplied));
+
+    /// <summary>Asura can’t prepare this Helm change. For an upgrade, enter an OCI chart reference pinned with @sha256 and its full digest, an exact chart version, and values as one YAML or JSON mapping. Then review the change again.</summary>
+    public static string HelmChangeInputError => Catalog.Get(nameof(HelmChangeInputError));
+
+    /// <summary>Change</summary>
+    public static string HelmChangeLabel => Catalog.Get(nameof(HelmChangeLabel));
+
+    /// <summary>Helm change</summary>
+    public static string HelmChangeName => Catalog.Get(nameof(HelmChangeName));
+
+    /// <summary>Helm change</summary>
+    public static string HelmChangeOther => Catalog.Get(nameof(HelmChangeOther));
+
+    /// <summary>Roll Back</summary>
+    public static string HelmChangeRollBack => Catalog.Get(nameof(HelmChangeRollBack));
+
+    /// <summary>Review the exact release change before confirming.</summary>
+    public static string HelmChangeStatusInitial => Catalog.Get(nameof(HelmChangeStatusInitial));
+
+    /// <summary>Uninstall</summary>
+    public static string HelmChangeUninstall => Catalog.Get(nameof(HelmChangeUninstall));
+
+    /// <summary>Upgrade</summary>
+    public static string HelmChangeUpgrade => Catalog.Get(nameof(HelmChangeUpgrade));
+
+    /// <summary>The Helm change was checked but not applied. Review it again to apply it.</summary>
+    public static string HelmCheckedNotApplied => Catalog.Get(nameof(HelmCheckedNotApplied));
+
+    /// <summary>You don’t have permission to read Helm releases in this namespace. Choose another namespace, or review your Kubernetes permissions.</summary>
+    public static string HelmForbiddenError => Catalog.Get(nameof(HelmForbiddenError));
+
+    /// <summary>Hooks run</summary>
+    public static string HelmHooksRun => Catalog.Get(nameof(HelmHooksRun));
+
+    /// <summary>Hooks skipped</summary>
+    public static string HelmHooksSkipped => Catalog.Get(nameof(HelmHooksSkipped));
+
+    /// <summary>Asura can’t read this Helm release. Check the namespace you entered, then refresh.</summary>
+    public static string HelmInputError => Catalog.Get(nameof(HelmInputError));
+
+    /// <summary>none</summary>
+    public static string HelmNoValues => Catalog.Get(nameof(HelmNoValues));
+
+    /// <summary>The Helm change wasn’t sent to the cluster. Review it again to retry.</summary>
+    public static string HelmNotDispatched => Catalog.Get(nameof(HelmNotDispatched));
+
+    /// <summary>Helm outcome unknown. Reload release history before any retry.</summary>
+    public static string HelmOutcomeUnknown => Catalog.Get(nameof(HelmOutcomeUnknown));
 
     /// <summary>{count, plural, =0 {No Helm releases} one {# Helm release} other {# Helm releases}}</summary>
     public static string HelmReleaseCount(long count) => Catalog.Format(nameof(HelmReleaseCount), MessageArgument.Of(count));
 
+    /// <summary>Helm Releases</summary>
+    public static string HelmReleasesTitle => Catalog.Get(nameof(HelmReleasesTitle));
+
+    /// <summary>Chart: {chart} · version {version}</summary>
+    public static string HelmReviewChart(string chart, string version) => Catalog.Format(nameof(HelmReviewChart), MessageArgument.Of(chart), MessageArgument.Of(version));
+
+    /// <summary>Chart: {chart} · version {version} · Roll back to revision {revision}</summary>
+    public static string HelmReviewChartRollback(string chart, string version, string revision) => Catalog.Format(nameof(HelmReviewChartRollback), MessageArgument.Of(chart), MessageArgument.Of(version), MessageArgument.Of(revision));
+
+    /// <summary>{hooks} · {values} · Expires {time}. Helm checks the revision before dispatch; concurrent release changes can still race.</summary>
+    public static string HelmReviewFooter(string hooks, string values, string time) => Catalog.Format(nameof(HelmReviewFooter), MessageArgument.Of(hooks), MessageArgument.Of(values), MessageArgument.Of(time));
+
+    /// <summary>{change}: {release} · revision {revision}.</summary>
+    public static string HelmReviewHeader(string change, string release, string revision) => Catalog.Format(nameof(HelmReviewHeader), MessageArgument.Of(change), MessageArgument.Of(release), MessageArgument.Of(revision));
+
+    /// <summary>Revision {number}</summary>
+    public static string HelmRevisionNumber(string number) => Catalog.Format(nameof(HelmRevisionNumber), MessageArgument.Of(number));
+
+    /// <summary>Enter a positive rollback revision from this release history.</summary>
+    public static string HelmRollbackRevisionInvalid => Catalog.Get(nameof(HelmRollbackRevisionInvalid));
+
+    /// <summary>Helm isn’t available where this workspace runs commands. Install Helm there, then refresh.</summary>
+    public static string HelmUnavailableError => Catalog.Get(nameof(HelmUnavailableError));
+
+    /// <summary>unchanged</summary>
+    public static string HelmUnchanged => Catalog.Get(nameof(HelmUnchanged));
+
+    /// <summary>Values SHA256: {hash}</summary>
+    public static string HelmValuesHash(string hash) => Catalog.Format(nameof(HelmValuesHash), MessageArgument.Of(hash));
+
+    /// <summary>Current values kept</summary>
+    public static string HelmValuesKept => Catalog.Get(nameof(HelmValuesKept));
+
+    /// <summary>Current values replaced</summary>
+    public static string HelmValuesReplaced => Catalog.Get(nameof(HelmValuesReplaced));
+
+    /// <summary>Helm release view</summary>
+    public static string HelmViewName => Catalog.Get(nameof(HelmViewName));
+
+    /// <summary>History request canceled or timed out.</summary>
+    public static string HistoryCanceled => Catalog.Get(nameof(HistoryCanceled));
+
+    /// <summary>Resource history expired. Finish your manifest edits, then refresh.</summary>
+    public static string HistoryExpiredFinishEdits => Catalog.Get(nameof(HistoryExpiredFinishEdits));
+
+    /// <summary>Resource history expired. Reloading…</summary>
+    public static string HistoryExpiredReloading => Catalog.Get(nameof(HistoryExpiredReloading));
+
+    /// <summary>History access denied for this service.</summary>
+    public static string HistoryForbidden => Catalog.Get(nameof(HistoryForbidden));
+
+    /// <summary>Loading the past hour…</summary>
+    public static string HistoryLoading => Catalog.Get(nameof(HistoryLoading));
+
+    /// <summary>No history available from this service for this pod.</summary>
+    public static string HistoryNone => Catalog.Get(nameof(HistoryNone));
+
+    /// <summary>{start}–{end} · 1-minute samples · May include earlier pods with this name.</summary>
+    public static string HistoryRange(string start, string end) => Catalog.Format(nameof(HistoryRange), MessageArgument.Of(start), MessageArgument.Of(end));
+
+    /// <summary>Choose an in-cluster Prometheus service. History covers this pod name, including replacements.</summary>
+    public static string HistoryStatusInitial => Catalog.Get(nameof(HistoryStatusInitial));
+
+    /// <summary>Init · {name}</summary>
+    public static string InitContainerName(string name) => Catalog.Format(nameof(InitContainerName), MessageArgument.Of(name));
+
+    /// <summary>Resource details view</summary>
+    public static string InspectorViewName => Catalog.Get(nameof(InspectorViewName));
+
+    /// <summary>The cluster sent a response Asura couldn’t read. Refresh to try again.</summary>
+    public static string InvalidResponseError => Catalog.Get(nameof(InvalidResponseError));
+
+    /// <summary>Asura couldn’t review that kubeconfig file. Try again.</summary>
+    public static string KubeconfigReviewFailedError => Catalog.Get(nameof(KubeconfigReviewFailedError));
+
+    /// <summary>Reviewing a kubeconfig file isn’t available where this workspace runs commands.</summary>
+    public static string KubeconfigReviewUnsupportedError => Catalog.Get(nameof(KubeconfigReviewUnsupportedError));
+
+    /// <summary>Asura couldn’t read that kubeconfig file. Check that the path points to a readable kubeconfig file, then review it again.</summary>
+    public static string KubeconfigUnreadableError => Catalog.Get(nameof(KubeconfigUnreadableError));
+
+    /// <summary>Kubernetes configuration trust must be a SHA-256 fingerprint.</summary>
+    public static string KubernetesProfileValidationConfigurationTrust => Catalog.Get(nameof(KubernetesProfileValidationConfigurationTrust));
+
+    /// <summary>Credential executable trust must be a SHA-256 fingerprint.</summary>
+    public static string KubernetesProfileValidationCredentialTrust => Catalog.Get(nameof(KubernetesProfileValidationCredentialTrust));
+
+    /// <summary>A Kubernetes profile requires an identity, name and explicit context.</summary>
+    public static string KubernetesProfileValidationIdentity => Catalog.Get(nameof(KubernetesProfileValidationIdentity));
+
+    /// <summary>The linked kubeconfig path is invalid.</summary>
+    public static string KubernetesProfileValidationKubeconfigPath => Catalog.Get(nameof(KubernetesProfileValidationKubeconfigPath));
+
+    /// <summary>The managed configuration reference is invalid.</summary>
+    public static string KubernetesProfileValidationManagedReference => Catalog.Get(nameof(KubernetesProfileValidationManagedReference));
+
+    /// <summary>The Kubernetes default namespace is invalid.</summary>
+    public static string KubernetesProfileValidationNamespace => Catalog.Get(nameof(KubernetesProfileValidationNamespace));
+
+    /// <summary>The Kubernetes profile schema is unsupported.</summary>
+    public static string KubernetesProfileValidationSchema => Catalog.Get(nameof(KubernetesProfileValidationSchema));
+
+    /// <summary>An enabled Kubernetes profile requires exactly one linked or managed configuration source.</summary>
+    public static string KubernetesProfileValidationSource => Catalog.Get(nameof(KubernetesProfileValidationSource));
+
+    /// <summary>The Kubernetes SSH hop reference is invalid.</summary>
+    public static string KubernetesProfileValidationSshHop => Catalog.Get(nameof(KubernetesProfileValidationSshHop));
+
+    /// <summary>Anonymous</summary>
+    public static string KubernetesReviewAuthenticationAnonymous => Catalog.Get(nameof(KubernetesReviewAuthenticationAnonymous));
+
+    /// <summary>Client certificate</summary>
+    public static string KubernetesReviewAuthenticationCertificate => Catalog.Get(nameof(KubernetesReviewAuthenticationCertificate));
+
+    /// <summary>Credential executable</summary>
+    public static string KubernetesReviewAuthenticationExec => Catalog.Get(nameof(KubernetesReviewAuthenticationExec));
+
+    /// <summary>Bearer token</summary>
+    public static string KubernetesReviewAuthenticationToken => Catalog.Get(nameof(KubernetesReviewAuthenticationToken));
+
+    /// <summary>Labels</summary>
+    public static string LabelsToggle => Catalog.Get(nameof(LabelsToggle));
+
+    /// <summary>Live updates stopped. Refresh to reconnect.</summary>
+    public static string LiveUpdatesStopped => Catalog.Get(nameof(LiveUpdatesStopped));
+
+    /// <summary>Load More</summary>
+    public static string LoadMore => Catalog.Get(nameof(LoadMore));
+
+    /// <summary>Load More Resources</summary>
+    public static string LoadMoreResources => Catalog.Get(nameof(LoadMoreResources));
+
+    /// <summary>Load Recent</summary>
+    public static string LoadRecentLogs => Catalog.Get(nameof(LoadRecentLogs));
+
+    /// <summary>Load Releases</summary>
+    public static string LoadReleases => Catalog.Get(nameof(LoadReleases));
+
+    /// <summary>Loading metric history</summary>
+    public static string LoadingMetricHistoryName => Catalog.Get(nameof(LoadingMetricHistoryName));
+
+    /// <summary>Loading resource metrics</summary>
+    public static string LoadingMetricsName => Catalog.Get(nameof(LoadingMetricsName));
+
+    /// <summary>Loading Kubernetes resources</summary>
+    public static string LoadingResourcesName => Catalog.Get(nameof(LoadingResourcesName));
+
+    /// <summary>Optional for single-container pods</summary>
+    public static string LogContainerHint => Catalog.Get(nameof(LogContainerHint));
+
+    /// <summary>Pod log container</summary>
+    public static string LogContainerName => Catalog.Get(nameof(LogContainerName));
+
+    /// <summary>Pod logs</summary>
+    public static string LogsName => Catalog.Get(nameof(LogsName));
+
+    /// <summary>Showing the most recent log lines</summary>
+    public static string LogsRecent => Catalog.Get(nameof(LogsRecent));
+
+    /// <summary>Showing the most recent log lines · Older lines omitted</summary>
+    public static string LogsRecentTruncated => Catalog.Get(nameof(LogsRecentTruncated));
+
+    /// <summary>Logs</summary>
+    public static string LogsTab => Catalog.Get(nameof(LogsTab));
+
+    /// <summary>Edit</summary>
+    public static string ManifestEditMode => Catalog.Get(nameof(ManifestEditMode));
+
+    /// <summary>Editing manifests isn't available for this connection.</summary>
+    public static string ManifestEditingUnsupported => Catalog.Get(nameof(ManifestEditingUnsupported));
+
+    /// <summary>Kubernetes resource manifest, YAML or JSON</summary>
+    public static string ManifestEditorName => Catalog.Get(nameof(ManifestEditorName));
+
+    /// <summary>Asura can’t apply this manifest. Check that it’s one YAML or JSON document for the selected resource, with the same kind, name, and API version. Quote values such as 0123 or yes that YAML could read as a number or true/false, then review it again.</summary>
+    public static string ManifestInputError => Catalog.Get(nameof(ManifestInputError));
+
+    /// <summary>Review</summary>
+    public static string ManifestReviewMode => Catalog.Get(nameof(ManifestReviewMode));
+
+    /// <summary>The server dry run beside the current resource</summary>
+    public static string ManifestReviewTooltip => Catalog.Get(nameof(ManifestReviewTooltip));
+
+    /// <summary>Manifest</summary>
+    public static string ManifestTab => Catalog.Get(nameof(ManifestTab));
+
+    /// <summary>The resource as YAML or JSON</summary>
+    public static string ManifestTabTooltip => Catalog.Get(nameof(ManifestTabTooltip));
+
+    /// <summary>Manifest view</summary>
+    public static string ManifestViewName => Catalog.Get(nameof(ManifestViewName));
+
+    /// <summary>Memory history of container {container} over the past hour</summary>
+    public static string MemoryHistoryName(string container) => Catalog.Format(nameof(MemoryHistoryName), MessageArgument.Of(container));
+
+    /// <summary>Metric history series</summary>
+    public static string MetricHistoryName => Catalog.Get(nameof(MetricHistoryName));
+
+    /// <summary>Metrics request canceled or timed out.</summary>
+    public static string MetricsCanceled => Catalog.Get(nameof(MetricsCanceled));
+
+    /// <summary>Metrics access denied. Resource browsing remains available.</summary>
+    public static string MetricsForbidden => Catalog.Get(nameof(MetricsForbidden));
+
+    /// <summary>You don’t have permission to read resource usage. Resource browsing still works.</summary>
+    public static string MetricsForbiddenError => Catalog.Get(nameof(MetricsForbiddenError));
+
+    /// <summary>Metrics</summary>
+    public static string MetricsHeading => Catalog.Get(nameof(MetricsHeading));
+
+    /// <summary>Asura can’t read usage from the selected metrics service. Choose another metrics service, then refresh.</summary>
+    public static string MetricsInputError => Catalog.Get(nameof(MetricsInputError));
+
+    /// <summary>Loading current usage…</summary>
+    public static string MetricsLoading => Catalog.Get(nameof(MetricsLoading));
+
+    /// <summary>Kubernetes metrics provider</summary>
+    public static string MetricsProviderName => Catalog.Get(nameof(MetricsProviderName));
+
+    /// <summary>Choose metrics provider</summary>
+    public static string MetricsProviderWatermark => Catalog.Get(nameof(MetricsProviderWatermark));
+
+    /// <summary>Load current usage from the cluster metrics API.</summary>
+    public static string MetricsStatusInitial => Catalog.Get(nameof(MetricsStatusInitial));
+
+    /// <summary>Time unknown</summary>
+    public static string MetricsTimeUnknown => Catalog.Get(nameof(MetricsTimeUnknown));
+
+    /// <summary>The cluster didn’t report usage in time. Refresh to try again.</summary>
+    public static string MetricsTimedOut => Catalog.Get(nameof(MetricsTimedOut));
+
+    /// <summary>This cluster doesn’t provide resource usage. Install a metrics server on the cluster, or choose a metrics service, then refresh.</summary>
+    public static string MetricsUnavailableError => Catalog.Get(nameof(MetricsUnavailableError));
+
+    /// <summary>Changes applied.</summary>
+    public static string MutationApplied => Catalog.Get(nameof(MutationApplied));
+
+    /// <summary>Server dry run succeeded. Apply sends these exact edits to this context.</summary>
+    public static string MutationDryRunSucceeded => Catalog.Get(nameof(MutationDryRunSucceeded));
+
+    /// <summary>The change wasn't dispatched. Review the error and retry.</summary>
+    public static string MutationNotDispatched => Catalog.Get(nameof(MutationNotDispatched));
+
+    /// <summary>The connection ended after dispatch. Check the resource before making another change.</summary>
+    public static string MutationOutcomeUnknown => Catalog.Get(nameof(MutationOutcomeUnknown));
+
+    /// <summary>Edit YAML or JSON. Review the server dry run before applying.</summary>
+    public static string MutationStatusInitial => Catalog.Get(nameof(MutationStatusInitial));
+
+    /// <summary>Kubernetes namespace</summary>
+    public static string NamespaceButtonName => Catalog.Get(nameof(NamespaceButtonName));
+
+    /// <summary>Filter Kubernetes namespaces</summary>
+    public static string NamespaceFilterName => Catalog.Get(nameof(NamespaceFilterName));
+
+    /// <summary>Filter namespaces</summary>
+    public static string NamespaceFilterWatermark => Catalog.Get(nameof(NamespaceFilterWatermark));
+
+    /// <summary>Kubernetes namespaces</summary>
+    public static string NamespaceListName => Catalog.Get(nameof(NamespaceListName));
+
+    /// <summary>New forward</summary>
+    public static string NewForwardHeading => Catalog.Get(nameof(NewForwardHeading));
+
+    /// <summary>No context selected</summary>
+    public static string NoContextSelected => Catalog.Get(nameof(NoContextSelected));
+
+    /// <summary>No external credential files.</summary>
+    public static string NoCredentialFiles => Catalog.Get(nameof(NoCredentialFiles));
+
+    /// <summary>No listable resource types were discovered.</summary>
+    public static string NoListableTypes => Catalog.Get(nameof(NoListableTypes));
+
+    /// <summary>No resource types match.</summary>
+    public static string NoResourceTypesMatch => Catalog.Get(nameof(NoResourceTypesMatch));
+
+    /// <summary>Allocatable · {resource}</summary>
+    public static string NodeAllocatable(string resource) => Catalog.Format(nameof(NodeAllocatable), MessageArgument.Of(resource));
+
+    /// <summary>Capacity · {resource}</summary>
+    public static string NodeCapacity(string resource) => Catalog.Format(nameof(NodeCapacity), MessageArgument.Of(resource));
+
+    /// <summary>Asura can’t prepare this node change. Refresh, select the node again, then review the change again.</summary>
+    public static string NodeChangeInputError => Catalog.Get(nameof(NodeChangeInputError));
+
+    /// <summary>The change wasn't sent. Review it again to retry.</summary>
+    public static string NodeChangeNotSent => Catalog.Get(nameof(NodeChangeNotSent));
+
+    /// <summary>Node</summary>
+    public static string NodeColumn => Catalog.Get(nameof(NodeColumn));
+
+    /// <summary>Cordoned</summary>
+    public static string NodeCordoned => Catalog.Get(nameof(NodeCordoned));
+
+    /// <summary>The node is cordoned.</summary>
+    public static string NodeCordonedNote => Catalog.Get(nameof(NodeCordonedNote));
+
+    /// <summary>Node cordoned. New pods won't be scheduled on it.</summary>
+    public static string NodeCordonedResult => Catalog.Get(nameof(NodeCordonedResult));
+
+    /// <summary>Allow deletion of emptyDir data to continue.</summary>
+    public static string NodeHintAllowEmptyDir => Catalog.Get(nameof(NodeHintAllowEmptyDir));
+
+    /// <summary>Allow unmanaged pods to continue.</summary>
+    public static string NodeHintAllowUnmanaged => Catalog.Get(nameof(NodeHintAllowUnmanaged));
+
+    /// <summary>Review Cordon or Preview Drain to continue.</summary>
+    public static string NodeHintCordonOrDrain => Catalog.Get(nameof(NodeHintCordonOrDrain));
+
+    /// <summary>The preview expired. Preview the drain again to continue.</summary>
+    public static string NodeHintPreviewExpired => Catalog.Get(nameof(NodeHintPreviewExpired));
+
+    /// <summary>Review Uncordon or Preview Drain to continue.</summary>
+    public static string NodeHintUncordonOrDrain => Catalog.Get(nameof(NodeHintUncordonOrDrain));
+
+    /// <summary>The node isn’t cordoned.</summary>
+    public static string NodeNotCordonedNote => Catalog.Get(nameof(NodeNotCordonedNote));
+
+    /// <summary>Ready</summary>
+    public static string NodeReady => Catalog.Get(nameof(NodeReady));
+
+    /// <summary>Ready / Cordoned</summary>
+    public static string NodeReadyCordoned => Catalog.Get(nameof(NodeReadyCordoned));
+
+    /// <summary>Schedulable</summary>
+    public static string NodeSchedulable => Catalog.Get(nameof(NodeSchedulable));
+
+    /// <summary>Preview the exact node operation before confirming.</summary>
+    public static string NodeStatusInitial => Catalog.Get(nameof(NodeStatusInitial));
+
+    /// <summary>Node uncordoned. New pods can be scheduled on it.</summary>
+    public static string NodeUncordonedResult => Catalog.Get(nameof(NodeUncordonedResult));
+
+    /// <summary>Node usage unavailable. The metrics service needs node-exporter samples linked to Kubernetes nodes.</summary>
+    public static string NodeUsageUnavailable => Catalog.Get(nameof(NodeUsageUnavailable));
+
+    /// <summary>N/A</summary>
+    public static string NotAvailable => Catalog.Get(nameof(NotAvailable));
+
+    /// <summary>The resource no longer exists on the cluster. Refresh to see what’s there now.</summary>
+    public static string NotFoundError => Catalog.Get(nameof(NotFoundError));
+
+    /// <summary>Not ready</summary>
+    public static string NotReadyStatus => Catalog.Get(nameof(NotReadyStatus));
+
+    /// <summary>Not reported</summary>
+    public static string NotReported => Catalog.Get(nameof(NotReported));
+
+    /// <summary>Open Database</summary>
+    public static string OpenDatabase => Catalog.Get(nameof(OpenDatabase));
+
+    /// <summary>Open Database Through This Forward</summary>
+    public static string OpenDatabaseThroughForward => Catalog.Get(nameof(OpenDatabaseThroughForward));
+
+    /// <summary>Open in Browser</summary>
+    public static string OpenInBrowser => Catalog.Get(nameof(OpenInBrowser));
+
+    /// <summary>Open Pod Terminal</summary>
+    public static string OpenPodTerminal => Catalog.Get(nameof(OpenPodTerminal));
+
+    /// <summary>Open a workspace tab before adding a Kubernetes panel.</summary>
+    public static string OpenTabFirst => Catalog.Get(nameof(OpenTabFirst));
+
+    /// <summary>Operation completed. Refresh to inspect the current resource.</summary>
+    public static string OperationCompleted => Catalog.Get(nameof(OperationCompleted));
+
+    /// <summary>The operation wasn't dispatched.</summary>
+    public static string OperationNotDispatched => Catalog.Get(nameof(OperationNotDispatched));
+
+    /// <summary>Connection ended after dispatch. Inspect the resource before trying another operation.</summary>
+    public static string OperationOutcomeUnknown => Catalog.Get(nameof(OperationOutcomeUnknown));
+
+    /// <summary>Asura couldn't prepare a review of this change, so it can't be confirmed. Try again.</summary>
+    public static string OperationReviewFailed => Catalog.Get(nameof(OperationReviewFailed));
+
+    /// <summary>{operation}: {resource}. Server dry run succeeded.</summary>
+    public static string OperationReviewed(string operation, string resource) => Catalog.Format(nameof(OperationReviewed), MessageArgument.Of(operation), MessageArgument.Of(resource));
+
+    /// <summary>Operations</summary>
+    public static string OperationsHeading => Catalog.Get(nameof(OperationsHeading));
+
+    /// <summary>Each operation runs a server dry run before confirmation.</summary>
+    public static string OperationsHint => Catalog.Get(nameof(OperationsHint));
+
+    /// <summary>Optional.</summary>
+    public static string OptionalHint => Catalog.Get(nameof(OptionalHint));
+
+    /// <summary>Overview</summary>
+    public static string OverviewTab => Catalog.Get(nameof(OverviewTab));
+
+    /// <summary>Kubernetes panel</summary>
+    public static string PanelName => Catalog.Get(nameof(PanelName));
+
+    /// <summary>The Kubernetes panel or connection is no longer available.</summary>
+    public static string PanelOrConnectionGone => Catalog.Get(nameof(PanelOrConnectionGone));
+
+    /// <summary>{name} files</summary>
+    public static string PodFilesTitle(string name) => Catalog.Format(nameof(PodFilesTitle), MessageArgument.Of(name));
+
+    /// <summary>Pod forward</summary>
+    public static string PodForwardTitle => Catalog.Get(nameof(PodForwardTitle));
+
+    /// <summary>Running / Not ready</summary>
+    public static string PodRunningNotReady => Catalog.Get(nameof(PodRunningNotReady));
+
+    /// <summary>Ports</summary>
+    public static string PortsTab => Catalog.Get(nameof(PortsTab));
+
+    /// <summary>Preview Drain</summary>
+    public static string PreviewDrain => Catalog.Get(nameof(PreviewDrain));
+
+    /// <summary>Previous container</summary>
+    public static string PreviousContainerLogs => Catalog.Get(nameof(PreviousContainerLogs));
+
+    /// <summary>CPU rate over 5m; current memory</summary>
+    public static string PrometheusUsageWindow => Catalog.Get(nameof(PrometheusUsageWindow));
+
+    /// <summary>Properties</summary>
+    public static string PropertiesHeading => Catalog.Get(nameof(PropertiesHeading));
+
+    /// <summary>Architecture</summary>
+    public static string PropertyArchitecture => Catalog.Get(nameof(PropertyArchitecture));
+
+    /// <summary>Available replicas</summary>
+    public static string PropertyAvailableReplicas => Catalog.Get(nameof(PropertyAvailableReplicas));
+
+    /// <summary>Cluster IP</summary>
+    public static string PropertyClusterIP => Catalog.Get(nameof(PropertyClusterIP));
+
+    /// <summary>Container runtime</summary>
+    public static string PropertyContainerRuntime => Catalog.Get(nameof(PropertyContainerRuntime));
+
+    /// <summary>Controlled by</summary>
+    public static string PropertyControlledBy => Catalog.Get(nameof(PropertyControlledBy));
+
+    /// <summary>Created</summary>
+    public static string PropertyCreated => Catalog.Get(nameof(PropertyCreated));
+
+    /// <summary>Desired replicas</summary>
+    public static string PropertyDesiredReplicas => Catalog.Get(nameof(PropertyDesiredReplicas));
+
+    /// <summary>Desired scheduled</summary>
+    public static string PropertyDesiredScheduled => Catalog.Get(nameof(PropertyDesiredScheduled));
+
+    /// <summary>External IPs</summary>
+    public static string PropertyExternalIPs => Catalog.Get(nameof(PropertyExternalIPs));
+
+    /// <summary>External name</summary>
+    public static string PropertyExternalName => Catalog.Get(nameof(PropertyExternalName));
+
+    /// <summary>External traffic policy</summary>
+    public static string PropertyExternalTrafficPolicy => Catalog.Get(nameof(PropertyExternalTrafficPolicy));
+
+    /// <summary>Host IP</summary>
+    public static string PropertyHostIP => Catalog.Get(nameof(PropertyHostIP));
+
+    /// <summary>Kernel</summary>
+    public static string PropertyKernel => Catalog.Get(nameof(PropertyKernel));
+
+    /// <summary>Load balancer</summary>
+    public static string PropertyLoadBalancer => Catalog.Get(nameof(PropertyLoadBalancer));
+
+    /// <summary>Node</summary>
+    public static string PropertyNode => Catalog.Get(nameof(PropertyNode));
+
+    /// <summary>Node selector</summary>
+    public static string PropertyNodeSelector => Catalog.Get(nameof(PropertyNodeSelector));
+
+    /// <summary>Operating system</summary>
+    public static string PropertyOperatingSystem => Catalog.Get(nameof(PropertyOperatingSystem));
+
+    /// <summary>Owner</summary>
+    public static string PropertyOwner => Catalog.Get(nameof(PropertyOwner));
+
+    /// <summary>Pod CIDR</summary>
+    public static string PropertyPodCIDR => Catalog.Get(nameof(PropertyPodCIDR));
+
+    /// <summary>Pod IP</summary>
+    public static string PropertyPodIP => Catalog.Get(nameof(PropertyPodIP));
+
+    /// <summary>Pod IPs</summary>
+    public static string PropertyPodIPs => Catalog.Get(nameof(PropertyPodIPs));
+
+    /// <summary>Ports</summary>
+    public static string PropertyPorts => Catalog.Get(nameof(PropertyPorts));
+
+    /// <summary>Priority</summary>
+    public static string PropertyPriority => Catalog.Get(nameof(PropertyPriority));
+
+    /// <summary>QoS class</summary>
+    public static string PropertyQoSClass => Catalog.Get(nameof(PropertyQoSClass));
+
+    /// <summary>Ready</summary>
+    public static string PropertyReady => Catalog.Get(nameof(PropertyReady));
+
+    /// <summary>Ready replicas</summary>
+    public static string PropertyReadyReplicas => Catalog.Get(nameof(PropertyReadyReplicas));
+
+    /// <summary>Resource version</summary>
+    public static string PropertyResourceVersion => Catalog.Get(nameof(PropertyResourceVersion));
+
+    /// <summary>Restart policy</summary>
+    public static string PropertyRestartPolicy => Catalog.Get(nameof(PropertyRestartPolicy));
+
+    /// <summary>Scheduling</summary>
+    public static string PropertyScheduling => Catalog.Get(nameof(PropertyScheduling));
+
+    /// <summary>Selector</summary>
+    public static string PropertySelector => Catalog.Get(nameof(PropertySelector));
+
+    /// <summary>Service account</summary>
+    public static string PropertyServiceAccount => Catalog.Get(nameof(PropertyServiceAccount));
+
+    /// <summary>Session affinity</summary>
+    public static string PropertySessionAffinity => Catalog.Get(nameof(PropertySessionAffinity));
+
+    /// <summary>Status</summary>
+    public static string PropertyStatus => Catalog.Get(nameof(PropertyStatus));
+
+    /// <summary>Strategy</summary>
+    public static string PropertyStrategy => Catalog.Get(nameof(PropertyStrategy));
+
+    /// <summary>Taints</summary>
+    public static string PropertyTaints => Catalog.Get(nameof(PropertyTaints));
+
+    /// <summary>Tolerations</summary>
+    public static string PropertyTolerations => Catalog.Get(nameof(PropertyTolerations));
+
+    /// <summary>Updated replicas</summary>
+    public static string PropertyUpdatedReplicas => Catalog.Get(nameof(PropertyUpdatedReplicas));
+
+    /// <summary>Choose a metrics service to allow usage and history queries.</summary>
+    public static string ProviderChoose => Catalog.Get(nameof(ProviderChoose));
+
+    /// <summary>Metrics provider discovery canceled or timed out.</summary>
+    public static string ProviderDiscoveryCanceled => Catalog.Get(nameof(ProviderDiscoveryCanceled));
+
+    /// <summary>Metrics discovery requires service list and proxy access.</summary>
+    public static string ProviderDiscoveryForbidden => Catalog.Get(nameof(ProviderDiscoveryForbidden));
+
+    /// <summary>Metrics service discovery is unavailable. Refresh to retry.</summary>
+    public static string ProviderDiscoveryUnavailable => Catalog.Get(nameof(ProviderDiscoveryUnavailable));
+
+    /// <summary>Looking for an in-cluster metrics service.</summary>
+    public static string ProviderLooking => Catalog.Get(nameof(ProviderLooking));
+
+    /// <summary>No Prometheus or VictoriaMetrics query service found.</summary>
+    public static string ProviderNoneFound => Catalog.Get(nameof(ProviderNoneFound));
+
+    /// <summary>{service} · tenant {tenant}</summary>
+    public static string ProviderWithTenant(string service, string tenant) => Catalog.Format(nameof(ProviderWithTenant), MessageArgument.Of(service), MessageArgument.Of(tenant));
+
+    /// <summary>QoS</summary>
+    public static string QosColumn => Catalog.Get(nameof(QosColumn));
+
+    /// <summary>Ready</summary>
+    public static string ReadyColumn => Catalog.Get(nameof(ReadyColumn));
+
+    /// <summary>[redacted]</summary>
+    public static string RedactedValue => Catalog.Get(nameof(RedactedValue));
+
+    /// <summary>Refresh Kubernetes resources</summary>
+    public static string RefreshResourcesName => Catalog.Get(nameof(RefreshResourcesName));
+
+    /// <summary>Refresh resources</summary>
+    public static string RefreshResourcesTooltip => Catalog.Get(nameof(RefreshResourcesTooltip));
+
     /// <summary>{count, plural, =0 {No events reported for this resource.} one {# related event} other {# related events}}</summary>
     public static string RelatedEventCount(long count) => Catalog.Format(nameof(RelatedEventCount), MessageArgument.Of(count));
+
+    /// <summary>The related resource was replaced. Refresh before opening it.</summary>
+    public static string RelatedResourceReplaced => Catalog.Get(nameof(RelatedResourceReplaced));
+
+    /// <summary>Remote pod port</summary>
+    public static string RemotePortName => Catalog.Get(nameof(RemotePortName));
+
+    /// <summary>Remote pod port, 1–65535</summary>
+    public static string RemotePortWatermark => Catalog.Get(nameof(RemotePortWatermark));
+
+    /// <summary>Enter a non-negative replica count.</summary>
+    public static string ReplicaCountInvalid => Catalog.Get(nameof(ReplicaCountInvalid));
+
+    /// <summary>Replicas</summary>
+    public static string ReplicasLabel => Catalog.Get(nameof(ReplicasLabel));
+
+    /// <summary>Desired replica count</summary>
+    public static string ReplicasName => Catalog.Get(nameof(ReplicasName));
+
+    /// <summary>The cluster request didn’t finish. Refresh to try again.</summary>
+    public static string RequestFailedError => Catalog.Get(nameof(RequestFailedError));
+
+    /// <summary>Asura can’t send this request. Check the namespace and label selector you entered, then refresh.</summary>
+    public static string RequestInputError => Catalog.Get(nameof(RequestInputError));
+
+    /// <summary>Resize the Kubernetes navigator</summary>
+    public static string ResizeNavigatorName => Catalog.Get(nameof(ResizeNavigatorName));
+
+    /// <summary>This resource API isn't available in the current cluster.</summary>
+    public static string ResourceApiUnavailable => Catalog.Get(nameof(ResourceApiUnavailable));
+
+    /// <summary>Asura can’t prepare this change for the selected resource. Refresh, select the resource again, then try again.</summary>
+    public static string ResourceChangeInputError => Catalog.Get(nameof(ResourceChangeInputError));
+
+    /// <summary>The resource changed on the server. Your draft retains its original version; copy it if needed, then discard edits to load the current resource.</summary>
+    public static string ResourceChangedDraftKept => Catalog.Get(nameof(ResourceChangedDraftKept));
 
     /// <summary>{count, plural, =0 {No resources} one {# resource} other {# resources}}</summary>
     public static string ResourceCount(long count) => Catalog.Format(nameof(ResourceCount), MessageArgument.Of(count));
 
+    /// <summary>{count, plural, other {#+ resources}}</summary>
+    public static string ResourceCountMore(long count) => Catalog.Format(nameof(ResourceCountMore), MessageArgument.Of(count));
+
     /// <summary>{shown, number} of {total, plural, one {# resource} other {# resources}}</summary>
     public static string ResourceCountOf(long shown, long total) => Catalog.Format(nameof(ResourceCountOf), MessageArgument.Of(shown), MessageArgument.Of(total));
+
+    /// <summary>Resource details</summary>
+    public static string ResourceDetailsTitle => Catalog.Get(nameof(ResourceDetailsTitle));
+
+    /// <summary>The list is out of date. Refresh to load it again.</summary>
+    public static string ResourceExpiredError => Catalog.Get(nameof(ResourceExpiredError));
+
+    /// <summary>Filter Kubernetes resources</summary>
+    public static string ResourceFilterName => Catalog.Get(nameof(ResourceFilterName));
+
+    /// <summary>Filter resources</summary>
+    public static string ResourceFilterWatermark => Catalog.Get(nameof(ResourceFilterWatermark));
+
+    /// <summary>Kubernetes resources</summary>
+    public static string ResourceGridName => Catalog.Get(nameof(ResourceGridName));
+
+    /// <summary>Narrow the namespace or resource type to see more</summary>
+    public static string ResourceLimitReached => Catalog.Get(nameof(ResourceLimitReached));
+
+    /// <summary>CSI Drivers</summary>
+    public static string ResourceTypeCSIDrivers => Catalog.Get(nameof(ResourceTypeCSIDrivers));
+
+    /// <summary>CSI Nodes</summary>
+    public static string ResourceTypeCSINodes => Catalog.Get(nameof(ResourceTypeCSINodes));
+
+    /// <summary>Cluster Role Bindings</summary>
+    public static string ResourceTypeClusterRoleBindings => Catalog.Get(nameof(ResourceTypeClusterRoleBindings));
+
+    /// <summary>Cluster Roles</summary>
+    public static string ResourceTypeClusterRoles => Catalog.Get(nameof(ResourceTypeClusterRoles));
+
+    /// <summary>Config Maps</summary>
+    public static string ResourceTypeConfigMaps => Catalog.Get(nameof(ResourceTypeConfigMaps));
+
+    /// <summary>Cron Jobs</summary>
+    public static string ResourceTypeCronJobs => Catalog.Get(nameof(ResourceTypeCronJobs));
+
+    /// <summary>Daemon Sets</summary>
+    public static string ResourceTypeDaemonSets => Catalog.Get(nameof(ResourceTypeDaemonSets));
+
+    /// <summary>Deployments</summary>
+    public static string ResourceTypeDeployments => Catalog.Get(nameof(ResourceTypeDeployments));
+
+    /// <summary>Endpoint Slices</summary>
+    public static string ResourceTypeEndpointSlices => Catalog.Get(nameof(ResourceTypeEndpointSlices));
+
+    /// <summary>Endpoints</summary>
+    public static string ResourceTypeEndpoints => Catalog.Get(nameof(ResourceTypeEndpoints));
+
+    /// <summary>Events</summary>
+    public static string ResourceTypeEvents => Catalog.Get(nameof(ResourceTypeEvents));
+
+    /// <summary>Filter Kubernetes resource types</summary>
+    public static string ResourceTypeFilterName => Catalog.Get(nameof(ResourceTypeFilterName));
+
+    /// <summary>Filter resource types</summary>
+    public static string ResourceTypeFilterWatermark => Catalog.Get(nameof(ResourceTypeFilterWatermark));
+
+    /// <summary>Horizontal Pod Autoscalers</summary>
+    public static string ResourceTypeHorizontalPodAutoscalers => Catalog.Get(nameof(ResourceTypeHorizontalPodAutoscalers));
+
+    /// <summary>Ingress Classes</summary>
+    public static string ResourceTypeIngressClasses => Catalog.Get(nameof(ResourceTypeIngressClasses));
+
+    /// <summary>Ingresses</summary>
+    public static string ResourceTypeIngresses => Catalog.Get(nameof(ResourceTypeIngresses));
+
+    /// <summary>Jobs</summary>
+    public static string ResourceTypeJobs => Catalog.Get(nameof(ResourceTypeJobs));
+
+    /// <summary>Limit Ranges</summary>
+    public static string ResourceTypeLimitRanges => Catalog.Get(nameof(ResourceTypeLimitRanges));
+
+    /// <summary>Namespaces</summary>
+    public static string ResourceTypeNamespaces => Catalog.Get(nameof(ResourceTypeNamespaces));
+
+    /// <summary>Network Policies</summary>
+    public static string ResourceTypeNetworkPolicies => Catalog.Get(nameof(ResourceTypeNetworkPolicies));
+
+    /// <summary>Nodes</summary>
+    public static string ResourceTypeNodes => Catalog.Get(nameof(ResourceTypeNodes));
+
+    /// <summary>Persistent Volume Claims</summary>
+    public static string ResourceTypePersistentVolumeClaims => Catalog.Get(nameof(ResourceTypePersistentVolumeClaims));
+
+    /// <summary>Persistent Volumes</summary>
+    public static string ResourceTypePersistentVolumes => Catalog.Get(nameof(ResourceTypePersistentVolumes));
+
+    /// <summary>Pod Disruption Budgets</summary>
+    public static string ResourceTypePodDisruptionBudgets => Catalog.Get(nameof(ResourceTypePodDisruptionBudgets));
+
+    /// <summary>Pods</summary>
+    public static string ResourceTypePods => Catalog.Get(nameof(ResourceTypePods));
+
+    /// <summary>Replica Sets</summary>
+    public static string ResourceTypeReplicaSets => Catalog.Get(nameof(ResourceTypeReplicaSets));
+
+    /// <summary>Replication Controllers</summary>
+    public static string ResourceTypeReplicationControllers => Catalog.Get(nameof(ResourceTypeReplicationControllers));
+
+    /// <summary>Resource Quotas</summary>
+    public static string ResourceTypeResourceQuotas => Catalog.Get(nameof(ResourceTypeResourceQuotas));
+
+    /// <summary>Role Bindings</summary>
+    public static string ResourceTypeRoleBindings => Catalog.Get(nameof(ResourceTypeRoleBindings));
+
+    /// <summary>Roles</summary>
+    public static string ResourceTypeRoles => Catalog.Get(nameof(ResourceTypeRoles));
+
+    /// <summary>Secrets</summary>
+    public static string ResourceTypeSecrets => Catalog.Get(nameof(ResourceTypeSecrets));
+
+    /// <summary>Service Accounts</summary>
+    public static string ResourceTypeServiceAccounts => Catalog.Get(nameof(ResourceTypeServiceAccounts));
+
+    /// <summary>Services</summary>
+    public static string ResourceTypeServices => Catalog.Get(nameof(ResourceTypeServices));
+
+    /// <summary>Stateful Sets</summary>
+    public static string ResourceTypeStatefulSets => Catalog.Get(nameof(ResourceTypeStatefulSets));
+
+    /// <summary>Storage Classes</summary>
+    public static string ResourceTypeStorageClasses => Catalog.Get(nameof(ResourceTypeStorageClasses));
+
+    /// <summary>Volume Attachments</summary>
+    public static string ResourceTypeVolumeAttachments => Catalog.Get(nameof(ResourceTypeVolumeAttachments));
+
+    /// <summary>Resources</summary>
+    public static string ResourcesTitle => Catalog.Get(nameof(ResourcesTitle));
+
+    /// <summary>The cluster’s response is too large to show. Narrow it with a namespace or label selector, then refresh.</summary>
+    public static string ResponseTooLargeError => Catalog.Get(nameof(ResponseTooLargeError));
+
+    /// <summary>Restart Rollout</summary>
+    public static string RestartRolloutButton => Catalog.Get(nameof(RestartRolloutButton));
+
+    /// <summary>Restart rollout</summary>
+    public static string RestartRolloutDescription => Catalog.Get(nameof(RestartRolloutDescription));
+
+    /// <summary>Restarts</summary>
+    public static string RestartsColumn => Catalog.Get(nameof(RestartsColumn));
+
+    /// <summary>Results limited</summary>
+    public static string ResultsLimited => Catalog.Get(nameof(ResultsLimited));
+
+    /// <summary>Reuse release values</summary>
+    public static string ReuseValues => Catalog.Get(nameof(ReuseValues));
+
+    /// <summary>Review Cordon</summary>
+    public static string ReviewCordon => Catalog.Get(nameof(ReviewCordon));
+
+    /// <summary>Review Delete</summary>
+    public static string ReviewDelete => Catalog.Get(nameof(ReviewDelete));
+
+    /// <summary>Review Helm Change</summary>
+    public static string ReviewHelmChange => Catalog.Get(nameof(ReviewHelmChange));
+
+    /// <summary>Review Rollout Restart</summary>
+    public static string ReviewRolloutRestart => Catalog.Get(nameof(ReviewRolloutRestart));
+
+    /// <summary>Review Scale</summary>
+    public static string ReviewScale => Catalog.Get(nameof(ReviewScale));
+
+    /// <summary>Configuration changed. Review its endpoint, TLS settings and credential sources before connecting.</summary>
+    public static string ReviewStatusChanged => Catalog.Get(nameof(ReviewStatusChanged));
+
+    /// <summary>{count, plural, =0 {No contexts found} one {# context found} other {# contexts found}}. Reviewing doesn't run credential commands or connect.</summary>
+    public static string ReviewStatusContextsFound(long count) => Catalog.Format(nameof(ReviewStatusContextsFound), MessageArgument.Of(count));
+
+    /// <summary>Review the file to choose a context and inspect its authentication.</summary>
+    public static string ReviewStatusInitial => Catalog.Get(nameof(ReviewStatusInitial));
+
+    /// <summary>Configuration review is unavailable in this execution environment.</summary>
+    public static string ReviewUnavailable => Catalog.Get(nameof(ReviewUnavailable));
+
+    /// <summary>Review Uncordon</summary>
+    public static string ReviewUncordon => Catalog.Get(nameof(ReviewUncordon));
+
+    /// <summary>Roles</summary>
+    public static string RolesColumn => Catalog.Get(nameof(RolesColumn));
+
+    /// <summary>Rollback revision</summary>
+    public static string RollbackRevisionLabel => Catalog.Get(nameof(RollbackRevisionLabel));
+
+    /// <summary>Helm rollback revision</summary>
+    public static string RollbackRevisionName => Catalog.Get(nameof(RollbackRevisionName));
+
+    /// <summary>Run chart hooks</summary>
+    public static string RunChartHooks => Catalog.Get(nameof(RunChartHooks));
+
+    /// <summary>{time} · Window {window}</summary>
+    public static string SampleLine(string time, string window) => Catalog.Format(nameof(SampleLine), MessageArgument.Of(time), MessageArgument.Of(window));
+
+    /// <summary>The saved Kubernetes connection is no longer available.</summary>
+    public static string SavedConnectionUnavailable => Catalog.Get(nameof(SavedConnectionUnavailable));
 
     /// <summary>{count, plural, one {Scale to # replica} other {Scale to # replicas}}</summary>
     public static string ScaleToReplicas(long count) => Catalog.Format(nameof(ScaleToReplicas), MessageArgument.Of(count));
 
     /// <summary>{count, plural, one {Scale to # Replica} other {Scale to # Replicas}}</summary>
     public static string ScaleToReplicasTitle(long count) => Catalog.Format(nameof(ScaleToReplicasTitle), MessageArgument.Of(count));
+
+    /// <summary>Scheduling</summary>
+    public static string SchedulingHeading => Catalog.Get(nameof(SchedulingHeading));
+
+    /// <summary>Scheduling outcome unknown. Inspect the node before retrying.</summary>
+    public static string SchedulingOutcomeUnknown => Catalog.Get(nameof(SchedulingOutcomeUnknown));
+
+    /// <summary>Missing or disabled · {name}</summary>
+    public static string ScreenConnectionMissing(string name) => Catalog.Format(nameof(ScreenConnectionMissing), MessageArgument.Of(name));
+
+    /// <summary>Select connection</summary>
+    public static string SelectConnectionLabel => Catalog.Get(nameof(SelectConnectionLabel));
+
+    /// <summary>Select a resource to inspect it.</summary>
+    public static string SelectResourcePrompt => Catalog.Get(nameof(SelectResourcePrompt));
+
+    /// <summary>The selected resource was deleted. Your manifest draft is retained for copying.</summary>
+    public static string SelectedResourceDeleted => Catalog.Get(nameof(SelectedResourceDeleted));
+
+    /// <summary>The cluster’s API server didn’t respond. Check that the cluster is running, then refresh.</summary>
+    public static string ServerUnavailableError => Catalog.Get(nameof(ServerUnavailableError));
+
+    /// <summary>{pod} · Service {servicePort} → Pod {targetPort}</summary>
+    public static string ServiceForwardChoiceLabel(string pod, string servicePort, string targetPort) => Catalog.Format(nameof(ServiceForwardChoiceLabel), MessageArgument.Of(pod), MessageArgument.Of(servicePort), MessageArgument.Of(targetPort));
+
+    /// <summary>{count, plural, other {# ready pod/port choices}}. Choose the exact destination.</summary>
+    public static string ServiceForwardChoices(long count) => Catalog.Format(nameof(ServiceForwardChoices), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, other {# ready pod/port choices}} · First page only. Choose the exact destination.</summary>
+    public static string ServiceForwardChoicesFirstPage(long count) => Catalog.Format(nameof(ServiceForwardChoicesFirstPage), MessageArgument.Of(count));
+
+    /// <summary>Service forward destination</summary>
+    public static string ServiceForwardName => Catalog.Get(nameof(ServiceForwardName));
+
+    /// <summary>Choose pod and target port</summary>
+    public static string ServiceForwardWatermark => Catalog.Get(nameof(ServiceForwardWatermark));
+
+    /// <summary>This Service declares no ports.</summary>
+    public static string ServiceNoPorts => Catalog.Get(nameof(ServiceNoPorts));
+
+    /// <summary>No ready pod exposes a matching TCP target port for this Service.</summary>
+    public static string ServiceNoReadyPods => Catalog.Get(nameof(ServiceNoReadyPods));
+
+    /// <summary>This Service has no pod selector. Select its backing pod explicitly to forward a port.</summary>
+    public static string ServiceNoSelector => Catalog.Get(nameof(ServiceNoSelector));
+
+    /// <summary>{port} → {target}/{protocol} · Node {nodePort}</summary>
+    public static string ServicePortWithNodePort(string port, string target, string protocol, string nodePort) => Catalog.Format(nameof(ServicePortWithNodePort), MessageArgument.Of(port), MessageArgument.Of(target), MessageArgument.Of(protocol), MessageArgument.Of(nodePort));
+
+    /// <summary>Shell</summary>
+    public static string ShellLabel => Catalog.Get(nameof(ShellLabel));
+
+    /// <summary>Pod shell executable</summary>
+    public static string ShellName => Catalog.Get(nameof(ShellName));
+
+    /// <summary>Show Dry Run Result</summary>
+    public static string ShowDryRunResult => Catalog.Get(nameof(ShowDryRunResult));
+
+    /// <summary>Show active Kubernetes port forwards</summary>
+    public static string ShowForwardsName => Catalog.Get(nameof(ShowForwardsName));
+
+    /// <summary>Show active port forwards</summary>
+    public static string ShowForwardsTooltip => Catalog.Get(nameof(ShowForwardsTooltip));
+
+    /// <summary>Show namespace {name}</summary>
+    public static string ShowNamespaceTooltip(string name) => Catalog.Format(nameof(ShowNamespaceTooltip), MessageArgument.Of(name));
+
+    /// <summary>Show node {name}</summary>
+    public static string ShowNodeTooltip(string name) => Catalog.Format(nameof(ShowNodeTooltip), MessageArgument.Of(name));
+
+    /// <summary>Show {owner}</summary>
+    public static string ShowOwnerTooltip(string owner) => Catalog.Format(nameof(ShowOwnerTooltip), MessageArgument.Of(owner));
+
+    /// <summary>Asura couldn't list some kinds of resources. The ones it could list are shown.</summary>
+    public static string SomeKindsUnlisted => Catalog.Get(nameof(SomeKindsUnlisted));
+
+    /// <summary>Start Forward</summary>
+    public static string StartForward => Catalog.Get(nameof(StartForward));
+
+    /// <summary>Kubernetes state</summary>
+    public static string StateName => Catalog.Get(nameof(StateName));
+
+    /// <summary>Status</summary>
+    public static string StatusColumn => Catalog.Get(nameof(StatusColumn));
+
+    /// <summary>Connected to {context}</summary>
+    public static string StatusConnected(string context) => Catalog.Format(nameof(StatusConnected), MessageArgument.Of(context));
+
+    /// <summary>Connected to {context} with a problem</summary>
+    public static string StatusConnectedWithProblem(string context) => Catalog.Format(nameof(StatusConnectedWithProblem), MessageArgument.Of(context));
+
+    /// <summary>Connecting…</summary>
+    public static string StatusConnecting => Catalog.Get(nameof(StatusConnecting));
+
+    /// <summary>Connecting to {context}</summary>
+    public static string StatusConnectingTo(string context) => Catalog.Format(nameof(StatusConnectingTo), MessageArgument.Of(context));
+
+    /// <summary>Loading {kind}…</summary>
+    public static string StatusLoadingKind(string kind) => Catalog.Format(nameof(StatusLoadingKind), MessageArgument.Of(kind));
+
+    /// <summary>No Kubernetes connection</summary>
+    public static string StatusNoConnection => Catalog.Get(nameof(StatusNoConnection));
+
+    /// <summary>Not connected to {context}</summary>
+    public static string StatusNotConnected(string context) => Catalog.Format(nameof(StatusNotConnected), MessageArgument.Of(context));
+
+    /// <summary>Request not sent</summary>
+    public static string StatusRequestNotSent => Catalog.Get(nameof(StatusRequestNotSent));
+
+    /// <summary>Select a saved Kubernetes connection.</summary>
+    public static string StatusSelectConnection => Catalog.Get(nameof(StatusSelectConnection));
+
+    /// <summary>Can't reach “{context}”</summary>
+    public static string StatusUnreachable(string context) => Catalog.Format(nameof(StatusUnreachable), MessageArgument.Of(context));
+
+    /// <summary>Stop Forward</summary>
+    public static string StopForward => Catalog.Get(nameof(StopForward));
+
+    /// <summary>{resources} in all namespaces</summary>
+    public static string TableStatusAllNamespaces(string resources) => Catalog.Format(nameof(TableStatusAllNamespaces), MessageArgument.Of(resources));
+
+    /// <summary>{resources} across the cluster</summary>
+    public static string TableStatusCluster(string resources) => Catalog.Format(nameof(TableStatusCluster), MessageArgument.Of(resources));
+
+    /// <summary>{resources} in {namespaceName}</summary>
+    public static string TableStatusInNamespace(string resources, string namespaceName) => Catalog.Format(nameof(TableStatusInNamespace), MessageArgument.Of(resources), MessageArgument.Of(namespaceName));
+
+    /// <summary>Live</summary>
+    public static string TableStatusLive => Catalog.Get(nameof(TableStatusLive));
+
+    /// <summary>Taints</summary>
+    public static string TaintsColumn => Catalog.Get(nameof(TaintsColumn));
+
+    /// <summary>The resource was replaced on the cluster. Select it again before you continue.</summary>
+    public static string TargetChangedError => Catalog.Get(nameof(TargetChangedError));
+
+    /// <summary>Pod terminal container</summary>
+    public static string TerminalContainerName => Catalog.Get(nameof(TerminalContainerName));
+
+    /// <summary>Terminal</summary>
+    public static string TerminalHeading => Catalog.Get(nameof(TerminalHeading));
+
+    /// <summary>Opens a terminal in this pod. Commands run in the selected container.</summary>
+    public static string TerminalHint => Catalog.Get(nameof(TerminalHint));
+
+    /// <summary>Timestamp unavailable</summary>
+    public static string TimestampUnavailable => Catalog.Get(nameof(TimestampUnavailable));
+
+    /// <summary>Show or hide Kubernetes navigator</summary>
+    public static string ToggleNavigatorName => Catalog.Get(nameof(ToggleNavigatorName));
+
+    /// <summary>Show or hide navigator</summary>
+    public static string ToggleNavigatorTooltip => Catalog.Get(nameof(ToggleNavigatorTooltip));
+
+    /// <summary>The cluster is busy and asked Asura to slow down. Wait a moment, then refresh.</summary>
+    public static string TooManyRequestsError => Catalog.Get(nameof(TooManyRequestsError));
+
+    /// <summary>The cluster didn’t accept the connection’s credentials. Sign in again with the cluster’s command-line tool where this workspace runs commands, then refresh.</summary>
+    public static string UnauthorizedError => Catalog.Get(nameof(UnauthorizedError));
+
+    /// <summary>Kubernetes is unavailable in this workspace execution environment.</summary>
+    public static string UnavailableInEnvironment => Catalog.Get(nameof(UnavailableInEnvironment));
+
+    /// <summary>Uncordon Node</summary>
+    public static string UncordonNodeButton => Catalog.Get(nameof(UncordonNodeButton));
+
+    /// <summary>Uncordon {node}. Server dry run succeeded.</summary>
+    public static string UncordonReviewed(string node) => Catalog.Format(nameof(UncordonReviewed), MessageArgument.Of(node));
+
+    /// <summary>This cluster or connection doesn’t support that action.</summary>
+    public static string UnsupportedError => Catalog.Get(nameof(UnsupportedError));
+
+    /// <summary>CPU {cpu} · Memory {memory}</summary>
+    public static string UsageLine(string cpu, string memory) => Catalog.Format(nameof(UsageLine), MessageArgument.Of(cpu), MessageArgument.Of(memory));
+
+    /// <summary>unavailable</summary>
+    public static string UsageValueUnavailable => Catalog.Get(nameof(UsageValueUnavailable));
+
+    /// <summary>Values YAML</summary>
+    public static string ValuesYamlLabel => Catalog.Get(nameof(ValuesYamlLabel));
+
+    /// <summary>Helm values YAML</summary>
+    public static string ValuesYamlName => Catalog.Get(nameof(ValuesYamlName));
+
+    /// <summary>Version</summary>
+    public static string VersionColumn => Catalog.Get(nameof(VersionColumn));
 }

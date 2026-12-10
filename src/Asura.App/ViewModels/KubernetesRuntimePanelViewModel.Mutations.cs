@@ -1,5 +1,6 @@
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -20,7 +21,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private string? _reviewedJson;
     private string _previewManifest = string.Empty;
     private KubernetesResourceReference? _reviewedResource;
-    private string _mutationStatus = "Edit YAML or JSON. Review the server dry run before applying.";
+    private string _mutationStatus = KubernetesText.MutationStatusInitial;
 
     public string PreviewManifest { get => _previewManifest; private set => SetProperty(ref _previewManifest, FormatManifestJson(value)); }
     public bool HasMutationPreview => PreviewManifest.Length > 0;
@@ -108,10 +109,10 @@ public sealed partial class KubernetesRuntimePanelViewModel
             if (_disposed || _inspection?.Reference != resource || SelectedResource?.Reference != resource) { return; }
             MutationStatus = result.Outcome switch
             {
-                KubernetesMutationOutcome.DryRun => "Server dry run succeeded. Apply sends these exact edits to this context.",
-                KubernetesMutationOutcome.Applied => "Changes applied.",
-                KubernetesMutationOutcome.OutcomeUnknown => "The connection ended after dispatch. Check the resource before making another change.",
-                _ => "The change wasn't dispatched. Review the error and retry.",
+                KubernetesMutationOutcome.DryRun => KubernetesText.MutationDryRunSucceeded,
+                KubernetesMutationOutcome.Applied => KubernetesText.MutationApplied,
+                KubernetesMutationOutcome.OutcomeUnknown => KubernetesText.MutationOutcomeUnknown,
+                _ => KubernetesText.MutationNotDispatched,
             };
             if (dryRun && result.Outcome == KubernetesMutationOutcome.DryRun)
             {
@@ -134,7 +135,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             }
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
-        catch (NotSupportedException) { Issue = "Editing manifests isn't available for this connection."; }
+        catch (NotSupportedException) { Issue = KubernetesText.ManifestEditingUnsupported; }
         catch (KubernetesRequestException exception)
         {
             _reviewedManifest = null;

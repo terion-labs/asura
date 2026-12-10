@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -61,7 +62,7 @@ internal sealed class UnavailableFilePanelClient : IFilePanelClient
         return ValueTask.FromResult(FilePanelResult<T>.Failure(new FilePanelError(
             FilePanelErrorCode.Offline,
             "file_session_unavailable",
-            "No hosted file-provider session is available for this panel.",
+            FilesText.NoHostedSession,
             Retryable: false)));
     }
 }

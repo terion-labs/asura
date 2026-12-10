@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -221,7 +222,7 @@ public sealed partial class MainWindow : IShellCommandPresentation, IApplication
     {
         if (ActiveTerminalSurface() is not { } terminal)
         {
-            ViewModel.SetError("The active panel is not a terminal.");
+            ViewModel.SetError(ShellText.ActivePanelNotTerminalShort);
             return;
         }
 

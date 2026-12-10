@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -30,7 +31,7 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
     {
         _panel = panel;
         _item = item;
-        Shell.Title = $"Submodule {item.Path}";
+        Shell.Title = GitText.SubmoduleDialogTitle(item.Path);
         PresentItem();
         Opened += async (_, _) => await ReloadAsync();
     }
@@ -43,13 +44,12 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
     private void PresentItem()
     {
         if (_item is not { } item) { return; }
-        StateLabel.Text = !item.IsInitialized ? "Not initialized" : item.IsDirty ? "Initialized · local changes present" : "Initialized · clean";
-        if (item.IsInitialized && !string.Equals(item.ExpectedRevision, item.CheckedOutRevision, StringComparison.Ordinal))
-        {
-            StateLabel.Text += " · checkout differs from recorded revision";
-        }
+        var moved = !string.Equals(item.ExpectedRevision, item.CheckedOutRevision, StringComparison.Ordinal);
+        StateLabel.Text = !item.IsInitialized ? GitText.SubmoduleStateNotInitialized
+            : item.IsDirty ? moved ? GitText.SubmoduleStateDirtyMoved : GitText.SubmoduleStateDirty
+            : moved ? GitText.SubmoduleStateCleanMoved : GitText.SubmoduleStateClean;
         ExpectedInput.Text = item.ExpectedRevision;
-        CheckoutInput.Text = item.CheckedOutRevision ?? "Not checked out";
+        CheckoutInput.Text = item.CheckedOutRevision ?? GitText.SubmoduleNotCheckedOut;
         RefreshItem.IsEnabled = !_busy;
         InitializeItem.IsEnabled = !_busy && !item.IsInitialized && _panel?.CanMutateRepository == true;
         UpdateItem.IsEnabled = !_busy && _panel?.CanMutateRepository == true;
@@ -63,8 +63,8 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
     private void PresentWells()
     {
         ChangesEmpty.Text = _comparisonRepository is null
-            ? "Choose Compare Recorded and Checkout from Actions to list the files that differ."
-            : "The recorded and checked-out revisions contain the same files.";
+            ? GitText.SubmoduleCompareHint
+            : GitText.SubmoduleSameFiles;
         ChangesEmpty.IsVisible = ChangesList.ItemCount == 0;
         PatchEmpty.IsVisible = string.IsNullOrEmpty(PatchInput.Text);
     }
@@ -80,7 +80,7 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
             if (_lifetime.IsCancellationRequested) { return; }
             if (result is GitResult<IReadOnlyList<GitSubmoduleItem>>.Failure failure) { ShowMessage(failure.Error.Message); return; }
             var refreshed = ((GitResult<IReadOnlyList<GitSubmoduleItem>>.Success)result).Value.FirstOrDefault(candidate => string.Equals(candidate.Path, item.Path, StringComparison.Ordinal));
-            if (refreshed is null) { ShowMessage("This submodule is no longer recorded in the repository."); return; }
+            if (refreshed is null) { ShowMessage(GitText.SubmoduleNoLongerRecorded); return; }
             _item = refreshed;
             _comparisonRepository = null;
             _patchGeneration++;
@@ -97,10 +97,10 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
             || !Enum.TryParse<GitSubmoduleAction>(tag, out var action)) { return; }
         if (!await new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = $"{tag} Submodule “{item.Path}”?",
-            Detail = "Recorded revision: " + item.ExpectedRevision,
-            Notice = item.IsDirty ? "This submodule has local edits. Git may refuse to move the checkout until they are saved." : "The action applies recursively to this submodule.",
-            ConfirmLabel = tag,
+            Heading = GitText.SubmoduleConfirmHeading(tag, item.Path),
+            Detail = GitText.SubmoduleRecordedRevisionDetail(item.ExpectedRevision),
+            Notice = item.IsDirty ? GitText.SubmoduleDirtyNotice : GitText.SubmoduleRecursiveNotice,
+            ConfirmLabel = GitText.SubmoduleAction(tag),
             // Git refuses to move a checkout over local edits, so nothing is lost.
             Intent = ConfirmationIntent.Confirm,
         }).ShowDialog<bool>(this)) { return; }
@@ -109,7 +109,7 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
         if (_lifetime.IsCancellationRequested) { return; }
         SetBusy(false);
         if (success) { await ReloadAsync(); }
-        else { ShowMessage(panel.IssueMessage ?? "The submodule action couldn’t finish. Refresh, then try again."); }
+        else { ShowMessage(panel.IssueMessage ?? GitText.SubmoduleActionFailed); }
     }
 
     private async void OnOpen(object? sender, RoutedEventArgs e)
@@ -148,7 +148,7 @@ public sealed partial class GitSubmoduleDialog : DialogWindow
             var changes = ((GitResult<GitComparison>.Success)comparison).Value.Changes;
             ChangesList.ItemsSource = changes.Select(change => new GitChangeItemViewModel(change)).ToArray();
             ChangesList.SelectedIndex = changes.Count > 0 ? 0 : -1;
-            ShowMessage(changes.Count == 0 ? "" : "Showing checked-out revision against recorded revision. Local uncommitted edits are shown in the opened submodule panel.");
+            ShowMessage(changes.Count == 0 ? "" : GitText.SubmoduleComparisonNote);
         }
         finally { if (!_lifetime.IsCancellationRequested) { SetBusy(false); } }
     }

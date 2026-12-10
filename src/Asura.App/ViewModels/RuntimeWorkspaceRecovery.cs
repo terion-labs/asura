@@ -134,6 +134,26 @@ internal static class RuntimeWorkspaceRecoveryCodec
             tab.HasChosenTitle,
             tab.HasChosenIcon);
 
+    /// <summary>
+    /// What recovery stores for a panel it can't restore: an English
+    /// identifier that restoring parses back into the panel's kind, never the
+    /// label on screen, which follows the language.
+    /// </summary>
+    private static string StoredKindLabel(PanelKind kind) => kind switch
+    {
+        PanelKind.Terminal => "Terminal",
+        PanelKind.Browser => "Browser",
+        PanelKind.FileViewer => "Files",
+        PanelKind.Statistics => "Statistics",
+        PanelKind.ProcessMonitor => "Processes",
+        PanelKind.Placeholder => "Choose",
+        PanelKind.DatabaseViewer => "Database",
+        PanelKind.Docker => "Docker",
+        PanelKind.Git => "Git",
+        PanelKind.Kubernetes => "Kubernetes",
+        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
+    };
+
     private static RuntimePanelRecoveryPayload CapturePanel(RuntimePanelViewModel panel)
     {
         var kind = panel switch
@@ -167,7 +187,7 @@ internal static class RuntimeWorkspaceRecoveryCodec
             panel.Id.Value,
             kind,
             panel.Title,
-            kind == RuntimePanelRecoveryKind.Unavailable ? panel.KindLabel : null,
+            kind == RuntimePanelRecoveryKind.Unavailable ? StoredKindLabel(panel.Kind) : null,
             terminal?.ConnectionId.Value
                 ?? browser?.ConnectionId.Value
                 ?? file?.ConnectionId.Value

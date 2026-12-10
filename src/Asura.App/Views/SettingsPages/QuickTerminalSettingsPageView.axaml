@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.SettingsPages.QuickTerminalSettingsPageView"
     x:DataType="vm:MainWindowViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
@@ -22,36 +23,36 @@
   <StackPanel Classes="SettingsPage">
     <!-- Every setting here applies as it changes; there is nothing to save. -->
     <components:SettingsPageHeader
-        Heading="Quick Terminal"
-        Description="A global drop-down terminal that stays one keystroke away. Configure where it appears and how it behaves." />
+        Heading="{x:Static v:TerminalText.QuickTerminal}"
+        Description="{x:Static v:TerminalText.QuickTerminalPageDescription}" />
 
     <controls:SettingsGroup
-        Heading="Activation"
-        Description="The shortcut that shows or hides Quick Terminal from any app."
+        Heading="{x:Static v:TerminalText.QuickTerminalActivationHeading}"
+        Description="{x:Static v:TerminalText.QuickTerminalActivationDescription}"
         ControlWidth="300">
       <!-- The shortcut is shown, not typed: Record… listens for the keys, so
            there is no notation to learn and no chord half typed on the way to
            the one meant. -->
-      <controls:SettingRow Label="Global shortcut">
+      <controls:SettingRow Label="{x:Static v:TerminalText.QuickTerminalGlobalShortcutLabel}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <Border
               VerticalAlignment="Center"
               Classes="Keycap"
-              AutomationProperties.Name="Quick Terminal global shortcut"
+              AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalGlobalShortcutName}"
               AutomationProperties.HelpText="{Binding QuickTerminalSettingsEditor.HotkeyText}">
             <TextBlock Text="{Binding QuickTerminalSettingsEditor.HotkeyText}" />
           </Border>
           <Button
               Classes="SecondaryButton"
               Click="OnRecordHotkeyClick"
-              Content="Record…"
-              AutomationProperties.Name="Record Quick Terminal global shortcut" />
+              Content="{x:Static v:TerminalText.RecordShortcut}"
+              AutomationProperties.Name="{x:Static v:TerminalText.RecordQuickTerminalShortcutName}" />
           <Button
               Classes="TextButton"
               Command="{Binding QuickTerminalSettingsEditor.UseDefaultHotkey}"
-              Content="Use Default"
+              Content="{x:Static v:TerminalText.UseDefaultShortcut}"
               IsEnabled="{Binding !QuickTerminalSettingsEditor.UsesDefaultHotkey}"
-              AutomationProperties.Name="Use the default Quick Terminal global shortcut" />
+              AutomationProperties.Name="{x:Static v:TerminalText.UseDefaultQuickTerminalShortcutName}" />
         </StackPanel>
       </controls:SettingRow>
       <controls:SettingsGroup.Footer>
@@ -89,16 +90,16 @@
     </controls:SettingsGroup>
 
     <controls:SettingsGroup
-        Heading="Display &amp; size"
-        Description="Choose which display receives the panel and how much of its working area it covers."
+        Heading="{x:Static v:TerminalText.QuickTerminalDisplayHeading}"
+        Description="{x:Static v:TerminalText.QuickTerminalDisplayDescription}"
         ControlWidth="280">
       <controls:SettingRow
-          Label="Show on display"
-          Description="Active window follows whichever app is in front, or Asura where that isn’t possible. Asura window follows Asura. Primary display always uses the main display.">
+          Label="{x:Static v:TerminalText.QuickTerminalShowOnDisplayLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalShowOnDisplayDescription}">
         <ComboBox
             ItemsSource="{Binding QuickTerminalSettingsEditor.MonitorOptions}"
             SelectedItem="{Binding QuickTerminalSettingsEditor.SelectedMonitorOption}"
-            AutomationProperties.Name="Quick Terminal display">
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalDisplayName}">
           <ComboBox.ItemTemplate>
             <DataTemplate>
               <TextBlock Text="{Binding DisplayName}" />
@@ -107,8 +108,8 @@
         </ComboBox>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Panel height"
-          Description="Percentage of the selected display's working area.">
+          Label="{x:Static v:TerminalText.QuickTerminalHeightLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalHeightDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <NumericUpDown
               Width="{controls:TextScaled 96}"
@@ -117,7 +118,7 @@
               Increment="1"
               FormatString="0"
               Value="{Binding QuickTerminalSettingsEditor.HeightPercent}"
-              AutomationProperties.Name="Quick Terminal panel height" />
+              AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalHeightName}" />
           <TextBlock
               VerticalAlignment="Center"
               Classes="Muted"
@@ -127,12 +128,12 @@
     </controls:SettingsGroup>
 
     <controls:SettingsGroup
-        Heading="Background"
-        Description="How much of the desktop shows through Quick Terminal."
+        Heading="{x:Static v:TerminalText.QuickTerminalBackgroundHeading}"
+        Description="{x:Static v:TerminalText.QuickTerminalBackgroundDescription}"
         ControlWidth="280">
       <controls:SettingRow
-          Label="Background opacity"
-          Description="Opacity of the terminal backdrop; text, cursor, and controls stay crisp.">
+          Label="{x:Static v:TerminalText.QuickTerminalOpacityLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalOpacityDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <NumericUpDown
               Width="{controls:TextScaled 96}"
@@ -141,7 +142,7 @@
               Maximum="100"
               Increment="1"
               Value="{Binding QuickTerminalSettingsEditor.OpacityPercent}"
-              AutomationProperties.Name="Quick Terminal background opacity" />
+              AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalOpacityName}" />
           <TextBlock
               VerticalAlignment="Center"
               Classes="Muted"
@@ -149,42 +150,42 @@
         </StackPanel>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Translucency"
-          Description="Whether the terminal sits on the platform's own material, so the desktop shows through it. The amount of blur is the platform's to decide.">
+          Label="{x:Static v:TerminalText.QuickTerminalTranslucencyLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalTranslucencyDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.IsTranslucent}"
-            AutomationProperties.Name="Quick Terminal translucency" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalTranslucencyName}" />
       </controls:SettingRow>
       <controls:SettingsGroup.Footer>
         <TextBlock
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="Some platforms expose only on/off blur, so Asura applies the stored radius at the nearest supported level."
+            Text="{x:Static v:TerminalText.QuickTerminalBlurNote}"
             TextWrapping="Wrap" />
       </controls:SettingsGroup.Footer>
     </controls:SettingsGroup>
 
     <controls:SettingsGroup
-        Heading="Motion &amp; behavior"
-        Description="Control how the panel enters, leaves, and retains its terminal session."
+        Heading="{x:Static v:TerminalText.QuickTerminalMotionHeading}"
+        Description="{x:Static v:TerminalText.QuickTerminalMotionDescription}"
         ControlWidth="280">
       <controls:SettingRow
-          Label="Animate the drop-down"
-          Description="Slide the panel in and out instead of snapping.">
+          Label="{x:Static v:TerminalText.QuickTerminalAnimateLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalAnimateDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.AnimateSlide}"
-            AutomationProperties.Name="Animate Quick Terminal" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalAnimateName}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Reduce motion"
-          Description="Disable slide animation even when animation is enabled.">
+          Label="{x:Static v:TerminalText.QuickTerminalReduceMotionLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalReduceMotionDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.ReduceMotion}"
-            AutomationProperties.Name="Reduce Quick Terminal motion" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalReduceMotionName}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Animation duration"
-          Description="Slide duration in milliseconds when motion is enabled.">
+          Label="{x:Static v:TerminalText.QuickTerminalAnimationDurationLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalAnimationDurationDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <NumericUpDown
               Width="{controls:TextScaled 96}"
@@ -192,40 +193,40 @@
               Maximum="1000"
               Increment="10"
               Value="{Binding QuickTerminalSettingsEditor.AnimationDurationMilliseconds}"
-              AutomationProperties.Name="Quick Terminal animation duration" />
+              AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalAnimationDurationName}" />
           <TextBlock
               VerticalAlignment="Center"
               Classes="Muted"
-              Text="ms" />
+              Text="{x:Static v:TerminalText.MillisecondsUnit}" />
         </StackPanel>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Hide on focus loss"
-          Description="Dismiss the panel when focus moves to another application.">
+          Label="{x:Static v:TerminalText.QuickTerminalHideOnFocusLossLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalHideOnFocusLossDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.HideOnFocusLoss}"
-            AutomationProperties.Name="Hide Quick Terminal on focus loss" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalHideOnFocusLossName}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Escape hides Quick Terminal"
-          Description="Dismiss the panel with Escape. When off, Escape reaches the program in the terminal, such as vim or less.">
+          Label="{x:Static v:TerminalText.QuickTerminalEscapeHides}"
+          Description="{x:Static v:TerminalText.QuickTerminalEscapeHidesDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.HideOnEscape}"
-            AutomationProperties.Name="Escape hides Quick Terminal" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalEscapeHides}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Keep terminal session"
-          Description="Retain the terminal and scrollback between openings. Turning this off starts a fresh shell next time.">
+          Label="{x:Static v:TerminalText.QuickTerminalKeepSessionLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalKeepSessionDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.RestoreLastSession}"
-            AutomationProperties.Name="Keep Quick Terminal session" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalKeepSessionName}" />
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Restore on start"
-          Description="Reopen Quick Terminal tabs and their connections when Asura starts, like main-window session restore.">
+          Label="{x:Static v:TerminalText.QuickTerminalRestoreOnStartLabel}"
+          Description="{x:Static v:TerminalText.QuickTerminalRestoreOnStartDescription}">
         <ToggleSwitch
             IsChecked="{Binding QuickTerminalSettingsEditor.RestoreOnStart}"
-            AutomationProperties.Name="Restore Quick Terminal on start" />
+            AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalRestoreOnStartName}" />
       </controls:SettingRow>
       <controls:SettingsGroup.Footer>
         <TextBlock

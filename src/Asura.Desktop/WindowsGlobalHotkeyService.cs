@@ -3,6 +3,7 @@ using System.Diagnostics;
 using System.Runtime.InteropServices;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Desktop;
 
@@ -81,7 +82,7 @@ internal sealed class WindowsGlobalHotkeyService : IGlobalHotkeyService
                 return Failure(
                     GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                     "global_hotkey_invalid_gesture",
-                    "Windows can't use this shortcut as a global shortcut. Choose another one.");
+                    TerminalText.ShortcutWindowsNotGlobal);
             }
 
             WindowsHotkeyNativeResult nativeResult;
@@ -269,11 +270,11 @@ internal sealed class WindowsGlobalHotkeyService : IGlobalHotkeyService
             ErrorHotkeyAlreadyRegistered => Failure(
                 GlobalHotkeyRegistrationErrorCode.Conflict,
                 "global_hotkey_conflict",
-                "Another app already uses this shortcut."),
+                TerminalText.ShortcutInUse),
             ErrorInvalidHotkey => Failure(
                 GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                 "global_hotkey_invalid_gesture",
-                "Windows didn't accept this shortcut. Choose another one."),
+                TerminalText.ShortcutWindowsRejected),
             _ => NativeFailure(errorCode),
         };
 
@@ -290,7 +291,7 @@ internal sealed class WindowsGlobalHotkeyService : IGlobalHotkeyService
         return Failure(
             GlobalHotkeyRegistrationErrorCode.NativeFailure,
             "global_hotkey_native_failure",
-            "Windows didn't accept this shortcut. Try again, or choose another one.");
+            TerminalText.ShortcutWindowsRejectedRetry);
     }
 
     private static GlobalHotkeyRegistrationResult Failure(

@@ -2,6 +2,7 @@ using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia;
 using Avalonia.Controls;
@@ -220,7 +221,7 @@ public sealed partial class GitRuntimePanelView : UserControl
         // repository over SSH lives where the system panel cannot see, so
         // Asura's own picker browses the connection's target instead.
         var path = SystemFolderPicker(window) is { } storage && viewModel.UsesSystemFolderPicker
-            ? await PickLocalFolderAsync(storage, "Open Repository", viewModel.RepositoryPathInput)
+            ? await PickLocalFolderAsync(storage, GitText.OpenRepositoryPickerTitle, viewModel.RepositoryPathInput)
             : await new GitRepositoryPickerDialog(viewModel.CreateRepositoryPicker())
                 .ShowDialog<string?>(window);
         if (path is not null)
@@ -519,7 +520,7 @@ public sealed partial class GitRuntimePanelView : UserControl
             // branch, which is what Git needs.
             var location = await PickLocalFolderAsync(
                 storage,
-                $"Choose a Folder for “{item.Name}”",
+                GitText.WorktreeChooseFolderForBranchTitle(item.Name),
                 Path.GetDirectoryName(viewModel.RepositoryRoot.TrimEnd('/')));
             path = location is null ? null : WorktreeDestination(location, folderName);
         }
@@ -527,10 +528,10 @@ public sealed partial class GitRuntimePanelView : UserControl
         {
             var prefill = $"{viewModel.RepositoryRoot.TrimEnd('/')}-{item.Name.Replace('/', '-')}";
             path = await new FileNameDialog(
-                    "Check Out as Worktree",
-                    "Create Worktree",
+                    GitText.CheckoutWorktreeTitle,
+                    GitText.CheckoutWorktreeAction,
                     prefill,
-                    $"“{item.Name}” is checked out into a new linked worktree at this path.")
+                    GitText.CheckoutWorktreeDescription(item.Name))
                 .ShowDialog<string?>(window);
         }
 
@@ -559,7 +560,7 @@ public sealed partial class GitRuntimePanelView : UserControl
         {
             var location = await PickLocalFolderAsync(
                 storage,
-                "Choose a Folder for the Worktree",
+                GitText.WorktreeChooseFolderTitle,
                 Path.GetDirectoryName(viewModel.RepositoryRoot.TrimEnd('/')));
             if (location is null)
             {
@@ -570,12 +571,12 @@ public sealed partial class GitRuntimePanelView : UserControl
         }
 
         var values = await ShowGitFormAsync(
-            "Add Worktree",
-            "Add Worktree",
-            "Git creates a linked worktree at this path and checks out the starting revision there.",
-            new GitWorkflowField("path", "Worktree path", path),
-            new GitWorkflowField("branch", "Starting branch or revision", "HEAD"),
-            new GitWorkflowField("new", "New branch name (optional)", Required: false));
+            GitText.AddWorktreeTitle,
+            GitText.AddWorktreeAction,
+            GitText.AddWorktreeDetail,
+            new GitWorkflowField("path", GitText.WorktreePathField, path),
+            new GitWorkflowField("branch", GitText.StartingBranchField, "HEAD"),
+            new GitWorkflowField("new", GitText.NewBranchNameField, Required: false));
         if (values is null)
         {
             return;
@@ -698,9 +699,9 @@ public sealed partial class GitRuntimePanelView : UserControl
         }
 
         var name = await new FileNameDialog(
-                "New Branch",
-                "Create Branch",
-                description: "The branch is created at HEAD and checked out. Git validates the name.")
+                GitText.NewBranchTitle,
+                GitText.CreateBranchAction,
+                description: GitText.NewBranchDescription)
             .ShowDialog<string?>(window);
         if (name is not null)
         {
@@ -719,10 +720,10 @@ public sealed partial class GitRuntimePanelView : UserControl
         }
 
         var name = await new FileNameDialog(
-                "Rename Branch",
-                "Rename",
+                GitText.RenameBranchTitle,
+                GitText.RenameBranchAction,
                 item.Name,
-                "Only the branch's own name changes; its upstream keeps pointing where it did.")
+                GitText.RenameBranchDescription)
             .ShowDialog<string?>(window);
         if (name is not null && !string.Equals(name, item.Name, StringComparison.Ordinal))
         {
@@ -765,7 +766,7 @@ public sealed partial class GitRuntimePanelView : UserControl
             return;
         }
 
-        var result = await new GitRemoteEditorDialog("Add Remote", "Add Remote")
+        var result = await new GitRemoteEditorDialog(GitText.AddRemoteTitle, GitText.AddRemoteAction)
             .ShowDialog<GitRemoteEditorResult?>(window);
         if (result is not null)
         {
@@ -787,7 +788,7 @@ public sealed partial class GitRuntimePanelView : UserControl
         var url = viewModel.Remotes
             .FirstOrDefault(remote => string.Equals(remote.Name, remoteName, StringComparison.Ordinal))
             ?.FetchUrl;
-        var result = await new GitRemoteEditorDialog("Edit Remote", "Save", remoteName, url)
+        var result = await new GitRemoteEditorDialog(GitText.EditRemoteTitle, CommonText.Save, remoteName, url)
             .ShowDialog<GitRemoteEditorResult?>(window);
         if (result is not null)
         {

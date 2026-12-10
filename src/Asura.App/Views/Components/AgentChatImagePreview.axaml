@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Asura.App.Views.Components.AgentChatImagePreview"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:components="using:Asura.App.Views.Components"
@@ -34,7 +35,7 @@
           <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
             <TextBlock x:Name="PreviewTitle" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
             <Button x:Name="ClosePreview" Grid.Column="1" Classes="IconButton" Click="OnClosePreviewClick"
-                ToolTip.Tip="Close image preview" AutomationProperties.Name="Close image preview">
+                ToolTip.Tip="{x:Static v:AgentText.CloseImagePreview}" AutomationProperties.Name="{x:Static v:AgentText.CloseImagePreview}">
               <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </Grid>

@@ -10,12 +10,633 @@ public static partial class BrowserText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Browser", typeof(BrowserText).Assembly);
 
+    /// <summary>The browser action was canceled.</summary>
+    public static string ActionCanceled => Catalog.Get(nameof(ActionCanceled));
+
+    /// <summary>The browser couldn’t finish that action.</summary>
+    public static string ActionFailed => Catalog.Get(nameof(ActionFailed));
+
+    /// <summary>The browser couldn’t finish that action. Try again.</summary>
+    public static string ActionFailedTryAgain => Catalog.Get(nameof(ActionFailedTryAgain));
+
+    /// <summary>The browser didn’t finish that action in time. Try again.</summary>
+    public static string ActionTimedOut => Catalog.Get(nameof(ActionTimedOut));
+
+    /// <summary>Browser actions</summary>
+    public static string ActionsMenu => Catalog.Get(nameof(ActionsMenu));
+
+    /// <summary>Browser address</summary>
+    public static string AddressName => Catalog.Get(nameof(AddressName));
+
+    /// <summary>Browser address suggestions</summary>
+    public static string AddressSuggestionsName => Catalog.Get(nameof(AddressSuggestionsName));
+
+    /// <summary>HTTP authentication added. The password is stored only in {store}.</summary>
+    public static string AuthenticationAdded(string store) => Catalog.Format(nameof(AuthenticationAdded), MessageArgument.Of(store));
+
+    /// <summary>HTTP authentication detached from this profile.</summary>
+    public static string AuthenticationDetached => Catalog.Get(nameof(AuthenticationDetached));
+
+    /// <summary>Enter a password before attaching HTTP authentication.</summary>
+    public static string AuthenticationPasswordRequired => Catalog.Get(nameof(AuthenticationPasswordRequired));
+
+    /// <summary>{max, plural, other {HTTP authentication passwords can't be longer than # UTF-8 bytes.}}</summary>
+    public static string AuthenticationPasswordTooLong(long max) => Catalog.Format(nameof(AuthenticationPasswordTooLong), MessageArgument.Of(max));
+
+    /// <summary>HTTP authentication port must be empty or a number from 1 to 65535.</summary>
+    public static string AuthenticationPortInvalid => Catalog.Get(nameof(AuthenticationPortInvalid));
+
+    /// <summary>Asura can’t save the sign-in with these values. Check the host, port, realm, and user name, then save again.</summary>
+    public static string AuthenticationRefused => Catalog.Get(nameof(AuthenticationRefused));
+
+    /// <summary>HTTP authentication was removed, but its password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</summary>
+    public static string AuthenticationRemovedSecretKept(string store) => Catalog.Format(nameof(AuthenticationRemovedSecretKept), MessageArgument.Of(store));
+
+    /// <summary>Select the network route authorized to use this password.</summary>
+    public static string AuthenticationRouteRequired => Catalog.Get(nameof(AuthenticationRouteRequired));
+
+    /// <summary>HTTP authentication updated. Open browser panels keep their pinned profile revision.</summary>
+    public static string AuthenticationUpdated => Catalog.Get(nameof(AuthenticationUpdated));
+
+    /// <summary>HTTP authentication was updated, but the previous password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</summary>
+    public static string AuthenticationUpdatedSecretKept(string store) => Catalog.Format(nameof(AuthenticationUpdatedSecretKept), MessageArgument.Of(store));
+
+    /// <summary>Browser automation is paused after an uncertain or disallowed action. The page has been preserved; open a new tab to continue automation.</summary>
+    public static string AutomationPausedNewTab => Catalog.Get(nameof(AutomationPausedNewTab));
+
     /// <summary>Basic</summary>
     public static string BrowserAuthenticationSchemeBasic => Catalog.Get(nameof(BrowserAuthenticationSchemeBasic));
 
     /// <summary>Digest</summary>
     public static string BrowserAuthenticationSchemeDigest => Catalog.Get(nameof(BrowserAuthenticationSchemeDigest));
 
+    /// <summary>The browser couldn’t start.</summary>
+    public static string BrowserCouldNotStart => Catalog.Get(nameof(BrowserCouldNotStart));
+
+    /// <summary>The browser state is unavailable.</summary>
+    public static string BrowserStateUnavailable => Catalog.Get(nameof(BrowserStateUnavailable));
+
+    /// <summary>The browser stopped.</summary>
+    public static string BrowserStopped => Catalog.Get(nameof(BrowserStopped));
+
+    /// <summary>The built-in profile has one encrypted browser session per workspace. Settings won't issue a broad cross-workspace clear.</summary>
+    public static string BuiltInProfilePerWorkspace => Catalog.Get(nameof(BuiltInProfilePerWorkspace));
+
+    /// <summary>The default browser profile must stay on and can't use saved credentials.</summary>
+    public static string CatalogDefaultProfileRules => Catalog.Get(nameof(CatalogDefaultProfileRules));
+
+    /// <summary>The default browser profile can't be deleted.</summary>
+    public static string CatalogDefaultProfileUndeletable => Catalog.Get(nameof(CatalogDefaultProfileUndeletable));
+
+    /// <summary>Asura doesn’t trust the certificate for {address}.</summary>
+    public static string CertificateRejectedBody(string address) => Catalog.Format(nameof(CertificateRejectedBody), MessageArgument.Of(address));
+
+    /// <summary>Certificate rejected</summary>
+    public static string CertificateRejectedTitle => Catalog.Get(nameof(CertificateRejectedTitle));
+
+    /// <summary>Select where to save {fileName}. The saved file is outside the encrypted browser profile.</summary>
+    public static string ChooseDownloadLocationBody(string fileName) => Catalog.Format(nameof(ChooseDownloadLocationBody), MessageArgument.Of(fileName));
+
+    /// <summary>Choose download location</summary>
+    public static string ChooseDownloadLocationTitle => Catalog.Get(nameof(ChooseDownloadLocationTitle));
+
+    /// <summary>The selected browser data categories were cleared from this exact profile revision.</summary>
+    public static string ClearCategoriesDone => Catalog.Get(nameof(ClearCategoriesDone));
+
+    /// <summary>Close browser tabs using this exact profile, then reset its saved web content.</summary>
+    public static string ClearCloseTabsFirst => Catalog.Get(nameof(ClearCloseTabsFirst));
+
+    /// <summary>Cookies were cleared from this exact browser profile revision.</summary>
+    public static string ClearCookiesDone => Catalog.Get(nameof(ClearCookiesDone));
+
+    /// <summary>Clearing browser data was canceled.</summary>
+    public static string ClearDataCanceled => Catalog.Get(nameof(ClearDataCanceled));
+
+    /// <summary>Saved browser data is kept while recovery is pending. Retry recovery before clearing it.</summary>
+    public static string ClearDataKeptWhileRecoveryPending => Catalog.Get(nameof(ClearDataKeptWhileRecoveryPending));
+
+    /// <summary>Clearing browser data isn’t available in this version of Asura.</summary>
+    public static string ClearDataUnavailable => Catalog.Get(nameof(ClearDataUnavailable));
+
+    /// <summary>The selected profile's encrypted browser state was deleted.</summary>
+    public static string ClearEncryptedStateDeleted => Catalog.Get(nameof(ClearEncryptedStateDeleted));
+
+    /// <summary>Clear browsing history</summary>
+    public static string ClearHistory => Catalog.Get(nameof(ClearHistory));
+
+    /// <summary>Browser data was cleared; clearing browsing history was canceled.</summary>
+    public static string ClearHistoryCanceled => Catalog.Get(nameof(ClearHistoryCanceled));
+
+    /// <summary>Browser data was cleared, but Asura couldn't clear the browsing history. Try clearing it again.</summary>
+    public static string ClearHistoryFailed => Catalog.Get(nameof(ClearHistoryFailed));
+
+    /// <summary>HTTP authentication was cleared from this exact browser profile revision.</summary>
+    public static string ClearHttpAuthenticationDone => Catalog.Get(nameof(ClearHttpAuthenticationDone));
+
+    /// <summary>This exact profile revision has no browser data.</summary>
+    public static string ClearNoData => Catalog.Get(nameof(ClearNoData));
+
+    /// <summary>The embedded browser did not confirm that profile data was cleared.</summary>
+    public static string ClearNotConfirmed => Catalog.Get(nameof(ClearNotConfirmed));
+
+    /// <summary>An open browser still owns another revision of this profile. Close it before clearing data.</summary>
+    public static string ClearOtherRevisionOpen => Catalog.Get(nameof(ClearOtherRevisionOpen));
+
+    /// <summary>Browser profile clearing was canceled.</summary>
+    public static string ClearProfileCanceled => Catalog.Get(nameof(ClearProfileCanceled));
+
+    /// <summary>The encrypted browser profile could not be opened for clearing.</summary>
+    public static string ClearProfileNotOpened => Catalog.Get(nameof(ClearProfileNotOpened));
+
+    /// <summary>The embedded browser could not clear this exact profile revision.</summary>
+    public static string ClearRevisionFailed => Catalog.Get(nameof(ClearRevisionFailed));
+
+    /// <summary>Close find in page</summary>
+    public static string CloseFindName => Catalog.Get(nameof(CloseFindName));
+
+    /// <summary>Close find</summary>
+    public static string CloseFindTooltip => Catalog.Get(nameof(CloseFindTooltip));
+
+    /// <summary>Close Browser panel</summary>
+    public static string ClosePanel => Catalog.Get(nameof(ClosePanel));
+
+    /// <summary>Browser connection failed</summary>
+    public static string ConnectionFailedTitle => Catalog.Get(nameof(ConnectionFailedTitle));
+
+    /// <summary>Copy Image Address</summary>
+    public static string ContextCopyImageAddress => Catalog.Get(nameof(ContextCopyImageAddress));
+
+    /// <summary>Copy Link Address</summary>
+    public static string ContextCopyLinkAddress => Catalog.Get(nameof(ContextCopyLinkAddress));
+
+    /// <summary>Developer Tools</summary>
+    public static string ContextDeveloperTools => Catalog.Get(nameof(ContextDeveloperTools));
+
+    /// <summary>Open Image in New Tab</summary>
+    public static string ContextOpenImageInNewTab => Catalog.Get(nameof(ContextOpenImageInNewTab));
+
+    /// <summary>Open Link in New Panel</summary>
+    public static string ContextOpenLinkInNewPanel => Catalog.Get(nameof(ContextOpenLinkInNewPanel));
+
+    /// <summary>Saved browser data is kept while the browser is unavailable. Use Retry browser to recover it.</summary>
+    public static string DataKeptWhileUnavailable => Catalog.Get(nameof(DataKeptWhileUnavailable));
+
+    /// <summary>Developer tools</summary>
+    public static string DevToolsTooltip => Catalog.Get(nameof(DevToolsTooltip));
+
+    /// <summary>Developer tools are unavailable until the browser is ready.</summary>
+    public static string DevToolsUnavailable => Catalog.Get(nameof(DevToolsUnavailable));
+
+    /// <summary>This page tried to interrupt the browser with a dialog.</summary>
+    public static string DialogBlockedBody => Catalog.Get(nameof(DialogBlockedBody));
+
+    /// <summary>Page dialog blocked</summary>
+    public static string DialogBlockedTitle => Catalog.Get(nameof(DialogBlockedTitle));
+
+    /// <summary>Dismiss browser event notice</summary>
+    public static string DismissEventNoticeName => Catalog.Get(nameof(DismissEventNoticeName));
+
+    /// <summary>The browser document changed after navigation was authorized.</summary>
+    public static string DocumentChangedAfterNavigation => Catalog.Get(nameof(DocumentChangedAfterNavigation));
+
+    /// <summary>No file was saved by this download.</summary>
+    public static string DownloadCanceledBody => Catalog.Get(nameof(DownloadCanceledBody));
+
+    /// <summary>Download canceled</summary>
+    public static string DownloadCanceledTitle => Catalog.Get(nameof(DownloadCanceledTitle));
+
+    /// <summary>The file was saved to the location you selected.</summary>
+    public static string DownloadCompleteBody => Catalog.Get(nameof(DownloadCompleteBody));
+
+    /// <summary>{fileName} was saved to the location you selected.</summary>
+    public static string DownloadCompleteNamedBody(string fileName) => Catalog.Format(nameof(DownloadCompleteNamedBody), MessageArgument.Of(fileName));
+
+    /// <summary>Download complete</summary>
+    public static string DownloadCompleteTitle => Catalog.Get(nameof(DownloadCompleteTitle));
+
+    /// <summary>Download progress</summary>
+    public static string DownloadProgressName => Catalog.Get(nameof(DownloadProgressName));
+
+    /// <summary>Received {received}.</summary>
+    public static string DownloadReceived(string received) => Catalog.Format(nameof(DownloadReceived), MessageArgument.Of(received));
+
+    /// <summary>Received {received} of {total}.</summary>
+    public static string DownloadReceivedOfTotal(string received, string total) => Catalog.Format(nameof(DownloadReceivedOfTotal), MessageArgument.Of(received), MessageArgument.Of(total));
+
+    /// <summary>Downloading {fileName}</summary>
+    public static string DownloadingTitle(string fileName) => Catalog.Format(nameof(DownloadingTitle), MessageArgument.Of(fileName));
+
+    /// <summary>Durable browser session data is encrypted between app runs.</summary>
+    public static string DurableDataEncrypted => Catalog.Get(nameof(DurableDataEncrypted));
+
+    /// <summary>The embedded browser engine failed.</summary>
+    public static string EngineFailed => Catalog.Get(nameof(EngineFailed));
+
+    /// <summary>Enter a complete HTTP or HTTPS address, such as https://example.com.</summary>
+    public static string EnterCompleteAddress => Catalog.Get(nameof(EnterCompleteAddress));
+
+    /// <summary>Browser event notice</summary>
+    public static string EventNoticeName => Catalog.Get(nameof(EventNoticeName));
+
+    /// <summary>Audio</summary>
+    public static string FileTypeAudio => Catalog.Get(nameof(FileTypeAudio));
+
+    /// <summary>Videos</summary>
+    public static string FileTypeVideos => Catalog.Get(nameof(FileTypeVideos));
+
+    /// <summary>Find in page</summary>
+    public static string FindInPage => Catalog.Get(nameof(FindInPage));
+
+    /// <summary>Find in page</summary>
+    public static string FindInPageWatermark => Catalog.Get(nameof(FindInPageWatermark));
+
+    /// <summary>{ordinal, number} of {count, number}</summary>
+    public static string FindMatchOrdinal(long ordinal, long count) => Catalog.Format(nameof(FindMatchOrdinal), MessageArgument.Of(ordinal), MessageArgument.Of(count));
+
+    /// <summary>No matches</summary>
+    public static string FindNoMatches => Catalog.Get(nameof(FindNoMatches));
+
+    /// <summary>Find result count</summary>
+    public static string FindResultCountName => Catalog.Get(nameof(FindResultCountName));
+
+    /// <summary>Searching…</summary>
+    public static string FindSearching => Catalog.Get(nameof(FindSearching));
+
+    /// <summary>Find text in page</summary>
+    public static string FindTextInPageName => Catalog.Get(nameof(FindTextInPageName));
+
+    /// <summary>Forward</summary>
+    public static string ForwardTooltip => Catalog.Get(nameof(ForwardTooltip));
+
+    /// <summary>Go back</summary>
+    public static string GoBackName => Catalog.Get(nameof(GoBackName));
+
+    /// <summary>Go forward</summary>
+    public static string GoForwardName => Catalog.Get(nameof(GoForwardName));
+
+    /// <summary>Asura couldn't clear the browsing history. Try again.</summary>
+    public static string HistoryClearFailed => Catalog.Get(nameof(HistoryClearFailed));
+
+    /// <summary>No next browser history entry is available.</summary>
+    public static string HistoryNoNext => Catalog.Get(nameof(HistoryNoNext));
+
+    /// <summary>No previous browser history entry is available.</summary>
+    public static string HistoryNoPrevious => Catalog.Get(nameof(HistoryNoPrevious));
+
+    /// <summary>Browsing history isn't available right now. Pages you visit aren't being saved to it.</summary>
+    public static string HistoryUnavailableNotSaving => Catalog.Get(nameof(HistoryUnavailableNotSaving));
+
+    /// <summary>Browsing history isn't available right now. Try again.</summary>
+    public static string HistoryUnavailableRetry => Catalog.Get(nameof(HistoryUnavailableRetry));
+
+    /// <summary>The browser cannot navigate before its native renderer is ready.</summary>
+    public static string NavigateNotReady => Catalog.Get(nameof(NavigateNotReady));
+
+    /// <summary>The browser did not report the completed top-level address.</summary>
+    public static string NavigationAddressMissing => Catalog.Get(nameof(NavigationAddressMissing));
+
+    /// <summary>The browser already has a top-level navigation in progress.</summary>
+    public static string NavigationAlreadyInProgress => Catalog.Get(nameof(NavigationAlreadyInProgress));
+
+    /// <summary>The page was blocked because its certificate could not be trusted.</summary>
+    public static string NavigationCertificateRejected => Catalog.Get(nameof(NavigationCertificateRejected));
+
+    /// <summary>The browser could not load the requested page.</summary>
+    public static string NavigationLoadFailed => Catalog.Get(nameof(NavigationLoadFailed));
+
+    /// <summary>The page is unavailable because the network connection could not be reached.</summary>
+    public static string NavigationNetworkUnavailable => Catalog.Get(nameof(NavigationNetworkUnavailable));
+
+    /// <summary>The browser blocked a top-level navigation outside the approved destination policy.</summary>
+    public static string NavigationPolicyBlocked => Catalog.Get(nameof(NavigationPolicyBlocked));
+
+    /// <summary>The page took too long to respond.</summary>
+    public static string NavigationTimedOut => Catalog.Get(nameof(NavigationTimedOut));
+
+    /// <summary>The browser blocked an unsupported top-level address.</summary>
+    public static string NavigationUnsupportedAddress => Catalog.Get(nameof(NavigationUnsupportedAddress));
+
+    /// <summary>Next find match</summary>
+    public static string NextFindMatchName => Catalog.Get(nameof(NextFindMatchName));
+
+    /// <summary>Next match</summary>
+    public static string NextMatchTooltip => Catalog.Get(nameof(NextMatchTooltip));
+
+    /// <summary>No saved or active web data for this profile.</summary>
+    public static string NoWebData => Catalog.Get(nameof(NoWebData));
+
+    /// <summary>Open browser developer tools</summary>
+    public static string OpenDevToolsName => Catalog.Get(nameof(OpenDevToolsName));
+
+    /// <summary>Open current page in system browser</summary>
+    public static string OpenInSystemBrowserName => Catalog.Get(nameof(OpenInSystemBrowserName));
+
+    /// <summary>Open in system browser for sign-in</summary>
+    public static string OpenInSystemBrowserTooltip => Catalog.Get(nameof(OpenInSystemBrowserTooltip));
+
+    /// <summary>The browser operation was canceled.</summary>
+    public static string OperationCanceled => Catalog.Get(nameof(OperationCanceled));
+
+    /// <summary>The page stopped unexpectedly and was restarted. Cookies and saved site data remain, but unsaved form input and other page state were lost.</summary>
+    public static string PageRestartedBody => Catalog.Get(nameof(PageRestartedBody));
+
+    /// <summary>Page restarted</summary>
+    public static string PageRestartedTitle => Catalog.Get(nameof(PageRestartedTitle));
+
+    /// <summary>The browser couldn’t restart the page. Unsaved page state was lost.</summary>
+    public static string PageStoppedBody => Catalog.Get(nameof(PageStoppedBody));
+
+    /// <summary>Page stopped</summary>
+    public static string PageStoppedTitle => Catalog.Get(nameof(PageStoppedTitle));
+
+    /// <summary>This browser panel closed. Open a new browser panel, then try again.</summary>
+    public static string PanelClosed => Catalog.Get(nameof(PanelClosed));
+
+    /// <summary>Browser: {status}</summary>
+    public static string PanelStatusDescription(string status) => Catalog.Format(nameof(PanelStatusDescription), MessageArgument.Of(status));
+
+    /// <summary>a browser permission</summary>
+    public static string PermissionAny => Catalog.Get(nameof(PermissionAny));
+
+    /// <summary>the camera</summary>
+    public static string PermissionCamera => Catalog.Get(nameof(PermissionCamera));
+
+    /// <summary>the clipboard</summary>
+    public static string PermissionClipboard => Catalog.Get(nameof(PermissionClipboard));
+
+    /// <summary>{origin} asked to use {permissions}. Asura didn’t allow it.</summary>
+    public static string PermissionDeniedBody(string origin, string permissions) => Catalog.Format(nameof(PermissionDeniedBody), MessageArgument.Of(origin), MessageArgument.Of(permissions));
+
+    /// <summary>Permission denied</summary>
+    public static string PermissionDeniedTitle => Catalog.Get(nameof(PermissionDeniedTitle));
+
+    /// <summary>a connected device</summary>
+    public static string PermissionDevice => Catalog.Get(nameof(PermissionDevice));
+
+    /// <summary>files on this computer</summary>
+    public static string PermissionFileSystem => Catalog.Get(nameof(PermissionFileSystem));
+
+    /// <summary>your location</summary>
+    public static string PermissionLocation => Catalog.Get(nameof(PermissionLocation));
+
+    /// <summary>the microphone</summary>
+    public static string PermissionMicrophone => Catalog.Get(nameof(PermissionMicrophone));
+
+    /// <summary>notifications</summary>
+    public static string PermissionNotifications => Catalog.Get(nameof(PermissionNotifications));
+
+    /// <summary>another browser feature</summary>
+    public static string PermissionOther => Catalog.Get(nameof(PermissionOther));
+
+    /// <summary>screen recording</summary>
+    public static string PermissionScreenCapture => Catalog.Get(nameof(PermissionScreenCapture));
+
+    /// <summary>site storage</summary>
+    public static string PermissionStorage => Catalog.Get(nameof(PermissionStorage));
+
+    /// <summary>Encrypted session, restored between runs</summary>
+    public static string PersistenceDurable => Catalog.Get(nameof(PersistenceDurable));
+
+    /// <summary>Private session, discarded when the panel closes</summary>
+    public static string PersistencePrivate => Catalog.Get(nameof(PersistencePrivate));
+
+    /// <summary>Unsupported policy</summary>
+    public static string PersistenceUnsupported => Catalog.Get(nameof(PersistenceUnsupported));
+
+    /// <summary>Profile: {profile}</summary>
+    public static string PinnedProfileLabel(string profile) => Catalog.Format(nameof(PinnedProfileLabel), MessageArgument.Of(profile));
+
+    /// <summary>Pinned browser profile</summary>
+    public static string PinnedProfileName => Catalog.Get(nameof(PinnedProfileName));
+
+    /// <summary>Close Pop-Up</summary>
+    public static string PopupClose => Catalog.Get(nameof(PopupClose));
+
+    /// <summary>Popup · {origin}</summary>
+    public static string PopupOrigin(string origin) => Catalog.Format(nameof(PopupOrigin), MessageArgument.Of(origin));
+
+    /// <summary>Previous find match</summary>
+    public static string PreviousFindMatchName => Catalog.Get(nameof(PreviousFindMatchName));
+
+    /// <summary>Previous match</summary>
+    public static string PreviousMatchTooltip => Catalog.Get(nameof(PreviousMatchTooltip));
+
+    /// <summary>Each private panel owns a different in-memory context. Close that panel to destroy its cookies, cache, and site data.</summary>
+    public static string PrivatePanelsOwnContext => Catalog.Get(nameof(PrivatePanelsOwnContext));
+
+    /// <summary>Private browser profile created. Its session is discarded when its panel closes.</summary>
+    public static string PrivateProfileCreated => Catalog.Get(nameof(PrivateProfileCreated));
+
+    /// <summary>The embedded browser process stopped unexpectedly.</summary>
+    public static string ProcessStoppedUnexpectedly => Catalog.Get(nameof(ProcessStoppedUnexpectedly));
+
+    /// <summary>Encrypted session restored between runs</summary>
+    public static string ProfileChoiceDurable => Catalog.Get(nameof(ProfileChoiceDurable));
+
+    /// <summary>Private to this new browser panel</summary>
+    public static string ProfileChoicePrivate => Catalog.Get(nameof(ProfileChoicePrivate));
+
+    /// <summary>Unsupported browser policy</summary>
+    public static string ProfileChoiceUnsupported => Catalog.Get(nameof(ProfileChoiceUnsupported));
+
+    /// <summary>Browser profile created. Its session will be restored from encrypted storage.</summary>
+    public static string ProfileCreated => Catalog.Get(nameof(ProfileCreated));
+
     /// <summary>{sessions, plural, one {# open browser session} other {# open browser sessions}}, {panels, plural, one {# panel using it} other {# panels using it}}, {bytes, plural, one {# encrypted byte} other {# encrypted bytes}} saved between runs.</summary>
     public static string ProfileDataState(long sessions, long panels, long bytes) => Catalog.Format(nameof(ProfileDataState), MessageArgument.Of(sessions), MessageArgument.Of(panels), MessageArgument.Of(bytes));
+
+    /// <summary>Browser profile metadata deleted. Open panels keep their pinned revision until they close.</summary>
+    public static string ProfileDeleted => Catalog.Get(nameof(ProfileDeleted));
+
+    /// <summary>The browser profile was deleted, but its old password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</summary>
+    public static string ProfileDeletedSecretKept(string store) => Catalog.Format(nameof(ProfileDeletedSecretKept), MessageArgument.Of(store));
+
+    /// <summary>Browser profile disabled. Open panels keep their pinned revision.</summary>
+    public static string ProfileDisabled => Catalog.Get(nameof(ProfileDisabled));
+
+    /// <summary>Browser profile enabled for new panels.</summary>
+    public static string ProfileEnabled => Catalog.Get(nameof(ProfileEnabled));
+
+    /// <summary>That browser profile no longer exists.</summary>
+    public static string ProfileGone => Catalog.Get(nameof(ProfileGone));
+
+    /// <summary>{profile} · Isolated workspace</summary>
+    public static string ProfileIsolatedWorkspace(string profile) => Catalog.Format(nameof(ProfileIsolatedWorkspace), MessageArgument.Of(profile));
+
+    /// <summary>{max, plural, other {Enter a profile name of up to # characters without line breaks, then create it again.}}</summary>
+    public static string ProfileNameInvalid(long max) => Catalog.Format(nameof(ProfileNameInvalid), MessageArgument.Of(max));
+
+    /// <summary>The browser profile “{name}” is turned off. Turn it on or choose another profile, then reopen this panel.</summary>
+    public static string ProfilePinDisabled(string name) => Catalog.Format(nameof(ProfilePinDisabled), MessageArgument.Of(name));
+
+    /// <summary>The selected browser profile no longer exists. Choose another profile in Browser settings, then reopen this panel.</summary>
+    public static string ProfilePinMissing => Catalog.Get(nameof(ProfilePinMissing));
+
+    /// <summary>The embedded browser renderer is recovering from a timed-out document snapshot.</summary>
+    public static string RecoveringFromSnapshot => Catalog.Get(nameof(RecoveringFromSnapshot));
+
+    /// <summary>The browser cannot reload before its native renderer is ready.</summary>
+    public static string ReloadNotReady => Catalog.Get(nameof(ReloadNotReady));
+
+    /// <summary>Reload Page</summary>
+    public static string ReloadPage => Catalog.Get(nameof(ReloadPage));
+
+    /// <summary>Reload page</summary>
+    public static string ReloadPageName => Catalog.Get(nameof(ReloadPageName));
+
+    /// <summary>Reload</summary>
+    public static string ReloadTooltip => Catalog.Get(nameof(ReloadTooltip));
+
+    /// <summary>The browser renderer is detached.</summary>
+    public static string RendererDetached => Catalog.Get(nameof(RendererDetached));
+
+    /// <summary>The browser renderer failed.</summary>
+    public static string RendererFailed => Catalog.Get(nameof(RendererFailed));
+
+    /// <summary>Restart Asura</summary>
+    public static string RestartAsura => Catalog.Get(nameof(RestartAsura));
+
+    /// <summary>Retrying…</summary>
+    public static string Retrying => Catalog.Get(nameof(Retrying));
+
+    /// <summary>Direct</summary>
+    public static string RouteDirect => Catalog.Get(nameof(RouteDirect));
+
+    /// <summary>SSH · {connection}</summary>
+    public static string RouteSsh(string connection) => Catalog.Format(nameof(RouteSsh), MessageArgument.Of(connection));
+
+    /// <summary>Workspace network · {route}</summary>
+    public static string RouteWorkspaceNetwork(string route) => Catalog.Format(nameof(RouteWorkspaceNetwork), MessageArgument.Of(route));
+
+    /// <summary>Run browser recovery action</summary>
+    public static string RunRecoveryActionName => Catalog.Get(nameof(RunRecoveryActionName));
+
+    /// <summary>The browser's sandbox helper isn't set up and this system doesn't allow unprivileged user namespaces. Make {path} owned by root with mode 4755, or allow user namespaces for Asura; the README's Linux section has both.</summary>
+    public static string SandboxHelperNotSetUp(string path) => Catalog.Format(nameof(SandboxHelperNotSetUp), MessageArgument.Of(path));
+
+    /// <summary>The browser needs unprivileged user namespaces, which this system doesn't allow. Install the .deb or .rpm package instead, or allow user namespaces for Asura; the README's Linux section has both.</summary>
+    public static string SandboxNoUserNamespaces => Catalog.Get(nameof(SandboxNoUserNamespaces));
+
+    /// <summary>The browser can't run while Asura runs as root. Start Asura as a regular user.</summary>
+    public static string SandboxRunningAsRoot => Catalog.Get(nameof(SandboxRunningAsRoot));
+
+    /// <summary>The browser session is closed.</summary>
+    public static string SessionClosed => Catalog.Get(nameof(SessionClosed));
+
+    /// <summary>Browser session status</summary>
+    public static string SessionStatusName => Catalog.Get(nameof(SessionStatusName));
+
+    /// <summary>Separate by Workspace</summary>
+    public static string SharingPerWorkspace => Catalog.Get(nameof(SharingPerWorkspace));
+
+    /// <summary>Legacy default panels keep a separate encrypted browser session for each workspace.</summary>
+    public static string SharingPerWorkspaceDescription => Catalog.Get(nameof(SharingPerWorkspaceDescription));
+
+    /// <summary>Shared Across Workspaces</summary>
+    public static string SharingShared => Catalog.Get(nameof(SharingShared));
+
+    /// <summary>Legacy default panels share one encrypted browser session.</summary>
+    public static string SharingSharedDescription => Catalog.Get(nameof(SharingSharedDescription));
+
+    /// <summary>This browser can't use a SOCKS proxy. Choose another route.</summary>
+    public static string SocksProxyUnsupported => Catalog.Get(nameof(SocksProxyUnsupported));
+
+    /// <summary>Asura couldn’t start the browser on this connection. Try again, or choose another connection from the connection menu.</summary>
+    public static string StartFailed => Catalog.Get(nameof(StartFailed));
+
+    /// <summary>The browser didn’t start in time. Try again, or choose another connection from the connection menu.</summary>
+    public static string StartTimedOut => Catalog.Get(nameof(StartTimedOut));
+
+    /// <summary>Starting the browser…</summary>
+    public static string StartingBrowser => Catalog.Get(nameof(StartingBrowser));
+
+    /// <summary>The browser is closing.</summary>
+    public static string StartupClosing => Catalog.Get(nameof(StartupClosing));
+
+    /// <summary>The browser could not start.</summary>
+    public static string StartupCouldNotStart => Catalog.Get(nameof(StartupCouldNotStart));
+
+    /// <summary>The browser could not start. You can use the other tools and restart Asura to try the browser again.</summary>
+    public static string StartupCouldNotStartRestart => Catalog.Get(nameof(StartupCouldNotStartRestart));
+
+    /// <summary>Browser startup failed</summary>
+    public static string StartupFailedTitle => Catalog.Get(nameof(StartupFailedTitle));
+
+    /// <summary>Browser profile recovery has not finished.</summary>
+    public static string StartupProfileRecoveryUnfinished => Catalog.Get(nameof(StartupProfileRecoveryUnfinished));
+
+    /// <summary>Saved browser data is unavailable.</summary>
+    public static string StartupSavedDataUnavailable => Catalog.Get(nameof(StartupSavedDataUnavailable));
+
+    /// <summary>Saved browser sessions need recovery. Retry the browser when this workspace has finished opening.</summary>
+    public static string StartupSessionsNeedRecovery => Catalog.Get(nameof(StartupSessionsNeedRecovery));
+
+    /// <summary>The browser is starting. Try opening this panel again.</summary>
+    public static string StartupStarting => Catalog.Get(nameof(StartupStarting));
+
+    /// <summary>The browser is still unavailable. You can use the other tools and try again.</summary>
+    public static string StartupStillUnavailable => Catalog.Get(nameof(StartupStillUnavailable));
+
+    /// <summary>The browser is unavailable. You can use the other tools and retry after checking available disk space.</summary>
+    public static string StartupUnavailableRetry => Catalog.Get(nameof(StartupUnavailableRetry));
+
+    /// <summary>Saved website data could not be restored. You may need to sign in again.</summary>
+    public static string StartupWebsiteDataNotRestored => Catalog.Get(nameof(StartupWebsiteDataNotRestored));
+
+    /// <summary>Blocked</summary>
+    public static string StatusBlocked => Catalog.Get(nameof(StatusBlocked));
+
+    /// <summary>Failed</summary>
+    public static string StatusFailed => Catalog.Get(nameof(StatusFailed));
+
+    /// <summary>Offline</summary>
+    public static string StatusOffline => Catalog.Get(nameof(StatusOffline));
+
+    /// <summary>Process stopped</summary>
+    public static string StatusProcessStopped => Catalog.Get(nameof(StatusProcessStopped));
+
+    /// <summary>Starting</summary>
+    public static string StatusStarting => Catalog.Get(nameof(StatusStarting));
+
+    /// <summary>Stopped</summary>
+    public static string StatusStopped => Catalog.Get(nameof(StatusStopped));
+
+    /// <summary>Timed out</summary>
+    public static string StatusTimedOut => Catalog.Get(nameof(StatusTimedOut));
+
+    /// <summary>Waiting</summary>
+    public static string StatusWaiting => Catalog.Get(nameof(StatusWaiting));
+
+    /// <summary>Stop loading page</summary>
+    public static string StopLoadingPageName => Catalog.Get(nameof(StopLoadingPageName));
+
+    /// <summary>Stop loading</summary>
+    public static string StopLoadingTooltip => Catalog.Get(nameof(StopLoadingTooltip));
+
+    /// <summary>The browser cannot stop before its native renderer is ready.</summary>
+    public static string StopNotReady => Catalog.Get(nameof(StopNotReady));
+
+    /// <summary>The embedded browser surface was disposed before navigation completed.</summary>
+    public static string SurfaceDisposedBeforeNavigation => Catalog.Get(nameof(SurfaceDisposedBeforeNavigation));
+
+    /// <summary>Embedded Chromium content for the active browser panel.</summary>
+    public static string SurfaceHelpText => Catalog.Get(nameof(SurfaceHelpText));
+
+    /// <summary>The system browser couldn’t be opened.</summary>
+    public static string SystemBrowserFailed => Catalog.Get(nameof(SystemBrowserFailed));
+
+    /// <summary>Navigate this panel to an HTTP or HTTPS page before opening it in the system browser.</summary>
+    public static string SystemBrowserNeedsWebPage => Catalog.Get(nameof(SystemBrowserNeedsWebPage));
+
+    /// <summary>Browser unavailable</summary>
+    public static string UnavailableHeading => Catalog.Get(nameof(UnavailableHeading));
+
+    /// <summary>Waiting for the browser to start…</summary>
+    public static string WaitingForBrowserStart => Catalog.Get(nameof(WaitingForBrowserStart));
+
+    /// <summary>Web content for this browser panel.</summary>
+    public static string WebBrowserHelp => Catalog.Get(nameof(WebBrowserHelp));
+
+    /// <summary>Web browser</summary>
+    public static string WebBrowserName => Catalog.Get(nameof(WebBrowserName));
 }

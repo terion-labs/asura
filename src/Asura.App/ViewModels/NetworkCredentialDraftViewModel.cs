@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -82,19 +83,19 @@ public sealed class NetworkCredentialDraftViewModel : ObservableObject
 
     public string Title => SelectedTarget?.Target switch
     {
-        NetworkCredentialTarget.ProxyPassword => "Add Proxy Password",
-        NetworkCredentialTarget.WireGuardConfiguration => "Add WireGuard Configuration",
-        NetworkCredentialTarget.OpenVpnConfiguration => "Add OpenVPN Profile",
-        NetworkCredentialTarget.OpenVpnPassword => "Add OpenVPN Password",
-        NetworkCredentialTarget.AnyConnectPassword => "Add AnyConnect Password",
-        NetworkCredentialTarget.AnyConnectClientCertificate => "Add Client Certificate",
-        NetworkCredentialTarget.TailscaleAuthKey => "Add Tailscale Auth Key",
-        _ => "Add Credential",
+        NetworkCredentialTarget.ProxyPassword => ConnectionsText.AddProxyPasswordTitle,
+        NetworkCredentialTarget.WireGuardConfiguration => ConnectionsText.AddWireGuardConfigurationTitle,
+        NetworkCredentialTarget.OpenVpnConfiguration => ConnectionsText.AddOpenVpnProfileTitle,
+        NetworkCredentialTarget.OpenVpnPassword => ConnectionsText.AddOpenVpnPasswordTitle,
+        NetworkCredentialTarget.AnyConnectPassword => ConnectionsText.AddAnyConnectPasswordTitle,
+        NetworkCredentialTarget.AnyConnectClientCertificate => ConnectionsText.AddClientCertificateTitle,
+        NetworkCredentialTarget.TailscaleAuthKey => ConnectionsText.AddTailscaleAuthKeyTitle,
+        _ => ConnectionsText.AddCredentialTitle,
     };
 
     public string ValueLabel => SelectedTarget is { } target
         ? target.DisplayName
-        : "Secret value";
+        : ConnectionsText.CredentialDraftSecretValueLabel;
 
     public void SetConnectionKind(NetworkConnectionKind kind)
     {
@@ -121,25 +122,25 @@ public sealed class NetworkCredentialDraftViewModel : ObservableObject
         {
             NetworkConnectionKind.Proxy =>
             [
-                new(NetworkCredentialTarget.ProxyPassword, "Proxy password", SecretKind.Password),
+                new(NetworkCredentialTarget.ProxyPassword, ConnectionsText.CredentialTargetProxyPassword, SecretKind.Password),
         ],
             NetworkConnectionKind.WireGuard =>
             [
-                new(NetworkCredentialTarget.WireGuardConfiguration, "WireGuard configuration", SecretKind.Other),
+                new(NetworkCredentialTarget.WireGuardConfiguration, ConnectionsText.CredentialTargetWireGuardConfiguration, SecretKind.Other),
         ],
             NetworkConnectionKind.OpenVpn =>
             [
-                new(NetworkCredentialTarget.OpenVpnConfiguration, "OpenVPN profile", SecretKind.Other),
-                new(NetworkCredentialTarget.OpenVpnPassword, "OpenVPN password", SecretKind.Password),
+                new(NetworkCredentialTarget.OpenVpnConfiguration, ConnectionsText.CredentialTargetOpenVpnProfile, SecretKind.Other),
+                new(NetworkCredentialTarget.OpenVpnPassword, ConnectionsText.CredentialTargetOpenVpnPassword, SecretKind.Password),
         ],
             NetworkConnectionKind.AnyConnect =>
             [
-                new(NetworkCredentialTarget.AnyConnectPassword, "AnyConnect password", SecretKind.Password),
-            new(NetworkCredentialTarget.AnyConnectClientCertificate, "Client certificate", SecretKind.Certificate),
+                new(NetworkCredentialTarget.AnyConnectPassword, ConnectionsText.CredentialTargetAnyConnectPassword, SecretKind.Password),
+            new(NetworkCredentialTarget.AnyConnectClientCertificate, ConnectionsText.AnyConnectClientCertificateLabel, SecretKind.Certificate),
         ],
             NetworkConnectionKind.Tailscale =>
             [
-                new(NetworkCredentialTarget.TailscaleAuthKey, "Tailscale auth key", SecretKind.ApiKey),
+                new(NetworkCredentialTarget.TailscaleAuthKey, ConnectionsText.CredentialTargetTailscaleAuthKey, SecretKind.ApiKey),
         ],
             _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
         };

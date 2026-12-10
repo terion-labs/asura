@@ -1,3 +1,5 @@
+using System.Globalization;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -19,7 +21,7 @@ public sealed partial class GitRuntimePanelViewModel
     }
     public bool HasPendingGitFlowFinish => PendingGitFlowFinish is not null;
     public string GitFlowPendingLabel => PendingGitFlowFinish is { } pending
-        ? $"Git Flow finish · {pending.Request.Kind} {pending.Request.Name} · {pending.CompletedSteps}/{pending.TotalSteps} steps complete" : "";
+        ? GitText.GitFlowPendingLabel(pending.Request.Kind.ToString(), pending.Request.Name, pending.CompletedSteps.ToString(CultureInfo.InvariantCulture), pending.TotalSteps.ToString(CultureInfo.InvariantCulture), pending.Request.Kind.ToString()) : "";
 
     public Task<GitResult<IReadOnlyList<GitLfsLock>>> ReadLfsLocksAsync(string? remote, CancellationToken cancellationToken = default) =>
         ReadSpecialistAsync((repository, token) => _client.ReadLfsLocksAsync(repository, remote, token), cancellationToken);
@@ -64,7 +66,7 @@ public sealed partial class GitRuntimePanelViewModel
     {
         if (_disposed || _repository is not { } repository)
         {
-            return new GitResult<T>.Failure(new GitError(GitErrorCode.Cancelled, "The repository is no longer open.", Retryable: false));
+            return new GitResult<T>.Failure(new GitError(GitErrorCode.Cancelled, GitText.SpecialistRepositoryClosed, Retryable: false));
         }
         using var cancellation = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token, cancellationToken);
         try
@@ -72,13 +74,13 @@ public sealed partial class GitRuntimePanelViewModel
             var result = await read(repository, cancellation.Token);
             if (_disposed || cancellation.IsCancellationRequested || !ReferenceEquals(repository, _repository))
             {
-                return new GitResult<T>.Failure(new GitError(GitErrorCode.Cancelled, "The repository changed while loading. Refresh this view.", Retryable: false));
+                return new GitResult<T>.Failure(new GitError(GitErrorCode.Cancelled, GitText.SpecialistRepositoryChanged, Retryable: false));
             }
             return result;
         }
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested)
         {
-            return new GitResult<T>.Failure(new GitError(GitErrorCode.Cancelled, "Loading canceled.", Retryable: false));
+            return new GitResult<T>.Failure(new GitError(GitErrorCode.Cancelled, GitText.SpecialistLoadingCanceled, Retryable: false));
         }
         catch (ArgumentException exception)
         {

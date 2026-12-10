@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -82,8 +83,6 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
     // wait minutes for a browser sign-in: it cancels that attempt.
     public bool CanToggle => _session is not null && HasConnections;
 
-    public string ToggleAction => IsNetworkingEnabled ? "Turn off" : "Connect";
-
     /// <summary>
     /// A connection waits for a browser sign-in. After switching accounts on
     /// the page, the person can open the same sign-in again without starting
@@ -93,17 +92,17 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
 
     /// <summary>What the title bar names: the route, or the absence of one.</summary>
     public string RouteLabel => _snapshot.State == WorkspaceNetworkState.Direct
-        ? "Direct"
+        ? WorkspacesText.NetworkDirect
         : SelectedName;
 
     /// <summary>The state on its own, for the chip that colours it.</summary>
     public string StateLabel => _snapshot.State switch
     {
-        WorkspaceNetworkState.Direct => "Off",
-        WorkspaceNetworkState.Connecting => "Connecting",
-        WorkspaceNetworkState.Connected => "Connected",
-        WorkspaceNetworkState.Failed => "Failed",
-        WorkspaceNetworkState.Blocked => "Blocked",
+        WorkspaceNetworkState.Direct => CommonText.Off,
+        WorkspaceNetworkState.Connecting => WorkspacesText.NetworkStateConnecting,
+        WorkspaceNetworkState.Connected => WorkspacesText.NetworkStateConnected,
+        WorkspaceNetworkState.Failed => WorkspacesText.NetworkStateFailed,
+        WorkspaceNetworkState.Blocked => WorkspacesText.NetworkStateBlocked,
         _ => throw new ArgumentOutOfRangeException(nameof(_snapshot), _snapshot.State, null),
     };
 
@@ -129,11 +128,11 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
 
     public string CompactStatus => _snapshot.State switch
     {
-        WorkspaceNetworkState.Direct => "Direct",
-        WorkspaceNetworkState.Connecting => $"{SelectedName} · Connecting",
-        WorkspaceNetworkState.Connected => $"{SelectedName} · Connected",
-        WorkspaceNetworkState.Failed => $"{SelectedName} · Failed",
-        WorkspaceNetworkState.Blocked => "Traffic blocked",
+        WorkspaceNetworkState.Direct => WorkspacesText.NetworkDirect,
+        WorkspaceNetworkState.Connecting => WorkspacesText.NetworkCompactConnecting(SelectedName),
+        WorkspaceNetworkState.Connected => WorkspacesText.NetworkCompactConnected(SelectedName),
+        WorkspaceNetworkState.Failed => WorkspacesText.NetworkCompactFailed(SelectedName),
+        WorkspaceNetworkState.Blocked => WorkspacesText.NetworkCompactBlocked,
         _ => throw new ArgumentOutOfRangeException(nameof(_snapshot), _snapshot.State, null),
     };
 
@@ -149,29 +148,29 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
             return _snapshot.State switch
             {
                 WorkspaceNetworkState.Direct when _session is null && HasConnections =>
-                    "Workspace networking is unavailable in this build.",
+                    WorkspacesText.NetworkUnavailableInBuild,
                 WorkspaceNetworkState.Direct =>
-                    "No route is in use. Workspace traffic connects directly.",
-                WorkspaceNetworkState.Connecting => $"Connecting to {SelectedName}.",
+                    WorkspacesText.NetworkStatusDirect,
+                WorkspaceNetworkState.Connecting => WorkspacesText.NetworkConnectingTo(SelectedName),
                 WorkspaceNetworkState.Connected when _snapshot.RouteCapabilities is { } capabilities
                     && !capabilities.Protocols.HasFlag(WorkspaceIpProtocolCapabilities.Udp)
-                    => WithRouteNote($"Workspace TCP traffic and DNS use {SelectedName}. This route doesn't support other UDP traffic or ping."),
+                    => WithRouteNote(WorkspacesText.NetworkConnectedTcpDns(SelectedName)),
                 WorkspaceNetworkState.Connected when _snapshot.RouteCapabilities is { } capabilities
                     && !capabilities.Protocols.HasFlag(WorkspaceIpProtocolCapabilities.ControlMessages)
-                    => WithRouteNote($"Workspace TCP and UDP traffic use {SelectedName}. This route doesn't support ping or other IP protocols."),
-                WorkspaceNetworkState.Connected => WithRouteNote($"Workspace traffic uses {SelectedName}."),
+                    => WithRouteNote(WorkspacesText.NetworkConnectedTcpUdp(SelectedName)),
+                WorkspaceNetworkState.Connected => WithRouteNote(WorkspacesText.NetworkConnectedAll(SelectedName)),
                 WorkspaceNetworkState.Failed =>
-                    _snapshot.Error?.Message ?? "The route failed.",
+                    _snapshot.Error?.Message ?? WorkspacesText.NetworkRouteFailed,
                 WorkspaceNetworkState.Blocked when _snapshot.Error is { } error =>
-                    $"Workspace traffic is blocked. {error.Message}",
+                    WorkspacesText.NetworkBlockedBecause(error.Message),
                 WorkspaceNetworkState.Blocked =>
-                    "Workspace traffic is blocked.",
+                    WorkspacesText.NetworkBlocked,
                 _ => throw new ArgumentOutOfRangeException(nameof(_snapshot), _snapshot.State, null),
             };
         }
     }
 
-    public string AutomationLabel => $"Workspace network. {CompactStatus}. {StatusText}";
+    public string AutomationLabel => WorkspacesText.NetworkAutomationLabel(CompactStatus, StatusText);
 
     /// <summary>Opens the pending sign-in page again in the person's browser.</summary>
     public async Task<bool> ReopenSignInAsync(CancellationToken cancellationToken)
@@ -233,8 +232,8 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
             await ApplyUpdateAsync(
                     update,
                     update.Policy.IsEnabled
-                        ? $"Applying {NameOf(update.Policy.SelectedConnectionId!.Value)}."
-                        : "Switching to a direct connection.",
+                        ? WorkspacesText.NetworkApplying(NameOf(update.Policy.SelectedConnectionId!.Value))
+                        : WorkspacesText.NetworkSwitchingToDirect,
                     cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -342,7 +341,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
         RefreshSelection();
         await ApplyUpdateAsync(
                 update,
-                enabled ? $"Connecting to {NameOf(selected)}." : "Switching to a direct connection.",
+                enabled ? WorkspacesText.NetworkConnectingTo(NameOf(selected)) : WorkspacesText.NetworkSwitchingToDirect,
                 cancellationToken)
             .ConfigureAwait(false);
     }
@@ -468,7 +467,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
                     WorkspaceNetworkEgress.Blocked, _snapshot.SelectedConnectionId,
                     new NetworkConnectionError(NetworkConnectionErrorCode.RouteUnavailable,
                         "browser_auth_route_reset_failed",
-                        "Traffic stays blocked because Asura couldn't clear the browser's saved sign-in for the new route. Select the route again to retry.",
+                        WorkspacesText.NetworkBrowserSignInResetFailed,
                         retryable: true));
                 NotifyStatusChanged();
             }, _lifetime.Token);
@@ -495,7 +494,6 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
         OnPropertyChanged(nameof(IsConnecting));
         OnPropertyChanged(nameof(RouteSymbol));
         OnPropertyChanged(nameof(CanToggle));
-        OnPropertyChanged(nameof(ToggleAction));
         OnPropertyChanged(nameof(StatusText));
         OnPropertyChanged(nameof(AutomationLabel));
     }
@@ -512,7 +510,6 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
         OnPropertyChanged(nameof(IsDegraded));
         OnPropertyChanged(nameof(RouteSymbol));
         OnPropertyChanged(nameof(CanToggle));
-        OnPropertyChanged(nameof(ToggleAction));
         OnPropertyChanged(nameof(CanReopenSignIn));
         OnPropertyChanged(nameof(RouteLabel));
         OnPropertyChanged(nameof(StateLabel));
@@ -560,11 +557,11 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
 
     private string SelectedName => _snapshot.SelectedConnectionId is { } selected
         ? NameOf(selected)
-        : "Network";
+        : WorkspacesText.NetworkFallbackName;
 
     private string NameOf(NetworkConnectionId id) =>
         Connections.FirstOrDefault(connection => connection.Id == id)?.Name
-        ?? "route";
+        ?? WorkspacesText.RouteFallbackName;
 
     private static WorkspaceNetworkSnapshot UnavailableSnapshot(NetworkPolicy policy)
     {
@@ -576,7 +573,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
         var error = new NetworkConnectionError(
             NetworkConnectionErrorCode.RuntimeMissing,
             "workspace_network_runtime_missing",
-            "Workspace networking is unavailable in this build.",
+            WorkspacesText.NetworkUnavailableInBuild,
             retryable: false);
         return policy.KillSwitchEnabled
             ? new WorkspaceNetworkSnapshot(
@@ -593,7 +590,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
 
     private static string KindLabel(NetworkConnectionKind kind) => kind switch
     {
-        NetworkConnectionKind.Proxy => "Proxy",
+        NetworkConnectionKind.Proxy => WorkspacesText.RouteKindProxy,
         NetworkConnectionKind.WireGuard => "WireGuard",
         NetworkConnectionKind.OpenVpn => "OpenVPN",
         NetworkConnectionKind.AnyConnect => "AnyConnect",

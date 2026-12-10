@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Git;
 
 public sealed partial class GitRepositoryClient
@@ -27,7 +29,7 @@ public sealed partial class GitRepositoryClient
             if (string.Equals(branch, request.MainBranch, StringComparison.Ordinal)
                 || string.Equals(branch, request.DevelopBranch, StringComparison.Ordinal))
             {
-                return Failure<GitUnit>(GitErrorCode.CommandFailed, "A Git Flow topic branch must differ from the main and development branches.");
+                return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientFlowTopicBranchSame);
             }
         }
 
@@ -71,7 +73,7 @@ public sealed partial class GitRepositoryClient
                 request.Action == GitFlowAction.Publish ? NetworkTimeout : CommitTimeout).ConfigureAwait(false);
             if (result is GitResult<GitUnit>.Failure failure)
             {
-                return new GitResult<GitUnit>.Failure(failure.Error with { Message = $"Git Flow stopped after {completed} completed steps. {failure.Error.Message}" });
+                return new GitResult<GitUnit>.Failure(failure.Error with { Message = GitText.ClientFlowStopped(completed, failure.Error.Message) });
             }
 
             completed++;

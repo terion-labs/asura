@@ -154,7 +154,8 @@ public sealed record RedisKeyForm(
     bool CanRemoveEntries = false,
     bool HasWholeValue = false,
     string? EditLabel = null,
-    string? EntryIdentityLabel = null)
+    string? EntryIdentityLabel = null,
+    string? AddHeading = null)
 {
     public bool HasField => FieldLabel is not null;
 
@@ -197,8 +198,8 @@ public sealed record RedisKeyForm(
 
     /// <summary>What the entry form is, in the type's own terms.</summary>
     public string EntryFormHeading => HasWholeValue
-        ? IsJson ? "Document" : "Value"
-        : "Selected entry";
+        ? IsJson ? RedisText.EntryHeadingDocument : RedisText.EntryHeadingValue
+        : RedisText.EntryHeadingSelected;
 
     public bool EditsJson => CanEditEntry && IsJson;
 
@@ -213,50 +214,57 @@ public sealed record RedisKeyForm(
     /// The add form's heading, in sentence case and in the type's own terms.
     /// It used to repeat the button ("Add Fields") over the button itself.
     /// </summary>
-    public string AddFormHeading => EntriesLabel is { } entries
-        ? $"New {entries.ToLowerInvariant()}"
-        : FieldLabel is not null ? "New entry" : $"New {ValueLabel.ToLowerInvariant()}";
+    public string AddFormHeading => AddHeading ?? string.Empty;
 
     public static RedisKeyForm For(string type) => type switch
     {
         "hash" => new(
-            "Value", "Field", null, "Add Fields", true,
-            EntriesLabel: "Fields",
+            RedisText.FormValueLabel, RedisText.FormFieldLabel, null, RedisText.AddFields, true,
+            EntriesLabel: RedisText.EntriesFields,
             CanRemoveEntries: true,
-            EditLabel: "Save Field",
-            EntryIdentityLabel: "Field"),
+            EditLabel: RedisText.SaveField,
+            EntryIdentityLabel: RedisText.IdentityField,
+            AddHeading: RedisText.AddHeadingFields),
         "list" => new(
-            "Value", null, null, "Append", true,
-            EntriesLabel: "Values",
+            RedisText.FormValueLabel, null, null, RedisText.Append, true,
+            EntriesLabel: RedisText.EntriesValues,
             CanRemoveEntries: true,
-            EditLabel: "Save Value",
-            EntryIdentityLabel: "Position"),
+            EditLabel: RedisText.SaveValue,
+            EntryIdentityLabel: RedisText.IdentityPosition,
+            AddHeading: RedisText.AddHeadingValues),
         "set" => new(
-            "Member", null, null, "Add Members", false,
-            EntriesLabel: "Members",
+            RedisText.FormMemberLabel, null, null, RedisText.AddMembers, false,
+            EntriesLabel: RedisText.EntriesMembers,
             CanRemoveEntries: true,
-            EditLabel: "Replace Member",
-            EntryIdentityLabel: "Member"),
+            EditLabel: RedisText.ReplaceMember,
+            EntryIdentityLabel: RedisText.IdentityMember,
+            AddHeading: RedisText.AddHeadingMembers),
         "zset" => new(
-            "Member", null, "Score", "Add Members", false,
-            EntriesLabel: "Members",
+            RedisText.FormMemberLabel, null, RedisText.FormScoreLabel, RedisText.AddMembers, false,
+            EntriesLabel: RedisText.EntriesMembers,
             CanRemoveEntries: true,
-            EditLabel: "Save Member",
-            EntryIdentityLabel: "Member"),
+            EditLabel: RedisText.SaveMember,
+            EntryIdentityLabel: RedisText.IdentityMember,
+            AddHeading: RedisText.AddHeadingMembers),
         "stream" => new(
-            "Value", "Field", null, "Append Entry", true,
+            RedisText.FormValueLabel, RedisText.FormFieldLabel, null, RedisText.AppendEntry, true,
             CanRemoveEntries: true,
-            EntryIdentityLabel: "Entry"),
+            EntryIdentityLabel: RedisText.IdentityEntry,
+            AddHeading: RedisText.AddHeadingEntry),
         "json" => new(
-            "JSON", null, null, "Replace Document", true,
+            "JSON", null, null, RedisText.ReplaceDocument, true,
             IsJson: true,
             HasWholeValue: true,
-            EditLabel: "Replace Document"),
-        "timeseries" => new("Sample", null, null, "Add Sample", false),
+            EditLabel: RedisText.ReplaceDocument,
+            AddHeading: RedisText.AddHeadingJson),
+        "timeseries" => new(
+            RedisText.FormSampleLabel, null, null, RedisText.AddSample, false,
+            AddHeading: RedisText.AddHeadingSample),
         _ => new(
-            "Value", null, null, "Set Value", true,
+            RedisText.FormValueLabel, null, null, RedisText.SetValue, true,
             HasWholeValue: true,
-            EditLabel: "Set Value"),
+            EditLabel: RedisText.SetValue,
+            AddHeading: RedisText.AddHeadingValue),
     };
 }
 
@@ -316,7 +324,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     private bool _persistedConnection;
     private bool _isBusy;
     private RedisConnectionProblem _connectionProblem;
-    private string _statusText = "Disconnected";
+    private string _statusText = RedisText.StatusDisconnected;
     private string? _errorMessage;
     private string _scanPattern = string.Empty;
     private string _activeScanPattern = AllKeysPattern;
@@ -368,7 +376,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         string? sessionPassword = null,
         DatabaseRecoveryState? recovery = null,
         bool persistedConnection = true)
-        : base(id, PanelKind.DatabaseViewer, title, "Database")
+        : base(id, PanelKind.DatabaseViewer, title, DatabaseText.PanelKindLabel)
     {
         _time = timeProvider ?? TimeProvider.System;
         _sessions = sessions ?? throw new ArgumentNullException(nameof(sessions));
@@ -543,7 +551,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (SetProperty(ref _errorMessage, value))
             {
-                ReportError(value, "Redis error");
+                ReportError(value, RedisText.ErrorNoticeTitle);
                 OnPropertyChanged(nameof(HasError));
             }
         }
@@ -555,7 +563,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ServerFactsText => Facts is null
         ? "Redis"
-        : $"Redis {Facts.Version ?? "unknown"} · {Facts.Topology} · DB {Facts.SelectedDatabase}";
+        : RedisText.ServerFacts(Facts.Version ?? RedisText.UnknownVersion, Facts.Topology.ToString(), Facts.SelectedDatabase.ToString(CultureInfo.InvariantCulture));
 
     public bool SearchAvailable => Facts?.SearchAvailable == true;
 
@@ -574,7 +582,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
 
     public string? SavedConnectionName => _savedConnection?.Name;
 
-    public string ConnectionDisplayName => _savedConnection?.Name ?? (HasConnectionTarget ? "Redis" : "Select connection");
+    public string ConnectionDisplayName => _savedConnection?.Name ?? (HasConnectionTarget ? "Redis" : RedisText.SelectConnection);
 
     private bool UsesUnmodifiedSavedTarget => _savedConnection is { } saved && _persistedConnection
         && string.Equals(ConnectionString, saved.ConnectionString, StringComparison.Ordinal)
@@ -610,10 +618,10 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             {
                 if (!saved)
                 {
-                    ErrorMessage = $"Asura couldn't save the connection in {PlatformTerms.SecretStore}. The previously saved connection is unchanged.";
+                    ErrorMessage = RedisText.SaveConnectionFailed(PlatformTerms.SecretStore);
                     if (_recovery.CleanupIncomplete)
                     {
-                        ErrorMessage += " An unused recovery credential may need removal in Security & secrets.";
+                        ErrorMessage = RedisText.SaveConnectionFailedCleanup(PlatformTerms.SecretStore);
                     }
                 }
                 OnPropertyChanged(nameof(RecoveryTarget));
@@ -723,8 +731,8 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     }
 
     public string ScanProgressText => ScanComplete
-        ? $"Scan complete · {RedisText.KeyCount(Keys.Count)} loaded"
-        : $"{RedisText.KeyCount(Keys.Count)} loaded · live SCAN";
+        ? RedisText.ScanComplete(Keys.Count)
+        : RedisText.ScanLive(Keys.Count);
 
     public IReadOnlyList<string> NewKeyTypeOptions { get; } =
         ["string", "hash", "list", "set", "zset", "stream", "json", "timeseries"];
@@ -860,16 +868,16 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     /// <summary>What removing the pointed-at entry does, in the type's words.</summary>
     public string RemoveEntryLabel => SelectedKeyType switch
     {
-        "hash" => "Remove Field",
-        "stream" => "Remove Entry",
-        "set" or "zset" => "Remove Member",
-        _ => "Remove Value",
+        "hash" => RedisText.RemoveField,
+        "stream" => RedisText.RemoveEntry,
+        "set" or "zset" => RedisText.RemoveMember,
+        _ => RedisText.RemoveValue,
     };
 
     public string SelectedKeyType => _selectedSnapshot?.Summary.Type ?? string.Empty;
 
     public string SelectedKeyMetadata => _selectedSnapshot is null
-        ? "Select a key to inspect its value."
+        ? RedisText.SelectKeyHint
         : string.Join(
             " · ",
             _selectedSnapshot.Summary.Type,
@@ -915,7 +923,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     public string MutationValue { get => _mutationValue; set => SetProperty(ref _mutationValue, value ?? string.Empty); }
     public string MutationScore { get => _mutationScore; set => SetProperty(ref _mutationScore, value ?? string.Empty); }
     public string ExpirySeconds { get => _expirySeconds; set => SetProperty(ref _expirySeconds, value ?? string.Empty); }
-    public string DeleteKeyLabel => _deleteArmed ? "Confirm Delete" : "Delete Key";
+    public string DeleteKeyLabel => _deleteArmed ? RedisText.ConfirmDelete : RedisText.DeleteKey;
 
     /// <summary>
     /// Whether the delete action is one press from running. Quiet until then:
@@ -944,11 +952,11 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     /// </summary>
     public AsyncActionCommand ToggleConnectionCommand { get; }
 
-    public string ConnectionActionLabel => IsConnected ? "Disconnect" : "Connect";
+    public string ConnectionActionLabel => IsConnected ? RedisText.Disconnect : CommonText.Connect;
 
     public string ConnectionActionDescription => IsConnected
-        ? "Disconnect from Redis"
-        : "Connect to Redis";
+        ? RedisText.DisconnectDescription
+        : RedisText.ConnectDescription;
 
     /// <summary>
     /// The header's status mark: what the connection is doing, as a tone the
@@ -972,14 +980,14 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
 
     /// <summary>The same state in words, for the mark's tooltip and VoiceOver.</summary>
     public string ConnectionStatusLabel => IsConnected
-        ? $"Connected to {ConnectionDisplayName}"
+        ? RedisText.ConnectionStatusConnected(ConnectionDisplayName)
         : _connectionProblem switch
         {
-            RedisConnectionProblem.Failed => $"Couldn't connect to {ConnectionDisplayName}",
-            RedisConnectionProblem.PasswordRequired => $"{ConnectionDisplayName} needs a password",
-            _ when IsConnecting => $"Connecting to {ConnectionDisplayName}",
-            _ when HasConnectionTarget => "Not connected",
-            _ => "No connection",
+            RedisConnectionProblem.Failed => RedisText.ConnectionStatusFailed(ConnectionDisplayName),
+            RedisConnectionProblem.PasswordRequired => RedisText.ConnectionStatusPasswordRequired(ConnectionDisplayName),
+            _ when IsConnecting => RedisText.ConnectionStatusConnecting(ConnectionDisplayName),
+            _ when HasConnectionTarget => RedisText.ConnectionStatusNotConnected,
+            _ => RedisText.ConnectionStatusNone,
         };
 
     public AsyncActionCommand ScanCommand { get; }
@@ -1011,7 +1019,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         IsBusy = true;
         ErrorMessage = null;
         _connectionProblem = RedisConnectionProblem.None;
-        StatusText = "Connecting";
+        StatusText = RedisText.StatusConnecting;
         try
         {
             _latestResolvedRecoveryBinding = null;
@@ -1021,7 +1029,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             if (connectionString is null)
             {
                 _connectionProblem = RedisConnectionProblem.PasswordRequired;
-                StatusText = "Password required";
+                StatusText = RedisText.StatusPasswordRequired;
                 PasswordRequested?.Invoke(this, EventArgs.Empty);
                 return;
             }
@@ -1038,7 +1046,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             _session.MessageReceived += OnMessageReceived;
             Facts = _session.Facts;
             BuildDatabaseOptions();
-            StatusText = "Connected";
+            StatusText = RedisText.StatusConnected;
             OnConnectionChanged();
             await RestartScanCoreAsync(_lifetime.Token).ConfigureAwait(true);
             if (Facts.SearchAvailable)
@@ -1057,7 +1065,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         {
             ErrorMessage = null;
             _connectionProblem = RedisConnectionProblem.PasswordRequired;
-            StatusText = "Password required";
+            StatusText = RedisText.StatusPasswordRequired;
             await DisconnectCoreAsync().ConfigureAwait(true);
             PasswordRequested?.Invoke(this, EventArgs.Empty);
         }
@@ -1065,7 +1073,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         {
             ErrorMessage = RedisErrorText.ForConnection(exception);
             _connectionProblem = RedisConnectionProblem.Failed;
-            StatusText = "Connection failed";
+            StatusText = RedisText.StatusConnectionFailed;
             await DisconnectCoreAsync().ConfigureAwait(true);
         }
         finally
@@ -1278,7 +1286,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         await DisconnectCoreAsync().ConfigureAwait(true);
         InvalidateHostedSession();
         _connectionProblem = RedisConnectionProblem.None;
-        StatusText = "Disconnected";
+        StatusText = RedisText.StatusDisconnected;
         OnConnectionChanged();
     }
 
@@ -1306,7 +1314,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         var count = Facts?.LogicalDatabases == RedisLogicalDatabaseMode.DatabaseZeroOnly
             ? 1
             : Math.Clamp(Facts?.ConfiguredDatabaseCount ?? 16, 1, 256);
-        Databases = [.. Enumerable.Range(0, count).Select(index => new RedisDatabaseOption(index, $"DB {index}"))];
+        Databases = [.. Enumerable.Range(0, count).Select(index => new RedisDatabaseOption(index, RedisText.LogicalDatabaseOption(index.ToString(CultureInfo.InvariantCulture))))];
         _selectedDatabase = Databases.First(option => option.Index == (Facts?.SelectedDatabase ?? 0));
         OnPropertyChanged(nameof(Databases));
         OnPropertyChanged(nameof(SelectedDatabase));
@@ -1363,7 +1371,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         var name = NewKeyName.Trim();
         if (string.IsNullOrWhiteSpace(name))
         {
-            throw RedisErrorText.Curated(new ArgumentException("Enter a key name."));
+            throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterKeyName));
         }
 
         var key = new RedisKeyReference(name, Encoding.UTF8.GetBytes(name));
@@ -1388,13 +1396,13 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             case "timeseries":
                 if (!double.TryParse(NewKeyValue, NumberStyles.Float, CultureInfo.InvariantCulture, out var sample))
                 {
-                    throw RedisErrorText.Curated(new ArgumentException("Enter a valid time-series sample value."));
+                    throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterSampleValue));
                 }
 
                 await _session!.AddTimeSeriesSampleAsync(key, sample, token).ConfigureAwait(true);
                 break;
             default:
-                throw RedisErrorText.Curated(new ArgumentException("Asura can’t create a key of that type. Choose another type."));
+                throw RedisErrorText.Curated(new ArgumentException(RedisText.UnsupportedNewKeyType));
         }
 
         if (ParseExpiry(NewKeyExpirySeconds) is { } expiry)
@@ -1520,7 +1528,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             case "timeseries":
                 if (!double.TryParse(MutationValue, NumberStyles.Float, CultureInfo.InvariantCulture, out var sample))
                 {
-                    throw RedisErrorText.Curated(new ArgumentException("Enter a valid time-series sample value."));
+                    throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterSampleValue));
                 }
 
                 await _session.AddTimeSeriesSampleAsync(key, sample, token).ConfigureAwait(true);
@@ -1561,7 +1569,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             case "list" when entry is not null:
                 if (!long.TryParse(entry.Identity, NumberStyles.Integer, CultureInfo.InvariantCulture, out var index))
                 {
-                    throw RedisErrorText.Curated(new InvalidOperationException("A list element is addressed by its position."));
+                    throw RedisErrorText.Curated(new InvalidOperationException(RedisText.ListElementByPosition));
                 }
 
                 await _session.SetListValueAsync(key, index, EditValue, token).ConfigureAwait(true);
@@ -1577,7 +1585,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             case "zset" when entry is not null:
                 if (!double.TryParse(EditScore, NumberStyles.Float, CultureInfo.InvariantCulture, out var score))
                 {
-                    throw RedisErrorText.Curated(new ArgumentException("Enter a valid sorted-set score."));
+                    throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterSortedSetScore));
                 }
 
                 if (!string.Equals(entry.Value, EditValue, StringComparison.Ordinal))
@@ -1589,7 +1597,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
                 break;
             default:
                 throw RedisErrorText.Curated(new NotSupportedException(
-                    "This entry can’t be changed in place. Delete it and add it again."));
+                    RedisText.EntryNotEditable));
         }
 
         await ReadSelectedKeyCoreAsync(key, token).ConfigureAwait(true);
@@ -1653,7 +1661,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         if (outcome == RedisEntryRemovalOutcome.Stale)
         {
             throw RedisErrorText.Curated(new InvalidOperationException(
-                "The Redis entry changed after it was displayed. The value was refreshed without deleting it."));
+                RedisText.EntryChanged));
         }
     });
 
@@ -1738,8 +1746,8 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         }
 
         StatusText = result.Truncated
-            ? $"Search matched {result.Total}; showing first 200"
-            : $"Search matched {result.Total}";
+            ? RedisText.SearchMatchedTruncated(result.Total)
+            : RedisText.SearchMatched(result.Total);
     });
 
     private async Task RunAsync(Func<CancellationToken, Task> operation)
@@ -1791,7 +1799,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
         return double.TryParse(seconds, NumberStyles.Float, CultureInfo.InvariantCulture, out var parsed)
             && parsed > 0
                 ? TimeSpan.FromSeconds(parsed)
-                : throw RedisErrorText.Curated(new ArgumentException("Expiry must be a positive number of seconds."));
+                : throw RedisErrorText.Curated(new ArgumentException(RedisText.ExpiryNotPositive));
     }
 
     /// <summary>
@@ -1819,7 +1827,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
                 case "hash":
                     if (string.IsNullOrWhiteSpace(entry.Field))
                     {
-                        throw RedisErrorText.Curated(new ArgumentException("Enter a field name for every row."));
+                        throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterFieldNameEveryRow));
                     }
 
                     await _session!.SetHashFieldAsync(key, entry.Field, entry.Value, token)
@@ -1838,7 +1846,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
                             CultureInfo.InvariantCulture,
                             out var score))
                     {
-                        throw RedisErrorText.Curated(new ArgumentException("Enter a valid sorted-set score for every row."));
+                        throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterScoreEveryRow));
                     }
 
                     await _session!.AddSortedSetValueAsync(key, entry.Value, score, token)
@@ -1851,7 +1859,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
 
         if (written == 0)
         {
-            throw RedisErrorText.Curated(new ArgumentException("Enter at least one entry."));
+            throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterAtLeastOneEntry));
         }
     }
 
@@ -1859,7 +1867,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (string.IsNullOrWhiteSpace(MutationField))
         {
-            throw RedisErrorText.Curated(new ArgumentException("Enter a field name."));
+            throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterFieldName));
         }
     }
 
@@ -1867,7 +1875,7 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     {
         if (string.IsNullOrWhiteSpace(NewKeyField))
         {
-            throw RedisErrorText.Curated(new ArgumentException("Enter a field name for the new key."));
+            throw RedisErrorText.Curated(new ArgumentException(RedisText.EnterNewKeyFieldName));
         }
     }
 

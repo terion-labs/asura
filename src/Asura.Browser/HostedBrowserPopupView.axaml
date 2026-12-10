@@ -1,5 +1,6 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="using:Asura.Core.Vocabulary"
              x:Class="Asura.Browser.HostedBrowserPopupView">
   <Border Background="{DynamicResource ShellSurfaceOverlayBrush}"
           BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1"
@@ -7,9 +8,9 @@
     <DockPanel>
       <Border DockPanel.Dock="Top" Classes="PanelToolbar" Padding="8">
         <DockPanel>
-          <Button x:Name="CloseButton" DockPanel.Dock="Right" Content="Close Pop-Up" />
+          <Button x:Name="CloseButton" DockPanel.Dock="Right" Content="{x:Static v:BrowserText.PopupClose}" />
           <TextBlock x:Name="OriginText" VerticalAlignment="Center" Margin="0,0,8,0"
-                     Text="Popup · about:blank" TextTrimming="CharacterEllipsis" />
+                     TextTrimming="CharacterEllipsis" />
         </DockPanel>
       </Border>
       <ContentControl x:Name="BrowserContent" />

@@ -167,8 +167,8 @@ public sealed class ManagedTerminalSurface : Control
         AutomationProperties.SetName(this, TerminalAccessibleName(null, null));
         AutomationProperties.SetHelpText(
             this,
-            "The terminal's text is its value. New output is announced as it arrives. Enter copy mode to review output line by line with the arrow keys.");
-        AutomationProperties.SetItemStatus(this, "Starting terminal");
+            TerminalText.SurfaceHelp);
+        AutomationProperties.SetItemStatus(this, TerminalText.StartingTerminal);
         DragDrop.SetAllowDrop(this, true);
         AddHandler(DragDrop.DragOverEvent, OnFileDragOver);
         AddHandler(DragDrop.DropEvent, OnFileDrop);
@@ -854,7 +854,7 @@ public sealed class ManagedTerminalSurface : Control
             {
                 return await PublishCommandDispatchAsync(
                     TerminalCommandDispatchResult.UnsupportedSequence(
-                        "The shortcut timed out and couldn’t be passed to the terminal safely."));
+                        TerminalText.ShortcutTimedOut));
             }
 
             ClearCommandStatus();
@@ -1421,7 +1421,7 @@ public sealed class ManagedTerminalSurface : Control
         {
             return await PublishCommandDispatchAsync(
                 TerminalCommandDispatchResult.UnsupportedSequence(
-                    "The shortcut couldn’t be passed to the terminal safely."));
+                    TerminalText.ShortcutNotPassed));
         }
 
         return await PublishCommandDispatchAsync(TerminalCommandDispatchResult.PassedThrough());
@@ -1560,7 +1560,7 @@ public sealed class ManagedTerminalSurface : Control
             _isFindInFlight = false;
             _findResult = null;
             FindQuery = query;
-            FindStatusMessage = $"Find is limited to {TerminalFindInput.MaximumQueryLength:N0} characters.";
+            FindStatusMessage = TerminalText.FindQueryTooLong(TerminalFindInput.MaximumQueryLength);
             UpdateAutomationStatus();
             return null;
         }
@@ -1667,7 +1667,7 @@ public sealed class ManagedTerminalSurface : Control
     {
         if (_isFindInFlight)
         {
-            FindStatusMessage = "Searching…";
+            FindStatusMessage = TerminalText.FindSearching;
             return;
         }
 
@@ -1679,13 +1679,14 @@ public sealed class ManagedTerminalSurface : Control
 
         FindStatusMessage = _findResult switch
         {
-            null => "Find is unavailable for this terminal.",
+            null => TerminalText.FindUnavailable,
             { MatchCount: 0, IsScanTruncated: true } =>
-                "No matches in the part searched",
-            { MatchCount: 0 } => "No matches",
+                TerminalText.FindNoMatchesInPart,
+            { MatchCount: 0 } => TerminalText.FindNoMatches,
             { } result =>
-                $"Match {result.SelectedMatchIndex + 1:N0} of {result.MatchCount:N0}"
-                + (result.IsScanTruncated ? " (search truncated)" : string.Empty),
+                result.IsScanTruncated
+                    ? TerminalText.FindMatchOrdinalTruncated(result.SelectedMatchIndex + 1, result.MatchCount)
+                    : TerminalText.FindMatchOrdinal(result.SelectedMatchIndex + 1, result.MatchCount),
         };
     }
 
@@ -1719,7 +1720,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "The clipboard is empty, or reading the clipboard is turned off for this terminal in Settings.");
+                    TerminalText.ClipboardEmptyOrOff);
         }
         else if (commandId == BuiltInCommands.SelectAll)
         {
@@ -1727,7 +1728,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "The terminal isn’t ready to select text yet.");
+                    TerminalText.NotReadyToSelect);
         }
         else if (commandId == BuiltInCommands.IncreaseFontSize)
         {
@@ -1735,7 +1736,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "The text size can’t change until the terminal is ready.");
+                    TerminalText.TextSizeNotReady);
         }
         else if (commandId == BuiltInCommands.DecreaseFontSize)
         {
@@ -1743,7 +1744,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "The text size can’t change until the terminal is ready.");
+                    TerminalText.TextSizeNotReady);
         }
         else if (commandId == BuiltInCommands.ResetFontSize)
         {
@@ -1751,7 +1752,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "The text size can’t change until the terminal is ready.");
+                    TerminalText.TextSizeNotReady);
         }
         else if (commandId == BuiltInCommands.Find)
         {
@@ -1759,7 +1760,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "Find isn’t available for this terminal.");
+                    TerminalText.FindNotAvailable);
         }
         else if (commandId == BuiltInCommands.ClearScrollback)
         {
@@ -1774,7 +1775,7 @@ public sealed class ManagedTerminalSurface : Control
                 ? TerminalCommandDispatchResult.Executed(commandId)
                 : TerminalCommandDispatchResult.Unavailable(
                     commandId,
-                    "This terminal can’t clear its scrollback.");
+                    TerminalText.CannotClearScrollback);
         }
         else if (CanonicalTerminalEditingText(commandId) is { } text)
         {
@@ -1784,8 +1785,8 @@ public sealed class ManagedTerminalSurface : Control
         else
         {
             var message = BuiltInCommands.Registry.TryGet(commandId, out var command) && command is not null
-                ? $"{command.Title} isn’t available in a terminal yet."
-                : "That command isn’t available in this version of Asura.";
+                ? TerminalText.CommandNotInTerminal(command.Title)
+                : TerminalText.CommandNotAvailable;
             result = TerminalCommandDispatchResult.Unsupported(commandId, message);
         }
 
@@ -1798,12 +1799,12 @@ public sealed class ManagedTerminalSurface : Control
             ?? TerminalClipboardPolicy.Default.WriteAccess;
         if (writeAccess == TerminalClipboardAccess.Deny)
         {
-            return "Copying to the clipboard is turned off for this terminal in Settings.";
+            return TerminalText.CopyTurnedOff;
         }
 
         return _snapshot?.IsMouseTrackingEnabled == true
-            ? "No terminal text is selected. Hold Shift while dragging when the running app handles the mouse."
-            : "No terminal text is selected.";
+            ? TerminalText.NoSelectionMouse
+            : TerminalText.NoSelection;
     }
 
     private bool ApplyFontSize(double requestedSize)
@@ -2600,7 +2601,7 @@ public sealed class ManagedTerminalSurface : Control
 
     internal static string TerminalAccessibleName(string? panelTitle, string? windowTitle)
     {
-        var parts = new List<string> { "Terminal" };
+        var parts = new List<string> { TerminalText.TerminalAccessibleName };
         foreach (var title in new[] { panelTitle, windowTitle })
         {
             var trimmed = title?.Trim();
@@ -2633,7 +2634,7 @@ public sealed class ManagedTerminalSurface : Control
             // Copy mode exists so nothing reaches the session, as with keys and drops.
             return await PublishCommandDispatchAsync(TerminalCommandDispatchResult.Unavailable(
                 commandId,
-                "Leave copy mode to type or paste into the terminal.")).ConfigureAwait(true);
+                TerminalText.LeaveCopyModeToType)).ConfigureAwait(true);
         }
 
         if (IsCopyMode && commandId == BuiltInCommands.Copy)
@@ -2706,7 +2707,7 @@ public sealed class ManagedTerminalSurface : Control
         }
 
         return totalLines > shown.Length
-            ? $"{totalLines:N0} new lines, ending with: {text}"
+            ? TerminalText.NewLinesEndingWith(totalLines, text)
             : text;
     }
 
@@ -2817,7 +2818,7 @@ public sealed class ManagedTerminalSurface : Control
         UpdateAutomationStatus();
         if (!isCopyMode)
         {
-            Announce("Copy mode off");
+            Announce(TerminalText.CopyModeOff);
             return;
         }
 
@@ -2826,7 +2827,7 @@ public sealed class ManagedTerminalSurface : Control
             CurrentCursorPosition().Row,
             0,
             Math.Max(0, ViewportRowCount - 1));
-        Announce($"Copy mode. {DescribeCopyLine()}");
+        Announce(TerminalText.CopyModeOn(DescribeCopyLine()));
     }
 
     /// <summary>Returns how many rows the content moved down in the viewport.</summary>
@@ -2895,7 +2896,7 @@ public sealed class ManagedTerminalSurface : Control
             // A selection made with the pointer is copied as it is.
             if (await CopySelectionAsync(cancellationToken).ConfigureAwait(true))
             {
-                Announce("Copied");
+                Announce(TerminalText.Copied);
                 return true;
             }
 
@@ -2906,8 +2907,8 @@ public sealed class ManagedTerminalSurface : Control
         }
 
         Announce(await CopySelectionAsync(cancellationToken).ConfigureAwait(true)
-            ? "Copied"
-            : "Nothing to copy");
+            ? TerminalText.Copied
+            : TerminalText.NothingToCopy);
         return true;
     }
 
@@ -2931,7 +2932,7 @@ public sealed class ManagedTerminalSurface : Control
         var text = _copyCursorRow < lines.Count
             ? lines[_copyCursorRow].Text.Trim()
             : string.Empty;
-        return text.Length == 0 ? "Blank line" : text;
+        return text.Length == 0 ? TerminalText.BlankLine : text;
     }
 
     private void DrawCopyModeCursor(DrawingContext context, TerminalPalette palette)
@@ -3036,20 +3037,20 @@ public sealed class ManagedTerminalSurface : Control
             ?? TerminalClipboardPolicy.Default.WriteAccess) != TerminalClipboardAccess.Deny;
         var canRead = (Profile?.ClipboardPolicy.ReadAccess
             ?? TerminalClipboardPolicy.Default.ReadAccess) != TerminalClipboardAccess.Deny;
-        menu.Items.Add(CommandItem("Copy", BuiltInCommands.Copy, canWrite && HasVisibleSelection()));
-        menu.Items.Add(CommandItem("Paste", BuiltInCommands.Paste, canRead && !IsCopyMode));
-        menu.Items.Add(CommandItem("Select All", BuiltInCommands.SelectAll, ViewportRowCount > 0));
+        menu.Items.Add(CommandItem(CommonText.Copy, BuiltInCommands.Copy, canWrite && HasVisibleSelection()));
+        menu.Items.Add(CommandItem(CommonText.Paste, BuiltInCommands.Paste, canRead && !IsCopyMode));
+        menu.Items.Add(CommandItem(CommonText.SelectAll, BuiltInCommands.SelectAll, ViewportRowCount > 0));
         menu.Items.Add(new Separator());
-        menu.Items.Add(CommandItem("Find…", BuiltInCommands.Find, isEnabled: true));
+        menu.Items.Add(CommandItem(TerminalText.MenuFind, BuiltInCommands.Find, isEnabled: true));
         if (CanSplit)
         {
             menu.Items.Add(new Separator());
-            menu.Items.Add(SplitItem("Split Right", PanelSplitOrientation.LeftRight));
-            menu.Items.Add(SplitItem("Split Down", PanelSplitOrientation.TopBottom));
+            menu.Items.Add(SplitItem(TerminalText.MenuSplitRight, PanelSplitOrientation.LeftRight));
+            menu.Items.Add(SplitItem(TerminalText.MenuSplitDown, PanelSplitOrientation.TopBottom));
         }
 
         menu.Items.Add(new Separator());
-        menu.Items.Add(CommandItem("Clear Scrollback", BuiltInCommands.ClearScrollback, isEnabled: true));
+        menu.Items.Add(CommandItem(TerminalText.MenuClearScrollback, BuiltInCommands.ClearScrollback, isEnabled: true));
         return menu;
 
         MenuItem CommandItem(string header, CommandId command, bool isEnabled)
@@ -3181,30 +3182,34 @@ public sealed class ManagedTerminalSurface : Control
 
     private void UpdateAutomationStatus()
     {
-        var state = !_isInputReady
-            ? "input unavailable"
-            : IsCopyMode ? "copy mode" : "input ready";
-        var commandStatus = string.IsNullOrEmpty(CommandStatusMessage)
-            ? string.Empty
-            : $", {CommandStatusMessage}";
-        var findStatus = IsFindVisible
-            ? $", find query '{FindQuery}', {FindStatusMessage}"
-            : string.Empty;
-        if (_snapshot is not { } snapshot)
+        // The parts join as a list: "24 rows by 80 columns, normal screen, input ready".
+        var parts = new List<string>(5);
+        if (_snapshot is { } snapshot)
         {
-            var frameStatus = _renderFrame is { } frame
-                ? $"{frame.Rows} rows by {frame.Columns} columns, "
-                : string.Empty;
-            AutomationProperties.SetItemStatus(
-                this,
-                frameStatus + state + commandStatus + findStatus);
-            return;
+            parts.Add(TerminalText.StatusSize(snapshot.Rows, snapshot.Columns));
+            parts.Add(snapshot.IsAlternateScreen
+                ? TerminalText.StatusAlternateScreen
+                : TerminalText.StatusNormalScreen);
+        }
+        else if (_renderFrame is { } frame)
+        {
+            parts.Add(TerminalText.StatusSize(frame.Rows, frame.Columns));
         }
 
-        var screen = snapshot.IsAlternateScreen ? "alternate screen" : "normal screen";
-        AutomationProperties.SetItemStatus(
-            this,
-            $"{snapshot.Rows} rows by {snapshot.Columns} columns, {screen}, {state}{commandStatus}{findStatus}");
+        parts.Add(!_isInputReady
+            ? TerminalText.StatusInputUnavailable
+            : IsCopyMode ? TerminalText.StatusCopyMode : TerminalText.StatusInputReady);
+        if (!string.IsNullOrEmpty(CommandStatusMessage))
+        {
+            parts.Add(CommandStatusMessage);
+        }
+
+        if (IsFindVisible)
+        {
+            parts.Add(TerminalText.StatusFind(FindQuery, FindStatusMessage));
+        }
+
+        AutomationProperties.SetItemStatus(this, ListText.Join(parts));
     }
 
     internal Rect GetImeCursorRectangle()
@@ -3330,7 +3335,7 @@ public sealed class ManagedTerminalSurface : Control
         {
             _ = await PublishCommandDispatchAsync(
                 TerminalCommandDispatchResult.UnsupportedSequence(
-                    "The shortcut timed out and couldn’t be passed to the terminal safely."));
+                    TerminalText.ShortcutTimedOut));
             return true;
         }
 

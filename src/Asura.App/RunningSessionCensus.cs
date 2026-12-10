@@ -53,8 +53,8 @@ public sealed record RunningSessionCensus(
         if (Sessions.Count == 0)
         {
             return IsComplete
-                ? "Nothing is running."
-                : "Asura couldn't confirm that every session is idle. Quitting ends any that are still running.";
+                ? ShellText.CensusNothingRunning
+                : ShellText.CensusUnconfirmed;
         }
 
         var place = (WindowCount > 0, IncludesQuickTerminal) switch
@@ -65,10 +65,8 @@ public sealed record RunningSessionCensus(
             _ => string.Empty,
         };
         // With unchecked windows there may be more than the one counted.
-        var pronoun = Sessions.Count == 1 && IsComplete ? "it" : "them";
-        var unconfirmed = IsComplete
-            ? string.Empty
-            : " Others couldn't be checked.";
-        return $"{ShellText.SessionsStillRunning(Sessions.Count, place)}{unconfirmed} Quitting ends {pronoun}.";
+        var target = Sessions.Count == 1 && IsComplete ? "it" : "them";
+        var consequence = ShellText.CensusQuitEnds(IsComplete ? "all" : "partial", target);
+        return $"{ShellText.SessionsStillRunning(Sessions.Count, place)} {consequence}";
     }
 }

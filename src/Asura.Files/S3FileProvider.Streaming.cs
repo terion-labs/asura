@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public sealed partial class S3FileProvider
@@ -52,7 +54,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.LimitExceeded,
-                "The requested read exceeds the provider's bounded-read limit.");
+                FilesText.S3ProviderReadTooLarge);
         }
 
         if (limitError is not null)
@@ -71,7 +73,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.IsDirectory,
-                "An S3 prefix cannot be read as an object.");
+                FilesText.S3ProviderReadPrefix);
         }
 
         var size = entry.Size!.Value;
@@ -79,7 +81,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.RangeNotSatisfiable,
-                "The requested read offset is beyond the end of the S3 object.");
+                FilesText.S3ProviderReadOffset);
         }
 
         var remaining = size - request.Offset;
@@ -110,7 +112,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The S3 object changed before its requested range was read.");
+                FilesText.S3ProviderObjectChanged);
         }
 
         var copied = await RemoteFileProviderUtilities.CopyAtMostAsync(
@@ -126,7 +128,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileReadReceipt>(
                 FileProviderErrorCode.UnexpectedEndOfStream,
-                "The S3 range response ended before all declared bytes were received.");
+                FilesText.S3ProviderRangeEnded);
         }
 
         return FileProviderResult<FileReadReceipt>.Success(new FileReadReceipt(
@@ -191,7 +193,7 @@ public sealed partial class S3FileProvider
         {
             return Failure<FileWriteReceipt>(
                 FileProviderErrorCode.UnexpectedEndOfStream,
-                "The S3 transport did not consume the declared object content.");
+                FilesText.S3ProviderUploadIncomplete);
         }
 
         var entry = ObjectEntry(

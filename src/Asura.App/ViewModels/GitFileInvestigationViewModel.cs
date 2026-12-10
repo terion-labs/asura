@@ -66,7 +66,7 @@ public sealed class GitFileInvestigationViewModel(IGitRepositoryClient client, G
             }
 
             HasMore = page.HasMore;
-            Status = $"{GitText.RevisionCount(Commits.Count)}{(HasMore ? " · more available" : "")}";
+            Status = HasMore ? GitText.RevisionsMoreAvailable(GitText.RevisionCount(Commits.Count)) : GitText.RevisionCount(Commits.Count);
             SelectedCommit = reset ? Commits.FirstOrDefault() : SelectedCommit ?? Commits.FirstOrDefault();
         }
         catch (ArgumentException exception)
@@ -104,14 +104,14 @@ public sealed class GitFileInvestigationViewModel(IGitRepositoryClient client, G
             Diff = diff is GitResult<GitDiffDocument>.Success d ? d.Value.RawPatch : Error(diff);
             if (isDirectory)
             {
-                Content = "Folder history. Select a file in the Git tree to inspect its recorded content or blame.";
+                Content = GitText.FileHistoryFolder;
                 Blame.Clear();
                 return;
             }
             var blob = await client.ReadBlobAsync(repository, commit.Sha, pathAtRevision, token);
             token.ThrowIfCancellationRequested();
             Content = blob is GitResult<GitBlobSnapshot>.Success b
-                ? b.Value.IsBinary ? "Binary file. Use image comparison or save this revision." : b.Value.Text
+                ? b.Value.IsBinary ? GitText.FileHistoryBinary : b.Value.Text
                 : Error(blob);
             var blame = await client.ReadBlameAsync(repository, commit.Sha, pathAtRevision, token);
             token.ThrowIfCancellationRequested();

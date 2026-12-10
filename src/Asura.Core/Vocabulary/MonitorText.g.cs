@@ -10,6 +10,237 @@ public static partial class MonitorText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Monitor", typeof(MonitorText).Assembly);
 
+    /// <summary>Captured {time}</summary>
+    public static string CapturedAt(string time) => Catalog.Format(nameof(CapturedAt), MessageArgument.Of(time));
+
+    /// <summary>Last 2 min</summary>
+    public static string ChartLastTwoMinutes => Catalog.Get(nameof(ChartLastTwoMinutes));
+
+    /// <summary>Now</summary>
+    public static string ChartNow => Catalog.Get(nameof(ChartNow));
+
+    /// <summary>Close Processes panel</summary>
+    public static string CloseProcessesPanel => Catalog.Get(nameof(CloseProcessesPanel));
+
+    /// <summary>Close Statistics panel</summary>
+    public static string CloseStatisticsPanel => Catalog.Get(nameof(CloseStatisticsPanel));
+
+    /// <summary>Collecting resource statistics…</summary>
+    public static string CollectingStatistics => Catalog.Get(nameof(CollectingStatistics));
+
+    /// <summary>Copy Process ID</summary>
+    public static string CopyProcessId => Catalog.Get(nameof(CopyProcessId));
+
+    /// <summary>CPU usage history over the last two minutes</summary>
+    public static string CpuHistoryName => Catalog.Get(nameof(CpuHistoryName));
+
+    /// <summary>Normalized across logical processors</summary>
+    public static string CpuUsageDescription => Catalog.Get(nameof(CpuUsageDescription));
+
+    /// <summary>CPU usage</summary>
+    public static string CpuUsageHeading => Catalog.Get(nameof(CpuUsageHeading));
+
+    /// <summary>Host uptime</summary>
+    public static string HostUptimeLabel => Catalog.Get(nameof(HostUptimeLabel));
+
+    /// <summary>Live · {connection}</summary>
+    public static string LiveStatus(string connection) => Catalog.Format(nameof(LiveStatus), MessageArgument.Of(connection));
+
+    /// <summary>{count} logical processors</summary>
+    public static string LogicalProcessorCount(string count) => Catalog.Format(nameof(LogicalProcessorCount), MessageArgument.Of(count));
+
+    /// <summary>The operating system denied monitoring access.</summary>
+    public static string MonitorErrorAccessDenied => Catalog.Get(nameof(MonitorErrorAccessDenied));
+
+    /// <summary>The monitoring operation was canceled.</summary>
+    public static string MonitorErrorCancelled => Catalog.Get(nameof(MonitorErrorCancelled));
+
+    /// <summary>The system snapshot could not be captured.</summary>
+    public static string MonitorErrorCaptureFailed => Catalog.Get(nameof(MonitorErrorCaptureFailed));
+
+    /// <summary>The monitoring query is invalid.</summary>
+    public static string MonitorErrorInvalidQuery => Catalog.Get(nameof(MonitorErrorInvalidQuery));
+
+    /// <summary>The monitoring session is closed.</summary>
+    public static string MonitorErrorSessionClosed => Catalog.Get(nameof(MonitorErrorSessionClosed));
+
+    /// <summary>System monitoring is unavailable.</summary>
+    public static string MonitorErrorUnavailable => Catalog.Get(nameof(MonitorErrorUnavailable));
+
+    /// <summary>Monitoring stopped</summary>
+    public static string MonitoringStopped => Catalog.Get(nameof(MonitoringStopped));
+
+    /// <summary>Across non-loopback interfaces</summary>
+    public static string NetworkAcrossInterfaces => Catalog.Get(nameof(NetworkAcrossInterfaces));
+
+    /// <summary>Network receive</summary>
+    public static string NetworkReceiveHeading => Catalog.Get(nameof(NetworkReceiveHeading));
+
+    /// <summary>Network receive history over the last two minutes</summary>
+    public static string NetworkReceiveHistoryName => Catalog.Get(nameof(NetworkReceiveHistoryName));
+
+    /// <summary>Network send</summary>
+    public static string NetworkSendHeading => Catalog.Get(nameof(NetworkSendHeading));
+
+    /// <summary>Network send history over the last two minutes</summary>
+    public static string NetworkSendHistoryName => Catalog.Get(nameof(NetworkSendHistoryName));
+
+    /// <summary>No processes</summary>
+    public static string NoProcesses => Catalog.Get(nameof(NoProcesses));
+
+    /// <summary>No processes match</summary>
+    public static string NoProcessesMatch => Catalog.Get(nameof(NoProcessesMatch));
+
+    /// <summary>Check the spelling, or search by another name or process ID.</summary>
+    public static string NoProcessesMatchBody => Catalog.Get(nameof(NoProcessesMatchBody));
+
+    /// <summary>The host reported no processes Asura can read.</summary>
+    public static string NoReadableProcesses => Catalog.Get(nameof(NoReadableProcesses));
+
+    /// <summary>No sample captured</summary>
+    public static string NoSampleCaptured => Catalog.Get(nameof(NoSampleCaptured));
+
+    /// <summary>PID</summary>
+    public static string PidColumn => Catalog.Get(nameof(PidColumn));
+
+    /// <summary>PID {pid}, {name}, CPU {cpu}, memory {memory}, started {started}.</summary>
+    public static string ProcessAccessibleSummary(string pid, string name, string cpu, string memory, string started) => Catalog.Format(nameof(ProcessAccessibleSummary), MessageArgument.Of(pid), MessageArgument.Of(name), MessageArgument.Of(cpu), MessageArgument.Of(memory), MessageArgument.Of(started));
+
+    /// <summary>{column}, sorted ascending</summary>
+    public static string ProcessColumnSortedAscending(string column) => Catalog.Format(nameof(ProcessColumnSortedAscending), MessageArgument.Of(column));
+
+    /// <summary>{column}, sorted descending</summary>
+    public static string ProcessColumnSortedDescending(string column) => Catalog.Format(nameof(ProcessColumnSortedDescending), MessageArgument.Of(column));
+
     /// <summary>{count, plural, one {# process} other {# processes}}</summary>
     public static string ProcessCount(long count) => Catalog.Format(nameof(ProcessCount), MessageArgument.Of(count));
+
+    /// <summary>Process details unavailable</summary>
+    public static string ProcessDetailsUnavailable => Catalog.Get(nameof(ProcessDetailsUnavailable));
+
+    /// <summary>Filter processes</summary>
+    public static string ProcessFilterName => Catalog.Get(nameof(ProcessFilterName));
+
+    /// <summary>Filter by name or PID</summary>
+    public static string ProcessFilterWatermark => Catalog.Get(nameof(ProcessFilterWatermark));
+
+    /// <summary>Process list</summary>
+    public static string ProcessListName => Catalog.Get(nameof(ProcessListName));
+
+    /// <summary>Memory in use by the processes Asura can read</summary>
+    public static string ProcessMemoryDescription => Catalog.Get(nameof(ProcessMemoryDescription));
+
+    /// <summary>Process memory</summary>
+    public static string ProcessMemoryHeading => Catalog.Get(nameof(ProcessMemoryHeading));
+
+    /// <summary>Process memory history over the last two minutes</summary>
+    public static string ProcessMemoryHistoryName => Catalog.Get(nameof(ProcessMemoryHistoryName));
+
+    /// <summary>Process refresh failed</summary>
+    public static string ProcessRefreshFailed => Catalog.Get(nameof(ProcessRefreshFailed));
+
+    /// <summary>Process refresh status</summary>
+    public static string ProcessRefreshStatusName => Catalog.Get(nameof(ProcessRefreshStatusName));
+
+    /// <summary>Asura couldn't load the processes on “{connection}”. Check the connection, then try again.</summary>
+    public static string ProcessesLoadFailed(string connection) => Catalog.Format(nameof(ProcessesLoadFailed), MessageArgument.Of(connection));
+
+    /// <summary>Processes loading</summary>
+    public static string ProcessesLoadingName => Catalog.Get(nameof(ProcessesLoadingName));
+
+    /// <summary>Processes panel</summary>
+    public static string ProcessesPanelName => Catalog.Get(nameof(ProcessesPanelName));
+
+    /// <summary>Command lines, users, environments, and open files aren’t shown.</summary>
+    public static string ProcessesPrivacyNote => Catalog.Get(nameof(ProcessesPrivacyNote));
+
+    /// <summary>Asura couldn't start Processes for “{connection}”. Check the connection, then try again.</summary>
+    public static string ProcessesStartFailed(string connection) => Catalog.Format(nameof(ProcessesStartFailed), MessageArgument.Of(connection));
+
+    /// <summary>Processes state</summary>
+    public static string ProcessesStateName => Catalog.Get(nameof(ProcessesStateName));
+
+    /// <summary>Processes stopped</summary>
+    public static string ProcessesStopped => Catalog.Get(nameof(ProcessesStopped));
+
+    /// <summary>This panel stopped before its first sample. Open a new Processes panel to start again.</summary>
+    public static string ProcessesStoppedBody => Catalog.Get(nameof(ProcessesStoppedBody));
+
+    /// <summary>Processes unavailable</summary>
+    public static string ProcessesUnavailableName => Catalog.Get(nameof(ProcessesUnavailableName));
+
+    /// <summary>Processes unavailable</summary>
+    public static string ProcessesUnavailableTitle => Catalog.Get(nameof(ProcessesUnavailableTitle));
+
+    /// <summary>Refresh processes</summary>
+    public static string RefreshProcesses => Catalog.Get(nameof(RefreshProcesses));
+
+    /// <summary>Refresh statistics</summary>
+    public static string RefreshStatistics => Catalog.Get(nameof(RefreshStatistics));
+
+    /// <summary>Resource details available for all processes</summary>
+    public static string ResourceDetailsForAll => Catalog.Get(nameof(ResourceDetailsForAll));
+
+    /// <summary>Resource details available for {observed, number} of {total, number}</summary>
+    public static string ResourceDetailsForSome(long observed, long total) => Catalog.Format(nameof(ResourceDetailsForSome), MessageArgument.Of(observed), MessageArgument.Of(total));
+
+    /// <summary>Retry process list</summary>
+    public static string RetryProcessListName => Catalog.Get(nameof(RetryProcessListName));
+
+    /// <summary>Retry statistics</summary>
+    public static string RetryStatisticsName => Catalog.Get(nameof(RetryStatisticsName));
+
+    /// <summary>Running processes</summary>
+    public static string RunningProcessesLabel => Catalog.Get(nameof(RunningProcessesLabel));
+
+    /// <summary>unavailable</summary>
+    public static string SpokenUnavailable => Catalog.Get(nameof(SpokenUnavailable));
+
+    /// <summary>Stale · retry available</summary>
+    public static string StaleStatus => Catalog.Get(nameof(StaleStatus));
+
+    /// <summary>Started</summary>
+    public static string StartedColumn => Catalog.Get(nameof(StartedColumn));
+
+    /// <summary>Starting processes · {connection}…</summary>
+    public static string StartingProcesses(string connection) => Catalog.Format(nameof(StartingProcesses), MessageArgument.Of(connection));
+
+    /// <summary>Starting statistics · {connection}…</summary>
+    public static string StartingStatistics(string connection) => Catalog.Format(nameof(StartingStatistics), MessageArgument.Of(connection));
+
+    /// <summary>Statistics loading</summary>
+    public static string StatisticsLoadingName => Catalog.Get(nameof(StatisticsLoadingName));
+
+    /// <summary>Statistics panel</summary>
+    public static string StatisticsPanelName => Catalog.Get(nameof(StatisticsPanelName));
+
+    /// <summary>Asura couldn't read statistics from “{connection}”. Check the connection, then try again.</summary>
+    public static string StatisticsReadFailed(string connection) => Catalog.Format(nameof(StatisticsReadFailed), MessageArgument.Of(connection));
+
+    /// <summary>Statistics refresh failed</summary>
+    public static string StatisticsRefreshFailed => Catalog.Get(nameof(StatisticsRefreshFailed));
+
+    /// <summary>Statistics refresh status</summary>
+    public static string StatisticsRefreshStatusName => Catalog.Get(nameof(StatisticsRefreshStatusName));
+
+    /// <summary>Asura couldn't start Statistics for “{connection}”. Check the connection, then try again.</summary>
+    public static string StatisticsStartFailed(string connection) => Catalog.Format(nameof(StatisticsStartFailed), MessageArgument.Of(connection));
+
+    /// <summary>Statistics state</summary>
+    public static string StatisticsStateName => Catalog.Get(nameof(StatisticsStateName));
+
+    /// <summary>Statistics stopped</summary>
+    public static string StatisticsStopped => Catalog.Get(nameof(StatisticsStopped));
+
+    /// <summary>This panel stopped before its first sample. Open a new Statistics panel to start again.</summary>
+    public static string StatisticsStoppedBody => Catalog.Get(nameof(StatisticsStoppedBody));
+
+    /// <summary>Statistics unavailable</summary>
+    public static string StatisticsUnavailableName => Catalog.Get(nameof(StatisticsUnavailableName));
+
+    /// <summary>Statistics unavailable</summary>
+    public static string StatisticsUnavailableTitle => Catalog.Get(nameof(StatisticsUnavailableTitle));
+
+    /// <summary>Waiting for first sample…</summary>
+    public static string WaitingForFirstSample => Catalog.Get(nameof(WaitingForFirstSample));
 }

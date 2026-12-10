@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -25,7 +26,7 @@ public sealed partial class GitRepositoryClient
             var tab = row.IndexOf('\t', StringComparison.Ordinal);
             if (tab < 0)
             {
-                return Failure<GitRepositoryStatistics>(GitErrorCode.InvalidResponse, "Malformed tree entry.");
+                return Failure<GitRepositoryStatistics>(GitErrorCode.InvalidResponse, GitText.ClientTreeEntryMalformed);
             }
 
             var columns = row[..tab].Split(' ', StringSplitOptions.RemoveEmptyEntries);

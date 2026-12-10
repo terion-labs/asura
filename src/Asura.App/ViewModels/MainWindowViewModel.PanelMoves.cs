@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -33,7 +34,7 @@ public sealed partial class MainWindowViewModel
                 || before.Revision != workspace.HostRevision
                 || !WorkspaceTopologyMatches(CaptureRuntimeWorkspaceGraph(workspace), before.Workspace))
             {
-                SetError("The workspace changed before the panel could move. Try dragging it again.");
+                SetError(ShellText.PanelMoveChangedMeanwhile);
                 return false;
             }
 

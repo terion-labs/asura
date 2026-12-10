@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Core;
 
 public static class WorkspaceValidator
@@ -31,7 +33,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.DuplicateId,
-                "Workspace entry IDs must be present and unique.",
+                WorkspacesText.WorkspaceValidationEntryIdsUnique,
                 duplicate.Key));
         }
 
@@ -49,14 +51,14 @@ public static class WorkspaceValidator
     {
         if (string.IsNullOrWhiteSpace(definition.Id.Value))
         {
-            issues.Add(new(DefinitionValidationCode.Required, "A workspace ID is required."));
+            issues.Add(new(DefinitionValidationCode.Required, WorkspacesText.WorkspaceValidationIdRequired));
         }
 
         if (definition.SchemaVersion < 1)
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidSchemaVersion,
-                "A workspace schema version must be at least one.",
+                WorkspacesText.WorkspaceValidationSchemaVersion,
                 definition.Id.Value));
         }
 
@@ -64,7 +66,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.Required,
-                "A workspace name is required.",
+                WorkspacesText.WorkspaceValidationNameRequired,
                 definition.Id.Value));
         }
 
@@ -72,7 +74,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "A workspace icon must be a lowercase semantic identifier.",
+                WorkspacesText.WorkspaceValidationIconIdentifier,
                 definition.Id.Value));
         }
 
@@ -81,8 +83,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidAgentPolicy,
-                "A saved workspace agent policy must be structurally valid. "
-                    + "YOLO is run-local and cannot be persisted.",
+                WorkspacesText.WorkspaceValidationAgentPolicy,
                 definition.Id.Value));
         }
 
@@ -93,7 +94,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "The workspace isolation image must be a valid OCI image reference without whitespace or control characters.",
+                WorkspacesText.WorkspaceValidationIsolationImage,
                 definition.Id.Value));
         }
 
@@ -101,7 +102,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "The AI agent can use workspace isolation only when the workspace is isolated.",
+                WorkspacesText.WorkspaceValidationAgentIsolation,
                 definition.Id.Value));
         }
 
@@ -116,7 +117,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                $"A workspace can have at most {WorkspaceDefinition.MaximumIsolationMountCount} host mounts.",
+                WorkspacesText.WorkspaceValidationMountCount(WorkspaceDefinition.MaximumIsolationMountCount),
                 definition.Id.Value));
         }
 
@@ -130,7 +131,7 @@ public static class WorkspaceValidator
             {
                 issues.Add(new(
                     DefinitionValidationCode.InvalidEntry,
-                    "Each host mount needs an absolute host path.",
+                    WorkspacesText.WorkspaceValidationMountHostPath,
                     definition.Id.Value));
             }
 
@@ -140,7 +141,7 @@ public static class WorkspaceValidator
             {
                 issues.Add(new(
                     DefinitionValidationCode.InvalidEntry,
-                    "Each host mount needs an absolute guest path outside the guest's system folders.",
+                    WorkspacesText.WorkspaceValidationMountGuestPath,
                     definition.Id.Value));
             }
             else
@@ -155,7 +156,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.DuplicateId,
-                $"More than one host mount uses the guest path “{duplicate.Key}”.",
+                WorkspacesText.WorkspaceValidationMountGuestPathDuplicate(duplicate.Key),
                 definition.Id.Value));
         }
     }
@@ -225,7 +226,7 @@ public static class WorkspaceValidator
                 when string.IsNullOrWhiteSpace(connection.ConnectionId.Value):
                 issues.Add(new(
                     DefinitionValidationCode.MissingDependency,
-                    "A workspace connection entry requires a connection ID.",
+                    WorkspacesText.WorkspaceValidationConnectionEntry,
                     entry.Id.Value));
                 break;
 
@@ -233,7 +234,7 @@ public static class WorkspaceValidator
                 when string.IsNullOrWhiteSpace(screen.ScreenId.Value):
                 issues.Add(new(
                     DefinitionValidationCode.MissingDependency,
-                    "A workspace screen entry requires a screen ID.",
+                    WorkspacesText.WorkspaceValidationScreenEntry,
                     entry.Id.Value));
                 break;
 
@@ -253,7 +254,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "A workspace-only tab requires a name, layout, and at least one panel.",
+                WorkspacesText.WorkspaceValidationTabIncomplete,
                 tab.Id.Value));
         }
 
@@ -272,7 +273,7 @@ public static class WorkspaceValidator
         {
             issues.Add(new(
                 DefinitionValidationCode.DuplicateId,
-                "Workspace-only tab panel and slot IDs must be unique.",
+                WorkspacesText.WorkspaceValidationTabIdsUnique,
                 tab.Id.Value));
         }
     }

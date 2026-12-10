@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -22,14 +23,14 @@ public sealed partial class GitRuntimePanelView
         var repository = selection.Repository;
         var folderName = repository.Name[(repository.Name.LastIndexOf('/') + 1)..];
         var values = await ShowGitFormAsync(new GitWorkflowForm(
-            "Clone " + repository.Name,
-            $"Connection: {viewModel.ConnectionDisplayName}",
-            new GitWorkflowAction("Clone"),
+            GitText.HostingCloneTitle(repository.Name),
+            GitText.CreateRepositoryConnectionDetail(viewModel.ConnectionDisplayName),
+            new GitWorkflowAction(GitText.CloneAction),
             [
-                new("protocol", "Protocol", "HTTPS", Choices: ["HTTPS", "SSH"]),
-                new("path", "Destination path", viewModel.RepositoryPathInput)
+                new("protocol", GitText.CloneProtocolField, "HTTPS", Choices: ["HTTPS", "SSH"]),
+                new("path", GitText.CloneDestinationField, viewModel.RepositoryPathInput)
                 {
-                    ChooseFolder = FolderChooser("Choose a Folder for the Clone", _ => folderName),
+                    ChooseFolder = FolderChooser(GitText.CloneChooseFolderTitle, _ => folderName),
                 },
             ])
         {
@@ -66,8 +67,8 @@ public sealed partial class GitRuntimePanelView
         var gitlab = parsed.Host.Contains("gitlab", StringComparison.OrdinalIgnoreCase);
         if (string.Equals(action, "PullRequest", StringComparison.Ordinal))
         {
-            var values = await ShowGitFormAsync("Open Pull Request", "Open Pull Request", "The hosting site opens with these branches. Review and submit the pull request there.",
-                new("base", "Target branch", "main"), new("head", "Source branch", viewModel.CurrentBranchName ?? ""));
+            var values = await ShowGitFormAsync(GitText.PullRequestFormTitle, GitText.PullRequestAction, GitText.PullRequestFormDetail,
+                new("base", GitText.PullRequestTargetField, "main"), new("head", GitText.PullRequestSourceField, viewModel.CurrentBranchName ?? ""));
             if (values is null)
             {
                 return;

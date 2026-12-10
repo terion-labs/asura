@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Media.Imaging;
 
 namespace Asura.App.ViewModels;
@@ -32,21 +33,21 @@ public sealed partial class FileRuntimePanelViewModel
     /// <summary>The same state in words, for the tooltip and VoiceOver.</summary>
     public string StatusDescription => StatusTone switch
     {
-        StatusTone.Success => $"Connected to {ConnectionDisplayName}",
-        StatusTone.Neutral => $"Connecting to {ConnectionDisplayName}",
+        StatusTone.Success => FilesText.ConnectedTo(ConnectionDisplayName),
+        StatusTone.Neutral => FilesText.ConnectingToStatus(ConnectionDisplayName),
         StatusTone.Warning => $"{ConnectionDisplayName}: {ContentPresentation.Title}",
-        _ => $"{ConnectionDisplayName} unavailable",
+        _ => FilesText.ConnectionUnavailable(ConnectionDisplayName),
     };
 
     /// <summary>
     /// One verb per meaning. A connection that searches on its side is
     /// searched; anything else filters the folder already read.
     /// </summary>
-    public string FilterPlaceholder => SearchesOnProvider ? "Search" : "Filter";
+    public string FilterPlaceholder => SearchesOnProvider ? FilesText.SearchWatermark : FilesText.FilterWatermark;
 
     public string FilterAccessibleName => SearchesOnProvider
-        ? "Search this location"
-        : "Filter this folder";
+        ? FilesText.SearchLocationName
+        : FilesText.FilterFolderName;
 
     private bool SearchesOnProvider =>
         SelectedProfile?.Capabilities.HasFlag(FilePanelCapability.Search) == true;

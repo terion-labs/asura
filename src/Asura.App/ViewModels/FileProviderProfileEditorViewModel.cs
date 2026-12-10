@@ -20,7 +20,7 @@ public sealed record FileProviderSecretOption(
         ? Label
         : IsAvailable
             ? $"{Label} · {Kind} · {Reference.Value.Value}"
-            : $"Missing · {Reference.Value.Value}";
+            : FilesText.MissingReference(Reference.Value.Value);
 }
 
 public sealed record FileProviderConnectionOption(
@@ -28,7 +28,7 @@ public sealed record FileProviderConnectionOption(
     string Name,
     bool IsAvailable)
 {
-    public string DisplayName => IsAvailable ? Name : $"Missing · {Name}";
+    public string DisplayName => IsAvailable ? Name : FilesText.MissingReference(Name);
 }
 
 public sealed class FileProviderProfileEditorViewModel : ObservableObject
@@ -62,8 +62,8 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     private string _domain = string.Empty;
     private string _baseUri = "https://";
     private bool _isTesting;
-    private string _testStatus = "Not tested";
-    private string _testDetail = "You can save without testing.";
+    private string _testStatus = CommonText.NotTested;
+    private string _testDetail = FilesText.ProviderTestHint;
     private SshHostKeyReview? _hostKeyReview;
     private string _hostKeyReviewStatus = string.Empty;
     private bool _isApplyingHostKeyTrust;
@@ -102,7 +102,7 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
 
     public bool IsEditing => ExpectedRevision is not null;
 
-    public string EditorTitle => IsEditing ? "Edit File Connection" : "New File Connection";
+    public string EditorTitle => IsEditing ? FilesText.EditConnectionTitle : FilesText.NewConnectionTitle;
 
     public string ProfileId => _id.Value;
 
@@ -318,9 +318,9 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
 
     public string HostKeyReviewTitle => _hostKeyReview?.Disposition switch
     {
-        SshHostKeyDisposition.Unknown => "Unknown SSH host key",
-        SshHostKeyDisposition.Changed => "SSH host key changed",
-        _ => "SSH host-key review",
+        SshHostKeyDisposition.Unknown => FilesText.HostKeyUnknownTitle,
+        SshHostKeyDisposition.Changed => FilesText.HostKeyChangedTitle,
+        _ => FilesText.HostKeyReviewTitle,
     };
 
     public string PresentedHostKey => FormatHostKey(_hostKeyReview?.Presented);
@@ -330,8 +330,8 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     public string HostKeyReviewStatus => _hostKeyReviewStatus;
 
     public string HostKeyActionText => _hostKeyReview?.Disposition == SshHostKeyDisposition.Changed
-        ? "Replace Trusted Key…"
-        : "Trust This Key…";
+        ? FilesText.ReplaceTrustedKey
+        : FilesText.TrustThisKey;
 
     public bool CanApplyHostKeyTrust => HasHostKeyReview && !IsTesting && !_isApplyingHostKeyTrust;
 
@@ -352,23 +352,23 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
         }
         catch (Exception exception) when (exception is ArgumentException or UriFormatException)
         {
-            TestStatus = "Validation failed";
+            TestStatus = CommonText.ValidationFailed;
             TestDetail = FailureReason.Refusal(
                 "file-provider.editor.test.refused",
                 exception,
-                "Asura can't test the file provider with these settings. Check each value, then test again.");
+                FilesText.ProviderTestRefused);
             ReportError(TestDetail, TestStatus);
             return;
         }
 
         IsTesting = true;
         ClearHostKeyReview();
-        TestStatus = "Testing file location";
-        TestDetail = "Connecting and listing the starting folder…";
+        TestStatus = FilesText.TestingLocation;
+        TestDetail = FilesText.TestingLocationDetail;
         try
         {
             var result = await _runtime.TestAsync(profile, cancellationToken);
-            TestStatus = result.IsSuccess ? "File location connected" : "Test failed";
+            TestStatus = result.IsSuccess ? FilesText.LocationConnected : CommonText.TestFailed;
             TestDetail = result.Message;
             if (!result.IsSuccess)
             {
@@ -383,13 +383,13 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            TestStatus = "Test canceled";
-            TestDetail = "The provider test was canceled.";
+            TestStatus = CommonText.TestCanceled;
+            TestDetail = FilesText.ProviderTestCanceled;
         }
         catch (Exception)
         {
-            TestStatus = "Test failed";
-            TestDetail = "Asura couldn't finish testing the file provider. Try again.";
+            TestStatus = CommonText.TestFailed;
+            TestDetail = FilesText.ProviderTestFailed;
             ReportError(TestDetail, TestStatus);
         }
         finally
@@ -420,7 +420,7 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
             _hostKeyReviewStatus = FailureReason.Refusal(
                 "file-provider.editor.host-key.refused",
                 exception,
-                "Asura can't trust the host key until the provider's settings are complete. Check each value, then try again.");
+                FilesText.HostKeyTrustRefused);
             OnPropertyChanged(nameof(HostKeyReviewStatus));
             return;
         }
@@ -428,8 +428,8 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
         _isApplyingHostKeyTrust = true;
         OnPropertyChanged(nameof(CanApplyHostKeyTrust));
         _hostKeyReviewStatus = review.Disposition == SshHostKeyDisposition.Changed
-            ? "Replacing the exact reviewed host key…"
-            : "Trusting the exact reviewed host key…";
+            ? FilesText.ReplacingHostKey
+            : FilesText.TrustingHostKey;
         OnPropertyChanged(nameof(HostKeyReviewStatus));
         try
         {
@@ -449,12 +449,12 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
             }
 
             ClearHostKeyReview();
-            TestStatus = "Host key trusted";
-            TestDetail = "The server’s host key is trusted. Testing the file location again…";
+            TestStatus = FilesText.HostKeyTrusted;
+            TestDetail = FilesText.HostKeyTrustedDetail;
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            _hostKeyReviewStatus = "The host key wasn’t trusted because the review was canceled.";
+            _hostKeyReviewStatus = FilesText.HostKeyReviewCanceled;
             OnPropertyChanged(nameof(HostKeyReviewStatus));
             return;
         }
@@ -473,28 +473,28 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     {
         if (_hostKeyRepair is null)
         {
-            TestDetail = $"{TestDetail} Open the referenced SSH connection to review its host key.";
+            TestDetail = FilesText.OpenSshConnectionToReview(TestDetail);
             return;
         }
 
         var result = await _hostKeyRepair.InspectSshHostKeyAsync(profile, cancellationToken);
         if (result is ConnectionRuntimeResult<SshHostKeyReview>.Failure failure)
         {
-            TestDetail = $"{TestDetail} Asura couldn’t check the server’s host key. {failure.Error.Message}";
+            TestDetail = FilesText.HostKeyCheckFailed(TestDetail, failure.Error.Message);
             return;
         }
 
         var review = ((ConnectionRuntimeResult<SshHostKeyReview>.Success)result).Value;
         if (review.Disposition is not (SshHostKeyDisposition.Unknown or SshHostKeyDisposition.Changed))
         {
-            TestDetail = $"{TestDetail} The connection trust changed; run the test again.";
+            TestDetail = FilesText.ConnectionTrustChanged(TestDetail);
             return;
         }
 
         _hostKeyReview = review;
         _hostKeyReviewStatus = review.Disposition == SshHostKeyDisposition.Changed
-            ? "Compare both fingerprints before explicitly replacing the trusted key."
-            : "Confirm this fingerprint through a separate trusted channel before accepting it.";
+            ? FilesText.CompareFingerprints
+            : FilesText.ConfirmFingerprint;
         NotifyHostKeyReviewChanged();
     }
 
@@ -525,17 +525,17 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     private FileProviderProfile BuildProfile() => new(
         _id,
         _schemaVersion,
-        Required(Name, "Provider name"),
+        Required(Name, FilesText.ProviderNameRequired),
         BuildConfiguration());
 
     private FileProviderConfiguration BuildConfiguration() => Kind switch
     {
         FileProviderKind.Local => new FileProviderConfiguration.Local(
-            Required(LocalRoot, "Local root")),
+            Required(LocalRoot, FilesText.LocalRootRequired)),
         FileProviderKind.S3 => new FileProviderConfiguration.S3(
-            Required(BucketName, "Bucket name"),
+            Required(BucketName, FilesText.BucketNameRequired),
             Optional(Region),
-            string.IsNullOrWhiteSpace(ServiceUri) ? null : RequiredUri(ServiceUri, "Service URI"),
+            string.IsNullOrWhiteSpace(ServiceUri) ? null : RequiredUri(ServiceUri, FilesText.ServiceUriRequired, FilesText.ServiceUriAbsolute),
             ForcePathStyle,
             AllowInsecureTransport,
             SelectedCredential?.Reference,
@@ -544,32 +544,32 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
             SelectedSshConnection?.Id
                 ?? throw InvalidField.Exception(
                     nameof(SelectedSshConnection),
-                    "Choose the SSH connection for SFTP to use."),
-            Required(RemoteRoot, "Remote root")),
+                    FilesText.ChooseSftpConnection),
+            Required(RemoteRoot, FilesText.RemoteRootRequired)),
         FileProviderKind.Ftp => new FileProviderConfiguration.Ftp(
-            Required(Host, "FTP host"),
+            Required(Host, FilesText.FtpHostRequired),
             ValidPort(),
             Optional(Username),
             SelectedCredential?.Reference,
             FtpSecurity,
             FtpConnectionMode,
-            Required(RemoteRoot, "Remote root"),
+            Required(RemoteRoot, FilesText.RemoteRootRequired),
             AllowPlaintext),
         FileProviderKind.Smb => new FileProviderConfiguration.Smb(
-            Required(Server, "SMB server"),
-            Required(Share, "SMB share"),
+            Required(Server, FilesText.SmbServerRequired),
+            Required(Share, FilesText.SmbShareRequired),
             SmbCredentialMode,
             Optional(Domain),
-            UsesSmbCredential ? Required(Username, "SMB username") : null,
+            UsesSmbCredential ? Required(Username, FilesText.SmbUsernameRequired) : null,
             UsesSmbCredential
                 ? SelectedCredential?.Reference
                     ?? throw InvalidField.Exception(
                         nameof(SelectedCredential),
-                        "Choose the saved credential that holds the SMB password.")
+                        FilesText.ChooseSmbCredential)
                 : null,
-            Required(RemoteRoot, "Remote root")),
+            Required(RemoteRoot, FilesText.RemoteRootRequired)),
         FileProviderKind.WebDav => new FileProviderConfiguration.WebDav(
-            RequiredUri(BaseUri, "WebDAV base URI"),
+            RequiredUri(BaseUri, FilesText.WebDavUriRequired, FilesText.WebDavUriAbsolute),
             Optional(Username),
             SelectedCredential?.Reference,
             AllowInsecureTransport),
@@ -660,7 +660,7 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     {
         var options = new List<FileProviderSecretOption>
         {
-            new(null, "No stored credential", string.Empty, true),
+            new(null, FilesText.NoStoredCredential, string.Empty, true),
         };
         options.AddRange(secrets
             .Where(item => item.SecretScope.Kind == SecretScopeKind.FileProvider
@@ -682,7 +682,7 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
         if (referenced is { } reference
             && options.All(item => item.Reference != reference))
         {
-            options.Add(new FileProviderSecretOption(reference, "Missing credential", "UNAVAILABLE", false));
+            options.Add(new FileProviderSecretOption(reference, FilesText.MissingCredential, "UNAVAILABLE", false));
         }
 
         return options.AsReadOnly();
@@ -694,12 +694,12 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
     /// </summary>
     private static string Required(
         string value,
-        string label,
+        string requiredMessage,
         [CallerArgumentExpression(nameof(value))] string field = "")
     {
         if (string.IsNullOrWhiteSpace(value))
         {
-            throw InvalidField.Exception(field, $"{label} is required.");
+            throw InvalidField.Exception(field, requiredMessage);
         }
 
         return value.Trim();
@@ -717,12 +717,13 @@ public sealed class FileProviderProfileEditorViewModel : ObservableObject
 
     private static Uri RequiredUri(
         string value,
-        string label,
+        string requiredMessage,
+        string absoluteMessage,
         [CallerArgumentExpression(nameof(value))] string field = "")
     {
-        if (!Uri.TryCreate(Required(value, label, field), UriKind.Absolute, out var uri))
+        if (!Uri.TryCreate(Required(value, requiredMessage, field), UriKind.Absolute, out var uri))
         {
-            throw InvalidField.Exception(field, $"{label} must be an absolute URI.");
+            throw InvalidField.Exception(field, absoluteMessage);
         }
 
         return uri;

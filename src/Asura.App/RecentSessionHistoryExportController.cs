@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -32,7 +33,7 @@ public sealed class RecentSessionHistoryExportController
         ArgumentNullException.ThrowIfNull(recentSessions);
         var outcome = Failure(
             RecentSessionHistoryExportErrorCode.DestinationUnavailable,
-            "Asura couldn't save the history file. Choose another location, then try again.");
+            ShellText.HistoryFileSaveFailed);
         string? temporaryPath = null;
         try
         {
@@ -45,7 +46,7 @@ public sealed class RecentSessionHistoryExportController
             {
                 outcome = Failure(
                     RecentSessionHistoryExportErrorCode.Cancelled,
-                    "The session-history export was canceled.");
+                    ShellText.HistoryFileExportCanceled);
             }
             else
             {
@@ -92,7 +93,7 @@ public sealed class RecentSessionHistoryExportController
         {
             outcome = Failure(
                 RecentSessionHistoryExportErrorCode.Cancelled,
-                "The session-history export was canceled.");
+                ShellText.HistoryFileExportCanceled);
         }
         catch (Exception exception) when (exception is ArgumentException
             or IOException
@@ -101,7 +102,7 @@ public sealed class RecentSessionHistoryExportController
         {
             outcome = Failure(
                 RecentSessionHistoryExportErrorCode.DestinationUnavailable,
-                "Asura couldn't save the history file. Choose another location, then try again.");
+                ShellText.HistoryFileSaveFailed);
         }
         finally
         {
@@ -117,7 +118,7 @@ public sealed class RecentSessionHistoryExportController
                 {
                     outcome = Failure(
                         RecentSessionHistoryExportErrorCode.CleanupFailure,
-                        $"The export didn't finish, and Asura couldn't remove the temporary file “{Path.GetFileName(temporaryPath)}”. Delete it from the folder you chose, then try again.");
+                        ShellText.HistoryFileCleanupFailed(Path.GetFileName(temporaryPath)));
                 }
             }
         }

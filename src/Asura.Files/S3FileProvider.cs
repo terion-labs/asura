@@ -3,6 +3,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Amazon.S3;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -100,8 +101,7 @@ public sealed partial class S3FileProvider : IFileProvider
                 {
                     return Failure<FileAccessControl>(
                         FileProviderErrorCode.UnsupportedCapability,
-                        "An object store is described by who is granted what, "
-                        + "not by permission bits.");
+                        FilesText.S3ProviderGrantsOnly);
                 }
 
                 var resolved = ResolveObject(request.Location);
@@ -250,7 +250,7 @@ public sealed partial class S3FileProvider : IFileProvider
         {
             return Failure<ResolvedS3Object>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The S3 bucket root is not an object.");
+                FilesText.S3ProviderBucketRoot);
         }
 
         var keyError = ValidateObjectKey(key);
@@ -288,7 +288,7 @@ public sealed partial class S3FileProvider : IFileProvider
             default:
                 return Failure<ResolvedS3Prefix>(
                     FileProviderErrorCode.NotDirectory,
-                    "An exact S3 object key is not a navigable prefix.");
+                    FilesText.S3ProviderKeyNotPrefix);
         }
 
         var prefixError = ValidatePrefix(prefix);
@@ -302,7 +302,7 @@ public sealed partial class S3FileProvider : IFileProvider
         {
             return Failure<ResolvedS3Prefix>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The S3 prefix location version is invalid.");
+                FilesText.S3ProviderPrefixVersionInvalid);
         }
 
         return FileProviderResult<ResolvedS3Prefix>.Success(
@@ -314,7 +314,7 @@ public sealed partial class S3FileProvider : IFileProvider
             ? null
             : FileProviderError.Create(
                 FileProviderErrorCode.InvalidLocation,
-                "The location belongs to another S3 profile or bucket authority.");
+                FilesText.S3ProviderOtherLocation);
 
     private static FileProviderError? ValidateObjectKey(string key)
     {
@@ -322,7 +322,7 @@ public sealed partial class S3FileProvider : IFileProvider
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.InvalidLocation,
-                "An S3 object key must contain between 1 and 1,024 UTF-8 bytes.");
+                FilesText.S3ProviderKeyLength);
         }
 
         try
@@ -331,14 +331,14 @@ public sealed partial class S3FileProvider : IFileProvider
             {
                 return FileProviderError.Create(
                     FileProviderErrorCode.InvalidLocation,
-                    "An S3 object key must contain between 1 and 1,024 UTF-8 bytes.");
+                    FilesText.S3ProviderKeyLength);
             }
         }
         catch (EncoderFallbackException)
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.InvalidName,
-                "An S3 object key must be valid Unicode text with an exact UTF-8 representation.");
+                FilesText.S3ProviderKeyEncoding);
         }
 
         return null;
@@ -394,7 +394,7 @@ public sealed partial class S3FileProvider : IFileProvider
         {
             return Failure<FileVersion>(
                 FileProviderErrorCode.IoFailure,
-                "The S3 service returned an invalid or missing ETag.");
+                FilesText.S3ProviderInvalidETag);
         }
     }
 
@@ -440,7 +440,7 @@ public sealed partial class S3FileProvider : IFileProvider
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            return Failure<T>(FileProviderErrorCode.Cancelled, "The S3 operation was canceled.");
+            return Failure<T>(FileProviderErrorCode.Cancelled, FilesText.S3ProviderCanceled);
         }
         catch (OperationCanceledException exception)
         {
@@ -464,7 +464,7 @@ public sealed partial class S3FileProvider : IFileProvider
         }
     }
 
-    private const string ServiceName = "the S3 service";
+    private const string ServiceName = "s3";
 
     private const string DiagnosticPrefix = "files.s3";
 
@@ -497,7 +497,7 @@ public sealed partial class S3FileProvider : IFileProvider
         {
             return FileProviderError.Create(
                 FileProviderErrorCode.LimitExceeded,
-                "The S3 service didn't accept the request because the item is too large or the request goes past a service limit.");
+                FilesText.S3ProviderTooLarge);
         }
 
         return exception.StatusCode switch

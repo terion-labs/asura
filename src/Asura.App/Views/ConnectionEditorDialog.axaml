@@ -2,7 +2,9 @@
     x:Class="Asura.App.Views.ConnectionEditorDialog"
     x:DataType="vm:UnifiedConnectionEditorViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:core="using:Asura.Core"
@@ -14,7 +16,7 @@
     CanResize="True">
   <controls:DialogShell
       Title="{Binding EditorTitle}"
-      Subtitle="Configure the connection and its credentials."
+      Subtitle="{x:Static v:ConnectionsText.ConnectionEditorSubtitle}"
       Chrome="Editor"
       FooterHint="{Binding TestFooterHint}">
     <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
@@ -31,10 +33,10 @@
       <!-- Every family starts the same way: a name and a type. -->
       <controls:SurfaceCard>
         <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
-          <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
-            <TextBox Text="{Binding Name}" PlaceholderText="{Binding NamePlaceholder}" AutomationProperties.Name="Connection name" />
+          <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
+            <TextBox Text="{Binding Name}" PlaceholderText="{Binding NamePlaceholder}" AutomationProperties.Name="{x:Static v:ConnectionsText.ConnectionNameFieldName}" />
           </controls:LabeledField>
-          <controls:LabeledField Label="Type">
+          <controls:LabeledField Label="{x:Static v:CommonText.Type}">
             <ComboBox
                 HorizontalAlignment="Stretch"
                 ItemsSource="{Binding TypeOptions}"
@@ -53,8 +55,8 @@
       <StackPanel IsVisible="{Binding IsTerminal}" Spacing="{DynamicResource ShellSpaceMd}">
         <StackPanel DataContext="{Binding Terminal}" Spacing="{DynamicResource ShellSpaceMd}">
           <controls:SurfaceCard IsVisible="{Binding ShowsLocalShell}">
-            <controls:LabeledField Label="Shell executable" Hint="Leave blank to use the host default shell.">
-              <controls:PathField Path="{Binding LocalShell}" PlaceholderText="/bin/zsh" PickerTitle="Choose Shell" AutomationProperties.Name="Shell executable" />
+            <controls:LabeledField Label="{x:Static v:ConnectionsText.ShellExecutableLabel}" Hint="{x:Static v:ConnectionsText.ShellExecutableHint}">
+              <controls:PathField Path="{Binding LocalShell}" PlaceholderText="/bin/zsh" PickerTitle="{x:Static v:ConnectionsText.ChooseShellPickerTitle}" AutomationProperties.Name="{x:Static v:ConnectionsText.ShellExecutableLabel}" />
             </controls:LabeledField>
           </controls:SurfaceCard>
 
@@ -64,14 +66,14 @@
                    connection and uses its endpoint and credentials live —
                    later edits to the saved connection apply here too. -->
               <controls:LabeledField
-                  Label="From saved connection"
+                  Label="{x:Static v:ConnectionsText.FromSavedConnectionLabel}"
                   Hint="{Binding SavedSshSourceHint}"
                   IsVisible="{Binding ShowsSavedSshSources}">
                 <ComboBox
                     HorizontalAlignment="Stretch"
                     ItemsSource="{Binding SavedSshSources}"
                     SelectedItem="{Binding SelectedSavedSshSource}"
-                    AutomationProperties.Name="Use a saved SSH connection">
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.SavedSshConnectionPickerName}">
                   <ComboBox.ItemTemplate>
                     <DataTemplate>
                       <TextBlock Text="{Binding DisplayName}" />
@@ -91,42 +93,42 @@
 
               <StackPanel Spacing="{DynamicResource ShellSpaceMd}" IsVisible="{Binding ShowsSshEndpointFields}">
                 <Grid ColumnDefinitions="*,110,180" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                  <controls:LabeledField Label="Host" controls:FieldValidation.For="Host"><TextBox Text="{Binding Host}" PlaceholderText="server.example.com" /></controls:LabeledField>
-                  <controls:LabeledField Grid.Column="1" Label="Port" controls:FieldValidation.For="Port"><TextBox Text="{Binding PortText}" AutomationProperties.Name="Port" /></controls:LabeledField>
-                  <controls:LabeledField Grid.Column="2" Label="Username"><TextBox Text="{Binding Username}" PlaceholderText="Current local user" /></controls:LabeledField>
+                  <controls:LabeledField Label="{x:Static v:CommonText.Host}" controls:FieldValidation.For="Host"><TextBox Text="{Binding Host}" PlaceholderText="server.example.com" /></controls:LabeledField>
+                  <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Port}" controls:FieldValidation.For="Port"><TextBox Text="{Binding PortText}" AutomationProperties.Name="{x:Static v:CommonText.Port}" /></controls:LabeledField>
+                  <controls:LabeledField Grid.Column="2" Label="{x:Static v:CommonText.Username}"><TextBox Text="{Binding Username}" PlaceholderText="{x:Static v:ConnectionsText.CurrentLocalUserPlaceholder}" /></controls:LabeledField>
                 </Grid>
                 <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                  <controls:LabeledField Label="Authentication"><ComboBox ItemsSource="{Binding AuthenticationChoices}" SelectedItem="{Binding Authentication}" /></controls:LabeledField>
-                  <controls:LabeledField Grid.Column="1" Label="Host-key policy"><ComboBox ItemsSource="{Binding HostKeyPolicies}" SelectedItem="{Binding HostKeyPolicy}" /></controls:LabeledField>
+                  <controls:LabeledField Label="{x:Static v:ConnectionsText.AuthenticationLabel}"><ComboBox ItemsSource="{Binding AuthenticationChoices}" SelectedItem="{Binding Authentication}" /></controls:LabeledField>
+                  <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.HostKeyPolicyLabel}"><ComboBox ItemsSource="{Binding HostKeyPolicies}" SelectedItem="{Binding HostKeyPolicy}" /></controls:LabeledField>
                 </Grid>
                 <controls:LabeledField
-                    Label="Credential"
-                    Hint="Choose a saved credential for this connection or add a new one."
+                    Label="{x:Static v:ConnectionsText.CredentialLabel}"
+                    Hint="{x:Static v:ConnectionsText.CredentialHint}"
                     controls:FieldValidation.For="SecretReference"
                     IsVisible="{Binding UsesSecretReference}">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <ComboBox ItemsSource="{Binding CredentialOptions}" SelectedItem="{Binding SelectedCredential}"
-                              HorizontalAlignment="Stretch" AutomationProperties.Name="Connection credential">
+                              HorizontalAlignment="Stretch" AutomationProperties.Name="{x:Static v:ConnectionsText.ConnectionCredentialPickerName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:ConnectionCredentialOption">
                           <TextBlock Text="{Binding DisplayName}" />
                         </DataTemplate>
                       </ComboBox.ItemTemplate>
                     </ComboBox>
-                    <Button Grid.Column="1" Classes="SecondaryButton" Click="OnAddCredentialClick" Content="New Credential…" AutomationProperties.Name="New connection credential" />
+                    <Button Grid.Column="1" Classes="SecondaryButton" Click="OnAddCredentialClick" Content="{x:Static v:ConnectionsText.NewCredentialButton}" AutomationProperties.Name="{x:Static v:ConnectionsText.NewConnectionCredentialButtonName}" />
                   </Grid>
                 </controls:LabeledField>
-                <controls:LabeledField Label="Passphrase (optional)" IsVisible="{Binding UsesPassphraseReference}">
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.PassphraseOptionalLabel}" IsVisible="{Binding UsesPassphraseReference}">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <ComboBox ItemsSource="{Binding PassphraseOptions}" SelectedItem="{Binding SelectedPassphrase}"
-                              HorizontalAlignment="Stretch" AutomationProperties.Name="Private key passphrase">
+                              HorizontalAlignment="Stretch" AutomationProperties.Name="{x:Static v:ConnectionsText.PrivateKeyPassphrasePickerName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:ConnectionCredentialOption">
                           <TextBlock Text="{Binding DisplayName}" />
                         </DataTemplate>
                       </ComboBox.ItemTemplate>
                     </ComboBox>
-                    <Button Grid.Column="1" Classes="SecondaryButton" Click="OnAddPassphraseClick" Content="New Passphrase…" AutomationProperties.Name="New private key passphrase" />
+                    <Button Grid.Column="1" Classes="SecondaryButton" Click="OnAddPassphraseClick" Content="{x:Static v:ConnectionsText.NewPassphraseButton}" AutomationProperties.Name="{x:Static v:ConnectionsText.NewPassphraseButtonName}" />
                   </Grid>
                 </controls:LabeledField>
                 <components:ConnectionCredentialDraftView
@@ -140,15 +142,15 @@
 
           <controls:SurfaceCard IsVisible="{Binding IsDocker}">
             <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-              <controls:LabeledField Label="Container" controls:FieldValidation.For="Container"><TextBox Text="{Binding Container}" PlaceholderText="api-dev" /></controls:LabeledField>
-              <controls:LabeledField Grid.Column="1" Label="Docker context (optional)"><TextBox Text="{Binding DockerContext}" PlaceholderText="desktop-linux" /></controls:LabeledField>
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.DockerContainerLabel}" controls:FieldValidation.For="Container"><TextBox Text="{Binding Container}" PlaceholderText="api-dev" /></controls:LabeledField>
+              <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.DockerContextOptionalLabel}"><TextBox Text="{Binding DockerContext}" PlaceholderText="desktop-linux" /></controls:LabeledField>
             </Grid>
           </controls:SurfaceCard>
 
           <controls:SurfaceCard IsVisible="{Binding IsWsl}">
             <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-              <controls:LabeledField Label="Distribution" controls:FieldValidation.For="Distribution"><TextBox Text="{Binding Distribution}" PlaceholderText="Ubuntu-24.04" /></controls:LabeledField>
-              <controls:LabeledField Grid.Column="1" Label="Username (optional)"><TextBox Text="{Binding Username}" /></controls:LabeledField>
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.WslDistributionLabel}" controls:FieldValidation.For="Distribution"><TextBox Text="{Binding Distribution}" PlaceholderText="Ubuntu-24.04" /></controls:LabeledField>
+              <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.UsernameOptionalLabel}"><TextBox Text="{Binding Username}" /></controls:LabeledField>
             </Grid>
           </controls:SurfaceCard>
 
@@ -158,20 +160,20 @@
           <controls:SurfaceCard IsVisible="{Binding OpensGitRepository}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
             <controls:LabeledField
-                Label="Repository path"
-                Hint="The connection opens in this repository."
+                Label="{x:Static v:ConnectionsText.RepositoryPathLabel}"
+                Hint="{x:Static v:ConnectionsText.RepositoryPathHint}"
                 controls:FieldValidation.For="RepositoryPath">
               <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                 <TextBox
                     Text="{Binding RepositoryPath}"
                     PlaceholderText="/home/user/project"
-                    AutomationProperties.Name="Git repository path" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.RepositoryPathFieldName}" />
                 <Button
                     Grid.Column="1"
                     VerticalAlignment="Stretch"
                     Classes="SecondaryButton"
                     Click="OnBrowseRepositoryClick"
-                    Content="Choose…"
+                    Content="{x:Static v:CommonText.ChooseEllipsis}"
                     IsVisible="{Binding CanBrowseRepository}" />
               </Grid>
             </controls:LabeledField>
@@ -183,8 +185,8 @@
                   Height="280"
                   RepositoryChosen="OnRepositoryChosen" />
               <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                <Button Classes="SecondaryButton" Click="OnCloseRepositoryBrowserClick" Content="Cancel" AutomationProperties.Name="Close the folder browser" />
-                <Button x:Name="UseRepositoryButton" Classes="PrimaryButton" Click="OnUseRepositoryClick" Content="Use Folder" />
+                <Button Classes="SecondaryButton" Click="OnCloseRepositoryBrowserClick" Content="{x:Static v:CommonText.Cancel}" AutomationProperties.Name="{x:Static v:ConnectionsText.CloseFolderBrowserButtonName}" />
+                <Button x:Name="UseRepositoryButton" Classes="PrimaryButton" Click="OnUseRepositoryClick" Content="{x:Static v:ConnectionsText.UseFolderButton}" />
               </StackPanel>
             </StackPanel>
             </StackPanel>
@@ -195,14 +197,14 @@
               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                 <!-- A folder on this computer is chosen in the Open panel; one
                      on a remote host is typed, since the panel can't see it. -->
-                <controls:LabeledField Label="Working directory">
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.WorkingDirectoryLabel}">
                   <Panel>
-                    <controls:PathField Kind="Folder" Path="{Binding StartupDirectory}" PlaceholderText="Optional" PickerTitle="Choose Working Directory" IsVisible="{Binding IsLocal}" AutomationProperties.Name="Working directory" />
-                    <TextBox Text="{Binding StartupDirectory}" PlaceholderText="Optional" IsVisible="{Binding !IsLocal}" AutomationProperties.Name="Working directory" />
+                    <controls:PathField Kind="Folder" Path="{Binding StartupDirectory}" PlaceholderText="{x:Static v:ConnectionsText.OptionalPlaceholder}" PickerTitle="{x:Static v:ConnectionsText.ChooseWorkingDirectoryPickerTitle}" IsVisible="{Binding IsLocal}" AutomationProperties.Name="{x:Static v:ConnectionsText.WorkingDirectoryLabel}" />
+                    <TextBox Text="{Binding StartupDirectory}" PlaceholderText="{x:Static v:ConnectionsText.OptionalPlaceholder}" IsVisible="{Binding !IsLocal}" AutomationProperties.Name="{x:Static v:ConnectionsText.WorkingDirectoryLabel}" />
                   </Panel>
                 </controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Startup command">
-                  <TextBox Text="{Binding StartupCommand}" PlaceholderText="Optional command run in the shell" />
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.StartupCommandLabel}">
+                  <TextBox Text="{Binding StartupCommand}" PlaceholderText="{x:Static v:ConnectionsText.StartupCommandPlaceholder}" />
                 </controls:LabeledField>
               </Grid>
               <!-- A minor option in a form, so a checkbox in the label
@@ -211,17 +213,17 @@
               <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
                 <CheckBox
                     x:Name="KeepAliveCheckBox"
-                    Content="Keep connection alive"
+                    Content="{x:Static v:ConnectionsText.KeepAliveCheckBox}"
                     IsChecked="{Binding KeepAliveEnabled}" />
                 <StackPanel Margin="{controls:Inset Left=Xl}" Spacing="{DynamicResource ShellSpaceSm}" IsEnabled="{Binding KeepAliveEnabled}">
                   <Grid ColumnDefinitions="140,140" ColumnSpacing="{DynamicResource ShellSpaceSm}" HorizontalAlignment="Left">
-                    <controls:LabeledField Label="Interval (seconds)"><NumericUpDown Minimum="1" Maximum="86400" Value="{Binding KeepAliveSeconds}" /></controls:LabeledField>
-                    <controls:LabeledField Grid.Column="1" Label="Max failures"><NumericUpDown Minimum="1" Maximum="100" Value="{Binding KeepAliveFailures}" /></controls:LabeledField>
+                    <controls:LabeledField Label="{x:Static v:ConnectionsText.KeepAliveIntervalLabel}"><NumericUpDown Minimum="1" Maximum="86400" Value="{Binding KeepAliveSeconds}" /></controls:LabeledField>
+                    <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.KeepAliveMaxFailuresLabel}"><NumericUpDown Minimum="1" Maximum="100" Value="{Binding KeepAliveFailures}" /></controls:LabeledField>
                   </Grid>
                   <TextBlock
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="Asura checks the connection at this interval and disconnects after this many unanswered checks."
+                      Text="{x:Static v:ConnectionsText.KeepAliveDescription}"
                       TextWrapping="Wrap" />
                 </StackPanel>
               </StackPanel>
@@ -257,11 +259,11 @@
                     IsVisible="{Binding CanTrustHostKey}" />
               </Grid>
               <Grid ColumnDefinitions="110,*" RowDefinitions="Auto,Auto,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                <TextBlock Classes="Eyebrow" Text="Algorithm" />
+                <TextBlock Classes="Eyebrow" Text="{x:Static v:ConnectionsText.HostKeyAlgorithmHeading}" />
                 <TextBlock Grid.Column="1" Text="{Binding HostKeyReview.Presented.Algorithm}" />
-                <TextBlock Grid.Row="1" Classes="Eyebrow" Text="Presented" />
+                <TextBlock Grid.Row="1" Classes="Eyebrow" Text="{x:Static v:ConnectionsText.HostKeyPresentedHeading}" />
                 <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding HostKeyReview.Presented.Sha256Fingerprint}" TextWrapping="Wrap" />
-                <TextBlock Grid.Row="2" Classes="Eyebrow" Text="Previous" />
+                <TextBlock Grid.Row="2" Classes="Eyebrow" Text="{x:Static v:ConnectionsText.HostKeyPreviousHeading}" />
                 <TextBlock Grid.Row="2" Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding TrustedHostKeyFingerprint}" TextWrapping="Wrap" />
               </Grid>
             </StackPanel>
@@ -276,44 +278,44 @@
                it: this is a folder on this Mac, so the panel sees it. -->
           <controls:SurfaceCard IsVisible="{Binding IsLocal}">
             <controls:LabeledField
-                Label="Folder"
-                Hint="Asura stays inside this folder and doesn't follow links that lead outside it."
+                Label="{x:Static v:CommonText.Folder}"
+                Hint="{x:Static v:ConnectionsText.LocalFolderHint}"
                 controls:FieldValidation.For="LocalRoot">
-              <controls:PathField Kind="Folder" Path="{Binding LocalRoot}" PlaceholderText="/Users/you/Projects" AutomationProperties.Name="Folder" />
+              <controls:PathField Kind="Folder" Path="{Binding LocalRoot}" PlaceholderText="/Users/you/Projects" AutomationProperties.Name="{x:Static v:CommonText.Folder}" />
             </controls:LabeledField>
           </controls:SurfaceCard>
 
           <controls:SurfaceCard IsVisible="{Binding IsS3}">
             <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
-              <TextBlock Classes="Headline" Text="S3 / S3-compatible" />
+              <TextBlock Classes="Headline" Text="{x:Static v:ConnectionsText.S3Heading}" />
               <Grid ColumnDefinitions="2*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <controls:LabeledField Label="Bucket" controls:FieldValidation.For="BucketName"><TextBox Text="{Binding BucketName}" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Region"><TextBox Text="{Binding Region}" PlaceholderText="us-east-1" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.S3BucketLabel}" controls:FieldValidation.For="BucketName"><TextBox Text="{Binding BucketName}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.S3RegionLabel}"><TextBox Text="{Binding Region}" PlaceholderText="us-east-1" /></controls:LabeledField>
               </Grid>
-              <controls:LabeledField Label="Service URI" controls:FieldValidation.For="ServiceUri"><TextBox Text="{Binding ServiceUri}" PlaceholderText="Optional HTTPS endpoint for compatible services" /></controls:LabeledField>
-              <controls:LabeledField Label="Initial prefix"><TextBox Text="{Binding RootPrefix}" PlaceholderText="Optional/path/prefix" /></controls:LabeledField>
-              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceLg}"><CheckBox IsChecked="{Binding ForcePathStyle}" Content="Force path-style requests" /><CheckBox IsChecked="{Binding AllowInsecureTransport}" Content="Allow unencrypted HTTP" /></StackPanel>
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.S3ServiceUriLabel}" controls:FieldValidation.For="ServiceUri"><TextBox Text="{Binding ServiceUri}" PlaceholderText="{x:Static v:ConnectionsText.S3ServiceUriPlaceholder}" /></controls:LabeledField>
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.S3InitialPrefixLabel}"><TextBox Text="{Binding RootPrefix}" PlaceholderText="{x:Static v:ConnectionsText.S3InitialPrefixPlaceholder}" /></controls:LabeledField>
+              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceLg}"><CheckBox IsChecked="{Binding ForcePathStyle}" Content="{x:Static v:ConnectionsText.S3ForcePathStyleCheckBox}" /><CheckBox IsChecked="{Binding AllowInsecureTransport}" Content="{x:Static v:ConnectionsText.AllowUnencryptedHttpCheckBox}" /></StackPanel>
             </StackPanel>
           </controls:SurfaceCard>
 
           <controls:SurfaceCard IsVisible="{Binding IsSftp}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <TextBlock Classes="Headline" Text="SFTP" />
-              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="SFTP uses the same SSH connection and credentials as the terminal." TextWrapping="Wrap" />
-              <controls:LabeledField Label="SSH connection">
+              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:ConnectionsText.SftpDescription}" TextWrapping="Wrap" />
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.SshConnectionLabel}">
                 <ComboBox ItemsSource="{Binding SshConnections}" SelectedItem="{Binding SelectedSshConnection}"><ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate></ComboBox>
               </controls:LabeledField>
-              <controls:LabeledField Label="Remote root" controls:FieldValidation.For="RemoteRoot"><TextBox Text="{Binding RemoteRoot}" /></controls:LabeledField>
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.RemoteRootLabel}" controls:FieldValidation.For="RemoteRoot"><TextBox Text="{Binding RemoteRoot}" /></controls:LabeledField>
               <controls:SurfaceCard Tone="Notice" Padding="{DynamicResource ShellCardPaddingCompact}" IsVisible="{Binding HasHostKeyReview}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
                   <TextBlock FontWeight="SemiBold" Text="{Binding HostKeyReviewTitle}" />
                   <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding HostKeyReviewStatus}" TextWrapping="Wrap" />
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                    <TextBlock Classes="Eyebrow" Text="Presented" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:ConnectionsText.HostKeyPresentedHeading}" />
                     <TextBlock Text="{Binding PresentedHostKey}" TextWrapping="Wrap" />
                   </StackPanel>
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding HasTrustedHostKey}">
-                    <TextBlock Classes="Eyebrow" Text="Currently trusted" />
+                    <TextBlock Classes="Eyebrow" Text="{x:Static v:ConnectionsText.HostKeyCurrentlyTrustedHeading}" />
                     <TextBlock Text="{Binding TrustedHostKey}" TextWrapping="Wrap" />
                   </StackPanel>
                   <Button
@@ -331,18 +333,18 @@
             <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
               <TextBlock Classes="Headline" Text="FTP / FTPS" />
               <Grid ColumnDefinitions="2*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <controls:LabeledField Label="Host" controls:FieldValidation.For="Host"><TextBox Text="{Binding Host}" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Port" controls:FieldValidation.For="Port"><TextBox Text="{Binding PortText}" AutomationProperties.Name="Port" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:CommonText.Host}" controls:FieldValidation.For="Host"><TextBox Text="{Binding Host}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Port}" controls:FieldValidation.For="Port"><TextBox Text="{Binding PortText}" AutomationProperties.Name="{x:Static v:CommonText.Port}" /></controls:LabeledField>
               </Grid>
               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <controls:LabeledField Label="TLS mode"><ComboBox ItemsSource="{Binding FtpSecurityModes}" SelectedItem="{Binding FtpSecurity}" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Data connection"><ComboBox ItemsSource="{Binding FtpConnectionModes}" SelectedItem="{Binding FtpConnectionMode}" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.FtpTlsModeLabel}"><ComboBox ItemsSource="{Binding FtpSecurityModes}" SelectedItem="{Binding FtpSecurity}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.FtpDataConnectionLabel}"><ComboBox ItemsSource="{Binding FtpConnectionModes}" SelectedItem="{Binding FtpConnectionMode}" /></controls:LabeledField>
               </Grid>
               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <controls:LabeledField Label="Username"><TextBox Text="{Binding Username}" PlaceholderText="Blank for anonymous" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Remote root" controls:FieldValidation.For="RemoteRoot"><TextBox Text="{Binding RemoteRoot}" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:CommonText.Username}"><TextBox Text="{Binding Username}" PlaceholderText="{x:Static v:ConnectionsText.FtpUsernamePlaceholder}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.RemoteRootLabel}" controls:FieldValidation.For="RemoteRoot"><TextBox Text="{Binding RemoteRoot}" /></controls:LabeledField>
               </Grid>
-              <CheckBox IsVisible="{Binding IsPlaintextFtp}" IsChecked="{Binding AllowPlaintext}" Content="I understand plaintext FTP exposes credentials and files" />
+              <CheckBox IsVisible="{Binding IsPlaintextFtp}" IsChecked="{Binding AllowPlaintext}" Content="{x:Static v:ConnectionsText.FtpAllowPlaintextCheckBox}" />
             </StackPanel>
           </controls:SurfaceCard>
 
@@ -350,16 +352,16 @@
             <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
               <TextBlock Classes="Headline" Text="SMB 2/3" />
               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <controls:LabeledField Label="Server" controls:FieldValidation.For="Server"><TextBox Text="{Binding Server}" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Share" controls:FieldValidation.For="Share"><TextBox Text="{Binding Share}" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.SmbServerLabel}" controls:FieldValidation.For="Server"><TextBox Text="{Binding Server}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.SmbShareLabel}" controls:FieldValidation.For="Share"><TextBox Text="{Binding Share}" /></controls:LabeledField>
               </Grid>
               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <controls:LabeledField Label="Authentication"><ComboBox ItemsSource="{Binding SmbCredentialModes}" SelectedItem="{Binding SmbCredentialMode}" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Remote root" controls:FieldValidation.For="RemoteRoot"><TextBox Text="{Binding RemoteRoot}" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.AuthenticationLabel}"><ComboBox ItemsSource="{Binding SmbCredentialModes}" SelectedItem="{Binding SmbCredentialMode}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.RemoteRootLabel}" controls:FieldValidation.For="RemoteRoot"><TextBox Text="{Binding RemoteRoot}" /></controls:LabeledField>
               </Grid>
               <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}" IsVisible="{Binding UsesSmbCredential}">
-                <controls:LabeledField Label="Domain"><TextBox Text="{Binding Domain}" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Username" controls:FieldValidation.For="Username"><TextBox Text="{Binding Username}" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.SmbDomainLabel}"><TextBox Text="{Binding Domain}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Username}" controls:FieldValidation.For="Username"><TextBox Text="{Binding Username}" /></controls:LabeledField>
               </Grid>
             </StackPanel>
           </controls:SurfaceCard>
@@ -367,25 +369,25 @@
           <controls:SurfaceCard IsVisible="{Binding IsWebDav}">
             <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
               <TextBlock Classes="Headline" Text="WebDAV" />
-              <controls:LabeledField Label="Base URI" controls:FieldValidation.For="BaseUri"><TextBox Text="{Binding BaseUri}" /></controls:LabeledField>
-              <controls:LabeledField Label="Username"><TextBox Text="{Binding Username}" PlaceholderText="Blank when authentication is not required" /></controls:LabeledField>
-              <CheckBox IsChecked="{Binding AllowInsecureTransport}" Content="Allow unencrypted HTTP" />
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.WebDavBaseUriLabel}" controls:FieldValidation.For="BaseUri"><TextBox Text="{Binding BaseUri}" /></controls:LabeledField>
+              <controls:LabeledField Label="{x:Static v:CommonText.Username}"><TextBox Text="{Binding Username}" PlaceholderText="{x:Static v:ConnectionsText.WebDavUsernamePlaceholder}" /></controls:LabeledField>
+              <CheckBox IsChecked="{Binding AllowInsecureTransport}" Content="{x:Static v:ConnectionsText.AllowUnencryptedHttpCheckBox}" />
             </StackPanel>
           </controls:SurfaceCard>
 
           <controls:SurfaceCard IsVisible="{Binding UsesProviderCredential}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-              <TextBlock Classes="Headline" Text="Saved credential" />
+              <TextBlock Classes="Headline" Text="{x:Static v:ConnectionsText.SavedCredentialHeading}" />
               <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding SecretOptions}" SelectedItem="{Binding SelectedCredential}" AutomationProperties.Name="Credential"><ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate></ComboBox>
-                <Button Grid.Column="1" Classes="SecondaryButton" Click="OnAddFileCredentialClick" Content="New Credential…" AutomationProperties.Name="New file connection credential" />
+                <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding SecretOptions}" SelectedItem="{Binding SelectedCredential}" AutomationProperties.Name="{x:Static v:ConnectionsText.CredentialLabel}"><ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate></ComboBox>
+                <Button Grid.Column="1" Classes="SecondaryButton" Click="OnAddFileCredentialClick" Content="{x:Static v:ConnectionsText.NewCredentialButton}" AutomationProperties.Name="{x:Static v:ConnectionsText.NewFileCredentialButtonName}" />
               </Grid>
               <components:ConnectionCredentialDraftView
                   x:Name="FileCredentialDraft"
                   IsVisible="False"
                   Created="OnCredentialDraftCreated"
                   Cancelled="OnCredentialDraftCancelled" />
-              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Choose a credential saved for this connection. An S3 credential is JSON with accessKeyId, secretAccessKey, and an optional sessionToken." TextWrapping="Wrap" />
+              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:ConnectionsText.FileCredentialDescription}" TextWrapping="Wrap" />
             </StackPanel>
           </controls:SurfaceCard>
 
@@ -394,24 +396,24 @@
 
       <StackPanel IsVisible="{Binding IsKubernetes}" Spacing="{DynamicResource ShellSpaceMd}">
         <StackPanel DataContext="{Binding Kubernetes}" Spacing="{DynamicResource ShellSpaceMd}">
-          <controls:LabeledField Label="Kubeconfig file"><controls:PathField Path="{Binding KubeconfigPath}" PlaceholderText="~/.kube/config" PickerTitle="Choose Kubeconfig File" AutomationProperties.Name="Kubeconfig file" /></controls:LabeledField>
-          <Button Content="Review Configuration" Command="{Binding ReviewCommand}" HorizontalAlignment="Left" />
+          <controls:LabeledField Label="{x:Static v:ConnectionsText.KubeconfigFileLabel}"><controls:PathField Path="{Binding KubeconfigPath}" PlaceholderText="~/.kube/config" PickerTitle="{x:Static v:ConnectionsText.ChooseKubeconfigFilePickerTitle}" AutomationProperties.Name="{x:Static v:ConnectionsText.KubeconfigFileLabel}" /></controls:LabeledField>
+          <Button Content="{x:Static v:ConnectionsText.KubernetesReviewConfigurationButton}" Command="{Binding ReviewCommand}" HorizontalAlignment="Left" />
           <TextBlock Classes="Muted" Text="{Binding ReviewStatus}" TextWrapping="Wrap" />
-          <ComboBox ItemsSource="{Binding Contexts}" SelectedItem="{Binding SelectedContext}" HorizontalAlignment="Stretch" AutomationProperties.Name="Discovered Kubernetes contexts">
+          <ComboBox ItemsSource="{Binding Contexts}" SelectedItem="{Binding SelectedContext}" HorizontalAlignment="Stretch" AutomationProperties.Name="{x:Static v:ConnectionsText.KubernetesContextsPickerName}">
             <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding ContextName}" /></DataTemplate></ComboBox.ItemTemplate>
           </ComboBox>
           <TextBlock Classes="Muted" Text="{Binding ContextDescription}" TextWrapping="Wrap" />
           <TextBlock Classes="Muted" Text="{Binding CredentialFilesDescription}" TextWrapping="Wrap" />
-          <CheckBox Content="Trust this endpoint, TLS configuration and credential sources" IsChecked="{Binding TrustConfiguration}" />
-          <TextBlock Classes="Muted" Text="Without workspace isolation, credential files and commands use this computer. Isolated workspaces resolve credentials inside the workspace." TextWrapping="Wrap" />
+          <CheckBox Content="{x:Static v:ConnectionsText.KubernetesTrustConfigurationCheckBox}" IsChecked="{Binding TrustConfiguration}" />
+          <TextBlock Classes="Muted" Text="{x:Static v:ConnectionsText.KubernetesTrustConfigurationDescription}" TextWrapping="Wrap" />
           <StackPanel IsVisible="{Binding HasCredentialCommand}" Spacing="{DynamicResource ShellSpaceSm}">
             <TextBlock Text="{Binding CredentialCommandDescription}" TextWrapping="Wrap" />
-            <CheckBox Content="Trust this exact credential command when connecting" IsChecked="{Binding TrustCredentialCommand}" />
-            <TextBlock Classes="Muted" Text="Without workspace isolation, authentication runs on this computer using its installed tools, login files, and network. Kubernetes traffic uses the workspace network connection. In isolated workspaces, authentication runs inside the workspace." TextWrapping="Wrap" />
+            <CheckBox Content="{x:Static v:ConnectionsText.KubernetesTrustCredentialCommandCheckBox}" IsChecked="{Binding TrustCredentialCommand}" />
+            <TextBlock Classes="Muted" Text="{x:Static v:ConnectionsText.KubernetesTrustCredentialCommandDescription}" TextWrapping="Wrap" />
           </StackPanel>
-          <controls:LabeledField Label="Context"><TextBox Text="{Binding ContextName}" PlaceholderText="Exact kubeconfig context name" AutomationProperties.Name="Kubernetes context" /></controls:LabeledField>
-          <controls:LabeledField Label="Default namespace"><TextBox Text="{Binding Namespace}" AutomationProperties.Name="Default Kubernetes namespace" /></controls:LabeledField>
-          <TextBlock Classes="Muted" Text="Saving does not connect or run credential plugins. The selected context is bound to this connection; kubectl current-context remains unchanged." TextWrapping="Wrap" />
+          <controls:LabeledField Label="{x:Static v:ConnectionsText.KubernetesContextLabel}"><TextBox Text="{Binding ContextName}" PlaceholderText="{x:Static v:ConnectionsText.KubernetesContextPlaceholder}" AutomationProperties.Name="{x:Static v:ConnectionsText.KubernetesContextFieldName}" /></controls:LabeledField>
+          <controls:LabeledField Label="{x:Static v:ConnectionsText.KubernetesDefaultNamespaceLabel}"><TextBox Text="{Binding Namespace}" AutomationProperties.Name="{x:Static v:ConnectionsText.KubernetesDefaultNamespaceFieldName}" /></controls:LabeledField>
+          <TextBlock Classes="Muted" Text="{x:Static v:ConnectionsText.KubernetesSavingDescription}" TextWrapping="Wrap" />
         </StackPanel>
       </StackPanel>
 
@@ -425,54 +427,54 @@
                 <RadioButton
                     GroupName="DatabaseInputMode"
                     IsChecked="{Binding UseFields, Mode=OneWay}"
-                    Content="Parameters"
-                    AutomationProperties.Name="Describe the connection with fields" />
+                    Content="{x:Static v:ConnectionsText.DatabaseInputModeParameters}"
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseInputModeParametersName}" />
                 <RadioButton
                     GroupName="DatabaseInputMode"
                     IsChecked="{Binding UseConnectionString, Mode=TwoWay}"
-                    Content="Connection string"
-                    AutomationProperties.Name="Describe the connection with one string" />
+                    Content="{x:Static v:ConnectionsText.DatabaseInputModeConnectionString}"
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseInputModeConnectionStringName}" />
               </StackPanel>
 
               <!-- One pasted string: engine URL or keyword form -->
               <controls:LabeledField
                   Label="URL"
                   controls:FieldValidation.For="ConnectionStringInput"
-                  Hint="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='A URL (postgresql://…, mysql://…) or a keyword string. When you store it, a password in the string goes to {0}, never into the saved connection.'}"
+                  Hint="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:ConnectionsTextConverters.DatabaseConnectionStringHint}}"
                   IsVisible="{Binding UseConnectionString}">
                 <TextBox
                     Text="{Binding ConnectionStringInput}"
                     PlaceholderText="{Binding ConnectionStringHint}"
-                    AutomationProperties.Name="Database connection string or URL" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseConnectionStringFieldName}" />
               </controls:LabeledField>
 
               <!-- Structured fields -->
               <StackPanel Spacing="{DynamicResource ShellSpaceMd}" IsVisible="{Binding UseFields}">
-                <controls:LabeledField Label="File" IsVisible="{Binding IsFileBased}" controls:FieldValidation.For="FilePath">
+                <controls:LabeledField Label="{x:Static v:CommonText.File}" IsVisible="{Binding IsFileBased}" controls:FieldValidation.For="FilePath">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <TextBox Text="{Binding FilePath}" PlaceholderText="{Binding ConnectionStringHint}" AutomationProperties.Name="Database file path" />
+                    <TextBox Text="{Binding FilePath}" PlaceholderText="{Binding ConnectionStringHint}" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseFilePathFieldName}" />
                     <Button
                         x:Name="ChooseDatabaseFileButton"
                         Grid.Column="1"
                         VerticalAlignment="Stretch"
                         Classes="SecondaryButton"
                         Click="OnChooseDatabaseFileClick"
-                        Content="Choose…"
-                        AutomationProperties.Name="Choose a database file" />
+                        Content="{x:Static v:CommonText.ChooseEllipsis}"
+                        AutomationProperties.Name="{x:Static v:ConnectionsText.ChooseDatabaseFileButtonName}" />
                   </Grid>
                 </controls:LabeledField>
 
                 <Grid ColumnDefinitions="*,110" ColumnSpacing="{DynamicResource ShellSpaceSm}" IsVisible="{Binding IsServerBased}">
-                  <controls:LabeledField Label="Host"><TextBox Text="{Binding Host}" PlaceholderText="localhost" AutomationProperties.Name="Database host" /></controls:LabeledField>
-                  <controls:LabeledField Grid.Column="1" Label="Port" controls:FieldValidation.For="Port"><TextBox Text="{Binding Port}" PlaceholderText="{Binding PortPlaceholder}" AutomationProperties.Name="Database port" /></controls:LabeledField>
+                  <controls:LabeledField Label="{x:Static v:CommonText.Host}"><TextBox Text="{Binding Host}" PlaceholderText="localhost" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseHostFieldName}" /></controls:LabeledField>
+                  <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Port}" controls:FieldValidation.For="Port"><TextBox Text="{Binding Port}" PlaceholderText="{Binding PortPlaceholder}" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabasePortFieldName}" /></controls:LabeledField>
                 </Grid>
 
-                <controls:LabeledField Label="Username" IsVisible="{Binding IsServerBased}">
-                  <TextBox Text="{Binding Username}" AutomationProperties.Name="Database username" />
+                <controls:LabeledField Label="{x:Static v:CommonText.Username}" IsVisible="{Binding IsServerBased}">
+                  <TextBox Text="{Binding Username}" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseUsernameFieldName}" />
                 </controls:LabeledField>
 
-                <controls:LabeledField Label="Password" IsVisible="{Binding IsServerBased}">
-                  <TextBox Text="{Binding Password}" PasswordChar="•" PlaceholderText="Password" AutomationProperties.Name="Database password" />
+                <controls:LabeledField Label="{x:Static v:CommonText.Password}" IsVisible="{Binding IsServerBased}">
+                  <TextBox Text="{Binding Password}" PasswordChar="•" PlaceholderText="{x:Static v:CommonText.Password}" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabasePasswordFieldName}" />
                 </controls:LabeledField>
                 <!-- What storing means is said under the checkbox, not only in
                      a tooltip nobody hovers. -->
@@ -480,21 +482,21 @@
                   <CheckBox
                       x:Name="StorePasswordCheckBox"
                       IsChecked="{Binding StorePassword}"
-                      Content="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}Store the password in {0}}" />
+                      Content="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:ConnectionsTextConverters.StorePasswordInSecretStore}}" />
                   <TextBlock
                       Margin="{controls:Inset Left=Xl}"
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="The saved connection never contains the password. If it isn't stored, Asura asks for it each time you connect."
+                      Text="{x:Static v:ConnectionsText.DatabasePasswordNote}"
                       TextWrapping="Wrap" />
                 </StackPanel>
 
                 <controls:LabeledField Label="{Binding DatabaseLabel}" IsVisible="{Binding IsServerBased}">
-                  <TextBox Text="{Binding DatabaseName}" PlaceholderText="Database name" AutomationProperties.Name="Database name" />
+                  <TextBox Text="{Binding DatabaseName}" PlaceholderText="{x:Static v:ConnectionsText.DatabaseNamePlaceholder}" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseNameFieldName}" />
                 </controls:LabeledField>
 
-                <controls:LabeledField Label="Options">
-                  <TextBox Text="{Binding Options}" PlaceholderText="Key=Value;…" AutomationProperties.Name="Additional connection options" />
+                <controls:LabeledField Label="{x:Static v:ConnectionsText.DatabaseOptionsLabel}">
+                  <TextBox Text="{Binding Options}" PlaceholderText="Key=Value;…" AutomationProperties.Name="{x:Static v:ConnectionsText.DatabaseOptionsFieldName}" />
                 </controls:LabeledField>
               </StackPanel>
             </StackPanel>
@@ -502,40 +504,40 @@
 
           <controls:SurfaceCard IsVisible="{Binding ShowsTunnel}">
             <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
-              <controls:LabeledField Label="SSH tunnel">
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.SshTunnelLabel}">
                 <ComboBox
                     HorizontalAlignment="Stretch"
                     ItemsSource="{Binding TunnelOptions}"
                     SelectedItem="{Binding SelectedTunnel}"
-                    AutomationProperties.Name="SSH tunnel connection">
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.SshTunnelPickerName}">
                   <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                 </ComboBox>
               </controls:LabeledField>
 
               <Grid ColumnDefinitions="*,110" ColumnSpacing="{DynamicResource ShellSpaceSm}" IsVisible="{Binding IsInlineTunnel}">
-                <controls:LabeledField Label="Host" controls:FieldValidation.For="TunnelHost"><TextBox Text="{Binding TunnelHost}" PlaceholderText="bastion.example.com" AutomationProperties.Name="Tunnel host" /></controls:LabeledField>
-                <controls:LabeledField Grid.Column="1" Label="Port" controls:FieldValidation.For="TunnelPort"><TextBox Text="{Binding TunnelPort}" PlaceholderText="22" AutomationProperties.Name="Tunnel port" /></controls:LabeledField>
+                <controls:LabeledField Label="{x:Static v:CommonText.Host}" controls:FieldValidation.For="TunnelHost"><TextBox Text="{Binding TunnelHost}" PlaceholderText="bastion.example.com" AutomationProperties.Name="{x:Static v:ConnectionsText.TunnelHostFieldName}" /></controls:LabeledField>
+                <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Port}" controls:FieldValidation.For="TunnelPort"><TextBox Text="{Binding TunnelPort}" PlaceholderText="22" AutomationProperties.Name="{x:Static v:ConnectionsText.TunnelPortFieldName}" /></controls:LabeledField>
               </Grid>
 
-              <controls:LabeledField Label="Username" IsVisible="{Binding IsInlineTunnel}">
-                <TextBox Text="{Binding TunnelUsername}" PlaceholderText="Current local user" AutomationProperties.Name="Tunnel username" />
+              <controls:LabeledField Label="{x:Static v:CommonText.Username}" IsVisible="{Binding IsInlineTunnel}">
+                <TextBox Text="{Binding TunnelUsername}" PlaceholderText="{x:Static v:ConnectionsText.CurrentLocalUserPlaceholder}" AutomationProperties.Name="{x:Static v:ConnectionsText.TunnelUsernameFieldName}" />
               </controls:LabeledField>
 
-              <controls:LabeledField Label="Authentication" IsVisible="{Binding IsInlineTunnel}" controls:FieldValidation.For="TunnelPassword">
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.AuthenticationLabel}" IsVisible="{Binding IsInlineTunnel}" controls:FieldValidation.For="TunnelPassword">
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                  <ComboBox MinWidth="170" ItemsSource="{Binding TunnelAuthenticationChoices}" SelectedItem="{Binding TunnelAuthentication}" AutomationProperties.Name="Tunnel authentication" />
-                  <TextBox Grid.Column="1" IsVisible="{Binding TunnelUsesPassword}" Text="{Binding TunnelPassword}" PasswordChar="•" PlaceholderText="Password" AutomationProperties.Name="Tunnel password" />
+                  <ComboBox MinWidth="170" ItemsSource="{Binding TunnelAuthenticationChoices}" SelectedItem="{Binding TunnelAuthentication}" AutomationProperties.Name="{x:Static v:ConnectionsText.TunnelAuthenticationPickerName}" />
+                  <TextBox Grid.Column="1" IsVisible="{Binding TunnelUsesPassword}" Text="{Binding TunnelPassword}" PasswordChar="•" PlaceholderText="{x:Static v:CommonText.Password}" AutomationProperties.Name="{x:Static v:ConnectionsText.TunnelPasswordFieldName}" />
                 </Grid>
               </controls:LabeledField>
-              <controls:LabeledField Label="Host-key policy" IsVisible="{Binding IsInlineTunnel}">
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.HostKeyPolicyLabel}" IsVisible="{Binding IsInlineTunnel}">
                 <ComboBox ItemsSource="{Binding TunnelHostKeyPolicies}" SelectedItem="{Binding TunnelHostKeyPolicy}" />
               </controls:LabeledField>
               <controls:SurfaceCard Tone="Notice" IsVisible="{Binding HasHostKeyReview}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                  <TextBlock Text="SSH server identity needs review" FontWeight="SemiBold" />
+                  <TextBlock Text="{x:Static v:ConnectionsText.SshServerIdentityNeedsReview}" FontWeight="SemiBold" />
                   <TextBlock Text="{Binding HostKeyReview.Endpoint}" TextWrapping="Wrap" />
                   <TextBlock Text="{Binding HostKeyReview.Presented.Sha256Fingerprint}" TextWrapping="Wrap" />
-                  <Button Content="Review Host Key…" Click="OnTrustDatabaseHostKeyClick" />
+                  <Button Content="{x:Static v:ConnectionsText.ReviewHostKeyButton}" Click="OnTrustDatabaseHostKeyClick" />
                 </StackPanel>
               </controls:SurfaceCard>
             </StackPanel>
@@ -545,24 +547,24 @@
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               IsVisible="{Binding HasStoredPassword}"
-              Text="A password is stored for this connection. Leaving the field empty keeps it; storing a new one replaces it."
+              Text="{x:Static v:ConnectionsText.StoredPasswordNote}"
               TextWrapping="Wrap" />
           <TextBlock
               Classes="Muted"
               FontSize="{DynamicResource ShellSecondaryFontSize}"
               IsVisible="{Binding HasStoredTunnelPassword}"
-              Text="A tunnel password is stored for this connection. Leaving the field empty keeps it; storing a new one replaces it."
+              Text="{x:Static v:ConnectionsText.StoredTunnelPasswordNote}"
               TextWrapping="Wrap" />
 
           <!-- The status says what went wrong in plain words; what the
                driver itself said is here for whoever needs to look closer. -->
           <Expander
               x:Name="DatabaseTestDetails"
-              Header="Details"
+              Header="{x:Static v:CommonText.Details}"
               HorizontalAlignment="Stretch"
               HorizontalContentAlignment="Stretch"
               IsVisible="{Binding HasTestFailureDetails}"
-              AutomationProperties.Name="Test failure details">
+              AutomationProperties.Name="{x:Static v:ConnectionsText.TestFailureDetailsName}">
             <SelectableTextBlock
                 Classes="Muted"
                 FontFamily="{DynamicResource ShellDataFontFamily}"
@@ -594,13 +596,13 @@
         <Border x:Name="ConnectPurposeRow" VerticalAlignment="Center" IsVisible="False">
           <CheckBox
               x:Name="SaveConnectionCheckBox"
-              Content="Save connection"
+              Content="{x:Static v:ConnectionsText.SaveConnectionCheckBox}"
               IsChecked="True"
               IsVisible="{Binding SupportsUnsavedConnect}"
-              AutomationProperties.Name="Save this connection for later" />
+              AutomationProperties.Name="{x:Static v:ConnectionsText.SaveConnectionCheckBoxName}" />
         </Border>
-        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
-        <Button x:Name="SubmitButton" MinWidth="88" Classes="PrimaryButton" Click="OnSubmitClick" Content="Save" IsDefault="True" />
+        <Button MinWidth="88" Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
+        <Button x:Name="SubmitButton" MinWidth="88" Classes="PrimaryButton" Click="OnSubmitClick" Content="{x:Static v:CommonText.Save}" IsDefault="True" />
       </StackPanel>
     </controls:DialogShell.Footer>
   </controls:DialogShell>

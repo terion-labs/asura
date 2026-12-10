@@ -1,5 +1,6 @@
 using System.Runtime.InteropServices;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -90,11 +91,11 @@ public sealed class WorkspaceIsolationPlatformResolver
         WorkspaceSdkIsolationProvider.ProviderDescriptor,
         "workspace-runtime",
         new WorkspaceIsolationRuntimeInstallation(
-            "Asura workspace runtime",
+            WorkspacesText.IsolationRuntimeAsuraName,
             new Uri(
                 "https://github.com/terion-labs/asura/releases/latest",
                 UriKind.Absolute),
-            "Asura could not open the application download page."),
+            WorkspacesText.IsolationRuntimeDownloadPageFailed),
         (executable, stateRoot) => new WorkspaceSdkIsolationProvider(executable, stateRoot));
 
     public WorkspaceIsolationPlatformSupport ResolveCurrent() =>

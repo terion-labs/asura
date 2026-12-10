@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -58,7 +59,7 @@ internal sealed class PathField : UserControl
         _input[!TextBox.PlaceholderTextProperty] = this[!PlaceholderTextProperty];
         _choose = new Button
         {
-            Content = "Choose…",
+            Content = CommonText.ChooseEllipsis,
             VerticalAlignment = VerticalAlignment.Stretch,
             Classes = { "SecondaryButton" },
         };
@@ -143,8 +144,8 @@ internal sealed class PathField : UserControl
         AutomationProperties.SetName(
             _choose,
             string.IsNullOrWhiteSpace(name)
-                ? Kind == PathFieldKind.Folder ? "Choose a folder" : "Choose a file"
-                : $"Choose {name}");
+                ? Kind == PathFieldKind.Folder ? ShellText.PathFieldChooseFolderName : ShellText.PathFieldChooseFileName
+                : ShellText.PathFieldChooseNamed(name));
     }
 
     private async void OnChooseClick(object? sender, RoutedEventArgs e)
@@ -169,7 +170,7 @@ internal sealed class PathField : UserControl
 
             var folders = await storage.OpenFolderPickerAsync(new FolderPickerOpenOptions
             {
-                Title = PickerTitle ?? "Choose Folder",
+                Title = PickerTitle ?? ShellText.PathFieldFolderPickerTitle,
                 AllowMultiple = false,
                 SuggestedStartLocation = start,
             });
@@ -184,7 +185,7 @@ internal sealed class PathField : UserControl
 
             var files = await storage.OpenFilePickerAsync(new FilePickerOpenOptions
             {
-                Title = PickerTitle ?? "Choose File",
+                Title = PickerTitle ?? ShellText.PathFieldFilePickerTitle,
                 AllowMultiple = false,
                 SuggestedStartLocation = start,
             });

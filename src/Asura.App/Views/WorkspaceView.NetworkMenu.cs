@@ -1,6 +1,6 @@
-using System.Globalization;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 
@@ -17,8 +17,8 @@ namespace Asura.App.Views;
 /// </summary>
 public sealed partial class WorkspaceView
 {
-    internal const string NetworkSettingsHeader = "Network Settings…";
-    internal const string ReopenSignInHeader = "Open Sign-In Page Again";
+    internal static string NetworkSettingsHeader => ConnectionsText.NetworkSettingsMenuItem;
+    internal static string ReopenSignInHeader => ConnectionsText.ReopenSignInMenuItem;
 
     private void OnWorkspaceNetworkMenuOpening(object? sender, EventArgs e)
     {
@@ -48,14 +48,14 @@ public sealed partial class WorkspaceView
             Header = network.StateLabel + " · " + network.StatusText,
             IsEnabled = false,
         };
-        AutomationProperties.SetName(status, "Workspace network status: " + network.StatusText);
+        AutomationProperties.SetName(status, ConnectionsText.WorkspaceNetworkStatusName(network.StatusText));
         items.Add(status);
         if (network.CanReopenSignIn)
         {
             // After switching accounts on the page, the same sign-in can be
             // finished without starting the connection over.
             var reopen = new MenuItem { Header = ReopenSignInHeader };
-            AutomationProperties.SetName(reopen, "Open the network sign-in page again");
+            AutomationProperties.SetName(reopen, ConnectionsText.ReopenSignInName);
             reopen.Click += OnReopenNetworkSignInClick;
             items.Add(reopen);
         }
@@ -63,14 +63,14 @@ public sealed partial class WorkspaceView
         {
             var killSwitch = new MenuItem
             {
-                Header = "Kill Switch On",
+                Header = ConnectionsText.KillSwitchOnMenuItem,
                 IsEnabled = false,
             };
             // The line is disabled because it states a fact rather than
             // offering a choice; its explanation must still show on hover.
-            ToolTip.SetTip(killSwitch, "Traffic stays blocked if the route fails.");
+            ToolTip.SetTip(killSwitch, ConnectionsText.KillSwitchOnTooltip);
             ToolTip.SetShowOnDisabled(killSwitch, true);
-            AutomationProperties.SetHelpText(killSwitch, "Traffic stays blocked if the route fails.");
+            AutomationProperties.SetHelpText(killSwitch, ConnectionsText.KillSwitchOnTooltip);
             items.Add(killSwitch);
         }
 
@@ -88,9 +88,7 @@ public sealed partial class WorkspaceView
                 IsChecked = connection.IsSelected,
             };
             ToolTip.SetTip(item, connection.Kind);
-            AutomationProperties.SetName(
-                item,
-                string.Create(CultureInfo.CurrentCulture, $"Use route {connection.Name}"));
+            AutomationProperties.SetName(item, ConnectionsText.UseRouteName(connection.Name));
             item.Click += OnWorkspaceNetworkConnectionClick;
             items.Add(item);
         }
@@ -99,7 +97,7 @@ public sealed partial class WorkspaceView
         {
             items.Add(new MenuItem
             {
-                Header = "No Routes Offered",
+                Header = ConnectionsText.NoRoutesOfferedMenuItem,
                 IsEnabled = false,
             });
         }
@@ -107,17 +105,19 @@ public sealed partial class WorkspaceView
         items.Add(new Separator());
         var toggle = new MenuItem
         {
-            Header = CultureInfo.CurrentCulture.TextInfo.ToTitleCase(network.ToggleAction),
+            Header = network.IsNetworkingEnabled ? CommonText.TurnOff : CommonText.Connect,
             IsEnabled = network.CanToggle,
         };
         AutomationProperties.SetName(
             toggle,
-            string.Create(CultureInfo.CurrentCulture, $"{network.ToggleAction} the workspace route"));
+            network.IsNetworkingEnabled
+                ? ConnectionsText.TurnOffWorkspaceRouteName
+                : ConnectionsText.ConnectWorkspaceRouteName);
         toggle.Click += OnWorkspaceNetworkToggleClick;
         items.Add(toggle);
 
         var manage = new MenuItem { Header = NetworkSettingsHeader };
-        AutomationProperties.SetName(manage, "Open networking settings");
+        AutomationProperties.SetName(manage, ConnectionsText.OpenNetworkingSettingsName);
         manage.Click += OnNetworkingSettingsClick;
         items.Add(manage);
         return items;

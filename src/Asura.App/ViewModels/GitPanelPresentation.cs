@@ -130,7 +130,7 @@ public sealed class GitChangeItemViewModel(GitFileChange change)
 
     /// <summary>Rename provenance, shown under the file name.</summary>
     public string? OriginDetail =>
-        Change.OriginalPath is { } original ? $"from {original}" : null;
+        Change.OriginalPath is { } original ? GitText.ChangeOriginDetail(original) : null;
 
     public bool IsStaged => Change.Area == GitChangeArea.Staged;
 
@@ -151,18 +151,18 @@ public sealed class GitChangeItemViewModel(GitFileChange change)
 
     public string KindLabel => Change.Kind switch
     {
-        GitChangeKind.Modified => "Modified",
-        GitChangeKind.Added => "Added",
-        GitChangeKind.Deleted => "Deleted",
-        GitChangeKind.Renamed => "Renamed",
-        GitChangeKind.Copied => "Copied",
-        GitChangeKind.TypeChanged => "Type changed",
-        GitChangeKind.Untracked => "Untracked",
-        GitChangeKind.Conflicted => "Conflicted",
-        _ => "Changed",
+        GitChangeKind.Modified => GitText.ChangeKindModified,
+        GitChangeKind.Added => GitText.ChangeKindAdded,
+        GitChangeKind.Deleted => GitText.ChangeKindDeleted,
+        GitChangeKind.Renamed => GitText.ChangeKindRenamed,
+        GitChangeKind.Copied => GitText.ChangeKindCopied,
+        GitChangeKind.TypeChanged => GitText.ChangeKindTypeChanged,
+        GitChangeKind.Untracked => GitText.ChangeKindUntracked,
+        GitChangeKind.Conflicted => GitText.ChangeKindConflicted,
+        _ => GitText.ChangeKindChanged,
     };
 
-    public string AccessibleSummary => $"{KindLabel} {Change.Path}";
+    public string AccessibleSummary => GitText.ChangeAccessibleSummary(Change.Kind.ToString(), Change.Path);
 
     // Tone groups for the badge styles: additions read as success, removals
     // as danger, conflicts as warning, everything else as a neutral edit.
@@ -341,7 +341,7 @@ public sealed class GitChangeTreeNodeViewModel : TreeRowNode
     public bool IsConflicted => Item?.IsConflicted ?? false;
 
     public string AccessibleSummary => Item?.AccessibleSummary
-        ?? $"Folder {RelativePath}, {(IsExpanded ? "expanded" : "collapsed")}";
+        ?? (IsExpanded ? GitText.FolderSummaryExpanded(RelativePath) : GitText.FolderSummaryCollapsed(RelativePath));
 
     /// <summary>This node's own change plus every descendant file's.</summary>
     public IReadOnlyList<GitChangeItemViewModel> CollectItems()
@@ -376,7 +376,7 @@ public sealed class GitCommitItemViewModel(GitCommitItem commit)
     /// </summary>
     public GitGraphRow? Graph { get; set; }
 
-    public string Subject => Commit.Subject.Length > 0 ? Commit.Subject : "(no subject)";
+    public string Subject => Commit.Subject.Length > 0 ? Commit.Subject : GitText.CommitNoSubject;
 
     public string ShortSha => Commit.ShortSha;
 
@@ -390,7 +390,7 @@ public sealed class GitCommitItemViewModel(GitCommitItem commit)
 
     public string AuthoredAtText => DateText.Format(Commit.AuthoredAt);
 
-    public string AccessibleSummary => $"{Subject} by {AuthorName}, {AuthoredAtText}, {ShortSha}";
+    public string AccessibleSummary => GitText.CommitAccessibleSummary(Subject, AuthorName, AuthoredAtText, ShortSha);
 }
 
 /// <summary>
@@ -435,10 +435,10 @@ public sealed class GitDiffLineViewModel
 
     public int LineIndex { get; private init; }
 
-    public string AccessibleSummary => IsHunkHeader ? $"Hunk {HunkIndex + 1}: {Text}"
-        : IsAdded ? $"Added line {NewNumberText}: {Text}"
-        : IsRemoved ? $"Removed line {OldNumberText}: {Text}"
-        : $"Context, old line {OldNumberText}, new line {NewNumberText}: {Text}";
+    public string AccessibleSummary => IsHunkHeader ? GitText.DiffHunkSummary(HunkIndex + 1, Text)
+        : IsAdded ? GitText.DiffAddedLineSummary(NewNumberText, Text)
+        : IsRemoved ? GitText.DiffRemovedLineSummary(OldNumberText, Text)
+        : GitText.DiffContextLineSummary(OldNumberText, NewNumberText, Text);
 
     public string OldNumberText { get; }
 
@@ -554,12 +554,12 @@ public sealed class GitDiffSplitRowViewModel
 
     public string RightMarkerText => RightIsAdded ? "+" : "";
 
-    public string AccessibleSummary => IsHunkHeader ? $"Hunk header: {HeaderText}"
-        : !LeftIsRemoved && !RightIsAdded ? $"Context, old line {LeftNumberText}, new line {RightNumberText}: {LeftText}"
+    public string AccessibleSummary => IsHunkHeader ? GitText.DiffHunkHeaderSummary(HeaderText)
+        : !LeftIsRemoved && !RightIsAdded ? GitText.DiffContextLineSummary(LeftNumberText, RightNumberText, LeftText)
         : string.Join("; ", new[]
         {
-            LeftNumberText.Length > 0 ? $"{(LeftIsRemoved ? "Removed" : "Context")} old line {LeftNumberText}: {LeftText}" : "",
-            RightNumberText.Length > 0 ? $"{(RightIsAdded ? "Added" : "Context")} new line {RightNumberText}: {RightText}" : "",
+            LeftNumberText.Length > 0 ? (LeftIsRemoved ? GitText.DiffSideRemovedOldLine(LeftNumberText, LeftText) : GitText.DiffSideContextOldLine(LeftNumberText, LeftText)) : "",
+            RightNumberText.Length > 0 ? (RightIsAdded ? GitText.DiffSideAddedNewLine(RightNumberText, RightText) : GitText.DiffSideContextNewLine(RightNumberText, RightText)) : "",
         }.Where(text => text.Length > 0));
 }
 

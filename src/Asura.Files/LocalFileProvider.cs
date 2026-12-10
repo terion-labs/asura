@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -102,14 +103,14 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
         {
             return Failure<ResolvedLocalLocation>(
                 FileProviderErrorCode.InvalidLocation,
-                "The location belongs to a different file-provider profile or authority.");
+                FilesText.LocalProviderOtherProfile);
         }
 
         if (location.Address is not FileLocationAddress.Hierarchical hierarchical)
         {
             return Failure<ResolvedLocalLocation>(
                 FileProviderErrorCode.InvalidLocation,
-                "The local file provider requires a hierarchical path location.");
+                FilesText.LocalProviderPathRequired);
         }
 
         var currentPath = RootPath;
@@ -127,7 +128,7 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
             {
                 return Failure<ResolvedLocalLocation>(
                     FileProviderErrorCode.OutsideRoot,
-                    "The resolved location is outside the configured provider root.");
+                    FilesText.LocalProviderOutsideRoot);
             }
 
             var attributes = TryGetAttributes(currentPath);
@@ -137,7 +138,7 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
             {
                 return Failure<ResolvedLocalLocation>(
                     FileProviderErrorCode.LinkNotAllowed,
-                    "Following symbolic links or reparse points is not allowed by this provider.");
+                    FilesText.LocalProviderLinksNotFollowed);
             }
         }
 
@@ -189,7 +190,7 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.PreconditionFailed,
-                "The requested location version is stale.");
+                FilesText.LocalProviderVersionStale);
         }
 
         return FileProviderResult<FileEntry>.Success(entry);
@@ -230,17 +231,17 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
             FileMutationPrecondition.Any => null,
             FileMutationPrecondition.MustNotExist when existing is not null => FileProviderError.Create(
                 FileProviderErrorCode.Conflict,
-                "The destination already exists."),
+                FilesText.LocalProviderDestinationExists),
             FileMutationPrecondition.MustExist when existing is null => FileProviderError.Create(
                 FileProviderErrorCode.NotFound,
-                "The destination does not exist."),
+                FilesText.LocalProviderDestinationMissing),
             FileMutationPrecondition.VersionMatches when existing is null => FileProviderError.Create(
                 FileProviderErrorCode.PreconditionFailed,
-                "The destination version cannot match because the destination does not exist."),
+                FilesText.LocalProviderDestinationVersionMissing),
             FileMutationPrecondition.VersionMatches match when existing!.Version != match.Version =>
                 FileProviderError.Create(
                     FileProviderErrorCode.PreconditionFailed,
-                    "The destination version is stale."),
+                    FilesText.LocalProviderDestinationVersionStale),
             _ => null,
         };
     }
@@ -293,7 +294,7 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
 
         return Failure<FileMutationPrecondition>(
             FileProviderErrorCode.InvalidLocation,
-            "A versioned destination requires the same version-match precondition.");
+            FilesText.LocalProviderVersionedDestination);
     }
 
     private static FileAttributes? TryGetAttributes(string path)
@@ -349,31 +350,31 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            return Failure<T>(FileProviderErrorCode.Cancelled, "The file operation was canceled.");
+            return Failure<T>(FileProviderErrorCode.Cancelled, FilesText.LocalProviderCanceled);
         }
         catch (UnauthorizedAccessException)
         {
             return Failure<T>(
                 FileProviderErrorCode.AccessDenied,
-                "You don't have permission to do that with this item.");
+                FilesText.LocalProviderAccessDenied);
         }
         catch (FileNotFoundException)
         {
             return Failure<T>(
                 FileProviderErrorCode.NotFound,
-                "The item no longer exists. It may have been moved or deleted.");
+                FilesText.LocalProviderItemGone);
         }
         catch (DirectoryNotFoundException)
         {
             return Failure<T>(
                 FileProviderErrorCode.NotFound,
-                "The folder no longer exists. It may have been moved or deleted.");
+                FilesText.LocalProviderFolderGone);
         }
         catch (PathTooLongException)
         {
             return Failure<T>(
                 FileProviderErrorCode.InvalidLocation,
-                "The path is too long. Use a shorter name or a folder nearer the top.");
+                FilesText.LocalProviderPathTooLong);
         }
         catch (IOException exception)
         {
@@ -390,16 +391,16 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
         {
             17 or 80 or 183 => FileProviderError.Create(
                 FileProviderErrorCode.AlreadyExists,
-                "An item with that name already exists."),
+                FilesText.LocalProviderNameExists),
             39 or 145 => FileProviderError.Create(
                 FileProviderErrorCode.DirectoryNotEmpty,
-                "The folder isn't empty."),
+                FilesText.LocalProviderFolderNotEmpty),
             28 or 112 => FileProviderError.Create(
                 FileProviderErrorCode.QuotaExceeded,
-                "There isn't enough free space."),
+                FilesText.LocalProviderDiskFull),
             32 or 33 when OperatingSystem.IsWindows() => FileProviderError.Create(
                 FileProviderErrorCode.SharingViolation,
-                "Another app is using the item.",
+                FilesText.LocalProviderSharingViolation,
                 retryable: true),
             _ => UnexpectedIOFailure(exception),
         };
@@ -410,7 +411,7 @@ public abstract partial class LocalFileProvider : IFileProvider, ILocalFilePathS
         SecretSafeDiagnosticProjection.WriteTrace("files.local.io-failed", exception);
         return FileProviderError.Create(
             FileProviderErrorCode.IoFailure,
-            "Asura couldn't finish working with the item.",
+            FilesText.LocalProviderIoFailed,
             retryable: true);
     }
 

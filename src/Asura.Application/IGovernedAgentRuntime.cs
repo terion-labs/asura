@@ -580,7 +580,8 @@ public sealed record GovernedAgentSnapshot(
     long PolicyGeneration = 1,
     string? PersistenceError = null,
     bool CanCompact = false,
-    GovernedAgentDesktopAccessRequest? PendingDesktopAccess = null)
+    GovernedAgentDesktopAccessRequest? PendingDesktopAccess = null,
+    bool HiddenContentNotSaved = false)
 {
     public bool IsBusy => State is
         GovernedAgentState.StreamingProvider

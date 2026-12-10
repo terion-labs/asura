@@ -1,6 +1,7 @@
 using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -67,10 +68,10 @@ public sealed partial class GitHostingDialog : DialogWindow
         // on the host is untouched, and signing in again brings it back.
         if (!await new ConfirmationDialog(new ConfirmationDialogOptions
         {
-            Heading = $"Remove “{account.Username}” from Asura?",
-            Detail = $"Asura forgets this {GitHostingBrowserViewModel.ProviderName(account.Provider)} account and deletes its token from {Asura.Core.PlatformTerms.SecretStore}.",
-            Notice = "The account on the host isn’t changed. Sign in again to add it back.",
-            ConfirmLabel = "Remove Account",
+            Heading = GitText.HostingRemoveAccountHeading(account.Username),
+            Detail = GitText.HostingRemoveAccountDetail(GitHostingBrowserViewModel.ProviderName(account.Provider), Asura.Core.PlatformTerms.SecretStore),
+            Notice = GitText.HostingRemoveAccountNotice,
+            ConfirmLabel = GitText.HostingRemoveAccountConfirm,
             Intent = ConfirmationIntent.Destructive,
         }).ShowDialog<bool>(this))
         {

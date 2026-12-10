@@ -1,6 +1,7 @@
 using System.Security.Cryptography;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -52,17 +53,17 @@ public sealed partial class StartupProtectionRuntime
     {
         if (Interlocked.Exchange(ref _openingLocalVault, 1) != 0)
         {
-            return "The vault is already opening.";
+            return SettingsText.SecurityVaultAlreadyOpening;
         }
         try
         {
             if (enroll != NeedsEnrollment || RetryDelaySeconds > 0)
             {
-                return "The vault is locked.";
+                return SettingsText.SecurityVaultLocked;
             }
             if (enroll && passphrase.Trim().Length < IStartupProtection.MinimumLocalVaultPassphraseLength)
             {
-                return $"Use a passphrase of at least {IStartupProtection.MinimumLocalVaultPassphraseLength} characters.";
+                return SettingsText.SecurityPassphraseTooShort(IStartupProtection.MinimumLocalVaultPassphraseLength);
             }
 
             var error = await Task.Run(() => VerifyLocalPassphrase(passphrase), cancellationToken).ConfigureAwait(false);
@@ -122,7 +123,7 @@ public sealed partial class StartupProtectionRuntime
                     catch (AuthenticationTagMismatchException)
                     {
                         RecordMiss(state);
-                        return "The passphrase could not unlock this vault.";
+                        return SettingsText.SecurityPassphraseRefused;
                     }
                     if (state.FailedAttempts != 0)
                     {

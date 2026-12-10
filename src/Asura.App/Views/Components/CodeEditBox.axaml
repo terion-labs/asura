@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Asura.App.Views.Components.CodeEditBox"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:avaloniaEdit="using:AvaloniaEdit"
     xmlns:controls="using:Asura.App.Controls"
@@ -45,7 +46,7 @@
       <controls:LiveRegionTextBlock
           x:Name="DiagnosticStatusText"
           Classes="Eyebrow"
-          AutomationProperties.Name="SQL diagnostics"
+          AutomationProperties.Name="{x:Static v:ShellText.CodeEditorSqlDiagnosticsName}"
           AutomationProperties.LiveSetting="Polite" />
     </Border>
   </Panel>

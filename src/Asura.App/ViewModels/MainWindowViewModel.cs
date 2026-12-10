@@ -91,7 +91,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     private readonly AppearancePreviewCoordinator _appearancePreview;
     private AppearancePreviewLease? _appearancePreviewLease;
     private string _appearancePreviewStatus =
-        "Preview changes, then apply or cancel each section independently.";
+        ShellText.MainAppearancePreviewIntro;
     private readonly CancellationTokenSource _runtimeGraphLifetime = new();
     private readonly SemaphoreSlim _runtimeGraphGate;
     private readonly object _mcpServerTestGate = new();
@@ -113,14 +113,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     private bool _isPreparingAgentSavedScreenTarget;
     private bool _isChangingAgentScopeForSavedScreen;
     private string _agentSavedScreenTargetStatus =
-        "Choosing a saved screen gives the agent no access. Open it in a tab, review the tab, then allow the agent to use it.";
+        ShellText.MainAgentScreenNoAccess;
     private string? _operationError;
     private string _tabReorderStatus = string.Empty;
     private string _workspaceTransferStatus = string.Empty;
     private bool _isAgentPanelVisible;
     private bool _isAgentPanelDocked;
     private string _definitionBundleStatus =
-        "Exports include saved settings but not credentials or terminal content.";
+        ShellText.MainDefinitionBundleIntro;
     private string? _applicationKeySequenceHint;
     private bool _restoreSessionsOnStart = true;
     private bool _sessionRestorePreferenceLoaded;
@@ -837,7 +837,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (value is not null && !Screens.Contains(value))
             {
                 throw new ArgumentException(
-                    "That saved screen isn't available anymore. Choose another one.",
+                    ShellText.MainAgentScreenUnavailable,
                     nameof(value));
             }
 
@@ -849,8 +849,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             _selectedAgentSavedScreenTemplate = value;
             _agentSavedScreenLiveTarget = null;
             AgentSavedScreenTargetStatus = value is null
-                ? "Choosing a saved screen gives the agent no access. Open it in a tab, review the tab, then allow the agent to use it."
-                : $"Selected “{value.Name}”. The agent has no access yet. Open it in a tab, review the tab, then allow the agent to use it.";
+                ? ShellText.MainAgentScreenNoAccess
+                : ShellText.MainAgentScreenSelected(value.Name);
             NotifyAgentSavedScreenTargetChanged();
         }
     }
@@ -1020,7 +1020,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             : version is { Revision: > 0 } numbered
                 ? numbered.Revision.ToString(CultureInfo.InvariantCulture)
                 : null;
-        return build is null ? $"Version {marketing}" : $"Version {marketing} ({build})";
+        return build is null
+            ? ShellText.MainVersion(marketing)
+            : ShellText.MainVersionWithBuild(marketing, build);
     }
 
     public string RuntimeDescription => RuntimeInformation.FrameworkDescription;
@@ -1798,7 +1800,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 failed
                     ? PanelNotificationKind.AgentFailed
                     : PanelNotificationKind.AgentCompleted,
-                failed ? "Agent Run Failed" : "Agent Finished",
+                failed ? ShellText.MainAgentRunFailedTitle : ShellText.MainAgentFinishedTitle,
                 AgentRunOutcomeText(workspace.Name, owned.ViewModel.State),
                 _timeProvider.GetUtcNow())
             {
@@ -1814,8 +1816,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// </summary>
     internal static string AgentRunOutcomeText(string workspaceName, GovernedAgentState state) =>
         state == GovernedAgentState.Failed
-            ? $"The agent in “{workspaceName}” stopped with an error. Open the agent panel to see what went wrong."
-            : $"The agent in “{workspaceName}” finished its run and is ready for review.";
+            ? ShellText.MainAgentRunFailedBody(workspaceName)
+            : ShellText.MainAgentFinishedBody(workspaceName);
 
     private void ActivateNativeNotification(
         NativeNotificationRoute route,
@@ -1935,7 +1937,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             foreach (var panel in tab.Panels)
             {
                 panel.SetAgentActivity(panel.Id == activity?.PanelId
-                    ? "AI agent working in this panel"
+                    ? ShellText.MainAgentWorkingInPanel
                     : null);
             }
 
@@ -1989,7 +1991,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             SecretSafeDiagnosticKind.Unexpected);
     }
 
-    public string NewItemLauncherTitle => HasRuntimeWorkspace ? "New Tab" : "New Workspace";
+    public string NewItemLauncherTitle => HasRuntimeWorkspace ? CommonText.NewTab : ShellText.MainNewWorkspace;
 
     public bool CanStartBrowserSession => _browserRendererViewFactory is not null;
 
@@ -2008,11 +2010,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public string? BrowserPanelUnavailableReason => !CanStartBrowserSession
         ? BrowserEngineMissing
         : RuntimeWorkspace?.ActiveTab is null
-            ? "Open a tab first, then add a browser panel to it."
+            ? ShellText.MainBrowserNeedsTab
             : null;
 
     private static string BrowserEngineMissing =>
-        "This build of Asura doesn't include the browser engine. Install the full build to add browser panels.";
+        ShellText.MainBrowserEngineMissing;
 
     public RuntimePanelViewModel? ActivePanel => RuntimeWorkspace?.ActiveTab?.ActivePanel;
 
@@ -2030,7 +2032,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (stored is null || stored.Revision != selected.Revision)
         {
             AgentSavedScreenTargetStatus =
-                "The saved screen changed or was removed. Choose it again, then review it.";
+                ShellText.MainAgentScreenChanged;
             _selectedAgentSavedScreenTemplate = null;
             _agentSavedScreenLiveTarget = null;
             NotifyAgentSavedScreenTargetChanged();
@@ -2042,14 +2044,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         NotifyAgentSavedScreenTargetChanged();
         IsPreparingAgentSavedScreenTarget = true;
         AgentSavedScreenTargetStatus =
-            $"Opening “{selected.Name}” in a new tab. The agent has no access yet.";
+            ShellText.MainAgentScreenOpening(selected.Name);
         try
         {
             if (!await LaunchScreenAsync(selected.Id, cancellationToken))
             {
                 AgentSavedScreenTargetStatus = string.IsNullOrWhiteSpace(OperationError)
-                    ? "Asura couldn't open the saved screen in a tab, so the agent has no access. Try again."
-                    : $"Asura couldn't open the saved screen in a tab, so the agent has no access. {OperationError}";
+                    ? ShellText.MainAgentScreenOpenFailed
+                    : ShellText.MainAgentScreenOpenFailedWithReason(OperationError);
                 return;
             }
 
@@ -2060,7 +2062,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     && source.Revision == stored.Revision))
             {
                 AgentSavedScreenTargetStatus =
-                    "The new tab doesn't match the saved screen anymore, so the agent has no access. Choose the saved screen again.";
+                    ShellText.MainAgentScreenMismatch;
                 return;
             }
 
@@ -2086,13 +2088,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             }
 
             AgentSavedScreenTargetStatus =
-                $"Opened “{tab.Title}” with {CommonText.PanelCount(tab.Panels.Count)}. Review the tab, then allow the agent to use it.";
+                ShellText.MainAgentScreenOpened(tab.Title, CommonText.PanelCount(tab.Panels.Count));
             NotifyAgentSavedScreenTargetChanged();
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             AgentSavedScreenTargetStatus =
-                "Opening the saved screen was canceled. The agent has no access.";
+                ShellText.MainAgentScreenOpenCanceled;
             throw;
         }
         finally
@@ -2105,14 +2107,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         if (_agentSavedScreenLiveTarget is not { IsAuthorized: false } pending)
         {
-            error = "Open the saved screen in a tab before allowing the agent to use it.";
+            error = ShellText.MainAgentScreenOpenFirst;
             return false;
         }
 
         if (!TryResolveAgentSavedScreenLiveTarget(pending, requireVisibleReview: true, out _))
         {
             error =
-                "The tab you reviewed isn't the visible tab anymore. Go back to it, or open the saved screen again.";
+                ShellText.MainAgentScreenTabNotVisible;
             AgentSavedScreenTargetStatus = error;
             return false;
         }
@@ -2120,7 +2122,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _agentSavedScreenLiveTarget = pending.Authorize();
         error = string.Empty;
         AgentSavedScreenTargetStatus =
-            $"The agent can use “{pending.TabName}” and its {CommonText.PanelCount(pending.PanelCount)}. Later changes to the saved screen don't change which tab the agent uses.";
+            ShellText.MainAgentScreenAllowed(pending.TabName, CommonText.PanelCount(pending.PanelCount));
         NotifyAgentSavedScreenTargetChanged();
         return true;
     }
@@ -2130,7 +2132,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _selectedAgentSavedScreenTemplate = null;
         _agentSavedScreenLiveTarget = null;
         AgentSavedScreenTargetStatus =
-            "Choosing a saved screen gives the agent no access. Open it in a tab, review the tab, then allow the agent to use it.";
+            ShellText.MainAgentScreenNoAccess;
         NotifyAgentSavedScreenTargetChanged();
     }
 
@@ -2153,7 +2155,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (_agentSavedScreenLiveTarget is not { IsAuthorized: true } accepted)
             {
                 agentChat.ReportTargetUnavailable(
-                    "Open the saved screen in a tab, review it, and allow the agent to use it before sending.");
+                    ShellText.MainAgentScreenAllowBeforeSending);
                 return Task.CompletedTask;
             }
 
@@ -2163,7 +2165,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     out target))
             {
                 AgentSavedScreenTargetStatus =
-                    "The tab the agent was allowed to use isn't open anymore. Open the saved screen again and review it.";
+                    ShellText.MainAgentScreenTabClosed;
                 agentChat.ReportTargetUnavailable(AgentSavedScreenTargetStatus);
                 return Task.CompletedTask;
             }
@@ -2260,11 +2262,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             error = target switch
             {
                 AgentTarget.SelectedPanels =>
-                    "Some panels the agent was set to work in have closed. Choose where it should work, then send again.",
+                    ShellText.MainAgentPanelsClosed,
                 AgentTarget.Workspace =>
-                    "No tabs are open for the agent to work in. Open a tab, then send again.",
+                    ShellText.MainAgentNoTabs,
                 _ =>
-                    "The tab the agent was set to work in has closed. Choose where it should work, then send again.",
+                    ShellText.MainAgentTabClosed,
             };
             return false;
         }
@@ -2275,7 +2277,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (DefaultAgentPolicySettings.Policy is not { } configuredPolicy)
             {
                 policy = null;
-                error = "Choose the models the agent uses in AI Settings, then send again.";
+                error = ShellText.MainAgentChooseModels;
                 return false;
             }
 
@@ -2288,9 +2290,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             policy = null;
             error =
-                "Some tabs here follow a saved screen's own agent policy and others follow AI Settings, "
-                + "so the agent can't work across them at once. Close the tabs you don't need it for, "
-                + "or give their saved screens the same agent policy.";
+                ShellText.MainAgentMixedPolicies;
             return false;
         }
 
@@ -2306,8 +2306,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             policy = null;
             error =
-                "Tabs here come from saved screens whose agent policies use different AI providers or models. "
-                + "Close the tabs you don't need the agent for, or choose the same provider and model for those saved screens.";
+                ShellText.MainAgentPolicyModelsDiffer;
             return false;
         }
 
@@ -2321,8 +2320,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             policy = null;
             error =
-                "The agent policies of the saved screens open here can't be combined. "
-                + "Close the tabs you don't need the agent for, or edit their saved screens' agent policy.";
+                ShellText.MainAgentPoliciesConflict;
             return false;
         }
     }
@@ -2529,8 +2527,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IsAgentPanelVisible && IsAgentPanelDocked && !IsNarrowWindow;
 
     public string AgentPanelPinTip => IsAgentPanelDocked
-        ? "Unpin — float over the workspace"
-        : "Pin to the workspace layout";
+        ? ShellText.MainAgentPanelUnpinTip
+        : ShellText.MainAgentPanelPinTip;
 
     public string LauncherSearchQuery
     {
@@ -2649,14 +2647,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         QuickTerminalHotkeyText.FormatApplicationCommand("K");
 
     public string LauncherShortcutSummary =>
-        $"{QuickTerminalHotkeyText.Format(new KeyStroke("1–9", KeyModifiers.Meta))} workspaces   " +
-        $"{QuickTerminalHotkeyText.FormatApplicationCommand(",")} settings   " +
-        $"{CommandPaletteShortcut} search";
+        ShellText.MainLauncherShortcutSummary(
+            QuickTerminalHotkeyText.Format(new KeyStroke("1–9", KeyModifiers.Meta)),
+            QuickTerminalHotkeyText.FormatApplicationCommand(","),
+            CommandPaletteShortcut);
 
-    public string CommandPaletteAction => $"{CommandPaletteShortcut}  Search";
+    public string CommandPaletteAction => ShellText.MainCommandPaletteAction(CommandPaletteShortcut);
 
     public string CommandPaletteSettingsAction =>
-        $"{CommandPaletteShortcut}  Search & commands";
+        ShellText.MainCommandPaletteSettingsAction(CommandPaletteShortcut);
 
     public ThemePreference ActiveTheme => AppearanceSettings.ActiveTheme;
 
@@ -2972,7 +2971,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         NetworkSettings.ClearStatus();
         if (NetworkSettings.Find(route) is not { } item)
         {
-            OperationError = "That route no longer exists.";
+            OperationError = ShellText.MainRouteMissing;
             return false;
         }
 
@@ -3226,7 +3225,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(item => item.Value.Id == workspaceId);
         if (storedWorkspace is null)
         {
-            SetError("That workspace no longer exists.");
+            SetError(ShellText.MainWorkspaceMissing);
             return false;
         }
 
@@ -3247,8 +3246,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!IsolationIntentMatches(alreadyOpen))
             {
                 SetError(
-                    "Workspace isolation changed while this workspace was open. "
-                    + "Close and reopen it to apply the new isolation setting.");
+                    ShellText.MainIsolationChangedWhileOpen);
                 return false;
             }
 
@@ -3285,8 +3283,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace.Key))
         {
             SetError(
-                "This workspace is already opening in this window, or its isolation settings "
-                + "are being saved. Wait for that operation to finish, then try again.");
+                ShellText.MainWorkspaceBusyTryAgain);
             return false;
         }
 
@@ -3320,8 +3317,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!WorkspaceIsolationConfigurationMatches(workspace))
             {
                 SetError(
-                    "Workspace isolation or host mounts changed while the workspace was opening. "
-                    + "Open it again to use the saved configuration.");
+                    ShellText.MainIsolationChangedWhileOpening);
                 return false;
             }
 
@@ -3334,8 +3330,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!WorkspaceIsolationConfigurationMatches(workspace))
             {
                 SetError(
-                    "Workspace isolation or host mounts changed while the workspace was opening. "
-                    + "Open it again to use the saved configuration.");
+                    ShellText.MainIsolationChangedWhileOpening);
                 return false;
             }
 
@@ -3441,8 +3436,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!WorkspaceIsolationConfigurationMatches(workspace))
             {
                 SetError(
-                    "Workspace isolation or host mounts changed while the workspace was opening. "
-                    + "Open it again to use the saved configuration.");
+                    ShellText.MainIsolationChangedWhileOpening);
                 return false;
             }
 
@@ -3525,7 +3519,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         if (position < 0 || position >= Workspaces.Count)
         {
-            SetError($"Workspace position {position + 1} isn't available.");
+            SetError(ShellText.MainWorkspacePositionUnavailable(position + 1));
             return Task.FromResult(false);
         }
 
@@ -3574,7 +3568,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (launchItem is not { CanOpen: true })
         {
-            SetError(launchItem?.Status ?? "That connection is unavailable on this platform.");
+            SetError(launchItem?.Status ?? ShellText.MainConnectionUnavailableOnPlatform);
             return false;
         }
 
@@ -3621,7 +3615,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(item => item.Value.Id == screenId);
         if (storedScreen is null)
         {
-            SetError("That saved screen no longer exists.");
+            SetError(ShellText.MainScreenMissing);
             return false;
         }
 
@@ -3709,7 +3703,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(item => item.Value.Id == profileId);
         if (stored is null)
         {
-            SetError("That file connection no longer exists.");
+            SetError(ShellText.MainFileConnectionMissing);
             return false;
         }
 
@@ -3763,14 +3757,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ClearError();
         if (_databaseConnectionCatalog is null)
         {
-            SetError("The database drivers are unavailable in this build.");
+            SetError(ShellText.MainDatabaseDriversUnavailable);
             return false;
         }
 
         var profile = FindDatabaseConnection(profileId);
         if (profile is null)
         {
-            SetError("That database connection no longer exists.");
+            SetError(ShellText.MainDatabaseConnectionMissing);
             return false;
         }
 
@@ -3779,7 +3773,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return await AppendRuntimeTabAsync(
                 workspace,
                 runtime => CreateSavedDatabaseTab(profile, runtime.Id),
-                "database connection tab creation",
+                RuntimeGraphOperation.DatabaseConnectionTabCreation,
                 cancellationToken);
         }
 
@@ -3841,7 +3835,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         var runtime = new RuntimeWorkspaceViewModel(
             WorkspaceInstanceId.New(),
-            "Local system",
+            ShellText.MainLocalSystemWorkspaceName,
             ThemePreference.BrandAccent.ToString(),
             [],
             CurrentAgentPolicyProvenance());
@@ -3883,13 +3877,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ClearError();
         if (_databaseConnectionCatalog is null)
         {
-            SetError("The database drivers are unavailable in this build.");
+            SetError(ShellText.MainDatabaseDriversUnavailable);
             return false;
         }
 
         var runtime = new RuntimeWorkspaceViewModel(
             WorkspaceInstanceId.New(),
-            "Database",
+            ShellText.MainDatabaseTitle,
             ThemePreference.BrandAccent.ToString(),
             [],
             CurrentAgentPolicyProvenance());
@@ -3898,11 +3892,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             RegisterWorkspaceConnectionRuntime(runtime);
             var tab = new RuntimeTabViewModel(
                 TabInstanceId.New(),
-                "Database",
+                ShellText.MainDatabaseTitle,
                 "Local");
             var panel = CreateDatabasePanel(
                 PanelInstanceId.New(),
-                "Database",
+                ShellText.MainDatabaseTitle,
                 workspaceId: runtime.Id);
             tab.AddPanel(panel);
             runtime.Tabs.Add(tab);
@@ -3934,13 +3928,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ClearError();
         if (_browserRendererViewFactory is null)
         {
-            SetError("The embedded browser is unavailable in this build.");
+            SetError(ShellText.MainBrowserUnavailable);
             return false;
         }
 
         var runtime = new RuntimeWorkspaceViewModel(
             WorkspaceInstanceId.New(),
-            "Browser",
+            ShellText.MainBrowserTitle,
             ThemePreference.BrandAccent.ToString(),
             [],
             CurrentAgentPolicyProvenance());
@@ -3949,13 +3943,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             RegisterWorkspaceConnectionRuntime(runtime);
             var tab = new RuntimeTabViewModel(
                 TabInstanceId.New(),
-                "Browser",
+                ShellText.MainBrowserTitle,
                 "Local");
             var panel = CreateBrowserPanel(
                 runtime.Id,
                 tab.Id,
                 PanelInstanceId.New(),
-                "Browser",
+                ShellText.MainBrowserTitle,
                 BrowserAddress.Blank,
                 requestedProfileId: profileId);
             if (panel is not BrowserRuntimePanelViewModel)
@@ -4029,7 +4023,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var result = await _sessionRestoreCoordinator.ReadPreferenceAsync(cancellationToken);
         if (!result.IsSuccess)
         {
-            SetError("Asura couldn't load the setting for restoring windows. Check it in Settings.");
+            SetError(ShellText.MainRestorePreferenceLoadFailed);
             return false;
         }
 
@@ -4063,7 +4057,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 cancellationToken);
             if (!result.IsSuccess)
             {
-                SetError("Asura couldn't save the setting for restoring windows. Try again.");
+                SetError(ShellText.MainRestorePreferenceSaveFailed);
                 OnPropertyChanged(nameof(RestoreSessionsOnStart));
                 return false;
             }
@@ -4177,7 +4171,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             SecretSafeDiagnosticProjection.WriteStandardError(
                 "recovery.previous-session.lookup-failed",
                 SecretSafeDiagnosticKind.Unexpected);
-            SetError("Asura couldn't restore your previous windows. Open your workspaces again from the sidebar.");
+            SetError(ShellText.MainRestoreWindowsFailed);
             return false;
         }
 
@@ -4228,7 +4222,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             SecretSafeDiagnosticProjection.WriteStandardError(
                 "recovery.previous-session.payload-rejected",
                 SecretSafeDiagnosticKind.Unexpected);
-            SetError("Asura couldn't read what was open before. Open your workspaces again from the sidebar.");
+            SetError(ShellText.MainRestoreReadFailed);
             return false;
         }
 
@@ -4259,8 +4253,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 definition))
         {
             SetError(
-                "This workspace is already opening in this window, or its isolation settings "
-                + "are being saved. Wait for that operation to finish, then restore again.");
+                ShellText.MainWorkspaceBusyRestoreAgain);
             return false;
         }
 
@@ -4294,15 +4287,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!RecoveredWorkspaceIsolationConfigurationMatches(payload.Workspace))
             {
                 SetError(
-                    "Workspace isolation or host mounts changed while recovery was preparing. "
-                    + "Discard the recovery snapshot or restore it again with the saved configuration.");
+                    ShellText.MainIsolationChangedWhileRecovering);
                 return false;
             }
 
             if (_workspaceIsolationStartupId == activationId)
             {
                 ReportWorkspaceIsolationProgress(new WorkspaceIsolationProgress(
-                    "Restoring workspace panels and connections…"));
+                    ShellText.MainRestoringWorkspace));
             }
 
             runtime = RestoreWorkspace(
@@ -4321,8 +4313,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!RecoveredWorkspaceIsolationConfigurationMatches(payload.Workspace))
             {
                 SetError(
-                    "Workspace isolation or host mounts changed while the workspace was being restored. "
-                    + "Restore it again to use the saved configuration.");
+                    ShellText.MainIsolationChangedWhileRestoring);
                 return false;
             }
 
@@ -4360,7 +4351,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             SecretSafeDiagnostics.WriteTraceAndStandardError(
                 "recovery.target.invalid",
                 exception);
-            SetError("Runtime recovery state contains an invalid target.");
+            SetError(ShellText.MainRecoveryInvalidTarget);
             return false;
         }
         catch (InvalidOperationException exception)
@@ -4368,7 +4359,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             SecretSafeDiagnostics.WriteTraceAndStandardError(
                 "recovery.apply.failed",
                 exception);
-            SetError("Asura couldn't reopen what was open before. Open your workspaces again from the sidebar.");
+            SetError(ShellText.MainRecoveryReopenFailed);
             return false;
         }
         catch (OperationCanceledException) when (_runtimeGraphLifetime.IsCancellationRequested)
@@ -4531,14 +4522,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .FirstOrDefault(item => item.Value.Id == workspaceId);
         if (stored is null || !stored.Value.IsIsolated)
         {
-            SetError("Choose a saved isolated workspace to recreate its environment.");
+            SetError(ShellText.MainChooseIsolatedWorkspace);
             return false;
         }
 
         var provider = _workspaceIsolationProvider;
         if (provider is null)
         {
-            SetError("Workspace isolation is unavailable on this host.");
+            SetError(ShellText.MainIsolationUnavailableOnHost);
             return false;
         }
 
@@ -4590,7 +4581,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             await RestoreWorkspaceAfterFailedRecreateAsync(
                 workspaceId,
                 openInstance is not null);
-            SetError("Workspace environment recreation was canceled.");
+            SetError(ShellText.MainEnvironmentRecreateCanceled);
             return false;
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
@@ -4601,7 +4592,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             await RestoreWorkspaceAfterFailedRecreateAsync(
                 workspaceId,
                 openInstance is not null);
-            SetError("Asura couldn't set up the workspace again. Close the workspace and open it again.");
+            SetError(ShellText.MainEnvironmentRecreateFailed);
             return false;
         }
     }
@@ -4652,7 +4643,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 or SessionCloseOutcome.ForceTerminated
                 or SessionCloseOutcome.AlreadyClosed)))
         {
-            SetError("Asura couldn't restart the workspace to apply its new isolation settings. Close the workspace and open it again.");
+            SetError(ShellText.MainIsolationRestartFailed);
             return false;
         }
 
@@ -4666,7 +4657,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             new DefinitionStoreError(
                 DefinitionStoreErrorCode.InvalidDefinition,
                 OperationError
-                ?? "Asura couldn't restart the workspace to apply its new isolation settings. Close the workspace and open it again."));
+                ?? ShellText.MainIsolationRestartFailed));
 
     public ConnectionEditorViewModel CreateConnectionEditor(
         ConnectionId? connectionId = null,
@@ -4724,7 +4715,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             {
                 existing = FindDatabaseConnection(databaseId)
                     ?? throw FailureReason.Readable(new InvalidOperationException(
-                        "That database connection no longer exists."));
+                        ShellText.MainDatabaseConnectionMissing));
             }
 
             var catalog = _catalog.Snapshot;
@@ -4820,8 +4811,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new McpServerTestPresentation(
                     revision,
                     McpServerTestPresentationState.Failed,
-                    "Test unavailable",
-                    "The MCP server changed before the test could start."));
+                    ShellText.MainMcpTestUnavailable,
+                    ShellText.MainMcpChangedBeforeTest));
             RefreshMcpServerDefinitions(_catalog.Snapshot);
             return;
         }
@@ -4862,7 +4853,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                         new McpServerTestPresentation(
                             revision,
                             McpServerTestPresentationState.Failed,
-                            "Test failed",
+                            CommonText.TestFailed,
                             McpDiagnosticText.DescribeTestFailure(
                                 failure.Error.StableCode)));
                     break;
@@ -4880,8 +4871,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new McpServerTestPresentation(
                     revision,
                     McpServerTestPresentationState.Failed,
-                    "Test canceled",
-                    "The MCP server test was canceled."));
+                    CommonText.TestCanceled,
+                    ShellText.MainMcpTestCanceled));
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
@@ -4892,8 +4883,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new McpServerTestPresentation(
                     revision,
                     McpServerTestPresentationState.Failed,
-                    "Test failed",
-                    "Asura couldn't finish testing the MCP server. Try again."));
+                    CommonText.TestFailed,
+                    ShellText.MainMcpTestFailed));
         }
 
         if (!_disposed)
@@ -5127,7 +5118,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 ?.Revision);
         _appearancePreviewLease = acquisition.Lease;
         AppearancePreviewStatus = acquisition.Conflict
-            ?? "Appearance saves automatically.";
+            ?? ShellText.MainAppearanceSavesAutomatically;
         PublishAppearanceDraftState();
         return acquisition.IsSuccess;
     }
@@ -5151,7 +5142,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return false;
         }
 
-        AppearancePreviewStatus = "Application appearance preview active.";
+        AppearancePreviewStatus = ShellText.MainAppearanceAppPreviewActive;
         PublishAppearanceDraftState();
         return true;
     }
@@ -5166,7 +5157,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return false;
         }
 
-        AppearancePreviewStatus = "Terminal appearance preview active.";
+        AppearancePreviewStatus = ShellText.MainAppearanceTerminalPreviewActive;
         PublishAppearanceDraftState();
         return true;
     }
@@ -5175,7 +5166,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         _ = _appearancePreviewLease?.ClearTheme();
         ReleaseInactiveAppearanceLease();
-        AppearancePreviewStatus = "Saved application appearance restored.";
+        AppearancePreviewStatus = ShellText.MainAppearanceAppRestored;
         PublishAppearanceDraftState();
     }
 
@@ -5204,7 +5195,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         TerminalSettings.DiscardTerminalDraft();
         OnPropertyChanged(nameof(TerminalSettingsEditor));
         ReleaseInactiveAppearanceLease();
-        AppearancePreviewStatus = "Saved terminal appearance restored.";
+        AppearancePreviewStatus = ShellText.MainAppearanceTerminalRestored;
         PublishAppearanceDraftState();
     }
 
@@ -5232,7 +5223,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             _ = _appearancePreviewLease.AdvanceThemeBaseline(result.Value!.Revision);
             _ = _appearancePreviewLease.ClearTheme();
             ReleaseInactiveAppearanceLease();
-            AppearancePreviewStatus = "Application appearance saved.";
+            AppearancePreviewStatus = ShellText.MainAppearanceAppSaved;
             PublishAppearanceDraftState();
         }
 
@@ -5265,7 +5256,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             }
         }
         AppearancePreviewStatus = result.IsSuccess
-            ? "Application appearance saved automatically."
+            ? ShellText.MainAppearanceAppSavedAutomatically
             : result.Error!.Message;
         PublishAppearanceDraftState();
         return result;
@@ -5299,7 +5290,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         AppearancePreviewStatus =
-            "Appearance saves automatically.";
+            ShellText.MainAppearanceSavesAutomatically;
         PublishAppearanceDraftState();
     }
 
@@ -5453,7 +5444,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var unsupported = DefinitionStoreResult<Unit>.Failure(new DefinitionStoreError(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Only a saved screen can be deleted with saved-screen undo."));
+                WorkspacesText.SavedScreenUndoWrongKind));
             ApplyError(unsupported.Error);
             return unsupported;
         }
@@ -5645,7 +5636,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 .Where(panel => !panel.HasObservedActiveSession && panel.SessionRequest is not null)
                 .Select(panel => new ActiveSessionSummary(
                     panel.SessionRequest!.SessionId, panel.Id, panel.Title,
-                    "The connection is still starting.", 0))
+                    ShellText.MainConnectionStillStarting, 0))
                 .ToArray();
             if (starting.Length > 0)
             {
@@ -5813,7 +5804,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return HostResult<CloseScopeResult>.Fail(
                 HostError.Create(
                     HostErrorCode.NotFound,
-                    "This Files panel has no hosted session to close."),
+                    ShellText.MainFilesPanelNoSession),
                 currentRevision: 0);
         }
 
@@ -5870,7 +5861,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return await ReplaceRuntimeWorkspaceGraphUnderGateAsync(
                 workspace,
                 proposal,
-                "panel removal",
+                RuntimeGraphOperation.PanelRemoval,
                 () =>
                 {
                     StopTrackingRecovery(panel);
@@ -5959,7 +5950,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 workspace,
                 tab,
                 _ => CreateLauncherTab(),
-                "last tab removal",
+                RuntimeGraphOperation.LastTabRemoval,
                 cancellationToken,
                 retryAfterGraphChange
                     ? RuntimeGraphStaleProposalHandling.RefreshAndRetry
@@ -5980,7 +5971,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         return await ReplaceRuntimeWorkspaceGraphUnderGateAsync(
             workspace,
             proposal,
-            "tab removal",
+            RuntimeGraphOperation.TabRemoval,
             () =>
             {
                 foreach (var panel in tab.Panels)
@@ -6156,13 +6147,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         return await ReplaceRuntimeWorkspaceGraphUnderGateAsync(
             workspace,
             proposal,
-            "tab reorder",
+            RuntimeGraphOperation.TabReorder,
             () =>
             {
                 workspace.Tabs.Move(sourceIndex, insertionIndex);
                 TabReorderStatus =
-                    $"Moved tab “{sourceTab.Title}” to position " +
-                    $"{insertionIndex + 1} of {workspace.Tabs.Count}.";
+                    ShellText.MainTabMoved(sourceTab.Title, insertionIndex + 1, workspace.Tabs.Count);
                 Launcher.RefreshSearchResults();
             },
             RuntimeGraphStaleProposalHandling.Reject,
@@ -6191,8 +6181,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (workspace is null || tab is null || connection is null)
         {
             SetError(orientation is null
-                ? "Open a workspace with a local connection before adding a terminal panel."
-                : "Open a workspace with a local connection before splitting a terminal panel.");
+                ? ShellText.MainTerminalAddNeedsLocal
+                : ShellText.MainTerminalSplitNeedsLocal);
             return false;
         }
 
@@ -6200,13 +6190,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace.Id,
             tab.Id,
             connection,
-            "Terminal",
+            ShellText.MainTerminalTitle,
             PanelStartupBehavior.None);
         return await AddRuntimePanelUnderReceiptAsync(
             workspace,
             tab,
             panel,
-            orientation is null ? "panel creation" : "panel split",
+            orientation is null ? RuntimeGraphOperation.PanelCreation : RuntimeGraphOperation.PanelSplit,
             () =>
             {
                 if (orientation is { } splitOrientation)
@@ -6241,7 +6231,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var connection = FindConnection(id);
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace before adding a panel.");
+            SetError(ShellText.MainOpenWorkspaceBeforeAddingPanel);
             return false;
         }
 
@@ -6261,7 +6251,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "panel creation",
+            RuntimeGraphOperation.PanelCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6287,7 +6277,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before adding a panel.");
+            SetError(ShellText.MainOpenTabBeforeAddingPanel);
             return false;
         }
 
@@ -6296,7 +6286,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             placeholder,
-            "panel placement",
+            RuntimeGraphOperation.PanelPlacement,
             () => tab.AddPlaceholder(side, placeholder),
             cancellationToken);
     }
@@ -6311,7 +6301,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before splitting a panel.");
+            SetError(ShellText.MainOpenTabBeforeSplittingPanel);
             return false;
         }
 
@@ -6325,7 +6315,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             placeholder,
-            "panel split",
+            RuntimeGraphOperation.PanelSplit,
             () => tab.SplitWithPlaceholder(panelId, orientation, placeholder),
             cancellationToken);
     }
@@ -6344,25 +6334,27 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var workspace = RuntimeWorkspace;
         if (workspace is null)
         {
-            SetError("Open a workspace before creating a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeCreatingTab);
             return Task.FromResult(false);
         }
 
         return AppendRuntimeTabAsync(
             workspace,
             _ => CreateLauncherTab(),
-            "launcher tab creation",
+            RuntimeGraphOperation.LauncherTabCreation,
             cancellationToken);
     }
 
-    private const string LauncherTabTitle = "New Tab";
+    // Recovery written before it recorded whether a title was chosen stored
+    // the launcher's English title; these recognise it, so they stay English.
+    private const string LegacyLauncherTabTitle = "New Tab";
 
     // Recovery written before tab titles took title case.
-    private const string LegacyLauncherTabTitle = "New tab";
+    private const string OlderLegacyLauncherTabTitle = "New tab";
 
     private static RuntimeTabViewModel CreateLauncherTab()
     {
-        var tab = new RuntimeTabViewModel(TabInstanceId.New(), LauncherTabTitle, "Launcher");
+        var tab = new RuntimeTabViewModel(TabInstanceId.New(), WorkspacesText.LauncherTabTitle, "Launcher");
         tab.AddPlaceholder(PanelSide.Right);
         return tab;
     }
@@ -6418,7 +6410,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var connection = FindConnection(id);
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace before adding a panel.");
+            SetError(ShellText.MainOpenWorkspaceBeforeAddingPanel);
             return false;
         }
 
@@ -6430,7 +6422,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         if (!connection.PanelLaunchCapabilities.Supports(kind))
         {
-            SetError($"“{connection.Name}” can't open {PanelTitle(kind)}. Choose another connection.");
+            SetError(ShellText.MainConnectionCannotOpenPanel(connection.Name, PanelTitle(kind)));
             return false;
         }
 
@@ -6470,7 +6462,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            $"{title} panel creation",
+            RuntimeGraphOperation.NamedPanelCreation(kind, title),
             () =>
             {
                 tab.AddPanel(panel);
@@ -6490,7 +6482,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace before adding a panel.");
+            SetError(ShellText.MainOpenWorkspaceBeforeAddingPanel);
             return false;
         }
 
@@ -6498,19 +6490,19 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(item => item.Value.Id == profileId);
         if (storedProfile is null)
         {
-            SetError("That file connection no longer exists.");
+            SetError(ShellText.MainFileConnectionMissing);
             return false;
         }
 
         if (!storedProfile.Value.Configuration.PanelLaunchCapabilities.Supports(kind))
         {
-            SetError($"“{storedProfile.Value.Name}” can't open {PanelTitle(kind)}. Choose another connection.");
+            SetError(ShellText.MainConnectionCannotOpenPanel(storedProfile.Value.Name, PanelTitle(kind)));
             return false;
         }
 
         if (_filePanelClient.Profiles.All(profile => !string.Equals(profile.Id, profileId.Value, StringComparison.Ordinal)))
         {
-            SetError("That file connection isn't ready yet.");
+            SetError(ShellText.MainFileConnectionNotReady);
             return false;
         }
 
@@ -6525,7 +6517,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "Files panel creation",
+            RuntimeGraphOperation.FilesPanelCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6554,7 +6546,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             candidate.Panels.Any(panel => panel.Id == currentPanel.Id));
         if (workspace is null || tab is null)
         {
-            SetError("That terminal panel is no longer open.");
+            SetError(ShellText.MainTerminalPanelClosed);
             return false;
         }
 
@@ -6563,7 +6555,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(candidate => candidate.Id == currentPanel.Id);
         if (livePanel is null)
         {
-            SetError("The terminal changed before its connection could be switched.");
+            SetError(ShellText.MainTerminalChangedBeforeSwitch);
             return false;
         }
 
@@ -6577,7 +6569,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (!tab.ReplacePanel(livePanel, replacement))
         {
             replacement.Dispose();
-            SetError("The terminal changed before its connection could be switched.");
+            SetError(ShellText.MainTerminalChangedBeforeSwitch);
             return false;
         }
 
@@ -6617,14 +6609,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             candidate.Panels.Any(panel => panel.Id == currentPanel.Id));
         if (workspace is null || tab is null)
         {
-            SetError("That panel is no longer open.");
+            SetError(ShellText.MainPanelClosed);
             return false;
         }
 
         var livePanel = tab.Panels.SingleOrDefault(candidate => candidate.Id == currentPanel.Id);
         if (livePanel is null || livePanel.Kind != currentPanel.Kind)
         {
-            SetError("The panel changed before its connection could be switched.");
+            SetError(ShellText.MainPanelChangedBeforeSwitch);
             return false;
         }
 
@@ -6632,7 +6624,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             // The database panel binds to saved database connections through
             // its own selector; a terminal connection is never its target.
-            SetError("Choose a database connection from the panel selector.");
+            SetError(ShellText.MainChooseDatabaseConnection);
             return false;
         }
 
@@ -6642,8 +6634,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
             {
                 SetError(
-                    "That connection can't open a Files panel. "
-                    + "Choose a file connection from the panel selector.");
+                    ShellText.MainConnectionCantOpenFiles);
                 return false;
             }
 
@@ -6673,7 +6664,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
             {
-                SetError("A browser can use only a local or SSH connection.");
+                SetError(ShellText.MainBrowserNeedsLocalOrSsh);
                 return false;
             }
 
@@ -6690,7 +6681,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
             {
-                SetError("A Docker panel can use only a local or SSH connection.");
+                SetError(ShellText.MainDockerNeedsLocalOrSsh);
                 return false;
             }
 
@@ -6704,7 +6695,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             if (connection.Endpoint is not (ConnectionEndpoint.Local or ConnectionEndpoint.Ssh))
             {
-                SetError("A Git panel can use only a local or SSH connection.");
+                SetError(ShellText.MainGitNeedsLocalOrSsh);
                 return false;
             }
 
@@ -6716,14 +6707,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
         else
         {
-            SetError("This panel type doesn't support connection switching.");
+            SetError(ShellText.MainPanelCantSwitchConnection);
             return false;
         }
 
         if (!tab.ReplacePanel(livePanel, replacement))
         {
             replacement.Dispose();
-            SetError("The panel changed before its connection could be switched.");
+            SetError(ShellText.MainPanelChangedBeforeSwitch);
             return false;
         }
 
@@ -6761,7 +6752,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             candidate.Panels.Any(panel => panel.Id == currentPanel.Id));
         if (workspace is null || tab is null)
         {
-            SetError("That Files panel is no longer open.");
+            SetError(ShellText.MainFilesPanelClosed);
             return false;
         }
 
@@ -6770,7 +6761,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(candidate => candidate.Id == currentPanel.Id);
         if (livePanel is null)
         {
-            SetError("The Files panel changed before its connection could be switched.");
+            SetError(ShellText.MainFilesPanelChangedBeforeSwitch);
             return false;
         }
 
@@ -6784,7 +6775,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (!tab.ReplacePanel(livePanel, replacement))
         {
             replacement.Dispose();
-            SetError("The Files panel changed before its connection could be switched.");
+            SetError(ShellText.MainFilesPanelChangedBeforeSwitch);
             return false;
         }
 
@@ -6802,7 +6793,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before adding a Files panel.");
+            SetError(ShellText.MainOpenTabBeforeAddingFiles);
             return false;
         }
 
@@ -6816,7 +6807,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "Files panel creation",
+            RuntimeGraphOperation.FilesPanelCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6839,13 +6830,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before adding a browser panel.");
+            SetError(ShellText.MainOpenTabBeforeAddingBrowser);
             return false;
         }
 
         if (_browserRendererViewFactory is null)
         {
-            SetError("The embedded browser is unavailable in this build.");
+            SetError(ShellText.MainBrowserUnavailable);
             return false;
         }
 
@@ -6853,7 +6844,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace.Id,
             tab.Id,
             PanelInstanceId.New(),
-            "Browser",
+            ShellText.MainBrowserTitle,
             BrowserAddress.Blank,
             requestedProfileId: profileId);
         if (panel is not BrowserRuntimePanelViewModel)
@@ -6867,7 +6858,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "browser creation",
+            RuntimeGraphOperation.BrowserCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6893,19 +6884,19 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before adding a database panel.");
+            SetError(ShellText.MainOpenTabBeforeAddingDatabase);
             return false;
         }
 
         var panel = CreateDatabasePanel(
             PanelInstanceId.New(),
-            "Database",
+            ShellText.MainDatabaseTitle,
             workspaceId: workspace.Id);
         return await AddRuntimePanelUnderReceiptAsync(
             workspace,
             tab,
             panel,
-            "Database panel creation",
+            RuntimeGraphOperation.DatabasePanelCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6922,7 +6913,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before adding a Docker panel.");
+            SetError(ShellText.MainOpenTabBeforeAddingDocker);
             return false;
         }
 
@@ -6934,7 +6925,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "Docker panel creation",
+            RuntimeGraphOperation.DockerPanelCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6951,7 +6942,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace tab before adding a Git panel.");
+            SetError(ShellText.MainOpenTabBeforeAddingGit);
             return false;
         }
 
@@ -6963,7 +6954,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "Git panel creation",
+            RuntimeGraphOperation.GitPanelCreation,
             () =>
             {
                 tab.AddPanel(panel);
@@ -6986,7 +6977,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError($"Open a workspace tab before adding a {PanelTitle(kind)} panel.");
+            SetError(kind == PanelKind.Statistics
+                ? ShellText.MainOpenTabBeforeAddingStatistics
+                : ShellText.MainOpenTabBeforeAddingProcesses);
             return false;
         }
 
@@ -7000,7 +6993,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            $"{PanelTitle(kind)} creation",
+            RuntimeGraphOperation.PanelTypeCreation(kind, PanelTitle(kind)),
             () =>
             {
                 tab.AddPanel(panel);
@@ -7014,7 +7007,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         RuntimeWorkspaceViewModel workspace,
         RuntimeTabViewModel tab,
         RuntimePanelViewModel panel,
-        string operation,
+        RuntimeGraphOperation operation,
         Action commit,
         CancellationToken cancellationToken,
         RuntimeGraphStaleProposalHandling staleProposalHandling =
@@ -7024,7 +7017,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ArgumentNullException.ThrowIfNull(workspace);
         ArgumentNullException.ThrowIfNull(tab);
         ArgumentNullException.ThrowIfNull(panel);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
         ArgumentNullException.ThrowIfNull(commit);
 
         var replacementTarget = adjacentTo is null ? tab.ReplaceTarget : null;
@@ -7131,7 +7124,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (workspace is null)
         {
-            SetError("Open a workspace before adding a saved connection as a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeConnectionTab);
             return Task.FromResult(false);
         }
 
@@ -7143,7 +7136,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         if (launchItem is not { CanOpen: true })
         {
-            SetError(launchItem?.Status ?? "That connection is unavailable on this platform.");
+            SetError(launchItem?.Status ?? ShellText.MainConnectionUnavailableOnPlatform);
             return Task.FromResult(false);
         }
 
@@ -7168,7 +7161,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 {
                     SetError(
                         currentLaunchItem?.Status
-                        ?? "That connection is unavailable on this platform.");
+                        ?? ShellText.MainConnectionUnavailableOnPlatform);
                     return null;
                 }
 
@@ -7177,7 +7170,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     currentConnection,
                     agentPolicy: runtime.AgentPolicy);
             },
-            "connection tab creation",
+            RuntimeGraphOperation.ConnectionTabCreation,
             cancellationToken);
     }
 
@@ -7227,7 +7220,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var launchItem = EveryTerminalConnection.SingleOrDefault(item => item.Id == connectionId);
         if (workspace is null)
         {
-            SetError("Open a workspace before adding a saved connection as a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeConnectionTab);
             return Task.FromResult(false);
         }
 
@@ -7239,13 +7232,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         if (launchItem is not { CanOpen: true })
         {
-            SetError(launchItem?.Status ?? "That connection is unavailable on this platform.");
+            SetError(launchItem?.Status ?? ShellText.MainConnectionUnavailableOnPlatform);
             return Task.FromResult(false);
         }
 
         if (!connection.PanelLaunchCapabilities.Supports(panel))
         {
-            SetError($"“{connection.Name}” can't open {PanelTitle(panel)}. Choose another connection.");
+            SetError(ShellText.MainConnectionCannotOpenPanel(connection.Name, PanelTitle(panel)));
             return Task.FromResult(false);
         }
 
@@ -7262,7 +7255,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
                 if (!currentConnection.PanelLaunchCapabilities.Supports(panel))
                 {
-                    SetError($"“{currentConnection.Name}” can't open {PanelTitle(panel)}. Choose another connection.");
+                    SetError(ShellText.MainConnectionCannotOpenPanel(currentConnection.Name, PanelTitle(panel)));
                     return null;
                 }
 
@@ -7272,7 +7265,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     panel,
                     runtime.AgentPolicy);
             },
-            $"{PanelTitle(panel)} connection tab creation",
+            RuntimeGraphOperation.ConnectionPanelTabCreation(panel, PanelTitle(panel)),
             cancellationToken);
     }
 
@@ -7292,25 +7285,25 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(item => item.Value.Id == profileId);
         if (workspace is null)
         {
-            SetError("Open a workspace before adding a saved connection as a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeConnectionTab);
             return Task.FromResult(false);
         }
 
         if (storedProfile is null)
         {
-            SetError("That file connection no longer exists.");
+            SetError(ShellText.MainFileConnectionMissing);
             return Task.FromResult(false);
         }
 
         if (!storedProfile.Value.Configuration.PanelLaunchCapabilities.Supports(panel))
         {
-            SetError($"“{storedProfile.Value.Name}” can't open {PanelTitle(panel)}. Choose another connection.");
+            SetError(ShellText.MainConnectionCannotOpenPanel(storedProfile.Value.Name, PanelTitle(panel)));
             return Task.FromResult(false);
         }
 
         if (_filePanelClient.Profiles.All(profile => !string.Equals(profile.Id, profileId.Value, StringComparison.Ordinal)))
         {
-            SetError("That file connection isn't ready yet.");
+            SetError(ShellText.MainFileConnectionNotReady);
             return Task.FromResult(false);
         }
 
@@ -7322,13 +7315,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     .SingleOrDefault(item => item.Value.Id == profileId);
                 if (currentProfile is null)
                 {
-                    SetError("That file connection no longer exists.");
+                    SetError(ShellText.MainFileConnectionMissing);
                     return null;
                 }
 
                 return CreateFileProviderTab(runtime.Id, currentProfile.Value);
             },
-            "file connection tab creation",
+            RuntimeGraphOperation.FileConnectionTabCreation,
             cancellationToken);
     }
 
@@ -7359,23 +7352,23 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .SingleOrDefault(item => item.Value.Id == screenId);
         if (workspace is null)
         {
-            SetError("Open a workspace before adding a saved screen as a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeScreenTab);
             return Task.FromResult(false);
         }
 
         if (storedScreen is null)
         {
-            SetError("That saved screen no longer exists.");
+            SetError(ShellText.MainScreenMissing);
             return Task.FromResult(false);
         }
 
         return replacedTab is null
-            ? AppendRuntimeTabAsync(workspace, CreateScreenTab, "saved-screen tab creation", cancellationToken)
+            ? AppendRuntimeTabAsync(workspace, CreateScreenTab, RuntimeGraphOperation.SavedScreenTabCreation, cancellationToken)
             : ReplaceRuntimeTabAsync(
                 workspace,
                 replacedTab,
                 CreateScreenTab,
-                "saved-screen tab creation",
+                RuntimeGraphOperation.SavedScreenTabCreation,
                 cancellationToken);
 
         RuntimeTabViewModel? CreateScreenTab(RuntimeWorkspaceViewModel runtime)
@@ -7384,7 +7377,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 .SingleOrDefault(item => item.Value.Id == screenId);
             if (currentStoredScreen is null)
             {
-                SetError("That saved screen no longer exists.");
+                SetError(ShellText.MainScreenMissing);
                 return null;
             }
 
@@ -7409,7 +7402,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         if (HasOverlay)
         {
-            SetError("Close the current overlay before creating a terminal tab.");
+            SetError(ShellText.MainCloseOverlayBeforeTerminalTab);
             return Task.FromResult(false);
         }
 
@@ -7420,7 +7413,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         connection ??= LocalConnection();
         if (workspace is null || connection is null)
         {
-            SetError("Open a workspace with a local connection before creating a tab.");
+            SetError(ShellText.MainOpenLocalWorkspaceBeforeCreatingTab);
             return Task.FromResult(false);
         }
 
@@ -7432,7 +7425,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 var currentConnection = FindConnection(connectionId);
                 if (currentConnection is null)
                 {
-                    SetError("The local connection no longer exists.");
+                    SetError(ShellText.MainLocalConnectionMissing);
                     return null;
                 }
 
@@ -7441,7 +7434,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     currentConnection,
                     agentPolicy: runtime.AgentPolicy);
             },
-            "tab creation",
+            RuntimeGraphOperation.TabCreation,
             cancellationToken);
     }
 
@@ -7503,27 +7496,27 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ClearError();
         if (HasOverlay)
         {
-            SetError("Close the current overlay before creating a tab.");
+            SetError(ShellText.MainCloseOverlayBeforeCreatingTab);
             return Task.FromResult(false);
         }
 
         var workspace = RuntimeWorkspace;
         if (workspace is null)
         {
-            SetError("Open a workspace before creating a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeCreatingTab);
             return Task.FromResult(false);
         }
 
         if (kind == PanelKind.Browser && _browserRendererViewFactory is null)
         {
-            SetError("The embedded browser is unavailable in this build.");
+            SetError(ShellText.MainBrowserUnavailable);
             return Task.FromResult(false);
         }
 
         return AppendRuntimeTabAsync(
             workspace,
             runtime => CreateSinglePanelTab(runtime.Id, kind, profileId),
-            $"{SinglePanelTabTitle(kind)} tab creation",
+            RuntimeGraphOperation.SinglePanelTabCreation(kind, SinglePanelTabTitle(kind)),
             cancellationToken);
     }
 
@@ -7604,7 +7597,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     private static string BrowserCreationFailure(RuntimePanelViewModel panel) =>
         panel is UnavailableRuntimePanelViewModel unavailable
             ? unavailable.CapabilityMessage
-            : "The browser couldn't start. Restart Asura, then try again.";
+            : ShellText.MainBrowserStartFailedRestart;
 
     private bool CanAppendSavedDefinitionTab()
     {
@@ -7613,21 +7606,21 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return true;
         }
 
-        SetError("Close the current editor before adding a saved tab.");
+        SetError(ShellText.MainCloseEditorBeforeSavedTab);
         return false;
     }
 
     private async Task<bool> AppendRuntimeTabAsync(
         RuntimeWorkspaceViewModel workspace,
         Func<RuntimeWorkspaceViewModel, RuntimeTabViewModel?> createTab,
-        string operation,
+        RuntimeGraphOperation operation,
         CancellationToken cancellationToken,
         RuntimeGraphStaleProposalHandling staleProposalHandling =
             RuntimeGraphStaleProposalHandling.RefreshAndRetry)
     {
         ArgumentNullException.ThrowIfNull(workspace);
         ArgumentNullException.ThrowIfNull(createTab);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
 
         var navigation = CaptureRuntimeMutationNavigation();
         RuntimeTabViewModel? tab = null;
@@ -7718,7 +7711,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         RuntimeWorkspaceViewModel workspace,
         RuntimeTabViewModel replacedTab,
         Func<RuntimeWorkspaceViewModel, RuntimeTabViewModel?> createTab,
-        string operation,
+        RuntimeGraphOperation operation,
         CancellationToken cancellationToken)
     {
         using var linkedCancellation = CancellationTokenSource.CreateLinkedTokenSource(
@@ -7749,7 +7742,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         RuntimeWorkspaceViewModel workspace,
         RuntimeTabViewModel replacedTab,
         Func<RuntimeWorkspaceViewModel, RuntimeTabViewModel?> createTab,
-        string operation,
+        RuntimeGraphOperation operation,
         CancellationToken cancellationToken,
         RuntimeGraphStaleProposalHandling staleProposalHandling =
             RuntimeGraphStaleProposalHandling.RefreshAndRetry)
@@ -7757,7 +7750,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ArgumentNullException.ThrowIfNull(workspace);
         ArgumentNullException.ThrowIfNull(replacedTab);
         ArgumentNullException.ThrowIfNull(createTab);
-        ArgumentException.ThrowIfNullOrWhiteSpace(operation);
+        ArgumentNullException.ThrowIfNull(operation);
 
         var navigation = CaptureRuntimeMutationNavigation();
         RuntimeTabViewModel? tab = null;
@@ -7906,7 +7899,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         if (HasOverlay)
         {
-            SetError("Close the current overlay before changing tabs.");
+            SetError(ShellText.MainCloseOverlayBeforeChangingTabs);
             return false;
         }
 
@@ -8015,7 +8008,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         return await ReplaceRuntimeWorkspaceGraphAsync(
             workspace,
-            "tab identity update",
+            RuntimeGraphOperation.TabIdentityUpdate,
             currentWorkspace =>
             {
                 if (!currentWorkspace.Tabs.Contains(tab))
@@ -8233,7 +8226,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (!CanOpenDefinition(recentSession.SourceDefinition))
         {
             SetError(
-                "The workspace or screen that session came from no longer exists or isn't available on this computer.");
+                ShellText.MainRecentSourceUnavailable);
             return false;
         }
 
@@ -8260,7 +8253,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return await OpenWorkspaceAsync(new WorkspaceId(source.Value), cancellationToken);
         }
 
-        SetError("That kind of recent session can't be reopened here.");
+        SetError(ShellText.MainRecentKindUnsupported);
         return false;
     }
 
@@ -8356,7 +8349,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// dot says nothing to a screen reader.
     /// </summary>
     public string WorkspacesMenuName => AttentionLabel.Count(
-        "Workspaces",
+        ShellText.MainWorkspacesMenuName,
         HasWorkspaceAttention ? Workspaces.Count(item => item.HasAttention) : 0);
 
     public bool HasWorkspaceAgentActivity =>
@@ -8381,10 +8374,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// <summary>The agent toggle's state, as assistive technology reads it.</summary>
     public string AgentToggleStatus => AgentChat switch
     {
-        { HasPendingApproval: true } or { HasPendingCapabilityRequest: true } => "Waiting for approval",
-        { HasPendingQuestion: true } => "Waiting for your answer",
-        { HasPendingDesktopAccess: true } => "Waiting for system permission",
-        _ => HasRunningAgent ? "Running" : string.Empty,
+        { HasPendingApproval: true } or { HasPendingCapabilityRequest: true } => ShellText.MainAgentWaitingForApproval,
+        { HasPendingQuestion: true } => ShellText.MainAgentWaitingForAnswer,
+        { HasPendingDesktopAccess: true } => ShellText.MainAgentWaitingForPermission,
+        _ => HasRunningAgent ? ShellText.MainAgentRunning : string.Empty,
     };
 
     /// <summary>
@@ -8442,7 +8435,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
-            SetError("Asura couldn't save the workspace layout. Try again.");
+            SetError(ShellText.MainLayoutSaveFailed);
         }
         finally
         {
@@ -8599,7 +8592,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 source.SourceDefinition))
             {
                 throw new InvalidOperationException(
-                    "The workspace's settings changed while it was opening. Try opening it again.");
+                    ShellText.MainWorkspaceSettingsChangedWhileOpening);
             }
         }
 
@@ -8731,14 +8724,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         SetError(
-            $"A workspace can contain at most " +
-            $"{WorkspaceInstance.MaximumPanelCount} panels.");
+            ShellText.MainWorkspacePanelLimit(WorkspaceInstance.MaximumPanelCount));
         return false;
     }
 
     private Task<bool> ReplaceRuntimeWorkspaceGraphAsync(
         RuntimeWorkspaceViewModel runtime,
-        string operation,
+        RuntimeGraphOperation operation,
         Func<RuntimeWorkspaceViewModel, WorkspaceInstance?> buildProposal,
         Action commit,
         CancellationToken cancellationToken,
@@ -8757,7 +8749,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     private Task<bool> ReplaceRuntimeWorkspaceGraphUnderGateAsync(
         RuntimeWorkspaceViewModel runtime,
         WorkspaceInstance proposal,
-        string operation,
+        RuntimeGraphOperation operation,
         Action commit,
         RuntimeGraphStaleProposalHandling staleProposalHandling,
         CancellationToken cancellationToken,
@@ -8775,7 +8767,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     // workspace and the operation-specific intent.
     private Task<bool> UnregisterRuntimeWorkspaceUnderGateAsync(
         RuntimeWorkspaceViewModel runtime,
-        string operation,
+        RuntimeGraphOperation operation,
         Action commit,
         CancellationToken cancellationToken) =>
         RuntimeGraph.UnregisterUnderGateAsync(
@@ -9290,7 +9282,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 item.Value.Id,
                 item.Revision,
                 item.Value.Name,
-                item.Value.Description ?? "No description",
+                item.Value.Description ?? ShellText.MainWorkspaceNoDescription,
                 // The tile carries the workspace's identity colour, which is
                 // its own field now; an accent-only workspace keeps looking
                 // the way it did before colours existed.
@@ -9349,8 +9341,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     item.Value.Id,
                     item.Revision,
                     item.Value.Name,
-                    item.Value.Description ?? "Reusable screen",
-                    layout?.Name ?? "Missing layout",
+                    item.Value.Description ?? ShellText.MainScreenDefaultDescription,
+                    layout?.Name ?? ShellText.MainScreenMissingLayout,
                     item.Value.Panels.Count,
                     CreateScreenPreview(item.Value, layout),
                     ScreenSummary(item.Value, snapshot));
@@ -9365,7 +9357,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             screens,
             [.. snapshot.KubernetesConnections.Select(item => new LauncherConnectionViewModel(
                 new ConnectionId(item.Value.Id.Value), item.Revision, item.Value.Name, "Kubernetes", item.Value.ContextName,
-                item.Value.IsEnabled ? "Validated on connect" : "Turned off in Settings",
+                item.Value.IsEnabled ? ShellText.MainValidatedOnConnect : ShellText.MainTurnedOffInSettings,
                 item.Value.IsEnabled, [], SavedConnectionFamily.Kubernetes, item.Value.Id.Value)
             {
                 Owner = snapshot.OwnerOf(item.Value),
@@ -9426,7 +9418,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         _selectedAgentSavedScreenTemplate = null;
         AgentSavedScreenTargetStatus =
-            "The saved screen changed or was removed. Choose it again before opening it in a tab.";
+            ShellText.MainAgentScreenChangedBeforeOpening;
         NotifyAgentSavedScreenTargetChanged();
     }
 
@@ -9530,13 +9522,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     private static string PanelLaunchLabel(PanelKind panel) => panel switch
     {
-        PanelKind.Terminal => "Open Terminal",
-        PanelKind.FileViewer => "Open Files",
-        PanelKind.Statistics => "Open Statistics",
-        PanelKind.ProcessMonitor => "Open Processes",
-        PanelKind.Docker => "Open Docker",
-        PanelKind.Kubernetes => "Open Kubernetes",
-        PanelKind.Git => "Open Git",
+        PanelKind.Terminal => ShellText.MainOpenTerminal,
+        PanelKind.FileViewer => ShellText.MainOpenFiles,
+        PanelKind.Statistics => ShellText.MainOpenStatistics,
+        PanelKind.ProcessMonitor => ShellText.MainOpenProcesses,
+        PanelKind.Docker => ShellText.MainOpenDocker,
+        PanelKind.Kubernetes => ShellText.MainOpenKubernetes,
+        PanelKind.Git => ShellText.MainOpenGit,
         _ => throw new ArgumentOutOfRangeException(nameof(panel), panel, null),
     };
 
@@ -9729,25 +9721,23 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     StringComparison.Ordinal)));
         var hasNoEnabledTools = profile.EnabledTools.Count == 0;
         var baselineStatus = !profile.IsTrusted
-            ? "Untrusted"
+            ? ShellText.MainMcpUntrusted
             : !profile.IsEnabled
-            ? "Trusted · disabled for runs"
+            ? ShellText.MainMcpTrustedDisabled
             : hasNoEnabledTools
-                ? "No tools enabled"
+                ? ShellText.MainMcpNoTools
                 : missingSecretCount > 0
-                    ? "Credential missing"
-                    : "Enabled for new runs";
+                    ? ShellText.MainMcpCredentialMissing
+                    : ShellText.MainMcpEnabledForRuns;
         var baselineDetail = !profile.IsTrusted
-            ? "Review this server's settings before testing or turning it on."
+            ? ShellText.MainMcpReviewSettings
             : !profile.IsEnabled
-            ? "You can test this server, but the agent can't use it."
+            ? ShellText.MainMcpTestOnly
             : hasNoEnabledTools
-                ? "Choose at least one tool before enabling this server."
+                ? ShellText.MainMcpChooseTool
                 : missingSecretCount > 0
-                    ? missingSecretCount == 1
-                        ? "Add the missing credential."
-                        : $"Add {missingSecretCount} missing credentials."
-                    : "Ready.";
+                    ? ShellText.MainMcpAddMissingCredentials(missingSecretCount)
+                    : ShellText.MainMcpReady;
         var currentTest = missingSecretCount == 0
             && test?.Revision == stored.Revision
                 ? test
@@ -9765,8 +9755,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             : null;
         var cleanupPresentation = cleanupUncertain && profile.IsTrusted
             ? (
-                Status: "Cleanup uncertain",
-                Detail: "A previous MCP process may still be alive. Restart Asura before retrying.")
+                Status: ShellText.MainMcpCleanupUncertain,
+                Detail: ShellText.MainMcpCleanupUncertainDetail)
             : ((string Status, string Detail)?)null;
         return new McpServerProfileItemViewModel(
             profile.Id,
@@ -9827,16 +9817,16 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var detail = McpDiagnosticText.Describe(summary);
         return summary.State switch
         {
-            McpServerLifecycleState.Testing => ("Testing", detail),
-            McpServerLifecycleState.Starting => ("Starting", detail),
-            McpServerLifecycleState.Healthy => ("Healthy", detail),
-            McpServerLifecycleState.Degraded => ("Degraded", detail),
-            McpServerLifecycleState.Failed => ("Failed", detail),
+            McpServerLifecycleState.Testing => (ShellText.MainMcpTesting, detail),
+            McpServerLifecycleState.Starting => (ShellText.MainMcpStarting, detail),
+            McpServerLifecycleState.Healthy => (ShellText.MainMcpHealthy, detail),
+            McpServerLifecycleState.Degraded => (ShellText.MainMcpDegraded, detail),
+            McpServerLifecycleState.Failed => (ShellText.MainMcpFailed, detail),
             McpServerLifecycleState.CleanupUncertain =>
-                ("Cleanup uncertain", detail),
-            McpServerLifecycleState.Stopped => ("Stopped", detail),
-            McpServerLifecycleState.Untrusted => ("Untrusted", detail),
-            McpServerLifecycleState.Disabled => ("Disabled", detail),
+                (ShellText.MainMcpCleanupUncertain, detail),
+            McpServerLifecycleState.Stopped => (ShellText.MainMcpStopped, detail),
+            McpServerLifecycleState.Untrusted => (ShellText.MainMcpUntrusted, detail),
+            McpServerLifecycleState.Disabled => (CommonText.Disabled, detail),
             _ => throw new ArgumentOutOfRangeException(
                 nameof(summary),
                 summary.State,
@@ -9888,8 +9878,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 new McpServerTestPresentation(
                     revision,
                     McpServerTestPresentationState.Testing,
-                    "Testing",
-                    "Testing the connection and loading its tools…");
+                    ShellText.MainMcpTesting,
+                    ShellText.MainMcpTestingDetail);
             return true;
         }
     }
@@ -9972,24 +9962,22 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return new McpServerTestPresentation(
                 stored.Revision,
                 McpServerTestPresentationState.Failed,
-                "Test failed",
-                "The test result didn't match the saved server settings.");
+                CommonText.TestFailed,
+                ShellText.MainMcpTestMismatch);
         }
 
         var discovered = AgentText.McpToolCount(report.DiscoveredToolCount);
         var enabled = AgentText.McpEnabledToolsMatched(report.EnabledToolCount);
-        var eligibility = report.EnabledToolCount == 0
-                ? " No tools are enabled for agent runs."
-                : string.Empty;
         // In the reader's own time and date style, like every other date
         // the app shows.
         var completed = DateText.Format(report.CompletedAtUtc);
         return new McpServerTestPresentation(
             stored.Revision,
             McpServerTestPresentationState.Succeeded,
-            "Last test passed",
-            $"Tested {completed}. Found {discovered}; {enabled}"
-                + eligibility);
+            ShellText.MainMcpLastTestPassed,
+            report.EnabledToolCount == 0
+                ? ShellText.MainMcpTestPassedDetailNoTools(completed, discovered, enabled)
+                : ShellText.MainMcpTestPassedDetail(completed, discovered, enabled));
     }
 
     private IReadOnlyList<LauncherSearchResultViewModel> BuildLauncherSearchCandidates()
@@ -10019,7 +10007,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 PanelKind.FileViewer,
                 canStartFileViewer
                     ? null
-                    : "Open a workspace or save a connection first.",
+                    : ShellText.MainFilesNeedWorkspaceOrConnection,
                 ["create", "new", "file", "files", "viewer", "file viewer", "panel"]),
             CreatePanelResult(
                 PanelKind.Statistics,
@@ -10033,7 +10021,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 PanelKind.DatabaseViewer,
                 canStartDatabase
                     ? null
-                    : "This build of Asura doesn't include the database drivers.",
+                    : ShellText.MainBuildLacksDatabase,
                 ["create", "new", "database", "sql", "sqlite", "postgres", "mysql", "panel"]),
             CreatePanelResult(
                 PanelKind.Kubernetes,
@@ -10042,13 +10030,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             CreatePanelResult(
                 PanelKind.Docker,
                 _dockerEngineClient is null
-                    ? "This build of Asura doesn't include Docker support."
+                    ? ShellText.MainBuildLacksDocker
                     : null,
                 ["create", "new", "docker", "container", "image", "volume", "network", "panel"]),
             CreatePanelResult(
                 PanelKind.Git,
                 _gitRepositoryClient is null
-                    ? "This build of Asura doesn't include Git support."
+                    ? ShellText.MainBuildLacksGit
                     : null,
                 ["create", "new", "git", "repository", "commit", "branch", "diff", "panel"]),
         ]);
@@ -10107,7 +10095,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         candidates.AddRange(Connections.Select(connection => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.Connection(connection.Id),
             Symbol.Server,
-            $"Connection · {connection.Kind}",
+            ShellText.MainSearchConnectionCategory(connection.Kind),
             connection.Name,
             connection.Detail,
             string.Empty,
@@ -10124,7 +10112,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             new LauncherSearchTarget.FileConnection(
                 new FileProviderProfileId(connection.TargetId)),
             Symbol.Folder,
-            $"Connection · {connection.Kind}",
+            ShellText.MainSearchConnectionCategory(connection.Kind),
             connection.Name,
             connection.Detail,
             string.Empty,
@@ -10139,14 +10127,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             ])));
         candidates.AddRange(Launcher.KubernetesConnections.Select(connection => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.KubernetesConnection(new KubernetesConnectionProfileId(connection.TargetId)), Symbol.Grid,
-            "Connection · Kubernetes", connection.Name, connection.Detail, string.Empty, connection.CanOpen,
+            ShellText.MainSearchConnectionCategory("Kubernetes"), connection.Name, connection.Detail, string.Empty, connection.CanOpen,
             connection.CanOpen ? null : connection.Status,
             ["kubernetes", "k8s", "cluster", connection.Name, connection.Detail])));
         candidates.AddRange(DatabaseConnections.Select(connection => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.DatabaseConnection(
                 new DatabaseConnectionProfileId(connection.TargetId)),
             Symbol.Database,
-            $"Connection · {connection.Kind}",
+            ShellText.MainSearchConnectionCategory(connection.Kind),
             connection.Name,
             connection.Detail,
             string.Empty,
@@ -10162,7 +10150,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         candidates.AddRange(Screens.Select(screen => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.Screen(screen.Id),
             Symbol.Grid,
-            $"Saved Screen · {screen.Layout}",
+            ShellText.MainSearchScreenCategory(screen.Layout),
             screen.Name,
             JoinCaption(screen.Description, CommonText.PanelCount(screen.PanelCount)),
             string.Empty,
@@ -10172,7 +10160,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         candidates.AddRange(Workspaces.Select(workspace => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.Workspace(workspace.Id),
             workspace.IconSymbol,
-            "Workspace",
+            CommonText.Workspace,
             workspace.Name,
             JoinCaption(workspace.Description, CommonText.ItemCountPlain(workspace.ItemCount)),
             string.Empty,
@@ -10182,14 +10170,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         candidates.AddRange(HistorySessions.Where(recent => recent.IsListed).Select(recent => new LauncherSearchResultViewModel(
             new LauncherSearchTarget.RecentSession(recent.SessionId),
             Symbol.History,
-            $"Recent Session · {recent.SourceKind}",
+            ShellText.MainSearchRecentCategory(recent.SourceKind),
             recent.Title,
             JoinCaption(recent.Detail, recent.LastUsed),
             string.Empty,
             recent.CanOpen,
             recent.CanOpen
                 ? null
-                : "The workspace or screen that session came from no longer exists or isn't available on this computer.",
+                : ShellText.MainRecentSourceUnavailable,
             [
                 "recent",
                 "recent session",
@@ -10247,7 +10235,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         new(
             new LauncherSearchTarget.CreatePanel(kind),
             PanelTypes.Icon(kind),
-            "New Tab",
+            CommonText.NewTab,
             PanelTypes.Name(kind),
             PanelTypes.Description(kind),
             string.Empty,
@@ -10341,6 +10329,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             command.Id.Value,
             command.Title,
             command.Category,
+            command.CategoryTitle,
         };
         if (command.StateTitle is { } stateTitle)
         {
@@ -10360,7 +10349,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         return new LauncherSearchResultViewModel(
             new LauncherSearchTarget.Command(command.Id, arguments),
             CommandIcon(command),
-            command.Category,
+            command.CategoryTitle,
             argumentSummary.Length == 0
                     || !string.Equals(command.TitleFor(arguments), command.Title, StringComparison.Ordinal)
                 ? title
@@ -10368,7 +10357,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             string.Empty,
             shortcut,
             isAvailable,
-            isAvailable ? null : "Not available here",
+            isAvailable ? null : ShellText.MainCommandNotAvailableHere,
             searchTerms);
     }
 
@@ -10717,7 +10706,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var layout = new LayoutDefinition(
             LayoutId.New(),
             LayoutDefinition.CurrentSchemaVersion,
-            "Recovered runtime layout",
+            ShellText.MainRecoveredLayoutName,
             new LayoutGrid(recovered.Columns, recovered.Rows),
             slots,
             recovered.DockLayoutJson);
@@ -10738,8 +10727,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             // A recovered launcher title/icon keeps the ownership recorded by
             // the current recovery schema.
             hasChosenTitle: recovered.HasChosenTitle
-                ?? !(string.Equals(recovered.Title, LauncherTabTitle, StringComparison.Ordinal)
-                    || string.Equals(recovered.Title, LegacyLauncherTabTitle, StringComparison.Ordinal)),
+                ?? !(string.Equals(recovered.Title, LegacyLauncherTabTitle, StringComparison.Ordinal)
+                    || string.Equals(recovered.Title, OlderLegacyLauncherTabTitle, StringComparison.Ordinal)),
             hasChosenIcon: recovered.HasChosenIcon ?? recovered.Icon is not null);
         try
         {
@@ -10796,8 +10785,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Terminal,
                     recovered.Title,
-                    "Terminal",
-                    "The recovered terminal connection is no longer available. Repair or recreate the connection, then reopen the panel.")
+                    PanelTypes.Name(PanelKind.Terminal),
+                    ShellText.MainRecoveredTerminalUnavailable)
                 : CreateTerminalPanel(
                     workspaceId,
                     tabId,
@@ -10842,8 +10831,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Browser,
                     recovered.Title,
-                    "Browser",
-                    "The recovered browser connection is no longer available.");
+                    PanelTypes.Name(PanelKind.Browser),
+                    ShellText.MainRecoveredBrowserConnectionUnavailable);
             }
 
             if (!BrowserAddress.TryParse(recovered.StartupLocation, out var address))
@@ -10852,8 +10841,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Browser,
                     recovered.Title,
-                    "Browser",
-                    "The recovered browser address is invalid.");
+                    PanelTypes.Name(PanelKind.Browser),
+                    ShellText.MainRecoveredBrowserAddressInvalid);
             }
 
             var profileId = new BrowserProfileId(recovered.BrowserProfileId!);
@@ -10874,8 +10863,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Browser,
                     recovered.Title,
-                    "Browser",
-                    $"Recovered browser profile unavailable. {pinned.Message}");
+                    PanelTypes.Name(PanelKind.Browser),
+                    ShellText.MainRecoveredBrowserProfileUnavailable(pinned.Message ?? string.Empty));
         }
 
         if (recovered.Kind == RuntimePanelRecoveryKind.DatabaseViewer)
@@ -10906,8 +10895,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Docker,
                     recovered.Title,
-                    "Docker",
-                    "The recovered Docker connection is no longer available.")
+                    PanelTypes.Name(PanelKind.Docker),
+                    ShellText.MainRecoveredDockerUnavailable)
                 : CreateDockerPanel(
                     PanelInstanceId.New(),
                     recovered.Title,
@@ -10925,8 +10914,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Git,
                     recovered.Title,
-                    "Git",
-                    "The recovered Git connection is no longer available.")
+                    PanelTypes.Name(PanelKind.Git),
+                    ShellText.MainRecoveredGitUnavailable)
                 : CreateGitPanel(
                     PanelInstanceId.New(),
                     recovered.Title,
@@ -10946,8 +10935,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Statistics,
                     recovered.Title,
-                    "Statistics",
-                    "The recovered monitoring connection is no longer available.");
+                    PanelTypes.Name(PanelKind.Statistics),
+                    ShellText.MainRecoveredMonitorUnavailable);
             }
 
             return CreateMonitorPanel(
@@ -10969,7 +10958,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelKind.ProcessMonitor,
                     recovered.Title,
                     PanelTypes.Processes,
-                    "The recovered monitoring connection is no longer available.");
+                    ShellText.MainRecoveredMonitorUnavailable);
             }
 
             return CreateMonitorPanel(
@@ -10985,18 +10974,21 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             || recovered is
             {
                 Kind: RuntimePanelRecoveryKind.Unavailable,
+                // Stored by older recovery for an unanswered cell; recovery
+                // labels are English identifiers, not display text.
                 KindLabel: "Choose",
             })
         {
             return new PanelPlaceholderViewModel(PanelInstanceId.New());
         }
 
+        var recoveredKind = PanelKindFromRecovery(recovered.KindLabel);
         return new UnavailableRuntimePanelViewModel(
             PanelInstanceId.New(),
-            PanelKindFromRecovery(recovered.KindLabel),
+            recoveredKind,
             recovered.Title,
-            recovered.KindLabel!,
-            "This recovered panel type isn't available in the current build.");
+            PanelTypes.Name(recoveredKind),
+            ShellText.MainRecoveredPanelTypeUnavailable);
     }
 
     private RuntimeTabViewModel CreateRuntimeTab(
@@ -11100,7 +11092,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                             PanelKind.FileViewer,
                             title,
                             PanelTypes.Files,
-                            "This panel has an invalid startup location. Repair the saved screen with a location supported by its file provider.");
+                            ShellText.MainInvalidStartupLocation);
                     }
                 }
             }
@@ -11125,8 +11117,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Browser,
                     title,
-                    "Browser",
-                    "This panel has an invalid startup URL. Repair the saved screen with a complete HTTP or HTTPS address.");
+                    PanelTypes.Name(PanelKind.Browser),
+                    ShellText.MainInvalidStartupUrl);
             }
 
             var browserRoute = panel.ConnectionId is { } browserConnectionId
@@ -11138,8 +11130,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Browser,
                     title,
-                    "Browser",
-                    "The browser connection is no longer in the catalog. Repair the saved screen with a local or SSH connection.");
+                    PanelTypes.Name(PanelKind.Browser),
+                    ShellText.MainBrowserConnectionNotInCatalog);
             }
 
             return CreateBrowserPanel(
@@ -11172,9 +11164,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelKindFromDefinition(panel.Kind),
                     title,
                     PanelTypes.Name(panel.Kind),
-                    "The connection this panel monitors is no longer in the catalog. "
-                    + "Repair the saved screen with a connection that still exists, or remove "
-                    + "it from the panel to monitor the local host.");
+                    ShellText.MainMonitoredConnectionNotInCatalog);
             }
 
             return CreateMonitorPanel(
@@ -11212,8 +11202,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Docker,
                     title,
-                    "Docker",
-                    "The Docker panel connection is no longer available.");
+                    PanelTypes.Name(PanelKind.Docker),
+                    ShellText.MainDockerPanelConnectionUnavailable);
             }
 
             return CreateDockerPanel(
@@ -11234,8 +11224,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     PanelInstanceId.New(),
                     PanelKind.Git,
                     title,
-                    "Git",
-                    "The Git panel connection is no longer available.");
+                    PanelTypes.Name(PanelKind.Git),
+                    ShellText.MainGitPanelConnectionUnavailable);
             }
 
             return CreateGitPanel(
@@ -11253,7 +11243,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 PanelKindFromDefinition(panel.Kind),
                 title,
                 KindBadges.Panel(panel.Kind),
-                $"{PanelTypes.Name(panel.Kind)} panels aren't available in this version of Asura.");
+                ShellText.MainPanelTypeUnavailableInBuild(PanelTypes.Name(panel.Kind)));
         }
 
         var connection = panel.ConnectionId is { } connectionId
@@ -11265,8 +11255,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 PanelInstanceId.New(),
                 PanelKind.Terminal,
                 title,
-                "Terminal",
-                "This panel references a connection that isn't available. Repair the saved screen in Settings.");
+                PanelTypes.Name(PanelKind.Terminal),
+                ShellText.MainPanelConnectionUnavailable);
         }
 
         return CreateTerminalPanel(workspaceId, tabId, connection, title, panel.Startup);
@@ -11489,7 +11479,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Browser,
                 title,
-                "Browser");
+                PanelTypes.Name(PanelKind.Browser));
         }
 
         if (browserRenderer is null)
@@ -11498,8 +11488,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Browser,
                 title,
-                "Browser",
-                "The embedded browser is unavailable in this build.");
+                PanelTypes.Name(PanelKind.Browser),
+                ShellText.MainBrowserUnavailable);
         }
 
         connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
@@ -11509,8 +11499,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Browser,
                 title,
-                "Browser",
-                "This browser route isn't a local or SSH connection.");
+                PanelTypes.Name(PanelKind.Browser),
+                ShellText.MainBrowserRouteNotLocalOrSsh);
         }
 
         var pinned = profile is null
@@ -11522,7 +11512,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Browser,
                 title,
-                "Browser",
+                PanelTypes.Name(PanelKind.Browser),
                 pinned.Message!);
         }
 
@@ -11608,7 +11598,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         catch (Exception exception)
         {
             SecretSafeDiagnostics.WriteTrace("browser.new-tab-link.failed", exception);
-            SetError("The browser couldn't open the link. Try opening it again.");
+            SetError(ShellText.MainBrowserLinkFailed);
         }
     }
 
@@ -11635,7 +11625,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 : null);
         if (connection is null)
         {
-            SetError("The browser route used by this page is no longer available.");
+            SetError(ShellText.MainBrowserRouteGone);
             return Task.FromResult(false);
         }
 
@@ -11643,9 +11633,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             var tab = workspace.Tabs.Single(item => item.Panels.Contains(source));
             var panel = CreateBrowserPanel(workspace.Id, tab.Id, PanelInstanceId.New(),
-                "Browser", address, connection, source.ProfileBinding);
+                ShellText.MainBrowserTitle, address, connection, source.ProfileBinding);
             return AddRuntimePanelUnderReceiptAsync(workspace, tab, panel,
-                "browser link panel split",
+                RuntimeGraphOperation.BrowserLinkPanelSplit,
                 () =>
                 {
                     _ = tab.SplitWithPanel(source.Id, PanelSplitOrientation.LeftRight, panel);
@@ -11660,7 +11650,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 address,
                 connection,
                 source.ProfileBinding),
-            "browser new-tab creation",
+            RuntimeGraphOperation.BrowserNewTabCreation,
             cancellationToken);
     }
 
@@ -11670,7 +11660,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ConnectionProfile connection,
         BrowserProfileBinding profile)
     {
-        var title = "Browser";
+        var title = ShellText.MainBrowserTitle;
         var tab = new RuntimeTabViewModel(
             TabInstanceId.New(),
             title,
@@ -11756,7 +11746,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         return RuntimeWorkspace is { } workspace
             && profile?.Endpoint is ConnectionEndpoint.Local
             && WorkspaceUsesIsolation(workspace.Id)
-                ? "Workspace environment"
+                ? ShellText.MainWorkspaceEnvironmentName
                 : connection.Name;
     }
 
@@ -11764,14 +11754,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         WorkspaceInstanceId workspaceId,
         ConnectionProfile connection) =>
         connection.Endpoint is ConnectionEndpoint.Local && WorkspaceUsesIsolation(workspaceId)
-            ? "Workspace"
+            ? ShellText.MainWorkspaceConnectionName
             : null;
 
     private string FilePanelConnectionDisplayName(FileProviderProfileDescriptor profile) =>
         RuntimeWorkspace is { } workspace
         && WorkspaceUsesIsolation(workspace.Id)
         && profile.Family == FileProviderFamily.Posix
-            ? "Workspace environment"
+            ? ShellText.MainWorkspaceEnvironmentName
             : profile.Name;
 
     private WorkspaceRuntimeServices? WorkspaceRuntimeServicesFor(
@@ -11788,8 +11778,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             kind,
             title,
             kindLabel,
-            "Workspace isolation services are unavailable in this app build. "
-                + "No process was started on the host.");
+            ShellText.MainIsolationServicesUnavailable);
 
     /// <summary>
     /// The Database shell hosts two deliberately different runtimes: pooled,
@@ -11822,7 +11811,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.DatabaseViewer,
                 title,
-                "Database");
+                PanelTypes.Name(PanelKind.DatabaseViewer));
         }
 
         var databaseClient = runtimeBackends?.DatabasePanelClient;
@@ -11843,8 +11832,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     panelId,
                     PanelKind.DatabaseViewer,
                     title,
-                    "Database",
-                    "Redis support is unavailable in this build.")
+                    PanelTypes.Name(PanelKind.DatabaseViewer),
+                    ShellText.MainRedisUnavailable)
                 : new RedisRuntimePanelViewModel(
                     panelId,
                     title,
@@ -11869,8 +11858,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.DatabaseViewer,
                 title,
-                "Database",
-                "The database drivers are unavailable in this build.")
+                PanelTypes.Name(PanelKind.DatabaseViewer),
+                ShellText.MainDatabaseDriversUnavailable)
             : new DatabaseRuntimePanelViewModel(
                 panelId,
                 title,
@@ -11908,8 +11897,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Docker,
                 title,
-                "Docker",
-                "Docker support is unavailable in this build.");
+                PanelTypes.Name(PanelKind.Docker),
+                ShellText.MainDockerUnavailable);
         }
 
         connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
@@ -11919,8 +11908,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Docker,
                 title,
-                "Docker",
-                "Docker panels can use only a local or SSH connection.");
+                PanelTypes.Name(PanelKind.Docker),
+                ShellText.MainDockerPanelsNeedLocalOrSsh);
         }
 
         return new DockerRuntimePanelViewModel(
@@ -11949,8 +11938,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Git,
                 title,
-                "Git",
-                "Git support is unavailable in this build.");
+                PanelTypes.Name(PanelKind.Git),
+                ShellText.MainGitUnavailable);
         }
 
         connection ??= LocalConnection(workspaceId) ?? BuiltInConnections.Local;
@@ -11960,8 +11949,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 panelId,
                 PanelKind.Git,
                 title,
-                "Git",
-                "Git panels can use only a local or SSH connection.");
+                PanelTypes.Name(PanelKind.Git),
+                ShellText.MainGitPanelsNeedLocalOrSsh);
         }
 
         // A Git connection's startup directory is its repository path, so
@@ -11996,7 +11985,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ClearError();
         if (source.SelectedResource?.Container is not { IsRunning: true } container)
         {
-            SetError("Select a running container before opening a shell.");
+            SetError(ShellText.MainSelectRunningContainer);
             return false;
         }
 
@@ -12004,7 +11993,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (workspace is null
             || workspace.Tabs.All(candidate => !candidate.Panels.Contains(source)))
         {
-            SetError("That Docker panel is no longer open.");
+            SetError(ShellText.MainDockerPanelClosed);
             return false;
         }
 
@@ -12046,7 +12035,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                             ])));
                 return tab;
             },
-            "container shell tab creation",
+            RuntimeGraphOperation.ContainerShellTabCreation,
             cancellationToken);
     }
 
@@ -12069,7 +12058,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         if (source.SelectedResource?.Container is not { IsRunning: true } container)
         {
-            SetError("Select a running container before opening a shell.");
+            SetError(ShellText.MainSelectRunningContainer);
             return false;
         }
 
@@ -12077,7 +12066,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var tab = workspace?.Tabs.FirstOrDefault(candidate => candidate.Panels.Contains(source));
         if (workspace is null || tab is null)
         {
-            SetError("That Docker panel is no longer open.");
+            SetError(ShellText.MainDockerPanelClosed);
             return false;
         }
 
@@ -12126,7 +12115,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 containerId,
                 new DockerError(
                     DockerErrorCode.RuntimeUnavailable,
-                    "Docker support is unavailable in this build.",
+                    ShellText.MainDockerUnavailable,
                     false));
             return null;
         }
@@ -12192,7 +12181,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var workspace = RuntimeWorkspace;
         if (workspace is null)
         {
-            SetError("Open a workspace before opening a database tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeDatabaseTab);
             return false;
         }
 
@@ -12207,7 +12196,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 AddPanelOrDispose(tab, CreateDatabaseTwinPanel(source, databaseObject: null));
                 return tab;
             },
-            "database viewer tab creation",
+            RuntimeGraphOperation.DatabaseViewerTabCreation,
             cancellationToken);
     }
 
@@ -12223,7 +12212,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var workspace = RuntimeWorkspace;
         if (workspace is null)
         {
-            SetError("Open a workspace before opening an object in a tab.");
+            SetError(ShellText.MainOpenWorkspaceBeforeObjectTab);
             return false;
         }
 
@@ -12238,7 +12227,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 AddPanelOrDispose(tab, CreateDatabaseTwinPanel(source, databaseObject));
                 return tab;
             },
-            "database object tab creation",
+            RuntimeGraphOperation.DatabaseObjectTabCreation,
             cancellationToken);
     }
 
@@ -12257,7 +12246,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             ?? workspace?.ActiveTab;
         if (workspace is null || tab is null)
         {
-            SetError("Open a workspace before opening an object in a panel.");
+            SetError(ShellText.MainOpenWorkspaceBeforeObjectPanel);
             return false;
         }
 
@@ -12266,7 +12255,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace,
             tab,
             panel,
-            "panel split",
+            RuntimeGraphOperation.PanelSplit,
             () =>
             {
                 _ = tab.SplitActivePanel(panel, PanelSplitOrientation.LeftRight);
@@ -12314,8 +12303,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     panelId,
                     PanelKind.DatabaseViewer,
                     title,
-                    "Database",
-                    "The saved database connection no longer exists.");
+                    PanelTypes.Name(PanelKind.DatabaseViewer),
+                    ShellText.MainSavedDatabaseConnectionMissing);
             }
 
             var profile = stored.Value;
@@ -12410,7 +12399,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var profile = FindDatabaseConnection(profileId);
         if (profile is null)
         {
-            SetError("That database connection no longer exists.");
+            SetError(ShellText.MainDatabaseConnectionMissing);
             return false;
         }
 
@@ -12456,7 +12445,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             candidate.Panels.Any(candidatePanel => candidatePanel.Id == panel.Id));
         if (workspace is null || tab is null)
         {
-            SetError("That database panel is no longer open.");
+            SetError(ShellText.MainDatabasePanelClosed);
             return false;
         }
 
@@ -12485,7 +12474,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (!tab.ReplacePanel(panel, replacement))
         {
             replacement.Dispose();
-            SetError("The database panel changed before its connection could be switched.");
+            SetError(ShellText.MainDatabasePanelChangedBeforeSwitch);
             return false;
         }
 
@@ -12511,7 +12500,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ClearError();
         if (_databaseConnectionCatalog is null)
         {
-            SetError("The database drivers are unavailable in this build.");
+            SetError(ShellText.MainDatabaseDriversUnavailable);
             return false;
         }
 
@@ -12521,7 +12510,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             tunnel = FindConnection(tunnelId);
             if (tunnel is null)
             {
-                SetError("That SSH tunnel connection no longer exists.");
+                SetError(ShellText.MainSshTunnelMissing);
                 return false;
             }
         }
@@ -12530,8 +12519,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!inline.UseAgent)
             {
                 SetError(
-                    $"Tunnel passwords are kept in {PlatformTerms.SecretStore}. "
-                    + "Save the connection to use a password tunnel.");
+                    ShellText.MainTunnelPasswordNeedsSave(PlatformTerms.SecretStore));
                 return false;
             }
 
@@ -12920,7 +12908,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             if (!panel.HasRouteError)
             {
                 SecretSafeDiagnostics.WriteTrace("browser.panel.initialize.failed", exception);
-                SetError("The browser couldn't start. Close the panel and open it again.");
+                SetError(ShellText.MainBrowserStartFailedReopen);
                 return;
             }
 
@@ -13034,8 +13022,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// </summary>
     private string ConnectionUnavailableMessage(ConnectionId id) =>
         FindStoredConnection(id) is { HostConnectionId: not null }
-            ? "The saved connection this Git connection references no longer exists. Edit the Git connection and choose its SSH connection again."
-            : "That connection no longer exists.";
+            ? ShellText.MainGitHostConnectionMissing
+            : ShellText.MainConnectionMissing;
 
     /// <summary>
     /// The local connection a panel gets when it names none: the first one
@@ -13122,15 +13110,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var (detail, canOpen) = connection.Endpoint switch
         {
             ConnectionEndpoint.Local local =>
-                (local.ShellPath ?? "Default local shell", true),
+                (local.ShellPath ?? ShellText.MainDefaultLocalShell, true),
             ConnectionEndpoint.Ssh ssh => (
                 ssh.Port == DefaultSshPort
                     ? $"{ssh.Username ?? "user"}@{ssh.Host}"
                     : $"{ssh.Username ?? "user"}@{ssh.Host}:{ssh.Port}",
                 true),
-            ConnectionEndpoint.Docker docker => ($"Container {docker.Container}", true),
-            ConnectionEndpoint.Wsl wsl => ($"Distribution {wsl.Distribution}", OperatingSystem.IsWindows()),
-            _ => ("Unsupported endpoint", false),
+            ConnectionEndpoint.Docker docker => (ShellText.MainDockerContainerDetail(docker.Container), true),
+            ConnectionEndpoint.Wsl wsl => (ShellText.MainWslDistributionDetail(wsl.Distribution), OperatingSystem.IsWindows()),
+            _ => (ShellText.MainUnsupportedEndpoint, false),
         };
         return new(
             connection.Id,
@@ -13138,7 +13126,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             connection.Name,
             KindBadges.Connection(connection),
             detail,
-            canOpen ? "Validated on open" : "Unavailable on this platform",
+            canOpen ? ShellText.MainValidatedOnOpen : ShellText.MainUnavailableOnPlatform,
             canOpen,
             connection.Tags);
     }
@@ -13153,8 +13141,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             FileProviderKindLabel(profile.ProviderKind),
             FileProviderEndpoint(profile.Configuration),
             _fileProviderRuntime is not null
-                ? "Validated on open"
-                : "File connections aren't available in this build",
+                ? ShellText.MainValidatedOnOpen
+                : ShellText.MainFileConnectionsUnavailable,
             _fileProviderRuntime is not null,
             [],
             SavedConnectionFamily.Files,
@@ -13173,8 +13161,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             driver?.DisplayName ?? profile.DriverId,
             DatabaseConnectionDetailText(profile),
             _databaseConnectionCatalog is null
-                ? "Database drivers are unavailable in this build"
-                : "Validated on connect",
+                ? ShellText.MainDatabaseDriversUnavailableStatus
+                : ShellText.MainValidatedOnConnect,
             _databaseConnectionCatalog is not null,
             [],
             SavedConnectionFamily.Database,
@@ -13224,18 +13212,18 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 ? $"s3://{value.BucketName} · {value.Region ?? "us-east-1"}"
                 : $"{value.ServiceUri.Host} · {value.BucketName}",
             FileProviderConfiguration.Sftp value =>
-                $"SSH connection {value.ConnectionId.Value} · {value.RemoteRoot}",
+                ShellText.MainSftpDetail(value.ConnectionId.Value, value.RemoteRoot),
             FileProviderConfiguration.Ftp value =>
                 $"{value.Security} · {value.Host}:{value.Port}{value.RemoteRoot}",
             FileProviderConfiguration.Smb value =>
                 $"smb://{value.Server}/{value.Share}{value.RemoteRoot}",
             FileProviderConfiguration.WebDav value => value.BaseUri.AbsoluteUri,
-            _ => "Unsupported provider",
+            _ => ShellText.MainUnsupportedProvider,
         };
 
     private static string FileProviderKindLabel(FileProviderKind kind) => kind switch
     {
-        FileProviderKind.Local => "Local",
+        FileProviderKind.Local => CommonText.Local,
         FileProviderKind.S3 => "S3",
         FileProviderKind.Sftp => "SFTP",
         FileProviderKind.Ftp => "FTP/FTPS",
@@ -13246,7 +13234,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
     private static string FileProviderFamilyLabel(FileProviderFamily family) => family switch
     {
-        FileProviderFamily.Posix or FileProviderFamily.Windows => "Local",
+        FileProviderFamily.Posix or FileProviderFamily.Windows => CommonText.Local,
         FileProviderFamily.S3 => "S3",
         FileProviderFamily.Sftp => "SFTP",
         FileProviderFamily.Ftp => "FTP/FTPS",
@@ -13261,7 +13249,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (string.IsNullOrWhiteSpace(root))
         {
             return string.IsNullOrWhiteSpace(profile.Root.Authority)
-                ? "Configured root"
+                ? ShellText.MainConfiguredRoot
                 : profile.Root.Authority;
         }
 
@@ -13661,13 +13649,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return "Linux";
         }
 
-        return "Unknown platform";
+        return ShellText.MainUnknownPlatform;
     }
 
     private static Symbol WorkspaceIconSymbol(string icon) => WorkspaceIcons.SymbolFor(icon);
 
     private static string PanelTitle(ScreenPanelKind kind) =>
-        Enum.IsDefined(kind) ? PanelTypes.Name(kind) : "Panel";
+        Enum.IsDefined(kind) ? PanelTypes.Name(kind) : ShellText.MainPanelFallbackTitle;
 
     private static string PanelTitle(PanelKind kind) => PanelTypes.Name(kind);
 

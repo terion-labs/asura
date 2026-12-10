@@ -654,7 +654,7 @@ public sealed partial class MainWindow : Window
         _ = e;
         if (_definitionBundles is null)
         {
-            ViewModel.SetError("Export and import aren’t available in this version of Asura.");
+            ViewModel.SetError(ShellText.DefinitionBundlesUnavailable);
             return;
         }
 
@@ -664,7 +664,7 @@ public sealed partial class MainWindow : Window
         {
             var receipt = result.Value!;
             ViewModel.SetDefinitionBundleStatus(
-                $"Exported {CommonText.ItemCountInSentence(receipt.DefinitionCount)} to “{Path.GetFileName(receipt.Path)}”."
+                ShellText.DefinitionExportDone(receipt.DefinitionCount, Path.GetFileName(receipt.Path))
                 + (receipt.Warning is { } warning ? " " + warning : string.Empty));
         }
         else if (result.Error!.Code != DefinitionStoreErrorCode.Cancelled)
@@ -678,7 +678,7 @@ public sealed partial class MainWindow : Window
         _ = e;
         if (_definitionBundles is null)
         {
-            ViewModel.SetError("Export and import aren’t available in this version of Asura.");
+            ViewModel.SetError(ShellText.DefinitionBundlesUnavailable);
             return;
         }
 
@@ -727,12 +727,12 @@ public sealed partial class MainWindow : Window
 
         var receipt = applied.Value!;
         ViewModel.SetDefinitionBundleStatus(
-            receipt.CatalogReloaded
-                ? $"{ImportSummary(receipt)}."
-                : receipt.WorkspacesRemainUnavailable
-                    ? $"{ImportSummary(receipt)}, but Asura couldn’t reload its settings. "
-                        + "Imported workspaces stay unavailable until Asura reloads them or restarts."
-                : $"{ImportSummary(receipt)}, but Asura couldn’t reload its settings.");
+            ShellText.DefinitionImportResult(
+                receipt.Inserted,
+                receipt.Replaced,
+                receipt.CatalogReloaded
+                    ? "reloaded"
+                    : receipt.WorkspacesRemainUnavailable ? "unavailable" : "failed"));
         if (!receipt.CatalogReloaded)
         {
             ViewModel.SetError(receipt.ReloadError!.Message);
@@ -749,13 +749,7 @@ public sealed partial class MainWindow : Window
     /// 2 new items", "Replaced 3 items", or both.
     /// </summary>
     internal static string ImportSummary(DefinitionBundleImportReceipt receipt) =>
-        (receipt.Inserted, receipt.Replaced) switch
-        {
-            (0, 0) => "Nothing was imported",
-            (_, 0) => $"Imported {CommonText.NewItemCountInSentence(receipt.Inserted)}",
-            (0, _) => $"Replaced {CommonText.ItemCountInSentence(receipt.Replaced)}",
-            _ => $"Imported {CommonText.NewItemCountInSentence(receipt.Inserted)} and replaced {CommonText.ItemCountInSentence(receipt.Replaced)}",
-        };
+        ShellText.DefinitionImportResult(receipt.Inserted, receipt.Replaced, "summary");
 
     private async void OnRetryOnboardingClick(object? sender, RoutedEventArgs e)
     {
@@ -1465,7 +1459,7 @@ public sealed partial class MainWindow : Window
     {
         if (_historyExport is null)
         {
-            ViewModel.SetHistoryExportStatus("Session history export isn’t available.");
+            ViewModel.SetHistoryExportStatus(ShellText.HistoryExportUnavailable);
             return;
         }
 
@@ -1477,13 +1471,13 @@ public sealed partial class MainWindow : Window
         using var exportCancellation = CancellationTokenSource.CreateLinkedTokenSource(
             _lifetime.Token);
         _historyExportLifetime = exportCancellation;
-        var finalStatus = "Session history couldn’t be exported. Choose a different destination and try again.";
+        var finalStatus = ShellText.HistoryExportFailed;
         try
         {
             var snapshot = ViewModel.CaptureHistoryExportSnapshot();
             if (snapshot.Count == 0)
             {
-                finalStatus = "There’s no session history to export.";
+                finalStatus = ShellText.HistoryExportNothing;
                 return;
             }
 
@@ -1495,30 +1489,29 @@ public sealed partial class MainWindow : Window
                 finalStatus = result.Error!.Code switch
                 {
                     RecentSessionHistoryExportErrorCode.Cancelled =>
-                        "Session history export canceled.",
+                        ShellText.HistoryExportCanceled,
                     RecentSessionHistoryExportErrorCode.TooManyRecords =>
-                        "There’s more session history than one export can hold.",
+                        ShellText.HistoryExportTooMany,
                     RecentSessionHistoryExportErrorCode.InvalidHistory =>
-                        "Session history couldn’t be exported because a record is damaged.",
+                        ShellText.HistoryExportDamaged,
                     RecentSessionHistoryExportErrorCode.CleanupFailure =>
-                        "Session history wasn’t exported, and a temporary file was left in the folder you chose. Delete it and try again.",
+                        ShellText.HistoryExportCleanupFailed,
                     _ =>
-                        "Session history couldn’t be exported. Choose a different destination and try again.",
+                        ShellText.HistoryExportFailed,
                 };
                 return;
             }
 
             finalStatus =
-                $"Exported {SettingsText.SessionHistoryRecordCountInSentence(result.Value!.Export.RecordCount)} to “{Path.GetFileName(result.Value.Path)}”.";
+                ShellText.HistoryExportDone(result.Value!.Export.RecordCount, Path.GetFileName(result.Value.Path));
         }
         catch (OperationCanceledException) when (exportCancellation.IsCancellationRequested)
         {
-            finalStatus = "Session history export canceled.";
+            finalStatus = ShellText.HistoryExportCanceled;
         }
         catch (Exception)
         {
-            finalStatus =
-                "Session history couldn’t be exported. Choose a different destination and try again.";
+            finalStatus = ShellText.HistoryExportFailed;
         }
         finally
         {
@@ -1718,7 +1711,7 @@ public sealed partial class MainWindow : Window
 
         if (editor.IsDirty)
         {
-            ViewModel.SetError("Save the workspace changes before recreating its environment.");
+            ViewModel.SetError(ShellText.WorkspaceSaveBeforeRecreate);
             return;
         }
 
@@ -1750,7 +1743,7 @@ public sealed partial class MainWindow : Window
             return DefinitionStoreResult<StoredDefinition<WorkspaceDefinition>>.Failure(
                 new DefinitionStoreError(
                     DefinitionStoreErrorCode.Cancelled,
-                    "The workspace isolation change was canceled."));
+                    ShellText.WorkspaceIsolationChangeCanceled));
         }
 
         return await ViewModel.SaveWorkspaceEditorRestartingAsync(
@@ -1768,9 +1761,8 @@ public sealed partial class MainWindow : Window
         if (!editor.IsValid)
         {
             if (!await Confirmations.DiscardChanges(
-                    "Discard Workspace Changes?",
-                    "These changes can’t be saved yet, and switching workspaces loses them.\n\n"
-                    + editor.ValidationSummary).ShowDialog<bool>(WorkspaceEditorDialogOwner))
+                    ShellText.WorkspaceDiscardChangesTitle,
+                    ShellText.WorkspaceDiscardInvalidChanges(editor.ValidationSummary)).ShowDialog<bool>(WorkspaceEditorDialogOwner))
             {
                 return false;
             }
@@ -1789,8 +1781,8 @@ public sealed partial class MainWindow : Window
         _ = sender;
         if (e.Disposition == WorkspaceEditorCancelDisposition.ConfirmDiscard
             && !await Confirmations.DiscardChanges(
-                    "Discard Workspace Changes?",
-                    "The unsaved workspace order, tabs, panels, and startup settings will be lost.")
+                    ShellText.WorkspaceDiscardChangesTitle,
+                    ShellText.WorkspaceDiscardChangesMessage)
                 .ShowDialog<bool>(WorkspaceEditorDialogOwner))
         {
             return;
@@ -1947,7 +1939,7 @@ public sealed partial class MainWindow : Window
                     item.SessionId == recent.Id);
                 if (recentSession is null)
                 {
-                    ViewModel.SetError("That recent session is no longer available.");
+                    ViewModel.SetError(ShellText.RecentSessionGone);
                     return;
                 }
 
@@ -2025,7 +2017,7 @@ public sealed partial class MainWindow : Window
         var terminal = FindActiveTerminalHost();
         if (terminal is null)
         {
-            ViewModel.SetError("The active panel doesn’t accept terminal input.");
+            ViewModel.SetError(ShellText.ActivePanelNotTerminal);
             return;
         }
 

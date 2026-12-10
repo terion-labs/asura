@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using FluentIcons.Avalonia;
@@ -19,8 +20,8 @@ namespace Asura.App.Views;
 /// </summary>
 public sealed partial class WorkspaceView
 {
-    internal const string LauncherHeader = "Launcher";
-    internal const string ConnectionsHeader = "Connections";
+    internal static string LauncherHeader => WorkspacesText.AddPanelLauncher;
+    internal static string ConnectionsHeader => WorkspacesText.AddPanelConnections;
 
     public static readonly StyledProperty<bool> CanAddBrowserPanelProperty =
         AvaloniaProperty.Register<WorkspaceView, bool>(nameof(CanAddBrowserPanel), defaultValue: true);
@@ -41,10 +42,10 @@ public sealed partial class WorkspaceView
 
     private static readonly (PanelSide Side, string Header)[] Sides =
     [
-        (PanelSide.Left, "To the Left"),
-        (PanelSide.Right, "To the Right"),
-        (PanelSide.Top, "Above"),
-        (PanelSide.Bottom, "Below"),
+        (PanelSide.Left, WorkspacesText.AddPanelToTheLeft),
+        (PanelSide.Right, WorkspacesText.AddPanelToTheRight),
+        (PanelSide.Top, WorkspacesText.AddPanelAbove),
+        (PanelSide.Bottom, WorkspacesText.AddPanelBelow),
     ];
 
     /// <summary>

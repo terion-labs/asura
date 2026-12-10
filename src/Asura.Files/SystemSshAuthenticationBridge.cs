@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Renci.SshNet;
 
 namespace Asura.Files;
@@ -48,17 +49,17 @@ internal sealed class SystemSshAuthenticationBridge(
             ConnectionRuntimeErrorCode.UnknownHostKey =>
                 new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.HostKeyUnknown,
-                    "The SSH server host key is not trusted."),
+                    FilesText.SshBridgeHostKeyUntrusted),
             ConnectionRuntimeErrorCode.HostKeyChanged =>
                 new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.HostKeyChanged,
-                    "The SSH server host key changed."),
+                    FilesText.SshBridgeHostKeyChanged),
             ConnectionRuntimeErrorCode.Timeout
                 or ConnectionRuntimeErrorCode.Offline
                 or ConnectionRuntimeErrorCode.ProcessFailed =>
                 new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.Transient,
-                    "The shared connection transport could not reach the SSH server.",
+                    FilesText.SshBridgeUnreachable,
                     retryable: true),
             ConnectionRuntimeErrorCode.AuthenticationRequired
                 or ConnectionRuntimeErrorCode.AuthenticationFailed
@@ -69,10 +70,10 @@ internal sealed class SystemSshAuthenticationBridge(
                 or ConnectionRuntimeErrorCode.SecretVaultFailure =>
                 new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.AuthenticationFailed,
-                    "The shared connection transport could not authenticate this SSH connection."),
+                    FilesText.SshBridgeAuthenticationFailed),
             _ => new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.InvalidConfiguration,
-                "The shared SSH connection transport is unavailable."),
+                FilesText.SshBridgeUnavailable),
         };
 }
 

@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input.Platform;
 using Avalonia.Interactivity;
@@ -10,13 +11,13 @@ namespace Asura.App.Views.Components;
 
 public sealed partial class DatabaseWorkspaceView
 {
-    private static readonly FilePickerFileType MermaidMarkdownFileType = new("Mermaid Markdown")
+    private static readonly FilePickerFileType MermaidMarkdownFileType = new(DatabaseText.FileTypeMermaidMarkdown)
     {
         Patterns = ["*.md"],
         MimeTypes = ["text/markdown"],
         AppleUniformTypeIdentifiers = ["net.daringfireball.markdown"],
     };
-    private static readonly FilePickerFileType MermaidSvgFileType = new("SVG diagram")
+    private static readonly FilePickerFileType MermaidSvgFileType = new(DatabaseText.FileTypeSvgDiagram)
     {
         Patterns = ["*.svg"],
         MimeTypes = ["image/svg+xml"],
@@ -64,7 +65,7 @@ public sealed partial class DatabaseWorkspaceView
         {
             if (ReferenceEquals(Panel, panel) && ReferenceEquals(panel.DiagramSession, session))
             {
-                panel.ReportInteractionError($"Asura couldn’t copy the diagram. {FailureReason.Report("database.diagram.copy.failed", exception)}");
+                panel.ReportInteractionError(DatabaseText.DiagramCopyFailed(FailureReason.Report("database.diagram.copy.failed", exception)));
             }
         }
     }
@@ -85,7 +86,7 @@ public sealed partial class DatabaseWorkspaceView
         {
             var selected = await storage.SaveFilePickerAsync(new FilePickerSaveOptions
             {
-                Title = "Save ER Diagram",
+                Title = DatabaseText.SaveDiagramDialogTitle,
                 SuggestedFileName = "dbdiagram.md",
                 DefaultExtension = "md",
                 FileTypeChoices = [MermaidMarkdownFileType, MermaidSvgFileType],
@@ -99,7 +100,7 @@ public sealed partial class DatabaseWorkspaceView
             if (!ReferenceEquals(session, panel.DiagramSession))
             {
                 panel.ReportInteractionError(
-                    "The database diagram changed while the destination was open. Save it again.");
+                    DatabaseText.DiagramChangedWhileSaving);
                 return;
             }
 
@@ -117,7 +118,7 @@ public sealed partial class DatabaseWorkspaceView
         }
         catch (Exception exception)
         {
-            panel.ReportInteractionError($"Asura couldn’t save the diagram. {FailureReason.Report("database.diagram.save.failed", exception)}");
+            panel.ReportInteractionError(DatabaseText.DiagramSaveFailed(FailureReason.Report("database.diagram.save.failed", exception)));
         }
     }
 

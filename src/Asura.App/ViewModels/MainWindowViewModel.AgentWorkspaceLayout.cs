@@ -521,7 +521,7 @@ public sealed partial class MainWindowViewModel
                 snapshot.Workspace,
                 snapshot.Revision,
                 snapshot.LastSequence,
-                "agent panel readiness"))
+                RuntimeGraphOperation.AgentPanelReadiness))
         {
             return null;
         }
@@ -664,7 +664,7 @@ public sealed partial class MainWindowViewModel
         AppendRuntimeTabAsync(
             workspace,
             runtime => CreateAgentWorkspaceTab(runtime, kind, connectionRef),
-            "agent tab creation",
+            RuntimeGraphOperation.AgentTabCreation,
             cancellationToken,
             RuntimeGraphStaleProposalHandling.Reject);
 
@@ -679,7 +679,7 @@ public sealed partial class MainWindowViewModel
         }
 
         var title = kind == PanelKind.Terminal
-            ? "Terminal"
+            ? ShellText.MainTerminalTitle
             : SinglePanelTabTitle(kind);
         var source = kind is PanelKind.Statistics or PanelKind.ProcessMonitor
             ? "Local host"
@@ -739,7 +739,7 @@ public sealed partial class MainWindowViewModel
             workspace,
             tab,
             panel,
-            orientation is null ? "agent panel creation" : "agent panel split",
+            orientation is null ? RuntimeGraphOperation.AgentPanelCreation : RuntimeGraphOperation.AgentPanelSplit,
             () =>
             {
                 var attached = orientation is { } split
@@ -804,13 +804,13 @@ public sealed partial class MainWindowViewModel
                     workspace.Id,
                     tab.Id,
                     connection,
-                    "Terminal",
+                    ShellText.MainTerminalTitle,
                     PanelStartupBehavior.None),
                 PanelKind.Browser => CreateBrowserPanel(
                     workspace.Id,
                     tab.Id,
                     id,
-                    "Browser",
+                    ShellText.MainBrowserTitle,
                     BrowserAddress.Blank,
                     connection),
                 PanelKind.FileViewer => CreateFilePanel(
@@ -869,7 +869,7 @@ public sealed partial class MainWindowViewModel
             return kind == PanelKind.DatabaseViewer && profile is not null
                 ? CreateDatabasePanel(
                     id,
-                    "Database",
+                    ShellText.MainDatabaseTitle,
                     tunnelConnection: ResolveDatabaseTunnel(profile),
                     savedConnection: profile,
                     workspaceId: workspace.Id)
@@ -885,7 +885,7 @@ public sealed partial class MainWindowViewModel
                 workspace.Id,
                 tab.Id,
                 id,
-                "Browser",
+                ShellText.MainBrowserTitle,
                 BrowserAddress.Blank),
             PanelKind.FileViewer => CreateFilePanel(
                 workspace.Id,
@@ -902,7 +902,7 @@ public sealed partial class MainWindowViewModel
                     kind),
             PanelKind.DatabaseViewer => CreateDatabasePanel(
                 id,
-                "Database",
+                ShellText.MainDatabaseTitle,
                 workspaceId: workspace.Id),
             PanelKind.Docker => CreateDockerPanel(
                 id,

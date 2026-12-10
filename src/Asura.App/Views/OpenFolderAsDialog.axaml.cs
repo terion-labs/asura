@@ -1,4 +1,6 @@
 using Asura.App.Controls;
+using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -32,14 +34,14 @@ public sealed partial class OpenFolderAsDialog : DialogWindow
         ArgumentException.ThrowIfNullOrWhiteSpace(folder);
         var name = Path.GetFileName(folder);
         Shell.Subtitle = folder;
-        Title = Shell.Title = string.IsNullOrEmpty(name) ? "Open Folder As" : $"Open “{name}” As";
+        Title = Shell.Title = string.IsNullOrEmpty(name) ? ShellText.OpenFolderAsTitle : ShellText.OpenFolderAsNamedTitle(name);
         Rows =
         [
-            new(OpenFolderView.Terminal, "Terminal", "A shell in this folder", Symbol.WindowConsole, IsAvailable: true),
-            new(OpenFolderView.Files, "Files", "Browse this folder", Symbol.Folder, IsAvailable: true),
+            new(OpenFolderView.Terminal, PanelTypes.Terminal, ShellText.OpenFolderAsTerminalDescription, Symbol.WindowConsole, IsAvailable: true),
+            new(OpenFolderView.Files, PanelTypes.Files, ShellText.OpenFolderAsFilesDescription, Symbol.Folder, IsAvailable: true),
             repositoryRoot is null
-                ? new(OpenFolderView.Git, "Git", "Not in a Git repository", Symbol.Branch, IsAvailable: false)
-                : new(OpenFolderView.Git, "Git", $"The repository at {repositoryRoot}", Symbol.Branch, IsAvailable: true),
+                ? new(OpenFolderView.Git, PanelTypes.Git, ShellText.OpenFolderAsNotRepository, Symbol.Branch, IsAvailable: false)
+                : new(OpenFolderView.Git, PanelTypes.Git, ShellText.OpenFolderAsRepositoryAt(repositoryRoot), Symbol.Branch, IsAvailable: true),
         ];
         ViewList.ItemsSource = Rows;
         ViewList.SelectionChanged += (_, _) =>

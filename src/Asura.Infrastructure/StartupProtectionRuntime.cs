@@ -1,9 +1,11 @@
+using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -144,14 +146,13 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
 
         if (!_vault.Availability.CanPersist)
         {
-            return $"Startup protection needs {PlatformTerms.SecretStore}, which isn't available. "
-                + _vault.Availability.Message;
+            return SettingsText.SecurityProtectionNeedsStore(PlatformTerms.SecretStore, _vault.Availability.Message);
         }
 
         var pepper = await ResolveOrCreatePepperAsync(cancellationToken).ConfigureAwait(false);
         if (pepper is null)
         {
-            return $"{PlatformTerms.SecretStore} didn't accept the PIN protection key. Check that it is unlocked, then try again.";
+            return SettingsText.SecurityPinKeyNotAccepted(PlatformTerms.SecretStore);
         }
 
         var salt = RandomNumberGenerator.GetBytes(16);
@@ -183,8 +184,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
             if (deletion is SecretVaultResult<Unit>.Failure)
             {
                 Changed?.Invoke(this, EventArgs.Empty);
-                return $"The PIN was saved, but {PlatformTerms.SecretStore} couldn't remove every unprotected copy of the encryption keys. "
-                    + $"PIN protection isn't complete yet. Save the PIN again when {PlatformTerms.SecretStore} is available.";
+                return SettingsText.SecurityPinSavedCopiesRemain(PlatformTerms.SecretStore);
             }
         }
 
@@ -215,14 +215,13 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
 
         if (state.Version < 2)
         {
-            return "This PIN was set before sealed keys existed; turn protection "
-                + "off and on again to refresh it.";
+            return SettingsText.SecurityPinTooOld;
         }
 
         var pepper = await ResolvePepperAsync(cancellationToken).ConfigureAwait(false);
         if (pepper is null)
         {
-            return $"{PlatformTerms.SecretStore} didn't return the PIN protection key. Check that it is unlocked, then try again.";
+            return SettingsText.SecurityPinKeyMissing(PlatformTerms.SecretStore);
         }
 
         var derived = Derive(pin, Convert.FromHexString(state.Salt), pepper);
@@ -230,7 +229,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
                 derived.AsSpan(0, VerifierBytes),
                 Convert.FromHexString(state.Verifier)))
         {
-            return "That PIN was refused.";
+            return SettingsText.SecurityPinRefused;
         }
 
         lock (_gate)
@@ -242,8 +241,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         var deletion = await _encryption.ForgetKeystoreCopiesAsync(cancellationToken).ConfigureAwait(false);
         Changed?.Invoke(this, EventArgs.Empty);
         return deletion is SecretVaultResult<Unit>.Failure
-            ? $"The encryption keys were protected, but {PlatformTerms.SecretStore} couldn't remove every unprotected copy. "
-                + $"PIN protection isn't complete yet. Try again when {PlatformTerms.SecretStore} is available."
+            ? SettingsText.SecurityKeysProtectedCopiesRemain(PlatformTerms.SecretStore)
             : null;
     }
 
@@ -299,7 +297,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
     {
         if (RequiresPassphrase)
         {
-            return "Startup protection is required for a local vault.";
+            return SettingsText.SecurityProtectionRequiredForVault;
         }
 
         if (_state is null)
@@ -310,8 +308,8 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
         if (!await TryUnlockAsync(pin, cancellationToken).ConfigureAwait(false))
         {
             return RetryDelaySeconds > 0
-                ? $"That PIN was refused; the next attempt can be made in {RetryDelaySeconds}s."
-                : "That PIN was refused.";
+                ? SettingsText.SecurityPinRefusedRetry(RetryDelaySeconds.ToString(CultureInfo.InvariantCulture))
+                : SettingsText.SecurityPinRefused;
         }
 
         if (_state?.WrappedKeys is not null && _encryption?.ExportKeys() is { } keys)
@@ -325,8 +323,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
                         cancellationToken)
                     .ConfigureAwait(false))
             {
-                return $"{PlatformTerms.SecretStore} didn't accept the encryption keys back, "
-                    + "so PIN protection stays on.";
+                return SettingsText.SecurityKeysNotTakenBack(PlatformTerms.SecretStore);
             }
         }
 
@@ -515,7 +512,7 @@ public sealed partial class StartupProtectionRuntime : IStartupProtection
 
     private static string? Requirement(string pin) =>
         string.IsNullOrEmpty(pin) || pin.Trim().Length < 4
-            ? "A PIN needs at least four characters."
+            ? SettingsText.SecurityPinTooShort
             : null;
 
     private static byte[] Derive(string pin, byte[] salt, byte[] pepper)

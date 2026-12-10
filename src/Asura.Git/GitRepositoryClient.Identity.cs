@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Git;
 
 public sealed partial class GitRepositoryClient
@@ -28,7 +30,7 @@ public sealed partial class GitRepositoryClient
         ArgumentNullException.ThrowIfNull(settings);
         if (string.IsNullOrWhiteSpace(settings.Name) || string.IsNullOrWhiteSpace(settings.Email))
         {
-            return Failure<GitUnit>(GitErrorCode.CommandFailed, "Name and email are required.");
+            return Failure<GitUnit>(GitErrorCode.CommandFailed, GitText.ClientIdentityRequired);
         }
 
         foreach (var pair in new[]
@@ -40,7 +42,7 @@ public sealed partial class GitRepositoryClient
             var result = await MutateAsync(repository, ["config", "--local", pair.Item1, pair.Item2], cancellationToken).ConfigureAwait(false);
             if (result is GitResult<GitUnit>.Failure failure)
             {
-                return new GitResult<GitUnit>.Failure(failure.Error with { Message = $"Could not save {pair.Item1}; earlier fields may have been saved. {failure.Error.Message}" });
+                return new GitResult<GitUnit>.Failure(failure.Error with { Message = GitText.ClientIdentityPartlySaved(pair.Item1, failure.Error.Message) });
             }
         }
         return new GitResult<GitUnit>.Success(GitUnit.Value);

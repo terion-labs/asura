@@ -95,7 +95,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
     private CancellationTokenSource? _openCancellation;
     private int _openGeneration;
     private bool _preserveComparisonSelection;
-    private string _statusText = "Open a repository";
+    private string _statusText = GitText.PanelStatusNoRepository;
     private string? _issueTitle;
     private string? _issueMessage;
     private string? _untrustedRepositoryPath;
@@ -236,7 +236,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ConnectionDisplayName =>
         _connectionDisplayName
-        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? "Local" : _connection.Name);
+        ?? (_connection.Endpoint is ConnectionEndpoint.Local ? GitText.LocalConnectionName : _connection.Name);
 
     /// <summary>
     /// A picker over this panel's own connection, so browsing works wherever
@@ -622,10 +622,10 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
     }
 
     public string UnstagedViewToggleLabel =>
-        UnstagedViewIsTree ? "View unstaged as list" : "View unstaged as tree";
+        UnstagedViewIsTree ? GitText.UnstagedShowListTooltip : GitText.UnstagedShowTreeTooltip;
 
     public string StagedViewToggleLabel =>
-        StagedViewIsTree ? "View staged as list" : "View staged as tree";
+        StagedViewIsTree ? GitText.StagedShowListTooltip : GitText.StagedShowTreeTooltip;
 
     /// <summary>
     /// Adopts the stored list-or-tree choice. The shared store also announces
@@ -1156,7 +1156,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             if (result is GitResult<GitRepositoryHandle>.Failure failure)
             {
                 UntrustedRepositoryPath = failure.Error.Code == GitErrorCode.OwnershipUntrusted ? path.Trim() : null;
-                PresentFailure(failure.Error, "Couldn't open repository");
+                PresentFailure(failure.Error, GitText.IssueOpenRepository);
                 return;
             }
 
@@ -1203,7 +1203,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (openGeneration == _openGeneration)
             {
-                PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.OpenRepository), "Couldn't open repository");
+                PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.OpenRepository), GitText.IssueOpenRepository);
             }
         }
         finally
@@ -1271,7 +1271,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         var result = await _client.TrustRepositoryWithExecutableAsync(_connection, path, _gitPreferences.GitExecutable, _lifetime.Token);
         if (result is GitResult<GitUnit>.Failure failure)
         {
-            PresentFailure(failure.Error, "Couldn't trust repository");
+            PresentFailure(failure.Error, GitText.IssueTrustRepository);
             return;
         }
 
@@ -1306,7 +1306,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             }
             if (result is GitResult<GitRepositorySnapshot>.Failure failure)
             {
-                PresentFailure(failure.Error, "Git unavailable");
+                PresentFailure(failure.Error, GitText.IssueGitUnavailable);
                 return;
             }
 
@@ -1326,7 +1326,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             }
             else if (operation is GitResult<GitOperationState>.Failure operationFailure)
             {
-                PresentFailure(operationFailure.Error, "Couldn't read operation state");
+                PresentFailure(operationFailure.Error, GitText.IssueReadOperationState);
             }
             await ReadGitFlowPendingFinishAsync(_lifetime.Token);
             if (Submodules.Count > 0)
@@ -1389,7 +1389,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             }
             if (result is GitResult<GitWorkingSet>.Failure failure)
             {
-                PresentFailure(failure.Error, "Git unavailable");
+                PresentFailure(failure.Error, GitText.IssueGitUnavailable);
                 return;
             }
 
@@ -1508,7 +1508,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         var tracking = TrackingText;
         StatusText = string.Join(" · ", new[]
         {
-            snapshot.Head.IsUnborn ? $"{snapshot.Head.BranchName} (no commits)" : snapshot.Head.BranchName,
+            snapshot.Head.IsUnborn ? GitText.UnbornBranchStatus(snapshot.Head.BranchName) : snapshot.Head.BranchName,
             tracking,
             GitText.ChangeCount(changeCount),
         }.Where(part => part.Length > 0));
@@ -1559,7 +1559,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             }
             if (result is GitResult<GitCommitPage>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't read history");
+                PresentFailure(failure.Error, GitText.IssueReadHistory);
                 return;
             }
 
@@ -1612,7 +1612,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         {
             if (historyGeneration == _historyGeneration)
             {
-                PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.HistoryFilter), "Couldn't search history");
+                PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.HistoryFilter), GitText.IssueSearchHistory);
             }
         }
         finally
@@ -1687,7 +1687,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
 
             if (result is GitResult<GitCommitDetail>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't read commit");
+                PresentFailure(failure.Error, GitText.IssueReadCommit);
                 return;
             }
 
@@ -1732,7 +1732,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
 
             if (result is GitResult<GitTreeListing>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't read tree");
+                PresentFailure(failure.Error, GitText.IssueReadTree);
                 return;
             }
 
@@ -1791,7 +1791,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
 
             if (result is GitResult<GitBlobSnapshot>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't read file");
+                PresentFailure(failure.Error, GitText.IssueReadFile);
                 return;
             }
 
@@ -1904,7 +1904,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
 
             if (result is GitResult<GitDiffDocument>.Failure failure)
             {
-                PresentFailure(failure.Error, "Couldn't read diff");
+                PresentFailure(failure.Error, GitText.IssueReadDiff);
                 _diffDocument = null;
                 _presentedDiffRequest = null;
                 _selectedDiffLines = [];
@@ -2319,7 +2319,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             RecordActivity(started, result);
             if (result is GitResult<GitUnit>.Failure failure)
             {
-                PresentFailure(failure.Error, "Git operation failed");
+                PresentFailure(failure.Error, GitText.IssueOperationFailed);
                 return false;
             }
 
@@ -2332,12 +2332,12 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         }
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested)
         {
-            PresentFailure(new GitError(GitErrorCode.Cancelled, "Operation canceled. The repository has been refreshed; inspect its state before retrying.", Retryable: false), "Git operation canceled");
+            PresentFailure(new GitError(GitErrorCode.Cancelled, GitText.IssueOperationCanceledDetail, Retryable: false), GitText.IssueOperationCanceled);
             return false;
         }
         catch (ArgumentException exception)
         {
-            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Operation), "Git action not started");
+            PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Operation), GitText.IssueActionNotStarted);
             return false;
         }
         finally

@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -23,7 +24,7 @@ public static class AgentRunHistoryExportController
 
         var directory = Path.GetDirectoryName(path)
             ?? throw new ArgumentException(
-                "Choose a folder for the export.",
+                AgentText.HistoryExportChooseFolder,
                 nameof(destinationPath));
         Directory.CreateDirectory(directory);
         var temporaryPath = Path.Combine(
@@ -62,7 +63,7 @@ public static class AgentRunHistoryExportController
             agent.ReportHistoryExportPublicationFailure();
             return Failure(
                 AgentSessionCheckpointStoreErrorCode.Cancelled,
-                "Agent history export was canceled.");
+                AgentText.HistoryExportCanceled);
         }
         catch (Exception exception) when (exception is IOException
             or UnauthorizedAccessException
@@ -72,7 +73,7 @@ public static class AgentRunHistoryExportController
             agent.ReportHistoryExportPublicationFailure();
             return Failure(
                 AgentSessionCheckpointStoreErrorCode.StorageUnavailable,
-                "Asura couldn't save the agent history file. Choose another location, then try again.");
+                AgentText.HistoryExportSaveFailed);
         }
         finally
         {

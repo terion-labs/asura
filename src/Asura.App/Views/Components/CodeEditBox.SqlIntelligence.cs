@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -120,12 +121,12 @@ public sealed partial class CodeEditBox
         {
             ApplySqlLanguageStatus(
                 _availableSqlLanguageStatus
-                ?? "SQL completion and validation are available.");
+                ?? DatabaseText.SqlLanguageAvailable);
             return;
         }
 
         ApplySqlLanguageStatus(
-            session.UnavailableReason ?? "SQL completion isn’t available.");
+            session.UnavailableReason ?? DatabaseText.SqlCompletionUnavailable);
     }
 
     private void ApplySqlLanguageStatus(string? value)

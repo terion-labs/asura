@@ -2,7 +2,9 @@
     x:Class="Asura.App.Views.NetworkConnectionEditorDialog"
     x:DataType="vm:NetworkSettingsViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:core="using:Asura.Core"
     xmlns:controls="using:Asura.App.Controls"
@@ -20,7 +22,7 @@
   -->
   <controls:DialogShell
       Title="{Binding ProfileEditor.EditorTitle}"
-      Subtitle="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}The connection stores references to credentials; the values stay in {0}.}"
+      Subtitle="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:ConnectionsTextConverters.RouteEditorSubtitle}}"
       Chrome="Editor"
       FooterHint="{Binding ProfileEditor.FooterHint}">
     <controls:DialogShell.Footer>
@@ -30,12 +32,12 @@
             Click="OnTestProfileClick"
             Content="{Binding ProfileTestActionLabel}"
             IsEnabled="{Binding CanTestProfile}"
-            AutomationProperties.Name="Test the route" />
-        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="Cancel" IsCancel="True" />
+            AutomationProperties.Name="{x:Static v:ConnectionsText.TestRouteButtonName}" />
+        <Button Classes="SecondaryButton" Click="OnCancelClick" Content="{x:Static v:CommonText.Cancel}" IsCancel="True" />
         <Button
             Classes="PrimaryButton"
             Click="OnSaveProfileClick"
-            Content="Save Route"
+            Content="{x:Static v:ConnectionsText.SaveRouteButton}"
             IsDefault="True"
             IsEnabled="{Binding ProfileEditor.IsDirty}" />
       </StackPanel>
@@ -65,18 +67,18 @@
         <!-- Every kind starts the same way: a name and a type. -->
         <controls:SurfaceCard>
           <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-            <controls:LabeledField Label="Name" controls:FieldValidation.For="Name">
+            <controls:LabeledField Label="{x:Static v:CommonText.Name}" controls:FieldValidation.For="Name">
               <TextBox
                   Text="{Binding Name, Mode=TwoWay}"
-                  PlaceholderText="Office VPN"
-                  AutomationProperties.Name="Route name" />
+                  PlaceholderText="{x:Static v:ConnectionsText.RouteNamePlaceholder}"
+                  AutomationProperties.Name="{x:Static v:ConnectionsText.RouteNameFieldName}" />
             </controls:LabeledField>
-            <controls:LabeledField Grid.Column="1" Label="Type" Hint="{Binding KindDescription}">
+            <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Type}" Hint="{Binding KindDescription}">
               <ComboBox
                   HorizontalAlignment="Stretch"
                   ItemsSource="{Binding KindOptions}"
                   SelectedItem="{Binding SelectedKind, Mode=TwoWay}"
-                  AutomationProperties.Name="Route type">
+                  AutomationProperties.Name="{x:Static v:ConnectionsText.RouteTypePickerName}">
                 <ComboBox.ItemTemplate>
                   <DataTemplate x:DataType="vm:NetworkConnectionKindOption">
                     <TextBlock Text="{Binding DisplayName}" />
@@ -91,12 +93,12 @@
         <controls:SurfaceCard IsVisible="{Binding IsProxy}">
           <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
             <Grid ColumnDefinitions="*,2*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-              <controls:LabeledField Label="Protocol">
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.ProxyProtocolLabel}">
                 <ComboBox
                     HorizontalAlignment="Stretch"
                     ItemsSource="{Binding ProxyProtocolOptions}"
                     SelectedItem="{Binding SelectedProxyProtocol, Mode=TwoWay}"
-                    AutomationProperties.Name="Proxy protocol">
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.ProxyProtocolPickerName}">
                   <ComboBox.ItemTemplate>
                     <DataTemplate x:DataType="vm:NetworkProxyProtocolOption">
                       <TextBlock Text="{Binding DisplayName}" />
@@ -104,27 +106,27 @@
                   </ComboBox.ItemTemplate>
                 </ComboBox>
               </controls:LabeledField>
-              <controls:LabeledField Grid.Column="1" Label="Host" controls:FieldValidation.For="Host">
+              <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Host}" controls:FieldValidation.For="Host">
                 <TextBox
                     Text="{Binding Host, Mode=TwoWay}"
                     PlaceholderText="proxy.example.com"
-                    AutomationProperties.Name="Proxy host" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.ProxyHostFieldName}" />
               </controls:LabeledField>
-              <controls:LabeledField Grid.Column="2" Label="Port" controls:FieldValidation.For="Port">
+              <controls:LabeledField Grid.Column="2" Label="{x:Static v:CommonText.Port}" controls:FieldValidation.For="Port">
                 <TextBox
                     Text="{Binding Port, Mode=TwoWay}"
                     PlaceholderText="1080"
-                    AutomationProperties.Name="Proxy port" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.ProxyPortFieldName}" />
               </controls:LabeledField>
             </Grid>
             <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-              <controls:LabeledField Label="Username" Hint="Required when you use a password.">
-                <TextBox Text="{Binding Username, Mode=TwoWay}" AutomationProperties.Name="Proxy username" />
+              <controls:LabeledField Label="{x:Static v:CommonText.Username}" Hint="{x:Static v:ConnectionsText.ProxyUsernameHint}">
+                <TextBox Text="{Binding Username, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:ConnectionsText.ProxyUsernameFieldName}" />
               </controls:LabeledField>
               <components:NetworkCredentialPicker
                   Grid.Column="1"
-                  Label="Password"
-                  Hint="A stored password, or a prompt each time the route connects."
+                  Label="{x:Static v:CommonText.Password}"
+                  Hint="{x:Static v:ConnectionsText.RoutePasswordHint}"
                   ItemsSource="{Binding PasswordCredentialOptions}"
                   SelectedItem="{Binding SelectedPasswordCredential, Mode=TwoWay}"
                   Error="{Binding SelectedPasswordCredential.Problem, FallbackValue={x:Null}}"
@@ -140,7 +142,7 @@
           <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
             <components:NetworkCredentialPicker
                 Label="{Binding ConfigurationSecretLabel}"
-                Hint="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='The client configuration file, stored in {0}.'}"
+                Hint="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:ConnectionsTextConverters.OpenVpnConfigurationHint}}"
                 ItemsSource="{Binding ConfigurationCredentialOptions}"
                 SelectedItem="{Binding SelectedConfigurationCredential, Mode=TwoWay}"
                 Error="{Binding SelectedConfigurationCredential.Problem, FallbackValue={x:Null}}"
@@ -150,13 +152,13 @@
                 ColumnDefinitions="*,*"
                 ColumnSpacing="{DynamicResource ShellSpaceMd}"
                 IsVisible="{Binding IsOpenVpn}">
-              <controls:LabeledField Label="Username" Hint="For password authentication, such as Proton VPN. Leave blank for certificate-only profiles.">
-                <TextBox Text="{Binding Username, Mode=TwoWay}" AutomationProperties.Name="OpenVPN username" />
+              <controls:LabeledField Label="{x:Static v:CommonText.Username}" Hint="{x:Static v:ConnectionsText.OpenVpnUsernameHint}">
+                <TextBox Text="{Binding Username, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:ConnectionsText.OpenVpnUsernameFieldName}" />
               </controls:LabeledField>
               <components:NetworkCredentialPicker
                   Grid.Column="1"
-                  Label="Password"
-                  Hint="Optional. Without a stored password you are prompted each time the route connects."
+                  Label="{x:Static v:CommonText.Password}"
+                  Hint="{x:Static v:ConnectionsText.OpenVpnPasswordHint}"
                   ItemsSource="{Binding PasswordCredentialOptions}"
                   SelectedItem="{Binding SelectedPasswordCredential, Mode=TwoWay}"
                   Error="{Binding SelectedPasswordCredential.Problem, FallbackValue={x:Null}}"
@@ -170,24 +172,24 @@
         <controls:SurfaceCard IsVisible="{Binding IsAnyConnect}">
           <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
             <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-              <controls:LabeledField Label="Gateway" Hint="Absolute HTTPS URL." controls:FieldValidation.For="Gateway">
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.AnyConnectGatewayLabel}" Hint="{x:Static v:ConnectionsText.AnyConnectGatewayHint}" controls:FieldValidation.For="Gateway">
                 <TextBox
                     Text="{Binding Gateway, Mode=TwoWay}"
                     PlaceholderText="https://vpn.example.com"
-                    AutomationProperties.Name="AnyConnect gateway" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.AnyConnectGatewayFieldName}" />
               </controls:LabeledField>
-              <controls:LabeledField Grid.Column="1" Label="Authentication group" Hint="Optional gateway group.">
-                <TextBox Text="{Binding AuthenticationGroup, Mode=TwoWay}" AutomationProperties.Name="AnyConnect authentication group" />
+              <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.AnyConnectAuthenticationGroupLabel}" Hint="{x:Static v:ConnectionsText.AnyConnectAuthenticationGroupHint}">
+                <TextBox Text="{Binding AuthenticationGroup, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:ConnectionsText.AnyConnectAuthenticationGroupFieldName}" />
               </controls:LabeledField>
             </Grid>
             <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-              <controls:LabeledField Label="Username" Hint="Optional.">
-                <TextBox Text="{Binding Username, Mode=TwoWay}" AutomationProperties.Name="AnyConnect username" />
+              <controls:LabeledField Label="{x:Static v:CommonText.Username}" Hint="{x:Static v:ConnectionsText.OptionalHint}">
+                <TextBox Text="{Binding Username, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:ConnectionsText.AnyConnectUsernameFieldName}" />
               </controls:LabeledField>
               <components:NetworkCredentialPicker
                   Grid.Column="1"
-                  Label="Password"
-                  Hint="A stored password, or a prompt each time the route connects."
+                  Label="{x:Static v:CommonText.Password}"
+                  Hint="{x:Static v:ConnectionsText.RoutePasswordHint}"
                   ItemsSource="{Binding PasswordCredentialOptions}"
                   SelectedItem="{Binding SelectedPasswordCredential, Mode=TwoWay}"
                   Error="{Binding SelectedPasswordCredential.Problem, FallbackValue={x:Null}}"
@@ -195,8 +197,8 @@
                   AddRequested="OnAddCredentialRequested" />
             </Grid>
             <components:NetworkCredentialPicker
-                Label="Client certificate"
-                Hint="Optional."
+                Label="{x:Static v:ConnectionsText.AnyConnectClientCertificateLabel}"
+                Hint="{x:Static v:ConnectionsText.OptionalHint}"
                 ItemsSource="{Binding ClientCertificateCredentialOptions}"
                 SelectedItem="{Binding SelectedClientCertificateCredential, Mode=TwoWay}"
                 Error="{Binding SelectedClientCertificateCredential.Problem, FallbackValue={x:Null}}"
@@ -209,22 +211,22 @@
         <controls:SurfaceCard IsVisible="{Binding IsTailscale}">
           <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
             <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-              <controls:LabeledField Label="Exit node" controls:FieldValidation.For="ExitNode">
+              <controls:LabeledField Label="{x:Static v:ConnectionsText.TailscaleExitNodeLabel}" controls:FieldValidation.For="ExitNode">
                 <TextBox
                     Text="{Binding ExitNode, Mode=TwoWay}"
-                    PlaceholderText="exit-node-name"
-                    AutomationProperties.Name="Tailscale exit node" />
+                    PlaceholderText="{x:Static v:ConnectionsText.TailscaleExitNodePlaceholder}"
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.TailscaleExitNodeFieldName}" />
               </controls:LabeledField>
-              <controls:LabeledField Grid.Column="1" Label="Control server" Hint="Optional HTTPS URL for Headscale or another control server." controls:FieldValidation.For="ControlServer">
+              <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.TailscaleControlServerLabel}" Hint="{x:Static v:ConnectionsText.TailscaleControlServerHint}" controls:FieldValidation.For="ControlServer">
                 <TextBox
                     Text="{Binding ControlServer, Mode=TwoWay}"
                     PlaceholderText="https://headscale.example.com"
-                    AutomationProperties.Name="Tailscale control server" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.TailscaleControlServerFieldName}" />
               </controls:LabeledField>
             </Grid>
             <components:NetworkCredentialPicker
-                Label="Auth key"
-                Hint="Optional. Without a stored key, sign in using your default browser when connecting."
+                Label="{x:Static v:ConnectionsText.TailscaleAuthKeyLabel}"
+                Hint="{x:Static v:ConnectionsText.TailscaleAuthKeyHint}"
                 ItemsSource="{Binding AuthKeyCredentialOptions}"
                 SelectedItem="{Binding SelectedAuthKeyCredential, Mode=TwoWay}"
                 Error="{Binding SelectedAuthKeyCredential.Problem, FallbackValue={x:Null}}"
@@ -242,12 +244,12 @@
               Spacing="{DynamicResource ShellSpaceMd}">
             <components:SectionHeader
                 Heading="{Binding Title}"
-                Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='The value stays in memory until you save the connection, then moves to {0} and is cleared from this form.'}" />
-            <controls:LabeledField Label="Label" Hint="How this credential is listed here and in Settings › Security &amp; Secrets.">
+                Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:ConnectionsTextConverters.CredentialDraftDescription}}" />
+            <controls:LabeledField Label="{x:Static v:CommonText.Label}" Hint="{x:Static v:ConnectionsText.CredentialDraftLabelHint}">
               <TextBox
                   Text="{Binding Label, Mode=TwoWay}"
-                  PlaceholderText="Office VPN password"
-                  AutomationProperties.Name="Credential label" />
+                  PlaceholderText="{x:Static v:ConnectionsText.CredentialDraftLabelPlaceholder}"
+                  AutomationProperties.Name="{x:Static v:ConnectionsText.CredentialDraftLabelFieldName}" />
             </controls:LabeledField>
             <controls:LabeledField Label="{Binding ValueLabel}">
               <Panel>
@@ -255,7 +257,7 @@
                     PasswordChar="●"
                     Text="{Binding Value, Mode=TwoWay}"
                     IsVisible="{Binding !IsDocument}"
-                    AutomationProperties.Name="Credential value" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.CredentialDraftValueFieldName}" />
                 <TextBox
                     AcceptsReturn="True"
                     MinHeight="120"
@@ -264,23 +266,23 @@
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
                     Text="{Binding Value, Mode=TwoWay}"
                     TextWrapping="NoWrap"
-                    PlaceholderText="Paste the file contents"
+                    PlaceholderText="{x:Static v:ConnectionsText.CredentialDraftDocumentPlaceholder}"
                     IsVisible="{Binding IsDocument}"
-                    AutomationProperties.Name="Credential document" />
+                    AutomationProperties.Name="{x:Static v:ConnectionsText.CredentialDraftDocumentFieldName}" />
               </Panel>
             </controls:LabeledField>
             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
               <Button
                   Classes="PrimaryButton"
                   Click="OnStoreCredentialClick"
-                  Content="Add to Route"
+                  Content="{x:Static v:ConnectionsText.AddCredentialToRouteButton}"
                   IsEnabled="{Binding CanStore}"
-                  AutomationProperties.Name="Add the credential to the route" />
+                  AutomationProperties.Name="{x:Static v:ConnectionsText.AddCredentialToRouteButtonName}" />
               <Button
                   Classes="TextButton"
                   Click="OnCancelCredentialDraftClick"
-                  Content="Cancel"
-                  AutomationProperties.Name="Cancel adding a credential" />
+                  Content="{x:Static v:CommonText.Cancel}"
+                  AutomationProperties.Name="{x:Static v:ConnectionsText.CancelCredentialDraftButtonName}" />
             </StackPanel>
           </StackPanel>
         </controls:SurfaceCard>
@@ -293,7 +295,7 @@
           Title="{Binding ProfileTestStatus}"
           Text="{Binding ProfileTestDetail}"
           IsVisible="{Binding HasProfileTestResult}"
-          AutomationProperties.Name="Route test result" />
+          AutomationProperties.Name="{x:Static v:ConnectionsText.RouteTestResultName}" />
       </Border>
     </StackPanel>
   </controls:DialogShell>

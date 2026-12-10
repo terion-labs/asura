@@ -857,7 +857,7 @@ public sealed class WorkspaceViewContractTests
         .Contains(className, StringComparer.Ordinal);
 
     private static XDocument LoadView(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

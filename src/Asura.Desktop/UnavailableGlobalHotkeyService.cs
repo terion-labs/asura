@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Desktop;
 
@@ -48,13 +49,13 @@ internal sealed class UnavailableGlobalHotkeyService : IGlobalHotkeyService
         {
             GlobalHotkeyUnavailableReason.Wayland => (
                 "global_hotkey_wayland_unsupported",
-                "Global Quick Terminal shortcuts require an X11 session; this Wayland compositor does not expose a safe global-shortcut protocol to Asura."),
+                TerminalText.ShortcutWaylandUnsupported),
             GlobalHotkeyUnavailableReason.MissingX11Display => (
                 "global_hotkey_x11_display_unavailable",
-                "Global Quick Terminal shortcuts require an accessible X11 DISPLAY."),
+                TerminalText.ShortcutX11DisplayUnavailable),
             _ => (
                 "global_hotkey_unsupported",
-                "Global Quick Terminal shortcuts are not available on this desktop backend."),
+                TerminalText.ShortcutBackendUnsupported),
         };
 
         return new GlobalHotkeyRegistrationResult.Failure(new(

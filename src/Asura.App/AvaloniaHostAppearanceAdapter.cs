@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Media;
 using Avalonia.Platform;
@@ -723,9 +724,9 @@ internal static class EffectiveAppearanceResourceMapper
         var sidebarRadius = (corners?.Card ?? metrics.SidebarCornerRadius) * cornerScale;
         var source = theme.AccentSource switch
         {
-            AccentSource.Custom => "custom accent",
-            AccentSource.Host => "host accent",
-            _ => "Asura brand accent",
+            AccentSource.Custom => SettingsText.AppearanceAccentSourceCustom,
+            AccentSource.Host => SettingsText.AppearanceAccentSourceHost,
+            _ => SettingsText.AppearanceAccentSourceBrand,
         };
 
         // Status colours mean the same thing everywhere, so they are tokens
@@ -869,8 +870,9 @@ internal static class EffectiveAppearanceResourceMapper
             metrics.GroupsInCapsules ? new CornerRadius(999) : new CornerRadius(controlRadius),
             ShellSpacingScale.From(metrics.SpaceUnit, theme.TextScale * densityScale),
             AppearanceStatus(theme, isLight),
-            $"Accent: {source}" +
-            (accent == requestedAccent ? string.Empty : " · contrast adjusted"),
+            accent == requestedAccent
+                ? SettingsText.AppearanceAccentStatus(source)
+                : SettingsText.AppearanceAccentStatusAdjusted(source),
             MaterialStatus(theme),
             theme.HighContrast,
             theme.MotionEnabled,
@@ -932,11 +934,14 @@ internal static class EffectiveAppearanceResourceMapper
         if (theme.RequestedPlatformProfile == PlatformProfile.MacOsLiquidGlass
             && theme.PlatformProfile == PlatformProfile.MacOsClassic)
         {
-            return "Liquid Glass unavailable; using macOS Classic";
+            return SettingsText.AppearanceLiquidGlassUnavailable;
         }
 
-        return $"Effective: {theme.PlatformProfile} · {(isLight ? "Light" : "Dark")}" +
-            (theme.HighContrast ? " · High contrast" : string.Empty);
+        var profile = theme.PlatformProfile.ToString();
+        var mode = isLight ? SettingsText.AppearanceLightText : SettingsText.AppearanceDarkText;
+        return theme.HighContrast
+            ? SettingsText.AppearanceEffectiveStatusHighContrast(profile, mode)
+            : SettingsText.AppearanceEffectiveStatus(profile, mode);
     }
 
     /// <summary>
@@ -947,18 +952,18 @@ internal static class EffectiveAppearanceResourceMapper
     private static string MaterialStatus(EffectiveTheme theme) => theme.MaterialDisposition switch
     {
         MaterialDisposition.Enabled when theme.PlatformProfile == PlatformProfile.MacOsLiquidGlass =>
-            $"Window material: glass sidebar and rail · {ContentMaterial(theme)}",
-        MaterialDisposition.Enabled => $"Window material: active · {ContentMaterial(theme)}",
-        MaterialDisposition.NotRequested => "Window material: off",
+            SettingsText.AppearanceMaterialGlassSidebar(ContentMaterial(theme)),
+        MaterialDisposition.Enabled => SettingsText.AppearanceMaterialActive(ContentMaterial(theme)),
+        MaterialDisposition.NotRequested => SettingsText.AppearanceMaterialOff,
         MaterialDisposition.DisabledByHighContrast =>
-            "Window material: opaque fallback (high contrast)",
+            SettingsText.AppearanceMaterialHighContrast,
         MaterialDisposition.DisabledByReducedTransparency =>
-            "Window material: opaque fallback (reduced transparency)",
-        _ => "Window material: opaque fallback (unsupported by this host)",
+            SettingsText.AppearanceMaterialReducedTransparency,
+        _ => SettingsText.AppearanceMaterialUnsupported,
     };
 
     private static string ContentMaterial(EffectiveTheme theme) =>
-        theme.ContentIsGlass ? "content glass" : "content opaque";
+        theme.ContentIsGlass ? SettingsText.AppearanceContentGlass : SettingsText.AppearanceContentOpaque;
 
     /// <summary>
     /// Density scales the padding and minimum height the platform profile asks

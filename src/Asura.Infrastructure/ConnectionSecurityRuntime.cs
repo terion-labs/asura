@@ -1,6 +1,7 @@
 using System.Collections.Concurrent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -234,7 +235,7 @@ public sealed class ConnectionSecurityRuntime : IConnectionSecurityRuntime
             Passed(
                 ConnectionDiagnosticStage.Profile,
                 "connection_profile_valid",
-                "The durable connection profile is valid."),
+                ConnectionsText.ConnectionTestProfileValid),
         };
 
         var planResult = await _connectionRuntime.PlanOpenAsync(profile, progress, cancellationToken)
@@ -249,15 +250,15 @@ public sealed class ConnectionSecurityRuntime : IConnectionSecurityRuntime
         items.Add(Passed(
             ConnectionDiagnosticStage.Runtime,
             "connection_runtime_available",
-            "The required connection runtime is available."));
+            ConnectionsText.ConnectionTestRuntimeAvailable));
         items.Add(Passed(
             ConnectionDiagnosticStage.Credentials,
             plan.SecretRequirements.Count == 0
                 ? "connection_credentials_not_required"
                 : "connection_credential_references_available",
             plan.SecretRequirements.Count == 0
-                ? "This profile does not require a stored credential."
-                : "Every credential reference is available for this connection scope."));
+                ? ConnectionsText.ConnectionTestNoCredentialNeeded
+                : ConnectionsText.ConnectionTestCredentialsAvailable));
 
         SshHostKeyReview? hostKeyReview = null;
         if (profile.ConnectionKind == ConnectionKind.Ssh)
@@ -436,13 +437,13 @@ public sealed class ConnectionSecurityRuntime : IConnectionSecurityRuntime
                     ConnectionDiagnosticStage.HostKey,
                     ConnectionDiagnosticStatus.Warning,
                     "connection_host_key_verification_disabled",
-                    "Host-key verification is explicitly disabled for this profile."));
+                    ConnectionsText.ConnectionTestHostKeyCheckOff));
                 break;
             case SshHostKeyDisposition.Trusted:
                 items.Add(Passed(
                     ConnectionDiagnosticStage.HostKey,
                     "connection_host_key_trusted",
-                    "The trusted SSH host key is pinned and enforced for this connection."));
+                    ConnectionsText.ConnectionTestHostKeyTrusted));
                 break;
             case SshHostKeyDisposition.Unknown:
             case SshHostKeyDisposition.Changed:
@@ -477,11 +478,11 @@ public sealed class ConnectionSecurityRuntime : IConnectionSecurityRuntime
 
     private static string VerificationMessage(ConnectionTestVerification verification) => verification switch
     {
-        ConnectionTestVerification.RuntimeAvailable => "The required runtime is available.",
-        ConnectionTestVerification.ConfigurationValidated => "The connection configuration is valid.",
-        ConnectionTestVerification.EndpointAuthenticated => "The SSH endpoint accepted authentication.",
-        ConnectionTestVerification.ContainerReachable => "The Docker container is reachable.",
-        ConnectionTestVerification.DistributionReachable => "The WSL distribution is reachable.",
+        ConnectionTestVerification.RuntimeAvailable => ConnectionsText.ConnectionTestVerifiedRuntime,
+        ConnectionTestVerification.ConfigurationValidated => ConnectionsText.ConnectionTestVerifiedConfiguration,
+        ConnectionTestVerification.EndpointAuthenticated => ConnectionsText.ConnectionTestVerifiedSsh,
+        ConnectionTestVerification.ContainerReachable => ConnectionsText.ConnectionTestVerifiedDocker,
+        ConnectionTestVerification.DistributionReachable => ConnectionsText.ConnectionTestVerifiedWsl,
         _ => throw new ArgumentOutOfRangeException(nameof(verification), verification, null),
     };
 
@@ -497,11 +498,11 @@ public sealed class ConnectionSecurityRuntime : IConnectionSecurityRuntime
             ConnectionProgressStage.InspectingHostKey => new ConnectionProgress(
                 stage,
                 "connection_inspecting_host_key",
-                "Inspecting the remote SSH host key."),
+                ConnectionsText.ConnectionProgressInspectingHostKey),
             ConnectionProgressStage.Authenticating => new ConnectionProgress(
                 stage,
                 "connection_authenticating",
-                "Authenticating to the connection endpoint."),
+                ConnectionsText.ConnectionProgressAuthenticating),
             _ => throw new ArgumentOutOfRangeException(nameof(stage), stage, null),
         };
         progress?.Report(update);

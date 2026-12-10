@@ -1,7 +1,6 @@
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
-using System.Globalization;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -12,7 +11,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
 {
     private readonly KubernetesRowCollection _rows = [];
     private IReadOnlyList<KubernetesNavigationGroup> _navigationGroups = [];
-    private IReadOnlyList<string> _namespaceChoices = ["All Namespaces"];
+    private IReadOnlyList<string> _namespaceChoices = [KubernetesText.AllNamespaces];
     private string _labelSelector = string.Empty;
     private string _namespaceFilter = string.Empty;
     private string _navigationFilter = string.Empty;
@@ -45,26 +44,26 @@ public sealed partial class KubernetesRuntimePanelViewModel
         set { if (SetProperty(ref _navigationFilter, value ?? string.Empty)) { ApplyNavigationFilter(); } }
     }
     public bool IsHelmNavigationVisible => HasHelm && (NavigationFilter.Trim() is not { Length: > 0 } filter
-        || "Helm Releases".Contains(filter, StringComparison.OrdinalIgnoreCase));
+        || KubernetesText.HelmReleasesTitle.Contains(filter, StringComparison.OrdinalIgnoreCase));
     public bool HasNavigationMatches => IsHelmNavigationVisible || NavigationGroups.Any(group => group.HasVisibleItems);
     public bool IsPodTable => SelectedKind is { Group: "", Resource: "pods" };
     public bool IsNodeTable => SelectedKind is { Group: "", Resource: "nodes" };
     public bool IsGenericTable => !IsPodTable && !IsNodeTable;
     public bool IsNamespaceScopeVisible => SelectedKind?.Namespaced == true;
-    public string ResourceTitle => SelectedKind is { } kind ? KubernetesResourceNames.Title(kind) : "Resources";
+    public string ResourceTitle => SelectedKind is { } kind ? KubernetesResourceNames.Title(kind) : KubernetesText.ResourcesTitle;
     public string ResourceCountLabel => Filter.Length > 0
         ? KubernetesText.ResourceCountOf(Resources.Count, _allResources.Count)
         : HasMore
-            ? string.Create(CultureInfo.CurrentCulture, $"{Resources.Count:N0}+ resources")
+            ? KubernetesText.ResourceCountMore(Resources.Count)
             : KubernetesText.ResourceCount(Resources.Count);
     public string LabelSelector { get => _labelSelector; set { if (SetProperty(ref _labelSelector, value)) { OnPropertyChanged(nameof(Target)); } } }
     public string NamespaceSelection
     {
-        get => EffectiveNamespace ?? "All Namespaces";
+        get => EffectiveNamespace ?? KubernetesText.AllNamespaces;
         set
         {
             if (value is null) { return; }
-            var next = value is "All Namespaces" ? string.Empty : value.Trim();
+            var next = string.Equals(value, KubernetesText.AllNamespaces, StringComparison.Ordinal) ? string.Empty : value.Trim();
             if (string.Equals(next, Namespace, StringComparison.Ordinal) || IsBusy) { return; }
             Namespace = next;
             if (string.Equals(Namespace, next, StringComparison.Ordinal)) { SelectionLoading = RefreshAsync(); }
@@ -148,7 +147,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             OnPropertyChanged(nameof(ResourceCountLabel));
         }
         finally { _publishingRows = false; }
-        NamespaceChoices = ["All Namespaces", .. NamespaceChoices.Where(value => value is not "All Namespaces")
+        NamespaceChoices = [KubernetesText.AllNamespaces, .. NamespaceChoices.Where(value => !string.Equals(value, KubernetesText.AllNamespaces, StringComparison.Ordinal))
             .Concat(_allResources.Select(item => item.Reference.Namespace).OfType<string>())
             .Append(Namespace).Where(value => value.Length > 0).Distinct(StringComparer.Ordinal).Order(DisplayOrder.Instance)];
     }
@@ -172,7 +171,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
 
     private async Task ScopeToNamespaceAsync(string namespaceName)
     {
-        if (HasUnsavedChanges) { Issue = "Apply or discard your manifest edits before changing namespace."; return; }
+        if (HasUnsavedChanges) { Issue = KubernetesText.ApplyOrDiscardBeforeNamespace; return; }
         if (_disposed || IsBusy) { return; }
         NamespaceSelection = namespaceName;
         await SelectionLoading;
@@ -189,8 +188,8 @@ public sealed partial class KubernetesRuntimePanelViewModel
             var page = await _session.ListAsync(new(kind, Limit: 1000), _lifetime.Token);
             if (!_disposed)
             {
-                NamespaceChoices = ["All Namespaces", .. page.Items.Select(item => item.Reference.Name)
-                    .Concat(NamespaceChoices.Where(value => value is not "All Namespaces")).Distinct(StringComparer.Ordinal).Order(DisplayOrder.Instance)];
+                NamespaceChoices = [KubernetesText.AllNamespaces, .. page.Items.Select(item => item.Reference.Name)
+                    .Concat(NamespaceChoices.Where(value => !string.Equals(value, KubernetesText.AllNamespaces, StringComparison.Ordinal))).Distinct(StringComparer.Ordinal).Order(DisplayOrder.Instance)];
             }
         }
         catch (KubernetesRequestException) { /* Keep configured and observed namespaces when namespace-list access is unavailable. */ }
@@ -200,10 +199,10 @@ public sealed partial class KubernetesRuntimePanelViewModel
     public async Task NavigateToResourceAsync(KubernetesResourceReference reference)
     {
         if (HasUnsavedChanges || IsBusy || _disposed || _session is null)
-        { if (HasUnsavedChanges) { Issue = "Apply or discard your manifest edits before navigating."; } return; }
+        { if (HasUnsavedChanges) { Issue = KubernetesText.ApplyOrDiscardBeforeNavigating; } return; }
         var kind = Kinds.FirstOrDefault(item => string.Equals(item.Group, reference.Group, StringComparison.Ordinal) && string.Equals(item.Resource, reference.Resource, StringComparison.Ordinal) && string.Equals(item.Version, reference.Version, StringComparison.Ordinal))
             ?? Kinds.FirstOrDefault(item => string.Equals(item.Group, reference.Group, StringComparison.Ordinal) && string.Equals(item.Resource, reference.Resource, StringComparison.Ordinal));
-        if (kind is null) { Issue = "This resource API isn't available in the current cluster."; return; }
+        if (kind is null) { Issue = KubernetesText.ResourceApiUnavailable; return; }
         ClearScope();
         _selectedKind = kind;
         _namespace = reference.Namespace ?? string.Empty;
@@ -226,7 +225,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             ApplyFilter();
         }
         if (reference.Uid.Length > 0 && !string.Equals(document.Reference.Uid, reference.Uid, StringComparison.Ordinal))
-        { Issue = "The related resource was replaced. Refresh before opening it."; return; }
+        { Issue = KubernetesText.RelatedResourceReplaced; return; }
         SelectedResource = document;
         await SelectionLoading;
     }

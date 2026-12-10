@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -65,7 +66,7 @@ public sealed class DefaultAgentPolicySettingsViewModel : ObservableObject, IDis
         ThrowIfDisposed();
         if (_coordinator is null)
         {
-            _setError("Default AI configuration storage is unavailable.");
+            _setError(AgentText.DefaultPolicyStorageUnavailable);
             return;
         }
 
@@ -79,13 +80,13 @@ public sealed class DefaultAgentPolicySettingsViewModel : ObservableObject, IDis
             _setError(FailureReason.Refusal(
                 "agent.default-policy.save.refused",
                 exception,
-                "Choose an available AI provider and enter a model, then save again."));
+                AgentText.DefaultPolicySaveRefused));
             return;
         }
 
         if (policy is null)
         {
-            _setError("The default AI settings can't be turned off. Choose another default first.");
+            _setError(AgentText.DefaultPolicyCannotTurnOff);
             return;
         }
 
@@ -275,10 +276,8 @@ public sealed class DefaultAgentPolicySettingsViewModel : ObservableObject, IDis
     {
         ArgumentNullException.ThrowIfNull(error);
         return error.Code == ApplicationRunErrorCode.StorageUnavailable
-            ? "Asura couldn’t read the default AI settings because its settings storage is busy, so agent capabilities are off. "
-                + "Restart Asura, or review the settings and save them to turn agent capabilities back on."
-            : "Asura couldn’t read the saved default AI settings, so agent capabilities are off. "
-                + "Review the settings and save them to turn agent capabilities back on.";
+            ? AgentText.DefaultPolicyLoadBusy
+            : AgentText.DefaultPolicyLoadFailed;
     }
 
     /// <summary>Why the default couldn't be saved, chosen by the store's code.</summary>
@@ -288,10 +287,10 @@ public sealed class DefaultAgentPolicySettingsViewModel : ObservableObject, IDis
         return error.Code switch
         {
             ApplicationRunErrorCode.Cancelled =>
-                "Saving the default AI settings was canceled. Your changes are still here; save again to keep them.",
+                AgentText.DefaultPolicySaveCanceled,
             ApplicationRunErrorCode.StorageUnavailable =>
-                "Asura couldn’t save the default AI settings because its settings storage is busy. Try again in a moment.",
-            _ => "Asura couldn’t save the default AI settings. Try again.",
+                AgentText.DefaultPolicySaveBusy,
+            _ => AgentText.DefaultPolicySaveFailed,
         };
     }
 }

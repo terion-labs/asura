@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -56,8 +57,7 @@ public sealed partial class PosixLocalFileProvider : LocalFileProvider, IFilePro
             return ValueTask.FromResult(FileProviderResult<FileAccessControl>.Failure(
                 FileProviderError.Create(
                     FileProviderErrorCode.UnsupportedCapability,
-                    "A local filesystem is described by its permission bits, "
-                    + "not by a list of grants.")));
+                    FilesText.LocalProviderPermissionBitsOnly)));
         }
 
         var resolved = ResolveLocation(request.Location, allowLeafLink: false);
@@ -134,15 +134,15 @@ public sealed partial class PosixLocalFileProvider : LocalFileProvider, IFilePro
     {
         FileNotFoundException or DirectoryNotFoundException => FileProviderError.Create(
             FileProviderErrorCode.NotFound,
-            "This item is no longer there."),
+            FilesText.LocalProviderPermissionsItemGone),
         UnauthorizedAccessException => FileProviderError.Create(
             FileProviderErrorCode.AccessDenied,
-            "This account is not allowed to change this item's permissions."),
+            FilesText.LocalProviderPermissionsDenied),
         PlatformNotSupportedException => FileProviderError.Create(
             FileProviderErrorCode.UnsupportedCapability,
-            "This file system doesn't keep permissions."),
+            FilesText.LocalProviderPermissionsUnsupported),
         _ => FileProviderError.Create(
             FileProviderErrorCode.IoFailure,
-            "The file system refused to read or change this item's permissions."),
+            FilesText.LocalProviderPermissionsFailed),
     };
 }

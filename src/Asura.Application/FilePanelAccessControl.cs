@@ -1,4 +1,5 @@
 using System.Globalization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -90,11 +91,11 @@ public sealed record FilePanelGrantee
     public string Label => DisplayName
         ?? (Kind switch
         {
-            FilePanelGranteeKind.Owner => "Owner",
-            FilePanelGranteeKind.Group => "Group",
-            FilePanelGranteeKind.Everyone => "Everyone",
-            FilePanelGranteeKind.AuthenticatedUsers => "Authenticated users",
-            FilePanelGranteeKind.LogDelivery => "Log delivery",
+            FilePanelGranteeKind.Owner => FilesText.PartyOwner,
+            FilePanelGranteeKind.Group => FilesText.PartyGroup,
+            FilePanelGranteeKind.Everyone => FilesText.PartyEveryone,
+            FilePanelGranteeKind.AuthenticatedUsers => FilesText.PartyAuthenticatedUsers,
+            FilePanelGranteeKind.LogDelivery => FilesText.PartyLogDelivery,
             _ => null,
         })
         ?? Id

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Asura.Kubernetes;
 
 namespace Asura.ConnectionBackend;
@@ -10,9 +11,9 @@ internal static class KubernetesWorkspaceConfiguration
     {
         var plans = await ReadAsync(configuration, token).ConfigureAwait(false);
         return new([.. plans.Select(plan => new KubernetesContextReview(plan.ContextName, plan.Connection.Namespace,
-            plan.Connection.ApiServer.AbsoluteUri, plan.Exec is not null ? "Credential executable"
-                : plan.Connection.ClientCertificatePem is not null || plan.ClientCertificatePath is not null ? "Client certificate"
-                : plan.Connection.BearerToken is not null || plan.TokenFilePath is not null ? "Bearer token" : "Anonymous",
+            plan.Connection.ApiServer.AbsoluteUri, plan.Exec is not null ? KubernetesText.KubernetesReviewAuthenticationExec
+                : plan.Connection.ClientCertificatePem is not null || plan.ClientCertificatePath is not null ? KubernetesText.KubernetesReviewAuthenticationCertificate
+                : plan.Connection.BearerToken is not null || plan.TokenFilePath is not null ? KubernetesText.KubernetesReviewAuthenticationToken : KubernetesText.KubernetesReviewAuthenticationAnonymous,
             plan.Connection.AllowInsecureTls, plan.Exec?.Command, plan.Exec?.Arguments ?? [],
             plan.Exec?.Environment.Keys.ToArray() ?? [], plan.Exec?.Fingerprint, plan.AuthorityFingerprint,
             [.. new[] { plan.CertificateAuthorityPath, plan.ClientCertificatePath, plan.ClientKeyPath, plan.TokenFilePath }

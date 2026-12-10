@@ -64,7 +64,7 @@ public sealed partial class NetworkConnectionEditorDialog : DialogWindow
         NetworkSettingsViewModel settings,
         NetworkConnectionProfileItemViewModel route,
         Window window) =>
-        await Confirmations.DefinitionDelete("Route", route.Name).ShowDialog<bool>(window)
+        await Confirmations.DefinitionDelete(DeletableDefinition.Route, route.Name).ShowDialog<bool>(window)
         && await settings.DeleteProfileAsync(route, CancellationToken.None);
 
     private static async Task ShowAsync(NetworkSettingsViewModel settings, Window window)

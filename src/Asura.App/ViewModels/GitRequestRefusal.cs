@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -13,39 +14,27 @@ namespace Asura.App.ViewModels;
 /// </summary>
 internal static class GitRequestRefusal
 {
-    public const string OpenRepository =
-        "Asura can’t open a repository at that path. Choose the repository’s folder, then try again.";
+    public static string OpenRepository => GitText.RefusalOpenRepository;
 
-    public const string HistoryFilter =
-        "Asura can’t search the history with that filter. Check the branch, author, path, and text, then try again.";
+    public static string HistoryFilter => GitText.RefusalHistoryFilter;
 
-    public const string Operation =
-        "Asura didn’t start that Git action because part of it no longer fits the repository. "
-        + "Refresh, check the branches, commits, or files you chose, then try again.";
+    public static string Operation => GitText.RefusalOperation;
 
-    public const string RepositoryDestination =
-        "Asura can’t create a repository there. Choose an empty folder you can write to, and a valid branch name, then try again.";
+    public static string RepositoryDestination => GitText.RefusalRepositoryDestination;
 
-    public const string Commit =
-        "Asura can’t find that commit. Check its ID, then try again.";
+    public static string Commit => GitText.RefusalCommit;
 
-    public const string RebaseRange =
-        "Asura can’t plan a rebase for those commits. Choose the commits again, then try again.";
+    public static string RebaseRange => GitText.RefusalRebaseRange;
 
-    public const string Comparison =
-        "Asura can’t compare those revisions. Choose them again, then try again.";
+    public static string Comparison => GitText.RefusalComparison;
 
-    public const string Specialist =
-        "Asura can’t load this view for the current selection. Refresh, then choose it again.";
+    public static string Specialist => GitText.RefusalSpecialist;
 
-    public const string FileHistory =
-        "Asura can’t read the history of this file at that revision. Choose another revision, then try again.";
+    public static string FileHistory => GitText.RefusalFileHistory;
 
-    public const string RecentRepositories =
-        "Asura couldn’t read the list of recent repositories. Open a repository by choosing its folder instead.";
+    public static string RecentRepositories => GitText.RefusalRecentRepositories;
 
-    public const string HostedRepositories =
-        "Asura couldn’t list the repositories for this account. Check the HTTPS API address and the account, then try again.";
+    public static string HostedRepositories => GitText.RefusalHostedRepositories;
 
     /// <summary>The sentence for <paramref name="exception"/>; <paramref name="fallback"/> unless it was written for people.</summary>
     public static string Describe(Exception exception, string fallback) =>

@@ -1,6 +1,7 @@
 using System.Collections.Immutable;
 using System.ComponentModel;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -30,18 +31,18 @@ public sealed class ShortcutTips : INotifyPropertyChanged
     /// <summary>The tips for the active keymaps; bound by every toolbar.</summary>
     public static ShortcutTips Current => t_current ??= new();
 
-    public string NewTab => Tip("New tab", BuiltInCommands.NewTab);
+    public string NewTab => Tip(SettingsText.TipNewTab, BuiltInCommands.NewTab);
 
-    public string CloseTab => Tip("Close tab", BuiltInCommands.CloseTab);
+    public string CloseTab => Tip(SettingsText.TipCloseTab, BuiltInCommands.CloseTab);
 
-    public string ToggleAgentPanel => Tip("Show or hide the agent panel", BuiltInCommands.ToggleAgentPanel);
+    public string ToggleAgentPanel => Tip(SettingsText.TipToggleAgentPanel, BuiltInCommands.ToggleAgentPanel);
 
-    public string AddPanel => Tip("Add panel", BuiltInCommands.AddPanel);
+    public string AddPanel => Tip(SettingsText.TipAddPanel, BuiltInCommands.AddPanel);
 
-    public string Settings => Tip("Settings", BuiltInCommands.ShowSettings);
+    public string Settings => Tip(SettingsText.SettingsWindowTitle, BuiltInCommands.ShowSettings);
 
     public static string RunStatement { get; } = KeySequenceDisplay.WithShortcut(
-        "Run the statement",
+        SettingsText.TipRunStatement,
         new KeyStroke(
             "ENTER",
             HostPlatform.Current == HostOperatingSystem.MacOS ? KeyModifiers.Meta : KeyModifiers.Control));

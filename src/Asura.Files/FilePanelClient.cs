@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -73,7 +74,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             return Failure<FilePanelPage>(
                 FilePanelErrorCode.LimitExceeded,
                 "file_list_page_limit_exceeded",
-                "The requested page size exceeds this provider's limit.");
+                FilesText.PanelClientPageTooLarge);
         }
 
         FilePageToken? token;
@@ -87,7 +88,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
         {
             SecretSafeDiagnosticProjection.WriteTrace("files.page-token.invalid", exception);
             return Invalid<FilePanelPage>(
-                "Asura lost its place in the folder's list of items.");
+                FilesText.PanelClientLostPlace);
         }
 
         var result = await registration.Provider.ListAsync(
@@ -143,7 +144,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             return Failure<FilePanelPreview>(
                 FilePanelErrorCode.LimitExceeded,
                 "file_preview_limit_exceeded",
-                "The preview is larger than this location allows.");
+                FilesText.PanelClientPreviewTooLarge);
         }
 
         var capacity = checked((int)request.MaximumBytes);
@@ -189,7 +190,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             return Failure<FilePanelPreview>(
                 FilePanelErrorCode.IoFailure,
                 "file_provider_receipt_invalid",
-                "The location returned a preview Asura couldn't confirm.");
+                FilesText.PanelClientPreviewUnconfirmed);
         }
 
         var source = FromProviderLocation(receipt.Source!);
@@ -248,7 +249,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             return Failure<FilePanelEntry>(
                 FilePanelErrorCode.UnsupportedCapability,
                 "file_cross_provider_rename_unsupported",
-                "An item can be renamed only within its own location.");
+                FilesText.PanelClientRenameSameLocation);
         }
 
         var precondition = MapPrecondition(request.DestinationPrecondition, out error);
@@ -354,7 +355,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             error = new FilePanelError(
                 FilePanelErrorCode.UnknownProfile,
                 "file_provider_profile_unknown",
-                "That file location no longer exists.",
+                FilesText.PanelClientLocationGone,
                 false);
             return false;
         }
@@ -374,7 +375,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             error = new FilePanelError(
                 FilePanelErrorCode.InvalidLocation,
                 "file_location_invalid",
-                "Asura can't open that location on this connection.",
+                FilesText.PanelClientLocationUnavailable,
                 false);
             return false;
         }
@@ -505,8 +506,8 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
         FileLocationAddress.Hierarchical hierarchical =>
             hierarchical.Path.Name?.Value ?? location.Authority?.Value ?? "/",
         FileLocationAddress.Object value => ObjectDisplayName(value.Key.Value),
-        FileLocationAddress.ContainerRoot => location.Authority?.Value ?? "Container root",
-        _ => "Item",
+        FileLocationAddress.ContainerRoot => location.Authority?.Value ?? FilesText.PanelClientContainerRoot,
+        _ => FilesText.PanelClientItem,
     };
 
     private static string ObjectDisplayName(string key)
@@ -540,7 +541,7 @@ public sealed partial class FilePanelClient : IFilePanelClient, IFileTransferQue
             error = new FilePanelError(
                 FilePanelErrorCode.InvalidLocation,
                 "file_precondition_invalid",
-                "Asura couldn't tell which version of the item to change.",
+                FilesText.PanelClientVersionUnknown,
                 false);
             return null;
         }

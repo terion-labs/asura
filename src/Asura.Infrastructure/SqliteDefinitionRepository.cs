@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Microsoft.Data.Sqlite;
 
 namespace Asura.Infrastructure;
@@ -29,7 +30,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Asura can't store this kind of item.");
+                ShellText.DefinitionStoreUnsupportedKind);
         }
 
         try
@@ -50,7 +51,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
             {
                 return Failure<StoredDefinition<TDefinition>>(
                     DefinitionStoreErrorCode.NotFound,
-                    "That item no longer exists.");
+                    ShellText.CatalogItemGone);
             }
 
             return DeserializeStored(reader);
@@ -59,19 +60,19 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.Cancelled,
-                "Loading was canceled.");
+                ShellText.DefinitionStoreLoadCanceled);
         }
         catch (SqliteException exception)
         {
             return Failure<StoredDefinition<TDefinition>>(
                 MapSqliteError(exception),
-                "Asura couldn't read its saved settings. Try again.");
+                ShellText.DefinitionStoreReadFailed);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -82,7 +83,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<IReadOnlyList<StoredDefinition<TDefinition>>>(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Asura can't store this kind of item.");
+                ShellText.DefinitionStoreUnsupportedKind);
         }
 
         try
@@ -127,19 +128,19 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<IReadOnlyList<StoredDefinition<TDefinition>>>(
                 DefinitionStoreErrorCode.Cancelled,
-                "Loading was canceled.");
+                ShellText.DefinitionStoreLoadCanceled);
         }
         catch (SqliteException exception)
         {
             return Failure<IReadOnlyList<StoredDefinition<TDefinition>>>(
                 MapSqliteError(exception),
-                "Asura couldn't read its saved settings. Try again.");
+                ShellText.DefinitionStoreReadFailed);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<IReadOnlyList<StoredDefinition<TDefinition>>>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -153,7 +154,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Asura can't store this kind of item.");
+                ShellText.DefinitionStoreUnsupportedKind);
         }
 
         var definitionProblem = KnownDefinitionRegistry.ValidateForSave(definition);
@@ -169,7 +170,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Asura can't store this kind of item.");
+                ShellText.DefinitionStoreUnsupportedKind);
         }
 
         string payloadJson;
@@ -181,7 +182,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.InvalidDefinition,
-                "This version of Asura can't save this item.");
+                ShellText.DefinitionStoreVersionCantSave);
         }
 
         if (!PortablePayloadSafety.TryValidate(payloadJson, out var safetyError))
@@ -209,7 +210,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Asura can't store this kind of item.");
+                ShellText.DefinitionStoreUnsupportedKind);
         }
 
         try
@@ -277,19 +278,19 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.Cancelled,
-                "Saving was canceled.");
+                ShellText.DefinitionStoreSaveCanceled);
         }
         catch (SqliteException exception)
         {
             return Failure<StoredDefinition<TDefinition>>(
                 MapSqliteError(exception),
-                "Asura couldn't save the change. Try again.");
+                ShellText.DefinitionStoreSaveFailed);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 
@@ -303,14 +304,14 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<Unit>(
                 DefinitionStoreErrorCode.UnsupportedKind,
-                "Asura can't store this kind of item.");
+                ShellText.DefinitionStoreUnsupportedKind);
         }
 
         if (expectedRevision <= 0)
         {
             return Failure<Unit>(
                 DefinitionStoreErrorCode.InvalidDefinition,
-                "Asura couldn't delete it. Reopen it and try again.");
+                ShellText.DefinitionStoreDeleteFailedReopen);
         }
 
         try
@@ -363,11 +364,11 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
                 return currentRevision is null
                     ? Failure<Unit>(
                         DefinitionStoreErrorCode.NotFound,
-                        "That item no longer exists.")
+                        ShellText.CatalogItemGone)
                     : DefinitionStoreResult<Unit>.Failure(
                         new DefinitionStoreError(
                             DefinitionStoreErrorCode.RevisionConflict,
-                            "It changed somewhere else before it could be deleted. Reopen it and try again.",
+                            ShellText.CatalogDeleteConflict,
                             currentRevision));
             }
             catch
@@ -380,19 +381,19 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<Unit>(
                 DefinitionStoreErrorCode.Cancelled,
-                "Deleting was canceled.");
+                ShellText.DefinitionStoreDeleteCanceled);
         }
         catch (SqliteException exception)
         {
             return Failure<Unit>(
                 MapSqliteError(exception),
-                "Asura couldn't delete it. Try again.");
+                ShellText.DefinitionStoreDeleteFailed);
         }
         catch (Exception exception) when (IsStorageFormatException(exception))
         {
             return Failure<Unit>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "Stored dependency metadata is corrupt.");
+                ShellText.DefinitionStoreDependenciesCorrupt);
         }
     }
 
@@ -448,7 +449,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         return DefinitionStoreResult<StoredDefinition<TDefinition>>.Failure(
             new DefinitionStoreError(
                 DefinitionStoreErrorCode.RevisionConflict,
-                "It already exists. Reopen it and try again.",
+                ShellText.DefinitionStoreAlreadyExists,
                 currentRevision));
     }
 
@@ -464,7 +465,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.InvalidDefinition,
-                "Asura couldn't save the change. Reopen it and try again.");
+                ShellText.DefinitionStoreSaveFailedReopen);
         }
 
         var now = _timeProvider.GetUtcNow();
@@ -516,11 +517,11 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         return currentRevision is null
             ? Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.NotFound,
-                "That item no longer exists.")
+                ShellText.CatalogItemGone)
             : DefinitionStoreResult<StoredDefinition<TDefinition>>.Failure(
                 new DefinitionStoreError(
                     DefinitionStoreErrorCode.RevisionConflict,
-                    "It changed somewhere else before it could be saved. Reopen it and try again.",
+                    ShellText.CatalogSaveConflict,
                     currentRevision));
     }
 
@@ -608,13 +609,14 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         DefinitionKind ownerKind,
         string? ownerName)
     {
-        var target = string.IsNullOrWhiteSpace(targetName)
-            ? $"This {DefinitionText.Noun(targetKind)}"
-            : DefinitionText.Quoted(targetName);
-        var where = string.IsNullOrWhiteSpace(ownerName)
-            ? "there"
-            : $"from {DefinitionText.Quoted(ownerName)}";
-        return $"{target} is still used by {DefinitionText.Named(ownerKind, ownerName)}. Remove it {where} first, then delete it.";
+        var owner = DefinitionText.Named(ownerKind, ownerName);
+        return (string.IsNullOrWhiteSpace(targetName), string.IsNullOrWhiteSpace(ownerName)) switch
+        {
+            (true, true) => ShellText.DefinitionThisStillUsedThere(DefinitionText.This(targetKind), owner),
+            (true, false) => ShellText.DefinitionThisStillUsedFrom(DefinitionText.This(targetKind), owner, ownerName!),
+            (false, true) => ShellText.DefinitionStillUsedThere(targetName!, owner),
+            (false, false) => ShellText.DefinitionStillUsedFrom(targetName!, owner, ownerName!),
+        };
     }
 
     private static async Task ReplaceReferencesAsync(
@@ -677,7 +679,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
             {
                 return Failure<StoredDefinition<TDefinition>>(
                     DefinitionStoreErrorCode.UnsupportedKind,
-                    "A saved item is damaged and can't be read.");
+                    ShellText.DefinitionStoreItemDamaged);
             }
 
             if (!TryParseTimestamp(reader.GetString(6), out var createdAt)
@@ -685,7 +687,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
             {
                 return Failure<StoredDefinition<TDefinition>>(
                     DefinitionStoreErrorCode.StorageFailure,
-                    "A saved item is damaged and can't be read.");
+                    ShellText.DefinitionStoreItemDamaged);
             }
 
             return DefinitionStoreResult<StoredDefinition<TDefinition>>.Success(
@@ -699,7 +701,7 @@ public sealed class SqliteDefinitionRepository<TDefinition> : IDefinitionReposit
         {
             return Failure<StoredDefinition<TDefinition>>(
                 DefinitionStoreErrorCode.StorageFailure,
-                "A saved item is damaged and can't be read.");
+                ShellText.DefinitionStoreItemDamaged);
         }
     }
 

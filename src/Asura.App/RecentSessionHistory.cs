@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -48,7 +49,7 @@ public sealed class RecentSessionHistory
         {
             return RecentSessionStoreResult<int>.Failure(new RecentSessionStoreError(
                 RecentSessionStoreErrorCode.Cancelled,
-                "Reconciling interrupted recent sessions was canceled."));
+                ShellText.HistoryReconcileCanceled));
         }
 
         try
@@ -240,7 +241,7 @@ public sealed class RecentSessionHistory
             : ValueTask.FromResult(RecentSessionStoreResult<StoredRecentSessionRetentionPolicy>
                 .Failure(new RecentSessionStoreError(
                     RecentSessionStoreErrorCode.StorageUnavailable,
-                    "Recent-session retention settings are unavailable.")));
+                    ShellText.HistoryRetentionSettingsUnavailable)));
 
     public ValueTask<RecentSessionStoreResult<RecentSessionRetentionUpdateResult>>
         UpdateRetentionAsync(
@@ -257,7 +258,7 @@ public sealed class RecentSessionHistory
             : ValueTask.FromResult(RecentSessionStoreResult<RecentSessionRetentionUpdateResult>
                 .Failure(new RecentSessionStoreError(
                     RecentSessionStoreErrorCode.StorageUnavailable,
-                    "Recent-session retention settings are unavailable.")));
+                    ShellText.HistoryRetentionSettingsUnavailable)));
     }
 
     private static bool IsAllowedCompletion(RecentSessionOutcome outcome) => outcome is

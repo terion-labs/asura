@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using FluentIcons.Common;
 
@@ -25,6 +26,7 @@ public sealed class FileTransferItemViewModel : ObservableObject
     private string _destination;
     private string _operation;
     private string _state;
+    private FilePanelTransferState _transferState;
     private string _stage;
     private string _progress;
     private string? _error;
@@ -41,6 +43,7 @@ public sealed class FileTransferItemViewModel : ObservableObject
         string destination,
         string operation,
         string state,
+        FilePanelTransferState transferState,
         string stage,
         string progress,
         string? error,
@@ -57,10 +60,11 @@ public sealed class FileTransferItemViewModel : ObservableObject
         _destination = destination;
         _operation = operation;
         _state = state;
+        _transferState = transferState;
         _stage = stage;
         _progress = progress;
         _error = error;
-        ReportError(error, "File transfer failed");
+        ReportError(error, ConnectionsText.FileTransferFailedTitle);
         _hasError = hasError;
         _canCancel = canCancel;
         _canRetry = canRetry;
@@ -96,6 +100,13 @@ public sealed class FileTransferItemViewModel : ObservableObject
         private set => SetProperty(ref _state, value);
     }
 
+    /// <summary>The state <see cref="State"/> names, for the chip's tone.</summary>
+    public FilePanelTransferState TransferState
+    {
+        get => _transferState;
+        private set => SetProperty(ref _transferState, value);
+    }
+
     public string Stage
     {
         get => _stage;
@@ -115,7 +126,7 @@ public sealed class FileTransferItemViewModel : ObservableObject
         {
             if (SetProperty(ref _error, value))
             {
-                ReportError(value, "File transfer failed");
+                ReportError(value, ConnectionsText.FileTransferFailedTitle);
             }
         }
     }
@@ -172,6 +183,7 @@ public sealed class FileTransferItemViewModel : ObservableObject
         Destination = latest.Destination;
         Operation = latest.Operation;
         State = latest.State;
+        TransferState = latest.TransferState;
         Stage = latest.Stage;
         Progress = latest.Progress;
         Error = latest.Error;

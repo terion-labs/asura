@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -97,7 +98,7 @@ public sealed class TerminalMultiplexerCoordinator
         ArgumentNullException.ThrowIfNull(session);
         if (connection.ConnectionKind != ConnectionKind.Ssh)
         {
-            return new(false, false, "Only SSH terminals can host managed multiplexer sessions.");
+            return new(false, false, TerminalText.MultiplexerSshOnly);
         }
 
         // The local close is allowed to complete before this network command.
@@ -116,7 +117,7 @@ public sealed class TerminalMultiplexerCoordinator
         if (result is { Outcome: ConnectionCommandOutcome.Exited, ExitCode: 0 })
         {
             await RemoveLeaseAsync(connection.Id, session.SessionName).ConfigureAwait(false);
-            return new(true, false, "The remote multiplexer session was terminated.");
+            return new(true, false, TerminalText.MultiplexerTerminated);
         }
 
         if (result is
@@ -126,13 +127,13 @@ public sealed class TerminalMultiplexerCoordinator
             })
         {
             await RemoveLeaseAsync(connection.Id, session.SessionName).ConfigureAwait(false);
-            return new(true, false, "The remote multiplexer session had already ended.");
+            return new(true, false, TerminalText.MultiplexerAlreadyEnded);
         }
 
         return new(
             false,
             true,
-            "The remote session could not be reached. Cleanup will be retried from Managed remote sessions.");
+            TerminalText.MultiplexerUnreachable);
     }
 
     public async ValueTask<ApplicationRunResult<Unit>> ForgetAsync(

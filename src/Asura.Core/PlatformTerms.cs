@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Core;
 
 /// <summary>
@@ -22,13 +24,13 @@ public static class PlatformTerms
 
     private static bool _usesLocalVault;
 
-    public static string SecretStore => _usesLocalVault ? "the local vault" : SecretStoreFor(HostPlatform.Current);
+    public static string SecretStore => _usesLocalVault ? ConnectionsText.SecretStoreLocalVault : SecretStoreFor(HostPlatform.Current);
 
     /// <summary>A checkbox or button label, such as "Save in Keychain".</summary>
-    public static string SaveInSecretStore => $"Save in {SecretStore}";
+    public static string SaveInSecretStore => ConnectionsText.SecretStoreSaveIn(SecretStore);
 
     /// <summary>A status line, such as "Stored in Keychain".</summary>
-    public static string StoredInSecretStore => $"Stored in {SecretStore}";
+    public static string StoredInSecretStore => ConnectionsText.SecretStoreStoredIn(SecretStore);
 
     public static string SecretStoreFor(HostOperatingSystem host) => host switch
     {
@@ -38,7 +40,7 @@ public static class PlatformTerms
         _ => throw new ArgumentOutOfRangeException(nameof(host), host, "Unknown host operating system."),
     };
 
-    public static string SaveInSecretStoreFor(HostOperatingSystem host) => $"Save in {SecretStoreFor(host)}";
+    public static string SaveInSecretStoreFor(HostOperatingSystem host) => ConnectionsText.SecretStoreSaveIn(SecretStoreFor(host));
 
-    public static string StoredInSecretStoreFor(HostOperatingSystem host) => $"Stored in {SecretStoreFor(host)}";
+    public static string StoredInSecretStoreFor(HostOperatingSystem host) => ConnectionsText.SecretStoreStoredIn(SecretStoreFor(host));
 }

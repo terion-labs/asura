@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -92,7 +93,7 @@ public sealed partial class GitRepositoryClient
         }
         var result = await executor.ExecuteBinaryAsync(new ConnectionBinaryCommand(repository.Connection,
             executable, arguments, ReadTimeout, 16 * 1024 * 1024), cancellationToken).ConfigureAwait(false);
-        var label = revision is null ? "Working tree" : revision.Length == 0 ? "Index" : revision;
+        var label = revision is null ? GitText.ClientImageWorkingTree : revision.Length == 0 ? GitText.ClientImageIndex : revision;
         if (result is { Outcome: ConnectionCommandOutcome.Exited, ExitCode: 0, OutputTruncated: false })
         {
             var version = new GitImageVersion(result.StandardOutput, label, IsMissing: false);
@@ -137,7 +138,7 @@ public sealed partial class GitRepositoryClient
         }
 
         return Failure<GitImageVersion>(GitErrorCode.CommandFailed,
-            result.OutputTruncated ? "Image exceeds the 16 MiB preview limit." : result.StandardError);
+            result.OutputTruncated ? GitText.ClientImageTooLarge : result.StandardError);
     }
 
     public async ValueTask<GitResult<GitUnit>> DownloadLfsObjectsAsync(GitRepositoryHandle repository, string revision,

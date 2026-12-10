@@ -510,7 +510,7 @@ internal sealed class QaApplication : Avalonia.Application
                 vm.ShowWorkspace();
                 Files.PublishSampleTransfer();
             },
-            ClickFirst: "Open transfer manager",
+            ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
         // The agent panel's conversation layout is otherwise unreviewable: the
         // harness has no provider and reaches no endpoint, so every other route
@@ -690,7 +690,7 @@ internal sealed class QaApplication : Avalonia.Application
         {
             vm.ShowWorkspace();
             AddSampleKubernetesPanel(vm, narrow: false, selected: true);
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Manifest")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ManifestTab)),
         new("workspace-kubernetes-namespaces", vm =>
         {
             vm.ShowWorkspace();
@@ -706,32 +706,32 @@ internal sealed class QaApplication : Avalonia.Application
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true, nodes: true);
             panel.ReviewNodeDrainAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Actions")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ActionsTab)),
         new("workspace-kubernetes-actions", vm =>
         {
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true, resource: "deployments");
             panel.Replicas = "5";
             panel.ReviewScaleAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Actions")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ActionsTab)),
         new("workspace-kubernetes-ports", vm =>
         {
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true);
             panel.ForwardPort = "8080";
             panel.StartForwardAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Ports")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.PortsTab)),
         new("workspace-kubernetes-shell", vm =>
         {
             vm.ShowWorkspace();
             AddSampleKubernetesPanel(vm, narrow: false, selected: true);
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Actions")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.ActionsTab)),
         new("workspace-kubernetes-logs", vm =>
         {
             vm.ShowWorkspace();
             var panel = AddSampleKubernetesPanel(vm, narrow: false, selected: true);
             panel.LoadLogsAsync().GetAwaiter().GetResult();
-        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, "Logs")),
+        }, Width: 1840, Height: 1196, PrepareCapture: window => SelectKubernetesInspectorTab(window, KubernetesText.LogsTab)),
         new("workspace-kubernetes-helm", vm =>
         {
             vm.ShowWorkspace();
@@ -1526,7 +1526,7 @@ internal sealed class QaApplication : Avalonia.Application
     private static Expander ApprovalDetails(AgentApprovalCardView approval) =>
         approval.GetVisualDescendants()
             .OfType<Expander>()
-            .Single(expander => Equals(expander.Header, "Details"));
+            .Single(expander => Equals(expander.Header, CommonText.Details));
 
     /// <summary>
     /// Opens the close action on the first rail tile that offers one.
@@ -2699,7 +2699,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         }), null),
         ("design-system", static () => new DesignSystemGalleryWindow(), null),
         ("dialog-definition-delete", () => Confirmations.DefinitionDelete(
-            "connection",
+            DeletableDefinition.Credential,
             QaData.Connections[0].Value.Name), null),
         // The same gallery at the two density extremes. The spacing scale, the
         // radii, and the control metrics all derive from the settings, so if any
@@ -3466,14 +3466,14 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
 
     private static void ShowKubernetesHelm(MainWindow window) =>
         window.GetVisualDescendants().OfType<Button>()
-            .Single(button => string.Equals(AutomationProperties.GetName(button), "Helm Releases", StringComparison.Ordinal))
+            .Single(button => string.Equals(AutomationProperties.GetName(button), KubernetesText.HelmReleasesTitle, StringComparison.Ordinal))
             .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
 
     private static void ShowKubernetesHelmChange(MainWindow window)
     {
         ShowKubernetesHelm(window);
         Dispatcher.UIThread.RunJobs();
-        SelectSegment(window, "HelmViewSegments", "Change Release");
+        SelectSegment(window, "HelmViewSegments", KubernetesText.ChangeReleaseTab);
     }
 
     private static void OpenKubernetesNamespaceSelector(MainWindow window)

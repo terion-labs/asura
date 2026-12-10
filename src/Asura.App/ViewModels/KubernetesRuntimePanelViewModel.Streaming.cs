@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -51,9 +52,9 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 if (_disposed || generation != _generation || cancellation.IsCancellationRequested) { return; }
                 if (change.Kind == KubernetesWatchEventKind.ResyncRequired)
                 {
-                    Status = "Resource history expired. Reloading…";
+                    Status = KubernetesText.HistoryExpiredReloading;
                     if (!HasUnsavedChanges) { await RefreshAsync(); }
-                    else { Issue = "Resource history expired. Finish your manifest edits, then refresh."; }
+                    else { Issue = KubernetesText.HistoryExpiredFinishEdits; }
                     return;
                 }
                 _resourceVersion = change.ResourceVersion;
@@ -67,9 +68,9 @@ public sealed partial class KubernetesRuntimePanelViewModel
                 {
                     ApplySelectedWatchChange(change.Kind, resource);
                 }
-                Status = TableStatus("Live");
+                Status = TableStatus(KubernetesText.TableStatusLive);
             }
-            if (!cancellation.IsCancellationRequested) { Status = "Live updates stopped. Refresh to reconnect."; }
+            if (!cancellation.IsCancellationRequested) { Status = KubernetesText.LiveUpdatesStopped; }
         }
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested) { }
         catch (KubernetesRequestException exception)
@@ -94,14 +95,14 @@ public sealed partial class KubernetesRuntimePanelViewModel
         {
             StopFollowingLogs();
             if (!dirty) { SelectedResource = null; }
-            else { _inspection = null; Issue = "The selected resource was deleted. Your manifest draft is retained for copying."; }
+            else { _inspection = null; Issue = KubernetesText.SelectedResourceDeleted; }
         }
         else
         {
             SetProperty(ref _selectedResource, resource, nameof(SelectedResource));
             if (dirty)
             {
-                Issue = "The resource changed on the server. Your draft retains its original version; copy it if needed, then discard edits to load the current resource.";
+                Issue = KubernetesText.ResourceChangedDraftKept;
             }
             else { _inspection = resource; }
         }

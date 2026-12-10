@@ -167,7 +167,7 @@ public sealed class BrowserPresentationHost : ContentControl
     private long _initializationGeneration;
     private bool _isAttachedToVisualTree;
     private string _addressText = string.Empty;
-    private string _statusText = "Waiting";
+    private string _statusText = BrowserText.StatusWaiting;
     private string _statusMessage = string.Empty;
     private StatusTone _statusTone = StatusTone.Neutral;
     private bool _isLive;
@@ -194,10 +194,10 @@ public sealed class BrowserPresentationHost : ContentControl
         Focusable = true;
         HorizontalContentAlignment = Avalonia.Layout.HorizontalAlignment.Stretch;
         VerticalContentAlignment = Avalonia.Layout.VerticalAlignment.Stretch;
-        AutomationProperties.SetName(this, "Web browser");
+        AutomationProperties.SetName(this, BrowserText.WebBrowserName);
         AutomationProperties.SetHelpText(
             this,
-            "Web content for this browser panel.");
+            BrowserText.WebBrowserHelp);
         AutomationProperties.SetLiveSetting(this, AutomationLiveSetting.Polite);
         AutomationProperties.SetItemStatus(this, StatusText);
     }
@@ -387,7 +387,7 @@ public sealed class BrowserPresentationHost : ContentControl
         }
 
         SetOperationMessage(
-            "Developer tools are unavailable until the browser is ready.");
+            BrowserText.DevToolsUnavailable);
     }
 
     internal void OpenFind()
@@ -395,7 +395,7 @@ public sealed class BrowserPresentationHost : ContentControl
         IsFindVisible = true;
         FindResultText = string.IsNullOrWhiteSpace(FindText)
             ? string.Empty
-            : "Searching…";
+            : BrowserText.FindSearching;
     }
 
     internal void UpdateFind(string? searchText)
@@ -403,7 +403,7 @@ public sealed class BrowserPresentationHost : ContentControl
         FindText = searchText ?? string.Empty;
         if (_subscribedRenderer is not IBrowserFindController controller)
         {
-            FindResultText = "Unavailable";
+            FindResultText = CommonText.Unavailable;
             return;
         }
 
@@ -415,8 +415,8 @@ public sealed class BrowserPresentationHost : ContentControl
         }
 
         FindResultText = controller.StartFind(FindText)
-            ? "Searching…"
-            : "Unavailable";
+            ? BrowserText.FindSearching
+            : CommonText.Unavailable;
     }
 
     internal void FindNext(BrowserFindDirection direction)
@@ -424,7 +424,7 @@ public sealed class BrowserPresentationHost : ContentControl
         if (_subscribedRenderer is not IBrowserFindController controller
             || !controller.FindNext(direction))
         {
-            FindResultText = "Unavailable";
+            FindResultText = CommonText.Unavailable;
         }
     }
 
@@ -465,7 +465,7 @@ public sealed class BrowserPresentationHost : ContentControl
         if (!TryGetSystemBrowserAddress(_presentedAddress, out var address))
         {
             SetOperationMessage(
-                "Navigate this panel to an HTTP or HTTPS page before opening it in the system browser.");
+                BrowserText.SystemBrowserNeedsWebPage);
             return;
         }
 
@@ -476,7 +476,7 @@ public sealed class BrowserPresentationHost : ContentControl
     {
         if (!await PlatformLauncher.OpenAsync(address, TopLevel.GetTopLevel(this)))
         {
-            SetOperationMessage("The system browser couldn’t be opened.");
+            SetOperationMessage(BrowserText.SystemBrowserFailed);
         }
     }
 
@@ -487,7 +487,7 @@ public sealed class BrowserPresentationHost : ContentControl
         if (!TryResolveAddress(text, out var address))
         {
             SetOperationMessage(
-                "Enter a complete HTTP or HTTPS address, such as https://example.com.");
+                BrowserText.EnterCompleteAddress);
             return;
         }
 
@@ -652,7 +652,7 @@ public sealed class BrowserPresentationHost : ContentControl
             || ClientId is null
             || RendererView is not { } rendererView)
         {
-            SetWaitingState("Waiting for the browser to start…");
+            SetWaitingState(BrowserText.WaitingForBrowserStart);
             return;
         }
 
@@ -667,7 +667,7 @@ public sealed class BrowserPresentationHost : ContentControl
             return;
         }
 
-        SetWaitingState("Starting the browser…", "Starting");
+        SetWaitingState(BrowserText.StartingBrowser, BrowserText.StatusStarting);
         var generation = ++_initializationGeneration;
         _attachmentLifetime = new CancellationTokenSource();
         _ = InitializeSessionAsync(generation, _attachmentLifetime.Token);
@@ -756,14 +756,14 @@ public sealed class BrowserPresentationHost : ContentControl
             else
             {
                 SetOperationMessage(
-                    state.Error?.Message ?? "The browser state is unavailable.");
+                    state.Error?.Message ?? BrowserText.BrowserStateUnavailable);
             }
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             if (generation == _initializationGeneration)
             {
-                SetWaitingState("The browser stopped.", "Stopped");
+                SetWaitingState(BrowserText.BrowserStopped, BrowserText.StatusStopped);
             }
         }
         catch (Exception exception)
@@ -771,7 +771,7 @@ public sealed class BrowserPresentationHost : ContentControl
             if (generation == _initializationGeneration)
             {
                 UnsubscribeRenderer();
-                SetFailureState("The browser couldn’t start.");
+                SetFailureState(BrowserText.BrowserCouldNotStart);
             }
 
             SecretSafeDiagnostics.WriteTrace(
@@ -795,7 +795,7 @@ public sealed class BrowserPresentationHost : ContentControl
             case HostResult<BrowserResult<BrowserSessionState>>.Success success:
                 SetOperationMessage(
                     success.Value.Error?.Message
-                    ?? "The browser couldn’t finish that action.");
+                    ?? BrowserText.ActionFailed);
                 break;
             case HostResult<BrowserResult<BrowserSessionState>>.Failure failure:
                 SetOperationMessage(HostFailureMessage(failure.Error));
@@ -816,11 +816,11 @@ public sealed class BrowserPresentationHost : ContentControl
             SecretSafeDiagnosticKind.Unexpected);
         return error.Code switch
         {
-            HostErrorCode.Cancelled => "The browser action was canceled.",
-            HostErrorCode.DeadlineExceeded => "The browser didn’t finish that action in time. Try again.",
+            HostErrorCode.Cancelled => BrowserText.ActionCanceled,
+            HostErrorCode.DeadlineExceeded => BrowserText.ActionTimedOut,
             HostErrorCode.NotFound or HostErrorCode.SessionClosed =>
-                "This browser panel closed. Open a new browser panel, then try again.",
-            _ => "The browser couldn’t finish that action. Try again.",
+                BrowserText.PanelClosed,
+            _ => BrowserText.ActionFailedTryAgain,
         };
     }
 
@@ -881,51 +881,51 @@ public sealed class BrowserPresentationHost : ContentControl
         {
             case BrowserProductEvent.FindUpdated find:
                 FindResultText = find.MatchCount == 0
-                    ? "No matches"
-                    : $"{find.ActiveMatchOrdinal} of {find.MatchCount}";
+                    ? BrowserText.FindNoMatches
+                    : BrowserText.FindMatchOrdinal(find.ActiveMatchOrdinal, find.MatchCount);
                 return;
             case BrowserProductEvent.JavaScriptDialogBlocked dialog:
                 ShowProductNotice(
-                    "Page dialog blocked",
+                    BrowserText.DialogBlockedTitle,
                     string.IsNullOrWhiteSpace(dialog.Message)
-                        ? "This page tried to interrupt the browser with a dialog."
+                        ? BrowserText.DialogBlockedBody
                         : dialog.Message);
                 return;
             case BrowserProductEvent.PermissionDenied permission:
                 ShowProductNotice(
-                    "Permission denied",
-                    $"{permission.Origin} asked to use {FormatPermissions(permission.Permissions)}. Asura didn’t allow it.");
+                    BrowserText.PermissionDeniedTitle,
+                    BrowserText.PermissionDeniedBody(permission.Origin, FormatPermissions(permission.Permissions)));
                 return;
             case BrowserProductEvent.CertificateRejected certificate:
                 ShowProductNotice(
-                    "Certificate rejected",
-                    $"Asura doesn’t trust the certificate for {certificate.Address}.");
+                    BrowserText.CertificateRejectedTitle,
+                    BrowserText.CertificateRejectedBody(certificate.Address.ToString()));
                 return;
             case BrowserProductEvent.DownloadRequested download:
                 ShowProductNotice(
-                    "Choose download location",
-                    $"Select where to save {download.FileName}. The saved file is outside the encrypted browser profile.",
+                    BrowserText.ChooseDownloadLocationTitle,
+                    BrowserText.ChooseDownloadLocationBody(download.FileName),
                     hasDownloadProgress: true,
                     progress: null);
                 return;
             case BrowserProductEvent.DownloadProgressed download:
                 ShowProductNotice(
-                    $"Downloading {download.FileName}",
+                    BrowserText.DownloadingTitle(download.FileName),
                     FormatDownloadProgress(download.ReceivedBytes, download.TotalBytes),
                     hasDownloadProgress: true,
                     progress: download.PercentComplete);
                 return;
             case BrowserProductEvent.DownloadCompleted download:
                 ShowProductNotice(
-                    "Download complete",
+                    BrowserText.DownloadCompleteTitle,
                     string.IsNullOrWhiteSpace(download.FileName)
-                        ? "The file was saved to the location you selected."
-                        : $"{download.FileName} was saved to the location you selected.");
+                        ? BrowserText.DownloadCompleteBody
+                        : BrowserText.DownloadCompleteNamedBody(download.FileName));
                 return;
             case BrowserProductEvent.DownloadCancelled:
                 ShowProductNotice(
-                    "Download canceled",
-                    "No file was saved by this download.");
+                    BrowserText.DownloadCanceledTitle,
+                    BrowserText.DownloadCanceledBody);
                 return;
             case BrowserProductEvent.RendererRecovered recovered:
                 _recoveryAddress = recovered.LostAddress == BrowserAddress.Blank
@@ -933,18 +933,18 @@ public sealed class BrowserPresentationHost : ContentControl
                     : recovered.LostAddress;
                 AddressText = _recoveryAddress?.ToString() ?? string.Empty;
                 ShowProductNotice(
-                    "Page restarted",
-                    "The page stopped unexpectedly and was restarted. Cookies and saved site data remain, but unsaved form input and other page state were lost.",
+                    BrowserText.PageRestartedTitle,
+                    BrowserText.PageRestartedBody,
                     hasAction: _recoveryAddress is not null,
-                    actionLabel: "Reload Page");
+                    actionLabel: BrowserText.ReloadPage);
                 return;
             case BrowserProductEvent.RendererFailed failed:
                 _recoveryAddress = failed.LastAddress == BrowserAddress.Blank
                     ? null
                     : failed.LastAddress;
                 ShowProductNotice(
-                    "Page stopped",
-                    "The browser couldn’t restart the page. Unsaved page state was lost.");
+                    BrowserText.PageStoppedTitle,
+                    BrowserText.PageStoppedBody);
                 return;
             default:
                 throw new ArgumentOutOfRangeException(nameof(productEvent));
@@ -962,15 +962,15 @@ public sealed class BrowserPresentationHost : ContentControl
         CanGoForward = state.CanGoForward;
         StatusText = state.LoadState switch
         {
-            BrowserLoadState.Ready => "Ready",
-            BrowserLoadState.Loading => "Loading",
+            BrowserLoadState.Ready => CommonText.Ready,
+            BrowserLoadState.Loading => CommonText.Loading,
             BrowserLoadState.Failed => state.Failure?.Code switch
             {
-                BrowserErrorCode.NetworkUnavailable => "Offline",
-                BrowserErrorCode.NavigationTimedOut => "Timed out",
-                BrowserErrorCode.CertificateRejected => "Blocked",
-                BrowserErrorCode.RendererUnavailable => "Process stopped",
-                _ => "Failed",
+                BrowserErrorCode.NetworkUnavailable => BrowserText.StatusOffline,
+                BrowserErrorCode.NavigationTimedOut => BrowserText.StatusTimedOut,
+                BrowserErrorCode.CertificateRejected => BrowserText.StatusBlocked,
+                BrowserErrorCode.RendererUnavailable => BrowserText.StatusProcessStopped,
+                _ => BrowserText.StatusFailed,
             },
             _ => throw new ArgumentOutOfRangeException(nameof(state)),
         };
@@ -987,9 +987,9 @@ public sealed class BrowserPresentationHost : ContentControl
         BrowserStateChanged?.Invoke(this, new BrowserStateChangedEventArgs(state));
     }
 
-    private void SetWaitingState(string message, string status = "Waiting")
+    private void SetWaitingState(string message, string? status = null)
     {
-        StatusText = status;
+        StatusText = status ?? BrowserText.StatusWaiting;
         StatusMessage = message;
         StatusTone = StatusTone.Neutral;
         ShowFallback = true;
@@ -998,18 +998,18 @@ public sealed class BrowserPresentationHost : ContentControl
 
     /// <summary>
     /// The panel couldn't start its browser: no page will load until it
-    /// tries again, so the state is "Unavailable" rather than "Waiting".
+    /// tries again, so the state is CommonText.Unavailable rather than "Waiting".
     /// </summary>
     public void ShowUnavailable() =>
-        SetFailureState("The browser couldn’t start.", "Unavailable");
+        SetFailureState(BrowserText.BrowserCouldNotStart, CommonText.Unavailable);
 
-    private void SetFailureState(string message, string status = "Error")
+    private void SetFailureState(string message, string? status = null)
     {
         IsLive = false;
         IsLoading = false;
         CanGoBack = false;
         CanGoForward = false;
-        StatusText = status;
+        StatusText = status ?? CommonText.Error;
         StatusMessage = message;
         StatusTone = StatusTone.Danger;
         ShowFallback = true;
@@ -1053,7 +1053,7 @@ public sealed class BrowserPresentationHost : ContentControl
             .ToArray();
         return names.Length switch
         {
-            0 => "a browser permission",
+            0 => BrowserText.PermissionAny,
             1 => names[0],
             _ => ListText.JoinAnd(names),
         };
@@ -1061,16 +1061,16 @@ public sealed class BrowserPresentationHost : ContentControl
 
     private static readonly (BrowserPermissionKind Kind, string Name)[] PermissionNames =
     [
-        (BrowserPermissionKind.Camera, "the camera"),
-        (BrowserPermissionKind.Microphone, "the microphone"),
-        (BrowserPermissionKind.ScreenCapture, "screen recording"),
-        (BrowserPermissionKind.Location, "your location"),
-        (BrowserPermissionKind.Notifications, "notifications"),
-        (BrowserPermissionKind.Clipboard, "the clipboard"),
-        (BrowserPermissionKind.FileSystem, "files on this computer"),
-        (BrowserPermissionKind.Storage, "site storage"),
-        (BrowserPermissionKind.Device, "a connected device"),
-        (BrowserPermissionKind.Other, "another browser feature"),
+        (BrowserPermissionKind.Camera, BrowserText.PermissionCamera),
+        (BrowserPermissionKind.Microphone, BrowserText.PermissionMicrophone),
+        (BrowserPermissionKind.ScreenCapture, BrowserText.PermissionScreenCapture),
+        (BrowserPermissionKind.Location, BrowserText.PermissionLocation),
+        (BrowserPermissionKind.Notifications, BrowserText.PermissionNotifications),
+        (BrowserPermissionKind.Clipboard, BrowserText.PermissionClipboard),
+        (BrowserPermissionKind.FileSystem, BrowserText.PermissionFileSystem),
+        (BrowserPermissionKind.Storage, BrowserText.PermissionStorage),
+        (BrowserPermissionKind.Device, BrowserText.PermissionDevice),
+        (BrowserPermissionKind.Other, BrowserText.PermissionOther),
     ];
 
     private static string FormatDownloadProgress(long received, long? total)
@@ -1079,8 +1079,8 @@ public sealed class BrowserPresentationHost : ContentControl
         static string Megabytes(long bytes) =>
             FormatsText.SizeMegabytes((bytes / 1_048_576d).ToString("0.0", CultureInfo.CurrentCulture));
         return total is { } totalBytes && totalBytes > 0
-            ? $"Received {Megabytes(received)} of {Megabytes(totalBytes)}."
-            : $"Received {Megabytes(received)}.";
+            ? BrowserText.DownloadReceivedOfTotal(Megabytes(received), Megabytes(totalBytes))
+            : BrowserText.DownloadReceived(Megabytes(received));
     }
 
     private void UpdateAutomationStatus() =>

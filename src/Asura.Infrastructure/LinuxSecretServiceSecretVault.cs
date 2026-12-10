@@ -6,6 +6,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Processes;
 
 namespace Asura.Infrastructure;
@@ -48,14 +49,14 @@ public sealed class LinuxSecretServiceSecretVault : ISecretVault
                 SecretVaultCapabilities.All,
                 "linux-secret-service",
                 "linux_secret_tool",
-                $"Credentials are stored in {PlatformTerms.SecretStore}.")
+                SettingsText.VaultStoredInStatus(PlatformTerms.SecretStore))
             : new SecretVaultAvailability(
                 SecretVaultAvailabilityState.Unavailable,
                 SecretVaultPersistenceKind.None,
                 SecretVaultCapabilities.None,
                 "linux-secret-service",
                 "linux_secret_service_unavailable",
-                "Secret Service requires Linux and an available secret-tool executable.");
+                SettingsText.VaultSecretServiceUnavailable);
     }
 
     public SecretVaultAvailability Availability { get; }

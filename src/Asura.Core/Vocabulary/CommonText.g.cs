@@ -10,6 +10,21 @@ public static partial class CommonText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Common", typeof(CommonText).Assembly);
 
+    /// <summary>Active</summary>
+    public static string Active => Catalog.Get(nameof(Active));
+
+    /// <summary>Add</summary>
+    public static string Add => Catalog.Get(nameof(Add));
+
+    /// <summary>Apply</summary>
+    public static string Apply => Catalog.Get(nameof(Apply));
+
+    /// <summary>Auto</summary>
+    public static string Auto => Catalog.Get(nameof(Auto));
+
+    /// <summary>Back</summary>
+    public static string Back => Catalog.Get(nameof(Back));
+
     /// <summary>{count, plural, =0 {No blocking issues} one {# blocking issue} other {# blocking issues}}</summary>
     public static string BlockingIssueCountOrNone(long count) => Catalog.Format(nameof(BlockingIssueCountOrNone), MessageArgument.Of(count));
 
@@ -19,20 +34,134 @@ public static partial class CommonText
     /// <summary>Cancel</summary>
     public static string Cancel => Catalog.Get(nameof(Cancel));
 
+    /// <summary>Canceled</summary>
+    public static string Canceled => Catalog.Get(nameof(Canceled));
+
+    /// <summary>Choose</summary>
+    public static string Choose => Catalog.Get(nameof(Choose));
+
+    /// <summary>Choose…</summary>
+    public static string ChooseEllipsis => Catalog.Get(nameof(ChooseEllipsis));
+
+    /// <summary>Clear</summary>
+    public static string Clear => Catalog.Get(nameof(Clear));
+
+    /// <summary>Close</summary>
+    public static string Close => Catalog.Get(nameof(Close));
+
+    /// <summary>Confirm</summary>
+    public static string Confirm => Catalog.Get(nameof(Confirm));
+
     /// <summary>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</summary>
     public static string ConflictCountOrNone(long count) => Catalog.Format(nameof(ConflictCountOrNone), MessageArgument.Of(count));
+
+    /// <summary>Connect</summary>
+    public static string Connect => Catalog.Get(nameof(Connect));
 
     /// <summary>Connecting to {name}…</summary>
     public static string ConnectingTo(string name) => Catalog.Format(nameof(ConnectingTo), MessageArgument.Of(name));
 
+    /// <summary>Connection</summary>
+    public static string Connection => Catalog.Get(nameof(Connection));
+
+    /// <summary>Continue</summary>
+    public static string Continue => Catalog.Get(nameof(Continue));
+
+    /// <summary>Copy</summary>
+    public static string Copy => Catalog.Get(nameof(Copy));
+
+    /// <summary>Copy Name</summary>
+    public static string CopyName => Catalog.Get(nameof(CopyName));
+
     /// <summary>Couldn't connect to {name}.</summary>
     public static string CouldNotConnect(string name) => Catalog.Format(nameof(CouldNotConnect), MessageArgument.Of(name));
+
+    /// <summary>CPU</summary>
+    public static string Cpu => Catalog.Get(nameof(Cpu));
+
+    /// <summary>Created</summary>
+    public static string Created => Catalog.Get(nameof(Created));
+
+    /// <summary>Custom</summary>
+    public static string Custom => Catalog.Get(nameof(Custom));
+
+    /// <summary>Cut</summary>
+    public static string Cut => Catalog.Get(nameof(Cut));
+
+    /// <summary>Default</summary>
+    public static string Default => Catalog.Get(nameof(Default));
+
+    /// <summary>Delete</summary>
+    public static string Delete => Catalog.Get(nameof(Delete));
 
     /// <summary>{kind, select, file {Delete File} folder {Delete Folder} other {Delete Item}}</summary>
     public static string DeleteItemTitle(string kind) => Catalog.Format(nameof(DeleteItemTitle), MessageArgument.Of(kind));
 
+    /// <summary>Description</summary>
+    public static string Description => Catalog.Get(nameof(Description));
+
+    /// <summary>Details</summary>
+    public static string Details => Catalog.Get(nameof(Details));
+
+    /// <summary>Disabled</summary>
+    public static string Disabled => Catalog.Get(nameof(Disabled));
+
+    /// <summary>Discard Changes</summary>
+    public static string DiscardChanges => Catalog.Get(nameof(DiscardChanges));
+
+    /// <summary>Disconnect</summary>
+    public static string Disconnect => Catalog.Get(nameof(Disconnect));
+
+    /// <summary>Dismiss</summary>
+    public static string Dismiss => Catalog.Get(nameof(Dismiss));
+
     /// <summary>Done</summary>
     public static string Done => Catalog.Get(nameof(Done));
+
+    /// <summary>Duplicate</summary>
+    public static string Duplicate => Catalog.Get(nameof(Duplicate));
+
+    /// <summary>Edit</summary>
+    public static string Edit => Catalog.Get(nameof(Edit));
+
+    /// <summary>Edit…</summary>
+    public static string EditEllipsis => Catalog.Get(nameof(EditEllipsis));
+
+    /// <summary>Enabled</summary>
+    public static string Enabled => Catalog.Get(nameof(Enabled));
+
+    /// <summary>Error</summary>
+    public static string Error => Catalog.Get(nameof(Error));
+
+    /// <summary>Export</summary>
+    public static string Export => Catalog.Get(nameof(Export));
+
+    /// <summary>Export…</summary>
+    public static string ExportEllipsis => Catalog.Get(nameof(ExportEllipsis));
+
+    /// <summary>File</summary>
+    public static string File => Catalog.Get(nameof(File));
+
+    /// <summary>Folder</summary>
+    public static string Folder => Catalog.Get(nameof(Folder));
+
+    /// <summary>Forget</summary>
+    public static string Forget => Catalog.Get(nameof(Forget));
+
+    /// <summary>History</summary>
+    public static string History => Catalog.Get(nameof(History));
+
+    /// <summary>Home</summary>
+    public static string Home => Catalog.Get(nameof(Home));
+
+    /// <summary>Host</summary>
+    public static string Host => Catalog.Get(nameof(Host));
+
+    /// <summary>Import</summary>
+    public static string Import => Catalog.Get(nameof(Import));
+
+    /// <summary>Import…</summary>
+    public static string ImportEllipsis => Catalog.Get(nameof(ImportEllipsis));
 
     /// <summary>{count, plural, =0 {No items} one {# item} other {# items}}</summary>
     public static string ItemCount(long count) => Catalog.Format(nameof(ItemCount), MessageArgument.Of(count));
@@ -43,11 +172,77 @@ public static partial class CommonText
     /// <summary>{count, plural, one {# item} other {# items}}</summary>
     public static string ItemCountPlain(long count) => Catalog.Format(nameof(ItemCountPlain), MessageArgument.Of(count));
 
+    /// <summary>Kind</summary>
+    public static string Kind => Catalog.Get(nameof(Kind));
+
+    /// <summary>Label</summary>
+    public static string Label => Catalog.Get(nameof(Label));
+
     /// <summary>Line {line, number}</summary>
     public static string LineNumber(long line) => Catalog.Format(nameof(LineNumber), MessageArgument.Of(line));
 
+    /// <summary>Loading</summary>
+    public static string Loading => Catalog.Get(nameof(Loading));
+
+    /// <summary>Loading…</summary>
+    public static string LoadingEllipsis => Catalog.Get(nameof(LoadingEllipsis));
+
+    /// <summary>Local</summary>
+    public static string Local => Catalog.Get(nameof(Local));
+
+    /// <summary>Memory</summary>
+    public static string Memory => Catalog.Get(nameof(Memory));
+
+    /// <summary>Message</summary>
+    public static string Message => Catalog.Get(nameof(Message));
+
+    /// <summary>Modified</summary>
+    public static string Modified => Catalog.Get(nameof(Modified));
+
+    /// <summary>Name</summary>
+    public static string Name => Catalog.Get(nameof(Name));
+
+    /// <summary>Namespace</summary>
+    public static string Namespace => Catalog.Get(nameof(Namespace));
+
+    /// <summary>Needs attention</summary>
+    public static string NeedsAttention => Catalog.Get(nameof(NeedsAttention));
+
     /// <summary>{count, plural, =0 {no new items} one {# new item} other {# new items}}</summary>
     public static string NewItemCountInSentence(long count) => Catalog.Format(nameof(NewItemCountInSentence), MessageArgument.Of(count));
+
+    /// <summary>New Tab</summary>
+    public static string NewTab => Catalog.Get(nameof(NewTab));
+
+    /// <summary>New Window</summary>
+    public static string NewWindow => Catalog.Get(nameof(NewWindow));
+
+    /// <summary>Next</summary>
+    public static string Next => Catalog.Get(nameof(Next));
+
+    /// <summary>No</summary>
+    public static string No => Catalog.Get(nameof(No));
+
+    /// <summary>None</summary>
+    public static string None => Catalog.Get(nameof(None));
+
+    /// <summary>Not connected</summary>
+    public static string NotConnected => Catalog.Get(nameof(NotConnected));
+
+    /// <summary>Not tested</summary>
+    public static string NotTested => Catalog.Get(nameof(NotTested));
+
+    /// <summary>Off</summary>
+    public static string Off => Catalog.Get(nameof(Off));
+
+    /// <summary>OK</summary>
+    public static string Ok => Catalog.Get(nameof(Ok));
+
+    /// <summary>On</summary>
+    public static string On => Catalog.Get(nameof(On));
+
+    /// <summary>Open</summary>
+    public static string Open => Catalog.Get(nameof(Open));
 
     /// <summary>{count, plural, one {# panel} other {# panels}}</summary>
     public static string PanelCount(long count) => Catalog.Format(nameof(PanelCount), MessageArgument.Of(count));
@@ -61,12 +256,117 @@ public static partial class CommonText
     /// <summary>{count, plural, =0 {No panels} one {# panel} other {# panels}}</summary>
     public static string PanelCountOrNone(long count) => Catalog.Format(nameof(PanelCountOrNone), MessageArgument.Of(count));
 
+    /// <summary>Password</summary>
+    public static string Password => Catalog.Get(nameof(Password));
+
+    /// <summary>Paste</summary>
+    public static string Paste => Catalog.Get(nameof(Paste));
+
+    /// <summary>Path</summary>
+    public static string Path => Catalog.Get(nameof(Path));
+
+    /// <summary>Port</summary>
+    public static string Port => Catalog.Get(nameof(Port));
+
+    /// <summary>Ready</summary>
+    public static string Ready => Catalog.Get(nameof(Ready));
+
     /// <summary>Refresh</summary>
     public static string Refresh => Catalog.Get(nameof(Refresh));
+
+    /// <summary>Remove</summary>
+    public static string Remove => Catalog.Get(nameof(Remove));
+
+    /// <summary>Rename</summary>
+    public static string Rename => Catalog.Get(nameof(Rename));
+
+    /// <summary>Reset</summary>
+    public static string Reset => Catalog.Get(nameof(Reset));
+
+    /// <summary>Restart</summary>
+    public static string Restart => Catalog.Get(nameof(Restart));
 
     /// <summary>Restart Now</summary>
     public static string RestartNow => Catalog.Get(nameof(RestartNow));
 
     /// <summary>Retry</summary>
     public static string Retry => Catalog.Get(nameof(Retry));
+
+    /// <summary>Run</summary>
+    public static string Run => Catalog.Get(nameof(Run));
+
+    /// <summary>Save</summary>
+    public static string Save => Catalog.Get(nameof(Save));
+
+    /// <summary>Saved</summary>
+    public static string Saved => Catalog.Get(nameof(Saved));
+
+    /// <summary>Saving…</summary>
+    public static string SavingEllipsis => Catalog.Get(nameof(SavingEllipsis));
+
+    /// <summary>Search</summary>
+    public static string Search => Catalog.Get(nameof(Search));
+
+    /// <summary>Select All</summary>
+    public static string SelectAll => Catalog.Get(nameof(SelectAll));
+
+    /// <summary>Settings</summary>
+    public static string Settings => Catalog.Get(nameof(Settings));
+
+    /// <summary>Size</summary>
+    public static string Size => Catalog.Get(nameof(Size));
+
+    /// <summary>Start</summary>
+    public static string Start => Catalog.Get(nameof(Start));
+
+    /// <summary>Status</summary>
+    public static string Status => Catalog.Get(nameof(Status));
+
+    /// <summary>Stop</summary>
+    public static string Stop => Catalog.Get(nameof(Stop));
+
+    /// <summary>Test canceled</summary>
+    public static string TestCanceled => Catalog.Get(nameof(TestCanceled));
+
+    /// <summary>Test failed</summary>
+    public static string TestFailed => Catalog.Get(nameof(TestFailed));
+
+    /// <summary>Try Again</summary>
+    public static string TryAgain => Catalog.Get(nameof(TryAgain));
+
+    /// <summary>Try again.</summary>
+    public static string TryAgainSentence => Catalog.Get(nameof(TryAgainSentence));
+
+    /// <summary>Turn Off</summary>
+    public static string TurnOff => Catalog.Get(nameof(TurnOff));
+
+    /// <summary>Turn On</summary>
+    public static string TurnOn => Catalog.Get(nameof(TurnOn));
+
+    /// <summary>Type</summary>
+    public static string Type => Catalog.Get(nameof(Type));
+
+    /// <summary>Unavailable</summary>
+    public static string Unavailable => Catalog.Get(nameof(Unavailable));
+
+    /// <summary>Undo</summary>
+    public static string Undo => Catalog.Get(nameof(Undo));
+
+    /// <summary>Unknown</summary>
+    public static string Unknown => Catalog.Get(nameof(Unknown));
+
+    /// <summary>Username</summary>
+    public static string Username => Catalog.Get(nameof(Username));
+
+    /// <summary>Validation failed</summary>
+    public static string ValidationFailed => Catalog.Get(nameof(ValidationFailed));
+
+    /// <summary>Value</summary>
+    public static string Value => Catalog.Get(nameof(Value));
+
+    /// <summary>Workspace</summary>
+    public static string Workspace => Catalog.Get(nameof(Workspace));
+
+    /// <summary>Yes</summary>
+    public static string Yes => Catalog.Get(nameof(Yes));
 }

@@ -1,4 +1,5 @@
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
@@ -128,7 +129,7 @@ internal sealed partial class PanelChrome : ContentControl
     public static readonly StyledProperty<string> CloseLabelProperty =
         AvaloniaProperty.Register<PanelChrome, string>(
             nameof(CloseLabel),
-            "Close panel");
+            ShellText.PanelCloseName);
 
     /// <summary>
     /// Whether this panel can be split. Off only where placing a second panel
@@ -272,7 +273,7 @@ internal sealed partial class PanelChrome : ContentControl
         HasAttentionProperty.Changed.AddClassHandler<PanelChrome>(
             (chrome, change) => Avalonia.Automation.AutomationProperties.SetItemStatus(
                 chrome,
-                change.GetNewValue<bool>() ? "Needs attention" : null));
+                change.GetNewValue<bool>() ? CommonText.NeedsAttention : null));
         AffectsArrange<PanelChrome>(MinimumHeaderContentWidthProperty, CanSplitProperty, HasAttentionProperty);
     }
 

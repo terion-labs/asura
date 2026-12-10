@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
@@ -9,16 +10,16 @@ namespace Asura.App.Views;
 internal sealed record SshHostKeyReviewPrompt(SshHostKeyReview Review)
 {
     public string Title => Review.RequiresExplicitReplacement
-        ? "The SSH Host Key Changed"
-        : "Trust This SSH Host Key?";
+        ? ConnectionsText.HostKeyChangedDialogTitle
+        : ConnectionsText.TrustHostKeyDialogTitle;
 
     public string Explanation => Review.RequiresExplicitReplacement
-        ? "The server presented a different identity from the one you previously trusted. This can indicate a rebuilt server, an endpoint change, or an interception attempt."
-        : "This is the first host key Asura has seen for this saved connection.";
+        ? ConnectionsText.HostKeyChangedExplanation
+        : ConnectionsText.HostKeyFirstSeenExplanation;
 
     public string ConfirmLabel => Review.RequiresExplicitReplacement
-        ? "Replace Trusted Key"
-        : "Trust Host Key";
+        ? ConnectionsText.ReplaceTrustedKeyConfirm
+        : ConnectionsText.TrustHostKeyConfirm;
 
     /// <summary>
     /// Replacing a trusted key is the possible-interception case: it is styled

@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -25,12 +26,12 @@ public sealed partial class DatabasePasswordPromptDialog : DialogWindow
         string? description = null)
         : this()
     {
-        Shell.Title = $"{connectionName} Password";
-        AutomationProperties.SetName(PasswordInput, $"{connectionName} password");
+        Shell.Title = DatabaseText.PasswordPromptTitleFor(connectionName);
+        AutomationProperties.SetName(PasswordInput, DatabaseText.PasswordPromptFieldNameFor(connectionName));
         if (canSavePassword)
         {
             PromptDescription.Text =
-                "Use this password for the current session, or save it securely for future connections.";
+                DatabaseText.PasswordPromptSaveBody;
             SavePasswordCheckBox.Content = passwordStoreLabel ?? PlatformTerms.SaveInSecretStore;
             SavePasswordCheckBox.IsVisible = true;
         }

@@ -1170,7 +1170,7 @@ string.Equals(role, "assistant", StringComparison.Ordinal) ? "output_text" : "in
 
             if (!string.Equals(type, "function_call", StringComparison.Ordinal))
             {
-                throw AiProviderClientException.Unsupported("kind of output", type);
+                throw AiProviderClientException.Unsupported("output", type);
             }
 
             var itemId = RequiredIdentifier(item, "id", 256);
@@ -1293,7 +1293,7 @@ string.Equals(role, "assistant", StringComparison.Ordinal) ? "output_text" : "in
             {
                 "max_output_tokens" => AgentProviderStopReason.MaximumTokens,
                 "content_filter" => AgentProviderStopReason.ContentFiltered,
-                _ => throw AiProviderClientException.Unsupported("reason for stopping early", reason),
+                _ => throw AiProviderClientException.Unsupported("stop", reason),
             };
             AppendUsage(response, events);
         }

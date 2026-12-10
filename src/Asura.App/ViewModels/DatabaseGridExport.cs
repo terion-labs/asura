@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -506,8 +507,7 @@ internal static partial class DatabaseGridExport
             if (!names.Add(columns[ordinal].Name))
             {
                 throw new InvalidDataException(
-                    $"JSON export needs unique column names, and “{columns[ordinal].Name}” appears more than once. "
-                    + "Export as CSV instead.");
+                    DatabaseText.JsonExportDuplicateColumn(columns[ordinal].Name));
             }
 
             ordinals[ordinal] = ordinal;
@@ -1290,5 +1290,5 @@ internal static partial class DatabaseGridExport
     }
 
     private static InvalidDataException ClipboardLimitExceeded() => FailureReason.Readable(new InvalidDataException(
-        "The copy is larger than the clipboard can hold. Export the current page to a file instead."));
+        DatabaseText.ClipboardCopyTooLarge));
 }

@@ -186,7 +186,7 @@ public sealed partial class DialogContractTests
             return;
         }
 
-        var markup = File.ReadAllText(Path.Combine(ViewsRoot, dialog));
+        var markup = XamlVocabulary.ReadAllText(Path.Combine(ViewsRoot, dialog));
         var code = CodeBehind(dialog);
         var hasDefault = markup.Contains("IsDefault=\"True\"", StringComparison.Ordinal)
             || code.Contains(".IsDefault = ", StringComparison.Ordinal);
@@ -231,7 +231,7 @@ public sealed partial class DialogContractTests
             return;
         }
 
-        var root = Assert.IsType<XElement>(XDocument.Load(MarkupPath(file)).Root);
+        var root = Assert.IsType<XElement>(XamlVocabulary.Load(MarkupPath(file)).Root);
         Assert.Empty(UnstyledDestructiveButtons(file, root));
     }
 
@@ -244,7 +244,7 @@ public sealed partial class DialogContractTests
     [MemberData(nameof(MarkupFiles))]
     public void Buttons_with_bound_labels_state_their_role(string file)
     {
-        var root = Assert.IsType<XElement>(XDocument.Load(MarkupPath(file)).Root);
+        var root = Assert.IsType<XElement>(XamlVocabulary.Load(MarkupPath(file)).Root);
         var offenders = root.Descendants()
             .Where(element => element.Name.LocalName == "Button")
             .Where(button => Attribute(button, "Content") is { } label
@@ -449,7 +449,7 @@ public sealed partial class DialogContractTests
         .Order(StringComparer.Ordinal);
 
     private static XElement Root(string dialog) =>
-        Assert.IsType<XElement>(XDocument.Load(Path.Combine(ViewsRoot, dialog)).Root);
+        Assert.IsType<XElement>(XamlVocabulary.Load(Path.Combine(ViewsRoot, dialog)).Root);
 
     private static string CodeBehind(string dialog) =>
         File.ReadAllText(Path.Combine(ViewsRoot, dialog + ".cs"));

@@ -12,8 +12,258 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Captured {time}</value>
+    <comment>time is the clock time of the sample</comment>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Last 2 min</value>
+    <comment>Left edge label of a two-minute chart</comment>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Now</value>
+    <comment>Right edge label of a chart: the present moment</comment>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Close Processes panel</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Close Statistics panel</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Collecting resource statistics…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Copy Process ID</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>CPU usage history over the last two minutes</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Normalized across logical processors</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU usage</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Host uptime</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Live · {connection}</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} logical processors</value>
+    <comment>count is the number of logical processors, already formatted, or the word Unavailable</comment>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>The operating system denied monitoring access.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>The monitoring operation was canceled.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>The system snapshot could not be captured.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>The monitoring query is invalid.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>The monitoring session is closed.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>System monitoring is unavailable.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Monitoring stopped</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Across non-loopback interfaces</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Network receive</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Network receive history over the last two minutes</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Network send</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Network send history over the last two minutes</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>No processes</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>No processes match</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Check the spelling, or search by another name or process ID.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>The host reported no processes Asura can read.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>No sample captured</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+    <comment>Column header: process identifier</comment>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, memory {memory}, started {started}.</value>
+    <comment>pid: process ID; name: process name; cpu: spoken percent; memory: size; started: date and time</comment>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, sorted ascending</value>
+    <comment>What a screen reader reads for a process table column header when the table is sorted by it. column: the column title.</comment>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, sorted descending</value>
+    <comment>What a screen reader reads for a process table column header when the table is sorted by it. column: the column title.</comment>
+  </data>
   <data name="ProcessCount" xml:space="preserve">
     <value>{count, plural, one {# process} other {# processes}}</value>
     <comment>How many processes the Processes panel shows. # is the number.</comment>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Process details unavailable</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Filter processes</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Filter by name or PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Process list</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Memory in use by the processes Asura can read</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Process memory</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Process memory history over the last two minutes</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Process refresh failed</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Process refresh status</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura couldn't load the processes on “{connection}”. Check the connection, then try again.</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Processes loading</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Processes panel</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Command lines, users, environments, and open files aren’t shown.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura couldn't start Processes for “{connection}”. Check the connection, then try again.</value>
+    <comment>connection is the connection name; Processes is the panel name</comment>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Processes state</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Processes stopped</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>This panel stopped before its first sample. Open a new Processes panel to start again.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Processes unavailable</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Processes unavailable</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Refresh processes</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Refresh statistics</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Resource details available for all processes</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Resource details available for {observed, number} of {total, number}</value>
+    <comment>observed: processes Asura could read; total: all processes</comment>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Retry process list</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Retry statistics</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Running processes</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>unavailable</value>
+    <comment>Read aloud in place of a missing percentage, mid-sentence</comment>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Stale · retry available</value>
+    <comment>The data shown is old; a retry is possible</comment>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Started</value>
+    <comment>Column header: when the process started</comment>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Starting processes · {connection}…</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Starting statistics · {connection}…</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Statistics loading</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Statistics panel</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura couldn't read statistics from “{connection}”. Check the connection, then try again.</value>
+    <comment>connection is the connection name</comment>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Statistics refresh failed</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Statistics refresh status</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura couldn't start Statistics for “{connection}”. Check the connection, then try again.</value>
+    <comment>connection is the connection name; Statistics is the panel name</comment>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Statistics state</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Statistics stopped</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>This panel stopped before its first sample. Open a new Statistics panel to start again.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Statistics unavailable</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Statistics unavailable</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Waiting for first sample…</value>
   </data>
 </root>

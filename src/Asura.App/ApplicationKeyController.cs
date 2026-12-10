@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -95,7 +96,7 @@ internal sealed class ApplicationKeyController : IDisposable
             && resolution.ShouldHandle)
         {
             ShowTimedHint(
-                "That key isn't bound after the application prefix.",
+                ShellText.KeySequenceUnbound,
                 TimeSpan.FromSeconds(2));
             return;
         }
@@ -136,7 +137,7 @@ internal sealed class ApplicationKeyController : IDisposable
     {
         var cancellationToken = ReplaceHintLifetime();
         _presentation.ShowHint(
-            $"{ShortcutText.Format(prefix.Stroke, HostPlatform.Current)} — waiting for a command · {profileName}");
+            ShellText.KeySequenceWaiting(ShortcutText.Format(prefix.Stroke, HostPlatform.Current), profileName));
         _ = ExpireAsync(prefix.Timeout, replay, cancellationToken);
     }
 
@@ -198,7 +199,7 @@ internal sealed class ApplicationKeyController : IDisposable
         if (!await replay(strokes, _lifetime.Token))
         {
             _presentation.SetError(
-                "Asura couldn't send that shortcut to the panel. Try again.");
+                ShellText.KeySequenceSendFailed);
         }
     }
 

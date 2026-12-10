@@ -6,6 +6,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Input;
 using Asura.Application.Previews;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -31,7 +32,14 @@ public sealed class PreviewToggleViewModel : ObservableObject
         ArgumentNullException.ThrowIfNull(toggle);
         _changed = changed ?? throw new ArgumentNullException(nameof(changed));
         Id = toggle.Id;
-        Label = toggle.Label;
+        // The previewers name the source segment in English; the panel says it
+        // in the person's language. An unknown label is shown as it arrives.
+        (Label, AccessibleName) = toggle.Label switch
+        {
+            "Source" => (FilesText.PreviewSegmentSource, FilesText.PreviewOrSourceName),
+            "Hex" => (FilesText.PreviewSegmentHex, FilesText.PreviewOrHexName),
+            var other => (other, FilesText.PreviewOrOtherName(other.ToLowerInvariant())),
+        };
         _onShowsSource = toggle.OnShowsSource;
         _isOn = toggle.IsOn;
     }
@@ -41,10 +49,10 @@ public sealed class PreviewToggleViewModel : ObservableObject
     /// <summary>The source segment's name: "Source", or "Hex".</summary>
     public string Label { get; }
 
-    public static string PreviewLabel => "Preview";
+    public static string PreviewLabel => FilesText.PreviewSegment;
 
     /// <summary>The control's spoken name, naming both sides.</summary>
-    public string AccessibleName => $"Show preview or {Label.ToLowerInvariant()}";
+    public string AccessibleName { get; }
 
     /// <summary>The underlying switch, in the previewer's own polarity.</summary>
     public bool IsOn
@@ -103,7 +111,7 @@ public sealed class PreviewTableViewModel
         var widths = MeasureColumns(rendering);
         Columns = [.. rendering.Columns
             .Select((name, index) => new PreviewTableColumnViewModel(
-                name.Length == 0 ? $"Column {index + 1}" : name,
+                name.Length == 0 ? FilesText.PreviewTableColumn(index + 1) : name,
                 widths[index]))];
         _rows = [.. rendering.Rows.Select((cells, index) => new PreviewTableRowViewModel(index + 1, cells, widths))];
     }

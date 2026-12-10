@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Automation.Peers;
@@ -32,7 +33,7 @@ internal sealed class SearchField : TextBox
     public SearchField()
     {
         Classes.Add("SearchField");
-        PlaceholderText = "Search";
+        PlaceholderText = CommonText.Search;
         InnerLeftContent = new SymbolIcon
         {
             Symbol = Symbol.Search,
@@ -54,8 +55,8 @@ internal sealed class SearchField : TextBox
                 IconVariant = IconVariant.Filled,
             },
         };
-        AutomationProperties.SetName(_clear, "Clear search");
-        ToolTip.SetTip(_clear, "Clear");
+        AutomationProperties.SetName(_clear, ShellText.SearchFieldClearName);
+        ToolTip.SetTip(_clear, CommonText.Clear);
         _clear.Click += OnClearClick;
         InnerRightContent = _clear;
     }

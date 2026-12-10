@@ -1,11 +1,12 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
 /// <summary>Advisory only: raw interchange values are never rewritten.</summary>
 internal static class DatabaseSpreadsheetRisk
 {
-    public const string Notice = "This data contains formula-like cells or headings. Spreadsheet apps may execute them when pasted or imported. Values are unchanged; review them before opening in a spreadsheet.";
+    public static string Notice => DatabaseText.SpreadsheetRiskNotice;
 
     public static bool ContainsFormula(
         IEnumerable<DatabaseResultCellViewModel> cells,

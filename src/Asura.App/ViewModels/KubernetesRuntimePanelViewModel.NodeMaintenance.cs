@@ -10,7 +10,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
     private KubernetesDrainReview? _drainReview;
     private bool _allowUnmanagedPods;
     private bool _deleteEmptyDirData;
-    private string _nodeStatus = "Preview the exact node operation before confirming.";
+    private string _nodeStatus = KubernetesText.NodeStatusInitial;
     private IReadOnlyList<KubernetesDrainPodRow> _drainPods = [];
     private IReadOnlyList<KubernetesDrainPodRow> _drainResults = [];
     public bool HasNodeMaintenance => _inspection is { Kind: "Node", Reference.Resource: "nodes" }
@@ -49,8 +49,8 @@ public sealed partial class KubernetesRuntimePanelViewModel
 
     /// <summary>The confirm button names the reviewed operation: "Cordon Node", "Drain Node".</summary>
     public string NodeConfirmLabel => _schedulingReview is { } scheduling
-        ? scheduling.Unschedulable ? "Cordon Node" : "Uncordon Node"
-        : _drainReview is not null ? "Drain Node" : "Confirm";
+        ? scheduling.Unschedulable ? KubernetesText.CordonNodeButton : KubernetesText.UncordonNodeButton
+        : _drainReview is not null ? KubernetesText.DrainNodeButton : KubernetesText.ConfirmNodeButton;
 
     /// <summary>
     /// Why Confirm is dimmed, when it is: nothing reviewed yet, or a pod the
@@ -65,25 +65,25 @@ public sealed partial class KubernetesRuntimePanelViewModel
             {
                 // Name only the review that is on offer for this node.
                 return IsNodeCordoned
-                    ? "Review Uncordon or Preview Drain to continue."
-                    : "Review Cordon or Preview Drain to continue.";
+                    ? KubernetesText.NodeHintUncordonOrDrain
+                    : KubernetesText.NodeHintCordonOrDrain;
             }
 
             if (_drainReview is { } review)
             {
                 if (review.Pods.Any(pod => pod.Disposition == KubernetesDrainPodDisposition.BlockEmptyDir))
                 {
-                    return "Allow deletion of emptyDir data to continue.";
+                    return KubernetesText.NodeHintAllowEmptyDir;
                 }
 
                 if (review.Pods.Any(pod => pod.Disposition == KubernetesDrainPodDisposition.BlockUnmanaged))
                 {
-                    return "Allow unmanaged pods to continue.";
+                    return KubernetesText.NodeHintAllowUnmanaged;
                 }
 
                 if (review.ExpiresAt <= DateTimeOffset.UtcNow)
                 {
-                    return "The preview expired. Preview the drain again to continue.";
+                    return KubernetesText.NodeHintPreviewExpired;
                 }
             }
 
@@ -108,7 +108,9 @@ public sealed partial class KubernetesRuntimePanelViewModel
             if (result.Outcome == KubernetesMutationOutcome.DryRun)
             {
                 _schedulingReview = request;
-                NodeStatus = $"{(unschedulable ? "Cordon" : "Uncordon")} {ContextName}/{request.Node.Name}. Server dry run succeeded.";
+                NodeStatus = unschedulable
+                    ? KubernetesText.CordonReviewed($"{ContextName}/{request.Node.Name}")
+                    : KubernetesText.UncordonReviewed($"{ContextName}/{request.Node.Name}");
                 PublishNodeState();
             }
         }
@@ -128,7 +130,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             if (_disposed || _inspection?.Reference != request.Node || request.Options != new KubernetesDrainOptions(AllowUnmanagedPods, DeleteEmptyDirData)) { return; }
             _drainReview = review;
             DrainPods = [.. review.Pods.Select(KubernetesDrainPodRow.FromReview)];
-            NodeStatus = $"Drain {ContextName}/{review.Node.Name}. Preview expires {DateText.FormatTime(review.ExpiresAt)}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.";
+            NodeStatus = KubernetesText.DrainReviewed($"{ContextName}/{review.Node.Name}", DateText.FormatTime(review.ExpiresAt));
             PublishNodeState();
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
@@ -195,7 +197,7 @@ public sealed record KubernetesDrainPodRow(string Pod, string Outcome, StatusTon
     {
         ArgumentNullException.ThrowIfNull(result);
         var outcome = KubernetesDrainText.PodOutcome(result.Outcome);
-        if (KubernetesDrainText.Reason(result.ErrorCode) is { } reason) { outcome = $"{outcome}: {reason}"; }
+        if (KubernetesDrainText.Reason(result.ErrorCode) is { } reason) { outcome = KubernetesText.DrainPodOutcomeWithReason(outcome, reason); }
         return new(result.Pod.Name, outcome, result.Outcome switch
         {
             KubernetesDrainPodOutcome.Deleted or KubernetesDrainPodOutcome.EvictionAccepted => StatusTone.Success,
@@ -216,50 +218,50 @@ internal static class KubernetesDrainText
 {
     public static string Disposition(KubernetesDrainPodDisposition disposition) => disposition switch
     {
-        KubernetesDrainPodDisposition.Evict => "Will be evicted",
-        KubernetesDrainPodDisposition.SkipDaemonSet => "Skipped (daemon set)",
-        KubernetesDrainPodDisposition.SkipMirrorPod => "Skipped (static pod)",
-        KubernetesDrainPodDisposition.SkipCompleted => "Skipped (already finished)",
-        KubernetesDrainPodDisposition.BlockUnmanaged => "Blocked: not managed by a controller",
-        KubernetesDrainPodDisposition.BlockEmptyDir => "Blocked: uses emptyDir data",
-        _ => "Unknown",
+        KubernetesDrainPodDisposition.Evict => KubernetesText.DrainWillEvict,
+        KubernetesDrainPodDisposition.SkipDaemonSet => KubernetesText.DrainSkipDaemonSet,
+        KubernetesDrainPodDisposition.SkipMirrorPod => KubernetesText.DrainSkipStaticPod,
+        KubernetesDrainPodDisposition.SkipCompleted => KubernetesText.DrainSkipCompleted,
+        KubernetesDrainPodDisposition.BlockUnmanaged => KubernetesText.DrainBlockUnmanaged,
+        KubernetesDrainPodDisposition.BlockEmptyDir => KubernetesText.DrainBlockEmptyDir,
+        _ => CommonText.Unknown,
     };
 
     public static string PodOutcome(KubernetesDrainPodOutcome outcome) => outcome switch
     {
-        KubernetesDrainPodOutcome.Deleted => "Evicted",
-        KubernetesDrainPodOutcome.EvictionAccepted => "Eviction accepted",
-        KubernetesDrainPodOutcome.Skipped => "Skipped",
-        KubernetesDrainPodOutcome.Blocked => "Blocked",
-        KubernetesDrainPodOutcome.NotAttempted => "Not evicted",
-        KubernetesDrainPodOutcome.OutcomeUnknown => "Outcome unknown",
-        _ => "Unknown",
+        KubernetesDrainPodOutcome.Deleted => KubernetesText.DrainPodEvicted,
+        KubernetesDrainPodOutcome.EvictionAccepted => KubernetesText.DrainPodEvictionAccepted,
+        KubernetesDrainPodOutcome.Skipped => KubernetesText.DrainPodSkipped,
+        KubernetesDrainPodOutcome.Blocked => KubernetesText.DrainPodBlocked,
+        KubernetesDrainPodOutcome.NotAttempted => KubernetesText.DrainPodNotEvicted,
+        KubernetesDrainPodOutcome.OutcomeUnknown => KubernetesText.DrainPodOutcomeUnknown,
+        _ => CommonText.Unknown,
     };
 
     /// <summary>A session error code in words, or null when there is none.</summary>
     public static string? Reason(string? code) => code switch
     {
         null or "" => null,
-        "pod_disruption_budget_or_rate_limit" => "a disruption budget or rate limit refused the eviction",
-        "pod_remains_on_node" => "still running on the node",
-        "eviction_outcome_unknown" => "the connection ended before the cluster answered",
-        "drain_cancelled_or_timed_out" => "the drain was canceled or timed out",
-        "drain_final_check_unavailable" => "the final check of the node couldn't run",
-        "drain_review_contains_blockers" => "the preview has pods that block the drain",
-        "node_was_uncordoned_during_drain" => "the node was uncordoned during the drain",
-        nameof(KubernetesErrorCode.Forbidden) => "access denied",
-        nameof(KubernetesErrorCode.NotFound) => "no longer exists",
-        nameof(KubernetesErrorCode.Conflict) => "changed on the server",
-        nameof(KubernetesErrorCode.TooManyRequests) => "the cluster is rate limiting requests",
-        nameof(KubernetesErrorCode.ServerUnavailable) or nameof(KubernetesErrorCode.ConnectionFailed) => "the cluster couldn't be reached",
-        _ => "the cluster reported an error",
+        "pod_disruption_budget_or_rate_limit" => KubernetesText.DrainReasonBudget,
+        "pod_remains_on_node" => KubernetesText.DrainReasonStillOnNode,
+        "eviction_outcome_unknown" => KubernetesText.DrainReasonNoAnswer,
+        "drain_cancelled_or_timed_out" => KubernetesText.DrainReasonCanceled,
+        "drain_final_check_unavailable" => KubernetesText.DrainReasonFinalCheck,
+        "drain_review_contains_blockers" => KubernetesText.DrainReasonBlockers,
+        "node_was_uncordoned_during_drain" => KubernetesText.DrainReasonUncordoned,
+        nameof(KubernetesErrorCode.Forbidden) => KubernetesText.DrainReasonForbidden,
+        nameof(KubernetesErrorCode.NotFound) => KubernetesText.DrainReasonNotFound,
+        nameof(KubernetesErrorCode.Conflict) => KubernetesText.DrainReasonConflict,
+        nameof(KubernetesErrorCode.TooManyRequests) => KubernetesText.DrainReasonRateLimited,
+        nameof(KubernetesErrorCode.ServerUnavailable) or nameof(KubernetesErrorCode.ConnectionFailed) => KubernetesText.DrainReasonUnreachable,
+        _ => KubernetesText.DrainReasonOther,
     };
 
     public static string Scheduling(KubernetesMutationOutcome outcome, bool unschedulable) => outcome switch
     {
-        KubernetesMutationOutcome.Applied => unschedulable ? "Node cordoned. New pods won't be scheduled on it." : "Node uncordoned. New pods can be scheduled on it.",
-        KubernetesMutationOutcome.OutcomeUnknown => "Scheduling outcome unknown. Inspect the node before retrying.",
-        _ => "The change wasn't sent. Review it again to retry.",
+        KubernetesMutationOutcome.Applied => unschedulable ? KubernetesText.NodeCordonedResult : KubernetesText.NodeUncordonedResult,
+        KubernetesMutationOutcome.OutcomeUnknown => KubernetesText.SchedulingOutcomeUnknown,
+        _ => KubernetesText.NodeChangeNotSent,
     };
 
     public static string Drain(KubernetesDrainResult result)
@@ -267,18 +269,18 @@ internal static class KubernetesDrainText
         ArgumentNullException.ThrowIfNull(result);
         var summary = result.Outcome switch
         {
-            KubernetesDrainOutcome.Completed => "Drain complete. Every pod was evicted or skipped.",
-            KubernetesDrainOutcome.Partial => "Drain stopped partway. Review each pod below before another operation.",
-            KubernetesDrainOutcome.Blocked => "Drain didn’t start: some pods block it.",
-            KubernetesDrainOutcome.NotDispatched => "Drain didn’t start: the node couldn’t be cordoned.",
-            _ => "Drain outcome unknown. Inspect the node before retrying.",
+            KubernetesDrainOutcome.Completed => KubernetesText.DrainCompleted,
+            KubernetesDrainOutcome.Partial => KubernetesText.DrainPartial,
+            KubernetesDrainOutcome.Blocked => KubernetesText.DrainBlocked,
+            KubernetesDrainOutcome.NotDispatched => KubernetesText.DrainNotDispatched,
+            _ => KubernetesText.DrainOutcomeUnknown,
         };
-        var cordon = result.NodeCordoned switch
+        var text = result.NodeCordoned switch
         {
-            true => " The node is cordoned.",
-            false => " The node isn’t cordoned.",
-            null => string.Empty,
+            true => KubernetesText.DrainSummaryWithCordon(summary, KubernetesText.NodeCordonedNote),
+            false => KubernetesText.DrainSummaryWithCordon(summary, KubernetesText.NodeNotCordonedNote),
+            null => summary,
         };
-        return Reason(result.ErrorCode) is { } reason ? $"{summary}{cordon} Reason: {reason}." : summary + cordon;
+        return Reason(result.ErrorCode) is { } reason ? KubernetesText.DrainResultWithReason(text, reason) : text;
     }
 }

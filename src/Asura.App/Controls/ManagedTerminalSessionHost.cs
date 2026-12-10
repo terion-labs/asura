@@ -4,6 +4,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -117,7 +118,7 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
     private string? _lastNotifiedFailureCode;
     private bool _isLive;
     private string? _initializationError;
-    private string _statusText = "Starting";
+    private string _statusText = TerminalText.StatusStarting;
     private StatusTone _statusTone = StatusTone.Neutral;
     private bool _showFallback;
     private string _statusMessage = string.Empty;
@@ -841,12 +842,12 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
             {
                 _surface.SetInputReady(false);
                 DetachRenderer();
-                SetState(TerminalHostState.Error, "The terminal couldn’t start. Close this panel and open a new terminal.");
+                SetState(TerminalHostState.Error, TerminalText.TerminalStartFailedClose);
                 SessionInitializationFailed?.Invoke(
                     this,
                     new TerminalSessionFailureEventArgs(new SessionFailure(
                         "terminal_managed_renderer_initialization_failed",
-                        "The terminal couldn’t start drawing its text.",
+                        TerminalText.TerminalDrawFailed,
                         Retryable: true)));
             }
 
@@ -985,7 +986,7 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
             }
 
             _pollTimer.Stop();
-            SetState(TerminalHostState.Error, "The terminal stopped responding. Close this panel and open a new terminal.");
+            SetState(TerminalHostState.Error, TerminalText.TerminalNotResponding);
             SecretSafeDiagnostics.WriteTrace("terminal.poll.failed", exception);
         }
         catch (Exception exception)
@@ -997,7 +998,7 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
                 return;
             }
 
-            SetState(TerminalHostState.Error, "The terminal stopped responding. Close this panel and open a new terminal.");
+            SetState(TerminalHostState.Error, TerminalText.TerminalNotResponding);
             SecretSafeDiagnostics.WriteTrace("terminal.poll.failed", exception);
         }
         finally
@@ -1030,10 +1031,10 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
             {
                 var dialog = new ConfirmationDialog(new ConfirmationDialogOptions
                 {
-                    Heading = "Allow Clipboard Write?",
-                    Detail = "The running terminal program wants to replace the text on your clipboard.",
-                    ConfirmLabel = "Allow",
-                    CancelLabel = "Deny",
+                    Heading = TerminalText.ClipboardWriteHeading,
+                    Detail = TerminalText.ClipboardWriteDetail,
+                    ConfirmLabel = TerminalText.ClipboardAllow,
+                    CancelLabel = TerminalText.ClipboardDeny,
                     Intent = ConfirmationIntent.Confirm,
                 });
                 using var registration = cancellationToken.Register(() => Dispatcher.UIThread.Post(() =>
@@ -1463,16 +1464,16 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
             or TerminalHostState.Exited;
         (StatusText, StatusTone, StatusMessage) = state switch
         {
-            TerminalHostState.Waiting => ("Waiting", StatusTone.Neutral, string.Empty),
-            TerminalHostState.Starting => ("Starting", StatusTone.Neutral, detail ?? string.Empty),
-            TerminalHostState.Live => ("Live", StatusTone.Success, string.Empty),
+            TerminalHostState.Waiting => (TerminalText.StatusWaiting, StatusTone.Neutral, string.Empty),
+            TerminalHostState.Starting => (TerminalText.StatusStarting, StatusTone.Neutral, detail ?? string.Empty),
+            TerminalHostState.Live => (TerminalText.StatusLive, StatusTone.Success, string.Empty),
             TerminalHostState.Unavailable =>
-                ("Unavailable", StatusTone.Danger, detail ?? "The terminal isn’t available."),
+                (CommonText.Unavailable, StatusTone.Danger, detail ?? TerminalText.TerminalNotAvailable),
             TerminalHostState.Exited =>
-                ("Exited", StatusTone.Warning, detail ?? "The terminal session ended."),
+                (TerminalText.StatusExited, StatusTone.Warning, detail ?? TerminalText.TerminalSessionEnded),
             TerminalHostState.Error =>
-                ("Error", StatusTone.Danger, detail ?? "The terminal couldn’t start."),
-            TerminalHostState.Stopped => ("Stopped", StatusTone.Neutral, string.Empty),
+                (CommonText.Error, StatusTone.Danger, detail ?? TerminalText.TerminalCouldNotStart),
+            TerminalHostState.Stopped => (TerminalText.StatusStopped, StatusTone.Neutral, string.Empty),
             _ => throw new ArgumentOutOfRangeException(nameof(state), state, null),
         };
     }

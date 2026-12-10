@@ -2,6 +2,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
@@ -53,7 +54,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
 
             if (this.FindControl<Button>("SubmitButton") is { } submit)
             {
-                submit.Content = "Connect";
+                submit.Content = CommonText.Connect;
             }
         }
     }
@@ -125,7 +126,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
         if (ViewModel.Terminal.UsesSystemFolderPicker
             && StorageProvider is { CanPickFolder: true } storage)
         {
-            if (await PickLocalFolderAsync(storage, ViewModel.Terminal.RepositoryPath, "Choose Repository") is { } chosen)
+            if (await PickLocalFolderAsync(storage, ViewModel.Terminal.RepositoryPath, ConnectionsText.ChooseRepositoryPickerTitle) is { } chosen)
             {
                 ViewModel.Terminal.RepositoryPath = chosen;
             }
@@ -146,7 +147,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
         {
             ShowValidationError(
                 exception,
-                "Asura can't browse for a repository with these settings. Check the host and sign-in values, then try again.");
+                ConnectionsText.RepositoryBrowseRefusedFallback);
             return;
         }
 
@@ -204,7 +205,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
         List<FilePickerFileType> types = [];
         if (driver.FileExtensions is { Count: > 0 } extensions)
         {
-            types.Add(new FilePickerFileType($"{driver.DisplayName} Databases")
+            types.Add(new FilePickerFileType(ConnectionsText.DatabaseFileType(driver.DisplayName))
             {
                 Patterns = [.. extensions.Select(extension => "*" + extension)],
             });
@@ -213,7 +214,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
 
         var picked = await storage.OpenFilePickerAsync(new FilePickerOpenOptions
         {
-            Title = $"Choose {driver.DisplayName} Database",
+            Title = ConnectionsText.ChooseDatabaseFilePickerTitle(driver.DisplayName),
             AllowMultiple = false,
             SuggestedStartLocation = start,
             FileTypeFilter = types,
@@ -376,7 +377,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
         {
             ShowValidationError(
                 exception,
-                "Asura can't store a credential for this connection right now. Try again.");
+                ConnectionsText.CredentialStoreUnavailableFallback);
             return;
         }
 
@@ -436,7 +437,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
         {
             ShowValidationError(
                 exception,
-                "Asura can't save the connection with these settings. Check each value, then try again.");
+                ConnectionsText.ConnectionSaveRefusedFallback);
         }
     }
 

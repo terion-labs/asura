@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -69,7 +70,7 @@ public sealed partial class GovernedAgentRuntime
             _snapshot = _snapshot with
             {
                 PendingDesktopAccess = wait.Request,
-                Status = "Waiting for you to let Asura operate other apps…",
+                Status = AgentText.RuntimeWaitingForDesktopAccess,
             };
         }
 

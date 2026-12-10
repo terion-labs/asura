@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Input.Platform;
@@ -14,7 +15,7 @@ namespace Asura.App.Views;
 public sealed partial class MainWindow
 {
     private static readonly FilePickerFileType AgentHistoryFileType = new(
-        "Asura Agent History")
+        AgentText.HistoryFileType)
     {
         Patterns = ["*.json"],
         MimeTypes = ["application/json"],
@@ -354,7 +355,7 @@ public sealed partial class MainWindow
         var selected = await DialogOwnerFor(sender).StorageProvider.SaveFilePickerAsync(
             new FilePickerSaveOptions
             {
-                Title = "Export Agent History",
+                Title = AgentText.ExportHistoryTitle,
                 SuggestedFileName = AgentRunHistoryExportController.SuggestedFileName,
                 DefaultExtension = "json",
                 FileTypeChoices = [AgentHistoryFileType],

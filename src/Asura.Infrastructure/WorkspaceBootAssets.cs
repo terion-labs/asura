@@ -4,6 +4,7 @@ using System.Net.Http;
 using System.Security.Cryptography;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -18,8 +19,7 @@ internal sealed class WorkspaceBootAssets(string descriptorPath, string cacheRoo
     private static readonly string[] Names = ["kernel.bin", "initfs.ext4"];
 
     // The descriptor ships inside the app bundle; only a fresh install restores it.
-    private const string DamagedDescriptor =
-        "Asura's workspace boot settings are damaged. Reinstall Asura, then try again.";
+    private static string DamagedDescriptor => WorkspacesText.IsolationRefusalBootSettingsDamaged;
 
     internal async Task<string> EnsureAsync(
         IProgress<WorkspaceIsolationProgress>? progress,
@@ -38,7 +38,7 @@ internal sealed class WorkspaceBootAssets(string descriptorPath, string cacheRoo
             // A filesystem lock also serializes independent windows/processes. No
             // completion marker can outlive a corrupt or partially written image.
             await using var lease = await cache.LockAsync(cancellationToken).ConfigureAwait(false);
-            progress?.Report(new WorkspaceIsolationProgress("Verifying cached workspace boot images…"));
+            progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressVerifyingCachedBootImages));
             if (await ValidImagesAsync(cache, pins, cancellationToken).ConfigureAwait(false))
             {
                 cache.RequireUnchangedPath();
@@ -60,7 +60,7 @@ internal sealed class WorkspaceBootAssets(string descriptorPath, string cacheRoo
                     client.Timeout = Timeout.InfiniteTimeSpan;
                     using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
                     timeout.CancelAfter(TimeSpan.FromMinutes(15));
-                    progress?.Report(new WorkspaceIsolationProgress("Downloading workspace boot images for first use…"));
+                    progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressDownloadingBootImages));
                     using var response = await client.GetAsync(downloadUri, HttpCompletionOption.ResponseHeadersRead, timeout.Token).ConfigureAwait(false);
                     response.EnsureSuccessStatusCode();
                     await using var source = await response.Content.ReadAsStreamAsync(timeout.Token).ConfigureAwait(false);
@@ -69,10 +69,10 @@ internal sealed class WorkspaceBootAssets(string descriptorPath, string cacheRoo
 
                 if (!await ValidStreamAsync(pending, archivePin, cancellationToken).ConfigureAwait(false))
                 {
-                    throw new WorkspaceEnvironmentRefusalException("The workspace's boot images failed their integrity check after downloading. Try again to download a fresh copy.");
+                    throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootImagesIntegrity);
                 }
 
-                progress?.Report(new WorkspaceIsolationProgress("Installing verified workspace boot images…"));
+                progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressInstallingBootImages));
                 pending.Position = 0;
                 using var archive = new ZipArchive(pending, ZipArchiveMode.Read, leaveOpen: true);
                 if (archive.Entries.Count != Names.Length)
@@ -110,8 +110,7 @@ internal sealed class WorkspaceBootAssets(string descriptorPath, string cacheRoo
         catch (Exception exception) when (exception is HttpRequestException
             || exception is OperationCanceledException && !cancellationToken.IsCancellationRequested)
         {
-            throw new WorkspaceEnvironmentRefusalException("Asura couldn't download the workspace's boot images. Connect to the internet, then try again. "
-                + "Once downloaded, they work offline.", exception);
+            throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootImagesDownloadFailed, exception);
         }
         catch (Exception exception) when (exception is JsonException or KeyNotFoundException or InvalidOperationException or FormatException)
         {
@@ -171,15 +170,14 @@ internal sealed class WorkspaceBootAssets(string descriptorPath, string cacheRoo
             if (percent != lastPercent)
             {
                 progress?.Report(new WorkspaceIsolationProgress(
-                    string.Create(CultureInfo.InvariantCulture,
-                        $"Downloading workspace boot images… {percent}%"),
+                    WorkspacesText.IsolationProgressDownloadingBootImagesPercent(percent.ToString(CultureInfo.InvariantCulture)),
                     Math.Clamp(percent / 100.0, 0, 1)));
                 lastPercent = percent;
             }
         }
         if (total != size)
         {
-            throw new WorkspaceEnvironmentRefusalException("The download of the workspace's boot images was interrupted. Try again to download a fresh copy.");
+            throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalBootImagesDownloadInterrupted);
         }
         await target.FlushAsync(cancellationToken).ConfigureAwait(false);
     }

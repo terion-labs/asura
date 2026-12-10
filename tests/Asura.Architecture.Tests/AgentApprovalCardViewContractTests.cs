@@ -1,4 +1,5 @@
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.Architecture.Tests;
@@ -92,7 +93,8 @@ public sealed class AgentApprovalCardViewContractTests
     {
         var document = LoadComponent();
         var target = Assert.Single(document.Descendants(), element =>
-            AttributeValue(element, "Text") == "{Binding AgentChat.PendingApproval.TargetDisplayTitle, StringFormat={}In {0}}");
+            AttributeValue(element, "Text") == "{Binding AgentChat.PendingApproval.TargetDisplayTitle, Converter={x:Static ac:AgentTextConverters.ApprovalTargetIn}}");
+        Assert.Equal("In Production", AgentText.ApprovalTargetIn("Production"));
         Assert.DoesNotContain(target.Ancestors(), element => element.Name.LocalName == "Expander");
     }
 
@@ -146,7 +148,7 @@ public sealed class AgentApprovalCardViewContractTests
                     StringComparison.Ordinal));
 
     private static XDocument LoadView(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -154,7 +156,7 @@ public sealed class AgentApprovalCardViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadComponent() =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

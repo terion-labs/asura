@@ -3,6 +3,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -66,7 +67,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
             return Fail(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "workspace_anyconnect_configuration_invalid",
-                "The selected connection does not contain a Cisco AnyConnect configuration.",
+                ConnectionsText.NetworkVpnConfigurationMissing("Cisco AnyConnect"),
                 retryable: false);
         }
 
@@ -77,7 +78,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
             return Fail(
                 NetworkConnectionErrorCode.RuntimeMissing,
                 "workspace_anyconnect_raw_runtime_missing",
-                "The isolated Cisco AnyConnect route requires OpenConnect and the bundled workspace network helper on the host.",
+                ConnectionsText.NetworkAnyConnectIsolatedRuntimeMissing,
                 retryable: false);
         }
 
@@ -88,7 +89,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
             return Fail(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "workspace_anyconnect_packet_socket_missing",
-                "The workspace environment does not expose its packet gateway socket.",
+                ConnectionsText.NetworkGatewaySocketMissing,
                 retryable: false);
         }
 
@@ -102,7 +103,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
                     request.Connection.Id,
                     configuration.PasswordSecret,
                     request.TransientPassword,
-                    "Cisco AnyConnect password",
+                    ConnectionsText.NetworkSecretAnyConnectPassword,
                     cancellationToken)
                 .ConfigureAwait(false);
             if (passwordResult is NetworkConnectionResult<byte[]>.Failure passwordFailure)
@@ -125,7 +126,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
                 var resolved = await ResolveSecretAsync(
                         request.Connection.Id,
                         certificateReference,
-                        "Cisco AnyConnect client certificate",
+                        ConnectionsText.NetworkSecretAnyConnectCertificate,
                         cancellationToken)
                     .ConfigureAwait(false);
                 if (resolved is NetworkConnectionResult<byte[]>.Failure certificateFailure)
@@ -197,7 +198,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
 
             arguments.Add(configuration.Gateway.AbsoluteUri);
             progress?.Report(new NetworkConnectionProgress(
-                "Connecting Cisco AnyConnect to the workspace packet route…"));
+                ConnectionsText.NetworkVpnConnectingPacketRouteProgress("Cisco AnyConnect")));
             WorkspaceGatewayProcessStart started;
             try
             {
@@ -215,7 +216,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
                 return Fail(
                     NetworkConnectionErrorCode.Cancelled,
                     "workspace_anyconnect_start_cancelled",
-                    "Connecting Cisco AnyConnect was canceled.",
+                    ConnectionsText.NetworkVpnConnectCanceled("Cisco AnyConnect"),
                     retryable: false);
             }
             catch (IOException exception)
@@ -227,13 +228,13 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
                 {
                     return Fail(NetworkConnectionErrorCode.AuthenticationRejected,
                         "workspace_anyconnect_authentication_rejected",
-                        "Cisco AnyConnect rejected the supplied authentication.", retryable: false);
+                        ConnectionsText.NetworkVpnAuthenticationRejected("Cisco AnyConnect"), retryable: false);
                 }
 
                 return Fail(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "workspace_anyconnect_raw_route_failed",
-                    "Cisco AnyConnect could not establish the workspace packet route.",
+                    ConnectionsText.NetworkVpnPacketRouteFailed("Cisco AnyConnect"),
                     retryable: true);
             }
             finally
@@ -307,7 +308,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
             return Fail<byte[]>(
                 NetworkConnectionErrorCode.Cancelled,
                 "workspace_anyconnect_secret_cancelled",
-                $"Access to the {label} was canceled.",
+                ConnectionsText.NetworkSecretAccessCanceled(label),
                 retryable: false);
         }
 
@@ -316,7 +317,7 @@ internal sealed partial class WorkspaceVpnPacketRouteLauncher :
             return Fail<byte[]>(
                 NetworkConnectionErrorCode.AuthenticationRequired,
                 "workspace_anyconnect_secret_access_required",
-                $"Authentication is required to access the {label}.",
+                ConnectionsText.NetworkSecretAuthenticationRequired(label),
                 failure.Error.Retryable);
         }
 

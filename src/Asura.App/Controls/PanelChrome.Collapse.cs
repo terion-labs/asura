@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
@@ -27,9 +28,9 @@ internal sealed partial class PanelChrome
     private Button? _collapse;
     private Button? _expand;
 
-    public string ExpansionLabel => IsZoomed ? "Restore all panels" : "Expand this panel";
+    public string ExpansionLabel => IsZoomed ? ShellText.PanelRestoreAllName : ShellText.PanelExpandName;
 
-    public string ExpansionMenuHeader => IsZoomed ? "Restore All Panels" : "Expand Panel";
+    public string ExpansionMenuHeader => IsZoomed ? ShellText.PanelRestoreAllMenuItem : ShellText.PanelExpandMenuItem;
 
     public Symbol ExpansionIcon => IsZoomed ? Symbol.ArrowMinimize : Symbol.ArrowExpand;
 
@@ -39,9 +40,9 @@ internal sealed partial class PanelChrome
         if (change.Property == IsZoomedProperty)
         {
             RaisePropertyChanged(ExpansionLabelProperty,
-                change.GetOldValue<bool>() ? "Restore all panels" : "Expand this panel", ExpansionLabel);
+                change.GetOldValue<bool>() ? ShellText.PanelRestoreAllName : ShellText.PanelExpandName, ExpansionLabel);
             RaisePropertyChanged(ExpansionMenuHeaderProperty,
-                change.GetOldValue<bool>() ? "Restore All Panels" : "Expand Panel", ExpansionMenuHeader);
+                change.GetOldValue<bool>() ? ShellText.PanelRestoreAllMenuItem : ShellText.PanelExpandMenuItem, ExpansionMenuHeader);
             RaisePropertyChanged(ExpansionIconProperty,
                 change.GetOldValue<bool>() ? Symbol.ArrowMinimize : Symbol.ArrowExpand, ExpansionIcon);
         }

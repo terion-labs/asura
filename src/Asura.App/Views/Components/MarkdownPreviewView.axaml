@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.MarkdownPreviewView"
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:controls="using:Asura.App.Controls"
     HorizontalContentAlignment="Stretch"
@@ -46,12 +47,12 @@
         x:Name="RenderingState"
         Classes="Muted"
         FontSize="{DynamicResource ShellSecondaryFontSize}"
-        Text="Rendering message…"
+        Text="{x:Static v:FilesText.MarkdownRendering}"
         IsVisible="False"
-        AutomationProperties.Name="Rendering Markdown message" />
+        AutomationProperties.Name="{x:Static v:FilesText.MarkdownRenderingName}" />
     <SelectableTextBlock
         x:Name="PlainTextFallback"
         IsVisible="False"
-        AutomationProperties.Name="Message shown as plain text" />
+        AutomationProperties.Name="{x:Static v:FilesText.MarkdownPlainTextName}" />
   </Grid>
 </UserControl>

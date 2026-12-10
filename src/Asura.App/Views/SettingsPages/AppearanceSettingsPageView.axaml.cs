@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
 using Avalonia.Interactivity;
@@ -140,9 +141,9 @@ public sealed partial class AppearanceSettingsPageView : UserControl
                 nameof(AccentModePicker),
                 theme.Accent.Kind switch
                 {
-                    AccentPreferenceKind.Custom => "Custom",
-                    AccentPreferenceKind.AsuraBronze => "Asura Orange",
-                    _ => "Follow System",
+                    AccentPreferenceKind.Custom => CommonText.Custom,
+                    AccentPreferenceKind.AsuraBronze => SettingsText.AppearanceAsuraOrangeButton,
+                    _ => SettingsText.AppearanceFollowSystemButton,
                 });
 
             ApplicationTextScalePicker.ItemsSource =
@@ -194,13 +195,13 @@ public sealed partial class AppearanceSettingsPageView : UserControl
             ? selectedProfile
             : throw new InvalidOperationException(
                 "The platform-profile selection is unavailable.");
-        var accent = SelectedText(AccentModePicker, nameof(AccentModePicker)) switch
-        {
-            "Custom" => AccentPreference.Custom(
-                RgbColor.Parse(CustomAccentText.Text ?? ThemePreference.BrandAccent.ToString())),
-            "Asura Orange" => AccentPreference.AsuraBronze,
-            _ => AccentPreference.FollowHost,
-        };
+        var accentMode = SelectedText(AccentModePicker, nameof(AccentModePicker));
+        var accent = string.Equals(accentMode, CommonText.Custom, StringComparison.Ordinal)
+            ? AccentPreference.Custom(
+                RgbColor.Parse(CustomAccentText.Text ?? ThemePreference.BrandAccent.ToString()))
+            : string.Equals(accentMode, SettingsText.AppearanceAsuraOrangeButton, StringComparison.Ordinal)
+                ? AccentPreference.AsuraBronze
+                : AccentPreference.FollowHost;
         var textScale =
             ApplicationTextScalePicker.SelectedItem is AppearanceTextScaleOption selectedTextScale
                 ? selectedTextScale.Scale
@@ -420,7 +421,7 @@ public sealed partial class AppearanceSettingsPageView : UserControl
 
     private void UpdateCustomAccentAvailability()
     {
-        var isCustom = string.Equals(SelectedTextOrDefault(AccentModePicker), "Custom", StringComparison.Ordinal);
+        var isCustom = string.Equals(SelectedTextOrDefault(AccentModePicker), CommonText.Custom, StringComparison.Ordinal);
         CustomAccentText.IsEnabled = isCustom;
         CustomAccentPicker.IsEnabled = isCustom;
         CustomAccentEyedropper.IsEnabled = isCustom;

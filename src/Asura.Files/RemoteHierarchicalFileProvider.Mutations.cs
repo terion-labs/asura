@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 public abstract partial class RemoteHierarchicalFileProvider
@@ -16,7 +18,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The configured remote root cannot be created or replaced.");
+                FilesText.RemoteProviderRootCreate);
         }
 
         await using var session = await _sessions.OpenAsync(cancellationToken).ConfigureAwait(false);
@@ -45,7 +47,7 @@ public abstract partial class RemoteHierarchicalFileProvider
                 ? ToFileEntry(request.Location, existing)
                 : Failure<FileEntry>(
                     FileProviderErrorCode.Conflict,
-                    "An item that isn't a folder already exists at the destination.");
+                    FilesText.RemoteProviderNonFolderExists);
         }
 
         await session
@@ -58,7 +60,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.IoFailure,
-                "The remote server did not expose the created folder.");
+                FilesText.RemoteProviderCreatedFolderMissing);
         }
 
         return ToFileEntry(request.Location, created);
@@ -86,21 +88,21 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The configured remote root cannot be renamed or replaced.");
+                FilesText.RemoteProviderRootRename);
         }
 
         if (PathsMayAlias(source.RemotePath, destination.RemotePath))
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.InvalidLocation,
-                "The remote rename source and destination may identify the same entry.");
+                FilesText.RemoteProviderRenameSame);
         }
 
         if (DestinationMayBeDescendant(source, destination))
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.InvalidLocation,
-                "A remote entry cannot be renamed into its own descendant.");
+                FilesText.RemoteProviderRenameIntoDescendant);
         }
 
         await using var session = await _sessions.OpenAsync(cancellationToken).ConfigureAwait(false);
@@ -129,21 +131,21 @@ public abstract partial class RemoteHierarchicalFileProvider
             .ConfigureAwait(false);
         if (sourceEntry is null)
         {
-            return Failure<FileEntry>(FileProviderErrorCode.NotFound, "The remote source was not found.");
+            return Failure<FileEntry>(FileProviderErrorCode.NotFound, FilesText.RemoteProviderSourceNotFound);
         }
 
         if (sourceEntry.Kind == FileEntryKind.Link)
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "A symbolic link cannot be renamed through this provider.");
+                FilesText.RemoteProviderRenameLink);
         }
 
         if (sourceEntry.Kind == FileEntryKind.Other)
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "A special remote entry cannot be renamed through this provider.");
+                FilesText.RemoteProviderRenameSpecial);
         }
 
         var sourceVersionError = CheckLocationVersion(request.Source, sourceEntry);
@@ -168,21 +170,21 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "A symbolic link cannot be replaced by rename.");
+                FilesText.RemoteProviderRenameOverLink);
         }
 
         if (destinationEntry?.Kind == FileEntryKind.Other)
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "A special remote entry cannot be replaced by rename.");
+                FilesText.RemoteProviderRenameOverSpecial);
         }
 
         if (destinationEntry?.Kind == FileEntryKind.Directory)
         {
             return Failure<FileEntry>(
                 FileProviderErrorCode.Conflict,
-                "A remote folder cannot be replaced by rename.");
+                FilesText.RemoteProviderRenameOverFolder);
         }
 
         var backupPath = destinationEntry is null
@@ -224,7 +226,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         return renamed is null
             ? Failure<FileEntry>(
                 FileProviderErrorCode.IoFailure,
-                "The remote server did not expose the renamed entry.")
+                FilesText.RemoteProviderRenamedEntryMissing)
             : ToFileEntry(request.Destination, renamed);
     }
 
@@ -242,7 +244,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The configured remote root cannot be deleted.");
+                FilesText.RemoteProviderRootDelete);
         }
 
         await using var session = await _sessions.OpenAsync(cancellationToken).ConfigureAwait(false);
@@ -267,21 +269,21 @@ public abstract partial class RemoteHierarchicalFileProvider
 
         if (existing is null)
         {
-            return Failure<FileDeleteReceipt>(FileProviderErrorCode.NotFound, "The remote entry was not found.");
+            return Failure<FileDeleteReceipt>(FileProviderErrorCode.NotFound, FilesText.RemoteProviderEntryNotFound);
         }
 
         if (existing.Kind == FileEntryKind.Link)
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "Symbolic-link deletion is not supported by this provider.");
+                FilesText.RemoteProviderDeleteLink);
         }
 
         if (existing.Kind == FileEntryKind.Other)
         {
             return Failure<FileDeleteReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "Special remote entry deletion is not supported by this provider.");
+                FilesText.RemoteProviderDeleteSpecial);
         }
 
         if (existing.Kind == FileEntryKind.Directory)
@@ -302,7 +304,7 @@ public abstract partial class RemoteHierarchicalFileProvider
                 {
                     return Failure<FileDeleteReceipt>(
                         FileProviderErrorCode.DirectoryNotEmpty,
-                        "The remote folder is not empty.");
+                        FilesText.RemoteProviderFolderNotEmpty);
                 }
 
                 await session
@@ -346,7 +348,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.InvalidName,
-                    "The remote server returned an unsafe recursive-delete name.");
+                    FilesText.RemoteProviderRecursiveUnsafeName);
             }
 
             var childPath = ChildRemotePath(directoryPath, child.Name);
@@ -354,14 +356,14 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.LinkNotAllowed,
-                    "Recursive deletion stopped at a symbolic link.");
+                    FilesText.RemoteProviderRecursiveLink);
             }
 
             if (child.Kind == FileEntryKind.Other)
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.Unsupported,
-                    "Recursive deletion stopped at a special remote entry.");
+                    FilesText.RemoteProviderRecursiveSpecial);
             }
 
             if (child.Kind == FileEntryKind.Directory)
@@ -408,14 +410,14 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The configured remote root cannot be transferred or replaced.");
+                FilesText.RemoteProviderTransferRoot);
         }
 
         if (PathsMayAlias(source.RemotePath, destination.RemotePath))
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.InvalidLocation,
-                "The remote transfer source and destination must be different paths.");
+                FilesText.RemoteProviderTransferSame);
         }
 
         await using var transferSessions = await OpenTransferSessionsAsync(
@@ -447,28 +449,28 @@ public abstract partial class RemoteHierarchicalFileProvider
             .ConfigureAwait(false);
         if (sourceEntry is null)
         {
-            return Failure<FileTransferReceipt>(FileProviderErrorCode.NotFound, "The remote source was not found.");
+            return Failure<FileTransferReceipt>(FileProviderErrorCode.NotFound, FilesText.RemoteProviderSourceNotFound);
         }
 
         if (sourceEntry.Kind == FileEntryKind.Directory)
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "Folder transfer is not supported by this provider.");
+                FilesText.RemoteProviderFolderTransfer);
         }
 
         if (sourceEntry.Kind == FileEntryKind.Link)
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "Symbolic links cannot be copied through the file-provider boundary.");
+                FilesText.RemoteProviderCopyLink);
         }
 
         if (sourceEntry.Kind == FileEntryKind.Other)
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "Special remote entries cannot be copied through the file-provider boundary.");
+                FilesText.RemoteProviderCopySpecial);
         }
 
         var sourceVersionError = CheckLocationVersion(request.Source, sourceEntry);
@@ -481,7 +483,7 @@ public abstract partial class RemoteHierarchicalFileProvider
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                $"The {_protocolName} server did not report a bounded source size.");
+                FilesText.RemoteProviderNoSourceSize(_protocolName));
         }
 
         var destinationEntry = await destinationSession
@@ -498,21 +500,21 @@ public abstract partial class RemoteHierarchicalFileProvider
 
         if (destinationEntry?.Kind == FileEntryKind.Directory)
         {
-            return Failure<FileTransferReceipt>(FileProviderErrorCode.IsDirectory, "The destination is a folder.");
+            return Failure<FileTransferReceipt>(FileProviderErrorCode.IsDirectory, FilesText.RemoteProviderDestinationFolder);
         }
 
         if (destinationEntry?.Kind == FileEntryKind.Link)
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.LinkNotAllowed,
-                "A symbolic link cannot be replaced by transfer.");
+                FilesText.RemoteProviderTransferOverLink);
         }
 
         if (destinationEntry?.Kind == FileEntryKind.Other)
         {
             return Failure<FileTransferReceipt>(
                 FileProviderErrorCode.UnsupportedCapability,
-                "A special remote entry cannot be replaced by transfer.");
+                FilesText.RemoteProviderTransferOverSpecial);
         }
 
         var temporaryPath = TemporarySibling(destination);
@@ -551,7 +553,7 @@ public abstract partial class RemoteHierarchicalFileProvider
             {
                 return Failure<FileTransferReceipt>(
                     FileProviderErrorCode.PreconditionFailed,
-                    "The remote source changed before the destination could be committed.");
+                    FilesText.RemoteProviderSourceChanged);
             }
 
             var committed = await CommitTemporaryAsync(
@@ -584,14 +586,14 @@ public abstract partial class RemoteHierarchicalFileProvider
                 {
                     return Failure<FileTransferReceipt>(
                         FileProviderErrorCode.PartialTransfer,
-                        "The destination committed, but the remote source could not be deleted.",
+                        FilesText.RemoteProviderMoveDeleteFailed,
                         exception.Retryable);
                 }
                 catch (OperationCanceledException)
                 {
                     return Failure<FileTransferReceipt>(
                         FileProviderErrorCode.PartialTransfer,
-                        "The destination committed, but deleting the remote source was canceled.");
+                        FilesText.RemoteProviderMoveDeleteCanceled);
                 }
             }
 

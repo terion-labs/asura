@@ -1,5 +1,6 @@
 <Styles
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
@@ -173,7 +174,7 @@
                     <controls:SignalDot
                         Margin="{controls:Inset Right=Xs}"
                         IsVisible="{TemplateBinding HasAttention}"
-                        ToolTip.Tip="This panel has an unread notification" />
+                        ToolTip.Tip="{x:Static v:ShellText.PanelUnreadNotificationTooltip}" />
                     <StackPanel Name="PART_HeaderActions" Orientation="Horizontal">
                       <!-- When the header is short of width these move,
                            whole, behind the "…" button, which lists them in
@@ -181,10 +182,10 @@
                       <StackPanel Name="PART_SecondaryActions" Orientation="Horizontal">
                         <Button
                             Name="PART_Collapse"
-                            AutomationProperties.Name="Collapse this panel"
+                            AutomationProperties.Name="{x:Static v:ShellText.PanelCollapseName}"
                             Classes="IconButton Compact"
-                            ToolTip.Tip="Collapse panel"
-                            controls:PanelChrome.OverflowHeader="Collapse Panel">
+                            ToolTip.Tip="{x:Static v:ShellText.PanelCollapseTooltip}"
+                            controls:PanelChrome.OverflowHeader="{x:Static v:ShellText.PanelCollapseMenuItem}">
                           <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Subtract" />
                         </Button>
                         <Button
@@ -197,38 +198,38 @@
                         </Button>
                         <Button
                             Name="PART_Float"
-                            AutomationProperties.Name="Move this panel to its own window"
+                            AutomationProperties.Name="{x:Static v:ShellText.PanelPopOutName}"
                             Classes="IconButton Compact"
                             IsVisible="{TemplateBinding CanFloat}"
-                            ToolTip.Tip="Move to its own window"
-                            controls:PanelChrome.OverflowHeader="Move to Its Own Window">
+                            ToolTip.Tip="{x:Static v:ShellText.PanelPopOutTooltip}"
+                            controls:PanelChrome.OverflowHeader="{x:Static v:ShellText.PanelPopOutMenuItem}">
                           <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="WindowMultiple" />
                         </Button>
                         <Button
                             Name="PART_Dock"
-                            AutomationProperties.Name="Put this panel back in the workspace"
+                            AutomationProperties.Name="{x:Static v:ShellText.PanelDockBackName}"
                             Classes="IconButton Compact"
                             IsVisible="{TemplateBinding IsFloating}"
-                            ToolTip.Tip="Put back in the workspace"
-                            controls:PanelChrome.OverflowHeader="Put Back in the Workspace">
+                            ToolTip.Tip="{x:Static v:ShellText.PanelDockBackTooltip}"
+                            controls:PanelChrome.OverflowHeader="{x:Static v:ShellText.PanelDockBackMenuItem}">
                           <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="WindowMultipleOff" />
                         </Button>
                         <Button
                             Name="PART_SplitLeftRight"
-                            AutomationProperties.Name="Split this panel left and right"
+                            AutomationProperties.Name="{x:Static v:ShellText.PanelSplitHorizontalName}"
                             Classes="IconButton Compact"
                             IsVisible="{TemplateBinding CanSplit}"
-                            ToolTip.Tip="Split left/right"
-                            controls:PanelChrome.OverflowHeader="Split Left and Right">
+                            ToolTip.Tip="{x:Static v:ShellText.PanelSplitHorizontalTooltip}"
+                            controls:PanelChrome.OverflowHeader="{x:Static v:ShellText.PanelSplitHorizontalMenuItem}">
                           <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="SplitVertical" />
                         </Button>
                         <Button
                             Name="PART_SplitTopBottom"
-                            AutomationProperties.Name="Split this panel top and bottom"
+                            AutomationProperties.Name="{x:Static v:ShellText.PanelSplitVerticalName}"
                             Classes="IconButton Compact"
                             IsVisible="{TemplateBinding CanSplit}"
-                            ToolTip.Tip="Split top/bottom"
-                            controls:PanelChrome.OverflowHeader="Split Top and Bottom">
+                            ToolTip.Tip="{x:Static v:ShellText.PanelSplitVerticalTooltip}"
+                            controls:PanelChrome.OverflowHeader="{x:Static v:ShellText.PanelSplitVerticalMenuItem}">
                           <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="SplitHorizontal" />
                         </Button>
                       </StackPanel>
@@ -237,7 +238,7 @@
                          for. -->
                     <Button Name="PART_Overflow" Classes="IconButton Compact"
                         IsVisible="{TemplateBinding IsHeaderCondensed}"
-                        AutomationProperties.Name="More panel actions" ToolTip.Tip="More panel actions">
+                        AutomationProperties.Name="{x:Static v:ShellText.PanelMoreActions}" ToolTip.Tip="{x:Static v:ShellText.PanelMoreActions}">
                       <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="MoreHorizontal" />
                     </Button>
                     <Button
@@ -415,7 +416,7 @@
                 VerticalAlignment="Bottom"
                 Background="Transparent"
                 Cursor="BottomRightCorner"
-                AutomationProperties.Name="Resize this panel">
+                AutomationProperties.Name="{x:Static v:ShellText.PanelResizeName}">
               <Path
                   Width="10"
                   Height="10"
@@ -601,7 +602,7 @@
                       Background="Transparent"
                       BorderThickness="0"
                       Foreground="{TemplateBinding MarkBrush}"
-                      AutomationProperties.Name="Open this workspace">
+                      AutomationProperties.Name="{x:Static v:ShellText.WorkspaceCardOpenName}">
                     <icons:SymbolIcon
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center"
@@ -625,8 +626,8 @@
                       Background="Transparent" BorderThickness="0"
                       Foreground="{TemplateBinding MarkBrush}"
                       IsVisible="False"
-                      ToolTip.Tip="Save workspace layout"
-                      AutomationProperties.Name="Save workspace layout">
+                      ToolTip.Tip="{x:Static v:ShellText.WorkspaceCardSaveLayout}"
+                      AutomationProperties.Name="{x:Static v:ShellText.WorkspaceCardSaveLayout}">
                     <icons:SymbolIcon Symbol="Save" FontSize="{DynamicResource ShellFontSize13}" />
                   </Button>
                   <Button
@@ -643,8 +644,8 @@
                       BorderThickness="0"
                       Foreground="{TemplateBinding MarkBrush}"
                       IsVisible="False"
-                      ToolTip.Tip="Terminate this workspace and everything running in it"
-                      AutomationProperties.Name="Terminate this workspace">
+                      ToolTip.Tip="{x:Static v:ShellText.WorkspaceCardTerminateTooltip}"
+                      AutomationProperties.Name="{x:Static v:ShellText.WorkspaceCardTerminateName}">
                     <icons:SymbolIcon
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center"
@@ -696,14 +697,14 @@
             <icons:SymbolIcon
                 HorizontalAlignment="Left"
                 VerticalAlignment="Bottom"
-                AutomationProperties.Name="AI agent active in this workspace"
+                AutomationProperties.Name="{x:Static v:ShellText.WorkspaceCardAgentActive}"
                 Classes="PanelAgentActivity"
                 FontSize="{DynamicResource ShellFontSize10}"
                 Foreground="{TemplateBinding AccentBrush}"
                 IsHitTestVisible="False"
                 IsVisible="{TemplateBinding HasAgentActivity}"
                 Symbol="Bot"
-                ToolTip.Tip="AI agent active in this workspace" />
+                ToolTip.Tip="{x:Static v:ShellText.WorkspaceCardAgentActive}" />
             <!-- The badge owns an opaque patch of the tile before drawing the
                  cube. That patch masks the workspace glyph beneath it, so the
                  two line icons never merge into one illegible mark. -->
@@ -715,10 +716,10 @@
                 HorizontalAlignment="Right"
                 VerticalAlignment="Bottom"
                 Background="{TemplateBinding RestingBrush}"
-                AutomationProperties.Name="Workspace isolation enabled"
+                AutomationProperties.Name="{x:Static v:ShellText.WorkspaceCardIsolationEnabled}"
                 IsHitTestVisible="False"
                 IsVisible="{TemplateBinding IsIsolated}"
-                ToolTip.Tip="Workspace isolation enabled">
+                ToolTip.Tip="{x:Static v:ShellText.WorkspaceCardIsolationEnabled}">
               <Panel>
                 <Border
                     Name="PART_IsolationMaskWash"

@@ -9,8 +9,7 @@ namespace Asura.Architecture.Tests;
 
 public sealed class SecretSafeDiagnosticsContractTests
 {
-    private static readonly string RepositoryRoot = Path.GetFullPath(
-        Path.Combine(AppContext.BaseDirectory, "../../../../../"));
+    private static readonly string RepositoryRoot = FindRepositoryRoot();
 
     [Fact]
     public void FirstPartyNormalLogsUseOnlyAuditedClosedSinks()
@@ -76,6 +75,23 @@ public sealed class SecretSafeDiagnosticsContractTests
 
         Assert.Empty(violations);
         Assert.NotEmpty(CompiledDiagnosticSinkRule.FindAuditedSinkCalls(assemblyPath));
+    }
+
+    // Found by its solution file rather than a fixed number of levels up, so
+    // the test holds when the build output lives under --artifacts-path.
+    private static string FindRepositoryRoot()
+    {
+        for (var directory = new DirectoryInfo(AppContext.BaseDirectory);
+             directory is not null;
+             directory = directory.Parent)
+        {
+            if (File.Exists(Path.Combine(directory.FullName, "Asura.slnx")))
+            {
+                return directory.FullName;
+            }
+        }
+
+        throw new DirectoryNotFoundException("Unable to locate the Asura repository root.");
     }
 
     private static IReadOnlyList<string> ProductAssemblyPaths()

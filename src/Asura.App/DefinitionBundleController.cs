@@ -3,6 +3,7 @@ using System.Text.Json.Serialization;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docking;
 
 namespace Asura.App;
@@ -45,7 +46,7 @@ public sealed class DefinitionBundleController
                 .ConfigureAwait(false);
             if (selectedPath is null)
             {
-                return Cancelled<DefinitionBundleExportReceipt>("The export was canceled.");
+                return Cancelled<DefinitionBundleExportReceipt>(ShellText.DefinitionExportCanceled);
             }
 
             var path = NormalizeSelectedPath(selectedPath);
@@ -85,27 +86,27 @@ public sealed class DefinitionBundleController
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            return Cancelled<DefinitionBundleExportReceipt>("The export was canceled.");
+            return Cancelled<DefinitionBundleExportReceipt>(ShellText.DefinitionExportCanceled);
         }
         catch (ArgumentException)
         {
             return Invalid<DefinitionBundleExportReceipt>(
-                "Asura can't save to that location. Choose another file name or folder.");
+                ShellText.DefinitionExportBadLocation);
         }
         catch (JsonException)
         {
             return Invalid<DefinitionBundleExportReceipt>(
-                "Asura couldn't prepare the export. Try again.");
+                ShellText.DefinitionExportPrepareFailed);
         }
         catch (NotSupportedException)
         {
             return Invalid<DefinitionBundleExportReceipt>(
-                "Your setup contains a value Asura can't write to an export file.");
+                ShellText.DefinitionExportUnwritableValue);
         }
         catch (Exception exception) when (IsFileBoundaryFailure(exception))
         {
             return FileFailure<DefinitionBundleExportReceipt>(
-                "Asura couldn't write the export file. Check that you can save to that folder, then try again.");
+                ShellText.DefinitionExportWriteFailed);
         }
     }
 
@@ -120,7 +121,7 @@ public sealed class DefinitionBundleController
                 .ConfigureAwait(false);
             if (selectedPath is null)
             {
-                return Cancelled<DefinitionBundleImportPlan>("The import was canceled.");
+                return Cancelled<DefinitionBundleImportPlan>(ShellText.DefinitionImportCanceled);
             }
 
             var path = NormalizeSelectedPath(selectedPath);
@@ -141,32 +142,32 @@ public sealed class DefinitionBundleController
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            return Cancelled<DefinitionBundleImportPlan>("The import was canceled.");
+            return Cancelled<DefinitionBundleImportPlan>(ShellText.DefinitionImportCanceled);
         }
         catch (ArgumentException)
         {
             return Invalid<DefinitionBundleImportPlan>(
-                "Asura can't open that location. Choose another file.");
+                ShellText.DefinitionImportBadLocation);
         }
         catch (JsonException)
         {
             return Invalid<DefinitionBundleImportPlan>(
-                "The selected file isn't an Asura setup export.");
+                ShellText.DefinitionImportNotAnExport);
         }
         catch (NotSupportedException)
         {
             return Invalid<DefinitionBundleImportPlan>(
-                "The selected file uses a format this version of Asura can't read.");
+                ShellText.DefinitionImportUnknownFormat);
         }
         catch (InvalidDataException)
         {
             return Invalid<DefinitionBundleImportPlan>(
-                "The selected file contains a layout that is too large or damaged.");
+                ShellText.DefinitionImportBadLayout);
         }
         catch (Exception exception) when (IsFileBoundaryFailure(exception))
         {
             return FileFailure<DefinitionBundleImportPlan>(
-                "Asura couldn't read the selected file. Check that it still exists, then try again.");
+                ShellText.DefinitionImportReadFailed);
         }
     }
 
@@ -184,7 +185,7 @@ public sealed class DefinitionBundleController
         if (plan.RequiresExecutionReview && executionApproval?.AppliesTo(plan.Preflight) != true)
         {
             return Invalid<DefinitionBundleImportReceipt>(
-                "Review and approve the commands and connections in this import before importing it.");
+                ShellText.DefinitionImportNeedsReview);
         }
         if (!plan.CanApply)
         {
@@ -204,7 +205,7 @@ public sealed class DefinitionBundleController
         {
             return Failure<DefinitionBundleImportReceipt>(new DefinitionStoreError(
                 DefinitionStoreErrorCode.RevisionConflict,
-                "Close the workspaces this import changes, then import again."));
+                ShellText.DefinitionImportCloseWorkspaces));
         }
 
         DefinitionStoreResult<DefinitionImportResult> committed;
@@ -216,7 +217,7 @@ public sealed class DefinitionBundleController
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             return Cancelled<DefinitionBundleImportReceipt>(
-                "The import was canceled. Nothing was changed.");
+                ShellText.DefinitionImportCanceledUnchanged);
         }
 
         if (!committed.IsSuccess)
@@ -237,13 +238,13 @@ public sealed class DefinitionBundleController
         {
             reloadError = new DefinitionStoreError(
                 DefinitionStoreErrorCode.Cancelled,
-                "Your setup was imported, but Asura couldn't refresh its lists.");
+                ShellText.DefinitionImportRefreshFailed);
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             reloadError = new DefinitionStoreError(
                 DefinitionStoreErrorCode.StorageFailure,
-                "Your setup was imported, but Asura couldn't refresh its lists.");
+                ShellText.DefinitionImportRefreshFailed);
         }
 
         var workspacesRemainUnavailable = reloadError is not null
@@ -258,7 +259,7 @@ public sealed class DefinitionBundleController
                 affectedWorkspaces);
             reloadError = reloadError with
             {
-                Message = $"{reloadError.Message} The imported workspaces open after Asura restarts.",
+                Message = ShellText.DefinitionImportWorkspacesAfterRestart(reloadError.Message),
             };
         }
 

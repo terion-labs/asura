@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Net;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -14,8 +15,8 @@ namespace Asura.Files;
 internal static class RemoteServiceFailureText
 {
     /// <summary>
-    /// Describes an HTTP status from <paramref name="service"/>, such as
-    /// "the WebDAV server", and records the status in diagnostics.
+    /// Describes an HTTP status from <paramref name="service"/>, <c>s3</c> or
+    /// <c>webdav</c>, and records the status in diagnostics.
     /// </summary>
     public static string ForStatus(
         string service,
@@ -27,27 +28,23 @@ internal static class RemoteServiceFailureText
         SecretSafeDiagnosticProjection.WriteTrace(
             string.Create(CultureInfo.InvariantCulture, $"{diagnosticPrefix}.http-{statusNumber}"),
             SecretSafeDiagnosticKind.Unexpected);
-        var subject = Capitalize(service);
         return status switch
         {
-            HttpStatusCode.PreconditionFailed when targetMustNotExist =>
-                $"An item with that name already exists on {service}.",
-            HttpStatusCode.PreconditionFailed =>
-                $"The item changed on {service} after Asura last read it.",
-            HttpStatusCode.BadRequest => $"{subject} didn't accept this location or request.",
-            HttpStatusCode.Unauthorized => $"{subject} didn't accept the sign-in details.",
-            HttpStatusCode.Forbidden => $"{subject} doesn't allow this action for this account.",
-            HttpStatusCode.NotFound => $"The item isn't on {service} anymore.",
-            HttpStatusCode.MethodNotAllowed => $"{subject} doesn't support this action.",
-            HttpStatusCode.Conflict =>
-                $"{subject} couldn't make the change because something else changed at the same time, or a parent folder is missing.",
-            HttpStatusCode.RequestedRangeNotSatisfiable => $"{subject} couldn't return that part of the file.",
-            (HttpStatusCode)423 => $"The item is locked on {service}.",
-            (HttpStatusCode)507 => $"{subject} is out of storage space.",
-            (HttpStatusCode)207 => $"{subject} finished only part of the change.",
-            HttpStatusCode.TooManyRequests => $"{subject} is busy and asked Asura to wait.",
-            >= HttpStatusCode.InternalServerError => $"{subject} had a problem and couldn't complete the request.",
-            _ => $"{subject} couldn't complete the request.",
+            HttpStatusCode.PreconditionFailed when targetMustNotExist => FilesText.RemoteServiceNameExists(service),
+            HttpStatusCode.PreconditionFailed => FilesText.RemoteServiceItemChanged(service),
+            HttpStatusCode.BadRequest => FilesText.RemoteServiceBadRequest(service),
+            HttpStatusCode.Unauthorized => FilesText.RemoteServiceSignInRejected(service),
+            HttpStatusCode.Forbidden => FilesText.RemoteServiceForbidden(service),
+            HttpStatusCode.NotFound => FilesText.RemoteServiceItemGone(service),
+            HttpStatusCode.MethodNotAllowed => FilesText.RemoteServiceUnsupported(service),
+            HttpStatusCode.Conflict => FilesText.RemoteServiceConflict(service),
+            HttpStatusCode.RequestedRangeNotSatisfiable => FilesText.RemoteServiceRangeUnavailable(service),
+            (HttpStatusCode)423 => FilesText.RemoteServiceItemLocked(service),
+            (HttpStatusCode)507 => FilesText.RemoteServiceStorageFull(service),
+            (HttpStatusCode)207 => FilesText.RemoteServicePartial(service),
+            HttpStatusCode.TooManyRequests => FilesText.RemoteServiceBusy(service),
+            >= HttpStatusCode.InternalServerError => FilesText.RemoteServiceServerError(service),
+            _ => FilesText.RemoteServiceFailed(service),
         };
     }
 
@@ -59,17 +56,13 @@ internal static class RemoteServiceFailureText
     {
         ArgumentNullException.ThrowIfNull(exception);
         SecretSafeDiagnosticProjection.WriteTrace($"{diagnosticPrefix}.request-failed", exception);
-        var subject = Capitalize(service);
         return exception switch
         {
-            OperationCanceledException or TimeoutException => $"{subject} didn't respond in time.",
-            EndOfStreamException => $"The connection to {service} closed before the transfer finished.",
-            System.Xml.XmlException => $"{subject} sent a reply Asura couldn't read.",
-            HttpRequestException => $"Asura couldn't reach {service}.",
-            _ => $"The connection to {service} was interrupted.",
+            OperationCanceledException or TimeoutException => FilesText.RemoteServiceTimedOut(service),
+            EndOfStreamException => FilesText.RemoteServiceClosedEarly(service),
+            System.Xml.XmlException => FilesText.RemoteServiceUnreadableReply(service),
+            HttpRequestException => FilesText.RemoteServiceUnreachable(service),
+            _ => FilesText.RemoteServiceInterrupted(service),
         };
     }
-
-    private static string Capitalize(string value) =>
-        value.Length == 0 ? value : char.ToUpperInvariant(value[0]) + value[1..];
 }

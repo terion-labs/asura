@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -17,7 +18,7 @@ public sealed partial class GitRepositoryClient
         ValidateRevision(initialBranch);
         if (!Supports(connection))
         {
-            return Failure<GitRepositoryHandle>(GitErrorCode.Unsupported, "Git panels support local and SSH connections.");
+            return Failure<GitRepositoryHandle>(GitErrorCode.Unsupported, GitText.ClientPanelConnectionUnsupported);
         }
 
         var result = await ExecuteAsync(connection, ["init", "--initial-branch=" + initialBranch, "--", path],
@@ -43,7 +44,7 @@ public sealed partial class GitRepositoryClient
         ArgumentException.ThrowIfNullOrWhiteSpace(executable);
         if (!Supports(connection))
         {
-            return Failure<GitRepositoryHandle>(GitErrorCode.Unsupported, "Git panels support local and SSH connections.");
+            return Failure<GitRepositoryHandle>(GitErrorCode.Unsupported, GitText.ClientPanelConnectionUnsupported);
         }
 
         var result = await ExecuteAsync(connection, ["clone", "--", url, path],
@@ -115,14 +116,14 @@ public sealed partial class GitRepositoryClient
             if (request.Destination is null || request.ExpectedRemoteSha is null)
             {
                 return ValueTask.FromResult<GitResult<GitUnit>>(Failure<GitUnit>(GitErrorCode.CommandFailed,
-                    "A force push requires a destination branch and its reviewed remote commit. Refresh and review the destination first."));
+                    GitText.ClientForcePushNeedsReview));
             }
 
             if (request.Destination.StartsWith("refs/", StringComparison.Ordinal)
                 && !request.Destination.StartsWith("refs/heads/", StringComparison.Ordinal))
             {
                 return ValueTask.FromResult<GitResult<GitUnit>>(Failure<GitUnit>(GitErrorCode.CommandFailed,
-                    "Choose a destination branch for a force push."));
+                    GitText.ClientForcePushNeedsBranch));
             }
 
             var expected = request.ExpectedRemoteSha;

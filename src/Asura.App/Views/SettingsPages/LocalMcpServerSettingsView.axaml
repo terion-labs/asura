@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.SettingsPages.LocalMcpServerSettingsView"
     x:DataType="vm:LocalMcpServerSettingsViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -16,11 +17,11 @@
   <StackPanel Spacing="{DynamicResource ShellSettingsGroupGap}">
       <components:ErrorNoticesView DataContext="{Binding ErrorNotices}" />
     <controls:SettingsGroup
-        Heading="Use Asura from another agent"
-        Description="Let an agent on this computer call Asura's tools over MCP. Workspace permissions and approval prompts still apply."
+        Heading="{x:Static v:AgentText.LocalMcpHeading}"
+        Description="{x:Static v:AgentText.LocalMcpDescription}"
         ControlWidth="380">
       <controls:SettingRow
-          Label="MCP server"
+          Label="{x:Static v:AgentText.LocalMcpServerLabel}"
           Description="{Binding StatusDetail}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <controls:StatusChip
@@ -29,37 +30,37 @@
               Classes.Danger="{Binding HasError}"
               Classes.Notice="{Binding IsBusy}"
               Content="{Binding StatusLabel}"
-              AutomationProperties.Name="Asura MCP server status" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpStatusName}" />
           <ToggleSwitch
               x:Name="EnableServerToggle"
               IsChecked="{Binding Enabled, Mode=OneWay}"
               IsCheckedChanged="OnEnabledChanged"
               IsEnabled="{Binding CanEdit}"
-              AutomationProperties.Name="Enable Asura MCP server" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpToggleName}" />
         </StackPanel>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Port"
-          Description="Listens on this computer only. Changing the port restarts the server.">
+          Label="{x:Static v:CommonText.Port}"
+          Description="{x:Static v:AgentText.LocalMcpPortDescription}">
         <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
           <TextBox
               FontFamily="{DynamicResource ShellDataFontFamily}"
               MaxLength="5"
               Text="{Binding Port}"
               IsEnabled="{Binding CanEdit}"
-              AutomationProperties.Name="Asura MCP server port" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpPortName}" />
           <Button
               Grid.Column="1"
               Classes="SecondaryButton"
               Click="OnApplyClick"
               Content="{Binding ApplyLabel}"
               IsEnabled="{Binding CanEdit}"
-              AutomationProperties.Name="Apply Asura MCP server port or retry" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpApplyPortName}" />
         </Grid>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Server URL"
-          Description="In the agent's MCP settings choose Streamable HTTP and paste this address.">
+          Label="{x:Static v:AgentText.LocalMcpUrlLabel}"
+          Description="{x:Static v:AgentText.LocalMcpUrlDescription}">
         <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
           <!-- Dimmed with the rest of the server's controls while the
                server can't run: an address it isn't listening on is not one
@@ -69,34 +70,34 @@
               IsReadOnly="True"
               IsEnabled="{Binding CanEdit}"
               Text="{Binding Endpoint}"
-              AutomationProperties.Name="Asura MCP server URL" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpUrlName}" />
           <Button
               Grid.Column="1"
               Classes="IconButton"
               Click="OnCopyUrlClick"
               IsEnabled="{Binding CanEdit}"
-              ToolTip.Tip="Copy server URL"
-              AutomationProperties.Name="Copy Asura MCP server URL">
+              ToolTip.Tip="{x:Static v:AgentText.LocalMcpCopyUrlTooltip}"
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpCopyUrlName}">
             <icons:SymbolIcon Symbol="Copy" FontSize="{DynamicResource ShellIconSizeSm}" />
           </Button>
         </Grid>
       </controls:SettingRow>
       <controls:SettingRow
-          Label="Access token"
-          Description="Sent with each request as a bearer token. Replacing it disconnects every connected agent until it uses the new one.">
+          Label="{x:Static v:AgentText.LocalMcpTokenLabel}"
+          Description="{x:Static v:AgentText.LocalMcpTokenDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
           <Button
               Classes="SecondaryButton"
               Click="OnCopyTokenClick"
-              Content="Copy Token"
+              Content="{x:Static v:AgentText.LocalMcpCopyTokenButton}"
               IsEnabled="{Binding CanEdit}"
-              AutomationProperties.Name="Copy Asura MCP authentication token" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpCopyTokenName}" />
           <Button
               Classes="SecondaryButton"
               Click="OnRotateTokenClick"
-              Content="Replace Token"
+              Content="{x:Static v:AgentText.LocalMcpReplaceTokenButton}"
               IsEnabled="{Binding CanEdit}"
-              AutomationProperties.Name="Replace Asura MCP authentication token" />
+              AutomationProperties.Name="{x:Static v:AgentText.LocalMcpReplaceTokenName}" />
         </StackPanel>
       </controls:SettingRow>
     </controls:SettingsGroup>
@@ -106,7 +107,7 @@
           Text="{Binding Message}"
           TextWrapping="Wrap"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Asura MCP server message" />
+          AutomationProperties.Name="{x:Static v:AgentText.LocalMcpMessageName}" />
     </controls:Callout>
   </StackPanel>
 </UserControl>

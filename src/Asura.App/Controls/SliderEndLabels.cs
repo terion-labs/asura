@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -53,6 +54,6 @@ internal sealed class SliderEndLabels : ContentControl
             return;
         }
 
-        AutomationProperties.SetHelpText(slider, $"From {StartLabel} to {EndLabel}");
+        AutomationProperties.SetHelpText(slider, ShellText.SliderRangeHelp(StartLabel, EndLabel));
     }
 }

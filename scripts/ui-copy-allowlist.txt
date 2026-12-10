@@ -10,3 +10,5 @@
 preferences | src/Asura.Agent.Runtime/ProviderConversationCompactor.cs | Preferences | Section heading in a model prompt for conversation compaction; never shown in the UI.
 title-case | src/Asura.App/Views/SettingsView.axaml | container | Apple's container tool is named "container", lowercase, as Apple writes it ("Install Apple container…").
 title-case | src/Asura.App/Views/DesignSystemGalleryWindow.axaml | Run scope · This tab | A chip names a value in place, as status does, rather than a command, so it reads in sentence case like the status chips beside it.
+spelling | src/Asura.Core/Vocabulary/Git.resx | Cancelled | A branch of a select that reproduces the GitErrorCode identifier the Git activity log has always shown for an unlisted failure; it is not prose.
+vocabulary | src/Asura.Core/Vocabulary/Workspaces.resx | database viewer tab creation | An operation phrase in workspace error sentences ("Asura couldn’t finish the database viewer tab creation.") kept word for word from before the vocabulary port; renaming it to the Database panel is a copy change to make on purpose.

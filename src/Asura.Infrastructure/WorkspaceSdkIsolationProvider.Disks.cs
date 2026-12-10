@@ -2,6 +2,7 @@ using System.Net;
 using System.Security.Cryptography;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -74,14 +75,13 @@ public sealed partial class WorkspaceSdkIsolationProvider
                 .ConfigureAwait(false);
             if (prepared.ExitCode != 0 || !File.Exists(pending))
             {
-                throw new WorkspaceEnvironmentRefusalException("Asura couldn't unpack the workspace's image, and the existing workspace disk wasn't changed. "
-                    + "Check the image in the workspace's settings, then try again.");
+                throw new WorkspaceEnvironmentRefusalException(WorkspacesText.IsolationRefusalImageUnpackFailed);
             }
         }
 
         if (request.ImageReference is null or WorkspaceIsolationImages.Default)
         {
-            progress?.Report(new WorkspaceIsolationProgress("Installing the workspace's base tools through the host gateway…"));
+            progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressInstallingBaseTools));
             await BootstrapDiskAsync(request.WorkspaceId, pending, cancellationToken).ConfigureAwait(false);
         }
 
@@ -170,16 +170,14 @@ public sealed partial class WorkspaceSdkIsolationProvider
                     // The package manager's output stays with the inner exception for
                     // debugging; the person sees which step failed and that retrying resumes.
                     throw new WorkspaceEnvironmentRefusalException(
-                        "Asura couldn't install the workspace's base tools. Check your internet connection, then try again. "
-                        + "Asura continues from the disk it already prepared.",
+                        WorkspacesText.IsolationRefusalBaseToolsInstallFailed,
                         new IOException($"Base tools install exited with {installed.ExitCode}. {installed.Diagnostic}"));
                 }
             }
             catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested && routeLifetime.IsCancellationRequested)
             {
                 throw new WorkspaceEnvironmentRefusalException(
-                    "The network connection Asura uses to install the workspace's base tools stopped. Try again. "
-                    + "Asura continues from the disk it already prepared.",
+                    WorkspacesText.IsolationRefusalBaseToolsNetworkStopped,
                     new IOException("The bootstrap host route stopped during package installation. "
                         + $"NIC exit: {ethernetLease.ExitCode}; gateway exit: {hostLease.ExitCode}. "
                         + $"{ethernetLease.Diagnostic} {hostLease.Diagnostic} {runtime.Diagnostic}"));

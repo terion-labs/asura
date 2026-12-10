@@ -1,5 +1,6 @@
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -16,13 +17,13 @@ public sealed class BrowserStartupRecoveryViewModel : ObservableObject, IDisposa
         _dispatcher = dispatcher;
         RetryCommand = new AsyncActionCommand(RetryAsync, () => CanRetry && !_isRetrying);
         recovery?.Changed += OnChanged;
-        ReportError(Message, "Browser startup failed");
+        ReportError(Message, BrowserText.StartupFailedTitle);
     }
 
     public string? Message => _recovery?.Error;
     public bool HasError => Message is not null;
     public bool CanRetry => HasError && _recovery?.CanRetry == true;
-    public string RetryLabel => _isRetrying ? "Retrying…" : _recovery?.RequiresRestart == true ? "Restart Asura" : "Try Again";
+    public string RetryLabel => _isRetrying ? BrowserText.Retrying : _recovery?.RequiresRestart == true ? BrowserText.RestartAsura : CommonText.TryAgain;
     public ICommand RetryCommand { get; }
 
     private async Task RetryAsync()
@@ -56,7 +57,7 @@ public sealed class BrowserStartupRecoveryViewModel : ObservableObject, IDisposa
 
     private void Refresh()
     {
-        ReportError(Message, "Browser startup failed");
+        ReportError(Message, BrowserText.StartupFailedTitle);
         OnPropertyChanged(nameof(Message));
         OnPropertyChanged(nameof(HasError));
         OnPropertyChanged(nameof(CanRetry));

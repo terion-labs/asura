@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -22,63 +23,63 @@ internal static class ShellFailureText
         FailureReason.Refusal(
             "shell.connection-editor.refused",
             exception,
-            "Asura couldn’t finish editing the connection. Check its settings, then try again.");
+            ShellText.FailureConnectionEditor);
 
     /// <summary>Pointing a panel at another connection, or at a new one.</summary>
     public static string PanelConnection(Exception exception) =>
         FailureReason.Refusal(
             "shell.panel-connection.refused",
             exception,
-            "Asura couldn’t switch the panel to that connection. Choose the connection again from the panel’s connection menu.");
+            ShellText.FailurePanelConnection);
 
     /// <summary>A browser panel's back, forward, reload, stop, or address navigation.</summary>
     public static string BrowserNavigation(Exception exception) =>
         FailureReason.Refusal(
             "shell.browser.navigation.refused",
             exception,
-            "The browser couldn’t do that right now. Wait for the page to finish loading, then try again.");
+            ShellText.FailureBrowserNavigation);
 
     /// <summary>Queuing a dropped, uploaded, or edited file transfer.</summary>
     public static string FileTransfer(Exception exception) =>
         FailureReason.Refusal(
             "shell.file-transfer.refused",
             exception,
-            "Asura couldn’t queue the transfer. Check the destination, then try again.");
+            ShellText.FailureFileTransfer);
 
     /// <summary>Opening or saving an AI provider from Settings.</summary>
     public static string AiProviderEditor(Exception exception) =>
         FailureReason.Refusal(
             "shell.ai-provider-editor.refused",
             exception,
-            "Asura couldn’t open or save the AI provider. Try again.");
+            ShellText.FailureAiProviderEditor);
 
     /// <summary>Opening or saving an MCP server from Settings.</summary>
     public static string McpServerEditor(Exception exception) =>
         FailureReason.Refusal(
             "shell.mcp-server-editor.refused",
             exception,
-            "Asura couldn’t open or save the MCP server. Try again.");
+            ShellText.FailureMcpServerEditor);
 
     /// <summary>Opening the saved-screen editor.</summary>
     public static string SavedScreenEditor(Exception exception) =>
         FailureReason.Refusal(
             "shell.saved-screen-editor.refused",
             exception,
-            "Asura couldn’t open the screen. Try again.");
+            ShellText.FailureSavedScreenEditor);
 
     /// <summary>Saving the workspace editor.</summary>
     public static string WorkspaceSave(Exception exception) =>
         FailureReason.Refusal(
             "shell.workspace.save.refused",
             exception,
-            "Asura couldn’t save the workspace. Check its settings, then save again.");
+            ShellText.FailureWorkspaceSave);
 
     /// <summary>A command from a menu, the command palette, or a shortcut.</summary>
     public static string Command(Exception exception) =>
         FailureReason.Refusal(
             "shell-command.refused",
             exception,
-            "Asura couldn’t finish that command. Try again.");
+            ShellText.FailureCommand);
 
     /// <summary>
     /// The session host couldn't close the sessions of a window, tab, or
@@ -91,10 +92,10 @@ internal static class ShellFailureText
         return error.Code switch
         {
             HostErrorCode.DeadlineExceeded =>
-                "A session didn’t close in time, so it’s still open. Try closing it again.",
+                ShellText.CloseFailedDeadline,
             HostErrorCode.ResynchronizationRequired =>
-                "Asura couldn’t confirm that every session closed. Try closing again.",
-            _ => "Asura couldn’t close the sessions, so they’re still open. Try closing them again.",
+                ShellText.CloseFailedUnconfirmed,
+            _ => ShellText.CloseFailedSessions,
         };
     }
 
@@ -116,18 +117,18 @@ internal static class ShellFailureText
             HostErrorCode.RevisionConflict
                 or HostErrorCode.IdempotencyKeyReused
                 or HostErrorCode.ResynchronizationRequired =>
-                "The workspace changed while Asura was working on it. Try again.",
+                ShellText.HostRefusedChangedMeanwhile,
             HostErrorCode.NotFound or HostErrorCode.SessionClosed =>
-                "Part of the workspace is no longer open. Check what’s open, then try again.",
-            HostErrorCode.DeadlineExceeded => "It didn’t finish in time. Try again.",
-            HostErrorCode.Cancelled => "It was canceled.",
+                ShellText.HostRefusedNoLongerOpen,
+            HostErrorCode.DeadlineExceeded => ShellText.HostRefusedDeadline,
+            HostErrorCode.Cancelled => ShellText.HostRefusedCanceled,
             HostErrorCode.LeaseDenied or HostErrorCode.ConfirmationRequired =>
-                "Something else is using that part of the workspace. Try again in a moment.",
+                ShellText.HostRefusedInUse,
             HostErrorCode.InvalidRequest
                 or HostErrorCode.CapabilityNotSupported
                 or HostErrorCode.UnsupportedProtocol =>
-                "The workspace can’t make that change.",
-            _ => "Try again.",
+                ShellText.HostRefusedUnsupported,
+            _ => CommonText.TryAgainSentence,
         };
     }
 
@@ -139,7 +140,7 @@ internal static class ShellFailureText
     public static string SessionCloseFailed(SessionCloseOutcome outcome) => outcome switch
     {
         SessionCloseOutcome.ConfirmationRequired =>
-            "A session still has work running, so it wasn’t closed. Close it again to confirm.",
-        _ => "A session couldn’t be closed, so it’s still open. Try closing it again.",
+            ShellText.SessionCloseNeedsConfirmation,
+        _ => ShellText.SessionCloseFailed,
     };
 }

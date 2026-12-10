@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.DiagnosticsExportView"
     x:DataType="vm:DiagnosticsExportViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls">
@@ -14,16 +15,16 @@
   <StackPanel Spacing="{DynamicResource ShellSettingsGroupGap}">
     <controls:SettingsGroup
         x:Name="DiagnosticsBundleGroup"
-        Heading="Diagnostics bundle"
-        Description="Create a support archive after reviewing what it contains.">
+        Heading="{x:Static v:SettingsText.DiagnosticsDiagnosticsBundleHeading}"
+        Description="{x:Static v:SettingsText.DiagnosticsCreateSupportArchiveAfterDescription}">
       <controls:SettingRow
-          Label="Diagnostic detail"
+          Label="{x:Static v:SettingsText.DiagnosticsDiagnosticDetailLabel}"
           Description="{Binding SelectedRedactionDescription}">
         <ComboBox
             ItemsSource="{Binding RedactionOptions}"
             SelectedItem="{Binding SelectedRedactionOption, Mode=TwoWay}"
             IsEnabled="{Binding CanChooseRedactionLevel}"
-            AutomationProperties.Name="Diagnostics detail and redaction level">
+            AutomationProperties.Name="{x:Static v:SettingsText.DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName}">
           <ComboBox.ItemTemplate>
             <DataTemplate><TextBlock Text="{Binding Name}" /></DataTemplate>
           </ComboBox.ItemTemplate>
@@ -33,9 +34,9 @@
       <controls:Callout
           Tone="Notice"
           Glyph="Shield"
-          Title="Secrets are never included"
+          Title="{x:Static v:SettingsText.DiagnosticsSecretsNeverIncludedTitle}"
           Text="{Binding RedactionAvailabilityMessage}"
-          Footnote="Terminal contents, commands, credentials, environment values, and other secrets are never added to the bundle." />
+          Footnote="{x:Static v:SettingsText.DiagnosticsTerminalContentsCommandsCredentialsFootnote}" />
 
       <Border
           MinHeight="{DynamicResource ShellSettingsRowMinHeight}"
@@ -52,24 +53,24 @@
               VerticalAlignment="Center"
               IsIndeterminate="True"
               IsVisible="{Binding IsExporting}"
-              AutomationProperties.Name="Diagnostics export progress" />
+              AutomationProperties.Name="{x:Static v:SettingsText.DiagnosticsDiagnosticsExportProgressAccessibleName}" />
           <Button
               Grid.Column="2"
               VerticalAlignment="Center"
               Classes="SecondaryButton"
               Click="OnCancelClick"
-              Content="Cancel"
+              Content="{x:Static v:CommonText.Cancel}"
               IsEnabled="{Binding CanCancel}"
               IsVisible="{Binding CanCancel}"
-              AutomationProperties.Name="Cancel diagnostics export" />
+              AutomationProperties.Name="{x:Static v:SettingsText.DiagnosticsCancelDiagnosticsExportAccessibleName}" />
           <Button
               Grid.Column="3"
               VerticalAlignment="Center"
               Classes="PrimaryButton"
               Click="OnExportClick"
-              Content="Create Bundle…"
+              Content="{x:Static v:SettingsText.DiagnosticsCreateBundleButton}"
               IsEnabled="{Binding CanExport}"
-              AutomationProperties.Name="Create diagnostics bundle" />
+              AutomationProperties.Name="{x:Static v:SettingsText.DiagnosticsCreateDiagnosticsBundleAccessibleName}" />
         </Grid>
       </Border>
     </controls:SettingsGroup>
@@ -82,7 +83,7 @@
           AutomationProperties.Name="{Binding StatusAutomationName}" />
     </controls:Callout>
 
-    <controls:SettingsGroup Heading="Last exported bundle" IsVisible="{Binding HasArtifact}">
+    <controls:SettingsGroup Heading="{x:Static v:SettingsText.DiagnosticsLastExportedBundleHeading}" IsVisible="{Binding HasArtifact}">
       <controls:SettingRow
           Label="{Binding ArtifactDisplayName}"
           Description="{Binding ReceiptSummary}">
@@ -91,16 +92,16 @@
               VerticalAlignment="Center"
               Classes="SecondaryButton"
               Click="OnOpenClick"
-              Content="Open"
+              Content="{x:Static v:CommonText.Open}"
               IsEnabled="{Binding CanOpenArtifact}"
-              AutomationProperties.Name="Open last diagnostics bundle" />
+              AutomationProperties.Name="{x:Static v:SettingsText.DiagnosticsOpenLastDiagnosticsBundleAccessibleName}" />
           <Button
               VerticalAlignment="Center"
               Classes="SecondaryButton"
               Click="OnRevealClick"
-              Content="Show in Folder"
+              Content="{x:Static v:SettingsText.DiagnosticsShowFolderButton}"
               IsEnabled="{Binding CanRevealArtifact}"
-              AutomationProperties.Name="Reveal last diagnostics bundle in file manager" />
+              AutomationProperties.Name="{x:Static v:SettingsText.DiagnosticsRevealLastDiagnosticsBundleAccessibleName}" />
         </StackPanel>
       </controls:SettingRow>
       <controls:SettingsGroup.Footer>

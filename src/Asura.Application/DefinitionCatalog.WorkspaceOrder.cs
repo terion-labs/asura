@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -20,7 +21,7 @@ public sealed partial class DefinitionCatalog
                 || ids.Any(id => !current.ContainsKey(id)))
             {
                 return new(DefinitionStoreErrorCode.DependencyConflict,
-                    "The workspace list changed. Try dragging the workspace again.");
+                    WorkspacesText.CatalogWorkspaceOrderChanged);
             }
 
             var writes = new List<DefinitionGraphWrite>();

@@ -12,41 +12,1392 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura couldn’t add the selected file. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Add a filter condition</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Add a condition</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Add Row</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Add a database row from the context menu</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Add a database row</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Add a row</value>
+    <comment>Tooltip of the Add Row button; the keyboard shortcut is appended.</comment>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Apply the database cell editor value</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Apply the table filter</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Catalog extraction stopped after {seconds} seconds.</value>
+    <comment>seconds: a whole number.</comment>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Only the first {loaded} of {total} objects were loaded.</value>
+    <comment>loaded, total: whole numbers.</comment>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>The intrinsic-symbol catalog reached its safe metadata limit.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Intrinsic-symbol extraction stopped after {seconds} seconds.</value>
+    <comment>seconds: a whole number.</comment>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Intrinsic SQL metadata was unavailable for this connection.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>The routine catalog reached its safe parameter-count limit.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>The routine list leaves out “{routine}” because its argument counts contradict its parameters.</value>
+    <comment>routine: the routine's name.</comment>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>The routine list leaves out “{routine}” because its argument-count metadata is invalid.</value>
+    <comment>routine: the routine's name.</comment>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>The routine list leaves out “{routine}” because its argument count exceeds the safety bound.</value>
+    <comment>routine: the routine's name.</comment>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>The routine catalog had no remaining metadata budget.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>The routine catalog reached its safe routine-count limit.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>The routine catalog reached its safe metadata limit.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>The routine list leaves out “{routine}” because its parameter metadata is inconsistent.</value>
+    <comment>routine: the routine's name.</comment>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>The routine catalog reached its safe metadata size limit.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Routine extraction stopped after {seconds} seconds.</value>
+    <comment>seconds: a whole number.</comment>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Routine metadata was unavailable for this connection.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>The catalog reached its safe metadata size limit.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Database cell editor dialog</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Cell Editor</value>
+    <comment>Title of the sheet that edits one cell value.</comment>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Cell editor value for {column}</value>
+    <comment>Accessibility name of the cell editor's text box. {column} is a column name.</comment>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Choose a File for “{column}”</value>
+    <comment>Title of the file dialog that fills a cell from a file. {column} is a column name.</comment>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Choose a column and operator first.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Clear the table filter</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>The copy is larger than the clipboard can hold. Export the current page to a file instead.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>The clipboard doesn’t contain text.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>The clipboard value is larger than 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura couldn’t copy to the clipboard. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Close the database cell editor</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Close Database panel</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Close the row inspector</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Close row inspector</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} needs a value that can't be edited safely here. Edit it with SQL instead.</value>
+    <comment>Validation error. {column} is a column name.</comment>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} doesn't allow NULL.</value>
+    <comment>Validation error. {column} is a column name. NULL is the SQL keyword.</comment>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} requires true or false.</value>
+    <comment>Validation error. {column} is a column name.</comment>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} requires a file value.</value>
+    <comment>Validation error. {column} is a column name.</comment>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} requires a value.</value>
+    <comment>Validation error. {column} is a column name.</comment>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Connection name is required.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Connected to {name}</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Connecting to {name}</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Couldn't connect to {name}</value>
+    <comment>Tooltip of the connection status mark. {name} is the connection's name.</comment>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>No connection</value>
+    <comment>Tooltip of the connection status mark when no connection is chosen.</comment>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura can't read this connection string for {driver}. Check its format, or choose Parameters and fill in the fields instead.</value>
+    <comment>{driver} is a database product name, such as PostgreSQL. Parameters is the name of the other way to enter a connection.</comment>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Connection summary</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Copy Cell Value</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Copy the active database cell value</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Copy All Column Values</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Copy all values in the active database column</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Copy this object's name</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Copy Row</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Copy Row As</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Copy the selected database row as CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Copy the selected database row as an SQL INSERT statement</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Copy an executable INSERT for the active database.</value>
+    <comment>INSERT is the SQL keyword.</comment>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Copying as INSERT needs rows from a single table.</value>
+    <comment>INSERT is the SQL keyword.</comment>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Copy the selected database row as JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Copy the selected database row as</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura couldn’t copy the selected row. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Copy the selected database row</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura couldn’t copy the selected value. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>A column name in the first row of the CSV file is longer than {limit} characters. Shorten it, then import again.</value>
+    <comment>{limit} is the largest name length, written with grouping, such as 4,096.</comment>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>The column “{column}” can't hold text, so it can't be imported from CSV.</value>
+    <comment>{column} is a column name.</comment>
+  </data>
   <data name="CsvDuplicateColumns" xml:space="preserve">
     <value>{count, plural, one {Column names in a CSV file must be unique, but {names} appears more than once. Rename the repeated columns, then import again.} other {Column names in a CSV file must be unique, but {names} appear more than once. Rename the repeated columns, then import again.}}</value>
     <comment>Error when a CSV file repeats a column name. {count} is how many names repeat; {names} lists them in quotation marks.</comment>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>The CSV file is empty. Choose a file whose first row names the columns.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>The CSV file is too large to import. Import a file of up to 16 MB, or split it into smaller files.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>The CSV column “{column}” is filled in by the database, so it can't be imported.</value>
+    <comment>{column} is a column name from the file.</comment>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Every column needs a name in the first row of the CSV file. Add the missing names, then import again.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>The CSV file has no data rows.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>The CSV file has a quotation mark inside an unquoted value, at character {position, number}. Put the value in quotation marks and double the one inside it, then import again.</value>
+    <comment>{position} is the character's position in the file.</comment>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura couldn't read the CSV file. Check that it's comma-separated text with the column names in the first row, then import again.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV row {row, number}: {error}</value>
+    <comment>{row} is the line number in the file; {error} is a sentence saying what is wrong.</comment>
   </data>
   <data name="CsvRowWidthMismatch" xml:space="preserve">
     <value>Row {row, number} of the CSV file has {values, plural, one {# value} other {# values}}, but the header has {columns, plural, one {# column} other {# columns}}. Fix that row, then import again.</value>
     <comment>Error when a CSV row has a different number of values than the header. Each placeholder is a number.</comment>
   </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>The CSV file has text after a closing quotation mark, at character {position, number}. Fix the quoting, then import again.</value>
+    <comment>{position} is the character's position in the file.</comment>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>The import is too large to stage at once. Import fewer rows at a time.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>The import would change more than {limit} cells. Import fewer rows at a time.</value>
+    <comment>{limit} is the largest number of cells, written with grouping, such as 100,000.</comment>
+  </data>
   <data name="CsvTooManyColumns" xml:space="preserve">
     <value>A row of the CSV file has more than {count, plural, one {# column} other {# columns}}. Remove the extra columns, then import again.</value>
     <comment>Error when a CSV row is wider than Asura can import. # is the limit.</comment>
   </data>
-  <data name="FirstRows" xml:space="preserve">
-    <value>{count, plural, one {First # row} other {First # rows}}</value>
-    <comment>The start of a result that shows only its first rows. # is the number.</comment>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>The CSV file has more than {limit} rows. Split it into files of up to that many rows, then import each one.</value>
+    <comment>{limit} is the largest number of rows, written with grouping, such as 5,000.</comment>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>The CSV file ends inside a quoted value. Add the missing closing quotation mark, then import again.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>The CSV column “{column}” isn't in this table.</value>
+    <comment>{column} is a column name from the file.</comment>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Current database</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER Diagram</value>
+    <comment>Tab that shows the entity-relationship diagram of a database.</comment>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Show database Mermaid ER diagram</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Database view</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objects</value>
+    <comment>Tab that lists the tables, views and routines of a database.</comment>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Show database objects</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>A saved database connection needs a connection string.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>An inline database tunnel must be an SSH endpoint.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>A database connection tunnels through a saved connection or its own — not both.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Delete Row</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Delete the selected database row from the context menu</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Delete # Row} other {Delete # Rows}}</value>
+    <comment>Menu item that deletes the selected rows. # is the number of rows.</comment>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Delete the selected database rows</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Delete the selected rows</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>The database diagram changed while the destination was open. Save it again.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura couldn’t copy the diagram. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Copy Source</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Copy the Mermaid ER diagram source</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Copy SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Copy the rendered Mermaid ER diagram SVG</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Fit</value>
+    <comment>Button that zooms the diagram to fit the panel (verb).</comment>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Fit the ER diagram</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Fit the whole diagram</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>The diagram must render before SVG can be exported. Choose Mermaid Markdown to export the complete schema without rendering.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Rendered Mermaid ER diagram</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura couldn’t draw the ER diagram. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why. ER is entity-relationship.</comment>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Save…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura couldn’t save the diagram. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Save the Mermaid ER diagram</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>The diagram stopped responding. Reopen it to draw it again.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>This diagram is too large for the clipboard. Save it to a file to keep the complete diagram.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Zoom into the ER diagram</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Zoom in</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Zoom out of the ER diagram</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Zoom out</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Disconnect</value>
+    <comment>Button (verb).</comment>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Database path</value>
+    <comment>Label of the connection field holding a Firebird database's file path on the server.</comment>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Service</value>
+    <comment>Label of the connection field naming an Oracle service.</comment>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Duplicate Row</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Duplicate the selected database row</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Edit this database connection</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Edit connection…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Only transactional InnoDB tables support safe row editing.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>This primary-key type cannot be parameterized safely.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>A primary key is required for safe row editing.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>This database does not advertise safe row editing.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>The row changed since it was loaded.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Views are read-only.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Connect, then run a statement or pick an object to preview its rows.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Enter a connection string first.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Enter a connection string or URL first.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Enter a statement to run.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>The connection to the database was lost.</value>
+    <comment>Second sentence of an error message, after what failed.</comment>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Database error</value>
+    <comment>Title of the error notice of the Database panel.</comment>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura lost contact with the database before it confirmed the result, so the change may or may not have been made. Reload the data and check it before you try again.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Reconnect, then try again.</value>
+    <comment>Closing sentence of an error message.</comment>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura couldn’t set up a secure connection. Check the connection’s TLS settings, then try again.</value>
+    <comment>Follows the sentence that says what failed.</comment>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>The database said: {reason}</value>
+    <comment>Part of an error message. {reason} is the database server's own text, shown as it arrived.</comment>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura couldn’t reach the database server. Check the host and port and that the server is running, then connect again.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Statements before it may already have run. Check the database before you run it again.</value>
+    <comment>Closing sentence of an error after a script failed part way.</comment>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>The database didn’t answer in time.</value>
+    <comment>Second sentence of an error message, after what failed.</comment>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Check the connection, then try again.</value>
+    <comment>Closing sentence of an error message.</comment>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Expanded cell editor</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Choose a folder to export the page to.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>This location can’t be replaced safely. Choose a folder on this computer so an interrupted export can’t damage an existing file.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Export Page…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>The database page changed while the export destination was open. Start the export again.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Export Page</value>
+    <comment>Title of the save dialog that exports the current page.</comment>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura couldn’t export the page. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Export the current database page</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura can’t export a page as a “{extension}” file. Use a name that ends in .csv or .json.</value>
+    <comment>{extension} is the file name extension the person typed, such as .txt.</comment>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura couldn’t connect to the database.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura couldn’t load the rows.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura couldn’t open the diagram.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura couldn’t open the full value.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>The changes were saved, but Asura couldn’t reload the rows.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura couldn’t run the statement.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura couldn’t save the changes.</value>
+    <comment>First sentence of an error message.</comment>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Database file path is required.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV data</value>
+    <comment>File type name in the open and save dialogs.</comment>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON data</value>
+    <comment>File type name in the save dialog.</comment>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+    <comment>File type name in the save dialog. Mermaid and Markdown are product names.</comment>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG diagram</value>
+    <comment>File type name in the save dialog.</comment>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>The column “{column}” is no longer available.</value>
+    <comment>{column} is a column name.</comment>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Filter column</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Column</value>
+    <comment>Placeholder of the box that picks a table column for a filter condition.</comment>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Include this filter condition</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Include this condition when the filter is applied</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN filters require between 1 and {max} comma-separated values.</value>
+    <comment>{max} is the largest number of values, such as 500. IN is the SQL keyword.</comment>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Filter lists are limited to 64 KiB of text.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>At least</value>
+    <comment>Filter operator in the table filter: greater than or equal.</comment>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>At most</value>
+    <comment>Filter operator in the table filter: less than or equal.</comment>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Contains</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Ends with</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Equals</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Greater than</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>In</value>
+    <comment>Filter operator in the table filter: the value is one of a comma-separated list.</comment>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Is not NULL</value>
+    <comment>Filter operator in the table filter. NULL is the SQL keyword.</comment>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Is NULL</value>
+    <comment>Filter operator in the table filter. NULL is the SQL keyword.</comment>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Less than</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Filter operator</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Doesn't contain</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Doesn't equal</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Not in</value>
+    <comment>Filter operator in the table filter: the value is none of a comma-separated list.</comment>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Starts with</value>
+    <comment>Filter operator in the table filter.</comment>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operator</value>
+    <comment>Placeholder of the box that picks a comparison operator (=, LIKE, …) for a filter condition.</comment>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filter</value>
+    <comment>Check box that turns the table filter on or off.</comment>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Filter value</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Rows can't be imported right now. Try again when the current change finishes.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Import CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Import CSV Rows</value>
+    <comment>Title of the file dialog that picks a CSV file to import.</comment>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura couldn’t import the CSV file. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Import database rows from CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>The database page changed while the CSV file was open. Start the import again.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>The database page changed while the CSV file was being read. Start the import again.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>This imported database panel needs a connection. Its device-local target and credentials weren't imported.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Columns</value>
+    <comment>Column header: the columns an index covers.</comment>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Database object indexes</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Index</value>
+    <comment>Column header: the name of an index.</comment>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predicate or expression</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Status</value>
+    <comment>Column header: whether an index is valid and ready.</comment>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Unique</value>
+    <comment>Column header: whether an index is unique.</comment>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>The value in “{column}” can't be written safely into an INSERT script. Copy the rows another way, such as CSV.</value>
+    <comment>{column} is a column name. INSERT is the SQL keyword.</comment>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Apply {name}</value>
+    <comment>Accessibility name of the apply button beside a field in the row inspector. {name} is a column name.</comment>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Apply (stages the change; Save commits the row)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Copy the row as CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Copy the row as an SQL INSERT statement</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>An executable INSERT for the active database</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Copy the row as JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Copy As</value>
+    <comment>Label of the pull-down button in the row inspector that copies the row in a chosen format (JSON, CSV, SQL INSERT).</comment>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Copy the row in another format</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Copy this row in another format</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Draft value for {name}</value>
+    <comment>Accessibility name of the box that edits a field in the row inspector. {name} is a column name.</comment>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Edit {name}</value>
+    <comment>Accessibility name of the edit button beside a field in the row inspector. {name} is a column name.</comment>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Edit this value</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Revert {name}</value>
+    <comment>Accessibility name of the revert button beside a field in the row inspector. {name} is a column name.</comment>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Revert this edit</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>“{value}” isn't true or false.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>“{value}” isn't a date, such as 2026-10-08.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed. Keep the example's format.</comment>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>“{value}” isn't a duration, such as 01:30:00.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed. Keep the example's format.</comment>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>“{value}” isn't a UUID.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>“{value}” isn't a whole number.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>“{value}” isn't valid JSON.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>“{value}” isn't a number.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>“{value}” isn't a value this column accepts.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>“{value}” isn't a time, such as 14:30:00.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed. Keep the example's format.</comment>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>“{value}” isn't a date and time, such as 2026-10-08 14:30:00.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed. Keep the example's format.</comment>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>“{value}” isn't a date and time with a time zone, such as 2026-10-08 14:30:00+02:00.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed. Keep the example's format.</comment>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>“{value}” isn't a whole number of 0 or more.</value>
+    <comment>Validation error of a cell. {value} is the text the person typed.</comment>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>JSON export needs unique column names, and “{column}” appears more than once. Export as CSV instead.</value>
+    <comment>Error when exporting a result as JSON. column: a column name that appears twice.</comment>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>The workspace’s route is down, and its kill switch is blocking traffic until it’s back. Reconnect the workspace’s network, or turn off its kill switch in Workspace Settings, then try again.</value>
+    <comment>Workspace Settings is the name of a settings window.</comment>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Show the next database page</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Next page</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Check the connection’s settings, then connect again.</value>
+    <comment>Closing sentence of an error message.</comment>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Check the filters and sorting, then try again.</value>
+    <comment>Closing sentence of an error message.</comment>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Your edits are kept. Correct the values, then save again.</value>
+    <comment>Closing sentences of an error message.</comment>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Reload the table to see them.</value>
+    <comment>Closing sentence after “The changes were saved, but Asura couldn’t reload the rows.”</comment>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Your edits are kept. Save again; if it keeps failing, reconnect.</value>
+    <comment>Closing sentences of an error message.</comment>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Try again; if it keeps failing, reconnect.</value>
+    <comment>Closing sentence of an error message.</comment>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>No connection — choose one from the connection menu.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Database object actions</value>
   </data>
   <data name="ObjectCount" xml:space="preserve">
     <value>{count, plural, =0 {No objects} one {# object} other {# objects}}</value>
     <comment>How many tables, views and other objects a database lists. # is the number.</comment>
   </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Filter database objects</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Filter objects</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Resize the database objects list</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Data</value>
+    <comment>Tab that shows the rows of a table.</comment>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Show table data</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indexes</value>
+    <comment>Tab that shows the indexes of a table.</comment>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Show table indexes</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Object view</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Structure</value>
+    <comment>Tab that shows the columns of a table.</comment>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Show table structure</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Choose a database object</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objects</value>
+    <comment>Label of the object picker when no object is chosen.</comment>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Open Cell Editor…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Open the active database cell in the cell editor</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Open in New Panel</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Open this object in a new panel beside this one</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Open in New Tab</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Open this object in a new tab</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Open in Viewer</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Open this database in a Database tab</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Open this database in a full viewer tab</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Open {name}</value>
+    <comment>Accessibility name of a row in the database object list. {name} is a table or view name.</comment>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Open Structure</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Open this object's structure</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle stores empty text as NULL. Enter a value for “{column}”, or set it to NULL.</value>
+    <comment>{column} is a column name. NULL is the SQL keyword.</comment>
+  </data>
   <data name="OtherCount" xml:space="preserve">
     <value>{count, plural, one {# other} other {# others}}</value>
     <comment>The end of a list of names that shows only the first five, such as “id”, “name” and 3 others. # is the number not shown.</comment>
   </data>
-  <data name="RowCount" xml:space="preserve">
-    <value>{count, plural, =0 {No rows} one {# row} other {# rows}}</value>
-    <comment>How many rows a query returned. # is the number.</comment>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Schema</value>
+    <comment>Column header in the list of database objects: the schema an object belongs to.</comment>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>No rows · {elapsed} ms</value>
+    <comment>Result line of an empty table page. {elapsed} is the time in milliseconds.</comment>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Page {page, number}</value>
+    <comment>Pager position while the number of pages is not known. {page} is the page number.</comment>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Database page position</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Page {page, number} of {pages, number}</value>
+    <comment>Pager position. {page} is the page number, {pages} the number of pages.</comment>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Page size must be between 1 and {max}.</value>
+    <comment>{max} is the largest page size, such as 5000.</comment>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Rows {first, number}–{last, number} · {elapsed} ms</value>
+    <comment>Result line of a table page. {first} and {last} are row numbers; {elapsed} is the time in milliseconds.</comment>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {First # row · paging needs a primary key · {elapsed} ms} other {First # rows · paging needs a primary key · {elapsed} ms}}</value>
+    <comment>Result line of a table page that could not be paged. # is the number of rows; {elapsed} is the time in milliseconds.</comment>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Database</value>
+    <comment>The type name of the Database panel, shown where panels are listed.</comment>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Database panel</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>This connection is saved without a password. It is used for this session only.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Cancel the password prompt</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Connect with this password</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Database</value>
+    <comment>Stands in for the connection name in the password dialog title (“Database Password”) when the connection has no name.</comment>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Database password</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>{name} password</value>
+    <comment>Accessibility name of the password box. {name} is the connection's name.</comment>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Use this password for the current session, or save it securely for future connections.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Save the password in {store}</value>
+    <comment>Accessibility name of the check box that saves a database password. store: the name of the system password store, such as Keychain.</comment>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Database Password</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>{name} Password</value>
+    <comment>Title of the dialog that asks for a connection's password. {name} is the connection's name.</comment>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Paste</value>
+    <comment>Menu item that pastes a value from the clipboard into the active cell (verb).</comment>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Paste a database cell value from the clipboard</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura couldn’t paste from the clipboard. {reason}</value>
+    <comment>Error line. {reason} is a sentence saying why.</comment>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Save or revert the pending row changes before changing the connection.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Save or revert the pending row changes before switching databases.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Save or revert the pending row changes before disconnecting.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Save or revert the pending row changes before changing database driver.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Save or revert the pending row changes before leaving this object.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Save or revert the pending row changes before opening another object.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Save or revert the pending row changes before reconnecting.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Save or revert the pending row changes before changing the connection route.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Save or revert the pending row changes before running SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Save or revert the pending row changes first.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Port must be a number between 1 and 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Show the previous database page</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Previous page</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Query results</value>
+    <comment>Title of the result area when no table is selected, after running a statement.</comment>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {No rows · {elapsed} ms} one {# row · {elapsed} ms} other {# rows · {elapsed} ms}}</value>
+    <comment>Result line of a query. # is the number of rows; {elapsed} is the time in milliseconds.</comment>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {First # row (truncated) · {elapsed} ms} other {First # rows (truncated) · {elapsed} ms}}</value>
+    <comment>Result line of a query cut short. # is the number of rows shown; {elapsed} is the time in milliseconds.</comment>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Quick Filter</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} Contains {value}</value>
+    <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} Has prefix {value}</value>
+    <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} Has suffix {value}</value>
+    <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Quick-filter {column} using {filterOperator}</value>
+    <comment>Accessibility name of a quick-filter menu item. {column} is a column name; {filterOperator} is a filter operator label, such as Equals.</comment>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Quick-filter the active database cell</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} doesn't contain a valid filter value.</value>
+    <comment>{column} is a column name.</comment>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} Not contains {value}</value>
+    <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} isn't available for {column}.</value>
+    <comment>{filterOperator} is the internal name of a filter operator, such as Equal; {column} is a column name.</comment>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>This primary-key value can't be edited safely here. Edit it with SQL instead.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>This query result doesn't map exactly to one editable table.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Database read-only reason</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Run a table preview to edit rows.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>This statement result can be copied or exported, but not rerun, filtered, sorted, or edited safely.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Reconnect</value>
+    <comment>Menu item (verb).</comment>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura couldn't restore the database connection. Unlock {store} and try again, or choose the connection again.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura couldn't restore this database connection from {store}. Unlock {store} and try again, or choose the connection again.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Database connection</value>
+    <comment>Heading of a Database panel whose connection is being restored.</comment>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Restoring the database connection from {store}…</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Refresh the current database page</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Remove this filter condition</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Remove this condition</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Revert</value>
+    <comment>Button that discards unsaved edits to table rows (verb).</comment>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Revert unsaved database changes</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Revert unsaved changes</value>
   </data>
   <data name="RowCountPlain" xml:space="preserve">
     <value>{count, plural, one {# row} other {# rows}}</value>
     <comment>How many rows a preview of a table file shows, where zero reads “0 rows”. # is the number.</comment>
   </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# row affected · {elapsed} ms} other {# rows affected · {elapsed} ms}}</value>
+    <comment>Result line after a statement that returns no rows. # is the number of rows; {elapsed} is the time in milliseconds.</comment>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Database rows context menu</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Database rows</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Enter a value from 1 to 5000, then press Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Rows per page:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Database page row limit</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Rows per page, from 1 to 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Run the SQL statement</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Save database changes</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Save changes</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>The row changed in the database. Reload it before saving again.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain. Security &amp; secrets is a Settings section.</comment>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Save ER Diagram</value>
+    <comment>Title of the save dialog for the entity-relationship diagram.</comment>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {Saved # change} other {Saved # changes}}</value>
+    <comment>Result line after saving edited rows. # is the number of changes.</comment>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Select connection</value>
+    <comment>Connection button label when the panel has nothing to connect to yet.</comment>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>The selected file is larger than 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Row {row, number}</value>
+    <comment>Title of the row inspector. {row} is the row's number.</comment>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Row {row, number} · {count, number} selected</value>
+    <comment>Title of the row inspector when several rows are selected. {row} is the number of the active row, {count} how many rows are selected.</comment>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>line {line}</value>
+    <comment>Where a database error is, inside parentheses after the server's text. {line} is a line number.</comment>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>position {position}</value>
+    <comment>Where a database error is, inside parentheses after the server's text. {position} is a character position.</comment>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Set the active database cell to DEFAULT from the context menu</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Empty</value>
+    <comment>Menu item under Set Value that sets the cell to empty text.</comment>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Set the active database cell to empty text</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Choose File…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Set the active database cell from a file</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Set the active database cell to NULL from the context menu</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Set Value</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Set the active database cell value</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>That database connection no longer exists.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>A saved database connection needs a name.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>That database draft was already saved. Reopen it before editing.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Enter a password before saving it.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>An unused database password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain. Settings › Security &amp; Secrets is a place in Settings.</comment>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Show the database's objects</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Show the database overview</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Select a single row to use this.</value>
+    <comment>Tooltip of a menu item that is unavailable while several rows are selected.</comment>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; ascending} descending {{type}; descending} other {{type}; not sorted}}</value>
+    <comment>Accessibility help of a column header. {type} is the column's SQL type name, such as varchar(40). Keep the keys ascending, descending and other.</comment>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Sort database column {column}, ascending} descending {Sort database column {column}, descending} other {Sort database column {column}, not sorted}}</value>
+    <comment>Accessibility name of a column header. {column} is the column name. Keep the keys ascending, descending and other.</comment>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Spreadsheet formula risk</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>This data contains formula-like cells or headings. Spreadsheet apps may execute them when pasted or imported. Values are unchanged; review them before opening in a spreadsheet.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL completion isn’t available.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Server function metadata is unavailable; unverified built-ins are omitted.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Intrinsic-operator metadata is unavailable; unverified bare built-ins are omitted.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Server function metadata is incomplete; unverified built-ins are omitted.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Server metadata covers user-defined routines only; unverified built-ins are omitted.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL statement</value>
+  </data>
   <data name="SqlErrorCount" xml:space="preserve">
     <value>{count, plural, one {# error} other {# errors}}</value>
     <comment>How many errors the SQL editor found, in its gutter tooltip. # is the number.</comment>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL completion and validation are available.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Connect a database to enable SQL completion and validation.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>SQL completion and validation aren't available for this connection. Reconnect to try again.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL completion and validation know {objects, plural, one {# database object} other {# database objects}} and {routines, plural, one {# server routine} other {# server routines}}. {coverage}</value>
+    <comment>{objects} and {routines} are counts. {coverage} is a sentence about missing function metadata, or empty.</comment>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL completion and validation know {objects, plural, one {# database object} other {# database objects}} and {routines, plural, one {# server routine} other {# server routines}} from a limited catalog. {limitation} {coverage}</value>
+    <comment>{objects} and {routines} are counts. {limitation} says why the catalog is limited; {coverage} is a sentence about missing function metadata, or empty.</comment>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Loading the database catalog for SQL completion…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>SQL completion and validation aren't available in this version of Asura.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>SQL completion and validation aren't installed with this copy of Asura.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL completion and validation aren't available.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>SQL completion and validation aren't available for this connection.</value>
+    <comment>Status under the SQL editor when the completion helper can't work with this database.</comment>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL completion and validation couldn't start. Asura will try again shortly.</value>
+    <comment>Status under the SQL editor.</comment>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL completion and validation stopped working. Asura will restart them shortly.</value>
+    <comment>Status under the SQL editor when the completion helper stopped.</comment>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL completion and validation took too long to respond. Asura will try again shortly.</value>
+    <comment>Status under the SQL editor.</comment>
   </data>
   <data name="SqlNoteCount" xml:space="preserve">
     <value>{count, plural, one {# note} other {# notes}}</value>
@@ -55,5 +1406,176 @@
   <data name="SqlWarningCount" xml:space="preserve">
     <value>{count, plural, one {# warning} other {# warnings}}</value>
     <comment>How many warnings the SQL editor found. # is the number.</comment>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Database state</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Connected · # object} other {Connected · # objects}}</value>
+    <comment>Panel status. # is the number of tables, views and routines.</comment>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Not connected</value>
+    <comment>Panel status.</comment>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Working…</value>
+    <comment>Panel status while an operation runs.</comment>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Column</value>
+    <comment>Column header: the name of a table column.</comment>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Default</value>
+    <comment>Column header: the default value of a table column.</comment>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Flags</value>
+    <comment>Column header: extra properties of a table column (identity, generated, …).</comment>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Database object structure</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Key</value>
+    <comment>Column header: the key role of a table column (primary, foreign).</comment>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Nullable</value>
+    <comment>Column header: whether a table column accepts NULL.</comment>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura can't open the SSH tunnel for this test. Check the tunnel's settings, then test again.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura can't test the connection with these settings. Check each value, then test again.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura couldn’t connect to the database. Check the connection’s settings, then test again.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Connected</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>no TLS</value>
+    <comment>One of the facts after a successful test, joined with “ · ”: the connection isn't encrypted.</comment>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>via SSH ({name})</value>
+    <comment>One of the facts after a successful test, joined with “ · ”. {name} is the SSH connection's name.</comment>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura couldn’t open the database file. Check its path and permissions, then test again.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Host key not trusted</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Host key unavailable</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Not tested</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Opening a connection and reading the server's session facts…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>The server refused the connection. Check the username, password, and database, then test again.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Review SSH host key</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>You can save without testing.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura couldn’t set up a secure connection. Check the server’s TLS settings, then test again.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>The server didn’t answer in time. Check the host and port, then test again.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura couldn’t reach the server. Check the host and port and that the server is running, then test again.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Testing connection</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test unavailable</value>
+    <comment>Connection test state.</comment>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Validating connection parameters…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Verify the fingerprint through a trusted channel before connecting.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Total matching database rows</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>The SSH connection chosen for the tunnel no longer exists. Choose another one, then test again.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Custom — this connection only</value>
+    <comment>Tunnel picker option: an SSH tunnel set up only for this connection.</comment>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>The SSH tunnel needs a host.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Missing · {id}</value>
+    <comment>Tunnel picker option for a saved SSH connection that no longer exists. {id} is its identifier.</comment>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>The SSH tunnel has no stored password to test with. Enter its password, save the connection, then test it.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>No tunnel</value>
+    <comment>Tunnel picker option: connect directly, without an SSH tunnel.</comment>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>The SSH tunnel needs a password, or switch it to the SSH agent.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>The tunnel password is stored in {store} when you save. Save the connection, then test it.</value>
+    <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Tunnel port must be a number between 1 and 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} can’t use the connection URL’s {list} parameter. Remove it from the URL, or write the connection as keyword=value pairs instead.</value>
+    <comment>{engine} is a database product name, such as MySQL; {list} is the parameter's name. keyword=value is literal syntax.</comment>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} can’t use one of the connection URL’s parameters. Write the connection as keyword=value pairs instead.</value>
+    <comment>{engine} is a database product name, such as MySQL. keyword=value is literal syntax.</comment>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} can’t use the connection URL’s {list} parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</value>
+    <comment>{engine} is a database product name, such as MySQL; {list} is a list of parameter names, such as “ssl, timeout, and mode”. keyword=value is literal syntax.</comment>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} can’t use the connection URL’s {list}, and others parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</value>
+    <comment>{engine} is a database product name, such as MySQL; {list} is a list of the first few parameter names; more were left out. keyword=value is literal syntax.</comment>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Binary value exceeds the {limit} byte materialization limit.</value>
+    <comment>limit: a whole number of bytes.</comment>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Binary value exceeds the {limit} byte materialization limit ({size} bytes).</value>
+    <comment>limit, size: whole numbers of bytes.</comment>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>There isn't enough memory to open this complete value in the text editor. Export the full value to a file, or free some memory and try again.</value>
   </data>
 </root>

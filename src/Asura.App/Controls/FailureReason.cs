@@ -1,5 +1,6 @@
 using System.Text;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Controls;
 
@@ -91,12 +92,12 @@ internal static class FailureReason
 
         return exception switch
         {
-            DecoderFallbackException => "The file isn’t UTF-8 text.",
-            UnauthorizedAccessException => "Asura doesn’t have permission to use that file. Choose another location, or check the file’s permissions.",
-            FileNotFoundException or DirectoryNotFoundException => "The file or folder no longer exists. Choose it again.",
-            PathTooLongException => "The file’s path is too long. Choose a location with a shorter path.",
-            IOException => "The file couldn’t be read or written. Check that the disk is available, then try again.",
-            _ => "Something unexpected went wrong. Try again.",
+            DecoderFallbackException => ShellText.FailureNotUtf8,
+            UnauthorizedAccessException => ShellText.FailureNoPermission,
+            FileNotFoundException or DirectoryNotFoundException => ShellText.FailureFileGone,
+            PathTooLongException => ShellText.FailurePathTooLong,
+            IOException => ShellText.FailureFileIo,
+            _ => ShellText.FailureUnexpected,
         };
     }
 }

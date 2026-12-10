@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -23,7 +24,7 @@ internal static class PortablePayloadSafety
         ArgumentNullException.ThrowIfNull(payloadJson);
         if (System.Text.Encoding.UTF8.GetByteCount(payloadJson) > MaximumPayloadBytes)
         {
-            error = "An item is too large to import or export.";
+            error = ShellText.DefinitionItemTooLarge;
             return false;
         }
 
@@ -40,13 +41,13 @@ internal static class PortablePayloadSafety
                 });
             if (document.RootElement.ValueKind != JsonValueKind.Object)
             {
-                error = "An item is damaged and can't be read.";
+                error = ShellText.DefinitionItemDamaged;
                 return false;
             }
 
             if (ContainsSecretValueProperty(document.RootElement))
             {
-                error = "An item contains secret data, which Asura never imports or exports.";
+                error = ShellText.DefinitionItemHasSecret;
                 return false;
             }
 
@@ -55,7 +56,7 @@ internal static class PortablePayloadSafety
         }
         catch (JsonException)
         {
-            error = "An item is damaged and can't be read.";
+            error = ShellText.DefinitionItemDamaged;
             return false;
         }
     }

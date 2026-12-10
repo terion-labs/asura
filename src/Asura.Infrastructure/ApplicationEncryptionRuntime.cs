@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Microsoft.Data.Sqlite;
 
 namespace Asura.Infrastructure;
@@ -85,8 +86,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
 
     public string? UnsupportedReason => IsSupported
         ? null
-        : $"Application encryption needs {PlatformTerms.SecretStore}, which isn't available. "
-            + _vault.Availability.Message;
+        : SettingsText.SecurityEncryptionNeedsStore(PlatformTerms.SecretStore, _vault.Availability.Message);
 
     /// <summary>
     /// What startup could not do, when the disk and the keystore disagree —
@@ -159,8 +159,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
         if (databaseState is DatabaseState.Invalid)
         {
             StartupError =
-                "The configuration database is truncated and cannot be opened safely. "
-                + "Your data is kept. Try again or open a separate recovery workspace.";
+                SettingsText.SecurityStartupDatabaseTruncated;
             return;
         }
 
@@ -168,7 +167,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
         {
             if (_vault is PassphraseSecretVault)
             {
-                StartupError = "The local vault configuration database is unexpectedly unencrypted. Restore the encrypted profile to continue.";
+                StartupError = SettingsText.SecurityStartupDatabaseUnencrypted;
             }
             return;
         }
@@ -185,9 +184,8 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
         if (_configPassword is null)
         {
             StartupError = _vault is PassphraseSecretVault
-                ? "The local vault couldn’t read the configuration key. Restore the profile files from a backup."
-                : $"The configuration database is encrypted, but its key isn't in {PlatformTerms.SecretStore}. "
-                + "Your data is kept. Try again, or open a separate recovery workspace.";
+                ? SettingsText.SecurityStartupConfigKeyUnreadable
+                : SettingsText.SecurityStartupConfigKeyMissing(PlatformTerms.SecretStore);
             return;
         }
 
@@ -197,7 +195,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
         {
             if (_vault is PassphraseSecretVault)
             {
-                StartupError = "The local vault couldn’t read the cache key. Restore the profile files from a backup.";
+                StartupError = SettingsText.SecurityStartupCacheKeyUnreadable;
                 return;
             }
 
@@ -219,13 +217,12 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
     {
         if (!enabled && _vault is PassphraseSecretVault)
         {
-            return "Application encryption is required for a local vault.";
+            return SettingsText.SecurityEncryptionRequiredForVault;
         }
 
         if (_rekeyOutcomeUncertain)
         {
-            return "The previous encryption change could not be verified. Restart Asura "
-                + "so the database and retained keys can be reconciled safely.";
+            return SettingsText.SecurityEncryptionUnverified;
         }
 
         if (enabled == _enabled)
@@ -254,8 +251,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
             : null;
         if (protectedBackupsExist && retainedConfigKey is null)
         {
-            return "Encrypted migration backups exist, but their recovery key is missing from "
-                + $"{PlatformTerms.SecretStore}. Restore that key before turning on application encryption.";
+            return SettingsText.SecurityBackupKeyMissing(PlatformTerms.SecretStore);
         }
 
         var configKey = retainedConfigKey ?? NewKey();
@@ -283,9 +279,9 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
                 .ConfigureAwait(false);
             if (_vault is PassphraseSecretVault)
             {
-                return "Asura couldn’t save the encryption keys. Check that the profile directory is writable and try again.";
+                return SettingsText.SecurityKeysNotSaved;
             }
-            return $"{PlatformTerms.SecretStore} didn't accept the encryption keys. Check that it is unlocked, then try again.";
+            return SettingsText.SecurityKeysNotAccepted(PlatformTerms.SecretStore);
         }
 
         var rekeyDispatched = false;
@@ -326,8 +322,8 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
 
             SecretSafeDiagnosticProjection.WriteTrace("application-encryption.encrypt.failed", exception);
             return rekeyDispatched
-                ? "Asura couldn't encrypt its settings database, so it kept its keys. Restart Asura so it can check which key the database uses."
-                : "Asura couldn't encrypt its settings database. Nothing was changed. Try again.";
+                ? SettingsText.SecurityEncryptFailedKeptKeys
+                : SettingsText.SecurityEncryptFailed;
         }
 
         _configPassword = configKey;
@@ -403,7 +399,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
     {
         if (_configPassword is null)
         {
-            return "The configuration database key is not available.";
+            return SettingsText.SecurityConfigKeyUnavailable;
         }
 
         // Cache data is disposable, but migration backups are not. Retire the
@@ -414,8 +410,7 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
             && !await EnsureConfigKeyStoredAsync(_configPassword, cancellationToken)
                 .ConfigureAwait(false))
         {
-            return "Encrypted migration backups still depend on the active configuration key, "
-                + $"and {PlatformTerms.SecretStore} didn't keep it. Check that it is unlocked, then try again.";
+            return SettingsText.SecurityBackupKeyNotKept(PlatformTerms.SecretStore);
         }
 
         var rekeyDispatched = false;
@@ -447,8 +442,8 @@ public sealed class ApplicationEncryptionRuntime : IApplicationEncryption, IDisp
 
             SecretSafeDiagnosticProjection.WriteTrace("application-encryption.decrypt.failed", exception);
             return rekeyDispatched
-                ? "Asura couldn't decrypt its settings database, so it kept its keys. Restart Asura so it can check which key the database uses."
-                : "Asura couldn't decrypt its settings database. Nothing was changed. Try again.";
+                ? SettingsText.SecurityDecryptFailedKeptKeys
+                : SettingsText.SecurityDecryptFailed;
         }
 
         _configPassword = null;

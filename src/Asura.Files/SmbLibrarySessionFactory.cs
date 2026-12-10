@@ -2,6 +2,7 @@ using System.Net.Sockets;
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using SMBLibrary;
 using SMBLibrary.Client;
 using SmbFileAttributes = SMBLibrary.FileAttributes;
@@ -42,7 +43,7 @@ internal sealed class SmbLibrarySessionFactory(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.AuthenticationFailed,
-                "Asura couldn't get the sign-in details for this SMB connection.");
+                FilesText.SmbSessionCredentialUnavailable);
         }
 
         cancellationToken.ThrowIfCancellationRequested();
@@ -98,7 +99,7 @@ internal sealed class SmbLibrarySessionFactory(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.Transient,
-                "Asura couldn't reach the SMB server.",
+                FilesText.SmbSessionUnreachable,
                 retryable: true);
         }
 
@@ -138,7 +139,7 @@ internal sealed class SmbLibrarySessionFactory(
                 ? new OperationCanceledException(cancellationToken)
                 : new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.AuthenticationFailed,
-                    "Asura couldn't get the sign-in details for this SMB connection.");
+                    FilesText.SmbSessionCredentialUnavailable);
         }
 
         using var material = ((SecretVaultResult<SecretMaterial>.Success)result).Value;
@@ -155,7 +156,7 @@ internal sealed class SmbLibrarySessionFactory(
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.InvalidConfiguration,
-                    "The SMB password must be stored as valid UTF-8 text.");
+                    FilesText.SmbSessionPasswordEncoding);
             }
 
             return new ResolvedSmbCredential(password.Domain, password.Username, decoded);
@@ -189,7 +190,7 @@ internal sealed class SmbLibrarySessionFactory(
             or NTStatus.STATUS_PASSWORD_MUST_CHANGE
             or NTStatus.STATUS_ACCOUNT_LOCKED_OUT => new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.AuthenticationFailed,
-                "The SMB server rejected authentication."),
+                FilesText.SmbSessionAuthenticationRejected),
         _ => SmbLibrarySession.MapStatus(status, "authenticate to the SMB server"),
     };
 
@@ -197,15 +198,15 @@ internal sealed class SmbLibrarySessionFactory(
     {
         SocketException => new RemoteFileSessionException(
             RemoteFileSessionErrorCode.Transient,
-            "The SMB network connection failed.",
+            FilesText.SmbSessionNetworkFailed,
             retryable: true),
         IOException => new RemoteFileSessionException(
             RemoteFileSessionErrorCode.Transient,
-            "The SMB transport failed.",
+            FilesText.SmbSessionTransportFailed,
             retryable: true),
         _ => new RemoteFileSessionException(
             RemoteFileSessionErrorCode.IoFailure,
-            "The SMB adapter failed to open a session."),
+            FilesText.SmbSessionOpenFailed),
     };
 
     private static void AbortClient(SMB2Client client)
@@ -321,7 +322,7 @@ internal sealed class SmbLibrarySession(
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.IoFailure,
-                        "The SMB server returned unsupported metadata.");
+                        FilesText.SmbSessionUnsupportedMetadata);
                 }
 
                 status = fileStore.GetFileInformation(
@@ -333,7 +334,7 @@ internal sealed class SmbLibrarySession(
                 {
                     throw new RemoteFileSessionException(
                         RemoteFileSessionErrorCode.IoFailure,
-                        "The SMB server returned an unsupported entry identity.");
+                        FilesText.SmbSessionUnsupportedIdentity);
                 }
 
                 var name = string.Equals(path, "/", StringComparison.Ordinal) ? string.Empty : path[(path.LastIndexOf('/') + 1)..];
@@ -512,7 +513,7 @@ internal sealed class SmbLibrarySession(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.InvalidName,
-                "The SMB path is invalid.");
+                FilesText.SmbSessionPathInvalid);
         }
 
         var components = remotePath.Split('/', StringSplitOptions.RemoveEmptyEntries);
@@ -526,7 +527,7 @@ internal sealed class SmbLibrarySession(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.InvalidName,
-                "The SMB path exceeds the supported length.");
+                FilesText.SmbSessionPathTooLong);
         }
 
         return smbPath;
@@ -682,7 +683,7 @@ internal sealed class SmbLibrarySession(
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.InvalidName,
-                "The SMB path contains a name unsupported by the portable provider boundary.");
+                FilesText.SmbSessionUnsupportedName);
         }
     }
 
@@ -801,19 +802,19 @@ internal sealed class SmbLibrarySession(
         {
             throw Error(
                 RemoteFileSessionErrorCode.Transient,
-                "The SMB network connection failed.",
+                FilesText.SmbSessionNetworkFailed,
                 retryable: true);
         }
         catch (IOException)
         {
             throw Error(
                 RemoteFileSessionErrorCode.Transient,
-                "The SMB transport failed.",
+                FilesText.SmbSessionTransportFailed,
                 retryable: true);
         }
         catch (Exception)
         {
-            throw Error(RemoteFileSessionErrorCode.IoFailure, "The SMB adapter failed.");
+            throw Error(RemoteFileSessionErrorCode.IoFailure, FilesText.SmbSessionAdapterFailed);
         }
     }
 
@@ -837,7 +838,7 @@ internal sealed class SmbLibrarySession(
         {
             throw Error(
                 RemoteFileSessionErrorCode.Transient,
-                "The SMB connection is no longer available.",
+                FilesText.SmbSessionUnavailable,
                 retryable: true);
         }
     }

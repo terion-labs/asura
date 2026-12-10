@@ -2,8 +2,10 @@
     x:Class="Asura.App.Views.RuntimePanels.KubernetesInspectorOverviewView"
     x:DataType="vm:KubernetesRuntimePanelViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:conv="using:Asura.App.Converters"
     xmlns:controls="using:Asura.App.Controls">
   <UserControl.Styles>
     <!-- One record per hairline row, inset like the database row inspector's
@@ -68,21 +70,21 @@
   <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
     <StackPanel Margin="{controls:Inset Bottom=Lg}">
       <StackPanel IsVisible="{Binding HasResourceMetrics}">
-        <TextBlock Classes="SectionHeading SectionTitle" Text="Metrics" />
+        <TextBlock Classes="SectionHeading SectionTitle" Text="{x:Static v:KubernetesText.MetricsHeading}" />
         <ProgressBar
             Classes="WorkingStripe"
             IsVisible="{Binding IsMetricsLoading}"
-            AutomationProperties.Name="Loading resource metrics" />
+            AutomationProperties.Name="{x:Static v:KubernetesText.LoadingMetricsName}" />
         <Grid
             Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
             ColumnDefinitions="*,*"
             ColumnSpacing="{DynamicResource ShellSpaceMd}">
           <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Eyebrow" Text="CPU" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Cpu}" />
             <TextBlock Classes="MetricValue" Text="{Binding SelectedCpuUsage}" />
           </StackPanel>
           <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Eyebrow" Text="Memory" />
+            <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Memory}" />
             <TextBlock Classes="MetricValue" Text="{Binding SelectedMemoryUsage}" />
           </StackPanel>
         </Grid>
@@ -90,7 +92,7 @@
             Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
             IsVisible="{Binding IsNodeTable}"
             Spacing="{DynamicResource ShellSpaceXs}">
-          <TextBlock Classes="Eyebrow" Text="Disk · root filesystem (/)" />
+          <TextBlock Classes="Eyebrow" Text="{x:Static v:KubernetesText.DiskRootFilesystem}" />
           <TextBlock Classes="MetricValue" Text="{Binding SelectedDiskUsage}" TextWrapping="Wrap" />
         </StackPanel>
         <TextBlock Classes="SectionNote" Text="{Binding MetricsStatus}" />
@@ -104,8 +106,8 @@
               HorizontalAlignment="Stretch"
               ItemsSource="{Binding PrometheusProviders}"
               SelectedItem="{Binding SelectedPrometheusProvider, Mode=TwoWay}"
-              PlaceholderText="Choose metrics provider"
-              AutomationProperties.Name="Kubernetes metrics provider">
+              PlaceholderText="{x:Static v:KubernetesText.MetricsProviderWatermark}"
+              AutomationProperties.Name="{x:Static v:KubernetesText.MetricsProviderName}">
             <ComboBox.ItemTemplate>
               <DataTemplate x:DataType="vm:KubernetesMetricsProviderOption">
                 <TextBlock Classes="MiddleTruncated" Text="{Binding DisplayName}" />
@@ -118,9 +120,9 @@
               Grid.Column="1"
               IsVisible="{Binding HasMetricHistory}"
               SelectedIndex="{Binding HistorySeriesIndex, Mode=TwoWay}"
-              AutomationProperties.Name="Metric history series">
-            <RadioButton Content="CPU" AutomationProperties.Name="CPU" />
-            <RadioButton Content="Memory" AutomationProperties.Name="Memory" />
+              AutomationProperties.Name="{x:Static v:KubernetesText.MetricHistoryName}">
+            <RadioButton Content="{x:Static v:CommonText.Cpu}" AutomationProperties.Name="{x:Static v:CommonText.Cpu}" />
+            <RadioButton Content="{x:Static v:CommonText.Memory}" AutomationProperties.Name="{x:Static v:CommonText.Memory}" />
           </controls:SegmentedControl>
         </Grid>
       </StackPanel>
@@ -130,7 +132,7 @@
           <ProgressBar
               Classes="WorkingStripe"
               IsVisible="{Binding IsHistoryLoading}"
-              AutomationProperties.Name="Loading metric history" />
+              AutomationProperties.Name="{x:Static v:KubernetesText.LoadingMetricHistoryName}" />
           <ItemsControl Margin="{controls:Inset Left=Md, Right=Md, Top=Sm}" ItemsSource="{Binding MetricHistory}">
             <ItemsControl.ItemTemplate>
               <DataTemplate x:DataType="vm:KubernetesHistoryRow">
@@ -158,7 +160,7 @@
         </StackPanel>
       </StackPanel>
 
-      <TextBlock Classes="SectionHeading SectionTitle" Text="Properties" />
+      <TextBlock Classes="SectionHeading SectionTitle" Text="{x:Static v:KubernetesText.PropertiesHeading}" />
       <TextBlock Classes="SectionNote" Text="{Binding DetailsStatus}" />
       <ItemsControl ItemsSource="{Binding DetailProperties}">
         <ItemsControl.ItemTemplate>
@@ -188,7 +190,7 @@
       <ToggleButton
           x:Name="LabelsDisclosure"
           Classes="SectionDisclosure"
-          Content="Labels"
+          Content="{x:Static v:KubernetesText.LabelsToggle}"
           IsChecked="True"
           IsVisible="{Binding HasDetailLabels}" />
       <ItemsControl ItemsSource="{Binding DetailLabels}">
@@ -213,7 +215,7 @@
       <ToggleButton
           x:Name="AnnotationsDisclosure"
           Classes="SectionDisclosure"
-          Content="Annotations"
+          Content="{x:Static v:KubernetesText.AnnotationsToggle}"
           IsVisible="{Binding HasDetailAnnotations}" />
       <ItemsControl ItemsSource="{Binding DetailAnnotations}">
         <ItemsControl.IsVisible>
@@ -235,7 +237,7 @@
       </ItemsControl>
 
       <StackPanel IsVisible="{Binding HasDetailConditions}">
-        <TextBlock Classes="SectionHeading SectionTitle" Text="Conditions" />
+        <TextBlock Classes="SectionHeading SectionTitle" Text="{x:Static v:KubernetesText.ConditionsHeading}" />
         <ItemsControl ItemsSource="{Binding DetailConditions}">
           <ItemsControl.ItemTemplate>
             <DataTemplate x:DataType="vm:KubernetesDetailCondition">
@@ -256,7 +258,7 @@
       </StackPanel>
 
       <StackPanel IsVisible="{Binding HasDetailContainers}">
-        <TextBlock Classes="SectionHeading SectionTitle" Text="Containers" />
+        <TextBlock Classes="SectionHeading SectionTitle" Text="{x:Static v:KubernetesText.ContainersHeading}" />
         <ItemsControl ItemsSource="{Binding DetailContainers}">
           <ItemsControl.ItemTemplate>
             <DataTemplate x:DataType="vm:KubernetesDetailContainer">
@@ -268,7 +270,7 @@
                   </Grid>
                   <TextBlock Classes="Muted Value" Text="{Binding Image}" TextWrapping="Wrap" />
                   <TextBlock Classes="Muted" Text="{Binding Ready}" />
-                  <TextBlock Classes="Muted" Text="{Binding Restarts, StringFormat='Restarts: {0}'}" />
+                  <TextBlock Classes="Muted" Text="{Binding Restarts, Converter={x:Static conv:KubernetesTextConverters.ContainerRestarts}}" />
                   <TextBlock Classes="Muted" IsVisible="{Binding Ports, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" Text="{Binding Ports}" TextWrapping="Wrap" />
                 </StackPanel>
               </Border>
@@ -277,7 +279,7 @@
         </ItemsControl>
       </StackPanel>
 
-      <TextBlock Classes="SectionHeading SectionTitle" Text="Events" />
+      <TextBlock Classes="SectionHeading SectionTitle" Text="{x:Static v:KubernetesText.EventsHeading}" />
       <TextBlock Classes="SectionNote" Text="{Binding EventsStatus}" />
       <ItemsControl ItemsSource="{Binding RelatedEvents}">
         <ItemsControl.ItemTemplate>

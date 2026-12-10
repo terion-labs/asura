@@ -54,7 +54,8 @@ public sealed record RecentSessionHistoryItemViewModel(
     public Symbol SourceGlyph => SourceTransport switch
     {
         "Docker" => Symbol.Box,
-        "Local" or "WSL" => Symbol.Desktop,
+        "WSL" => Symbol.Desktop,
+        _ when string.Equals(SourceTransport, KindBadges.Connection(ConnectionKind.Local), StringComparison.Ordinal) => Symbol.Desktop,
         null when SourceDefinition.Kind == ScreenDefinition.Kind => Symbol.Grid,
         null when SourceDefinition.Kind == WorkspaceDefinition.Kind => Symbol.Layer,
         _ => Symbol.WindowConsole,
@@ -70,15 +71,15 @@ public sealed record RecentSessionHistoryItemViewModel(
 
     public string Ended => Record.EndedAt is { } endedAt
         ? DateText.Format(endedAt)
-        : "In progress";
+        : ShellText.HistoryInProgress;
 
     public string Duration => Record.EndedAt is { } endedAt
         ? DurationText.Abbreviated(endedAt - Record.StartedAt)
-        : "In progress";
+        : ShellText.HistoryInProgress;
 
     public string ReopenStatus => CanOpen
-        ? "Reopening opens the workspace or screen as it's saved now. History keeps names and times, not what was on screen."
-        : "The workspace or screen that session came from no longer exists or isn't available on this computer. Its details stay here for review.";
+        ? ShellText.HistoryReopenAvailable
+        : ShellText.HistoryReopenUnavailable;
 
     /// <summary>
     /// Whether the row would look identical.
@@ -104,20 +105,20 @@ public sealed record RecentSessionHistoryItemViewModel(
 
     private static string OutcomeLabel(RecentSessionOutcome outcome) => outcome switch
     {
-        RecentSessionOutcome.Active => "Active",
-        RecentSessionOutcome.GracefullyClosed => "Closed",
-        RecentSessionOutcome.ForceTerminated => "Force terminated",
-        RecentSessionOutcome.Failed => "Failed",
-        RecentSessionOutcome.Cancelled => "Canceled",
-        RecentSessionOutcome.Interrupted => "Interrupted",
+        RecentSessionOutcome.Active => ShellText.HistoryOutcomeActive,
+        RecentSessionOutcome.GracefullyClosed => ShellText.HistoryOutcomeClosed,
+        RecentSessionOutcome.ForceTerminated => ShellText.HistoryOutcomeForceTerminated,
+        RecentSessionOutcome.Failed => ShellText.HistoryOutcomeFailed,
+        RecentSessionOutcome.Cancelled => ShellText.HistoryOutcomeCanceled,
+        RecentSessionOutcome.Interrupted => ShellText.HistoryOutcomeInterrupted,
         _ => throw new ArgumentOutOfRangeException(nameof(outcome), outcome, null),
     };
 
     private static string SourceKindLabel(DefinitionKind kind) => kind switch
     {
-        var value when value == ConnectionProfile.Kind => "Connection",
-        var value when value == ScreenDefinition.Kind => "Screen",
-        var value when value == WorkspaceDefinition.Kind => "Workspace",
+        var value when value == ConnectionProfile.Kind => ShellText.HistorySourceConnection,
+        var value when value == ScreenDefinition.Kind => ShellText.HistorySourceScreen,
+        var value when value == WorkspaceDefinition.Kind => ShellText.HistorySourceWorkspace,
         _ => kind.Value,
     };
 }

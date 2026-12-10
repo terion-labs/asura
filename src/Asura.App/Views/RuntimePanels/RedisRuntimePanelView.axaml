@@ -3,8 +3,10 @@
     x:DataType="vm:RedisRuntimePanelViewModel"
     x:Name="PanelRoot"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
@@ -13,7 +15,7 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Redis panel">
+    AutomationProperties.Name="{x:Static v:RedisText.PanelName}">
   <UserControl.Styles>
 
     <!-- A value cell is one line: a long or multi-line value ends in an
@@ -89,7 +91,7 @@
     </Style>
   </UserControl.Styles>
   <controls:PanelChrome
-      CloseLabel="Close Redis panel"
+      CloseLabel="{x:Static v:RedisText.ClosePanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -122,7 +124,7 @@
           FontSize="{DynamicResource ShellSecondaryFontSize}"
           Text="{Binding StatusText}"
           AutomationProperties.LiveSetting="Polite"
-          AutomationProperties.Name="Redis state" />
+          AutomationProperties.Name="{x:Static v:RedisText.StateName}" />
     </controls:PanelChrome.Actions>
 
     <!-- The same footer band the database workspace carries: what the current
@@ -136,7 +138,7 @@
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding ScanProgressText}"
             IsVisible="{Binding ShowBrowser}"
-            AutomationProperties.Name="Redis key scan progress" />
+            AutomationProperties.Name="{x:Static v:RedisText.ScanProgressName}" />
         <TextBlock
             Grid.Column="1"
             VerticalAlignment="Center"
@@ -144,7 +146,7 @@
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding ServerFactsText}"
             TextTrimming="CharacterEllipsis"
-            AutomationProperties.Name="Redis server summary" />
+            AutomationProperties.Name="{x:Static v:RedisText.ServerSummaryName}" />
       </Grid>
     </controls:PanelChrome.Footer>
 
@@ -161,7 +163,7 @@
                 ItemsSource="{Binding Databases}"
                 SelectedItem="{Binding SelectedDatabase, Mode=TwoWay}"
                 IsEnabled="{Binding IsConnected}"
-                AutomationProperties.Name="Redis logical database" />
+                AutomationProperties.Name="{x:Static v:RedisText.LogicalDatabaseName}" />
             <Border
                 VerticalAlignment="Center"
                 Classes="ToolbarGroup"
@@ -169,8 +171,8 @@
               <Button
                   Classes="IconButton ToolbarGroupAction"
                   Click="OnEditConnectionClick"
-                  ToolTip.Tip="Edit connection…"
-                  AutomationProperties.Name="Edit Redis connection">
+                  ToolTip.Tip="{x:Static v:RedisText.EditConnectionTooltip}"
+                  AutomationProperties.Name="{x:Static v:RedisText.EditConnectionName}">
                 <icons:SymbolIcon Symbol="Options" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Button>
             </Border>
@@ -193,7 +195,7 @@
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding !HasConnectionTarget}"
-                Text="No connection — choose one from the connection menu."
+                Text="{x:Static v:RedisText.NoConnectionHint}"
                 TextTrimming="CharacterEllipsis" />
           </StackPanel>
 
@@ -203,10 +205,10 @@
               x:Name="PerspectivePicker"
               Grid.Column="1"
               SelectionChanged="OnPerspectiveSelectionChanged"
-              AutomationProperties.Name="Redis view">
-            <RadioButton Content="Keys" AutomationProperties.Name="Browse Redis keys" />
-            <RadioButton Content="Search" AutomationProperties.Name="Query a Redis search index" />
-            <RadioButton Content="Pub/Sub" AutomationProperties.Name="Show Redis publish and subscribe" />
+              AutomationProperties.Name="{x:Static v:RedisText.ViewPickerName}">
+            <RadioButton Content="{x:Static v:RedisText.KeysView}" AutomationProperties.Name="{x:Static v:RedisText.KeysViewName}" />
+            <RadioButton Content="{x:Static v:RedisText.SearchView}" AutomationProperties.Name="{x:Static v:RedisText.SearchViewName}" />
+            <RadioButton Content="{x:Static v:RedisText.PubSubView}" AutomationProperties.Name="{x:Static v:RedisText.PubSubViewName}" />
           </controls:SegmentedControl>
         </Grid>
       </Border>
@@ -225,18 +227,18 @@
                      it, and clearing the field lists every key again. -->
                 <controls:SearchField
                     x:Name="KeyPatternBox"
-                    PlaceholderText="Filter keys, e.g. user:*"
+                    PlaceholderText="{x:Static v:RedisText.KeyFilterWatermark}"
                     Text="{Binding ScanPattern, Mode=TwoWay}"
                     KeyDown="OnKeyPatternKeyDown"
                     TextChanged="OnKeyPatternTextChanged"
-                    ToolTip.Tip="A glob pattern; Return filters the key list"
-                    AutomationProperties.Name="Filter Redis keys" />
+                    ToolTip.Tip="{x:Static v:RedisText.KeyFilterTooltip}"
+                    AutomationProperties.Name="{x:Static v:RedisText.KeyFilterName}" />
                 <Button
                     Grid.Column="1"
                     Classes="IconButton"
                     Command="{Binding ScanCommand}"
-                    ToolTip.Tip="Restart scan"
-                    AutomationProperties.Name="Restart Redis key scan">
+                    ToolTip.Tip="{x:Static v:RedisText.RestartScanTooltip}"
+                    AutomationProperties.Name="{x:Static v:RedisText.RestartScanName}">
                   <icons:SymbolIcon Symbol="ArrowSync" FontSize="{DynamicResource ShellIconSizeSm}" />
                 </Button>
                 <!-- Creating a key is an occasional act beside a list you read
@@ -248,8 +250,8 @@
                     Classes="IconButton"
                     Click="OnNewKeyClick"
                     IsEnabled="{Binding IsConnected}"
-                    ToolTip.Tip="New key…"
-                    AutomationProperties.Name="Create a Redis key">
+                    ToolTip.Tip="{x:Static v:RedisText.NewKeyTooltip}"
+                    AutomationProperties.Name="{x:Static v:RedisText.NewKeyName}">
                   <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                 </Button>
               </Grid>
@@ -262,7 +264,7 @@
                     Classes="Rows"
                     ItemsSource="{Binding Keys}"
                     SelectedItem="{Binding SelectedKey, Mode=TwoWay}"
-                    AutomationProperties.Name="Redis keys">
+                    AutomationProperties.Name="{x:Static v:RedisText.KeysListName}">
                   <ListBox.ItemTemplate>
                     <DataTemplate>
                       <controls:ListItem
@@ -270,7 +272,7 @@
                           ContentPadding="{DynamicResource ShellListRowPadding}"
                           Title="{Binding Name}"
                           Detail="{Binding Ttl}"
-                          AutomationProperties.Name="{Binding Name, StringFormat=Redis key {0}}">
+                          AutomationProperties.Name="{Binding Name, Converter={x:Static converters:DataTextConverters.RedisKey}}">
                         <controls:ListItem.Trailing>
                           <controls:StatusChip Content="{Binding Type}" Shape="Rounded" Tone="Default" />
                         </controls:ListItem.Trailing>
@@ -282,8 +284,8 @@
                 <controls:EmptyStatePanel
                     ShowsGlyph="False"
                     IsVisible="{Binding !HasKeys}"
-                    Heading="No keys yet"
-                    Body="Connect, then scan. Only keys that match the pattern above are read." />
+                    Heading="{x:Static v:RedisText.NoKeysHeading}"
+                    Body="{x:Static v:RedisText.NoKeysBody}" />
               </Grid>
 
               <Button
@@ -293,9 +295,9 @@
                   HorizontalContentAlignment="Center"
                   Classes="SecondaryButton"
                   Command="{Binding LoadMoreCommand}"
-                  Content="Load More Keys"
+                  Content="{x:Static v:RedisText.LoadMoreKeys}"
                   IsVisible="{Binding !ScanComplete}"
-                  AutomationProperties.Name="Load more Redis keys" />
+                  AutomationProperties.Name="{x:Static v:RedisText.LoadMoreKeysName}" />
             </Grid>
           </Border>
 
@@ -306,7 +308,7 @@
               Background="Transparent"
               ResizeDirection="Columns"
               ResizeBehavior="PreviousAndNext"
-              AutomationProperties.Name="Resize the Redis keys list" />
+              AutomationProperties.Name="{x:Static v:RedisText.KeyListSplitterName}" />
           <!-- The boundary is one hairline centered in the transparent grip,
                the same idiom as the file viewer's preview splitter. -->
           <Border
@@ -320,8 +322,8 @@
             <controls:EmptyStatePanel
                 IsVisible="{Binding !HasSelectedKey}"
                 Glyph="Database"
-                Heading="Select a Redis key"
-                Body="Values load a page at a time, with editing matched to each key type." />
+                Heading="{x:Static v:RedisText.NoKeySelectedHeading}"
+                Body="{x:Static v:RedisText.NoKeySelectedBody}" />
 
             <Grid
                 Classes="RedisValueArea"
@@ -343,7 +345,7 @@
                         FontFamily="{DynamicResource ShellDataFontFamily}"
                         Classes="Headline MiddleTruncated"
                         Text="{Binding SelectedKey.Name}"
-                        AutomationProperties.Name="Selected Redis key" />
+                        AutomationProperties.Name="{x:Static v:RedisText.SelectedKeyName}" />
                     <TextBlock
                         Classes="Muted"
                         FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -357,18 +359,18 @@
                       Spacing="{DynamicResource ShellSpaceSm}">
                     <!-- A deadline belongs to the key, not to anything written
                          into it, so it is set here and on its own. -->
-                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="TTL seconds" />
+                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:RedisText.TtlSecondsLabel}" />
                     <TextBox
                         Width="96"
                         Classes="Dense"
                         Text="{Binding ExpirySeconds, Mode=TwoWay}"
-                        ToolTip.Tip="Seconds until the key expires. Empty removes the deadline."
-                        AutomationProperties.Name="Redis time to live in seconds" />
+                        ToolTip.Tip="{x:Static v:RedisText.TtlTooltip}"
+                        AutomationProperties.Name="{x:Static v:RedisText.TtlName}" />
                     <Button
                         Classes="SecondaryButton Dense"
                         Command="{Binding SetExpiryCommand}"
-                        Content="Apply"
-                        AutomationProperties.Name="Apply the Redis time to live" />
+                        Content="{x:Static v:CommonText.Apply}"
+                        AutomationProperties.Name="{x:Static v:RedisText.ApplyTtlName}" />
                     <!-- Destructive actions on this screen share one look, the
                          push button with a danger label; the first press arms
                          this one and says so in its label. -->
@@ -377,7 +379,7 @@
                         Classes="DestructiveButton Dense"
                         Command="{Binding DeleteKeyCommand}"
                         Content="{Binding DeleteKeyLabel}"
-                        AutomationProperties.Name="Delete the selected Redis key" />
+                        AutomationProperties.Name="{x:Static v:RedisText.DeleteKeyName}" />
                   </StackPanel>
                 </Grid>
               </controls:SurfaceCard>
@@ -404,7 +406,7 @@
                       HorizontalScrollBarVisibility="Auto"
                       VerticalScrollBarVisibility="Auto"
                       SelectionMode="Single"
-                      AutomationProperties.Name="Redis key value">
+                      AutomationProperties.Name="{x:Static v:RedisText.KeyValueName}">
                     <DataGrid.ContextMenu>
                       <ContextMenu>
                         <!-- Panel ▸ Redis ▸ Remove Entry is its menu-bar copy;
@@ -413,7 +415,7 @@
                             x:Name="RemoveEntryMenuItem"
                             Command="{Binding RemoveEntryCommand}"
                             Header="{Binding RemoveEntryLabel}"
-                            AutomationProperties.Name="Remove the selected Redis entry">
+                            AutomationProperties.Name="{x:Static v:RedisText.RemoveEntryName}">
                           <MenuItem.Icon>
                             <icons:SymbolIcon Symbol="Delete" FontSize="{DynamicResource ShellIconSizeSm}" />
                           </MenuItem.Icon>
@@ -424,18 +426,18 @@
                       <!-- A column only where it says something: a hash field is
                            its own identity, and only a sorted set has scores. -->
                       <DataGridTextColumn
-                          Header="Identity"
+                          Header="{x:Static v:RedisText.IdentityHeader}"
                           Binding="{Binding Identity}"
                           Width="160"
                           IsVisible="{Binding #PanelRoot.((vm:RedisRuntimePanelViewModel)DataContext).ShowsIdentityColumn}" />
                       <DataGridTextColumn
-                          Header="Field"
+                          Header="{x:Static v:RedisText.FieldHeader}"
                           Binding="{Binding Field}"
                           Width="160"
                           IsVisible="{Binding #PanelRoot.((vm:RedisRuntimePanelViewModel)DataContext).ShowsFieldColumn}" />
-                      <DataGridTextColumn Header="Value" Binding="{Binding Value}" Width="*" />
+                      <DataGridTextColumn Header="{x:Static v:CommonText.Value}" Binding="{Binding Value}" Width="*" />
                       <DataGridTextColumn
-                          Header="Score"
+                          Header="{x:Static v:RedisText.ScoreHeader}"
                           Binding="{Binding Score}"
                           Width="90"
                           IsVisible="{Binding #PanelRoot.((vm:RedisRuntimePanelViewModel)DataContext).ShowsScoreColumn}" />
@@ -444,8 +446,8 @@
 
                   <controls:StateOverlay
                       Kind="Empty"
-                      Heading="No entries"
-                      Body="This key holds no value the current page can show."
+                      Heading="{x:Static v:RedisText.NoEntriesHeading}"
+                      Body="{x:Static v:RedisText.NoEntriesBody}"
                       IsVisible="{Binding !HasValueEntries}" />
                 </Grid>
               </controls:SurfaceCard>
@@ -471,7 +473,7 @@
                          pointing at, and says so when it is pointing at none. -->
                     <TextBlock
                         Classes="Muted"
-                        Text="Select a row above to edit it."
+                        Text="{x:Static v:RedisText.SelectRowHint}"
                         TextWrapping="Wrap"
                         IsVisible="{Binding !HasSelectedValueEntry}">
                       <TextBlock.IsVisible>
@@ -500,7 +502,7 @@
                         <TextBox
                             IsReadOnly="True"
                             Text="{Binding EditIdentity}"
-                            AutomationProperties.Name="The selected Redis entry" />
+                            AutomationProperties.Name="{x:Static v:RedisText.SelectedEntryName}" />
                       </controls:LabeledField>
 
                       <controls:LabeledField
@@ -510,7 +512,7 @@
                             AcceptsReturn="{Binding MutationForm.IsValueMultiline}"
                             MaxHeight="90"
                             Text="{Binding EditValue, Mode=TwoWay}"
-                            AutomationProperties.Name="The Redis value to write back" />
+                            AutomationProperties.Name="{x:Static v:RedisText.EditValueName}" />
                       </controls:LabeledField>
 
                       <controls:LabeledField
@@ -524,7 +526,7 @@
                               GrammarExtension=".json"
                               Text="{Binding EditValue, Mode=TwoWay}"
                               Watermark="{}{ }"
-                              AutomationProperties.Name="The Redis JSON document to write back" />
+                              AutomationProperties.Name="{x:Static v:RedisText.EditJsonName}" />
                         </controls:SurfaceCard>
                       </controls:LabeledField>
 
@@ -543,14 +545,14 @@
                             Command="{Binding RemoveEntryCommand}"
                             Content="{Binding RemoveEntryLabel}"
                             IsVisible="{Binding MutationForm.CanRemoveEntries}"
-                            AutomationProperties.Name="Remove the selected Redis entry" />
+                            AutomationProperties.Name="{x:Static v:RedisText.RemoveEntryName}" />
                         <Button
                             Grid.Column="2"
                             Classes="PrimaryButton"
                             Command="{Binding SaveEntryCommand}"
                             Content="{Binding MutationForm.EditLabel}"
                             IsVisible="{Binding MutationForm.CanEditEntry}"
-                            AutomationProperties.Name="Write the edited Redis value back" />
+                            AutomationProperties.Name="{x:Static v:RedisText.WriteBackName}" />
                       </Grid>
                     </StackPanel>
                   </StackPanel>
@@ -581,7 +583,7 @@
                             AcceptsReturn="{Binding MutationForm.IsValueMultiline}"
                             MaxHeight="90"
                             Text="{Binding MutationValue, Mode=TwoWay}"
-                            AutomationProperties.Name="Redis value to add" />
+                            AutomationProperties.Name="{x:Static v:RedisText.AddValueName}" />
                       </controls:LabeledField>
                     </Grid>
 
@@ -620,8 +622,8 @@
                                     Grid.Column="3"
                                     Classes="IconButton Compact RedisRemoveRow"
                                     Click="OnRemoveMutationEntryClick"
-                                    ToolTip.Tip="Remove this row"
-                                    AutomationProperties.Name="Remove this entry">
+                                    ToolTip.Tip="{x:Static v:RedisText.RemoveRowTooltip}"
+                                    AutomationProperties.Name="{x:Static v:RedisText.RemoveRowName}">
                                   <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
                                 </Button>
                               </Grid>
@@ -631,10 +633,10 @@
                         <Button
                             Classes="TextButton RedisAddRow"
                             Click="OnAddMutationEntryClick"
-                            AutomationProperties.Name="Add another entry">
+                            AutomationProperties.Name="{x:Static v:RedisText.AddRowName}">
                           <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                             <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeXs}" />
-                            <TextBlock Text="Add Row" />
+                            <TextBlock Text="{x:Static v:RedisText.AddRow}" />
                           </StackPanel>
                         </Button>
                       </StackPanel>
@@ -649,7 +651,7 @@
                         Classes.SecondaryButton="{Binding ShowsEntrySave}"
                         Command="{Binding SaveValueCommand}"
                         Content="{Binding MutationForm.ActionLabel}"
-                        AutomationProperties.Name="Write the Redis value" />
+                        AutomationProperties.Name="{x:Static v:RedisText.WriteValueName}" />
                   </StackPanel>
                 </controls:SurfaceCard>
               </Grid>
@@ -663,18 +665,18 @@
               Grid.RowSpan="2"
               IsVisible="{Binding !SearchAvailable}"
               Glyph="Search"
-              Heading="Redis Search is unavailable"
-              Body="This server doesn’t support FT.SEARCH, or your Redis user can’t check which commands it supports." />
+              Heading="{x:Static v:RedisText.SearchUnavailableHeading}"
+              Body="{x:Static v:RedisText.SearchUnavailableBody}" />
 
           <controls:SurfaceCard Tone="Raised" Padding="{DynamicResource ShellCardPaddingCompact}" IsVisible="{Binding SearchAvailable}">
             <Grid ColumnDefinitions="220,*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-              <controls:LabeledField Label="Index">
+              <controls:LabeledField Label="{x:Static v:RedisText.SearchIndexLabel}">
                 <ComboBox
                     Classes="Dense"
                     ItemsSource="{Binding SearchIndexes}"
                     SelectedValueBinding="{Binding Name}"
                     SelectedValue="{Binding SearchIndex, Mode=TwoWay}"
-                    AutomationProperties.Name="Redis search index">
+                    AutomationProperties.Name="{x:Static v:RedisText.SearchIndexName}">
                   <ComboBox.ItemTemplate>
                     <DataTemplate>
                       <!-- Without this the picker showed the record's
@@ -684,27 +686,27 @@
                   </ComboBox.ItemTemplate>
                 </ComboBox>
               </controls:LabeledField>
-              <controls:LabeledField Grid.Column="1" Label="Query">
+              <controls:LabeledField Grid.Column="1" Label="{x:Static v:RedisText.SearchQueryLabel}">
                 <TextBox
                     Classes="Dense"
                     Text="{Binding SearchQuery, Mode=TwoWay}"
                     KeyDown="OnSearchQueryKeyDown"
-                    AutomationProperties.Name="Redis search query" />
+                    AutomationProperties.Name="{x:Static v:RedisText.SearchQueryName}" />
               </controls:LabeledField>
               <Button
                   Grid.Column="2"
                   VerticalAlignment="Bottom"
                   Classes="SecondaryButton Dense"
                   Command="{Binding RefreshIndexesCommand}"
-                  Content="Refresh Indexes"
-                  AutomationProperties.Name="Refresh the Redis search indexes" />
+                  Content="{x:Static v:RedisText.RefreshIndexes}"
+                  AutomationProperties.Name="{x:Static v:RedisText.RefreshIndexesName}" />
               <Button
                   Grid.Column="3"
                   VerticalAlignment="Bottom"
                   Classes="PrimaryButton Dense"
                   Command="{Binding SearchCommand}"
-                  Content="Search"
-                  AutomationProperties.Name="Run the Redis search" />
+                  Content="{x:Static v:CommonText.Search}"
+                  AutomationProperties.Name="{x:Static v:RedisText.RunSearchName}" />
             </Grid>
           </controls:SurfaceCard>
 
@@ -719,18 +721,18 @@
                   HorizontalScrollBarVisibility="Auto"
                   VerticalScrollBarVisibility="Auto"
                   SelectionMode="Single"
-                  AutomationProperties.Name="Redis search results">
+                  AutomationProperties.Name="{x:Static v:RedisText.SearchResultsName}">
                 <DataGrid.Columns>
-                  <DataGridTextColumn Header="Document" Binding="{Binding Identity}" Width="180" />
-                  <DataGridTextColumn Header="Kind" Binding="{Binding Field}" Width="120" />
-                  <DataGridTextColumn Header="Result" Binding="{Binding Value}" Width="*" />
+                  <DataGridTextColumn Header="{x:Static v:RedisText.SearchDocumentHeader}" Binding="{Binding Identity}" Width="180" />
+                  <DataGridTextColumn Header="{x:Static v:CommonText.Kind}" Binding="{Binding Field}" Width="120" />
+                  <DataGridTextColumn Header="{x:Static v:RedisText.SearchResultHeader}" Binding="{Binding Value}" Width="*" />
                 </DataGrid.Columns>
               </DataGrid>
 
               <controls:StateOverlay
                   Kind="NoResults"
-                  Heading="No results"
-                  Body="Choose an index and run a query."
+                  Heading="{x:Static v:RedisText.NoResultsHeading}"
+                  Body="{x:Static v:RedisText.NoResultsBody}"
                   IsVisible="{Binding !HasSearchResults}" />
             </Grid>
           </controls:SurfaceCard>
@@ -744,31 +746,31 @@
                    over it, and neither card explains what Redis is. -->
               <controls:SurfaceCard Tone="Raised" Padding="{DynamicResource ShellCardPaddingCompact}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="SectionHeading" Text="Subscribe" />
+                  <TextBlock Classes="SectionHeading" Text="{x:Static v:RedisText.SubscribeHeading}" />
                   <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                     <ComboBox
                         Classes="Dense"
                         ItemsSource="{Binding SubscriptionKinds}"
                         SelectedItem="{Binding SubscriptionKind, Mode=TwoWay}"
-                        AutomationProperties.Name="Redis subscription kind" />
+                        AutomationProperties.Name="{x:Static v:RedisText.SubscriptionKindName}" />
                     <TextBox
                         Grid.Column="1"
                         Classes="Dense"
-                        PlaceholderText="Channel or pattern"
+                        PlaceholderText="{x:Static v:RedisText.SubscribeTargetWatermark}"
                         Text="{Binding SubscriptionName, Mode=TwoWay}"
-                        AutomationProperties.Name="Redis channel or pattern" />
+                        AutomationProperties.Name="{x:Static v:RedisText.SubscribeTargetName}" />
                   </Grid>
                   <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
                     <Button
                         Classes="SecondaryButton Dense"
                         Command="{Binding UnsubscribeCommand}"
-                        Content="Unsubscribe"
-                        AutomationProperties.Name="Unsubscribe from the selected Redis subscription" />
+                        Content="{x:Static v:RedisText.Unsubscribe}"
+                        AutomationProperties.Name="{x:Static v:RedisText.UnsubscribeName}" />
                     <Button
                         Classes="PrimaryButton Dense"
                         Command="{Binding SubscribeCommand}"
-                        Content="Subscribe"
-                        AutomationProperties.Name="Subscribe to a Redis channel" />
+                        Content="{x:Static v:RedisText.Subscribe}"
+                        AutomationProperties.Name="{x:Static v:RedisText.SubscribeName}" />
                   </StackPanel>
                   <ListBox
                       Classes="Rows RedisSubscriptions"
@@ -776,7 +778,7 @@
                       ItemsSource="{Binding Subscriptions}"
                       SelectedItem="{Binding SelectedSubscription, Mode=TwoWay}"
                       IsVisible="{Binding HasSubscriptions}"
-                      AutomationProperties.Name="Redis subscriptions">
+                      AutomationProperties.Name="{x:Static v:RedisText.SubscriptionsListName}">
                     <ListBox.ItemTemplate>
                       <DataTemplate>
                         <!-- The row's text lines up with the fields above it in
@@ -797,35 +799,35 @@
 
               <controls:SurfaceCard Tone="Raised" Padding="{DynamicResource ShellCardPaddingCompact}">
                 <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-                  <TextBlock Classes="SectionHeading" Text="Publish" />
+                  <TextBlock Classes="SectionHeading" Text="{x:Static v:RedisText.PublishHeading}" />
                   <TextBox
                       Classes="Dense"
-                      PlaceholderText="Channel"
+                      PlaceholderText="{x:Static v:RedisText.PublishChannelWatermark}"
                       Text="{Binding PublishChannel, Mode=TwoWay}"
-                      AutomationProperties.Name="Redis channel to publish to" />
+                      AutomationProperties.Name="{x:Static v:RedisText.PublishChannelName}" />
                   <TextBox
                       Classes="Dense"
                       AcceptsReturn="True"
                       MinHeight="64"
                       VerticalContentAlignment="Top"
-                      PlaceholderText="Payload"
+                      PlaceholderText="{x:Static v:RedisText.PublishPayloadWatermark}"
                       Text="{Binding PublishPayload, Mode=TwoWay}"
-                      AutomationProperties.Name="Redis message payload" />
+                      AutomationProperties.Name="{x:Static v:RedisText.PublishPayloadName}" />
                   <Grid ColumnDefinitions="*,Auto">
                     <CheckBox
                         VerticalAlignment="Center"
                         Classes="Dense"
-                        Content="Sharded"
+                        Content="{x:Static v:RedisText.PublishSharded}"
                         IsChecked="{Binding PublishSharded, Mode=TwoWay}"
-                        AutomationProperties.Name="Publish to the shard channel" />
+                        AutomationProperties.Name="{x:Static v:RedisText.PublishShardedName}" />
                     <!-- Subscribe is this view's one primary action: messages
                          only arrive once something is listening. -->
                     <Button
                         Grid.Column="1"
                         Classes="SecondaryButton Dense"
                         Command="{Binding PublishCommand}"
-                        Content="Publish"
-                        AutomationProperties.Name="Publish the Redis message" />
+                        Content="{x:Static v:RedisText.Publish}"
+                        AutomationProperties.Name="{x:Static v:RedisText.PublishName}" />
                   </Grid>
                 </StackPanel>
               </controls:SurfaceCard>
@@ -833,7 +835,7 @@
               <controls:Callout
                   Tone="Notice"
                   Glyph="Info"
-                  Text="At-most-once: messages sent while unsubscribed are gone." />
+                  Text="{x:Static v:RedisText.PubSubDeliveryNote}" />
             </StackPanel>
           </ScrollViewer>
 
@@ -848,19 +850,19 @@
                   HorizontalScrollBarVisibility="Auto"
                   VerticalScrollBarVisibility="Auto"
                   SelectionMode="Single"
-                  AutomationProperties.Name="Redis messages">
+                  AutomationProperties.Name="{x:Static v:RedisText.MessagesListName}">
                 <DataGrid.Columns>
-                  <DataGridTextColumn Header="Time" Binding="{Binding Time}" Width="110" />
-                  <DataGridTextColumn Header="Kind" Binding="{Binding Kind}" Width="90" />
-                  <DataGridTextColumn Header="Channel" Binding="{Binding Channel}" Width="180" />
-                  <DataGridTextColumn Header="Payload" Binding="{Binding Payload}" Width="*" />
+                  <DataGridTextColumn Header="{x:Static v:RedisText.MessageTimeHeader}" Binding="{Binding Time}" Width="110" />
+                  <DataGridTextColumn Header="{x:Static v:CommonText.Kind}" Binding="{Binding Kind}" Width="90" />
+                  <DataGridTextColumn Header="{x:Static v:RedisText.MessageChannelHeader}" Binding="{Binding Channel}" Width="180" />
+                  <DataGridTextColumn Header="{x:Static v:RedisText.MessagePayloadHeader}" Binding="{Binding Payload}" Width="*" />
                 </DataGrid.Columns>
               </DataGrid>
 
               <controls:StateOverlay
                   Kind="Empty"
-                  Heading="No messages"
-                  Body="Newest first. The panel keeps the most recent 500 messages it received."
+                  Heading="{x:Static v:RedisText.NoMessagesHeading}"
+                  Body="{x:Static v:RedisText.NoMessagesBody}"
                   IsVisible="{Binding !HasPubSubMessages}" />
             </Grid>
           </controls:SurfaceCard>
@@ -886,20 +888,20 @@
               KeyDown="OnNewKeySheetKeyDown"
               KeyboardNavigation.TabNavigation="Cycle">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-              <TextBlock Classes="Headline" Text="New Key" />
+              <TextBlock Classes="Headline" Text="{x:Static v:RedisText.NewKeyTitle}" />
 <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
                   <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                  <controls:LabeledField Label="Key">
+                  <controls:LabeledField Label="{x:Static v:RedisText.NewKeyNameLabel}">
                     <TextBox
                         x:Name="NewKeyNameBox"
                         Text="{Binding NewKeyName, Mode=TwoWay}"
-                        AutomationProperties.Name="New Redis key name" />
+                        AutomationProperties.Name="{x:Static v:RedisText.NewKeyNameName}" />
                   </controls:LabeledField>
-                  <controls:LabeledField Grid.Column="1" Label="Type">
+                  <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Type}">
                     <ComboBox
                         ItemsSource="{Binding NewKeyTypeOptions}"
                         SelectedItem="{Binding NewKeyType, Mode=TwoWay}"
-                        AutomationProperties.Name="New Redis key type" />
+                        AutomationProperties.Name="{x:Static v:RedisText.NewKeyTypeName}" />
                   </controls:LabeledField>
                 </Grid>
                 <!-- What the form asks for follows the type: a stream
@@ -918,7 +920,7 @@
                       AcceptsReturn="{Binding NewKeyForm.IsValueMultiline}"
                       MaxHeight="90"
                       Text="{Binding NewKeyValue, Mode=TwoWay}"
-                      AutomationProperties.Name="New Redis key value" />
+                      AutomationProperties.Name="{x:Static v:RedisText.NewKeyValueName}" />
                 </controls:LabeledField>
                 <controls:LabeledField
                     Label="{Binding NewKeyForm.ValueLabel}"
@@ -932,7 +934,7 @@
                         GrammarExtension=".json"
                         Text="{Binding NewKeyValue, Mode=TwoWay}"
                         Watermark="{}{ }"
-                        AutomationProperties.Name="New Redis JSON document" />
+                        AutomationProperties.Name="{x:Static v:RedisText.NewKeyJsonName}" />
                   </controls:SurfaceCard>
                 </controls:LabeledField>
                 <controls:LabeledField
@@ -970,8 +972,8 @@
                                 Grid.Column="3"
                                 Classes="IconButton Compact RedisRemoveRow"
                                 Click="OnRemoveNewKeyEntryClick"
-                                ToolTip.Tip="Remove this row"
-                                AutomationProperties.Name="Remove this new key entry">
+                                ToolTip.Tip="{x:Static v:RedisText.RemoveRowTooltip}"
+                                AutomationProperties.Name="{x:Static v:RedisText.NewKeyRemoveRowName}">
                               <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeXs}" />
                             </Button>
                           </Grid>
@@ -981,10 +983,10 @@
                     <Button
                         Classes="TextButton RedisAddRow"
                         Click="OnAddNewKeyEntryClick"
-                        AutomationProperties.Name="Add another new key entry">
+                        AutomationProperties.Name="{x:Static v:RedisText.NewKeyAddRowName}">
                       <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                         <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeXs}" />
-                        <TextBlock Text="Add Row" />
+                        <TextBlock Text="{x:Static v:RedisText.AddRow}" />
                       </StackPanel>
                     </Button>
                   </StackPanel>
@@ -992,18 +994,18 @@
                 <controls:LabeledField
                     HorizontalAlignment="Left"
                     Width="140"
-                    Label="TTL seconds"
-                    Hint="Empty: no deadline.">
+                    Label="{x:Static v:RedisText.TtlSecondsLabel}"
+                    Hint="{x:Static v:RedisText.NewKeyTtlHint}">
                   <TextBox
                       Text="{Binding NewKeyExpirySeconds, Mode=TwoWay}"
-                      AutomationProperties.Name="New Redis key time to live in seconds" />
+                      AutomationProperties.Name="{x:Static v:RedisText.NewKeyTtlName}" />
                 </controls:LabeledField>
                 <Button
                     HorizontalAlignment="Right"
                     Classes="PrimaryButton"
                     Command="{Binding CreateKeyCommand}"
-                    Content="Create Key"
-                    AutomationProperties.Name="Create Redis key" />
+                    Content="{x:Static v:RedisText.CreateKey}"
+                    AutomationProperties.Name="{x:Static v:RedisText.CreateKeySubmitName}" />
               </StackPanel>
             </StackPanel>
           </controls:SurfaceCard>

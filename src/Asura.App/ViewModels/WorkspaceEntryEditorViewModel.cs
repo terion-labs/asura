@@ -52,9 +52,9 @@ public sealed class WorkspaceEntryEditorViewModel : ObservableObject, IDisposabl
 
     public string KindLabel => Kind switch
     {
-        WorkspaceEditorEntryKind.Connection => "Connection",
-        WorkspaceEditorEntryKind.SavedScreen => "Saved screen",
-        WorkspaceEditorEntryKind.WorkspaceTab => "Workspace-only screen",
+        WorkspaceEditorEntryKind.Connection => CommonText.Connection,
+        WorkspaceEditorEntryKind.SavedScreen => WorkspacesText.EditorSavedScreenLabel,
+        WorkspaceEditorEntryKind.WorkspaceTab => WorkspacesText.EditorOwnScreenHeading,
         _ => throw new ArgumentOutOfRangeException(),
     };
 
@@ -64,7 +64,7 @@ public sealed class WorkspaceEntryEditorViewModel : ObservableObject, IDisposabl
     /// that nothing else shares — which is the difference that decides whether
     /// editing it elsewhere changes what this workspace opens.
     /// </summary>
-    public string BadgeLabel => IsWorkspaceTab ? "Workspace-only" : "Saved";
+    public string BadgeLabel => IsWorkspaceTab ? WorkspacesText.EntryBadgeWorkspaceOnly : WorkspacesText.EntryBadgeSaved;
 
     public bool IsWorkspaceOnly => IsWorkspaceTab;
 
@@ -136,9 +136,9 @@ public sealed class WorkspaceEntryEditorViewModel : ObservableObject, IDisposabl
 
             return Kind switch
             {
-                WorkspaceEditorEntryKind.Connection => SelectedConnection?.Name ?? "Missing connection",
-                WorkspaceEditorEntryKind.SavedScreen => SelectedScreen?.Name ?? "Missing saved screen",
-                WorkspaceEditorEntryKind.WorkspaceTab => Tab?.Name ?? "Workspace screen",
+                WorkspaceEditorEntryKind.Connection => SelectedConnection?.Name ?? WorkspacesText.EntryMissingConnection,
+                WorkspaceEditorEntryKind.SavedScreen => SelectedScreen?.Name ?? WorkspacesText.EntryMissingScreen,
+                WorkspaceEditorEntryKind.WorkspaceTab => Tab?.Name ?? WorkspacesText.EntryWorkspaceScreen,
                 _ => throw new ArgumentOutOfRangeException(),
             };
         }
@@ -152,17 +152,17 @@ public sealed class WorkspaceEntryEditorViewModel : ObservableObject, IDisposabl
     public string Detail => Kind switch
     {
         WorkspaceEditorEntryKind.Connection => SelectedConnection is not { IsAvailable: true } connection
-            ? "Select a connection"
+            ? WorkspacesText.EntrySelectConnection
             : RepeatsName(connection.Name)
                 ? connection.Kind
                 : $"{connection.Name} · {connection.Kind}",
         WorkspaceEditorEntryKind.SavedScreen => SelectedScreen is not { IsAvailable: true } screen
-            ? "Select a saved screen"
+            ? WorkspacesText.EntrySelectScreen
             : RepeatsName(screen.Name)
                 ? screen.LayoutName
                 : $"{screen.Name} · {screen.LayoutName}",
         WorkspaceEditorEntryKind.WorkspaceTab => Tab is null
-            ? "Tab unavailable"
+            ? WorkspacesText.EntryTabUnavailable
             : $"{Tab.SelectedLayout.DisplayName} · {CommonText.PanelCount(Tab.Panels.Count)}",
         _ => throw new ArgumentOutOfRangeException(),
     };
@@ -184,7 +184,7 @@ public sealed class WorkspaceEntryEditorViewModel : ObservableObject, IDisposabl
         _ => true,
     };
 
-    public string ReferenceStatus => HasMissingReference ? "Repair required" : "Available";
+    public string ReferenceStatus => HasMissingReference ? WorkspacesText.EditorRepairRequired : WorkspacesText.EntryAvailable;
 
     internal static WorkspaceEntryEditorViewModel Create(
         WorkspaceEntry entry,

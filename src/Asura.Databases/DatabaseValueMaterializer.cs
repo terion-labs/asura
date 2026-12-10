@@ -6,6 +6,7 @@ using System.Numerics;
 using System.Text;
 using System.Text.Json;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Databases;
 
@@ -93,10 +94,10 @@ internal static partial class DatabaseValueMaterializer
             var streamCopy = CopyStreamBounded(stream);
             if (streamCopy.Outcome == StreamCopyOutcome.Oversized)
             {
-                var size = streamCopy.Length is { } length
-                    ? $" ({length.ToString(CultureInfo.InvariantCulture)} bytes)"
-                    : string.Empty;
-                var message = $"Binary value exceeds the {MaximumDetachedBinaryBytes.ToString(CultureInfo.InvariantCulture)} byte materialization limit{size}.";
+                var limit = MaximumDetachedBinaryBytes.ToString(CultureInfo.InvariantCulture);
+                var message = streamCopy.Length is { } length
+                    ? DatabaseText.ValueBinaryTooLargeSized(limit, length.ToString(CultureInfo.InvariantCulture))
+                    : DatabaseText.ValueBinaryTooLarge(limit);
                 return new DatabaseValue(
                     message,
                     DatabaseValueKind.Other,

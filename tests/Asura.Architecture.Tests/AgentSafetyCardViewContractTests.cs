@@ -154,7 +154,7 @@ public sealed class AgentSafetyCardViewContractTests
                 StringComparison.Ordinal));
 
     private static XDocument LoadView(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -162,7 +162,7 @@ public sealed class AgentSafetyCardViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadComponent(string component) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",

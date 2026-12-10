@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Application.Previews;
 
 /// <summary>
@@ -71,7 +73,7 @@ public static class BinaryFormats
 {
     public sealed record BinaryFormat(string Symbol, string Name, string Detail);
 
-    private const string NoPreview = "No preview for this kind of file";
+    private static string NoPreview => FilesText.FilePreviewNoPreview;
 
     public static BinaryFormat Describe(string fileName, string mediaType)
     {
@@ -83,7 +85,7 @@ public static class BinaryFormats
 
         return new BinaryFormat(
             FileKinds.DocumentSymbol,
-            PreviewText.Extension(fileName).Length == 0 ? "Binary file" : FileKinds.Describe(fileName),
+            PreviewText.Extension(fileName).Length == 0 ? FilesText.FilePreviewBinaryFile : FileKinds.Describe(fileName),
             DescribeMedia(mediaType));
     }
 

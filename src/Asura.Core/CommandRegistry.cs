@@ -43,7 +43,8 @@ public sealed class CommandRegistry
         return [.. _commands.Values
             .Where(command => command.Id.Value.Contains(query, StringComparison.OrdinalIgnoreCase)
                 || command.Title.Contains(query, StringComparison.OrdinalIgnoreCase)
-                || command.Category.Contains(query, StringComparison.OrdinalIgnoreCase))
+                || command.Category.Contains(query, StringComparison.OrdinalIgnoreCase)
+                || command.CategoryTitle.Contains(query, StringComparison.OrdinalIgnoreCase))
             .OrderBy(command => command.Category, StringComparer.OrdinalIgnoreCase)
             .ThenBy(command => command.Title, StringComparer.OrdinalIgnoreCase)];
     }

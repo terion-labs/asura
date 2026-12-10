@@ -8,6 +8,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Processes;
 
 namespace Asura.Infrastructure;
@@ -362,7 +363,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Checking the Apple container runtime…"));
+                WorkspacesText.IsolationProgressCheckingAppleRuntime));
             var versionResult = await RunAsync(
                 ["system", "version", "--format", "json"],
                 ProbeTimeout,
@@ -389,7 +390,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             // every cold provider preparation repairs a prior interrupted first-run kernel
             // install, while an already-ready runtime returns immediately.
             progress?.Report(new WorkspaceIsolationProgress(
-                "Starting Apple container services and checking its Linux kernel…"));
+                WorkspacesText.IsolationProgressStartingAppleServicesKernel));
             var runtimeProgress = progress is null
                 ? null
                 : new AppleContainerRuntimeProgress(progress);
@@ -408,7 +409,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             if (_useHostOnlyNetwork)
             {
                 progress?.Report(new WorkspaceIsolationProgress(
-                    "Preparing the workspace host-only network…"));
+                    WorkspacesText.IsolationProgressPreparingHostOnlyNetwork));
                 var networkResult = await EnsureNetworkAsync(resourceName, cancellationToken)
                     .ConfigureAwait(false);
                 if (networkResult is WorkspaceIsolationResult<WorkspaceIsolationNetworkBinding>.Failure networkFailure)
@@ -439,7 +440,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
                 }
 
                 progress?.Report(new WorkspaceIsolationProgress(
-                    "Creating the persistent workspace isolate…"));
+                    WorkspacesText.IsolationProgressCreatingIsolate));
                 if (_useHostOnlyNetwork
                     && !TryPreparePacketTransport(resource.Network!))
                 {
@@ -557,7 +558,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Starting the persistent workspace isolate…"));
+                WorkspacesText.IsolationProgressStartingIsolate));
             var start = await RunAsync(
                 ["start", resourceName],
                 LifecycleTimeout,
@@ -581,7 +582,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Checking the workspace isolate…"));
+                WorkspacesText.IsolationProgressCheckingIsolate));
             if (!await EnsureGuestRuntimeAsync(resourceName, cancellationToken).ConfigureAwait(false))
             {
                 var error = cancellationToken.IsCancellationRequested
@@ -633,7 +634,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Removing the existing workspace environment…"));
+                WorkspacesText.IsolationProgressRemovingEnvironment));
             var inspect = await RunAsync(
                     ["inspect", resourceName],
                     ProbeTimeout,
@@ -1438,7 +1439,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
         CancellationToken cancellationToken)
     {
         progress?.Report(new WorkspaceIsolationProgress(
-            "Starting the workspace isolate to save its files…"));
+            WorkspacesText.IsolationProgressStartingToSave));
         var live = await RunAsync(
                 ["exec", resourceName, "/bin/true"],
                 ProbeTimeout,
@@ -1470,7 +1471,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             var containerfilePath = Path.Combine(temporaryDirectory.FullName, "Containerfile");
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Saving installed packages and guest files…"));
+                WorkspacesText.IsolationProgressSavingFiles));
             var archive = await RunAsync(
                     [
                         "exec",
@@ -1487,13 +1488,12 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             if (!archive.IsSuccess)
             {
                 progress?.Report(new WorkspaceIsolationProgress(
-                    "Could not save workspace files: "
-                    + BoundedDiagnostic(archive.StandardError)));
+                    WorkspacesText.IsolationProgressSaveFilesFailed(BoundedDiagnostic(archive.StandardError))));
                 return archive;
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Copying the saved workspace files…"));
+                WorkspacesText.IsolationProgressCopyingSavedFiles));
             var copy = await RunAsync(
                     ["copy", $"{resourceName}:{GuestSnapshotArchivePath}", archivePath],
                     timeout: null,
@@ -1507,13 +1507,12 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             if (!copy.IsSuccess)
             {
                 progress?.Report(new WorkspaceIsolationProgress(
-                    "Could not copy saved workspace files: "
-                    + BoundedDiagnostic(copy.StandardError)));
+                    WorkspacesText.IsolationProgressCopySavedFilesFailed(BoundedDiagnostic(copy.StandardError))));
                 return copy;
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Stopping the workspace isolate before applying its configuration…"));
+                WorkspacesText.IsolationProgressStoppingToApply));
             var stop = await RunAsync(
                     ["stop", "--time", "5", resourceName],
                     LifecycleTimeout,
@@ -1542,7 +1541,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
 
             var snapshotImage = SnapshotImageReference(resourceName);
             progress?.Report(new WorkspaceIsolationProgress(
-                "Building the preserved workspace image…"));
+                WorkspacesText.IsolationProgressBuildingPreservedImage));
             var build = await RunAsync(
                     [
                         "build",
@@ -1561,7 +1560,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             }
 
             progress?.Report(new WorkspaceIsolationProgress(
-                "Replacing the workspace isolate with the updated configuration…"));
+                WorkspacesText.IsolationProgressReplacingIsolate));
             var delete = await RunAsync(
                     ["delete", resourceName],
                     LifecycleTimeout,
@@ -1667,7 +1666,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             || !string.Equals(imageReference, DefaultImageReference, StringComparison.Ordinal))
         {
             progress?.Report(new WorkspaceIsolationProgress(
-                "Downloading the selected workspace image…"));
+                WorkspacesText.IsolationProgressDownloadingSelectedImage));
             var imageProgress = progress is null
                 ? null
                 : new AppleContainerImageProgress(progress);
@@ -1680,7 +1679,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
         }
 
         progress?.Report(new WorkspaceIsolationProgress(
-            $"Checking the prepared {DefaultImageReference} workspace image…"));
+            WorkspacesText.IsolationProgressCheckingPreparedImage(DefaultImageReference)));
         var inspect = await RunAsync(
                 ["image", "inspect", DefaultRuntimeImageReference],
                 ProbeTimeout,
@@ -1692,7 +1691,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
         }
 
         progress?.Report(new WorkspaceIsolationProgress(
-            $"Preparing a bootable workspace image from {DefaultImageBaseReference}…"));
+            WorkspacesText.IsolationProgressPreparingBootableImage(DefaultImageBaseReference)));
         DirectoryInfo? buildDirectory = null;
         try
         {
@@ -1776,7 +1775,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
         CancellationToken cancellationToken)
     {
         progress?.Report(new WorkspaceIsolationProgress(
-            "Stopping the workspace isolate before changing its runtime image…"));
+            WorkspacesText.IsolationProgressStoppingToChangeImage));
         var stop = await RunAsync(
                 ["stop", "--time", "5", resourceName],
                 LifecycleTimeout,
@@ -1807,7 +1806,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
         }
 
         progress?.Report(new WorkspaceIsolationProgress(
-            "Rebuilding the workspace isolate with the selected image…"));
+            WorkspacesText.IsolationProgressRebuildingIsolate));
         var delete = await RunAsync(
                 ["delete", resourceName],
                 LifecycleTimeout,
@@ -2882,7 +2881,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
                     _tail = _tail[^MaximumTailCharacters..];
                 }
 
-                var status = CurrentStatus(_tail);
+                var (status, percent) = CurrentStatus(_tail);
                 if (status is null || string.Equals(status, _lastStatus, StringComparison.Ordinal))
                 {
                     return;
@@ -2891,48 +2890,48 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
                 _lastStatus = status;
                 progress.Report(new WorkspaceIsolationProgress(
                     status,
-                    AppleContainerProgressFraction.FromStatus(status)));
+                    AppleContainerProgressFraction.FromPercent(percent)));
             }
         }
 
-        private static string? CurrentStatus(string output)
+        private static (string? Status, string? Percent) CurrentStatus(string output)
         {
             var bestIndex = -1;
             string? status = null;
             Consider(
                 output,
                 "Launching container-apiserver",
-                "Starting Apple container services…",
+                WorkspacesText.IsolationProgressStartingAppleServices,
                 ref bestIndex,
                 ref status);
             Consider(
                 output,
                 "Testing access to container-apiserver",
-                "Waiting for Apple container services…",
+                WorkspacesText.IsolationProgressWaitingAppleServices,
                 ref bestIndex,
                 ref status);
             Consider(
                 output,
                 "Verifying machine API server is running",
-                "Checking the Apple container machine service…",
+                WorkspacesText.IsolationProgressCheckingAppleMachine,
                 ref bestIndex,
                 ref status);
             Consider(
                 output,
                 "Installing kernel",
-                "Downloading and installing the Apple container Linux kernel…",
+                WorkspacesText.IsolationProgressInstallingKernel,
                 ref bestIndex,
                 ref status);
             Consider(
                 output,
                 "Verifying kernel archive",
-                "Verifying the Apple container Linux kernel…",
+                WorkspacesText.IsolationProgressVerifyingKernel,
                 ref bestIndex,
                 ref status);
             Consider(
                 output,
                 "Unpacking kernel",
-                "Unpacking the Apple container Linux kernel…",
+                WorkspacesText.IsolationProgressUnpackingKernel,
                 ref bestIndex,
                 ref status);
 
@@ -2940,7 +2939,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             var downloadIndex = output.LastIndexOf(downloadMarker, StringComparison.Ordinal);
             if (downloadIndex <= bestIndex)
             {
-                return status;
+                return (status, null);
             }
 
             var valueStart = downloadIndex + downloadMarker.Length;
@@ -2953,8 +2952,8 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             return valueEnd > valueStart
                    && valueEnd < output.Length
                    && output[valueEnd] == '%'
-                ? $"Downloading the Apple container Linux kernel… {output[valueStart..valueEnd]}%"
-                : "Downloading the Apple container Linux kernel…";
+                ? (WorkspacesText.IsolationProgressDownloadingKernelPercent(output[valueStart..valueEnd]), output[valueStart..valueEnd])
+                : (WorkspacesText.IsolationProgressDownloadingKernel, null);
         }
 
         private static void Consider(
@@ -2998,7 +2997,7 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
                     _tail = _tail[^MaximumTailCharacters..];
                 }
 
-                var status = CurrentStatus(_tail);
+                var (status, percent) = CurrentStatus(_tail);
                 if (string.Equals(status, _lastStatus, StringComparison.Ordinal))
                 {
                     return;
@@ -3007,17 +3006,17 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
                 _lastStatus = status;
                 progress.Report(new WorkspaceIsolationProgress(
                     status,
-                    AppleContainerProgressFraction.FromStatus(status)));
+                    AppleContainerProgressFraction.FromPercent(percent)));
             }
         }
 
-        private static string CurrentStatus(string output)
+        private static (string Status, string? Percent) CurrentStatus(string output)
         {
             const string marker = "Fetching image ";
             var markerIndex = output.LastIndexOf(marker, StringComparison.Ordinal);
             if (markerIndex < 0)
             {
-                return "Downloading the workspace image…";
+                return (WorkspacesText.IsolationProgressDownloadingImage, null);
             }
 
             var valueStart = markerIndex + marker.Length;
@@ -3030,8 +3029,8 @@ public sealed partial class AppleContainerWorkspaceIsolationProvider : IWorkspac
             return valueEnd > valueStart
                    && valueEnd < output.Length
                    && output[valueEnd] == '%'
-                ? $"Downloading the workspace image… {output[valueStart..valueEnd]}%"
-                : "Downloading the workspace image…";
+                ? (WorkspacesText.IsolationProgressDownloadingImagePercent(output[valueStart..valueEnd]), output[valueStart..valueEnd])
+                : (WorkspacesText.IsolationProgressDownloadingImage, null);
         }
     }
 
@@ -3161,26 +3160,20 @@ internal sealed record AppleContainerCommandResult
 
 /// <summary>
 /// The fraction behind a container download status. The CLI prints a
-/// percentage and nothing else measurable, and the status already carries it.
+/// percentage and nothing else measurable; the digits are carried beside the
+/// status, which is a translated sentence and is never parsed back.
 /// </summary>
 internal static class AppleContainerProgressFraction
 {
-    public static double? FromStatus(string status)
+    public static double? FromPercent(string? digits)
     {
-        ArgumentNullException.ThrowIfNull(status);
-        if (!status.EndsWith('%'))
+        if (string.IsNullOrEmpty(digits))
         {
             return null;
         }
 
-        var start = status.Length - 1;
-        while (start > 0 && char.IsAsciiDigit(status[start - 1]))
-        {
-            start--;
-        }
-
         return int.TryParse(
-                status.AsSpan(start, status.Length - 1 - start),
+                digits,
                 System.Globalization.NumberStyles.None,
                 System.Globalization.CultureInfo.InvariantCulture,
                 out var percent)

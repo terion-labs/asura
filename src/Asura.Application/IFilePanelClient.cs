@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Application;
 
 /// <summary>
@@ -102,7 +104,7 @@ public static class FilePanelMutationErrors
     public static FilePanelError Unsupported { get; } = new(
         FilePanelErrorCode.UnsupportedCapability,
         "file_mutation_unsupported",
-        "This connection does not support this file mutation.",
+        FilesText.FileMutationUnsupported,
         Retryable: false);
 }
 
@@ -111,6 +113,6 @@ public static class FilePanelAccessControlErrors
     public static FilePanelError Unsupported { get; } = new(
         FilePanelErrorCode.UnsupportedCapability,
         "file_access_control_unsupported",
-        "This connection does not describe who can read or change its files.",
+        FilesText.FileAccessControlUnsupported,
         Retryable: false);
 }

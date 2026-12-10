@@ -1,7 +1,9 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
 using Asura.App;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using FluentIcons.Common;
 
@@ -308,7 +310,7 @@ public enum PanelSide
 /// same gesture works from the canvas edge or from a split.
 /// </summary>
 public sealed class PanelPlaceholderViewModel(PanelInstanceId id)
-    : RuntimePanelViewModel(id, PanelKind.Placeholder, "New panel", "CHOOSE");
+    : RuntimePanelViewModel(id, PanelKind.Placeholder, ShellText.PlaceholderPanelName, WorkspacesText.PlaceholderPanelKindLabel);
 
 public enum PanelFocusDirection
 {
@@ -2127,8 +2129,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
     private bool _hasObservedActiveSession;
     private ConnectionPanelState _connectionState;
     private ConnectionRuntimeError? _connectionError;
-    private string _connectionStatus = "Preparing connection";
-    private string _connectionDetail = "Validating the saved connection profile…";
+    private string _connectionStatus = TerminalText.PreparingConnectionStatus;
+    private string _connectionDetail = TerminalText.ValidatingProfileDetail;
     private string? _warningMessage;
     private SshHostKeyReview? _hostKeyReview;
     private ConnectionReconnectState _reconnectState;
@@ -2554,8 +2556,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
     public string StartupCommandErrorTitle => StartupCommandError?.Code ==
         TerminalStartupCommandDispatchErrorCode.AuditPersistenceFailure
-            ? "Startup command audit unavailable"
-            : "Startup commands not confirmed";
+            ? WorkspacesText.StartupCommandAuditUnavailable
+            : WorkspacesText.StartupCommandsNotConfirmed;
 
     public string StartupCommandErrorDetail
     {
@@ -2568,11 +2570,11 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
             if (_startupCommandFailureStopped)
             {
-                return $"{error.Message} The saved startup commands won't be retried automatically. The terminal remains open.";
+                return WorkspacesText.StartupCommandsStopped(error.Message);
             }
 
             return error.Retryable && StartupCommands.Count > 0
-                ? $"{error.Message} Retrying while this session remains live."
+                ? WorkspacesText.StartupCommandsRetrying(error.Message)
                 : error.Message;
         }
     }
@@ -2602,7 +2604,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         {
             if (!Equals(_connectionError, value))
             {
-                ReportError(value?.Message, "Terminal connection failed");
+                ReportError(value?.Message, TerminalText.ConnectionFailedTitle);
                 _connectionError = value;
                 OnPropertyChanged();
                 OnPropertyChanged(nameof(CanRetry));
@@ -2724,18 +2726,18 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
     public string HostKeyReviewTitle => HostKeyReview?.Disposition switch
     {
-        SshHostKeyDisposition.Unknown => "Unknown SSH host key",
-        SshHostKeyDisposition.Changed => "SSH host key changed",
-        SshHostKeyDisposition.Trusted => "SSH host key trusted",
+        SshHostKeyDisposition.Unknown => ConnectionsText.HostKeyReviewUnknownTitle,
+        SshHostKeyDisposition.Changed => ConnectionsText.HostKeyReviewChangedTitle,
+        SshHostKeyDisposition.Trusted => ConnectionsText.HostKeyReviewTrustedTitle,
         _ => string.Empty,
     };
 
     public string TrustedHostKeyFingerprint => HostKeyReview?.Trusted?.Sha256Fingerprint
-        ?? "No previously trusted key";
+        ?? ConnectionsText.NoPreviouslyTrustedKey;
 
     public string TrustHostKeyLabel => HostKeyReview?.Disposition == SshHostKeyDisposition.Changed
-        ? "Replace Trusted Key…"
-        : "Trust Host Key…";
+        ? ConnectionsText.ReplaceTrustedKeyButton
+        : ConnectionsText.TrustHostKeyButton;
 
     public bool CanTrustHostKey => HostKeyReview?.Disposition is
         SshHostKeyDisposition.Unknown or SshHostKeyDisposition.Changed;
@@ -2746,38 +2748,42 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         && IsConnecting;
 
     public string CancelConnectionLabel => ReconnectAttempt > 0
-        ? "Cancel Reconnect"
-        : "Cancel Connection";
+        ? TerminalText.CancelReconnect
+        : TerminalText.CancelConnection;
 
     public string ReconnectStatus => ReconnectState switch
     {
         ConnectionReconnectState.Waiting when NextReconnectDelay is { } delay =>
-            $"Reconnect {ReconnectAttempt}/{_reconnectPolicy.MaximumAttempts} in {delay.TotalSeconds:0.#}s",
+            TerminalText.ReconnectWaiting(
+                ReconnectAttempt.ToString(CultureInfo.CurrentCulture),
+                _reconnectPolicy.MaximumAttempts.ToString(CultureInfo.CurrentCulture),
+                delay.TotalSeconds.ToString("0.#", CultureInfo.CurrentCulture)),
         ConnectionReconnectState.Attempting =>
-            $"Reconnect {ReconnectAttempt}/{_reconnectPolicy.MaximumAttempts} in progress",
-        ConnectionReconnectState.WaitingForSession => "Waiting for the reconnected terminal",
-        ConnectionReconnectState.Connected => "Connection restored",
-        ConnectionReconnectState.Exhausted => "Automatic reconnect attempts exhausted",
-        ConnectionReconnectState.Cancelled => "Automatic reconnect canceled",
+            TerminalText.ReconnectAttempting(
+                ReconnectAttempt.ToString(CultureInfo.CurrentCulture),
+                _reconnectPolicy.MaximumAttempts.ToString(CultureInfo.CurrentCulture)),
+        ConnectionReconnectState.WaitingForSession => TerminalText.ReconnectWaitingForSession,
+        ConnectionReconnectState.Connected => TerminalText.ReconnectConnected,
+        ConnectionReconnectState.Exhausted => TerminalText.ReconnectExhausted,
+        ConnectionReconnectState.Cancelled => TerminalText.ReconnectCanceled,
         _ => string.Empty,
     };
 
     public string RecoveryLabel => ConnectionError?.RecoveryAction switch
     {
         ConnectionRecoveryAction.ConfigureTerminalContinuity =>
-            (ConnectionError.Code == ConnectionRuntimeErrorCode.TerminalMultiplexerMissing
-                ? "Proceed without continuity to open a plain terminal and install tmux or GNU Screen on the remote host. Then open a new terminal to use continuity. "
-                : "To start a fresh session, close this failed tab and reopen the connection. ")
-            + "Proceed without continuity applies only to this tab. Your workspace setting stays unchanged.",
-        ConnectionRecoveryAction.InstallRuntime => "Install the program this connection needs, then try again.",
-        ConnectionRecoveryAction.UnlockSecretVault => $"Unlock {PlatformTerms.SecretStore}, then try again.",
-        ConnectionRecoveryAction.ProvideAuthentication => "Check the sign-in settings for this connection, then try again.",
-        ConnectionRecoveryAction.ReviewHostKey => "Review the host key, then connect again.",
-        ConnectionRecoveryAction.GrantPermission => "Allow access in the system settings, then try again.",
-        ConnectionRecoveryAction.SelectContainer => "Edit the connection to choose a running container.",
-        ConnectionRecoveryAction.SelectDistribution => "Edit the connection to choose an installed WSL distribution.",
-        ConnectionRecoveryAction.EditProfile => "Edit the connection, then try again.",
-        ConnectionRecoveryAction.Retry or ConnectionRecoveryAction.Reconnect => "Try again.",
+            ConnectionError.Code == ConnectionRuntimeErrorCode.TerminalMultiplexerMissing
+                ? TerminalText.RecoveryMultiplexerMissing
+                : TerminalText.RecoverySessionMissing,
+        ConnectionRecoveryAction.InstallRuntime => TerminalText.RecoveryInstallRuntime,
+        ConnectionRecoveryAction.UnlockSecretVault => ConnectionsText.RecoveryUnlockSecretStore(PlatformTerms.SecretStore),
+        ConnectionRecoveryAction.ProvideAuthentication => TerminalText.RecoveryProvideAuthentication,
+        ConnectionRecoveryAction.ReviewHostKey => ConnectionsText.RecoveryReviewHostKey,
+        ConnectionRecoveryAction.GrantPermission => ConnectionsText.RecoveryGrantPermission,
+        ConnectionRecoveryAction.SelectContainer => TerminalText.RecoverySelectContainer,
+        ConnectionRecoveryAction.SelectDistribution => TerminalText.RecoverySelectDistribution,
+        ConnectionRecoveryAction.EditProfile => ConnectionsText.RecoveryEditProfile,
+        ConnectionRecoveryAction.Retry or ConnectionRecoveryAction.Reconnect => CommonText.TryAgainSentence,
         _ => string.Empty,
     };
 
@@ -2823,9 +2829,9 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         NextReconnectDelay = null;
         ConnectionState = ConnectionPanelState.Failed;
         ConnectionStatus = ReconnectAttempt > 0
-            ? "Reconnect canceled"
-            : "Connection canceled";
-        ConnectionDetail = "The terminal remains disconnected. Retry when you are ready.";
+            ? TerminalText.ReconnectCanceledStatus
+            : TerminalText.ConnectionCanceledStatus;
+        ConnectionDetail = TerminalText.CanceledDetail;
     }
 
     internal CancellationToken ConnectionAttemptToken =>
@@ -2860,7 +2866,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         if (result is ConnectionRuntimeResult<SshHostKeyReview>.Failure failure)
         {
             ConnectionError = failure.Error;
-            ConnectionStatus = "Host key not trusted";
+            ConnectionStatus = ConnectionsText.HostKeyNotTrustedStatus;
             ConnectionDetail = failure.Error.Message;
             return;
         }
@@ -2955,8 +2961,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
             NextReconnectDelay = null;
             ReconnectState = ConnectionReconnectState.Connected;
             ConnectionState = ConnectionPanelState.Ready;
-            ConnectionStatus = "Connected";
-            ConnectionDetail = "The terminal session is live.";
+            ConnectionStatus = TerminalText.ConnectedStatus;
+            ConnectionDetail = TerminalText.ConnectedDetail;
             return;
         }
 
@@ -2978,8 +2984,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 BeginAutomaticReconnect(ConnectionRuntimeError.Create(code));
                 ReconnectState = ConnectionReconnectState.Idle;
                 ConnectionStatus = code == ConnectionRuntimeErrorCode.TerminalMultiplexerMissing
-                    ? "Terminal continuity unavailable"
-                    : "Saved terminal session unavailable";
+                    ? TerminalText.ContinuityUnavailable
+                    : TerminalText.SavedSessionUnavailable;
                 return;
             }
 
@@ -2998,8 +3004,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
             ConnectionState = ConnectionPanelState.Failed;
             ReconnectState = ConnectionReconnectState.Idle;
             ConnectionStatus = _connection.Endpoint is ConnectionEndpoint.Ssh
-                ? "Connection failed"
-                : "Session ended";
+                ? TerminalText.ConnectionFailedStatus
+                : TerminalText.SessionEndedStatus;
             ConnectionDetail = snapshot.Descriptor.StatusDetail;
         }
     }
@@ -3099,8 +3105,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         HostKeyReview = null;
         WarningMessage = null;
         ConnectionState = ConnectionPanelState.Planning;
-        ConnectionStatus = "Preparing connection";
-        ConnectionDetail = "Validating the saved connection profile…";
+        ConnectionStatus = TerminalText.PreparingConnectionStatus;
+        ConnectionDetail = TerminalText.ValidatingProfileDetail;
         Initialization = RunConnectionLoopAsync(
             _attempt,
             waitBeforeFirstAttempt,
@@ -3123,8 +3129,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                     ReconnectState = ConnectionReconnectState.Exhausted;
                     NextReconnectDelay = null;
                     ConnectionState = ConnectionPanelState.Failed;
-                    ConnectionStatus = "Connection unavailable";
-                    ConnectionDetail = "Automatic reconnect attempts were exhausted.";
+                    ConnectionStatus = TerminalText.ConnectionUnavailableStatus;
+                    ConnectionDetail = TerminalText.ReconnectExhaustedDetail;
                     return;
                 }
 
@@ -3132,7 +3138,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 NextReconnectDelay = _reconnectPolicy.DelayForAttempt(ReconnectAttempt);
                 ReconnectState = ConnectionReconnectState.Waiting;
                 ConnectionState = ConnectionPanelState.Reconnecting;
-                ConnectionStatus = "Waiting to reconnect";
+                ConnectionStatus = TerminalText.WaitingToReconnect;
                 ConnectionDetail = ReconnectStatus;
                 try
                 {
@@ -3145,7 +3151,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
                 ReconnectState = ConnectionReconnectState.Attempting;
                 NextReconnectDelay = null;
-                ConnectionStatus = "Reconnecting";
+                ConnectionStatus = ConnectionsText.ProgressReconnecting;
                 ConnectionDetail = ReconnectStatus;
             }
 
@@ -3162,8 +3168,10 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 ReconnectState = ReconnectAttempt > 0
                     ? ConnectionReconnectState.WaitingForSession
                     : ConnectionReconnectState.Idle;
-                ConnectionStatus = ReconnectAttempt > 0 ? "Starting reconnected terminal" : "Starting terminal";
-                ConnectionDetail = "The connection plan is ready.";
+                ConnectionStatus = ReconnectAttempt > 0
+                    ? TerminalText.StartingReconnected
+                    : TerminalText.Starting;
+                ConnectionDetail = TerminalText.PlanReadyDetail;
                 return;
             }
 
@@ -3171,15 +3179,15 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
             {
                 ConnectionState = ConnectionPanelState.CredentialBrokerRequired;
                 ReconnectState = ConnectionReconnectState.Idle;
-                ConnectionStatus = "Credential delivery unavailable";
-                ConnectionDetail = "The saved password is ready, but this version of Asura can't pass it to an SSH terminal without exposing it. Testing the connection in Settings still signs in with it.";
+                ConnectionStatus = TerminalText.CredentialDeliveryUnavailable;
+                ConnectionDetail = TerminalText.CredentialDeliveryUnavailableDetail;
                 return;
             }
 
             ConnectionError = outcome.Error;
             ConnectionState = ConnectionPanelState.Failed;
-            ConnectionStatus = "Connection unavailable";
-            ConnectionDetail = outcome.Error?.Message ?? "Asura couldn't prepare the connection. Try again.";
+            ConnectionStatus = TerminalText.ConnectionUnavailableStatus;
+            ConnectionDetail = outcome.Error?.Message ?? TerminalText.PrepareFailedDetail;
             if (outcome.Error is null || !ShouldReconnect(outcome.Error))
             {
                 ReconnectState = ConnectionReconnectState.Idle;
@@ -3324,7 +3332,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         if (!ShouldReconnect(error))
         {
             ConnectionState = ConnectionPanelState.Failed;
-            ConnectionStatus = "Connection unavailable";
+            ConnectionStatus = TerminalText.ConnectionUnavailableStatus;
             ConnectionDetail = error.Message;
             return;
         }
@@ -3358,16 +3366,16 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
     private static string ProgressTitle(ConnectionProgressStage stage) => stage switch
     {
-        ConnectionProgressStage.ValidatingProfile => "Validating connection",
-        ConnectionProgressStage.DetectingRuntime => "Detecting runtime",
-        ConnectionProgressStage.ResolvingCredentials => "Checking credentials",
-        ConnectionProgressStage.BuildingLaunchPlan => "Preparing terminal",
-        ConnectionProgressStage.InspectingHostKey => "Inspecting host key",
-        ConnectionProgressStage.Authenticating => "Authenticating",
-        ConnectionProgressStage.ProbingEndpoint => "Testing endpoint",
-        ConnectionProgressStage.Reconnecting => "Reconnecting",
-        ConnectionProgressStage.Completed => "Connection prepared",
-        _ => "Preparing connection",
+        ConnectionProgressStage.ValidatingProfile => TerminalText.ProgressValidatingProfile,
+        ConnectionProgressStage.DetectingRuntime => ConnectionsText.ProgressDetectingRuntime,
+        ConnectionProgressStage.ResolvingCredentials => ConnectionsText.ProgressCheckingCredentials,
+        ConnectionProgressStage.BuildingLaunchPlan => TerminalText.ProgressBuildingLaunchPlan,
+        ConnectionProgressStage.InspectingHostKey => ConnectionsText.ProgressInspectingHostKey,
+        ConnectionProgressStage.Authenticating => ConnectionsText.ProgressAuthenticating,
+        ConnectionProgressStage.ProbingEndpoint => TerminalText.ProgressProbingEndpoint,
+        ConnectionProgressStage.Reconnecting => ConnectionsText.ProgressReconnecting,
+        ConnectionProgressStage.Completed => TerminalText.ProgressCompleted,
+        _ => TerminalText.PreparingConnectionStatus,
     };
 
     private static string? DescribeWarnings(IReadOnlyList<ConnectionPlanWarning> warnings)
@@ -3380,13 +3388,13 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         var messages = warnings.Select(warning => warning switch
         {
             ConnectionPlanWarning.HostKeyVerificationDisabled =>
-                "SSH host-key verification is disabled.",
+                TerminalText.WarningHostKeyVerificationDisabled,
             ConnectionPlanWarning.SecretBrokerRequired =>
-                "This connection requires the secure credential broker.",
+                TerminalText.WarningSecretBrokerRequired,
             ConnectionPlanWarning.RemoteEnvironmentRequiresServerAcceptance =>
-                "SSH environment forwarding requires matching AcceptEnv rules on the remote server.",
+                TerminalText.WarningRemoteEnvironment,
             ConnectionPlanWarning.SshStartupDirectoryRequiresPosixShell =>
-                "Starting in a working directory over SSH needs a host with /bin/sh. Hosts that run Windows OpenSSH don't support this option.",
+                TerminalText.WarningStartupDirectory,
             _ => throw new ArgumentOutOfRangeException(nameof(warnings), warning, null),
         });
         return string.Join(' ', messages);
@@ -3417,7 +3425,7 @@ public class UnavailableRuntimePanelViewModel(
 {
     public string CapabilityMessage { get; protected set; } = capabilityMessage;
 
-    public virtual string StateHeading => "Panel unavailable";
+    public virtual string StateHeading => WorkspacesText.PanelUnavailableHeading;
 
     public virtual string? StateActionLabel => null;
 

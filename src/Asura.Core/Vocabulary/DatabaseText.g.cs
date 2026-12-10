@@ -10,36 +10,1356 @@ public static partial class DatabaseText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Database", typeof(DatabaseText).Assembly);
 
+    /// <summary>Asura couldn’t add the selected file. {reason}</summary>
+    public static string AddFileFailed(string reason) => Catalog.Format(nameof(AddFileFailed), MessageArgument.Of(reason));
+
+    /// <summary>Add a filter condition</summary>
+    public static string AddFilterConditionName => Catalog.Get(nameof(AddFilterConditionName));
+
+    /// <summary>Add a condition</summary>
+    public static string AddFilterConditionTooltip => Catalog.Get(nameof(AddFilterConditionTooltip));
+
+    /// <summary>Add Row</summary>
+    public static string AddRow => Catalog.Get(nameof(AddRow));
+
+    /// <summary>Add a database row from the context menu</summary>
+    public static string AddRowMenuName => Catalog.Get(nameof(AddRowMenuName));
+
+    /// <summary>Add a database row</summary>
+    public static string AddRowName => Catalog.Get(nameof(AddRowName));
+
+    /// <summary>Add a row</summary>
+    public static string AddRowTooltip => Catalog.Get(nameof(AddRowTooltip));
+
+    /// <summary>Apply the database cell editor value</summary>
+    public static string ApplyCellEditorName => Catalog.Get(nameof(ApplyCellEditorName));
+
+    /// <summary>Apply the table filter</summary>
+    public static string ApplyFilterName => Catalog.Get(nameof(ApplyFilterName));
+
+    /// <summary>Catalog extraction stopped after {seconds} seconds.</summary>
+    public static string CatalogExtractionTimedOut(string seconds) => Catalog.Format(nameof(CatalogExtractionTimedOut), MessageArgument.Of(seconds));
+
+    /// <summary>Only the first {loaded} of {total} objects were loaded.</summary>
+    public static string CatalogFirstObjectsOnly(string loaded, string total) => Catalog.Format(nameof(CatalogFirstObjectsOnly), MessageArgument.Of(loaded), MessageArgument.Of(total));
+
+    /// <summary>The intrinsic-symbol catalog reached its safe metadata limit.</summary>
+    public static string CatalogIntrinsicLimit => Catalog.Get(nameof(CatalogIntrinsicLimit));
+
+    /// <summary>Intrinsic-symbol extraction stopped after {seconds} seconds.</summary>
+    public static string CatalogIntrinsicTimedOut(string seconds) => Catalog.Format(nameof(CatalogIntrinsicTimedOut), MessageArgument.Of(seconds));
+
+    /// <summary>Intrinsic SQL metadata was unavailable for this connection.</summary>
+    public static string CatalogIntrinsicUnavailable => Catalog.Get(nameof(CatalogIntrinsicUnavailable));
+
+    /// <summary>The routine catalog reached its safe parameter-count limit.</summary>
+    public static string CatalogParameterCountLimit => Catalog.Get(nameof(CatalogParameterCountLimit));
+
+    /// <summary>The routine list leaves out “{routine}” because its argument counts contradict its parameters.</summary>
+    public static string CatalogRoutineArityContradicts(string routine) => Catalog.Format(nameof(CatalogRoutineArityContradicts), MessageArgument.Of(routine));
+
+    /// <summary>The routine list leaves out “{routine}” because its argument-count metadata is invalid.</summary>
+    public static string CatalogRoutineArityInvalid(string routine) => Catalog.Format(nameof(CatalogRoutineArityInvalid), MessageArgument.Of(routine));
+
+    /// <summary>The routine list leaves out “{routine}” because its argument count exceeds the safety bound.</summary>
+    public static string CatalogRoutineArityTooLarge(string routine) => Catalog.Format(nameof(CatalogRoutineArityTooLarge), MessageArgument.Of(routine));
+
+    /// <summary>The routine catalog had no remaining metadata budget.</summary>
+    public static string CatalogRoutineBudgetSpent => Catalog.Get(nameof(CatalogRoutineBudgetSpent));
+
+    /// <summary>The routine catalog reached its safe routine-count limit.</summary>
+    public static string CatalogRoutineCountLimit => Catalog.Get(nameof(CatalogRoutineCountLimit));
+
+    /// <summary>The routine catalog reached its safe metadata limit.</summary>
+    public static string CatalogRoutineLimit => Catalog.Get(nameof(CatalogRoutineLimit));
+
+    /// <summary>The routine list leaves out “{routine}” because its parameter metadata is inconsistent.</summary>
+    public static string CatalogRoutineParametersInconsistent(string routine) => Catalog.Format(nameof(CatalogRoutineParametersInconsistent), MessageArgument.Of(routine));
+
+    /// <summary>The routine catalog reached its safe metadata size limit.</summary>
+    public static string CatalogRoutineSizeLimit => Catalog.Get(nameof(CatalogRoutineSizeLimit));
+
+    /// <summary>Routine extraction stopped after {seconds} seconds.</summary>
+    public static string CatalogRoutineTimedOut(string seconds) => Catalog.Format(nameof(CatalogRoutineTimedOut), MessageArgument.Of(seconds));
+
+    /// <summary>Routine metadata was unavailable for this connection.</summary>
+    public static string CatalogRoutinesUnavailable => Catalog.Get(nameof(CatalogRoutinesUnavailable));
+
+    /// <summary>The catalog reached its safe metadata size limit.</summary>
+    public static string CatalogSizeLimit => Catalog.Get(nameof(CatalogSizeLimit));
+
+    /// <summary>Database cell editor dialog</summary>
+    public static string CellEditorDialogName => Catalog.Get(nameof(CellEditorDialogName));
+
+    /// <summary>Cell Editor</summary>
+    public static string CellEditorTitle => Catalog.Get(nameof(CellEditorTitle));
+
+    /// <summary>Cell editor value for {column}</summary>
+    public static string CellEditorValueName(string column) => Catalog.Format(nameof(CellEditorValueName), MessageArgument.Of(column));
+
+    /// <summary>Choose a File for “{column}”</summary>
+    public static string ChooseFileForColumnTitle(string column) => Catalog.Format(nameof(ChooseFileForColumnTitle), MessageArgument.Of(column));
+
+    /// <summary>Choose a column and operator first.</summary>
+    public static string ChooseFilterColumnAndOperator => Catalog.Get(nameof(ChooseFilterColumnAndOperator));
+
+    /// <summary>Clear the table filter</summary>
+    public static string ClearFilterName => Catalog.Get(nameof(ClearFilterName));
+
+    /// <summary>The copy is larger than the clipboard can hold. Export the current page to a file instead.</summary>
+    public static string ClipboardCopyTooLarge => Catalog.Get(nameof(ClipboardCopyTooLarge));
+
+    /// <summary>The clipboard doesn’t contain text.</summary>
+    public static string ClipboardNoText => Catalog.Get(nameof(ClipboardNoText));
+
+    /// <summary>The clipboard value is larger than 16 MiB.</summary>
+    public static string ClipboardValueTooLarge => Catalog.Get(nameof(ClipboardValueTooLarge));
+
+    /// <summary>Asura couldn’t copy to the clipboard. {reason}</summary>
+    public static string ClipboardWriteFailed(string reason) => Catalog.Format(nameof(ClipboardWriteFailed), MessageArgument.Of(reason));
+
+    /// <summary>Close the database cell editor</summary>
+    public static string CloseCellEditorName => Catalog.Get(nameof(CloseCellEditorName));
+
+    /// <summary>Close Database panel</summary>
+    public static string ClosePanel => Catalog.Get(nameof(ClosePanel));
+
+    /// <summary>Close the row inspector</summary>
+    public static string CloseRowInspectorName => Catalog.Get(nameof(CloseRowInspectorName));
+
+    /// <summary>Close row inspector</summary>
+    public static string CloseRowInspectorTooltip => Catalog.Get(nameof(CloseRowInspectorTooltip));
+
+    /// <summary>{column} needs a value that can't be edited safely here. Edit it with SQL instead.</summary>
+    public static string ColumnNotEditable(string column) => Catalog.Format(nameof(ColumnNotEditable), MessageArgument.Of(column));
+
+    /// <summary>{column} doesn't allow NULL.</summary>
+    public static string ColumnNotNullable(string column) => Catalog.Format(nameof(ColumnNotNullable), MessageArgument.Of(column));
+
+    /// <summary>{column} requires true or false.</summary>
+    public static string ColumnRequiresBoolean(string column) => Catalog.Format(nameof(ColumnRequiresBoolean), MessageArgument.Of(column));
+
+    /// <summary>{column} requires a file value.</summary>
+    public static string ColumnRequiresFile(string column) => Catalog.Format(nameof(ColumnRequiresFile), MessageArgument.Of(column));
+
+    /// <summary>{column} requires a value.</summary>
+    public static string ColumnRequiresValue(string column) => Catalog.Format(nameof(ColumnRequiresValue), MessageArgument.Of(column));
+
+    /// <summary>Connection name is required.</summary>
+    public static string ConnectionNameRequired => Catalog.Get(nameof(ConnectionNameRequired));
+
+    /// <summary>Connected to {name}</summary>
+    public static string ConnectionStatusConnected(string name) => Catalog.Format(nameof(ConnectionStatusConnected), MessageArgument.Of(name));
+
+    /// <summary>Connecting to {name}</summary>
+    public static string ConnectionStatusConnecting(string name) => Catalog.Format(nameof(ConnectionStatusConnecting), MessageArgument.Of(name));
+
+    /// <summary>Couldn't connect to {name}</summary>
+    public static string ConnectionStatusFailed(string name) => Catalog.Format(nameof(ConnectionStatusFailed), MessageArgument.Of(name));
+
+    /// <summary>No connection</summary>
+    public static string ConnectionStatusNone => Catalog.Get(nameof(ConnectionStatusNone));
+
+    /// <summary>Asura can't read this connection string for {driver}. Check its format, or choose Parameters and fill in the fields instead.</summary>
+    public static string ConnectionStringUnreadable(string driver) => Catalog.Format(nameof(ConnectionStringUnreadable), MessageArgument.Of(driver));
+
+    /// <summary>Connection summary</summary>
+    public static string ConnectionSummaryName => Catalog.Get(nameof(ConnectionSummaryName));
+
+    /// <summary>Copy Cell Value</summary>
+    public static string CopyCellValue => Catalog.Get(nameof(CopyCellValue));
+
+    /// <summary>Copy the active database cell value</summary>
+    public static string CopyCellValueName => Catalog.Get(nameof(CopyCellValueName));
+
+    /// <summary>Copy All Column Values</summary>
+    public static string CopyColumnValues => Catalog.Get(nameof(CopyColumnValues));
+
+    /// <summary>Copy all values in the active database column</summary>
+    public static string CopyColumnValuesName => Catalog.Get(nameof(CopyColumnValuesName));
+
+    /// <summary>Copy this object's name</summary>
+    public static string CopyObjectNameName => Catalog.Get(nameof(CopyObjectNameName));
+
+    /// <summary>Copy Row</summary>
+    public static string CopyRow => Catalog.Get(nameof(CopyRow));
+
+    /// <summary>Copy Row As</summary>
+    public static string CopyRowAs => Catalog.Get(nameof(CopyRowAs));
+
+    /// <summary>Copy the selected database row as CSV</summary>
+    public static string CopyRowAsCsvName => Catalog.Get(nameof(CopyRowAsCsvName));
+
+    /// <summary>Copy the selected database row as an SQL INSERT statement</summary>
+    public static string CopyRowAsInsertName => Catalog.Get(nameof(CopyRowAsInsertName));
+
+    /// <summary>Copy an executable INSERT for the active database.</summary>
+    public static string CopyRowAsInsertTooltip => Catalog.Get(nameof(CopyRowAsInsertTooltip));
+
+    /// <summary>Copying as INSERT needs rows from a single table.</summary>
+    public static string CopyRowAsInsertUnavailable => Catalog.Get(nameof(CopyRowAsInsertUnavailable));
+
+    /// <summary>Copy the selected database row as JSON</summary>
+    public static string CopyRowAsJsonName => Catalog.Get(nameof(CopyRowAsJsonName));
+
+    /// <summary>Copy the selected database row as</summary>
+    public static string CopyRowAsName => Catalog.Get(nameof(CopyRowAsName));
+
+    /// <summary>Asura couldn’t copy the selected row. {reason}</summary>
+    public static string CopyRowFailed(string reason) => Catalog.Format(nameof(CopyRowFailed), MessageArgument.Of(reason));
+
+    /// <summary>Copy the selected database row</summary>
+    public static string CopyRowName => Catalog.Get(nameof(CopyRowName));
+
+    /// <summary>Asura couldn’t copy the selected value. {reason}</summary>
+    public static string CopyValueFailed(string reason) => Catalog.Format(nameof(CopyValueFailed), MessageArgument.Of(reason));
+
+    /// <summary>A column name in the first row of the CSV file is longer than {limit} characters. Shorten it, then import again.</summary>
+    public static string CsvColumnNameTooLong(string limit) => Catalog.Format(nameof(CsvColumnNameTooLong), MessageArgument.Of(limit));
+
+    /// <summary>The column “{column}” can't hold text, so it can't be imported from CSV.</summary>
+    public static string CsvColumnNotText(string column) => Catalog.Format(nameof(CsvColumnNotText), MessageArgument.Of(column));
+
     /// <summary>{count, plural, one {Column names in a CSV file must be unique, but {names} appears more than once. Rename the repeated columns, then import again.} other {Column names in a CSV file must be unique, but {names} appear more than once. Rename the repeated columns, then import again.}}</summary>
     public static string CsvDuplicateColumns(long count, string names) => Catalog.Format(nameof(CsvDuplicateColumns), MessageArgument.Of(count), MessageArgument.Of(names));
+
+    /// <summary>The CSV file is empty. Choose a file whose first row names the columns.</summary>
+    public static string CsvEmpty => Catalog.Get(nameof(CsvEmpty));
+
+    /// <summary>The CSV file is too large to import. Import a file of up to 16 MB, or split it into smaller files.</summary>
+    public static string CsvFileTooLarge => Catalog.Get(nameof(CsvFileTooLarge));
+
+    /// <summary>The CSV column “{column}” is filled in by the database, so it can't be imported.</summary>
+    public static string CsvGeneratedColumn(string column) => Catalog.Format(nameof(CsvGeneratedColumn), MessageArgument.Of(column));
+
+    /// <summary>Every column needs a name in the first row of the CSV file. Add the missing names, then import again.</summary>
+    public static string CsvMissingColumnName => Catalog.Get(nameof(CsvMissingColumnName));
+
+    /// <summary>The CSV file has no data rows.</summary>
+    public static string CsvNoRows => Catalog.Get(nameof(CsvNoRows));
+
+    /// <summary>The CSV file has a quotation mark inside an unquoted value, at character {position, number}. Put the value in quotation marks and double the one inside it, then import again.</summary>
+    public static string CsvQuoteInsideValue(long position) => Catalog.Format(nameof(CsvQuoteInsideValue), MessageArgument.Of(position));
+
+    /// <summary>Asura couldn't read the CSV file. Check that it's comma-separated text with the column names in the first row, then import again.</summary>
+    public static string CsvReadFailed => Catalog.Get(nameof(CsvReadFailed));
+
+    /// <summary>CSV row {row, number}: {error}</summary>
+    public static string CsvRowError(long row, string error) => Catalog.Format(nameof(CsvRowError), MessageArgument.Of(row), MessageArgument.Of(error));
 
     /// <summary>Row {row, number} of the CSV file has {values, plural, one {# value} other {# values}}, but the header has {columns, plural, one {# column} other {# columns}}. Fix that row, then import again.</summary>
     public static string CsvRowWidthMismatch(long row, long values, long columns) => Catalog.Format(nameof(CsvRowWidthMismatch), MessageArgument.Of(row), MessageArgument.Of(values), MessageArgument.Of(columns));
 
+    /// <summary>The CSV file has text after a closing quotation mark, at character {position, number}. Fix the quoting, then import again.</summary>
+    public static string CsvTextAfterQuote(long position) => Catalog.Format(nameof(CsvTextAfterQuote), MessageArgument.Of(position));
+
+    /// <summary>The import is too large to stage at once. Import fewer rows at a time.</summary>
+    public static string CsvTooLargeToStage => Catalog.Get(nameof(CsvTooLargeToStage));
+
+    /// <summary>The import would change more than {limit} cells. Import fewer rows at a time.</summary>
+    public static string CsvTooManyCells(string limit) => Catalog.Format(nameof(CsvTooManyCells), MessageArgument.Of(limit));
+
     /// <summary>A row of the CSV file has more than {count, plural, one {# column} other {# columns}}. Remove the extra columns, then import again.</summary>
     public static string CsvTooManyColumns(long count) => Catalog.Format(nameof(CsvTooManyColumns), MessageArgument.Of(count));
 
-    /// <summary>{count, plural, one {First # row} other {First # rows}}</summary>
-    public static string FirstRows(long count) => Catalog.Format(nameof(FirstRows), MessageArgument.Of(count));
+    /// <summary>The CSV file has more than {limit} rows. Split it into files of up to that many rows, then import each one.</summary>
+    public static string CsvTooManyRows(string limit) => Catalog.Format(nameof(CsvTooManyRows), MessageArgument.Of(limit));
+
+    /// <summary>The CSV file ends inside a quoted value. Add the missing closing quotation mark, then import again.</summary>
+    public static string CsvUnclosedQuote => Catalog.Get(nameof(CsvUnclosedQuote));
+
+    /// <summary>The CSV column “{column}” isn't in this table.</summary>
+    public static string CsvUnknownColumn(string column) => Catalog.Format(nameof(CsvUnknownColumn), MessageArgument.Of(column));
+
+    /// <summary>Current database</summary>
+    public static string CurrentDatabaseName => Catalog.Get(nameof(CurrentDatabaseName));
+
+    /// <summary>ER Diagram</summary>
+    public static string DatabasePerspectiveDiagram => Catalog.Get(nameof(DatabasePerspectiveDiagram));
+
+    /// <summary>Show database Mermaid ER diagram</summary>
+    public static string DatabasePerspectiveDiagramName => Catalog.Get(nameof(DatabasePerspectiveDiagramName));
+
+    /// <summary>Database view</summary>
+    public static string DatabasePerspectiveName => Catalog.Get(nameof(DatabasePerspectiveName));
+
+    /// <summary>Objects</summary>
+    public static string DatabasePerspectiveObjects => Catalog.Get(nameof(DatabasePerspectiveObjects));
+
+    /// <summary>Show database objects</summary>
+    public static string DatabasePerspectiveObjectsName => Catalog.Get(nameof(DatabasePerspectiveObjectsName));
+
+    /// <summary>A saved database connection needs a connection string.</summary>
+    public static string DatabaseProfileValidationConnectionString => Catalog.Get(nameof(DatabaseProfileValidationConnectionString));
+
+    /// <summary>An inline database tunnel must be an SSH endpoint.</summary>
+    public static string DatabaseProfileValidationInlineTunnel => Catalog.Get(nameof(DatabaseProfileValidationInlineTunnel));
+
+    /// <summary>A database connection tunnels through a saved connection or its own — not both.</summary>
+    public static string DatabaseProfileValidationTunnelBoth => Catalog.Get(nameof(DatabaseProfileValidationTunnelBoth));
+
+    /// <summary>Delete Row</summary>
+    public static string DeleteRow => Catalog.Get(nameof(DeleteRow));
+
+    /// <summary>Delete the selected database row from the context menu</summary>
+    public static string DeleteRowMenuName => Catalog.Get(nameof(DeleteRowMenuName));
+
+    /// <summary>{count, plural, one {Delete # Row} other {Delete # Rows}}</summary>
+    public static string DeleteRowsMenu(long count) => Catalog.Format(nameof(DeleteRowsMenu), MessageArgument.Of(count));
+
+    /// <summary>Delete the selected database rows</summary>
+    public static string DeleteRowsName => Catalog.Get(nameof(DeleteRowsName));
+
+    /// <summary>Delete the selected rows</summary>
+    public static string DeleteRowsTooltip => Catalog.Get(nameof(DeleteRowsTooltip));
+
+    /// <summary>The database diagram changed while the destination was open. Save it again.</summary>
+    public static string DiagramChangedWhileSaving => Catalog.Get(nameof(DiagramChangedWhileSaving));
+
+    /// <summary>Asura couldn’t copy the diagram. {reason}</summary>
+    public static string DiagramCopyFailed(string reason) => Catalog.Format(nameof(DiagramCopyFailed), MessageArgument.Of(reason));
+
+    /// <summary>Copy Source</summary>
+    public static string DiagramCopySource => Catalog.Get(nameof(DiagramCopySource));
+
+    /// <summary>Copy the Mermaid ER diagram source</summary>
+    public static string DiagramCopySourceName => Catalog.Get(nameof(DiagramCopySourceName));
+
+    /// <summary>Copy SVG</summary>
+    public static string DiagramCopySvg => Catalog.Get(nameof(DiagramCopySvg));
+
+    /// <summary>Copy the rendered Mermaid ER diagram SVG</summary>
+    public static string DiagramCopySvgName => Catalog.Get(nameof(DiagramCopySvgName));
+
+    /// <summary>Fit</summary>
+    public static string DiagramFit => Catalog.Get(nameof(DiagramFit));
+
+    /// <summary>Fit the ER diagram</summary>
+    public static string DiagramFitName => Catalog.Get(nameof(DiagramFitName));
+
+    /// <summary>Fit the whole diagram</summary>
+    public static string DiagramFitTooltip => Catalog.Get(nameof(DiagramFitTooltip));
+
+    /// <summary>The diagram must render before SVG can be exported. Choose Mermaid Markdown to export the complete schema without rendering.</summary>
+    public static string DiagramMustRenderForSvg => Catalog.Get(nameof(DiagramMustRenderForSvg));
+
+    /// <summary>Rendered Mermaid ER diagram</summary>
+    public static string DiagramName => Catalog.Get(nameof(DiagramName));
+
+    /// <summary>Asura couldn’t draw the ER diagram. {reason}</summary>
+    public static string DiagramRenderFailed(string reason) => Catalog.Format(nameof(DiagramRenderFailed), MessageArgument.Of(reason));
+
+    /// <summary>Save…</summary>
+    public static string DiagramSave => Catalog.Get(nameof(DiagramSave));
+
+    /// <summary>Asura couldn’t save the diagram. {reason}</summary>
+    public static string DiagramSaveFailed(string reason) => Catalog.Format(nameof(DiagramSaveFailed), MessageArgument.Of(reason));
+
+    /// <summary>Save the Mermaid ER diagram</summary>
+    public static string DiagramSaveName => Catalog.Get(nameof(DiagramSaveName));
+
+    /// <summary>The diagram stopped responding. Reopen it to draw it again.</summary>
+    public static string DiagramStoppedResponding => Catalog.Get(nameof(DiagramStoppedResponding));
+
+    /// <summary>This diagram is too large for the clipboard. Save it to a file to keep the complete diagram.</summary>
+    public static string DiagramTooLargeForClipboard => Catalog.Get(nameof(DiagramTooLargeForClipboard));
+
+    /// <summary>Zoom into the ER diagram</summary>
+    public static string DiagramZoomInName => Catalog.Get(nameof(DiagramZoomInName));
+
+    /// <summary>Zoom in</summary>
+    public static string DiagramZoomInTooltip => Catalog.Get(nameof(DiagramZoomInTooltip));
+
+    /// <summary>Zoom out of the ER diagram</summary>
+    public static string DiagramZoomOutName => Catalog.Get(nameof(DiagramZoomOutName));
+
+    /// <summary>Zoom out</summary>
+    public static string DiagramZoomOutTooltip => Catalog.Get(nameof(DiagramZoomOutTooltip));
+
+    /// <summary>Disconnect</summary>
+    public static string Disconnect => Catalog.Get(nameof(Disconnect));
+
+    /// <summary>Database path</summary>
+    public static string DriverDatabasePathLabel => Catalog.Get(nameof(DriverDatabasePathLabel));
+
+    /// <summary>Service</summary>
+    public static string DriverServiceLabel => Catalog.Get(nameof(DriverServiceLabel));
+
+    /// <summary>Duplicate Row</summary>
+    public static string DuplicateRow => Catalog.Get(nameof(DuplicateRow));
+
+    /// <summary>Duplicate the selected database row</summary>
+    public static string DuplicateRowName => Catalog.Get(nameof(DuplicateRowName));
+
+    /// <summary>Edit this database connection</summary>
+    public static string EditConnectionName => Catalog.Get(nameof(EditConnectionName));
+
+    /// <summary>Edit connection…</summary>
+    public static string EditConnectionTooltip => Catalog.Get(nameof(EditConnectionTooltip));
+
+    /// <summary>Only transactional InnoDB tables support safe row editing.</summary>
+    public static string EditingInnoDbOnly => Catalog.Get(nameof(EditingInnoDbOnly));
+
+    /// <summary>This primary-key type cannot be parameterized safely.</summary>
+    public static string EditingKeyNotParameterizable => Catalog.Get(nameof(EditingKeyNotParameterizable));
+
+    /// <summary>A primary key is required for safe row editing.</summary>
+    public static string EditingNeedsPrimaryKey => Catalog.Get(nameof(EditingNeedsPrimaryKey));
+
+    /// <summary>This database does not advertise safe row editing.</summary>
+    public static string EditingNotAdvertised => Catalog.Get(nameof(EditingNotAdvertised));
+
+    /// <summary>The row changed since it was loaded.</summary>
+    public static string EditingRowChanged => Catalog.Get(nameof(EditingRowChanged));
+
+    /// <summary>Views are read-only.</summary>
+    public static string EditingViewsReadOnly => Catalog.Get(nameof(EditingViewsReadOnly));
+
+    /// <summary>Connect, then run a statement or pick an object to preview its rows.</summary>
+    public static string EmptyResultHint => Catalog.Get(nameof(EmptyResultHint));
+
+    /// <summary>Enter a connection string first.</summary>
+    public static string EnterConnectionStringFirst => Catalog.Get(nameof(EnterConnectionStringFirst));
+
+    /// <summary>Enter a connection string or URL first.</summary>
+    public static string EnterConnectionStringOrUrl => Catalog.Get(nameof(EnterConnectionStringOrUrl));
+
+    /// <summary>Enter a statement to run.</summary>
+    public static string EnterStatement => Catalog.Get(nameof(EnterStatement));
+
+    /// <summary>The connection to the database was lost.</summary>
+    public static string ErrorConnectionLost => Catalog.Get(nameof(ErrorConnectionLost));
+
+    /// <summary>Database error</summary>
+    public static string ErrorNoticeTitle => Catalog.Get(nameof(ErrorNoticeTitle));
+
+    /// <summary>Asura lost contact with the database before it confirmed the result, so the change may or may not have been made. Reload the data and check it before you try again.</summary>
+    public static string ErrorOutcomeUnknown => Catalog.Get(nameof(ErrorOutcomeUnknown));
+
+    /// <summary>Reconnect, then try again.</summary>
+    public static string ErrorReconnectNextStep => Catalog.Get(nameof(ErrorReconnectNextStep));
+
+    /// <summary>Asura couldn’t set up a secure connection. Check the connection’s TLS settings, then try again.</summary>
+    public static string ErrorSecureConnection => Catalog.Get(nameof(ErrorSecureConnection));
+
+    /// <summary>The database said: {reason}</summary>
+    public static string ErrorServerSaid(string reason) => Catalog.Format(nameof(ErrorServerSaid), MessageArgument.Of(reason));
+
+    /// <summary>Asura couldn’t reach the database server. Check the host and port and that the server is running, then connect again.</summary>
+    public static string ErrorServerUnreachable => Catalog.Get(nameof(ErrorServerUnreachable));
+
+    /// <summary>Statements before it may already have run. Check the database before you run it again.</summary>
+    public static string ErrorStatementsMayHaveRun => Catalog.Get(nameof(ErrorStatementsMayHaveRun));
+
+    /// <summary>The database didn’t answer in time.</summary>
+    public static string ErrorTimedOut => Catalog.Get(nameof(ErrorTimedOut));
+
+    /// <summary>Check the connection, then try again.</summary>
+    public static string ErrorTimedOutNextStep => Catalog.Get(nameof(ErrorTimedOutNextStep));
+
+    /// <summary>Expanded cell editor</summary>
+    public static string ExpandedCellEditorName => Catalog.Get(nameof(ExpandedCellEditorName));
+
+    /// <summary>Choose a folder to export the page to.</summary>
+    public static string ExportChooseFolder => Catalog.Get(nameof(ExportChooseFolder));
+
+    /// <summary>This location can’t be replaced safely. Choose a folder on this computer so an interrupted export can’t damage an existing file.</summary>
+    public static string ExportLocationUnsafe => Catalog.Get(nameof(ExportLocationUnsafe));
+
+    /// <summary>Export Page…</summary>
+    public static string ExportPage => Catalog.Get(nameof(ExportPage));
+
+    /// <summary>The database page changed while the export destination was open. Start the export again.</summary>
+    public static string ExportPageChanged => Catalog.Get(nameof(ExportPageChanged));
+
+    /// <summary>Export Page</summary>
+    public static string ExportPageDialogTitle => Catalog.Get(nameof(ExportPageDialogTitle));
+
+    /// <summary>Asura couldn’t export the page. {reason}</summary>
+    public static string ExportPageFailed(string reason) => Catalog.Format(nameof(ExportPageFailed), MessageArgument.Of(reason));
+
+    /// <summary>Export the current database page</summary>
+    public static string ExportPageName => Catalog.Get(nameof(ExportPageName));
+
+    /// <summary>Asura can’t export a page as a “{extension}” file. Use a name that ends in .csv or .json.</summary>
+    public static string ExportUnsupportedExtension(string extension) => Catalog.Format(nameof(ExportUnsupportedExtension), MessageArgument.Of(extension));
+
+    /// <summary>Asura couldn’t connect to the database.</summary>
+    public static string FailedConnect => Catalog.Get(nameof(FailedConnect));
+
+    /// <summary>Asura couldn’t load the rows.</summary>
+    public static string FailedLoadRows => Catalog.Get(nameof(FailedLoadRows));
+
+    /// <summary>Asura couldn’t open the diagram.</summary>
+    public static string FailedOpenDiagram => Catalog.Get(nameof(FailedOpenDiagram));
+
+    /// <summary>Asura couldn’t open the full value.</summary>
+    public static string FailedOpenValue => Catalog.Get(nameof(FailedOpenValue));
+
+    /// <summary>The changes were saved, but Asura couldn’t reload the rows.</summary>
+    public static string FailedReloadAfterSave => Catalog.Get(nameof(FailedReloadAfterSave));
+
+    /// <summary>Asura couldn’t run the statement.</summary>
+    public static string FailedRunStatement => Catalog.Get(nameof(FailedRunStatement));
+
+    /// <summary>Asura couldn’t save the changes.</summary>
+    public static string FailedSaveChanges => Catalog.Get(nameof(FailedSaveChanges));
+
+    /// <summary>Database file path is required.</summary>
+    public static string FilePathRequired => Catalog.Get(nameof(FilePathRequired));
+
+    /// <summary>CSV data</summary>
+    public static string FileTypeCsv => Catalog.Get(nameof(FileTypeCsv));
+
+    /// <summary>JSON data</summary>
+    public static string FileTypeJson => Catalog.Get(nameof(FileTypeJson));
+
+    /// <summary>Mermaid Markdown</summary>
+    public static string FileTypeMermaidMarkdown => Catalog.Get(nameof(FileTypeMermaidMarkdown));
+
+    /// <summary>SVG diagram</summary>
+    public static string FileTypeSvgDiagram => Catalog.Get(nameof(FileTypeSvgDiagram));
+
+    /// <summary>The column “{column}” is no longer available.</summary>
+    public static string FilterColumnGone(string column) => Catalog.Format(nameof(FilterColumnGone), MessageArgument.Of(column));
+
+    /// <summary>Filter column</summary>
+    public static string FilterColumnName => Catalog.Get(nameof(FilterColumnName));
+
+    /// <summary>Column</summary>
+    public static string FilterColumnWatermark => Catalog.Get(nameof(FilterColumnWatermark));
+
+    /// <summary>Include this filter condition</summary>
+    public static string FilterConditionEnabledName => Catalog.Get(nameof(FilterConditionEnabledName));
+
+    /// <summary>Include this condition when the filter is applied</summary>
+    public static string FilterConditionEnabledTooltip => Catalog.Get(nameof(FilterConditionEnabledTooltip));
+
+    /// <summary>IN filters require between 1 and {max} comma-separated values.</summary>
+    public static string FilterListCount(string max) => Catalog.Format(nameof(FilterListCount), MessageArgument.Of(max));
+
+    /// <summary>Filter lists are limited to 64 KiB of text.</summary>
+    public static string FilterListTooLong => Catalog.Get(nameof(FilterListTooLong));
+
+    /// <summary>At least</summary>
+    public static string FilterOperatorAtLeast => Catalog.Get(nameof(FilterOperatorAtLeast));
+
+    /// <summary>At most</summary>
+    public static string FilterOperatorAtMost => Catalog.Get(nameof(FilterOperatorAtMost));
+
+    /// <summary>Contains</summary>
+    public static string FilterOperatorContains => Catalog.Get(nameof(FilterOperatorContains));
+
+    /// <summary>Ends with</summary>
+    public static string FilterOperatorEndsWith => Catalog.Get(nameof(FilterOperatorEndsWith));
+
+    /// <summary>Equals</summary>
+    public static string FilterOperatorEqual => Catalog.Get(nameof(FilterOperatorEqual));
+
+    /// <summary>Greater than</summary>
+    public static string FilterOperatorGreaterThan => Catalog.Get(nameof(FilterOperatorGreaterThan));
+
+    /// <summary>In</summary>
+    public static string FilterOperatorIn => Catalog.Get(nameof(FilterOperatorIn));
+
+    /// <summary>Is not NULL</summary>
+    public static string FilterOperatorIsNotNull => Catalog.Get(nameof(FilterOperatorIsNotNull));
+
+    /// <summary>Is NULL</summary>
+    public static string FilterOperatorIsNull => Catalog.Get(nameof(FilterOperatorIsNull));
+
+    /// <summary>Less than</summary>
+    public static string FilterOperatorLessThan => Catalog.Get(nameof(FilterOperatorLessThan));
+
+    /// <summary>Filter operator</summary>
+    public static string FilterOperatorName => Catalog.Get(nameof(FilterOperatorName));
+
+    /// <summary>Doesn't contain</summary>
+    public static string FilterOperatorNotContains => Catalog.Get(nameof(FilterOperatorNotContains));
+
+    /// <summary>Doesn't equal</summary>
+    public static string FilterOperatorNotEqual => Catalog.Get(nameof(FilterOperatorNotEqual));
+
+    /// <summary>Not in</summary>
+    public static string FilterOperatorNotIn => Catalog.Get(nameof(FilterOperatorNotIn));
+
+    /// <summary>Starts with</summary>
+    public static string FilterOperatorStartsWith => Catalog.Get(nameof(FilterOperatorStartsWith));
+
+    /// <summary>Operator</summary>
+    public static string FilterOperatorWatermark => Catalog.Get(nameof(FilterOperatorWatermark));
+
+    /// <summary>Filter</summary>
+    public static string FilterToggle => Catalog.Get(nameof(FilterToggle));
+
+    /// <summary>Filter value</summary>
+    public static string FilterValueName => Catalog.Get(nameof(FilterValueName));
+
+    /// <summary>Rows can't be imported right now. Try again when the current change finishes.</summary>
+    public static string ImportBusy => Catalog.Get(nameof(ImportBusy));
+
+    /// <summary>Import CSV…</summary>
+    public static string ImportCsv => Catalog.Get(nameof(ImportCsv));
+
+    /// <summary>Import CSV Rows</summary>
+    public static string ImportCsvDialogTitle => Catalog.Get(nameof(ImportCsvDialogTitle));
+
+    /// <summary>Asura couldn’t import the CSV file. {reason}</summary>
+    public static string ImportCsvFailed(string reason) => Catalog.Format(nameof(ImportCsvFailed), MessageArgument.Of(reason));
+
+    /// <summary>Import database rows from CSV</summary>
+    public static string ImportCsvName => Catalog.Get(nameof(ImportCsvName));
+
+    /// <summary>The database page changed while the CSV file was open. Start the import again.</summary>
+    public static string ImportPageChangedWhileOpen => Catalog.Get(nameof(ImportPageChangedWhileOpen));
+
+    /// <summary>The database page changed while the CSV file was being read. Start the import again.</summary>
+    public static string ImportPageChangedWhileReading => Catalog.Get(nameof(ImportPageChangedWhileReading));
+
+    /// <summary>This imported database panel needs a connection. Its device-local target and credentials weren't imported.</summary>
+    public static string ImportedPanelNeedsConnection => Catalog.Get(nameof(ImportedPanelNeedsConnection));
+
+    /// <summary>Columns</summary>
+    public static string IndexesColumnsHeader => Catalog.Get(nameof(IndexesColumnsHeader));
+
+    /// <summary>Database object indexes</summary>
+    public static string IndexesGridName => Catalog.Get(nameof(IndexesGridName));
+
+    /// <summary>Index</summary>
+    public static string IndexesNameHeader => Catalog.Get(nameof(IndexesNameHeader));
+
+    /// <summary>Predicate or expression</summary>
+    public static string IndexesPredicateHeader => Catalog.Get(nameof(IndexesPredicateHeader));
+
+    /// <summary>Status</summary>
+    public static string IndexesStatusHeader => Catalog.Get(nameof(IndexesStatusHeader));
+
+    /// <summary>Unique</summary>
+    public static string IndexesUniqueHeader => Catalog.Get(nameof(IndexesUniqueHeader));
+
+    /// <summary>The value in “{column}” can't be written safely into an INSERT script. Copy the rows another way, such as CSV.</summary>
+    public static string InsertValueUnsafe(string column) => Catalog.Format(nameof(InsertValueUnsafe), MessageArgument.Of(column));
+
+    /// <summary>Apply {name}</summary>
+    public static string InspectorApplyFieldName(string name) => Catalog.Format(nameof(InspectorApplyFieldName), MessageArgument.Of(name));
+
+    /// <summary>Apply (stages the change; Save commits the row)</summary>
+    public static string InspectorApplyValueTooltip => Catalog.Get(nameof(InspectorApplyValueTooltip));
+
+    /// <summary>Copy the row as CSV</summary>
+    public static string InspectorCopyAsCsvName => Catalog.Get(nameof(InspectorCopyAsCsvName));
+
+    /// <summary>Copy the row as an SQL INSERT statement</summary>
+    public static string InspectorCopyAsInsertName => Catalog.Get(nameof(InspectorCopyAsInsertName));
+
+    /// <summary>An executable INSERT for the active database</summary>
+    public static string InspectorCopyAsInsertTooltip => Catalog.Get(nameof(InspectorCopyAsInsertTooltip));
+
+    /// <summary>Copy the row as JSON</summary>
+    public static string InspectorCopyAsJsonName => Catalog.Get(nameof(InspectorCopyAsJsonName));
+
+    /// <summary>Copy As</summary>
+    public static string InspectorCopyAsLabel => Catalog.Get(nameof(InspectorCopyAsLabel));
+
+    /// <summary>Copy the row in another format</summary>
+    public static string InspectorCopyAsName => Catalog.Get(nameof(InspectorCopyAsName));
+
+    /// <summary>Copy this row in another format</summary>
+    public static string InspectorCopyAsTooltip => Catalog.Get(nameof(InspectorCopyAsTooltip));
+
+    /// <summary>Draft value for {name}</summary>
+    public static string InspectorDraftValueName(string name) => Catalog.Format(nameof(InspectorDraftValueName), MessageArgument.Of(name));
+
+    /// <summary>Edit {name}</summary>
+    public static string InspectorEditFieldName(string name) => Catalog.Format(nameof(InspectorEditFieldName), MessageArgument.Of(name));
+
+    /// <summary>Edit this value</summary>
+    public static string InspectorEditValueTooltip => Catalog.Get(nameof(InspectorEditValueTooltip));
+
+    /// <summary>Revert {name}</summary>
+    public static string InspectorRevertFieldName(string name) => Catalog.Format(nameof(InspectorRevertFieldName), MessageArgument.Of(name));
+
+    /// <summary>Revert this edit</summary>
+    public static string InspectorRevertValueTooltip => Catalog.Get(nameof(InspectorRevertValueTooltip));
+
+    /// <summary>“{value}” isn't true or false.</summary>
+    public static string InvalidValueBoolean(string value) => Catalog.Format(nameof(InvalidValueBoolean), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a date, such as 2026-10-08.</summary>
+    public static string InvalidValueDate(string value) => Catalog.Format(nameof(InvalidValueDate), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a duration, such as 01:30:00.</summary>
+    public static string InvalidValueDuration(string value) => Catalog.Format(nameof(InvalidValueDuration), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a UUID.</summary>
+    public static string InvalidValueGuid(string value) => Catalog.Format(nameof(InvalidValueGuid), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a whole number.</summary>
+    public static string InvalidValueInteger(string value) => Catalog.Format(nameof(InvalidValueInteger), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't valid JSON.</summary>
+    public static string InvalidValueJson(string value) => Catalog.Format(nameof(InvalidValueJson), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a number.</summary>
+    public static string InvalidValueNumber(string value) => Catalog.Format(nameof(InvalidValueNumber), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a value this column accepts.</summary>
+    public static string InvalidValueOther(string value) => Catalog.Format(nameof(InvalidValueOther), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a time, such as 14:30:00.</summary>
+    public static string InvalidValueTime(string value) => Catalog.Format(nameof(InvalidValueTime), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a date and time, such as 2026-10-08 14:30:00.</summary>
+    public static string InvalidValueTimestamp(string value) => Catalog.Format(nameof(InvalidValueTimestamp), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a date and time with a time zone, such as 2026-10-08 14:30:00+02:00.</summary>
+    public static string InvalidValueTimestampWithZone(string value) => Catalog.Format(nameof(InvalidValueTimestampWithZone), MessageArgument.Of(value));
+
+    /// <summary>“{value}” isn't a whole number of 0 or more.</summary>
+    public static string InvalidValueUnsignedInteger(string value) => Catalog.Format(nameof(InvalidValueUnsignedInteger), MessageArgument.Of(value));
+
+    /// <summary>JSON export needs unique column names, and “{column}” appears more than once. Export as CSV instead.</summary>
+    public static string JsonExportDuplicateColumn(string column) => Catalog.Format(nameof(JsonExportDuplicateColumn), MessageArgument.Of(column));
+
+    /// <summary>The workspace’s route is down, and its kill switch is blocking traffic until it’s back. Reconnect the workspace’s network, or turn off its kill switch in Workspace Settings, then try again.</summary>
+    public static string KillSwitchBlocking => Catalog.Get(nameof(KillSwitchBlocking));
+
+    /// <summary>Show the next database page</summary>
+    public static string NextPageName => Catalog.Get(nameof(NextPageName));
+
+    /// <summary>Next page</summary>
+    public static string NextPageTooltip => Catalog.Get(nameof(NextPageTooltip));
+
+    /// <summary>Check the connection’s settings, then connect again.</summary>
+    public static string NextStepCheckConnection => Catalog.Get(nameof(NextStepCheckConnection));
+
+    /// <summary>Check the filters and sorting, then try again.</summary>
+    public static string NextStepCheckFilters => Catalog.Get(nameof(NextStepCheckFilters));
+
+    /// <summary>Your edits are kept. Correct the values, then save again.</summary>
+    public static string NextStepCorrectValues => Catalog.Get(nameof(NextStepCorrectValues));
+
+    /// <summary>Reload the table to see them.</summary>
+    public static string NextStepReloadTable => Catalog.Get(nameof(NextStepReloadTable));
+
+    /// <summary>Your edits are kept. Save again; if it keeps failing, reconnect.</summary>
+    public static string NextStepSaveAgain => Catalog.Get(nameof(NextStepSaveAgain));
+
+    /// <summary>Try again; if it keeps failing, reconnect.</summary>
+    public static string NextStepTryAgain => Catalog.Get(nameof(NextStepTryAgain));
+
+    /// <summary>No connection — choose one from the connection menu.</summary>
+    public static string NoConnectionHint => Catalog.Get(nameof(NoConnectionHint));
+
+    /// <summary>Database object actions</summary>
+    public static string ObjectActionsName => Catalog.Get(nameof(ObjectActionsName));
 
     /// <summary>{count, plural, =0 {No objects} one {# object} other {# objects}}</summary>
     public static string ObjectCount(long count) => Catalog.Format(nameof(ObjectCount), MessageArgument.Of(count));
 
+    /// <summary>Filter database objects</summary>
+    public static string ObjectFilterName => Catalog.Get(nameof(ObjectFilterName));
+
+    /// <summary>Filter objects</summary>
+    public static string ObjectFilterWatermark => Catalog.Get(nameof(ObjectFilterWatermark));
+
+    /// <summary>Resize the database objects list</summary>
+    public static string ObjectListSplitterName => Catalog.Get(nameof(ObjectListSplitterName));
+
+    /// <summary>Data</summary>
+    public static string ObjectPerspectiveData => Catalog.Get(nameof(ObjectPerspectiveData));
+
+    /// <summary>Show table data</summary>
+    public static string ObjectPerspectiveDataName => Catalog.Get(nameof(ObjectPerspectiveDataName));
+
+    /// <summary>Indexes</summary>
+    public static string ObjectPerspectiveIndexes => Catalog.Get(nameof(ObjectPerspectiveIndexes));
+
+    /// <summary>Show table indexes</summary>
+    public static string ObjectPerspectiveIndexesName => Catalog.Get(nameof(ObjectPerspectiveIndexesName));
+
+    /// <summary>Object view</summary>
+    public static string ObjectPerspectiveName => Catalog.Get(nameof(ObjectPerspectiveName));
+
+    /// <summary>Structure</summary>
+    public static string ObjectPerspectiveStructure => Catalog.Get(nameof(ObjectPerspectiveStructure));
+
+    /// <summary>Show table structure</summary>
+    public static string ObjectPerspectiveStructureName => Catalog.Get(nameof(ObjectPerspectiveStructureName));
+
+    /// <summary>Choose a database object</summary>
+    public static string ObjectPickerName => Catalog.Get(nameof(ObjectPickerName));
+
+    /// <summary>Objects</summary>
+    public static string ObjectPickerPlaceholder => Catalog.Get(nameof(ObjectPickerPlaceholder));
+
+    /// <summary>Open Cell Editor…</summary>
+    public static string OpenCellEditor => Catalog.Get(nameof(OpenCellEditor));
+
+    /// <summary>Open the active database cell in the cell editor</summary>
+    public static string OpenCellEditorName => Catalog.Get(nameof(OpenCellEditorName));
+
+    /// <summary>Open in New Panel</summary>
+    public static string OpenInNewPanel => Catalog.Get(nameof(OpenInNewPanel));
+
+    /// <summary>Open this object in a new panel beside this one</summary>
+    public static string OpenInNewPanelName => Catalog.Get(nameof(OpenInNewPanelName));
+
+    /// <summary>Open in New Tab</summary>
+    public static string OpenInNewTab => Catalog.Get(nameof(OpenInNewTab));
+
+    /// <summary>Open this object in a new tab</summary>
+    public static string OpenInNewTabName => Catalog.Get(nameof(OpenInNewTabName));
+
+    /// <summary>Open in Viewer</summary>
+    public static string OpenInViewer => Catalog.Get(nameof(OpenInViewer));
+
+    /// <summary>Open this database in a Database tab</summary>
+    public static string OpenInViewerName => Catalog.Get(nameof(OpenInViewerName));
+
+    /// <summary>Open this database in a full viewer tab</summary>
+    public static string OpenInViewerTooltip => Catalog.Get(nameof(OpenInViewerTooltip));
+
+    /// <summary>Open {name}</summary>
+    public static string OpenObjectName(string name) => Catalog.Format(nameof(OpenObjectName), MessageArgument.Of(name));
+
+    /// <summary>Open Structure</summary>
+    public static string OpenStructure => Catalog.Get(nameof(OpenStructure));
+
+    /// <summary>Open this object's structure</summary>
+    public static string OpenStructureName => Catalog.Get(nameof(OpenStructureName));
+
+    /// <summary>Oracle stores empty text as NULL. Enter a value for “{column}”, or set it to NULL.</summary>
+    public static string OracleEmptyText(string column) => Catalog.Format(nameof(OracleEmptyText), MessageArgument.Of(column));
+
     /// <summary>{count, plural, one {# other} other {# others}}</summary>
     public static string OtherCount(long count) => Catalog.Format(nameof(OtherCount), MessageArgument.Of(count));
 
-    /// <summary>{count, plural, =0 {No rows} one {# row} other {# rows}}</summary>
-    public static string RowCount(long count) => Catalog.Format(nameof(RowCount), MessageArgument.Of(count));
+    /// <summary>Schema</summary>
+    public static string OverviewSchemaHeader => Catalog.Get(nameof(OverviewSchemaHeader));
+
+    /// <summary>No rows · {elapsed} ms</summary>
+    public static string PageEmptySummary(string elapsed) => Catalog.Format(nameof(PageEmptySummary), MessageArgument.Of(elapsed));
+
+    /// <summary>Page {page, number}</summary>
+    public static string PagePosition(long page) => Catalog.Format(nameof(PagePosition), MessageArgument.Of(page));
+
+    /// <summary>Database page position</summary>
+    public static string PagePositionName => Catalog.Get(nameof(PagePositionName));
+
+    /// <summary>Page {page, number} of {pages, number}</summary>
+    public static string PagePositionOfTotal(long page, long pages) => Catalog.Format(nameof(PagePositionOfTotal), MessageArgument.Of(page), MessageArgument.Of(pages));
+
+    /// <summary>Page size must be between 1 and {max}.</summary>
+    public static string PageSizeOutOfRange(string max) => Catalog.Format(nameof(PageSizeOutOfRange), MessageArgument.Of(max));
+
+    /// <summary>Rows {first, number}–{last, number} · {elapsed} ms</summary>
+    public static string PageSummary(long first, long last, string elapsed) => Catalog.Format(nameof(PageSummary), MessageArgument.Of(first), MessageArgument.Of(last), MessageArgument.Of(elapsed));
+
+    /// <summary>{count, plural, one {First # row · paging needs a primary key · {elapsed} ms} other {First # rows · paging needs a primary key · {elapsed} ms}}</summary>
+    public static string PageTruncatedSummary(long count, string elapsed) => Catalog.Format(nameof(PageTruncatedSummary), MessageArgument.Of(count), MessageArgument.Of(elapsed));
+
+    /// <summary>Database</summary>
+    public static string PanelKindLabel => Catalog.Get(nameof(PanelKindLabel));
+
+    /// <summary>Database panel</summary>
+    public static string PanelName => Catalog.Get(nameof(PanelName));
+
+    /// <summary>This connection is saved without a password. It is used for this session only.</summary>
+    public static string PasswordPromptBody => Catalog.Get(nameof(PasswordPromptBody));
+
+    /// <summary>Cancel the password prompt</summary>
+    public static string PasswordPromptCancelName => Catalog.Get(nameof(PasswordPromptCancelName));
+
+    /// <summary>Connect with this password</summary>
+    public static string PasswordPromptConnectName => Catalog.Get(nameof(PasswordPromptConnectName));
+
+    /// <summary>Database</summary>
+    public static string PasswordPromptFallbackName => Catalog.Get(nameof(PasswordPromptFallbackName));
+
+    /// <summary>Database password</summary>
+    public static string PasswordPromptFieldName => Catalog.Get(nameof(PasswordPromptFieldName));
+
+    /// <summary>{name} password</summary>
+    public static string PasswordPromptFieldNameFor(string name) => Catalog.Format(nameof(PasswordPromptFieldNameFor), MessageArgument.Of(name));
+
+    /// <summary>Use this password for the current session, or save it securely for future connections.</summary>
+    public static string PasswordPromptSaveBody => Catalog.Get(nameof(PasswordPromptSaveBody));
+
+    /// <summary>Save the password in {store}</summary>
+    public static string PasswordPromptSavePasswordName(string store) => Catalog.Format(nameof(PasswordPromptSavePasswordName), MessageArgument.Of(store));
+
+    /// <summary>Database Password</summary>
+    public static string PasswordPromptTitle => Catalog.Get(nameof(PasswordPromptTitle));
+
+    /// <summary>{name} Password</summary>
+    public static string PasswordPromptTitleFor(string name) => Catalog.Format(nameof(PasswordPromptTitleFor), MessageArgument.Of(name));
+
+    /// <summary>Paste</summary>
+    public static string PasteCell => Catalog.Get(nameof(PasteCell));
+
+    /// <summary>Paste a database cell value from the clipboard</summary>
+    public static string PasteCellName => Catalog.Get(nameof(PasteCellName));
+
+    /// <summary>Asura couldn’t paste from the clipboard. {reason}</summary>
+    public static string PasteFailed(string reason) => Catalog.Format(nameof(PasteFailed), MessageArgument.Of(reason));
+
+    /// <summary>Save or revert the pending row changes before changing the connection.</summary>
+    public static string PendingChangesBeforeConnectionChange => Catalog.Get(nameof(PendingChangesBeforeConnectionChange));
+
+    /// <summary>Save or revert the pending row changes before switching databases.</summary>
+    public static string PendingChangesBeforeDatabaseSwitch => Catalog.Get(nameof(PendingChangesBeforeDatabaseSwitch));
+
+    /// <summary>Save or revert the pending row changes before disconnecting.</summary>
+    public static string PendingChangesBeforeDisconnect => Catalog.Get(nameof(PendingChangesBeforeDisconnect));
+
+    /// <summary>Save or revert the pending row changes before changing database driver.</summary>
+    public static string PendingChangesBeforeDriverChange => Catalog.Get(nameof(PendingChangesBeforeDriverChange));
+
+    /// <summary>Save or revert the pending row changes before leaving this object.</summary>
+    public static string PendingChangesBeforeLeavingObject => Catalog.Get(nameof(PendingChangesBeforeLeavingObject));
+
+    /// <summary>Save or revert the pending row changes before opening another object.</summary>
+    public static string PendingChangesBeforeOpeningObject => Catalog.Get(nameof(PendingChangesBeforeOpeningObject));
+
+    /// <summary>Save or revert the pending row changes before reconnecting.</summary>
+    public static string PendingChangesBeforeReconnect => Catalog.Get(nameof(PendingChangesBeforeReconnect));
+
+    /// <summary>Save or revert the pending row changes before changing the connection route.</summary>
+    public static string PendingChangesBeforeRouteChange => Catalog.Get(nameof(PendingChangesBeforeRouteChange));
+
+    /// <summary>Save or revert the pending row changes before running SQL.</summary>
+    public static string PendingChangesBeforeRunningSql => Catalog.Get(nameof(PendingChangesBeforeRunningSql));
+
+    /// <summary>Save or revert the pending row changes first.</summary>
+    public static string PendingChangesFirst => Catalog.Get(nameof(PendingChangesFirst));
+
+    /// <summary>Port must be a number between 1 and 65535.</summary>
+    public static string PortOutOfRange => Catalog.Get(nameof(PortOutOfRange));
+
+    /// <summary>Show the previous database page</summary>
+    public static string PreviousPageName => Catalog.Get(nameof(PreviousPageName));
+
+    /// <summary>Previous page</summary>
+    public static string PreviousPageTooltip => Catalog.Get(nameof(PreviousPageTooltip));
+
+    /// <summary>Query results</summary>
+    public static string QueryResultsTitle => Catalog.Get(nameof(QueryResultsTitle));
+
+    /// <summary>{count, plural, =0 {No rows · {elapsed} ms} one {# row · {elapsed} ms} other {# rows · {elapsed} ms}}</summary>
+    public static string QuerySummary(long count, string elapsed) => Catalog.Format(nameof(QuerySummary), MessageArgument.Of(count), MessageArgument.Of(elapsed));
+
+    /// <summary>{count, plural, one {First # row (truncated) · {elapsed} ms} other {First # rows (truncated) · {elapsed} ms}}</summary>
+    public static string QueryTruncatedSummary(long count, string elapsed) => Catalog.Format(nameof(QueryTruncatedSummary), MessageArgument.Of(count), MessageArgument.Of(elapsed));
+
+    /// <summary>Quick Filter</summary>
+    public static string QuickFilter => Catalog.Get(nameof(QuickFilter));
+
+    /// <summary>{column} Contains {value}</summary>
+    public static string QuickFilterContains(string column, string value) => Catalog.Format(nameof(QuickFilterContains), MessageArgument.Of(column), MessageArgument.Of(value));
+
+    /// <summary>{column} Has prefix {value}</summary>
+    public static string QuickFilterHasPrefix(string column, string value) => Catalog.Format(nameof(QuickFilterHasPrefix), MessageArgument.Of(column), MessageArgument.Of(value));
+
+    /// <summary>{column} Has suffix {value}</summary>
+    public static string QuickFilterHasSuffix(string column, string value) => Catalog.Format(nameof(QuickFilterHasSuffix), MessageArgument.Of(column), MessageArgument.Of(value));
+
+    /// <summary>Quick-filter {column} using {filterOperator}</summary>
+    public static string QuickFilterItemName(string column, string filterOperator) => Catalog.Format(nameof(QuickFilterItemName), MessageArgument.Of(column), MessageArgument.Of(filterOperator));
+
+    /// <summary>Quick-filter the active database cell</summary>
+    public static string QuickFilterName => Catalog.Get(nameof(QuickFilterName));
+
+    /// <summary>{column} doesn't contain a valid filter value.</summary>
+    public static string QuickFilterNoValue(string column) => Catalog.Format(nameof(QuickFilterNoValue), MessageArgument.Of(column));
+
+    /// <summary>{column} Not contains {value}</summary>
+    public static string QuickFilterNotContains(string column, string value) => Catalog.Format(nameof(QuickFilterNotContains), MessageArgument.Of(column), MessageArgument.Of(value));
+
+    /// <summary>{filterOperator} isn't available for {column}.</summary>
+    public static string QuickFilterUnavailable(string filterOperator, string column) => Catalog.Format(nameof(QuickFilterUnavailable), MessageArgument.Of(filterOperator), MessageArgument.Of(column));
+
+    /// <summary>This primary-key value can't be edited safely here. Edit it with SQL instead.</summary>
+    public static string ReadOnlyDisplayOnlyKey => Catalog.Get(nameof(ReadOnlyDisplayOnlyKey));
+
+    /// <summary>This query result doesn't map exactly to one editable table.</summary>
+    public static string ReadOnlyQueryNotOneTable => Catalog.Get(nameof(ReadOnlyQueryNotOneTable));
+
+    /// <summary>Database read-only reason</summary>
+    public static string ReadOnlyReasonName => Catalog.Get(nameof(ReadOnlyReasonName));
+
+    /// <summary>Run a table preview to edit rows.</summary>
+    public static string ReadOnlyRunPreview => Catalog.Get(nameof(ReadOnlyRunPreview));
+
+    /// <summary>This statement result can be copied or exported, but not rerun, filtered, sorted, or edited safely.</summary>
+    public static string ReadOnlyStatementResult => Catalog.Get(nameof(ReadOnlyStatementResult));
+
+    /// <summary>Reconnect</summary>
+    public static string Reconnect => Catalog.Get(nameof(Reconnect));
+
+    /// <summary>Asura couldn't restore the database connection. Unlock {store} and try again, or choose the connection again.</summary>
+    public static string RecoveryError(string store) => Catalog.Format(nameof(RecoveryError), MessageArgument.Of(store));
+
+    /// <summary>Asura couldn't restore this database connection from {store}. Unlock {store} and try again, or choose the connection again.</summary>
+    public static string RecoveryFailed(string store) => Catalog.Format(nameof(RecoveryFailed), MessageArgument.Of(store));
+
+    /// <summary>Database connection</summary>
+    public static string RecoveryHeading => Catalog.Get(nameof(RecoveryHeading));
+
+    /// <summary>Restoring the database connection from {store}…</summary>
+    public static string RecoveryRestoring(string store) => Catalog.Format(nameof(RecoveryRestoring), MessageArgument.Of(store));
+
+    /// <summary>Refresh the current database page</summary>
+    public static string RefreshPageName => Catalog.Get(nameof(RefreshPageName));
+
+    /// <summary>Remove this filter condition</summary>
+    public static string RemoveFilterConditionName => Catalog.Get(nameof(RemoveFilterConditionName));
+
+    /// <summary>Remove this condition</summary>
+    public static string RemoveFilterConditionTooltip => Catalog.Get(nameof(RemoveFilterConditionTooltip));
+
+    /// <summary>Revert</summary>
+    public static string RevertChanges => Catalog.Get(nameof(RevertChanges));
+
+    /// <summary>Revert unsaved database changes</summary>
+    public static string RevertChangesName => Catalog.Get(nameof(RevertChangesName));
+
+    /// <summary>Revert unsaved changes</summary>
+    public static string RevertChangesTooltip => Catalog.Get(nameof(RevertChangesTooltip));
 
     /// <summary>{count, plural, one {# row} other {# rows}}</summary>
     public static string RowCountPlain(long count) => Catalog.Format(nameof(RowCountPlain), MessageArgument.Of(count));
 
+    /// <summary>{count, plural, one {# row affected · {elapsed} ms} other {# rows affected · {elapsed} ms}}</summary>
+    public static string RowsAffectedSummary(long count, string elapsed) => Catalog.Format(nameof(RowsAffectedSummary), MessageArgument.Of(count), MessageArgument.Of(elapsed));
+
+    /// <summary>Database rows context menu</summary>
+    public static string RowsContextMenuName => Catalog.Get(nameof(RowsContextMenuName));
+
+    /// <summary>Database rows</summary>
+    public static string RowsGridName => Catalog.Get(nameof(RowsGridName));
+
+    /// <summary>Enter a value from 1 to 5000, then press Enter</summary>
+    public static string RowsPerPageHelp => Catalog.Get(nameof(RowsPerPageHelp));
+
+    /// <summary>Rows per page:</summary>
+    public static string RowsPerPageLabel => Catalog.Get(nameof(RowsPerPageLabel));
+
+    /// <summary>Database page row limit</summary>
+    public static string RowsPerPageName => Catalog.Get(nameof(RowsPerPageName));
+
+    /// <summary>Rows per page, from 1 to 5000</summary>
+    public static string RowsPerPageTooltip => Catalog.Get(nameof(RowsPerPageTooltip));
+
+    /// <summary>Run the SQL statement</summary>
+    public static string RunSqlName => Catalog.Get(nameof(RunSqlName));
+
+    /// <summary>Save database changes</summary>
+    public static string SaveChangesName => Catalog.Get(nameof(SaveChangesName));
+
+    /// <summary>Save changes</summary>
+    public static string SaveChangesTooltip => Catalog.Get(nameof(SaveChangesTooltip));
+
+    /// <summary>The row changed in the database. Reload it before saving again.</summary>
+    public static string SaveConflict => Catalog.Get(nameof(SaveConflict));
+
+    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged.</summary>
+    public static string SaveConnectionFailed(string store) => Catalog.Format(nameof(SaveConnectionFailed), MessageArgument.Of(store));
+
+    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</summary>
+    public static string SaveConnectionFailedCleanup(string store) => Catalog.Format(nameof(SaveConnectionFailedCleanup), MessageArgument.Of(store));
+
+    /// <summary>Save ER Diagram</summary>
+    public static string SaveDiagramDialogTitle => Catalog.Get(nameof(SaveDiagramDialogTitle));
+
+    /// <summary>{count, plural, one {Saved # change} other {Saved # changes}}</summary>
+    public static string SavedChanges(long count) => Catalog.Format(nameof(SavedChanges), MessageArgument.Of(count));
+
+    /// <summary>Select connection</summary>
+    public static string SelectConnection => Catalog.Get(nameof(SelectConnection));
+
+    /// <summary>The selected file is larger than 16 MiB.</summary>
+    public static string SelectedFileTooLarge => Catalog.Get(nameof(SelectedFileTooLarge));
+
+    /// <summary>Row {row, number}</summary>
+    public static string SelectedRowTitle(long row) => Catalog.Format(nameof(SelectedRowTitle), MessageArgument.Of(row));
+
+    /// <summary>Row {row, number} · {count, number} selected</summary>
+    public static string SelectedRowsTitle(long row, long count) => Catalog.Format(nameof(SelectedRowsTitle), MessageArgument.Of(row), MessageArgument.Of(count));
+
+    /// <summary>line {line}</summary>
+    public static string ServerReasonLine(string line) => Catalog.Format(nameof(ServerReasonLine), MessageArgument.Of(line));
+
+    /// <summary>position {position}</summary>
+    public static string ServerReasonPosition(string position) => Catalog.Format(nameof(ServerReasonPosition), MessageArgument.Of(position));
+
+    /// <summary>Set the active database cell to DEFAULT from the context menu</summary>
+    public static string SetCellDefaultName => Catalog.Get(nameof(SetCellDefaultName));
+
+    /// <summary>Empty</summary>
+    public static string SetCellEmpty => Catalog.Get(nameof(SetCellEmpty));
+
+    /// <summary>Set the active database cell to empty text</summary>
+    public static string SetCellEmptyName => Catalog.Get(nameof(SetCellEmptyName));
+
+    /// <summary>Choose File…</summary>
+    public static string SetCellFromFile => Catalog.Get(nameof(SetCellFromFile));
+
+    /// <summary>Set the active database cell from a file</summary>
+    public static string SetCellFromFileName => Catalog.Get(nameof(SetCellFromFileName));
+
+    /// <summary>Set the active database cell to NULL from the context menu</summary>
+    public static string SetCellNullName => Catalog.Get(nameof(SetCellNullName));
+
+    /// <summary>Set Value</summary>
+    public static string SetCellValue => Catalog.Get(nameof(SetCellValue));
+
+    /// <summary>Set the active database cell value</summary>
+    public static string SetCellValueName => Catalog.Get(nameof(SetCellValueName));
+
+    /// <summary>That database connection no longer exists.</summary>
+    public static string SettingsConnectionGone => Catalog.Get(nameof(SettingsConnectionGone));
+
+    /// <summary>A saved database connection needs a name.</summary>
+    public static string SettingsConnectionNameRequired => Catalog.Get(nameof(SettingsConnectionNameRequired));
+
+    /// <summary>That database draft was already saved. Reopen it before editing.</summary>
+    public static string SettingsDraftAlreadySaved => Catalog.Get(nameof(SettingsDraftAlreadySaved));
+
+    /// <summary>Enter a password before saving it.</summary>
+    public static string SettingsEnterPasswordFirst => Catalog.Get(nameof(SettingsEnterPasswordFirst));
+
+    /// <summary>An unused database password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</summary>
+    public static string SettingsUnusedPasswordNotRemoved(string store) => Catalog.Format(nameof(SettingsUnusedPasswordNotRemoved), MessageArgument.Of(store));
+
+    /// <summary>Show the database's objects</summary>
+    public static string ShowObjectsTooltip => Catalog.Get(nameof(ShowObjectsTooltip));
+
+    /// <summary>Show the database overview</summary>
+    public static string ShowOverviewName => Catalog.Get(nameof(ShowOverviewName));
+
+    /// <summary>Select a single row to use this.</summary>
+    public static string SingleRowOnly => Catalog.Get(nameof(SingleRowOnly));
+
+    /// <summary>{state, select, ascending {{type}; ascending} descending {{type}; descending} other {{type}; not sorted}}</summary>
+    public static string SortHeaderHelp(string state, string type) => Catalog.Format(nameof(SortHeaderHelp), MessageArgument.Of(state), MessageArgument.Of(type));
+
+    /// <summary>{state, select, ascending {Sort database column {column}, ascending} descending {Sort database column {column}, descending} other {Sort database column {column}, not sorted}}</summary>
+    public static string SortHeaderName(string state, string column) => Catalog.Format(nameof(SortHeaderName), MessageArgument.Of(state), MessageArgument.Of(column));
+
+    /// <summary>Spreadsheet formula risk</summary>
+    public static string SpreadsheetRiskName => Catalog.Get(nameof(SpreadsheetRiskName));
+
+    /// <summary>This data contains formula-like cells or headings. Spreadsheet apps may execute them when pasted or imported. Values are unchanged; review them before opening in a spreadsheet.</summary>
+    public static string SpreadsheetRiskNotice => Catalog.Get(nameof(SpreadsheetRiskNotice));
+
+    /// <summary>SQL completion isn’t available.</summary>
+    public static string SqlCompletionUnavailable => Catalog.Get(nameof(SqlCompletionUnavailable));
+
+    /// <summary>Server function metadata is unavailable; unverified built-ins are omitted.</summary>
+    public static string SqlCoverageNoFunctions => Catalog.Get(nameof(SqlCoverageNoFunctions));
+
+    /// <summary>Intrinsic-operator metadata is unavailable; unverified bare built-ins are omitted.</summary>
+    public static string SqlCoverageNoIntrinsics => Catalog.Get(nameof(SqlCoverageNoIntrinsics));
+
+    /// <summary>Server function metadata is incomplete; unverified built-ins are omitted.</summary>
+    public static string SqlCoveragePartial => Catalog.Get(nameof(SqlCoveragePartial));
+
+    /// <summary>Server metadata covers user-defined routines only; unverified built-ins are omitted.</summary>
+    public static string SqlCoverageUserRoutinesOnly => Catalog.Get(nameof(SqlCoverageUserRoutinesOnly));
+
+    /// <summary>SQL statement</summary>
+    public static string SqlEditorName => Catalog.Get(nameof(SqlEditorName));
+
     /// <summary>{count, plural, one {# error} other {# errors}}</summary>
     public static string SqlErrorCount(long count) => Catalog.Format(nameof(SqlErrorCount), MessageArgument.Of(count));
+
+    /// <summary>SQL completion and validation are available.</summary>
+    public static string SqlLanguageAvailable => Catalog.Get(nameof(SqlLanguageAvailable));
+
+    /// <summary>Connect a database to enable SQL completion and validation.</summary>
+    public static string SqlLanguageConnectFirst => Catalog.Get(nameof(SqlLanguageConnectFirst));
+
+    /// <summary>SQL completion and validation aren't available for this connection. Reconnect to try again.</summary>
+    public static string SqlLanguageFailed => Catalog.Get(nameof(SqlLanguageFailed));
+
+    /// <summary>SQL completion and validation know {objects, plural, one {# database object} other {# database objects}} and {routines, plural, one {# server routine} other {# server routines}}. {coverage}</summary>
+    public static string SqlLanguageKnows(long objects, long routines, string coverage) => Catalog.Format(nameof(SqlLanguageKnows), MessageArgument.Of(objects), MessageArgument.Of(routines), MessageArgument.Of(coverage));
+
+    /// <summary>SQL completion and validation know {objects, plural, one {# database object} other {# database objects}} and {routines, plural, one {# server routine} other {# server routines}} from a limited catalog. {limitation} {coverage}</summary>
+    public static string SqlLanguageKnowsPartial(long objects, long routines, string limitation, string coverage) => Catalog.Format(nameof(SqlLanguageKnowsPartial), MessageArgument.Of(objects), MessageArgument.Of(routines), MessageArgument.Of(limitation), MessageArgument.Of(coverage));
+
+    /// <summary>Loading the database catalog for SQL completion…</summary>
+    public static string SqlLanguageLoading => Catalog.Get(nameof(SqlLanguageLoading));
+
+    /// <summary>SQL completion and validation aren't available in this version of Asura.</summary>
+    public static string SqlLanguageNotInVersion => Catalog.Get(nameof(SqlLanguageNotInVersion));
+
+    /// <summary>SQL completion and validation aren't installed with this copy of Asura.</summary>
+    public static string SqlLanguageNotInstalled => Catalog.Get(nameof(SqlLanguageNotInstalled));
+
+    /// <summary>SQL completion and validation aren't available.</summary>
+    public static string SqlLanguageUnavailable => Catalog.Get(nameof(SqlLanguageUnavailable));
+
+    /// <summary>SQL completion and validation aren't available for this connection.</summary>
+    public static string SqlLanguageWorkerRefused => Catalog.Get(nameof(SqlLanguageWorkerRefused));
+
+    /// <summary>SQL completion and validation couldn't start. Asura will try again shortly.</summary>
+    public static string SqlLanguageWorkerStartFailed => Catalog.Get(nameof(SqlLanguageWorkerStartFailed));
+
+    /// <summary>SQL completion and validation stopped working. Asura will restart them shortly.</summary>
+    public static string SqlLanguageWorkerStopped => Catalog.Get(nameof(SqlLanguageWorkerStopped));
+
+    /// <summary>SQL completion and validation took too long to respond. Asura will try again shortly.</summary>
+    public static string SqlLanguageWorkerTimedOut => Catalog.Get(nameof(SqlLanguageWorkerTimedOut));
 
     /// <summary>{count, plural, one {# note} other {# notes}}</summary>
     public static string SqlNoteCount(long count) => Catalog.Format(nameof(SqlNoteCount), MessageArgument.Of(count));
 
     /// <summary>{count, plural, one {# warning} other {# warnings}}</summary>
     public static string SqlWarningCount(long count) => Catalog.Format(nameof(SqlWarningCount), MessageArgument.Of(count));
+
+    /// <summary>Database state</summary>
+    public static string StateName => Catalog.Get(nameof(StateName));
+
+    /// <summary>{count, plural, one {Connected · # object} other {Connected · # objects}}</summary>
+    public static string StatusConnectedObjects(long count) => Catalog.Format(nameof(StatusConnectedObjects), MessageArgument.Of(count));
+
+    /// <summary>Not connected</summary>
+    public static string StatusNotConnected => Catalog.Get(nameof(StatusNotConnected));
+
+    /// <summary>Working…</summary>
+    public static string StatusWorking => Catalog.Get(nameof(StatusWorking));
+
+    /// <summary>Column</summary>
+    public static string StructureColumnHeader => Catalog.Get(nameof(StructureColumnHeader));
+
+    /// <summary>Default</summary>
+    public static string StructureDefaultHeader => Catalog.Get(nameof(StructureDefaultHeader));
+
+    /// <summary>Flags</summary>
+    public static string StructureFlagsHeader => Catalog.Get(nameof(StructureFlagsHeader));
+
+    /// <summary>Database object structure</summary>
+    public static string StructureGridName => Catalog.Get(nameof(StructureGridName));
+
+    /// <summary>Key</summary>
+    public static string StructureKeyHeader => Catalog.Get(nameof(StructureKeyHeader));
+
+    /// <summary>Nullable</summary>
+    public static string StructureNullableHeader => Catalog.Get(nameof(StructureNullableHeader));
+
+    /// <summary>Asura can't open the SSH tunnel for this test. Check the tunnel's settings, then test again.</summary>
+    public static string TestCantOpenTunnel => Catalog.Get(nameof(TestCantOpenTunnel));
+
+    /// <summary>Asura can't test the connection with these settings. Check each value, then test again.</summary>
+    public static string TestCantTestSettings => Catalog.Get(nameof(TestCantTestSettings));
+
+    /// <summary>Asura couldn’t connect to the database. Check the connection’s settings, then test again.</summary>
+    public static string TestConnectFailed => Catalog.Get(nameof(TestConnectFailed));
+
+    /// <summary>Connected</summary>
+    public static string TestConnected => Catalog.Get(nameof(TestConnected));
+
+    /// <summary>no TLS</summary>
+    public static string TestFactNoTls => Catalog.Get(nameof(TestFactNoTls));
+
+    /// <summary>via SSH ({name})</summary>
+    public static string TestFactViaSsh(string name) => Catalog.Format(nameof(TestFactViaSsh), MessageArgument.Of(name));
+
+    /// <summary>Asura couldn’t open the database file. Check its path and permissions, then test again.</summary>
+    public static string TestFileUnavailable => Catalog.Get(nameof(TestFileUnavailable));
+
+    /// <summary>Host key not trusted</summary>
+    public static string TestHostKeyNotTrusted => Catalog.Get(nameof(TestHostKeyNotTrusted));
+
+    /// <summary>Host key unavailable</summary>
+    public static string TestHostKeyUnavailable => Catalog.Get(nameof(TestHostKeyUnavailable));
+
+    /// <summary>Not tested</summary>
+    public static string TestNotTested => Catalog.Get(nameof(TestNotTested));
+
+    /// <summary>Opening a connection and reading the server's session facts…</summary>
+    public static string TestOpening => Catalog.Get(nameof(TestOpening));
+
+    /// <summary>The server refused the connection. Check the username, password, and database, then test again.</summary>
+    public static string TestRefused => Catalog.Get(nameof(TestRefused));
+
+    /// <summary>Review SSH host key</summary>
+    public static string TestReviewHostKey => Catalog.Get(nameof(TestReviewHostKey));
+
+    /// <summary>You can save without testing.</summary>
+    public static string TestSaveWithoutTesting => Catalog.Get(nameof(TestSaveWithoutTesting));
+
+    /// <summary>Asura couldn’t set up a secure connection. Check the server’s TLS settings, then test again.</summary>
+    public static string TestSecureConnection => Catalog.Get(nameof(TestSecureConnection));
+
+    /// <summary>The server didn’t answer in time. Check the host and port, then test again.</summary>
+    public static string TestServerTimedOut => Catalog.Get(nameof(TestServerTimedOut));
+
+    /// <summary>Asura couldn’t reach the server. Check the host and port and that the server is running, then test again.</summary>
+    public static string TestServerUnreachable => Catalog.Get(nameof(TestServerUnreachable));
+
+    /// <summary>Testing connection</summary>
+    public static string TestTesting => Catalog.Get(nameof(TestTesting));
+
+    /// <summary>Test unavailable</summary>
+    public static string TestUnavailable => Catalog.Get(nameof(TestUnavailable));
+
+    /// <summary>Validating connection parameters…</summary>
+    public static string TestValidating => Catalog.Get(nameof(TestValidating));
+
+    /// <summary>Verify the fingerprint through a trusted channel before connecting.</summary>
+    public static string TestVerifyFingerprint => Catalog.Get(nameof(TestVerifyFingerprint));
+
+    /// <summary>Total matching database rows</summary>
+    public static string TotalRowsName => Catalog.Get(nameof(TotalRowsName));
+
+    /// <summary>The SSH connection chosen for the tunnel no longer exists. Choose another one, then test again.</summary>
+    public static string TunnelConnectionGone => Catalog.Get(nameof(TunnelConnectionGone));
+
+    /// <summary>Custom — this connection only</summary>
+    public static string TunnelCustom => Catalog.Get(nameof(TunnelCustom));
+
+    /// <summary>The SSH tunnel needs a host.</summary>
+    public static string TunnelHostRequired => Catalog.Get(nameof(TunnelHostRequired));
+
+    /// <summary>Missing · {id}</summary>
+    public static string TunnelMissing(string id) => Catalog.Format(nameof(TunnelMissing), MessageArgument.Of(id));
+
+    /// <summary>The SSH tunnel has no stored password to test with. Enter its password, save the connection, then test it.</summary>
+    public static string TunnelNoStoredPassword => Catalog.Get(nameof(TunnelNoStoredPassword));
+
+    /// <summary>No tunnel</summary>
+    public static string TunnelNone => Catalog.Get(nameof(TunnelNone));
+
+    /// <summary>The SSH tunnel needs a password, or switch it to the SSH agent.</summary>
+    public static string TunnelPasswordRequired => Catalog.Get(nameof(TunnelPasswordRequired));
+
+    /// <summary>The tunnel password is stored in {store} when you save. Save the connection, then test it.</summary>
+    public static string TunnelPasswordSavedOnSave(string store) => Catalog.Format(nameof(TunnelPasswordSavedOnSave), MessageArgument.Of(store));
+
+    /// <summary>Tunnel port must be a number between 1 and 65535.</summary>
+    public static string TunnelPortOutOfRange => Catalog.Get(nameof(TunnelPortOutOfRange));
+
+    /// <summary>{engine} can’t use the connection URL’s {list} parameter. Remove it from the URL, or write the connection as keyword=value pairs instead.</summary>
+    public static string UnsupportedParameter(string engine, string list) => Catalog.Format(nameof(UnsupportedParameter), MessageArgument.Of(engine), MessageArgument.Of(list));
+
+    /// <summary>{engine} can’t use one of the connection URL’s parameters. Write the connection as keyword=value pairs instead.</summary>
+    public static string UnsupportedParameterUnnamed(string engine) => Catalog.Format(nameof(UnsupportedParameterUnnamed), MessageArgument.Of(engine));
+
+    /// <summary>{engine} can’t use the connection URL’s {list} parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</summary>
+    public static string UnsupportedParameters(string engine, string list) => Catalog.Format(nameof(UnsupportedParameters), MessageArgument.Of(engine), MessageArgument.Of(list));
+
+    /// <summary>{engine} can’t use the connection URL’s {list}, and others parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</summary>
+    public static string UnsupportedParametersAndOthers(string engine, string list) => Catalog.Format(nameof(UnsupportedParametersAndOthers), MessageArgument.Of(engine), MessageArgument.Of(list));
+
+    /// <summary>Binary value exceeds the {limit} byte materialization limit.</summary>
+    public static string ValueBinaryTooLarge(string limit) => Catalog.Format(nameof(ValueBinaryTooLarge), MessageArgument.Of(limit));
+
+    /// <summary>Binary value exceeds the {limit} byte materialization limit ({size} bytes).</summary>
+    public static string ValueBinaryTooLargeSized(string limit, string size) => Catalog.Format(nameof(ValueBinaryTooLargeSized), MessageArgument.Of(limit), MessageArgument.Of(size));
+
+    /// <summary>There isn't enough memory to open this complete value in the text editor. Export the full value to a file, or free some memory and try again.</summary>
+    public static string ValueTooLargeForEditor => Catalog.Get(nameof(ValueTooLargeForEditor));
 }

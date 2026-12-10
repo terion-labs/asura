@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -241,10 +242,9 @@ public sealed class KeybindingSettingsEditor
         if (blockingIssues.Length > 0)
         {
             throw new InvalidOperationException(
-                (blockingIssues.Length == 1
-                    ? "Resolve 1 shortcut conflict before saving. "
-                    : $"Resolve {blockingIssues.Length:N0} shortcut conflicts before saving. ")
-                + string.Join(' ', blockingIssues.Select(issue => issue.Message)));
+                SettingsText.KeybindingConflictsBeforeSave(
+                    blockingIssues.Length,
+                    string.Join(' ', blockingIssues.Select(issue => issue.Message))));
         }
 
         return new KeybindingSettingsSaveRequest(CreateDraftProfile(), ExpectedRevision);
@@ -310,7 +310,7 @@ public sealed class KeybindingSettingsEditor
                     binding.Id,
                     template.CommandId,
                     command?.TitleFor(template.Arguments) ?? template.CommandId.Value,
-                    command?.Category ?? "Unknown",
+                    command?.CategoryTitle ?? CommonText.Unknown,
                     template.Contexts,
                     binding.Current?.Sequence,
                     template.Arguments,

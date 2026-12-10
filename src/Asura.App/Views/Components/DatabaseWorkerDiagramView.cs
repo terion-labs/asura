@@ -20,7 +20,7 @@ public sealed class DatabaseWorkerDiagramView : UserControl
 
     private readonly Image _image = new() { Stretch = Stretch.Fill };
     private readonly TextBlock _error = new() { TextWrapping = TextWrapping.Wrap, IsVisible = false };
-    private readonly Button _fit = new() { Content = "Fit" };
+    private readonly Button _fit = new() { Content = DatabaseText.DiagramFit };
     private Bitmap? _bitmap;
     private double _zoom = 1;
     private Vector _pan;
@@ -48,12 +48,12 @@ public sealed class DatabaseWorkerDiagramView : UserControl
         var larger = new Button { Content = "+" };
         // The glyphs and the zoom percentage say nothing to VoiceOver, so
         // each button is named for what it does, as in the Mermaid diagram.
-        AutomationProperties.SetName(smaller, "Zoom out of the ER diagram");
-        ToolTip.SetTip(smaller, "Zoom out");
-        AutomationProperties.SetName(larger, "Zoom into the ER diagram");
-        ToolTip.SetTip(larger, "Zoom in");
-        AutomationProperties.SetName(_fit, "Fit the ER diagram");
-        ToolTip.SetTip(_fit, "Fit the whole diagram");
+        AutomationProperties.SetName(smaller, DatabaseText.DiagramZoomOutName);
+        ToolTip.SetTip(smaller, DatabaseText.DiagramZoomOutTooltip);
+        AutomationProperties.SetName(larger, DatabaseText.DiagramZoomInName);
+        ToolTip.SetTip(larger, DatabaseText.DiagramZoomInTooltip);
+        AutomationProperties.SetName(_fit, DatabaseText.DiagramFitName);
+        ToolTip.SetTip(_fit, DatabaseText.DiagramFitTooltip);
         smaller.Click += (_, _) => ZoomBy(0.8);
         larger.Click += (_, _) => ZoomBy(1.25);
         _fit.Click += (_, _) => Fit();
@@ -159,7 +159,7 @@ public sealed class DatabaseWorkerDiagramView : UserControl
     {
         _zoom = 1;
         _pan = default;
-        _fit.Content = "Fit";
+        _fit.Content = DatabaseText.DiagramFit;
         RequestViewport();
     }
 
@@ -222,7 +222,7 @@ public sealed class DatabaseWorkerDiagramView : UserControl
         }
         catch (Exception)
         {
-            _error.Text = "The diagram stopped responding. Reopen it to draw it again.";
+            _error.Text = DatabaseText.DiagramStoppedResponding;
             _error.IsVisible = Session is not null;
         }
         finally

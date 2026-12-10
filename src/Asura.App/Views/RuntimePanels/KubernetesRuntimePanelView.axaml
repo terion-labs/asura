@@ -3,8 +3,10 @@
     x:DataType="vm:KubernetesRuntimePanelViewModel"
     x:Name="PanelRoot"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:conv="using:Asura.App.Converters"
     xmlns:app="using:Asura.Application"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:components="using:Asura.App.Views.Components"
@@ -15,7 +17,7 @@
     HorizontalContentAlignment="Stretch"
     VerticalContentAlignment="Stretch"
     IsVisible="{Binding IsVisibleInLayout}"
-    AutomationProperties.Name="Kubernetes panel">
+    AutomationProperties.Name="{x:Static v:KubernetesText.PanelName}">
   <UserControl.Resources>
     <!-- A pod in a drain's preview or result: its name, and what happens to
          it in words, toned where it blocks or fails. -->
@@ -227,7 +229,7 @@
   </UserControl.Styles>
 
   <controls:PanelChrome
-      CloseLabel="Close Kubernetes panel"
+      CloseLabel="{x:Static v:KubernetesText.ClosePanel}"
       CloseRequested="OnCloseClick"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
@@ -265,22 +267,22 @@
             Classes="IconButton"
             Click="OnShowForwardsClick"
             IsVisible="{Binding HasForwards}"
-            ToolTip.Tip="Show active port forwards"
-            AutomationProperties.Name="Show active Kubernetes port forwards">
+            ToolTip.Tip="{x:Static v:KubernetesText.ShowForwardsTooltip}"
+            AutomationProperties.Name="{x:Static v:KubernetesText.ShowForwardsName}">
           <icons:SymbolIcon Symbol="PlugConnected" FontSize="{DynamicResource ShellIconSizeMd}" />
         </Button>
         <Button
             Classes="IconButton"
             Click="OnToggleNavigatorClick"
-            ToolTip.Tip="Show or hide navigator"
-            AutomationProperties.Name="Show or hide Kubernetes navigator">
+            ToolTip.Tip="{x:Static v:KubernetesText.ToggleNavigatorTooltip}"
+            AutomationProperties.Name="{x:Static v:KubernetesText.ToggleNavigatorName}">
           <icons:SymbolIcon Symbol="Navigation" FontSize="{DynamicResource ShellIconSizeMd}" />
         </Button>
         <Button
             Classes="IconButton"
             Command="{Binding RefreshCommand}"
-            ToolTip.Tip="Refresh resources"
-            AutomationProperties.Name="Refresh Kubernetes resources">
+            ToolTip.Tip="{x:Static v:KubernetesText.RefreshResourcesTooltip}"
+            AutomationProperties.Name="{x:Static v:KubernetesText.RefreshResourcesName}">
           <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeMd}" />
         </Button>
       </StackPanel>
@@ -295,7 +297,7 @@
             Text="{Binding Status}"
             TextTrimming="CharacterEllipsis"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="Kubernetes state" />
+            AutomationProperties.Name="{x:Static v:KubernetesText.StateName}" />
         <!-- The session, never the kubeconfig: which context this panel reads. -->
         <TextBlock
             Grid.Column="1"
@@ -303,7 +305,7 @@
             Classes="Muted MiddleTruncated"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding ContextName}"
-            AutomationProperties.Name="Kubernetes context" />
+            AutomationProperties.Name="{x:Static v:KubernetesText.ContextName}" />
       </Grid>
     </controls:PanelChrome.Footer>
 
@@ -356,8 +358,8 @@
                 Grid.Row="1"
                 Margin="{controls:Inset Horizontal=Xs, Vertical=Sm}"
                 Text="{Binding NavigationFilter, Mode=TwoWay}"
-                PlaceholderText="Filter resource types"
-                AutomationProperties.Name="Filter Kubernetes resource types" />
+                PlaceholderText="{x:Static v:KubernetesText.ResourceTypeFilterWatermark}"
+                AutomationProperties.Name="{x:Static v:KubernetesText.ResourceTypeFilterName}" />
 
             <Button
                 Grid.Row="2"
@@ -365,7 +367,7 @@
                 Classes.selected="{Binding #HelmTab.IsSelected}"
                 Click="OnHelmNavigationClick"
                 IsVisible="{Binding IsHelmNavigationVisible}"
-                AutomationProperties.Name="Helm Releases">
+                AutomationProperties.Name="{x:Static v:KubernetesText.HelmReleasesTitle}">
               <Grid
                   Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
                   ColumnDefinitions="Auto,*"
@@ -378,7 +380,7 @@
                 <TextBlock
                     Grid.Column="1"
                     VerticalAlignment="Center"
-                    Text="Helm Releases"
+                    Text="{x:Static v:KubernetesText.HelmReleasesTitle}"
                     TextTrimming="CharacterEllipsis" />
               </Grid>
             </Button>
@@ -389,7 +391,7 @@
                 Classes="Muted"
                 FontSize="{DynamicResource ShellSecondaryFontSize}"
                 IsVisible="{Binding !HasNavigationMatches}"
-                Text="No resource types match."
+                Text="{x:Static v:KubernetesText.NoResourceTypesMatch}"
                 TextWrapping="Wrap" />
             <ScrollViewer
                 Grid.Row="3"
@@ -451,7 +453,7 @@
             PointerMoved="OnNavigatorResizeMoved"
             PointerReleased="OnNavigatorResizeReleased"
             PointerCaptureLost="OnNavigatorResizeCaptureLost"
-            AutomationProperties.Name="Resize the Kubernetes navigator" />
+            AutomationProperties.Name="{x:Static v:KubernetesText.ResizeNavigatorName}" />
 
         <!-- Resources and Helm are two places in the navigator, not two tabs:
              the navigator picks, this only hosts. -->
@@ -490,8 +492,8 @@
                         HorizontalContentAlignment="Stretch"
                         IsEnabled="{Binding !IsBusy}"
                         IsVisible="{Binding IsNamespaceScopeVisible}"
-                        ToolTip.Tip="Choose namespace"
-                        AutomationProperties.Name="Kubernetes namespace">
+                        ToolTip.Tip="{x:Static v:KubernetesText.ChooseNamespaceTooltip}"
+                        AutomationProperties.Name="{x:Static v:KubernetesText.NamespaceButtonName}">
                       <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                         <TextBlock
                             VerticalAlignment="Center"
@@ -514,9 +516,9 @@
                             <controls:SearchField
                                 x:Name="NamespaceFilterBox"
                                 Text="{Binding NamespaceFilter, Mode=TwoWay}"
-                                PlaceholderText="Filter namespaces"
+                                PlaceholderText="{x:Static v:KubernetesText.NamespaceFilterWatermark}"
                                 KeyDown="OnNamespaceFilterKeyDown"
-                                AutomationProperties.Name="Filter Kubernetes namespaces" />
+                                AutomationProperties.Name="{x:Static v:KubernetesText.NamespaceFilterName}" />
                             <ListBox
                                 x:Name="NamespaceList"
                                 Grid.Row="1"
@@ -527,7 +529,7 @@
                                 SelectedItem="{Binding NamespaceSelection, Mode=OneWay}"
                                 Tapped="OnNamespaceListTapped"
                                 KeyDown="OnNamespaceListKeyDown"
-                                AutomationProperties.Name="Kubernetes namespaces">
+                                AutomationProperties.Name="{x:Static v:KubernetesText.NamespaceListName}">
                               <ListBox.ItemTemplate>
                                 <DataTemplate x:DataType="x:String">
                                   <TextBlock
@@ -551,8 +553,8 @@
                           x:Name="ResourceFilterBox"
                           VerticalAlignment="Center"
                           Text="{Binding Filter, Mode=TwoWay}"
-                          PlaceholderText="Filter resources"
-                          AutomationProperties.Name="Filter Kubernetes resources" />
+                          PlaceholderText="{x:Static v:KubernetesText.ResourceFilterWatermark}"
+                          AutomationProperties.Name="{x:Static v:KubernetesText.ResourceFilterName}" />
                     </Grid>
                     <TextBlock
                         Grid.Column="3"
@@ -581,12 +583,12 @@
                     VerticalScrollBarVisibility="Auto"
                     SelectionMode="Extended"
                     ContextRequested="OnResourceContextRequested"
-                    AutomationProperties.Name="Kubernetes resources">
+                    AutomationProperties.Name="{x:Static v:KubernetesText.ResourceGridName}">
                   <DataGrid.Columns>
                     <!-- The name takes the spare width but no more than its share, so the
                          status column stays whole with the inspector open;
                          a long name is cut in the middle. -->
-                    <DataGridTemplateColumn Header="Name" SortMemberPath="Name" Width="2*" MinWidth="160">
+                    <DataGridTemplateColumn Header="{x:Static v:CommonText.Name}" SortMemberPath="Name" Width="2*" MinWidth="160">
                       <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate x:DataType="vm:KubernetesResourceRow">
                           <TextBlock
@@ -599,7 +601,7 @@
                       </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>
                     <DataGridTemplateColumn
-                        Header="Namespace"
+                        Header="{x:Static v:CommonText.Namespace}"
                         SortMemberPath="Namespace"
                         Width="120"
                         MinWidth="120"
@@ -618,7 +620,7 @@
                                 Classes="KubernetesTableLink"
                                 Command="{Binding NamespaceCommand}"
                                 IsVisible="{Binding CanNavigateNamespace}"
-                                ToolTip.Tip="{Binding Namespace, StringFormat=Show namespace {0}}">
+                                ToolTip.Tip="{Binding Namespace, Converter={x:Static conv:KubernetesTextConverters.ShowNamespace}}">
                               <TextBlock Classes="MiddleTruncated" Text="{Binding Namespace}" />
                             </Button>
                           </Grid>
@@ -627,7 +629,7 @@
                     </DataGridTemplateColumn>
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="CPU"
+                        Header="{x:Static v:CommonText.Cpu}"
                         Binding="{Binding Cpu}"
                         SortMemberPath="CpuValue"
                         CellStyleClasses="NumericCell"
@@ -636,7 +638,7 @@
                         IsVisible="{Binding !#PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsGenericTable}" />
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Memory"
+                        Header="{x:Static v:CommonText.Memory}"
                         Binding="{Binding Memory}"
                         SortMemberPath="MemoryValue"
                         CellStyleClasses="NumericCell"
@@ -645,14 +647,14 @@
                         IsVisible="{Binding !#PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsGenericTable}" />
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Ready"
+                        Header="{x:Static v:KubernetesText.ReadyColumn}"
                         Binding="{Binding Ready}"
                         Width="80"
                         MinWidth="80"
                         IsVisible="{Binding !#PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsNodeTable}" />
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Restarts"
+                        Header="{x:Static v:KubernetesText.RestartsColumn}"
                         Binding="{Binding Restarts}"
                         SortMemberPath="RestartCount"
                         CellStyleClasses="NumericCell"
@@ -660,7 +662,7 @@
                         MinWidth="100"
                         IsVisible="{Binding #PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsPodTable}" />
                     <DataGridTemplateColumn
-                        Header="Controlled By"
+                        Header="{x:Static v:KubernetesText.ControlledByColumn}"
                         SortMemberPath="Owner"
                         Width="130"
                         MinWidth="130"
@@ -679,7 +681,7 @@
                                 Classes="KubernetesTableLink"
                                 Command="{Binding ControlledByCommand}"
                                 IsVisible="{Binding CanNavigateOwner}"
-                                ToolTip.Tip="{Binding Owner, StringFormat=Show {0}}">
+                                ToolTip.Tip="{Binding Owner, Converter={x:Static conv:KubernetesTextConverters.ShowOwner}}">
                               <TextBlock Classes="MiddleTruncated" Text="{Binding Owner}" />
                             </Button>
                           </Grid>
@@ -687,7 +689,7 @@
                       </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>
                     <DataGridTemplateColumn
-                        Header="Node"
+                        Header="{x:Static v:KubernetesText.NodeColumn}"
                         SortMemberPath="Node"
                         Width="130"
                         MinWidth="130"
@@ -706,7 +708,7 @@
                                 Classes="KubernetesTableLink"
                                 Command="{Binding NodeCommand}"
                                 IsVisible="{Binding CanNavigateNode}"
-                                ToolTip.Tip="{Binding Node, StringFormat=Show node {0}}">
+                                ToolTip.Tip="{Binding Node, Converter={x:Static conv:KubernetesTextConverters.ShowNode}}">
                               <TextBlock Classes="MiddleTruncated" Text="{Binding Node}" />
                             </Button>
                           </Grid>
@@ -715,13 +717,13 @@
                     </DataGridTemplateColumn>
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="QoS"
+                        Header="{x:Static v:KubernetesText.QosColumn}"
                         Binding="{Binding Qos}"
                         Width="90"
                         MinWidth="90"
                         IsVisible="{Binding #PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsPodTable}" />
                     <DataGridTemplateColumn
-                        Header="Disk"
+                        Header="{x:Static v:KubernetesText.DiskColumn}"
                         SortMemberPath="DiskPercentValue"
                         Width="85"
                         MinWidth="85"
@@ -738,26 +740,26 @@
                     </DataGridTemplateColumn>
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Taints"
+                        Header="{x:Static v:KubernetesText.TaintsColumn}"
                         Binding="{Binding Taints}"
                         Width="80"
                         MinWidth="80"
                         IsVisible="{Binding #PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsNodeTable}" />
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Roles"
+                        Header="{x:Static v:KubernetesText.RolesColumn}"
                         Binding="{Binding Roles}"
                         Width="100"
                         MinWidth="100"
                         IsVisible="{Binding #PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsNodeTable}" />
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Version"
+                        Header="{x:Static v:KubernetesText.VersionColumn}"
                         Binding="{Binding Version}"
                         Width="85"
                         MinWidth="85"
                         IsVisible="{Binding #PanelRoot.((vm:KubernetesRuntimePanelViewModel)DataContext).IsNodeTable}" />
-                    <DataGridTemplateColumn Header="Status" SortMemberPath="Status" Width="120" MinWidth="95">
+                    <DataGridTemplateColumn Header="{x:Static v:KubernetesText.StatusColumn}" SortMemberPath="Status" Width="120" MinWidth="95">
                       <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate x:DataType="vm:KubernetesResourceRow">
                           <StackPanel
@@ -783,14 +785,14 @@
                     </DataGridTemplateColumn>
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Age"
+                        Header="{x:Static v:KubernetesText.AgeColumn}"
                         Binding="{Binding Age}"
                         SortMemberPath="AgeSeconds"
                         Width="80"
                         MinWidth="80" />
                     <DataGridTextColumn
                         x:DataType="vm:KubernetesResourceRow"
-                        Header="Details"
+                        Header="{x:Static v:CommonText.Details}"
                         Binding="{Binding Detail}"
                         Width="3*"
                         MinWidth="180"
@@ -803,8 +805,8 @@
                     IsHitTestVisible="False"
                     IsVisible="{Binding IsEmpty}"
                     ShowsGlyph="False"
-                    Heading="No resources in this scope"
-                    Body="Choose another namespace or clear the filter." />
+                    Heading="{x:Static v:KubernetesText.EmptyScopeHeading}"
+                    Body="{x:Static v:KubernetesText.EmptyScopeBody}" />
 
                 <Border
                     Grid.Row="2"
@@ -816,7 +818,7 @@
                       HorizontalAlignment="Center"
                       Classes="TextButton Accent"
                       Command="{Binding LoadMoreCommand}"
-                      Content="Load More Resources" />
+                      Content="{x:Static v:KubernetesText.LoadMoreResources}" />
                 </Border>
               </Grid>
 
@@ -852,8 +854,8 @@
                           Classes="IconButton"
                           Click="OnBackClick"
                           IsVisible="{Binding IsBackButtonVisible}"
-                          ToolTip.Tip="Back to resources"
-                          AutomationProperties.Name="Back to resources">
+                          ToolTip.Tip="{x:Static v:KubernetesText.BackToResources}"
+                          AutomationProperties.Name="{x:Static v:KubernetesText.BackToResources}">
                         <icons:SymbolIcon Symbol="ArrowLeft" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                       <StackPanel
@@ -879,8 +881,8 @@
                           Classes="IconButton"
                           Click="OnBackClick"
                           IsVisible="{Binding !IsBackButtonVisible}"
-                          ToolTip.Tip="Close details"
-                          AutomationProperties.Name="Close resource details">
+                          ToolTip.Tip="{x:Static v:KubernetesText.CloseDetailsTooltip}"
+                          AutomationProperties.Name="{x:Static v:KubernetesText.CloseDetailsName}">
                         <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </Grid>
@@ -895,12 +897,12 @@
                     <controls:SegmentedControl
                         x:Name="InspectorSegments"
                         Classes="InspectorSegments"
-                        AutomationProperties.Name="Resource details view">
-                      <RadioButton Content="Overview" IsEnabled="{Binding HasSelection}" AutomationProperties.Name="Overview" />
-                      <RadioButton Content="Manifest" IsEnabled="{Binding HasSelection}" ToolTip.Tip="The resource as YAML or JSON" AutomationProperties.Name="Manifest" />
-                      <RadioButton Content="Logs" IsEnabled="{Binding CanReadLogs}" AutomationProperties.Name="Logs" />
-                      <RadioButton Content="Ports" IsEnabled="{Binding HasForwardTools}" AutomationProperties.Name="Ports" />
-                      <RadioButton Content="Actions" IsEnabled="{Binding HasInspectorActions}" AutomationProperties.Name="Actions" />
+                        AutomationProperties.Name="{x:Static v:KubernetesText.InspectorViewName}">
+                      <RadioButton Content="{x:Static v:KubernetesText.OverviewTab}" IsEnabled="{Binding HasSelection}" AutomationProperties.Name="{x:Static v:KubernetesText.OverviewTab}" />
+                      <RadioButton Content="{x:Static v:KubernetesText.ManifestTab}" IsEnabled="{Binding HasSelection}" ToolTip.Tip="{x:Static v:KubernetesText.ManifestTabTooltip}" AutomationProperties.Name="{x:Static v:KubernetesText.ManifestTab}" />
+                      <RadioButton Content="{x:Static v:KubernetesText.LogsTab}" IsEnabled="{Binding CanReadLogs}" AutomationProperties.Name="{x:Static v:KubernetesText.LogsTab}" />
+                      <RadioButton Content="{x:Static v:KubernetesText.PortsTab}" IsEnabled="{Binding HasForwardTools}" AutomationProperties.Name="{x:Static v:KubernetesText.PortsTab}" />
+                      <RadioButton Content="{x:Static v:KubernetesText.ActionsTab}" IsEnabled="{Binding HasInspectorActions}" AutomationProperties.Name="{x:Static v:KubernetesText.ActionsTab}" />
                     </controls:SegmentedControl>
                   </Border>
 
@@ -910,11 +912,11 @@
                       Classes="Headless"
                       IsVisible="{Binding HasInspectorContent}"
                       SelectedIndex="{Binding #InspectorSegments.SelectedIndex}">
-                    <TabItem x:Name="OverviewTab" Header="Overview">
+                    <TabItem x:Name="OverviewTab" Header="{x:Static v:KubernetesText.OverviewTab}">
                       <panels:KubernetesInspectorOverviewView />
                     </TabItem>
 
-                    <TabItem x:Name="ManifestTab" Header="Manifest">
+                    <TabItem x:Name="ManifestTab" Header="{x:Static v:KubernetesText.ManifestTab}">
                       <Grid RowDefinitions="Auto,Auto,*">
                         <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,0,1">
                           <WrapPanel Margin="{controls:Inset Horizontal=Sm, Vertical=Xs}" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}" VerticalAlignment="Center">
@@ -924,21 +926,21 @@
                             <controls:SegmentedControl
                                 x:Name="ManifestModeSegments"
                                 VerticalAlignment="Center"
-                                AutomationProperties.Name="Manifest view">
-                              <RadioButton Content="Edit" AutomationProperties.Name="Edit" />
-                              <RadioButton Content="Review" IsEnabled="{Binding HasMutationPreview}" ToolTip.Tip="The server dry run beside the current resource" AutomationProperties.Name="Review" />
+                                AutomationProperties.Name="{x:Static v:KubernetesText.ManifestViewName}">
+                              <RadioButton Content="{x:Static v:KubernetesText.ManifestEditMode}" AutomationProperties.Name="{x:Static v:KubernetesText.ManifestEditMode}" />
+                              <RadioButton Content="{x:Static v:KubernetesText.ManifestReviewMode}" IsEnabled="{Binding HasMutationPreview}" ToolTip.Tip="{x:Static v:KubernetesText.ManifestReviewTooltip}" AutomationProperties.Name="{x:Static v:KubernetesText.ManifestReviewMode}" />
                             </controls:SegmentedControl>
-                            <Button Classes="SecondaryButton" Command="{Binding DryRunCommand}" Content="Dry Run" IsVisible="{Binding CanEditManifest}" />
-                            <Button Classes="PrimaryButton" Command="{Binding ApplyManifestCommand}" Content="Apply" IsVisible="{Binding CanEditManifest}" />
-                            <Button Classes="TextButton" Command="{Binding DiscardManifestCommand}" Content="Discard" IsVisible="{Binding CanEditManifest}" />
+                            <Button Classes="SecondaryButton" Command="{Binding DryRunCommand}" Content="{x:Static v:KubernetesText.DryRun}" IsVisible="{Binding CanEditManifest}" />
+                            <Button Classes="PrimaryButton" Command="{Binding ApplyManifestCommand}" Content="{x:Static v:CommonText.Apply}" IsVisible="{Binding CanEditManifest}" />
+                            <Button Classes="TextButton" Command="{Binding DiscardManifestCommand}" Content="{x:Static v:KubernetesText.Discard}" IsVisible="{Binding CanEditManifest}" />
                             <CheckBox
                                 Margin="{controls:Inset Left=Sm}"
                                 VerticalAlignment="Center"
-                                Content="Force field ownership"
+                                Content="{x:Static v:KubernetesText.ForceOwnership}"
                                 IsChecked="{Binding ForceOwnership, Mode=TwoWay}"
                                 IsEnabled="{Binding !IsBusy}"
                                 IsVisible="{Binding CanEditManifest}"
-                                ToolTip.Tip="Explicitly replace conflicting field ownership. A new dry run is required." />
+                                ToolTip.Tip="{x:Static v:KubernetesText.ForceOwnershipTooltip}" />
                           </WrapPanel>
                         </Border>
                         <TextBlock
@@ -954,7 +956,7 @@
                             Grid.Row="2"
                             Classes="Headless"
                             SelectedIndex="{Binding #ManifestModeSegments.SelectedIndex}">
-                          <TabItem Header="Edit">
+                          <TabItem Header="{x:Static v:KubernetesText.ManifestEditMode}">
                             <!-- Inset from the drawer's edge, so the line numbers
                                  don't sit flush against the border. -->
                             <components:CodeEditBox
@@ -965,34 +967,34 @@
                                 ShowLineNumbers="True"
                                 Text="{Binding ManifestDraft, Mode=TwoWay}"
                                 WordWrap="False"
-                                AutomationProperties.Name="Kubernetes resource manifest, YAML or JSON" />
+                                AutomationProperties.Name="{x:Static v:KubernetesText.ManifestEditorName}" />
                           </TabItem>
-                          <TabItem Header="Review">
+                          <TabItem Header="{x:Static v:KubernetesText.ManifestReviewMode}">
                             <Grid ColumnDefinitions="*,Auto,*">
                               <Grid RowDefinitions="Auto,*">
                                 <TextBlock
                                     Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
                                     Classes="Eyebrow"
-                                    Text="Current resource" />
+                                    Text="{x:Static v:KubernetesText.CurrentResourceHeading}" />
                                 <components:CodePreviewView
                                     Grid.Row="1"
                                     FileName="resource.json"
                                     Text="{Binding FormattedManifest}"
                                     WordWrap="False"
-                                    AutomationProperties.Name="Current Kubernetes resource" />
+                                    AutomationProperties.Name="{x:Static v:KubernetesText.CurrentResourceName}" />
                               </Grid>
                               <Border Grid.Column="1" Width="1" Background="{DynamicResource ShellBorderBrush}" />
                               <Grid Grid.Column="2" RowDefinitions="Auto,*">
                                 <TextBlock
                                     Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
                                     Classes="Eyebrow"
-                                    Text="Server dry run result" />
+                                    Text="{x:Static v:KubernetesText.DryRunResultHeading}" />
                                 <components:CodePreviewView
                                     Grid.Row="1"
                                     FileName="dry-run.json"
                                     Text="{Binding PreviewManifest}"
                                     WordWrap="False"
-                                    AutomationProperties.Name="Server dry run result" />
+                                    AutomationProperties.Name="{x:Static v:KubernetesText.DryRunResultHeading}" />
                               </Grid>
                             </Grid>
                           </TabItem>
@@ -1000,33 +1002,33 @@
                       </Grid>
                     </TabItem>
 
-                    <TabItem x:Name="LogsTab" Header="Logs">
+                    <TabItem x:Name="LogsTab" Header="{x:Static v:KubernetesText.LogsTab}">
                       <Grid RowDefinitions="Auto,*">
                         <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,0,1">
                           <!-- The container field is labelled like any other field;
                                Follow is one switch that stays pressed while new
                                lines stream in, not a Follow and a Pause. -->
                           <WrapPanel Margin="{controls:Inset Horizontal=Sm, Vertical=Xs}" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}" VerticalAlignment="Center">
-                            <controls:LabeledField Width="180" Label="Container" Hint="Optional for single-container pods">
+                            <controls:LabeledField Width="180" Label="{x:Static v:KubernetesText.ContainerLabel}" Hint="{x:Static v:KubernetesText.LogContainerHint}">
                               <TextBox
                                   Text="{Binding Container, Mode=TwoWay}"
-                                  AutomationProperties.Name="Pod log container" />
+                                  AutomationProperties.Name="{x:Static v:KubernetesText.LogContainerName}" />
                             </controls:LabeledField>
-                            <Button VerticalAlignment="Bottom" Classes="SecondaryButton" Command="{Binding LoadLogsCommand}" Content="Load Recent" />
+                            <Button VerticalAlignment="Bottom" Classes="SecondaryButton" Command="{Binding LoadLogsCommand}" Content="{x:Static v:KubernetesText.LoadRecentLogs}" />
                             <ToggleButton
                                 x:Name="FollowLogsToggle"
                                 VerticalAlignment="Bottom"
                                 Classes="KubernetesFollowToggle"
                                 Click="OnFollowLogsToggled"
-                                Content="Follow"
+                                Content="{x:Static v:KubernetesText.FollowLogs}"
                                 IsChecked="{Binding FollowingLogs, Mode=OneWay}"
                                 IsVisible="{Binding CanFollowLogs}"
-                                ToolTip.Tip="Keep showing new log lines as they arrive"
-                                AutomationProperties.Name="Follow pod logs" />
+                                ToolTip.Tip="{x:Static v:KubernetesText.FollowLogsTooltip}"
+                                AutomationProperties.Name="{x:Static v:KubernetesText.FollowLogsName}" />
                             <CheckBox
                                 Margin="{controls:Inset Left=Sm}"
                                 VerticalAlignment="Bottom"
-                                Content="Previous container"
+                                Content="{x:Static v:KubernetesText.PreviousContainerLogs}"
                                 IsChecked="{Binding PreviousLogs, Mode=TwoWay}" />
                           </WrapPanel>
                         </Border>
@@ -1042,21 +1044,21 @@
                             IsReadOnly="True"
                             Text="{Binding Logs}"
                             TextWrapping="NoWrap"
-                            AutomationProperties.Name="Pod logs" />
+                            AutomationProperties.Name="{x:Static v:KubernetesText.LogsName}" />
                       </Grid>
                     </TabItem>
 
-                    <TabItem x:Name="ForwardTab" Header="Ports">
+                    <TabItem x:Name="ForwardTab" Header="{x:Static v:KubernetesText.PortsTab}">
                       <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                         <StackPanel Classes="InspectorForm">
                           <StackPanel IsVisible="{Binding CanForward}" Spacing="{DynamicResource ShellSpaceSm}">
-                            <TextBlock Classes="SectionHeading" Text="New forward" />
+                            <TextBlock Classes="SectionHeading" Text="{x:Static v:KubernetesText.NewForwardHeading}" />
                             <TextBlock Classes="Muted" Text="{Binding DeclaredPorts}" TextWrapping="Wrap" />
                             <Button
                                 HorizontalAlignment="Left"
                                 Classes="SecondaryButton"
                                 Click="OnResolveServiceForwardClick"
-                                Content="Find Ready Backing Pods"
+                                Content="{x:Static v:KubernetesText.FindBackingPods}"
                                 IsEnabled="{Binding !IsBusy}"
                                 IsVisible="{Binding IsServiceForward}" />
                             <ComboBox
@@ -1064,8 +1066,8 @@
                                 IsVisible="{Binding IsServiceForward}"
                                 ItemsSource="{Binding ServiceForwardChoices}"
                                 SelectedItem="{Binding SelectedServiceForward, Mode=TwoWay}"
-                                PlaceholderText="Choose pod and target port"
-                                AutomationProperties.Name="Service forward destination">
+                                PlaceholderText="{x:Static v:KubernetesText.ServiceForwardWatermark}"
+                                AutomationProperties.Name="{x:Static v:KubernetesText.ServiceForwardName}">
                               <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="vm:KubernetesServiceForwardChoice">
                                   <TextBlock Text="{Binding Label}" />
@@ -1077,19 +1079,19 @@
                                   x:Name="ForwardPortBox"
                                   IsVisible="{Binding IsPodForward}"
                                   Text="{Binding ForwardPort, Mode=TwoWay}"
-                                  PlaceholderText="Remote pod port, 1–65535"
-                                  AutomationProperties.Name="Remote pod port" />
+                                  PlaceholderText="{x:Static v:KubernetesText.RemotePortWatermark}"
+                                  AutomationProperties.Name="{x:Static v:KubernetesText.RemotePortName}" />
                               <Button
                                   Grid.Column="1"
                                   VerticalAlignment="Center"
                                   Classes="PrimaryButton"
                                   Click="OnStartForwardClick"
-                                  Content="Start Forward"
+                                  Content="{x:Static v:KubernetesText.StartForward}"
                                   IsEnabled="{Binding !IsBusy}" />
                             </Grid>
                             <TextBlock
                                 Classes="Muted"
-                                Text="Asura picks a free local port. Forwards stay active until you stop them or close the workspace."
+                                Text="{x:Static v:KubernetesText.ForwardHint}"
                                 TextWrapping="Wrap" />
                           </StackPanel>
 
@@ -1106,7 +1108,7 @@
                                         FontFamily="{DynamicResource ShellDataFontFamily}"
                                         IsReadOnly="True"
                                         Text="{Binding Address}"
-                                        AutomationProperties.Name="Forward local address" />
+                                        AutomationProperties.Name="{x:Static v:KubernetesText.ForwardAddressName}" />
                                     <TextBlock Classes="Muted" Text="{Binding Status}" />
                                     <!-- At the trailing edge, where Start Forward sits,
                                          and at the same push-button size. -->
@@ -1114,17 +1116,17 @@
                                       <Button
                                           Classes="SecondaryButton"
                                           Click="OnOpenForwardBrowserClick"
-                                          Content="Open in Browser"
+                                          Content="{x:Static v:KubernetesText.OpenInBrowser}"
                                           IsVisible="{Binding CanOpenBrowser}" />
                                       <Button
                                           Classes="SecondaryButton"
                                           Command="{Binding StopCommand}"
-                                          Content="Stop Forward" />
+                                          Content="{x:Static v:KubernetesText.StopForward}" />
                                     </StackPanel>
                                     <ToggleButton
                                         x:Name="ForwardDatabaseDisclosure"
                                         Classes="SectionDisclosure"
-                                        Content="Open Database Through This Forward"
+                                        Content="{x:Static v:KubernetesText.OpenDatabaseThroughForward}"
                                         IsVisible="{Binding CanOpenDatabase}" />
                                     <StackPanel
                                         IsVisible="{Binding #ForwardDatabaseDisclosure.IsChecked}"
@@ -1133,25 +1135,25 @@
                                           HorizontalAlignment="Stretch"
                                           ItemsSource="{Binding DatabaseDrivers}"
                                           SelectedItem="{Binding DatabaseDriver, Mode=TwoWay}"
-                                          AutomationProperties.Name="Forwarded database driver">
+                                          AutomationProperties.Name="{x:Static v:KubernetesText.ForwardDatabaseDriverName}">
                                         <ComboBox.ItemTemplate>
                                           <DataTemplate x:DataType="app:DatabaseDriverDescriptor">
                                             <TextBlock Text="{Binding DisplayName}" />
                                           </DataTemplate>
                                         </ComboBox.ItemTemplate>
                                       </ComboBox>
-                                      <TextBox Text="{Binding DatabaseName, Mode=TwoWay}" PlaceholderText="Database" AutomationProperties.Name="Forwarded database name" />
-                                      <TextBox Text="{Binding DatabaseUsername, Mode=TwoWay}" PlaceholderText="Username" AutomationProperties.Name="Forwarded database username" />
-                                      <TextBox Text="{Binding DatabasePassword, Mode=TwoWay}" PasswordChar="●" PlaceholderText="Session password" AutomationProperties.Name="Forwarded database session password" />
+                                      <TextBox Text="{Binding DatabaseName, Mode=TwoWay}" PlaceholderText="{x:Static v:KubernetesText.ForwardDatabaseWatermark}" AutomationProperties.Name="{x:Static v:KubernetesText.ForwardDatabaseName}" />
+                                      <TextBox Text="{Binding DatabaseUsername, Mode=TwoWay}" PlaceholderText="{x:Static v:CommonText.Username}" AutomationProperties.Name="{x:Static v:KubernetesText.ForwardUsernameName}" />
+                                      <TextBox Text="{Binding DatabasePassword, Mode=TwoWay}" PasswordChar="●" PlaceholderText="{x:Static v:KubernetesText.ForwardPasswordWatermark}" AutomationProperties.Name="{x:Static v:KubernetesText.ForwardPasswordName}" />
                                       <TextBlock
                                           Classes="Muted"
-                                          Text="Temporary connection. Reopen the forward after restarting Asura. Credentials aren’t saved."
+                                          Text="{x:Static v:KubernetesText.ForwardDatabaseNote}"
                                           TextWrapping="Wrap" />
                                       <Button
                                           HorizontalAlignment="Left"
                                           Classes="SecondaryButton"
                                           Click="OnOpenForwardDatabaseClick"
-                                          Content="Open Database" />
+                                          Content="{x:Static v:KubernetesText.OpenDatabase}" />
                                     </StackPanel>
                                   </StackPanel>
                                 </controls:SurfaceCard>
@@ -1165,55 +1167,55 @@
                     <!-- Everything that can be done to the selection: a pod's
                          terminal, a node's scheduling and drain, and the
                          reviewed operations on a workload. -->
-                    <TabItem x:Name="ActionsTab" Header="Actions">
+                    <TabItem x:Name="ActionsTab" Header="{x:Static v:KubernetesText.ActionsTab}">
                       <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                         <StackPanel Classes="InspectorForm">
                           <StackPanel IsVisible="{Binding CanOpenShell}" Spacing="{DynamicResource ShellSpaceSm}">
-                            <TextBlock Classes="SectionHeading" Text="Terminal" />
-                            <controls:LabeledField Label="Container">
+                            <TextBlock Classes="SectionHeading" Text="{x:Static v:KubernetesText.TerminalHeading}" />
+                            <controls:LabeledField Label="{x:Static v:KubernetesText.ContainerLabel}">
                               <ComboBox
                                   HorizontalAlignment="Stretch"
                                   ItemsSource="{Binding ContainerChoices}"
                                   SelectedItem="{Binding Container, Mode=TwoWay}"
-                                  PlaceholderText="Choose container"
-                                  AutomationProperties.Name="Pod terminal container" />
+                                  PlaceholderText="{x:Static v:KubernetesText.ChooseContainerWatermark}"
+                                  AutomationProperties.Name="{x:Static v:KubernetesText.TerminalContainerName}" />
                             </controls:LabeledField>
-                            <controls:LabeledField Label="Shell">
+                            <controls:LabeledField Label="{x:Static v:KubernetesText.ShellLabel}">
                               <ComboBox
                                   HorizontalAlignment="Stretch"
                                   ItemsSource="{Binding ShellExecutables}"
                                   SelectedItem="{Binding ShellExecutable, Mode=TwoWay}"
-                                  AutomationProperties.Name="Pod shell executable" />
+                                  AutomationProperties.Name="{x:Static v:KubernetesText.ShellName}" />
                             </controls:LabeledField>
                             <StackPanel Classes="ActionRow">
-                              <Button Classes="SecondaryButton" Click="OnShellClick" Content="Open Pod Terminal" IsEnabled="{Binding CanLaunchShell}" />
-                              <Button Classes="SecondaryButton" Click="OnFilesClick" Content="Browse Container Files" IsEnabled="{Binding CanLaunchShell}" />
+                              <Button Classes="SecondaryButton" Click="OnShellClick" Content="{x:Static v:KubernetesText.OpenPodTerminal}" IsEnabled="{Binding CanLaunchShell}" />
+                              <Button Classes="SecondaryButton" Click="OnFilesClick" Content="{x:Static v:KubernetesText.BrowseContainerFiles}" IsEnabled="{Binding CanLaunchShell}" />
                             </StackPanel>
                             <TextBlock
                                 Classes="Muted"
-                                Text="Opens a terminal in this pod. Commands run in the selected container."
+                                Text="{x:Static v:KubernetesText.TerminalHint}"
                                 TextWrapping="Wrap" />
                           </StackPanel>
 
                           <StackPanel IsVisible="{Binding HasNodeMaintenance}" Spacing="{DynamicResource ShellSpaceMd}">
                             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                              <TextBlock Classes="SectionHeading" Text="Scheduling" />
+                              <TextBlock Classes="SectionHeading" Text="{x:Static v:KubernetesText.SchedulingHeading}" />
                               <StackPanel Classes="ActionRow">
                                 <!-- Only the change that applies: a schedulable node can be
                                      cordoned, a cordoned one uncordoned. -->
-                                <Button Classes="SecondaryButton" Click="OnReviewCordonClick" Content="Review Cordon" IsEnabled="{Binding CanReviewCordon}" />
-                                <Button Classes="SecondaryButton" Click="OnReviewUncordonClick" Content="Review Uncordon" IsEnabled="{Binding CanReviewUncordon}" />
+                                <Button Classes="SecondaryButton" Click="OnReviewCordonClick" Content="{x:Static v:KubernetesText.ReviewCordon}" IsEnabled="{Binding CanReviewCordon}" />
+                                <Button Classes="SecondaryButton" Click="OnReviewUncordonClick" Content="{x:Static v:KubernetesText.ReviewUncordon}" IsEnabled="{Binding CanReviewUncordon}" />
                               </StackPanel>
                             </StackPanel>
                             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                              <TextBlock Classes="SectionHeading" Text="Drain" />
-                              <CheckBox Content="Allow unmanaged pods" IsChecked="{Binding AllowUnmanagedPods, Mode=TwoWay}" IsEnabled="{Binding !IsBusy}" />
-                              <CheckBox Content="Allow deletion of emptyDir data" IsChecked="{Binding DeleteEmptyDirData, Mode=TwoWay}" IsEnabled="{Binding !IsBusy}" />
+                              <TextBlock Classes="SectionHeading" Text="{x:Static v:KubernetesText.DrainHeading}" />
+                              <CheckBox Content="{x:Static v:KubernetesText.AllowUnmanagedPods}" IsChecked="{Binding AllowUnmanagedPods, Mode=TwoWay}" IsEnabled="{Binding !IsBusy}" />
+                              <CheckBox Content="{x:Static v:KubernetesText.AllowEmptyDirDeletion}" IsChecked="{Binding DeleteEmptyDirData, Mode=TwoWay}" IsEnabled="{Binding !IsBusy}" />
                               <Button
                                   HorizontalAlignment="Left"
                                   Classes="SecondaryButton"
                                   Click="OnReviewDrainClick"
-                                  Content="Preview Drain"
+                                  Content="{x:Static v:KubernetesText.PreviewDrain}"
                                   IsEnabled="{Binding !IsBusy}" />
                             </StackPanel>
                             <TextBlock Text="{Binding NodeStatus}" TextWrapping="Wrap" />
@@ -1236,24 +1238,24 @@
                           </StackPanel>
 
                           <StackPanel IsVisible="{Binding HasResourceActions}" Spacing="{DynamicResource ShellSpaceMd}">
-                            <TextBlock Classes="SectionHeading" Text="Operations" />
-                            <TextBlock Classes="Muted" Text="Each operation runs a server dry run before confirmation." TextWrapping="Wrap" />
-                            <controls:LabeledField IsVisible="{Binding CanScale}" Label="Replicas">
+                            <TextBlock Classes="SectionHeading" Text="{x:Static v:KubernetesText.OperationsHeading}" />
+                            <TextBlock Classes="Muted" Text="{x:Static v:KubernetesText.OperationsHint}" TextWrapping="Wrap" />
+                            <controls:LabeledField IsVisible="{Binding CanScale}" Label="{x:Static v:KubernetesText.ReplicasLabel}">
                               <Grid ColumnDefinitions="96,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
-                                <TextBox Text="{Binding Replicas, Mode=TwoWay}" AutomationProperties.Name="Desired replica count" />
-                                <Button Grid.Column="1" Classes="SecondaryButton" Click="OnReviewScaleClick" Content="Review Scale" />
+                                <TextBox Text="{Binding Replicas, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:KubernetesText.ReplicasName}" />
+                                <Button Grid.Column="1" Classes="SecondaryButton" Click="OnReviewScaleClick" Content="{x:Static v:KubernetesText.ReviewScale}" />
                               </Grid>
                             </controls:LabeledField>
                             <StackPanel Classes="ActionRow">
                               <Button
                                   Classes="SecondaryButton"
                                   Click="OnReviewRestartClick"
-                                  Content="Review Rollout Restart"
+                                  Content="{x:Static v:KubernetesText.ReviewRolloutRestart}"
                                   IsVisible="{Binding CanRestart}" />
                               <Button
                                   Classes="DestructiveButton"
                                   Click="OnReviewDeleteClick"
-                                  Content="Review Delete"
+                                  Content="{x:Static v:KubernetesText.ReviewDelete}"
                                   IsVisible="{Binding CanDelete}" />
                             </StackPanel>
                             <TextBlock Text="{Binding OperationDescription}" TextWrapping="Wrap" />
@@ -1269,7 +1271,7 @@
                               <Button
                                   Classes="TextButton"
                                   Click="OnShowDryRunResultClick"
-                                  Content="Show Dry Run Result"
+                                  Content="{x:Static v:KubernetesText.ShowDryRunResult}"
                                   IsVisible="{Binding HasMutationPreview}" />
                             </StackPanel>
                           </StackPanel>
@@ -1293,13 +1295,13 @@
                       VerticalAlignment="Center"
                       Classes="SectionHeading"
                       Foreground="{DynamicResource ShellTextBrush}"
-                      Text="Helm Releases" />
+                      Text="{x:Static v:KubernetesText.HelmReleasesTitle}" />
                   <StackPanel Grid.Column="1" Classes="ActionRow">
                     <Button Classes="SecondaryButton" Click="OnLoadHelmClick" Content="{Binding HelmLoadLabel}" IsEnabled="{Binding !IsBusy}" />
                     <Button
                         Classes="TextButton"
                         Click="OnLoadMoreHelmClick"
-                        Content="Load More"
+                        Content="{x:Static v:KubernetesText.LoadMore}"
                         IsEnabled="{Binding !IsBusy}"
                         IsVisible="{Binding HasMoreHelm}" />
                   </StackPanel>
@@ -1315,7 +1317,7 @@
                     TextSearch.TextBinding="{Binding Name, DataType={x:Type app:KubernetesHelmRelease}}"
                     ItemsSource="{Binding Releases}"
                     SelectedItem="{Binding SelectedRelease, Mode=TwoWay}"
-                    AutomationProperties.Name="Helm Releases">
+                    AutomationProperties.Name="{x:Static v:KubernetesText.HelmReleasesTitle}">
                   <ListBox.ItemTemplate>
                     <DataTemplate x:DataType="app:KubernetesHelmRelease">
                       <controls:ListItem
@@ -1347,9 +1349,9 @@
                   <controls:SegmentedControl
                       x:Name="HelmViewSegments"
                       Classes="InspectorSegments"
-                      AutomationProperties.Name="Helm release view">
-                    <RadioButton Content="History" AutomationProperties.Name="History" />
-                    <RadioButton Content="Change Release" IsEnabled="{Binding HasHelmChanges}" AutomationProperties.Name="Change Release" />
+                      AutomationProperties.Name="{x:Static v:KubernetesText.HelmViewName}">
+                    <RadioButton Content="{x:Static v:CommonText.History}" AutomationProperties.Name="{x:Static v:CommonText.History}" />
+                    <RadioButton Content="{x:Static v:KubernetesText.ChangeReleaseTab}" IsEnabled="{Binding HasHelmChanges}" AutomationProperties.Name="{x:Static v:KubernetesText.ChangeReleaseTab}" />
                   </controls:SegmentedControl>
                 </Border>
                 <TabControl
@@ -1357,7 +1359,7 @@
                     Grid.Row="1"
                     Classes="Headless"
                     SelectedIndex="{Binding #HelmViewSegments.SelectedIndex}">
-                  <TabItem Header="History">
+                  <TabItem Header="{x:Static v:CommonText.History}">
                     <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                       <ItemsControl Margin="{controls:Inset Horizontal=Md}" ItemsSource="{Binding HelmHistory}">
                         <ItemsControl.ItemTemplate>
@@ -1366,7 +1368,7 @@
                               <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}" RowSpacing="{DynamicResource ShellSpaceXs}">
                                 <TextBlock
                                     FontWeight="SemiBold"
-                                    Text="{Binding Number, StringFormat='Revision {0}'}" />
+                                    Text="{Binding Number, Converter={x:Static conv:KubernetesTextConverters.HelmRevision}}" />
                                 <TextBlock Grid.Column="1" Classes="Muted KubernetesStatus" Classes.error="{Binding IsFailed}" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Status}" />
                                 <TextBlock
                                     Grid.Row="1"
@@ -1386,16 +1388,16 @@
                       </ItemsControl>
                     </ScrollViewer>
                   </TabItem>
-                  <TabItem Header="Change Release">
+                  <TabItem Header="{x:Static v:KubernetesText.ChangeReleaseTab}">
                     <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                       <StackPanel Classes="InspectorForm">
-                        <controls:LabeledField Label="Change">
+                        <controls:LabeledField Label="{x:Static v:KubernetesText.HelmChangeLabel}">
                           <ComboBox
                               HorizontalAlignment="Stretch"
                               IsEnabled="{Binding !IsBusy}"
                               ItemsSource="{Binding HelmChangeKindOptions}"
                               SelectedItem="{Binding SelectedHelmChangeKindOption, Mode=TwoWay}"
-                              AutomationProperties.Name="Helm change">
+                              AutomationProperties.Name="{x:Static v:KubernetesText.HelmChangeName}">
                             <ComboBox.ItemTemplate>
                               <DataTemplate x:DataType="vm:KubernetesHelmChangeKindOption">
                                 <TextBlock Text="{Binding Label}" />
@@ -1404,41 +1406,41 @@
                           </ComboBox>
                         </controls:LabeledField>
                         <StackPanel IsEnabled="{Binding !IsBusy}" IsVisible="{Binding IsHelmUpgrade}" Spacing="{DynamicResource ShellSpaceSm}">
-                          <controls:LabeledField Label="Chart reference" Hint="An OCI reference pinned with @sha256:…">
-                            <TextBox Text="{Binding ChartReference, Mode=TwoWay}" AutomationProperties.Name="Pinned Helm OCI chart" />
+                          <controls:LabeledField Label="{x:Static v:KubernetesText.ChartReferenceLabel}" Hint="{x:Static v:KubernetesText.ChartReferenceHint}">
+                            <TextBox Text="{Binding ChartReference, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:KubernetesText.ChartReferenceName}" />
                           </controls:LabeledField>
-                          <controls:LabeledField Label="Chart version" Hint="The exact version to install.">
-                            <TextBox Text="{Binding ChartVersion, Mode=TwoWay}" AutomationProperties.Name="Helm chart version" />
+                          <controls:LabeledField Label="{x:Static v:KubernetesText.ChartVersionLabel}" Hint="{x:Static v:KubernetesText.ChartVersionHint}">
+                            <TextBox Text="{Binding ChartVersion, Mode=TwoWay}" AutomationProperties.Name="{x:Static v:KubernetesText.ChartVersionName}" />
                           </controls:LabeledField>
-                          <controls:LabeledField Label="Values YAML" Hint="Optional.">
+                          <controls:LabeledField Label="{x:Static v:KubernetesText.ValuesYamlLabel}" Hint="{x:Static v:KubernetesText.OptionalHint}">
                             <TextBox
                                 MinHeight="80"
                                 MaxHeight="160"
                                 AcceptsReturn="True"
                                 FontFamily="{DynamicResource ShellDataFontFamily}"
                                 Text="{Binding ValuesYaml, Mode=TwoWay}"
-                                AutomationProperties.Name="Helm values YAML" />
+                                AutomationProperties.Name="{x:Static v:KubernetesText.ValuesYamlName}" />
                           </controls:LabeledField>
-                          <CheckBox Content="Reuse release values" IsChecked="{Binding ReuseValues, Mode=TwoWay}" />
+                          <CheckBox Content="{x:Static v:KubernetesText.ReuseValues}" IsChecked="{Binding ReuseValues, Mode=TwoWay}" />
                         </StackPanel>
-                        <controls:LabeledField Label="Rollback revision" IsEnabled="{Binding !IsBusy}" IsVisible="{Binding IsHelmRollback}">
+                        <controls:LabeledField Label="{x:Static v:KubernetesText.RollbackRevisionLabel}" IsEnabled="{Binding !IsBusy}" IsVisible="{Binding IsHelmRollback}">
                           <TextBox
                               Text="{Binding RollbackRevision, Mode=TwoWay}"
-                              AutomationProperties.Name="Helm rollback revision" />
+                              AutomationProperties.Name="{x:Static v:KubernetesText.RollbackRevisionName}" />
                         </controls:LabeledField>
-                        <CheckBox Content="Run chart hooks" IsChecked="{Binding AllowHooks, Mode=TwoWay}" IsEnabled="{Binding !IsBusy}" />
+                        <CheckBox Content="{x:Static v:KubernetesText.RunChartHooks}" IsChecked="{Binding AllowHooks, Mode=TwoWay}" IsEnabled="{Binding !IsBusy}" />
                         <Button
                             HorizontalAlignment="Left"
                             Classes="SecondaryButton"
                             Click="OnReviewHelmChangeClick"
-                            Content="Review Helm Change"
+                            Content="{x:Static v:KubernetesText.ReviewHelmChange}"
                             IsEnabled="{Binding !IsBusy}" />
                         <TextBlock Text="{Binding HelmChangeStatus}" TextWrapping="Wrap" />
                         <Button
                             HorizontalAlignment="Left"
                             Classes="PrimaryButton"
                             Click="OnConfirmHelmChangeClick"
-                            Content="Confirm Helm Change"
+                            Content="{x:Static v:KubernetesText.ConfirmHelmChange}"
                             IsEnabled="{Binding CanConfirmHelm}" />
                       </StackPanel>
                     </ScrollViewer>
@@ -1458,20 +1460,20 @@
           Spacing="{DynamicResource ShellSpaceMd}">
         <controls:EmptyStatePanel
             Glyph="Cloud"
-            Heading="Connect a Kubernetes cluster"
-            Body="Choose a saved connection from the connection menu, or add an explicit kubeconfig context. Your current kubectl context stays unchanged." />
+            Heading="{x:Static v:KubernetesText.ConnectHeading}"
+            Body="{x:Static v:KubernetesText.ConnectBody}" />
         <Button
             HorizontalAlignment="Center"
             Classes="SecondaryButton"
             Click="OnNewConnectionRequested"
-            Content="Add Kubernetes Connection…" />
+            Content="{x:Static v:KubernetesText.AddConnection}" />
       </StackPanel>
 
       <ProgressBar
           Grid.Row="1"
           Classes="WorkingStripe"
           IsVisible="{Binding IsBusy}"
-          AutomationProperties.Name="Loading Kubernetes resources" />
+          AutomationProperties.Name="{x:Static v:KubernetesText.LoadingResourcesName}" />
     </Grid>
   </controls:PanelChrome>
 </UserControl>

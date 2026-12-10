@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -37,7 +38,7 @@ public sealed partial class WorkspaceNetworkRuntime
 
             var prompt = new NetworkPasswordPromptRequest(selected.Id, selected.Name, storedPasswordRejected: true);
             var metadata = await PasswordMetadataAsync(selected.Id, reference.Value, cancellationToken).ConfigureAwait(false);
-            progress?.Report(new NetworkConnectionProgress("Stored password rejected. Waiting for a replacement…"));
+            progress?.Report(new NetworkConnectionProgress(ConnectionsText.NetworkRoutePasswordRejectedWaiting));
             var replacement = await _passwordPrompt.RequestPasswordAsync(prompt, cancellationToken).ConfigureAwait(false);
             if (replacement is NetworkConnectionResult<SecretMaterial>.Failure failure)
             {

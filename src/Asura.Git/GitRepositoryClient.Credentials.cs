@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Git;
 
@@ -87,7 +88,7 @@ public sealed partial class GitRepositoryClient
             remote, secretVault?.Availability.CanPersist == true, rejected, token).ConfigureAwait(false);
         if (credentials is null)
         {
-            return Failure<GitUnit>(GitErrorCode.Cancelled, "Git sign-in was canceled.");
+            return Failure<GitUnit>(GitErrorCode.Cancelled, GitText.ClientSignInCanceled);
         }
 
         var result = await ExecuteAuthenticatedAsync(repository, arguments, remote, credentials.Material, token, inRepository).ConfigureAwait(false);
@@ -100,7 +101,7 @@ public sealed partial class GitRepositoryClient
             {
                 // Do not invite a retry of a successful push just because persistence failed.
                 return Failure<GitUnit>(GitErrorCode.CredentialStorageFailed,
-                    "The Git operation succeeded, but the credentials could not be saved.");
+                    GitText.ClientCredentialsNotSaved);
             }
         }
 
@@ -132,7 +133,7 @@ public sealed partial class GitRepositoryClient
         return new GitResult<GitUnit>.Failure(error with
         {
             Code = AuthenticationRemote(error) is not null ? GitErrorCode.AuthenticationRequired : error.Code,
-            Message = "Git could not complete the authenticated operation. Check your credentials and repository access.",
+            Message = GitText.ClientAuthenticationFailed,
         });
     }
 }

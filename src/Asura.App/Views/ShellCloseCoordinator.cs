@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Views;
 
@@ -47,8 +48,8 @@ internal sealed class ShellCloseCoordinator(
             && viewModel.WorkspaceEditor?.RequestCancel()
                 == WorkspaceEditorCancelDisposition.ConfirmDiscard
             && !await _presentation.ConfirmDiscardAsync(
-                "Discard Workspace Changes?",
-                "The unsaved workspace order, tabs, panels, and startup settings will be lost."))
+                ShellText.WorkspaceDiscardChangesTitle,
+                ShellText.WorkspaceDiscardChangesMessage))
         {
             return false;
         }
@@ -84,8 +85,8 @@ internal sealed class ShellCloseCoordinator(
     {
         var candidates = panels.ToArray();
         var kubernetes = candidates.OfType<KubernetesRuntimePanelViewModel>().Where(panel => panel.HasUnsavedChanges).ToArray();
-        if (kubernetes.Length > 0 && !await _presentation.ConfirmDiscardAsync("Discard Kubernetes manifest edits?",
-                $"Unsaved manifest edits in {kubernetes.Length} Kubernetes panels will be lost."))
+        if (kubernetes.Length > 0 && !await _presentation.ConfirmDiscardAsync(ShellText.KubernetesDiscardTitle,
+                ShellText.KubernetesDiscardMessage(kubernetes.Length)))
         {
             return false;
         }
@@ -99,10 +100,10 @@ internal sealed class ShellCloseCoordinator(
         }
 
         var detail = dirtyPanels.Length == 1
-            ? $"The unsaved row changes in {dirtyPanels[0].SelectedObjectName} will be lost."
-            : $"Unsaved row changes in {dirtyPanels.Length} database panels will be lost.";
+            ? ShellText.DatabaseDiscardOneMessage(dirtyPanels[0].SelectedObjectName)
+            : ShellText.DatabaseDiscardManyMessage(dirtyPanels.Length);
         return await _presentation.ConfirmDiscardAsync(
-            "Discard database changes?",
+            ShellText.DatabaseDiscardTitle,
             detail);
     }
 
@@ -111,8 +112,11 @@ internal sealed class ShellCloseCoordinator(
     /// asks every window these first, so cancelling one leaves all of them
     /// open.
     /// </summary>
-    public async Task<bool> ConfirmDiscardPendingEditsAsync(string closingPhrase)
+    /// <param name="isQuitting">True when Asura quits, false when only this window closes.</param>
+    public async Task<bool> ConfirmDiscardPendingEditsAsync(bool isQuitting)
     {
+        // The messages' select keys: "quit" for the app, anything else for a window.
+        var closing = isQuitting ? "quit" : "window";
         if (viewModel.LayoutDesignerEditor?.RequestCancel()
                 == LayoutDesignerCancelDisposition.ConfirmDiscard
             && !await _presentation.ConfirmLayoutDiscardAsync())
@@ -122,8 +126,8 @@ internal sealed class ShellCloseCoordinator(
 
         if (viewModel.KeybindingEditorSession?.IsDirty == true
             && !await _presentation.ConfirmDiscardAsync(
-                "Discard Keyboard Shortcut Changes?",
-                $"The unsaved shortcuts, prefix, and conflict resolutions will be lost when {closingPhrase}."))
+                ShellText.ShortcutsDiscardTitle,
+                ShellText.ShortcutsDiscardOnClose(closing)))
         {
             return false;
         }
@@ -143,8 +147,8 @@ internal sealed class ShellCloseCoordinator(
         if (viewModel.WorkspaceEditor?.RequestCancel()
                 == WorkspaceEditorCancelDisposition.ConfirmDiscard
             && !await _presentation.ConfirmDiscardAsync(
-                "Discard Workspace Changes?",
-                $"The unsaved workspace order, tabs, panels, and startup settings will be lost when {closingPhrase}."))
+                ShellText.WorkspaceDiscardChangesTitle,
+                ShellText.WorkspaceDiscardOnClose(closing)))
         {
             return false;
         }
@@ -200,7 +204,7 @@ internal sealed class ShellCloseCoordinator(
     {
         try
         {
-            if (!await ConfirmDiscardPendingEditsAsync("this window closes"))
+            if (!await ConfirmDiscardPendingEditsAsync(isQuitting: false))
             {
                 return;
             }

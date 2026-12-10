@@ -1,3 +1,5 @@
+using Asura.Core.Vocabulary;
+
 namespace Asura.Files;
 
 /// <summary>Bounded sequential stream over one SMBLibrary file handle.</summary>
@@ -29,7 +31,7 @@ internal sealed class SmbLibraryStream : Stream
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.IoFailure,
-                "The SMB server negotiated an invalid transfer size.");
+                FilesText.SmbSessionInvalidTransferSize);
         }
     }
 
@@ -93,7 +95,7 @@ internal sealed class SmbLibraryStream : Stream
         {
             throw new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.IoFailure,
-                "The SMB server returned more bytes than requested.");
+                FilesText.SmbSessionExtraBytes);
         }
 
         bytes.CopyTo(buffer);
@@ -124,7 +126,7 @@ internal sealed class SmbLibraryStream : Stream
             {
                 throw new RemoteFileSessionException(
                     RemoteFileSessionErrorCode.IoFailure,
-                    "The SMB server reported an invalid write length.");
+                    FilesText.SmbSessionInvalidWriteLength);
             }
 
             _position += written;

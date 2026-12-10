@@ -2,6 +2,7 @@
     x:Class="Asura.App.Views.Components.GitRepositoryBrowserView"
     x:DataType="vm:GitRepositoryPickerViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
@@ -34,15 +35,15 @@
           Classes="IconButton"
           Click="OnNavigateUpClick"
           IsEnabled="{Binding CanNavigateUp}"
-          ToolTip.Tip="Parent folder"
-          AutomationProperties.Name="Go to parent folder">
+          ToolTip.Tip="{x:Static v:GitText.RepositoryBrowserParentFolderTooltip}"
+          AutomationProperties.Name="{x:Static v:GitText.RepositoryBrowserGoToParentFolderName}">
         <icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeSm}" />
       </Button>
       <TextBox
           Grid.Column="1"
           Text="{Binding PathInput, Mode=TwoWay}"
           KeyDown="OnPathKeyDown"
-          AutomationProperties.Name="Folder path" />
+          AutomationProperties.Name="{x:Static v:GitText.RepositoryBrowserFolderPathName}" />
     </Grid>
 
     <components:ErrorNoticesView Grid.Row="1" DataContext="{Binding ErrorNotices}" />
@@ -53,7 +54,7 @@
         ItemsSource="{Binding Directories}"
         SelectedItem="{Binding SelectedDirectory, Mode=TwoWay}"
         DoubleTapped="OnDirectoryDoubleTapped"
-        AutomationProperties.Name="Folders">
+        AutomationProperties.Name="{x:Static v:GitText.RepositoryBrowserFoldersName}">
       <ListBox.ItemsPanel>
         <ItemsPanelTemplate>
           <VirtualizingStackPanel />
@@ -84,7 +85,7 @@
                   VerticalAlignment="Center"
                   Shape="Rounded"
                   Tone="Default"
-                  Content="Repository"
+                  Content="{x:Static v:GitText.RepositoryBrowserRepositoryChip}"
                   IsVisible="{Binding IsRepository}" />
             </controls:ListItem.Trailing>
           </controls:ListItem>
@@ -95,13 +96,13 @@
     <controls:StateOverlay
         Grid.Row="2"
         Kind="Empty"
-        Heading="No folders here"
-        Body="Open this folder as the repository, or go up a level."
+        Heading="{x:Static v:GitText.RepositoryBrowserNoFoldersHereHeading}"
+        Body="{x:Static v:GitText.RepositoryBrowserEmptyBody}"
         IsVisible="{Binding IsEmpty}" />
     <controls:StateOverlay
         Grid.Row="2"
         Kind="Loading"
-        Heading="Reading folder…"
+        Heading="{x:Static v:GitText.RepositoryBrowserReadingFolderHeading}"
         IsVisible="{Binding IsLoading}" />
   </Grid>
 </UserControl>

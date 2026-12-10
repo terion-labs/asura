@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Renci.SshNet;
 
 namespace Asura.Files;
@@ -45,7 +46,7 @@ public sealed class SshNetDatabaseTunnelFactory(
         if (string.IsNullOrWhiteSpace(endpoint.Username))
         {
             throw new InvalidOperationException(
-                "The SSH profile requires an explicit username to tunnel a database.");
+                ConnectionsText.SshTunnelDatabaseUsernameRequired);
         }
 
         var ownedBuffers = new List<byte[]>();
@@ -88,10 +89,10 @@ public sealed class SshNetDatabaseTunnelFactory(
                 {
                     null => null,
                     RemoteFileSessionErrorCode.HostKeyChanged =>
-                        "The SSH server host key changed. Review the connection before tunneling.",
+                        ConnectionsText.SshTunnelDatabaseHostKeyChanged,
                     RemoteFileSessionErrorCode.HostKeyStoreInvalid =>
-                        "The trusted SSH host-key store is unavailable or malformed.",
-                    _ => "The SSH server host key is not trusted. Review the connection before tunneling.",
+                        ConnectionsText.SshTunnelHostKeyStoreInvalid,
+                    _ => ConnectionsText.SshTunnelDatabaseHostKeyUntrusted,
                 };
                 eventArgs.CanTrust = decision.Trusted;
             };
@@ -121,7 +122,7 @@ public sealed class SshNetDatabaseTunnelFactory(
             TryDispose(client);
             DisposeAuthentication(ownedBuffers, ownedDisposables);
             throw new InvalidOperationException(
-                SshTunnelFailureText.Describe("the SSH tunnel", connection, exception),
+                SshTunnelFailureText.Describe(SshTunnelFailureText.DatabaseTunnel, connection, exception),
                 exception);
         }
         catch
@@ -154,7 +155,7 @@ public sealed class SshNetDatabaseTunnelFactory(
                     if (identities.Length == 0)
                     {
                         throw new InvalidOperationException(
-                            "No SSH identity is available to tunnel this connection.");
+                            ConnectionsText.SshTunnelDatabaseNoIdentity);
                     }
 
                     return new PrivateKeyAuthenticationMethod(username, identities);
@@ -217,7 +218,7 @@ public sealed class SshNetDatabaseTunnelFactory(
                 or SecretVaultErrorCode.UserCancelled
                 ? new OperationCanceledException(cancellationToken)
                 : new InvalidOperationException(
-                    $"Asura couldn't read the SSH credential from {PlatformTerms.SecretStore}. Check that it is unlocked, then try again.");
+                    ConnectionsText.SshTunnelCredentialReadFailed(PlatformTerms.SecretStore));
         }
 
         using var material = ((SecretVaultResult<SecretMaterial>.Success)result).Value;

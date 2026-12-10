@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -99,7 +100,7 @@ public sealed class TerminalPresentationHost : ContentControl
     private readonly ManagedTerminalSessionHost _presentation;
     private bool _isLive;
     private string? _initializationError;
-    private string _statusText = "Starting";
+    private string _statusText = TerminalText.StatusStarting;
     private StatusTone _statusTone = StatusTone.Neutral;
     private bool _showFallback;
     private string _statusMessage = string.Empty;
@@ -107,10 +108,10 @@ public sealed class TerminalPresentationHost : ContentControl
     public TerminalPresentationHost()
     {
         Focusable = true;
-        AutomationProperties.SetName(this, "Interactive terminal");
+        AutomationProperties.SetName(this, TerminalText.InteractiveTerminalName);
         AutomationProperties.SetHelpText(
             this,
-            "Terminal input and output for the active panel. Terminal status changes are announced politely.");
+            TerminalText.InteractiveTerminalHelp);
         AutomationProperties.SetLiveSetting(this, AutomationLiveSetting.Polite);
         HorizontalContentAlignment = Avalonia.Layout.HorizontalAlignment.Stretch;
         VerticalContentAlignment = Avalonia.Layout.VerticalAlignment.Stretch;

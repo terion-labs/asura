@@ -75,15 +75,15 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
         {
             new(
                 DiagnosticsRedactionLevel.Safe,
-                "Safe summary",
-                "Exports component status and performance summaries with the least diagnostic detail."),
+                SettingsText.DiagnosticsSafeSummaryOption,
+                SettingsText.DiagnosticsSafeSummaryDescription),
         };
         if (supportedSet.Contains(DiagnosticsRedactionLevel.Full))
         {
             options.Add(new DiagnosticsRedactionOption(
                 DiagnosticsRedactionLevel.Full,
-                "Full diagnostics",
-                "Adds eligible application logs and crash reports; mandatory secret filtering still applies."));
+                SettingsText.DiagnosticsFullOption,
+                SettingsText.DiagnosticsFullDescription));
         }
 
         RedactionOptions = options.AsReadOnly();
@@ -117,27 +117,27 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
     public bool CanChooseRedactionLevel => RedactionOptions.Count > 1 && !IsExporting;
 
     public string RedactionAvailabilityMessage => RedactionOptions.Count > 1
-        ? "Choose how much eligible diagnostic detail to include. Secret filtering is always enforced."
-        : "This installation supports safe-summary export only. Secret filtering is always enforced.";
+        ? SettingsText.DiagnosticsChooseDetailMessage
+        : SettingsText.DiagnosticsSafeOnlyMessage;
 
     public DiagnosticsExportStatus Status => _status;
 
     public string StatusLabel => Status switch
     {
-        DiagnosticsExportStatus.ChoosingDestination => "Choosing",
-        DiagnosticsExportStatus.Collecting => "Collecting",
-        DiagnosticsExportStatus.Exporting => "Exporting",
-        DiagnosticsExportStatus.Success => "Created",
-        DiagnosticsExportStatus.Cancelled => "Canceled",
-        DiagnosticsExportStatus.Error => "Error",
+        DiagnosticsExportStatus.ChoosingDestination => SettingsText.DiagnosticsStatusChoosing,
+        DiagnosticsExportStatus.Collecting => SettingsText.DiagnosticsStatusCollecting,
+        DiagnosticsExportStatus.Exporting => SettingsText.DiagnosticsStatusExporting,
+        DiagnosticsExportStatus.Success => SettingsText.DiagnosticsStatusCreated,
+        DiagnosticsExportStatus.Cancelled => SettingsText.DiagnosticsStatusCanceled,
+        DiagnosticsExportStatus.Error => SettingsText.DiagnosticsStatusError,
         _ => string.Empty,
     };
 
     public string StatusMessage => _statusMessage;
 
     public string StatusAutomationName => string.IsNullOrEmpty(StatusMessage)
-        ? "Diagnostics export status"
-        : $"Diagnostics export status: {StatusMessage}";
+        ? SettingsText.DiagnosticsStatusAccessibleName
+        : SettingsText.DiagnosticsStatusWithMessageAccessibleName(StatusMessage);
 
     public bool HasStatus => Status != DiagnosticsExportStatus.Idle;
 
@@ -173,8 +173,9 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
 
     public string ReceiptSummary => Receipt is null
         ? string.Empty
-        : $"{SettingsText.ArtifactCount(Receipt.ArtifactCount)} · "
-            + $"{ByteSize.Format(Receipt.ArchiveBytes)} archive";
+        : SettingsText.DiagnosticsReceiptSummary(
+            SettingsText.ArtifactCount(Receipt.ArtifactCount),
+            ByteSize.Format(Receipt.ArchiveBytes));
 
     public string DigestSummary => Receipt is null ? string.Empty : $"SHA-256 {Receipt.Sha256}";
 
@@ -200,12 +201,12 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
         {
             SetStatus(
                 DiagnosticsExportStatus.ChoosingDestination,
-                "Complete or dismiss the system save dialog to continue.");
+                SettingsText.DiagnosticsCompleteSaveDialog);
             operation.Token.ThrowIfCancellationRequested();
             var destination = await _destinationPicker.PickAsync(CreateSuggestedFileName());
             if (destination is null)
             {
-                SetStatus(DiagnosticsExportStatus.Cancelled, "Diagnostics export was canceled.");
+                SetStatus(DiagnosticsExportStatus.Cancelled, SettingsText.DiagnosticsExportCanceled);
                 return;
             }
 
@@ -219,14 +220,14 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
 
                 SetStatus(
                     DiagnosticsExportStatus.Collecting,
-                    "Collecting the selected diagnostics.");
+                    SettingsText.DiagnosticsCollecting);
                 var request = await _requestSource.CreateRequestAsync(
                     SelectedRedactionOption.Level,
                     operation.Token);
 
                 SetStatus(
                     DiagnosticsExportStatus.Exporting,
-                    "Reviewing and writing the diagnostics bundle.");
+                    SettingsText.DiagnosticsWritingBundle);
                 var result = await _exporter.ExportAsync(
                     request,
                     destination.Content,
@@ -241,18 +242,18 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
                 SetReceipt(result.Value!, destination.Artifact);
                 SetStatus(
                     DiagnosticsExportStatus.Success,
-                    $"Diagnostics bundle {destination.Artifact.DisplayName} was created.");
+                    SettingsText.DiagnosticsBundleCreated(destination.Artifact.DisplayName));
             }
         }
         catch (OperationCanceledException) when (operation.IsCancellationRequested)
         {
-            SetStatus(DiagnosticsExportStatus.Cancelled, "Diagnostics export was canceled.");
+            SetStatus(DiagnosticsExportStatus.Cancelled, SettingsText.DiagnosticsExportCanceled);
         }
         catch (Exception)
         {
             SetStatus(
                 DiagnosticsExportStatus.Error,
-                "Asura couldn't create the diagnostics file. No diagnostic details were shared. Try again.");
+                SettingsText.DiagnosticsCreateFailedNothingShared);
         }
         finally
         {
@@ -318,21 +319,21 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
             {
                 DiagnosticsArtifactPresentationResult.Presented when
                     action == DiagnosticsArtifactPresentationAction.Open =>
-                    "Opened the last diagnostics bundle.",
+                    SettingsText.DiagnosticsOpenedBundle,
                 DiagnosticsArtifactPresentationResult.Presented =>
-                    "Revealed the last diagnostics bundle in the file manager.",
+                    SettingsText.DiagnosticsRevealedBundle,
                 DiagnosticsArtifactPresentationResult.Unsupported =>
-                    "That isn't available on this computer.",
-                _ => "Asura couldn't show the diagnostics file. Find it in the folder you chose.",
+                    SettingsText.DiagnosticsActionUnavailable,
+                _ => SettingsText.DiagnosticsShowFailed,
             });
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            SetStatus(DiagnosticsExportStatus.Cancelled, "The bundle action was canceled.");
+            SetStatus(DiagnosticsExportStatus.Cancelled, SettingsText.DiagnosticsBundleActionCanceled);
         }
         catch (Exception)
         {
-            SetStatus(DiagnosticsExportStatus.Error, "Asura couldn't show the diagnostics file. Find it in the folder you chose.");
+            SetStatus(DiagnosticsExportStatus.Error, SettingsText.DiagnosticsShowFailed);
         }
         finally
         {
@@ -345,25 +346,25 @@ public sealed class DiagnosticsExportViewModel : ObservableObject
     {
         if (error.Code == DiagnosticsBundleErrorCode.Cancelled)
         {
-            SetStatus(DiagnosticsExportStatus.Cancelled, "Diagnostics export was canceled.");
+            SetStatus(DiagnosticsExportStatus.Cancelled, SettingsText.DiagnosticsExportCanceled);
             return;
         }
 
         var message = error.Code switch
         {
             DiagnosticsBundleErrorCode.UnsafeContent =>
-                "Export stopped because the diagnostics didn't pass the mandatory safety review.",
+                SettingsText.DiagnosticsUnsafeContent,
             DiagnosticsBundleErrorCode.DestinationUnavailable =>
-                "The selected diagnostics destination is unavailable or not writable.",
+                SettingsText.DiagnosticsDestinationUnavailable,
             DiagnosticsBundleErrorCode.ArtifactTooLarge or
                 DiagnosticsBundleErrorCode.BundleTooLarge or
                 DiagnosticsBundleErrorCode.TooManyArtifacts =>
-                "The selected diagnostics exceed the safe export size limits.",
+                SettingsText.DiagnosticsTooLarge,
             DiagnosticsBundleErrorCode.InvalidRequest or
                 DiagnosticsBundleErrorCode.InvalidPath or
                 DiagnosticsBundleErrorCode.DuplicatePath =>
-                "The diagnostics source produced an invalid export request.",
-            _ => "Asura couldn't create the diagnostics file. Try again.",
+                SettingsText.DiagnosticsInvalidRequest,
+            _ => SettingsText.DiagnosticsCreateFailed,
         };
         SetStatus(DiagnosticsExportStatus.Error, message);
     }

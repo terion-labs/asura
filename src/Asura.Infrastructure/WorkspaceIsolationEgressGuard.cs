@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -539,7 +540,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             ArmScript,
             [WorkspaceIsolationNetworkNames.TunnelInterface(connection.Id)],
             "workspace_network_kill_switch_arm_failed",
-            "The workspace network kill switch could not be enabled inside the isolate.",
+            ConnectionsText.NetworkKillSwitchArmFailed,
             cancellationToken)
             .ConfigureAwait(false);
     }
@@ -555,7 +556,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             DisarmScript,
             [],
             "workspace_network_kill_switch_disarm_failed",
-            "The workspace network kill switch could not restore direct isolate egress.",
+            ConnectionsText.NetworkKillSwitchDisarmFailed,
             cancellationToken);
     }
 
@@ -572,7 +573,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return ProxyFailure(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "workspace_proxy_tls_host_invalid",
-                "An HTTPS proxy used by an isolated workspace must have a DNS name or IPv4 address.",
+                ConnectionsText.NetworkGuardHttpsProxyHostInvalid,
                 retryable: false,
                 isEnforced: false);
         }
@@ -607,7 +608,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return ProxyFailure(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "proxy_secret_invalid_encoding",
-                "The proxy password must be valid UTF-8 text.",
+                ConnectionsText.NetworkGuardProxyPasswordNotUtf8,
                 retryable: false,
                 isEnforced: false);
         }
@@ -616,7 +617,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return ProxyFailure(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "proxy_secret_invalid_text",
-                "The proxy password cannot contain control characters.",
+                ConnectionsText.NetworkGuardProxyPasswordControlCharacters,
                 retryable: false,
                 isEnforced: false);
         }
@@ -653,7 +654,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return NetworkConnectionResult<byte[]>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "proxy_secret_unavailable",
-                "The proxy credential is unavailable.",
+                ConnectionsText.NetworkProxyCredentialUnavailable,
                 retryable: false));
         }
 
@@ -677,7 +678,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return NetworkConnectionResult<byte[]>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.Cancelled,
                 "proxy_secret_cancelled",
-                "Proxy credential access was canceled.",
+                ConnectionsText.NetworkProxyCredentialCanceled,
                 retryable: false));
         }
 
@@ -691,8 +692,8 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
                     : NetworkConnectionErrorCode.InvalidConfiguration,
                 "proxy_secret_unavailable",
                 authenticationRequired
-                    ? "Authentication is required to access the proxy credential."
-                    : "The proxy credential is unavailable.",
+                    ? ConnectionsText.NetworkProxyCredentialAuthenticationRequired
+                    : ConnectionsText.NetworkProxyCredentialUnavailable,
                 failure.Error.Retryable || authenticationRequired));
         }
 
@@ -754,44 +755,44 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
                     NetworkConnectionErrorCode.RuntimeMissing,
                     "workspace_proxy_runtime_missing",
                     proxy.Protocol == NetworkProxyProtocol.Https
-                        ? "The workspace image needs iproute2, nftables, procps, redsocks, socat, and ca-certificates to enforce this HTTPS proxy."
-                        : "The workspace image needs iproute2, nftables, procps, and redsocks to enforce this proxy.",
+                        ? ConnectionsText.NetworkGuardHttpsProxyToolsMissing
+                        : ConnectionsText.NetworkGuardProxyToolsMissing,
                     retryable: false,
                     isEnforced: false),
                 77 => ProxyFailure(
                     NetworkConnectionErrorCode.RouteUnavailable,
                     "workspace_network_guard_privileges_missing",
-                    "The workspace user cannot administer the isolated network boundary required by the proxy route.",
+                    ConnectionsText.NetworkGuardProxyPrivilegesMissing,
                     retryable: false,
                     isEnforced: false),
                 168 => ProxyFailure(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "workspace_proxy_host_unresolved",
-                    "The isolated workspace could not resolve the proxy server to an IPv4 address. Direct egress remains blocked.",
+                    ConnectionsText.NetworkGuardProxyResolveFailed,
                     retryable: true,
                     isEnforced: true),
                 171 => ProxyFailure(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "workspace_proxy_sidecar_start_failed",
-                    "The isolated workspace could not start its transparent proxy service. Direct egress remains blocked.",
+                    ConnectionsText.NetworkGuardProxyServiceFailed,
                     retryable: true,
                     isEnforced: true),
                 172 => ProxyFailure(
                     NetworkConnectionErrorCode.RouteUnavailable,
                     "workspace_proxy_dns_setup_failed",
-                    "The isolated workspace could not configure DNS through the proxy. Direct egress remains blocked.",
+                    ConnectionsText.NetworkGuardProxyDnsConfigFailed,
                     retryable: true,
                     isEnforced: true),
                 173 => ProxyFailure(
                     NetworkConnectionErrorCode.ConnectionFailed,
                     "workspace_proxy_dns_probe_failed",
-                    "DNS could not pass through the proxy. The proxy must allow TCP connections to a DNS resolver on port 53. Direct egress remains blocked.",
+                    ConnectionsText.NetworkGuardProxyDnsBlocked,
                     retryable: true,
                     isEnforced: true),
                 _ => ProxyFailure(
                     NetworkConnectionErrorCode.RouteUnavailable,
                     "workspace_proxy_route_setup_failed",
-                    "The isolated workspace could not enforce the proxy route. Direct egress remains blocked.",
+                    ConnectionsText.NetworkGuardProxyRouteFailed,
                     retryable: true,
                     isEnforced: result.ExitCode == 78),
             };
@@ -801,7 +802,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return ProxyFailure(
                 NetworkConnectionErrorCode.Cancelled,
                 "workspace_proxy_route_cancelled",
-                "Enabling the isolated workspace proxy was canceled after launch. Direct egress is treated as blocked because the guard state could not be confirmed.",
+                ConnectionsText.NetworkGuardProxyCanceled,
                 retryable: false,
                 isEnforced: true);
         }
@@ -810,7 +811,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return ProxyFailure(
                 NetworkConnectionErrorCode.RouteUnavailable,
                 "workspace_proxy_route_setup_failed",
-                "The isolated workspace proxy did not finish starting. Direct egress is treated as blocked because the guard state could not be confirmed.",
+                ConnectionsText.NetworkGuardProxyStartUnconfirmed,
                 retryable: true,
                 isEnforced: true);
         }
@@ -930,7 +931,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
                     : NetworkConnectionErrorCode.RouteUnavailable,
                 runtimeMissing ? "workspace_network_guard_runtime_missing" : stableCode,
                 runtimeMissing
-                    ? "The isolated workspace needs iproute2, nftables, and procps to enforce its network kill switch."
+                    ? ConnectionsText.NetworkKillSwitchToolsMissing
                     : message,
                 retryable: !runtimeMissing));
         }
@@ -939,7 +940,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
             return NetworkConnectionResult<Unit>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.Cancelled,
                 "workspace_network_kill_switch_cancelled",
-                "Changing the workspace network kill switch was canceled.",
+                ConnectionsText.NetworkKillSwitchCanceled,
                 retryable: false));
         }
         catch (Exception exception) when (exception is IOException or OperationCanceledException)
@@ -1003,9 +1004,9 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
                         ? "workspace_network_guard_privileges_missing"
                         : stableCode,
                 runtimeMissing
-                    ? "The isolated workspace needs iproute2, nftables, and procps to enforce its network kill switch."
+                    ? ConnectionsText.NetworkKillSwitchToolsMissing
                     : privilegesMissing
-                        ? "The workspace user cannot administer the isolated network namespace required by the kill switch."
+                        ? ConnectionsText.NetworkKillSwitchPrivilegesMissing
                         : message,
                 retryable: !runtimeMissing && !privilegesMissing);
             return WorkspaceIsolationEgressGuardArmResult.Failed(
@@ -1018,7 +1019,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
                 new NetworkConnectionError(
                     NetworkConnectionErrorCode.Cancelled,
                     "workspace_network_kill_switch_cancelled",
-                    "Changing the workspace network kill switch was canceled after launch. Direct egress is treated as blocked because the guard state could not be confirmed.",
+                    ConnectionsText.NetworkKillSwitchCanceledAfterLaunch,
                     retryable: false),
                 isEnforced: true);
         }
@@ -1028,7 +1029,7 @@ public sealed class WorkspaceIsolationEgressGuard : IWorkspaceIsolationEgressGua
                 new NetworkConnectionError(
                     NetworkConnectionErrorCode.RouteUnavailable,
                     stableCode,
-                    $"{message} Direct egress is treated as blocked because the guard state could not be confirmed.",
+                    ConnectionsText.NetworkGuardStateUnconfirmed(message),
                     retryable: true),
                 isEnforced: true);
         }

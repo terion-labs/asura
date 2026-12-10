@@ -156,7 +156,7 @@ public sealed partial class RepositoryConventionTests
         Assert.Equal("False", AttributeValue(savePassword, "IsChecked"));
         Assert.Equal("False", AttributeValue(savePassword, "IsVisible"));
         Assert.Equal(
-            "{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}Save the password in {0}}",
+            "{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:DataTextConverters.SavePasswordIn}}",
             AttributeValue(savePassword, "AutomationProperties.Name"));
     }
 

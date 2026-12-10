@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -115,14 +116,14 @@ public sealed class KubernetesFilePanelClient : IFilePanelClient
             return await ReadCommandAsync(exec, maximum, timeout).ConfigureAwait(false);
         }
         catch (OperationCanceledException) when (!token.IsCancellationRequested)
-        { return (null, Error(FilePanelErrorCode.IoFailure, "Container file read timed out. Check the container and retry.")); }
+        { return (null, Error(FilePanelErrorCode.IoFailure, KubernetesText.FilesReadTimedOut)); }
         catch (KubernetesRequestException exception)
         {
             return (null, Error(exception.Code == KubernetesErrorCode.Forbidden ? FilePanelErrorCode.AccessDenied : FilePanelErrorCode.Offline,
-            "Asura can't read this container. Check that the pod still exists, that you're allowed to run commands in it, and that the workspace is connected."));
+            KubernetesText.FilesExecUnavailable));
         }
         catch (Exception exception) when (exception is IOException or InvalidDataException)
-        { return (null, Error(FilePanelErrorCode.IoFailure, "The container file stream failed or exceeded its size limit.")); }
+        { return (null, Error(FilePanelErrorCode.IoFailure, KubernetesText.FilesStreamFailed)); }
     }
 
     // Drain stderr concurrently so an error-producing process cannot deadlock stdout. No raw stderr
@@ -142,11 +143,11 @@ public sealed class KubernetesFilePanelClient : IFilePanelClient
             return exit switch
             {
                 0 => (await output.ConfigureAwait(false), null),
-                44 => (null, Error(FilePanelErrorCode.NotFound, "The path is missing or isn't a regular file or folder.")),
-                45 => (null, Error(FilePanelErrorCode.AccessDenied, "The container's user can't read this location.")),
-                46 => (null, Error(FilePanelErrorCode.UnsupportedCapability, "This folder exceeds the 10,000-entry browsing limit.")),
-                126 or 127 => (null, Error(FilePanelErrorCode.UnsupportedCapability, "Container files require /bin/sh and head in the selected container.")),
-                _ => (null, Error(FilePanelErrorCode.IoFailure, "The container file command failed. Check the path and required container tools.")),
+                44 => (null, Error(FilePanelErrorCode.NotFound, KubernetesText.FilesPathMissing)),
+                45 => (null, Error(FilePanelErrorCode.AccessDenied, KubernetesText.FilesAccessDenied)),
+                46 => (null, Error(FilePanelErrorCode.UnsupportedCapability, KubernetesText.FilesFolderTooLarge)),
+                126 or 127 => (null, Error(FilePanelErrorCode.UnsupportedCapability, KubernetesText.FilesToolsMissing)),
+                _ => (null, Error(FilePanelErrorCode.IoFailure, KubernetesText.FilesCommandFailed)),
             };
         }
         finally
@@ -194,9 +195,9 @@ public sealed class KubernetesFilePanelClient : IFilePanelClient
             _ => throw new InvalidDataException("Invalid container file kind.")
         }, null, null, name.StartsWith('.'));
     private static FilePanelError Error(FilePanelErrorCode code, string message) => new(code, "kubernetes_file_error", message, false);
-    private static FilePanelResult<T> Invalid<T>() => FilePanelResult<T>.Failure(Error(FilePanelErrorCode.InvalidLocation, "The file location or response doesn't belong to this container."));
+    private static FilePanelResult<T> Invalid<T>() => FilePanelResult<T>.Failure(Error(FilePanelErrorCode.InvalidLocation, KubernetesText.FilesLocationOutside));
     private static ValueTask<FilePanelResult<T>> Unsupported<T>() => ValueTask.FromResult(FilePanelResult<T>.Failure(
-        Error(FilePanelErrorCode.UnsupportedCapability, "Kubernetes container browsing is read-only.")));
+        Error(FilePanelErrorCode.UnsupportedCapability, KubernetesText.FilesReadOnly)));
     public ValueTask<FilePanelResult<FilePanelEntry>> CreateDirectoryAsync(FilePanelCreateDirectoryRequest request, CancellationToken cancellationToken) => Unsupported<FilePanelEntry>();
     public ValueTask<FilePanelResult<FilePanelEntry>> RenameAsync(FilePanelRenameRequest request, CancellationToken cancellationToken) => Unsupported<FilePanelEntry>();
     public ValueTask<FilePanelResult<FilePanelDeleteReceipt>> DeleteAsync(FilePanelDeleteRequest request, CancellationToken cancellationToken) => Unsupported<FilePanelDeleteReceipt>();

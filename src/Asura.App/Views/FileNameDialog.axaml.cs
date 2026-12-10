@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -51,7 +52,7 @@ public sealed partial class FileNameDialog : DialogWindow
         var value = this.FindControl<TextBox>("NameInput")?.Text?.Trim() ?? string.Empty;
         if (value.Length == 0)
         {
-            FieldValidation.Show(this.FindControl<DialogShell>("Shell")!, "Name", "Enter a name.");
+            FieldValidation.Show(this.FindControl<DialogShell>("Shell")!, "Name", FilesText.EnterName);
             return;
         }
 

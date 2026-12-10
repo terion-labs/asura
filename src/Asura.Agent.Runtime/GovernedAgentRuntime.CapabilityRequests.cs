@@ -5,6 +5,7 @@ using System.Text.Json;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -32,14 +33,14 @@ public sealed partial class GovernedAgentRuntime
             {
                 return CapabilityDecisionFailure(
                     "capability_request_not_found",
-                    "That capability request is no longer pending.");
+                    AgentText.RuntimeCapabilityRequestNotPending);
             }
 
             if (awaiter.DecisionStarted)
             {
                 return CapabilityDecisionFailure(
                     "capability_request_decision_pending",
-                    "A decision for that capability request is already being applied.");
+                    AgentText.RuntimeCapabilityDecisionInProgress);
             }
 
             // This is the one-way human-decision claim. Cancellation after
@@ -54,10 +55,10 @@ public sealed partial class GovernedAgentRuntime
                 State = GovernedAgentState.StreamingProvider,
                 PendingCapabilityRequest = null,
                 Status = expired
-                    ? "That capability request expired before the decision was accepted."
+                    ? AgentText.RuntimeCapabilityExpiredBeforeDecision
                     : decision is GovernedAgentCapabilityDecision.KeepOff
-                        ? "Capability kept off; continuing the provider turn…"
-                        : "Capability decision accepted; checking the run target and policy…",
+                        ? AgentText.RuntimeCapabilityKeptOffContinuing
+                        : AgentText.RuntimeCapabilityDecisionChecking,
             };
             awaiter.Decision.TrySetResult(expired ? null : decision);
         }
@@ -67,7 +68,7 @@ public sealed partial class GovernedAgentRuntime
         {
             return CapabilityDecisionFailure(
                 "capability_request_expired",
-                "That capability request expired.");
+                AgentText.RuntimeCapabilityRequestExpired);
         }
 
         return await awaiter.Applied.Task.ConfigureAwait(false);
@@ -234,7 +235,7 @@ public sealed partial class GovernedAgentRuntime
             CancelCapabilityRequestAwaiter(
                 awaiter,
                 "audit_unavailable",
-                "The capability request audit could not be persisted.");
+                AgentText.RuntimeCapabilityAuditNotPersisted);
             await QuarantineCapabilityPolicyFailureAsync("audit_unavailable")
                 .ConfigureAwait(false);
             return "audit_unavailable";
@@ -260,7 +261,7 @@ public sealed partial class GovernedAgentRuntime
                 ProvisionalAssistantText = string.Empty,
                 ProvisionalReasoningSummary = string.Empty,
                 Status =
-                    $"Waiting for you to allow or keep off {awaiter.Request.DisplayTitle}…",
+                    AgentText.RuntimeWaitingForCapability(awaiter.Request.DisplayTitle),
             };
         }
 
@@ -286,7 +287,7 @@ public sealed partial class GovernedAgentRuntime
             CancelCapabilityRequestAwaiter(
                 awaiter,
                 "capability_request_cancelled",
-                "The capability request was canceled.");
+                AgentText.RuntimeCapabilityRequestCanceled);
             throw;
         }
 
@@ -309,8 +310,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 CapabilityDecisionFailure(
                     "capability_request_expired",
-                    "That capability request expired."),
-                "Capability request expired; returning that result to the provider…");
+                    AgentText.RuntimeCapabilityRequestExpired),
+                AgentText.RuntimeCapabilityExpiredReturning);
             return "capability_request_expired";
         }
 
@@ -338,8 +339,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 CapabilityDecisionFailure(
                     "target_changed",
-                    "The run target changed before the decision could be applied."),
-                "The run target changed; the capability decision was discarded.");
+                    AgentText.RuntimeCapabilityTargetChanged),
+                AgentText.RuntimeCapabilityDecisionDiscarded);
             return "target_changed";
         }
 
@@ -368,8 +369,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 CapabilityDecisionFailure(
                     "capability_request_unavailable",
-                    "That capability is no longer available for this run."),
-                "The capability is no longer available; the decision was discarded.");
+                    AgentText.RuntimeCapabilityNoLongerAvailable),
+                AgentText.RuntimeCapabilityUnavailableDiscarded);
             return "capability_request_unavailable";
         }
 
@@ -401,8 +402,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 CapabilityDecisionFailure(
                     "policy_changed",
-                    "The run policy changed before the decision could be applied."),
-                "The run policy changed; the capability decision was discarded.");
+                    AgentText.RuntimeCapabilityPolicyChanged),
+                AgentText.RuntimeCapabilityPolicyChangedDiscarded);
             return "policy_changed";
         }
 
@@ -426,8 +427,8 @@ public sealed partial class GovernedAgentRuntime
                 new GovernedAgentCapabilityDecisionResult(
                     true,
                     "capability_request_denied",
-                    "The capability remains off."),
-                "Capability kept off; returning that result to the provider…");
+                    AgentText.RuntimeCapabilityRemainsOff),
+                AgentText.RuntimeCapabilityKeptOffReturning);
             return "capability_request_denied";
         }
 
@@ -455,8 +456,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 CapabilityDecisionFailure(
                     stableCode,
-                    "The capability policy update could not be confirmed."),
-                "The capability update failed closed; the run was stopped.");
+                    AgentText.RuntimeCapabilityUpdateUnconfirmed),
+                AgentText.RuntimeCapabilityUpdateFailedClosed);
             return stableCode;
         }
 
@@ -474,8 +475,8 @@ public sealed partial class GovernedAgentRuntime
                 awaiter,
                 CapabilityDecisionFailure(
                     "audit_unavailable",
-                    "The capability decision audit could not be confirmed."),
-                "The capability update failed closed; the run was stopped.");
+                    AgentText.RuntimeCapabilityAuditUnconfirmed),
+                AgentText.RuntimeCapabilityUpdateFailedClosed);
             return "audit_unavailable";
         }
 
@@ -484,8 +485,8 @@ public sealed partial class GovernedAgentRuntime
             new GovernedAgentCapabilityDecisionResult(
                 true,
                 "capability_request_allowed",
-                "The capability now uses ordinary per-action approval for this run."),
-            "Allowed for this run. Each action still asks first. Continuing…");
+                AgentText.RuntimeCapabilityAskGranted),
+            AgentText.RuntimeCapabilityAllowedContinuing);
         return null;
     }
 
@@ -657,7 +658,7 @@ public sealed partial class GovernedAgentRuntime
                 RunPolicy = _runPolicy,
                 PolicyGeneration = _policyGeneration,
                 Status =
-                    "Capability set to Ask for this run; later actions still require approval.",
+                    AgentText.RuntimeCapabilitySetToAsk,
             };
         }
 
@@ -705,8 +706,8 @@ public sealed partial class GovernedAgentRuntime
                 PolicyGeneration = _policyGeneration,
                 YoloAuthority = null,
                 Status = revocationError is null
-                    ? "The capability policy update failed closed. The run was quarantined and its authority was revoked."
-                    : "The capability policy update failed closed. Clear the quarantined run before continuing.",
+                    ? AgentText.RuntimeCapabilityQuarantined
+                    : AgentText.RuntimeCapabilityQuarantinedClear,
             };
         }
 
@@ -716,7 +717,7 @@ public sealed partial class GovernedAgentRuntime
         CancelDetachedQuestionAwaiter(
             question,
             "question_cancelled",
-            "The agent question was canceled.");
+            AgentText.RuntimeQuestionCanceled);
         NotifyChanged();
     }
 
@@ -864,7 +865,7 @@ public sealed partial class GovernedAgentRuntime
                     State = GovernedAgentState.StreamingProvider,
                     PendingCapabilityRequest = null,
                     Status =
-                        "Capability request expired; returning that result to the provider…",
+                        AgentText.RuntimeCapabilityExpiredReturning,
                 };
                 notify = true;
             }
@@ -985,38 +986,38 @@ public sealed partial class GovernedAgentRuntime
         AgentCapability capability) =>
         capability switch
         {
-            AgentCapability.TerminalRead => "Terminal reading",
-            AgentCapability.RunCommands => "Terminal commands",
-            AgentCapability.EditFiles => "File changes",
-            AgentCapability.ReadFiles => "File reading",
-            AgentCapability.Search => "Workspace search",
-            AgentCapability.Git => "Git changes",
-            AgentCapability.WebFetch => "Web access",
-            AgentCapability.Docker => "Docker control",
+            AgentCapability.TerminalRead => AgentText.RuntimeCapabilityTerminalRead,
+            AgentCapability.RunCommands => AgentText.RuntimeCapabilityRunCommands,
+            AgentCapability.EditFiles => AgentText.RuntimeCapabilityEditFiles,
+            AgentCapability.ReadFiles => AgentText.RuntimeCapabilityReadFiles,
+            AgentCapability.Search => AgentText.RuntimeCapabilitySearch,
+            AgentCapability.Git => AgentText.RuntimeCapabilityGit,
+            AgentCapability.WebFetch => AgentText.RuntimeCapabilityWebFetch,
+            AgentCapability.Docker => AgentText.RuntimeCapabilityDocker,
             AgentCapability.DestructiveTerminalActions =>
-                "Destructive terminal actions",
-            AgentCapability.BrowserNavigation => "Browser navigation",
-            AgentCapability.BrowserData => "Browser data",
-            AgentCapability.ProcessControl => "Process control",
-            AgentCapability.McpTools => "MCP tools",
-            AgentCapability.SecretUse => "Secret use",
-            AgentCapability.BrowserInteraction => "Browser interaction",
-            AgentCapability.BrowserScripting => "Browser scripting",
-            AgentCapability.BrowserDiagnostics => "Browser diagnostics",
-            AgentCapability.DatabaseRead => "Database reading",
-            AgentCapability.DatabaseWrite => "Database changes",
-            AgentCapability.DockerData => "Docker inspection",
-            AgentCapability.SystemData => "System statistics",
-            AgentCapability.ProcessData => "Process inspection",
-            AgentCapability.ArtifactTransfer => "Artifact transfers",
-            AgentCapability.WorkspaceLayout => "Workspace layout",
-            AgentCapability.GitData => "Git data",
-            AgentCapability.KubernetesData => "Kubernetes data",
-            AgentCapability.KubernetesExec => "Kubernetes pod commands",
-            AgentCapability.KubernetesControl => "Kubernetes changes",
-            AgentCapability.DesktopData => "Desktop app data",
-            AgentCapability.DesktopInteraction => "Desktop app interaction",
-            AgentCapability.DesktopControl => "Desktop app control",
+                AgentText.CapabilityDestructiveTerminalActions,
+            AgentCapability.BrowserNavigation => AgentText.CapabilityBrowserNavigation,
+            AgentCapability.BrowserData => AgentText.CapabilityBrowserData,
+            AgentCapability.ProcessControl => AgentText.CapabilityProcessControl,
+            AgentCapability.McpTools => AgentText.CapabilityMcpTools,
+            AgentCapability.SecretUse => AgentText.CapabilitySecretUse,
+            AgentCapability.BrowserInteraction => AgentText.CapabilityBrowserInteraction,
+            AgentCapability.BrowserScripting => AgentText.CapabilityBrowserScripting,
+            AgentCapability.BrowserDiagnostics => AgentText.CapabilityBrowserDiagnostics,
+            AgentCapability.DatabaseRead => AgentText.RuntimeCapabilityDatabaseRead,
+            AgentCapability.DatabaseWrite => AgentText.RuntimeCapabilityDatabaseWrite,
+            AgentCapability.DockerData => AgentText.RuntimeCapabilityDockerData,
+            AgentCapability.SystemData => AgentText.RuntimeCapabilitySystemData,
+            AgentCapability.ProcessData => AgentText.RuntimeCapabilityProcessData,
+            AgentCapability.ArtifactTransfer => AgentText.RuntimeCapabilityArtifactTransfer,
+            AgentCapability.WorkspaceLayout => AgentText.CapabilityWorkspaceLayout,
+            AgentCapability.GitData => AgentText.CapabilityGitData,
+            AgentCapability.KubernetesData => AgentText.CapabilityKubernetesData,
+            AgentCapability.KubernetesExec => AgentText.CapabilityKubernetesExec,
+            AgentCapability.KubernetesControl => AgentText.CapabilityKubernetesControl,
+            AgentCapability.DesktopData => AgentText.CapabilityDesktopData,
+            AgentCapability.DesktopInteraction => AgentText.CapabilityDesktopInteraction,
+            AgentCapability.DesktopControl => AgentText.CapabilityDesktopControl,
             _ => throw new ArgumentOutOfRangeException(nameof(capability)),
         };
 

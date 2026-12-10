@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Core;
 
@@ -104,7 +105,7 @@ public sealed record DatabaseConnectionProfile : IDurableDefinition, IWorkspaceO
         {
             issues.Add(new(
                 DefinitionValidationCode.Required,
-                "A saved database connection needs a name.",
+                DatabaseText.SettingsConnectionNameRequired,
                 Id.Value));
         }
 
@@ -112,7 +113,7 @@ public sealed record DatabaseConnectionProfile : IDurableDefinition, IWorkspaceO
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "A saved database connection needs a connection string.",
+                DatabaseText.DatabaseProfileValidationConnectionString,
                 Id.Value));
         }
 
@@ -120,7 +121,7 @@ public sealed record DatabaseConnectionProfile : IDurableDefinition, IWorkspaceO
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "A database connection tunnels through a saved connection or its own — not both.",
+                DatabaseText.DatabaseProfileValidationTunnelBoth,
                 Id.Value));
         }
 
@@ -128,7 +129,7 @@ public sealed record DatabaseConnectionProfile : IDurableDefinition, IWorkspaceO
         {
             issues.Add(new(
                 DefinitionValidationCode.InvalidEntry,
-                "An inline database tunnel must be an SSH endpoint.",
+                DatabaseText.DatabaseProfileValidationInlineTunnel,
                 Id.Value));
         }
 

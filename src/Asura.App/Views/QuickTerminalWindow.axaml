@@ -2,13 +2,14 @@
     x:Class="Asura.App.Views.QuickTerminalWindow"
     x:DataType="vm:QuickTerminalViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
     xmlns:views="using:Asura.App.Views"
-    Title="Quick Terminal"
+    Title="{x:Static v:TerminalText.QuickTerminal}"
     Width="1200"
     Height="520"
     MinWidth="640"
@@ -227,7 +228,7 @@
                 ReorderPointerMoved="OnTabReorderPointerMoved"
                 ReorderPointerPressed="OnTabReorderPointerPressed"
                 ReorderPointerReleased="OnTabReorderPointerReleased"
-                AutomationProperties.Name="Quick Terminal tabs" />
+                AutomationProperties.Name="{x:Static v:TerminalText.QuickTerminalTabsName}" />
             <components:PanelConnectionSelectorView
                 Grid.Column="1"
                 VerticalAlignment="Center"
@@ -239,8 +240,8 @@
               <Button
                   Classes="IconButton"
                   Click="OnToggleAgentClick"
-                  ToolTip.Tip="Show or hide the agent panel"
-                  AutomationProperties.Name="Show or hide the agent panel">
+                  ToolTip.Tip="{x:Static v:TerminalText.ToggleAgentPanel}"
+                  AutomationProperties.Name="{x:Static v:TerminalText.ToggleAgentPanel}">
                 <Grid>
                   <icons:SymbolIcon
                       FontSize="{DynamicResource ShellIconSizeSm}"
@@ -258,8 +259,8 @@
               <Button
                   Classes="IconButton"
                   Click="OnHideClick"
-                  ToolTip.Tip="Hide Quick Terminal"
-                  AutomationProperties.Name="Hide Quick Terminal">
+                  ToolTip.Tip="{x:Static v:TerminalText.HideQuickTerminal}"
+                  AutomationProperties.Name="{x:Static v:TerminalText.HideQuickTerminal}">
                 <icons:SymbolIcon Symbol="Dismiss" FontSize="{DynamicResource ShellIconSizeSm}" />
               </Button>
             </StackPanel>
@@ -286,7 +287,7 @@
         Opacity="0"
         Text="{Binding AgentChat.Announcement, FallbackValue=''}"
         AutomationProperties.LiveSetting="Polite"
-        AutomationProperties.Name="AI agent announcements" />
+        AutomationProperties.Name="{x:Static v:TerminalText.AgentAnnouncementsName}" />
     <Border
         x:Name="ResizeGrip"
         Height="6"
@@ -297,7 +298,7 @@
         PointerMoved="OnResizeGripPointerMoved"
         PointerPressed="OnResizeGripPointerPressed"
         PointerReleased="OnResizeGripPointerReleased"
-        ToolTip.Tip="Drag to resize Quick Terminal"
-        AutomationProperties.Name="Resize Quick Terminal" />
+        ToolTip.Tip="{x:Static v:TerminalText.ResizeQuickTerminalTooltip}"
+        AutomationProperties.Name="{x:Static v:TerminalText.ResizeQuickTerminalName}" />
   </Grid>
 </Window>

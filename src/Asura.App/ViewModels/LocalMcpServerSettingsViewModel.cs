@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -18,7 +19,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
         _control = control;
         _dispatcher = dispatcher;
         _state = control?.State ?? new();
-        ReportError(_state.Error, "MCP server error");
+        ReportError(ErrorText, AgentText.LocalMcpErrorTitle);
         _port = _state.Port.ToString(CultureInfo.InvariantCulture);
         control?.Changed += OnChanged;
     }
@@ -36,24 +37,37 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
     public string Endpoint => $"http://127.0.0.1:{_state.Port.ToString(CultureInfo.InvariantCulture)}/mcp";
 
     public string Status => _control is null
-        ? "The MCP server isn’t available."
-        : _isBusy ? "Applying MCP settings…"
-        : _state.Error ?? (_state.IsRunning ? "Running · accepts connections on this computer" : "Off");
+        ? AgentText.LocalMcpUnavailable
+        : _isBusy ? AgentText.LocalMcpApplying
+        : ErrorText ?? (_state.IsRunning ? AgentText.LocalMcpRunningStatus : CommonText.Off);
 
     /// <summary>The state as one word, for the chip beside the switch.</summary>
     public string StatusLabel => _control is null
-        ? "Unavailable"
-        : _isBusy ? "Applying"
-        : _state.Error is not null ? "Error"
-        : _state.IsRunning ? "Running" : "Off";
+        ? CommonText.Unavailable
+        : _isBusy ? AgentText.LocalMcpStateApplying
+        : _state.Error is not null ? CommonText.Error
+        : _state.IsRunning ? AgentText.LocalMcpStateRunning : CommonText.Off;
 
     /// <summary>The sentence under the switch: what the state means, or what went wrong.</summary>
     public string StatusDetail => _control is null
-        ? "The MCP server isn’t available."
-        : _isBusy ? "Applying the settings…"
-        : _state.Error ?? (_state.IsRunning
-            ? "Accepting connections from agents on this computer."
-            : "Not listening. Turn it on to let an agent on this computer call Asura's tools.");
+        ? AgentText.LocalMcpUnavailable
+        : _isBusy ? AgentText.LocalMcpApplyingDetail
+        : ErrorText ?? (_state.IsRunning
+            ? AgentText.LocalMcpAccepting
+            : AgentText.LocalMcpNotListening);
+
+    /// <summary>
+    /// The failure in the app's language. The control's own sentence is
+    /// English for its log; a failure that carries no code shows as given.
+    /// </summary>
+    private string? ErrorText => _state.ErrorCode switch
+    {
+        LocalMcpServerErrorCode.StartFailed => AgentText.LocalMcpStartFailed,
+        LocalMcpServerErrorCode.SettingsNotApplied => AgentText.LocalMcpSettingsNotApplied,
+        LocalMcpServerErrorCode.TokenNotReplaced => AgentText.LocalMcpTokenNotReplaced,
+        LocalMcpServerErrorCode.ListenFailed => AgentText.LocalMcpListenFailed,
+        _ => _state.Error,
+    };
 
     public bool IsRunning => _control is not null && !_isBusy && _state.Error is null && _state.IsRunning;
 
@@ -64,7 +78,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
     public bool IsBusy => _isBusy;
 
     /// <summary>Apply a new port, or retry the current one after it failed to bind.</summary>
-    public string ApplyLabel => _state.Error is not null ? "Retry" : "Apply";
+    public string ApplyLabel => _state.Error is not null ? CommonText.Retry : CommonText.Apply;
 
     public bool HasMessage => !string.IsNullOrEmpty(Message);
 
@@ -89,7 +103,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
         await RunAsync(async () =>
         {
             await copy(Endpoint);
-            Message = "Server URL copied.";
+            Message = AgentText.LocalMcpUrlCopied;
         });
     }
 
@@ -99,7 +113,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
         {
             var token = await _control!.ReadTokenAsync();
             await copy(token);
-            Message = "Token copied. Paste it into your agent's MCP authentication settings.";
+            Message = AgentText.LocalMcpTokenCopied;
         });
     }
 
@@ -111,7 +125,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
             ApplyState();
             if (_state.Error is null)
             {
-                Message = "Token replaced. Copy the new token to reconnect your agents.";
+                Message = AgentText.LocalMcpTokenReplaced;
             }
         });
     }
@@ -129,7 +143,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
         if (!disabling && (!int.TryParse(Port, NumberStyles.None, CultureInfo.InvariantCulture, out port)
             || port is < 1024 or > 65535))
         {
-            Message = "Enter a port from 1024 to 65535.";
+            Message = AgentText.LocalMcpPortInvalid;
             ReportError(Message);
             OnPropertyChanged(nameof(Enabled));
             return;
@@ -165,7 +179,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException
             or InvalidOperationException)
         {
-            Message = "Asura couldn't finish that. Try again.";
+            Message = AgentText.LocalMcpActionFailed;
             ReportError(Message);
         }
         finally
@@ -191,7 +205,7 @@ public sealed class LocalMcpServerSettingsViewModel : ObservableObject, IDisposa
     private void ApplyState()
     {
         _state = _control!.State;
-        ReportError(_state.Error, "MCP server error");
+        ReportError(ErrorText, AgentText.LocalMcpErrorTitle);
         Port = _state.Port.ToString(CultureInfo.InvariantCulture);
         Publish();
     }

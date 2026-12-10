@@ -1,6 +1,7 @@
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -32,7 +33,7 @@ public sealed class SavedScreenSettingsViewModel : IDisposable
         var stored = snapshot.Screens
             .SingleOrDefault(item => item.Value.Id == screenId)
             ?? throw FailureReason.Readable(new InvalidOperationException(
-                "That saved screen no longer exists."));
+                WorkspacesText.ScreenGoneFromSettings));
         // A saved screen opens in any workspace, so it is offered the shared
         // connections, and keeps whatever its panels already use.
         var offered = snapshot.OfferedIn(workspace: null, stored.Value.Panels);
@@ -52,7 +53,7 @@ public sealed class SavedScreenSettingsViewModel : IDisposable
         var snapshot = _catalog.Snapshot;
         var shared = snapshot.VisibleIn(workspace: null);
         return SavedScreenEditorViewModel.CreateNew(
-            RequireName(name, "Saved screen"),
+            RequireName(name, WorkspacesText.NewScreenName),
             SelectableLayouts(snapshot),
             [.. shared.Connections.Select(item => item.Value)],
             [.. shared.FileProviderProfiles.Select(item => item.Value)],
@@ -84,14 +85,14 @@ public sealed class SavedScreenSettingsViewModel : IDisposable
         {
             return Failure(
                 DefinitionStoreErrorCode.NotFound,
-                "That saved screen no longer exists.");
+                WorkspacesText.ScreenGoneFromSettings);
         }
 
         if (current.Revision != expectedRevision)
         {
             return Failure(
                 DefinitionStoreErrorCode.RevisionConflict,
-                "That saved screen changed before it could be deleted.",
+                WorkspacesText.ScreenChangedBeforeDelete,
                 current.Revision);
         }
 

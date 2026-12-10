@@ -10,8 +10,323 @@ public static partial class FilesText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Files", typeof(FilesText).Assembly);
 
+    /// <summary>Run</summary>
+    public static string AccessControlExecuteColumn => Catalog.Get(nameof(AccessControlExecuteColumn));
+
+    /// <summary>Privilege</summary>
+    public static string AccessControlPrivilegeColumn => Catalog.Get(nameof(AccessControlPrivilegeColumn));
+
+    /// <summary>Access control list on {connection}</summary>
+    public static string AccessListOn(string connection) => Catalog.Format(nameof(AccessListOn), MessageArgument.Of(connection));
+
+    /// <summary>This connection reports who has access but doesn't accept changes to it here.</summary>
+    public static string AccessReadOnlyReason => Catalog.Get(nameof(AccessReadOnlyReason));
+
+    /// <summary>{name} can run this</summary>
+    public static string AccountCanRunName(string name) => Catalog.Format(nameof(AccountCanRunName), MessageArgument.Of(name));
+
+    /// <summary>Copy the selected items, to paste into another folder</summary>
+    public static string ActionCopyDescription => Catalog.Get(nameof(ActionCopyDescription));
+
+    /// <summary>Copy the selected item's name</summary>
+    public static string ActionCopyNameDescription => Catalog.Get(nameof(ActionCopyNameDescription));
+
+    /// <summary>Copy Path</summary>
+    public static string ActionCopyPath => Catalog.Get(nameof(ActionCopyPath));
+
+    /// <summary>Copy the selected item's path</summary>
+    public static string ActionCopyPathDescription => Catalog.Get(nameof(ActionCopyPathDescription));
+
+    /// <summary>Cut the selected items, to move into another folder</summary>
+    public static string ActionCutDescription => Catalog.Get(nameof(ActionCutDescription));
+
+    /// <summary>Delete…</summary>
+    public static string ActionDelete => Catalog.Get(nameof(ActionDelete));
+
+    /// <summary>Delete the selected item permanently</summary>
+    public static string ActionDeleteDescription => Catalog.Get(nameof(ActionDeleteDescription));
+
+    /// <summary>Download…</summary>
+    public static string ActionDownload => Catalog.Get(nameof(ActionDownload));
+
+    /// <summary>Download the selected items to a folder</summary>
+    public static string ActionDownloadDescription => Catalog.Get(nameof(ActionDownloadDescription));
+
+    /// <summary>Move to Trash</summary>
+    public static string ActionMoveToTrash => Catalog.Get(nameof(ActionMoveToTrash));
+
+    /// <summary>Move the selected items to the Trash</summary>
+    public static string ActionMoveToTrashDescription => Catalog.Get(nameof(ActionMoveToTrashDescription));
+
+    /// <summary>New Folder…</summary>
+    public static string ActionNewFolder => Catalog.Get(nameof(ActionNewFolder));
+
+    /// <summary>Create a folder here</summary>
+    public static string ActionNewFolderDescription => Catalog.Get(nameof(ActionNewFolderDescription));
+
+    /// <summary>Open the selected item</summary>
+    public static string ActionOpenDescription => Catalog.Get(nameof(ActionOpenDescription));
+
+    /// <summary>Open with Default App</summary>
+    public static string ActionOpenExternally => Catalog.Get(nameof(ActionOpenExternally));
+
+    /// <summary>Open the selected file in its default application</summary>
+    public static string ActionOpenExternallyDescription => Catalog.Get(nameof(ActionOpenExternallyDescription));
+
+    /// <summary>Paste what was copied or cut into this folder</summary>
+    public static string ActionPasteDescription => Catalog.Get(nameof(ActionPasteDescription));
+
+    /// <summary>Permissions…</summary>
+    public static string ActionPermissions => Catalog.Get(nameof(ActionPermissions));
+
+    /// <summary>Show who can read or change the selected item</summary>
+    public static string ActionPermissionsDescription => Catalog.Get(nameof(ActionPermissionsDescription));
+
+    /// <summary>Read this folder again</summary>
+    public static string ActionRefreshDescription => Catalog.Get(nameof(ActionRefreshDescription));
+
+    /// <summary>Rename…</summary>
+    public static string ActionRename => Catalog.Get(nameof(ActionRename));
+
+    /// <summary>Rename the selected item</summary>
+    public static string ActionRenameDescription => Catalog.Get(nameof(ActionRenameDescription));
+
+    /// <summary>Transfer…</summary>
+    public static string ActionTransfer => Catalog.Get(nameof(ActionTransfer));
+
+    /// <summary>Transfer the selected item</summary>
+    public static string ActionTransferDescription => Catalog.Get(nameof(ActionTransferDescription));
+
+    /// <summary>Upload…</summary>
+    public static string ActionUpload => Catalog.Get(nameof(ActionUpload));
+
+    /// <summary>Upload a file from this machine</summary>
+    public static string ActionUploadDescription => Catalog.Get(nameof(ActionUploadDescription));
+
+    /// <summary>Adapter loaded; credentials resolve only when the provider is used.</summary>
+    public static string AdapterLoaded => Catalog.Get(nameof(AdapterLoaded));
+
+    /// <summary>Add a file-provider profile before opening the Files panel.</summary>
+    public static string AddProviderFirst => Catalog.Get(nameof(AddProviderFirst));
+
+    /// <summary>Apply permission changes</summary>
+    public static string ApplyPermissionChangesName => Catalog.Get(nameof(ApplyPermissionChangesName));
+
     /// <summary>{count, plural, one {# file} other {# files}}</summary>
     public static string ArchiveFileCount(long count) => Catalog.Format(nameof(ArchiveFileCount), MessageArgument.Of(count));
+
+    /// <summary>Page {page, number} · {summary}</summary>
+    public static string ArchivePageSummary(long page, string summary) => Catalog.Format(nameof(ArchivePageSummary), MessageArgument.Of(page), MessageArgument.Of(summary));
+
+    /// <summary>You don't have permission to read this archive.</summary>
+    public static string ArchivePermissionDenied => Catalog.Get(nameof(ArchivePermissionDenied));
+
+    /// <summary>Archive previews aren't available on this computer.</summary>
+    public static string ArchivePreviewUnavailable => Catalog.Get(nameof(ArchivePreviewUnavailable));
+
+    /// <summary>Asura couldn't read this archive. It may be damaged, or it may have changed. Try again.</summary>
+    public static string ArchiveReadFailed => Catalog.Get(nameof(ArchiveReadFailed));
+
+    /// <summary>{files}, {size} unpacked</summary>
+    public static string ArchiveSummaryUnpacked(string files, string size) => Catalog.Format(nameof(ArchiveSummaryUnpacked), MessageArgument.Of(files), MessageArgument.Of(size));
+
+    /// <summary>Asura couldn't read this file as an archive. It may be damaged or in a format Asura doesn't support.</summary>
+    public static string ArchiveUnreadable => Catalog.Get(nameof(ArchiveUnreadable));
+
+    /// <summary>Automatically preview files under the size threshold</summary>
+    public static string AutoPreviewName => Catalog.Get(nameof(AutoPreviewName));
+
+    /// <summary>Automatically preview files &lt; {size}</summary>
+    public static string AutoPreviewThreshold(string size) => Catalog.Format(nameof(AutoPreviewThreshold), MessageArgument.Of(size));
+
+    /// <summary>The browser preview could not start.</summary>
+    public static string BrowserPreviewFailed => Catalog.Get(nameof(BrowserPreviewFailed));
+
+    /// <summary>Bucket name is required.</summary>
+    public static string BucketNameRequired => Catalog.Get(nameof(BucketNameRequired));
+
+    /// <summary>You can't create a folder here. Choose another location.</summary>
+    public static string CannotCreateFolderHere => Catalog.Get(nameof(CannotCreateFolderHere));
+
+    /// <summary>You can't upload files here. Choose another location.</summary>
+    public static string CannotUploadHere => Catalog.Get(nameof(CannotUploadHere));
+
+    /// <summary>A panel uses a file provider that no longer exists. Choose another file provider for it.</summary>
+    public static string CatalogPanelProviderMissing => Catalog.Get(nameof(CatalogPanelProviderMissing));
+
+    /// <summary>An SFTP file provider needs an SSH connection. Choose one, then save again.</summary>
+    public static string CatalogSftpNeedsSsh => Catalog.Get(nameof(CatalogSftpNeedsSsh));
+
+    /// <summary>Choose another location.</summary>
+    public static string ChooseAnotherLocation => Catalog.Get(nameof(ChooseAnotherLocation));
+
+    /// <summary>Choose an item that this provider can delete.</summary>
+    public static string ChooseDeletableItem => Catalog.Get(nameof(ChooseDeletableItem));
+
+    /// <summary>Choose a file-provider profile first.</summary>
+    public static string ChooseProviderFirst => Catalog.Get(nameof(ChooseProviderFirst));
+
+    /// <summary>Choose a regular file before creating a download.</summary>
+    public static string ChooseRegularFileForDownload => Catalog.Get(nameof(ChooseRegularFileForDownload));
+
+    /// <summary>Choose an item that this provider can rename.</summary>
+    public static string ChooseRenamableItem => Catalog.Get(nameof(ChooseRenamableItem));
+
+    /// <summary>Choose the SSH connection for SFTP to use.</summary>
+    public static string ChooseSftpConnection => Catalog.Get(nameof(ChooseSftpConnection));
+
+    /// <summary>Choose the saved credential that holds the SMB password.</summary>
+    public static string ChooseSmbCredential => Catalog.Get(nameof(ChooseSmbCredential));
+
+    /// <summary>Choose a file or folder before creating a transfer.</summary>
+    public static string ChooseTransferSource => Catalog.Get(nameof(ChooseTransferSource));
+
+    /// <summary>Choose an item that can be moved to the Trash.</summary>
+    public static string ChooseTrashableItem => Catalog.Get(nameof(ChooseTrashableItem));
+
+    /// <summary>Clear or change the filter to see this location's items.</summary>
+    public static string ClearFilterAction => Catalog.Get(nameof(ClearFilterAction));
+
+    /// <summary>Close Files panel</summary>
+    public static string ClosePanel => Catalog.Get(nameof(ClosePanel));
+
+    /// <summary>Compare both fingerprints before explicitly replacing the trusted key.</summary>
+    public static string CompareFingerprints => Catalog.Get(nameof(CompareFingerprints));
+
+    /// <summary>Confirm this fingerprint through a separate trusted channel before accepting it.</summary>
+    public static string ConfirmFingerprint => Catalog.Get(nameof(ConfirmFingerprint));
+
+    /// <summary>Keep Both</summary>
+    public static string ConflictKeepBoth => Catalog.Get(nameof(ConflictKeepBoth));
+
+    /// <summary>Replace It</summary>
+    public static string ConflictReplace => Catalog.Get(nameof(ConflictReplace));
+
+    /// <summary>Skip the Item</summary>
+    public static string ConflictSkip => Catalog.Get(nameof(ConflictSkip));
+
+    /// <summary>Stop the Transfer</summary>
+    public static string ConflictStop => Catalog.Get(nameof(ConflictStop));
+
+    /// <summary>Connected to {connection}</summary>
+    public static string ConnectedTo(string connection) => Catalog.Format(nameof(ConnectedTo), MessageArgument.Of(connection));
+
+    /// <summary>Connecting to {connection}</summary>
+    public static string ConnectingToStatus(string connection) => Catalog.Format(nameof(ConnectingToStatus), MessageArgument.Of(connection));
+
+    /// <summary>That file connection no longer exists.</summary>
+    public static string ConnectionGone => Catalog.Get(nameof(ConnectionGone));
+
+    /// <summary>{detail} The connection trust changed; run the test again.</summary>
+    public static string ConnectionTrustChanged(string detail) => Catalog.Format(nameof(ConnectionTrustChanged), MessageArgument.Of(detail));
+
+    /// <summary>{connection} unavailable</summary>
+    public static string ConnectionUnavailable(string connection) => Catalog.Format(nameof(ConnectionUnavailable), MessageArgument.Of(connection));
+
+    /// <summary>File connections aren’t available in this version of Asura.</summary>
+    public static string ConnectionsUnavailable => Catalog.Get(nameof(ConnectionsUnavailable));
+
+    /// <summary>Asura couldn't open the database. It may be damaged or in use.</summary>
+    public static string DatabaseOpenFailed => Catalog.Get(nameof(DatabaseOpenFailed));
+
+    /// <summary>Database file previews are read-only.</summary>
+    public static string DatabasePreviewReadOnly => Catalog.Get(nameof(DatabasePreviewReadOnly));
+
+    /// <summary>Database previews aren't available in this version of Asura.</summary>
+    public static string DatabasePreviewUnavailable => Catalog.Get(nameof(DatabasePreviewUnavailable));
+
+    /// <summary>This destination can't hold files or folders. Choose another one.</summary>
+    public static string DestinationCannotHold => Catalog.Get(nameof(DestinationCannotHold));
+
+    /// <summary>That destination can't hold this kind of item. Choose another destination.</summary>
+    public static string DestinationCannotHoldItem => Catalog.Get(nameof(DestinationCannotHoldItem));
+
+    /// <summary>The destination is the item itself. Choose a different destination.</summary>
+    public static string DestinationIsItself => Catalog.Get(nameof(DestinationIsItself));
+
+    /// <summary>Download this file and preview it</summary>
+    public static string DownloadAndPreviewName => Catalog.Get(nameof(DownloadAndPreviewName));
+
+    /// <summary>Download and preview (Space)</summary>
+    public static string DownloadAndPreviewTooltip => Catalog.Get(nameof(DownloadAndPreviewTooltip));
+
+    /// <summary>{count, plural, one {Download # item to a folder} other {Download # items to a folder}}</summary>
+    public static string DownloadItemsToFolder(long count) => Catalog.Format(nameof(DownloadItemsToFolder), MessageArgument.Of(count));
+
+    /// <summary>Download “{name}” to a folder</summary>
+    public static string DownloadNamedToFolder(string name) => Catalog.Format(nameof(DownloadNamedToFolder), MessageArgument.Of(name));
+
+    /// <summary>Download to Folder</summary>
+    public static string DownloadPickerTitle => Catalog.Get(nameof(DownloadPickerTitle));
+
+    /// <summary>Download selected items</summary>
+    public static string DownloadSelectedItems => Catalog.Get(nameof(DownloadSelectedItems));
+
+    /// <summary>From {source}</summary>
+    public static string DragFrom(string source) => Catalog.Format(nameof(DragFrom), MessageArgument.Of(source));
+
+    /// <summary>The drop folder doesn't belong to the selected destination.</summary>
+    public static string DropFolderOutsideDestination => Catalog.Get(nameof(DropFolderOutsideDestination));
+
+    /// <summary>Edit File Connection</summary>
+    public static string EditConnectionTitle => Catalog.Get(nameof(EditConnectionTitle));
+
+    /// <summary>Editable file location</summary>
+    public static string EditableLocationName => Catalog.Get(nameof(EditableLocationName));
+
+    /// <summary>No files or folders are stored here.</summary>
+    public static string EmptyLocationBody => Catalog.Get(nameof(EmptyLocationBody));
+
+    /// <summary>Create a folder here, or choose another location.</summary>
+    public static string EmptyLocationCreateAction => Catalog.Get(nameof(EmptyLocationCreateAction));
+
+    /// <summary>Files empty location</summary>
+    public static string EmptyLocationName => Catalog.Get(nameof(EmptyLocationName));
+
+    /// <summary>Enter a name.</summary>
+    public static string EnterName => Catalog.Get(nameof(EnterName));
+
+    /// <summary>Files and folders, compact list</summary>
+    public static string EntriesCompactListName => Catalog.Get(nameof(EntriesCompactListName));
+
+    /// <summary>Files and folders, grid</summary>
+    public static string EntriesGridName => Catalog.Get(nameof(EntriesGridName));
+
+    /// <summary>Files and folders</summary>
+    public static string EntriesListName => Catalog.Get(nameof(EntriesListName));
+
+    /// <summary>The workspace environment could not complete the file operation.</summary>
+    public static string EnvironmentCommandFailed => Catalog.Get(nameof(EnvironmentCommandFailed));
+
+    /// <summary>The environment returned invalid file metadata.</summary>
+    public static string EnvironmentInvalidMetadata => Catalog.Get(nameof(EnvironmentInvalidMetadata));
+
+    /// <summary>This location does not belong to the workspace environment.</summary>
+    public static string EnvironmentOutsideLocation => Catalog.Get(nameof(EnvironmentOutsideLocation));
+
+    /// <summary>The file could not be read from the workspace environment.</summary>
+    public static string EnvironmentPreviewFailed => Catalog.Get(nameof(EnvironmentPreviewFailed));
+
+    /// <summary>The workspace environment root cannot be changed.</summary>
+    public static string EnvironmentRootFixed => Catalog.Get(nameof(EnvironmentRootFixed));
+
+    /// <summary>this provider</summary>
+    public static string FallbackThisProvider => Catalog.Get(nameof(FallbackThisProvider));
+
+    /// <summary>This connection does not describe who can read or change its files.</summary>
+    public static string FileAccessControlUnsupported => Catalog.Get(nameof(FileAccessControlUnsupported));
+
+    /// <summary>The file listing expired when its connection closed. Refresh the folder to continue.</summary>
+    public static string FileBackendListingExpired => Catalog.Get(nameof(FileBackendListingExpired));
+
+    /// <summary>The file listing belongs to an earlier connection. Refresh the folder to continue.</summary>
+    public static string FileBackendListingStale => Catalog.Get(nameof(FileBackendListingStale));
+
+    /// <summary>The file backend stopped before confirming the mutation. Changes may have completed. Reload and verify before retrying.</summary>
+    public static string FileBackendMutationUnconfirmed => Catalog.Get(nameof(FileBackendMutationUnconfirmed));
+
+    /// <summary>The file backend could not complete the read operation.</summary>
+    public static string FileBackendReadFailed => Catalog.Get(nameof(FileBackendReadFailed));
 
     /// <summary>Details</summary>
     public static string FileBrowserViewModeDetails => Catalog.Get(nameof(FileBrowserViewModeDetails));
@@ -43,8 +358,1592 @@ public static partial class FilesText
     /// <summary>Size</summary>
     public static string FileEntrySortFieldSize => Catalog.Get(nameof(FileEntrySortFieldSize));
 
+    /// <summary>AAC audio</summary>
+    public static string FileKindAacAudio => Catalog.Get(nameof(FileKindAacAudio));
+
+    /// <summary>AIFF audio</summary>
+    public static string FileKindAiffAudio => Catalog.Get(nameof(FileKindAiffAudio));
+
+    /// <summary>AVI video</summary>
+    public static string FileKindAviVideo => Catalog.Get(nameof(FileKindAviVideo));
+
+    /// <summary>Binary data</summary>
+    public static string FileKindBinaryData => Catalog.Get(nameof(FileKindBinaryData));
+
+    /// <summary>BMP image</summary>
+    public static string FileKindBmpImage => Catalog.Get(nameof(FileKindBmpImage));
+
+    /// <summary>{extension} file</summary>
+    public static string FileKindByExtension(string extension) => Catalog.Format(nameof(FileKindByExtension), MessageArgument.Of(extension));
+
+    /// <summary>Bzip2 archive</summary>
+    public static string FileKindBzip2Archive => Catalog.Get(nameof(FileKindBzip2Archive));
+
+    /// <summary>C# source</summary>
+    public static string FileKindCSharpSource => Catalog.Get(nameof(FileKindCSharpSource));
+
+    /// <summary>C source</summary>
+    public static string FileKindCSource => Catalog.Get(nameof(FileKindCSource));
+
+    /// <summary>C++ source</summary>
+    public static string FileKindCppSource => Catalog.Get(nameof(FileKindCppSource));
+
+    /// <summary>CSS style sheet</summary>
+    public static string FileKindCssStyleSheet => Catalog.Get(nameof(FileKindCssStyleSheet));
+
+    /// <summary>CSV document</summary>
+    public static string FileKindCsvDocument => Catalog.Get(nameof(FileKindCsvDocument));
+
+    /// <summary>Disk image</summary>
+    public static string FileKindDiskImage => Catalog.Get(nameof(FileKindDiskImage));
+
+    /// <summary>Document</summary>
+    public static string FileKindDocument => Catalog.Get(nameof(FileKindDocument));
+
+    /// <summary>Dynamic library</summary>
+    public static string FileKindDynamicLibrary => Catalog.Get(nameof(FileKindDynamicLibrary));
+
+    /// <summary>Excel spreadsheet</summary>
+    public static string FileKindExcelSpreadsheet => Catalog.Get(nameof(FileKindExcelSpreadsheet));
+
+    /// <summary>Executable</summary>
+    public static string FileKindExecutable => Catalog.Get(nameof(FileKindExecutable));
+
+    /// <summary>Figma document</summary>
+    public static string FileKindFigmaDocument => Catalog.Get(nameof(FileKindFigmaDocument));
+
+    /// <summary>FLAC audio</summary>
+    public static string FileKindFlacAudio => Catalog.Get(nameof(FileKindFlacAudio));
+
+    /// <summary>GIF image</summary>
+    public static string FileKindGifImage => Catalog.Get(nameof(FileKindGifImage));
+
+    /// <summary>GIMP image</summary>
+    public static string FileKindGimpImage => Catalog.Get(nameof(FileKindGimpImage));
+
+    /// <summary>Git pack</summary>
+    public static string FileKindGitPack => Catalog.Get(nameof(FileKindGitPack));
+
+    /// <summary>Go source</summary>
+    public static string FileKindGoSource => Catalog.Get(nameof(FileKindGoSource));
+
+    /// <summary>Gzip archive</summary>
+    public static string FileKindGzipArchive => Catalog.Get(nameof(FileKindGzipArchive));
+
+    /// <summary>Gzipped tar archive</summary>
+    public static string FileKindGzippedTarArchive => Catalog.Get(nameof(FileKindGzippedTarArchive));
+
+    /// <summary>HEIC image</summary>
+    public static string FileKindHeicImage => Catalog.Get(nameof(FileKindHeicImage));
+
+    /// <summary>HTML document</summary>
+    public static string FileKindHtmlDocument => Catalog.Get(nameof(FileKindHtmlDocument));
+
+    /// <summary>Icon</summary>
+    public static string FileKindIcon => Catalog.Get(nameof(FileKindIcon));
+
+    /// <summary>Illustrator document</summary>
+    public static string FileKindIllustratorDocument => Catalog.Get(nameof(FileKindIllustratorDocument));
+
+    /// <summary>Java archive</summary>
+    public static string FileKindJavaArchive => Catalog.Get(nameof(FileKindJavaArchive));
+
+    /// <summary>JavaScript</summary>
+    public static string FileKindJavaScript => Catalog.Get(nameof(FileKindJavaScript));
+
+    /// <summary>Java source</summary>
+    public static string FileKindJavaSource => Catalog.Get(nameof(FileKindJavaSource));
+
+    /// <summary>JPEG image</summary>
+    public static string FileKindJpegImage => Catalog.Get(nameof(FileKindJpegImage));
+
+    /// <summary>JSON document</summary>
+    public static string FileKindJsonDocument => Catalog.Get(nameof(FileKindJsonDocument));
+
+    /// <summary>MSBuild project</summary>
+    public static string FileKindMSBuildProject => Catalog.Get(nameof(FileKindMSBuildProject));
+
+    /// <summary>Markdown document</summary>
+    public static string FileKindMarkdownDocument => Catalog.Get(nameof(FileKindMarkdownDocument));
+
+    /// <summary>Matroska video</summary>
+    public static string FileKindMatroskaVideo => Catalog.Get(nameof(FileKindMatroskaVideo));
+
+    /// <summary>MP3 audio</summary>
+    public static string FileKindMp3Audio => Catalog.Get(nameof(FileKindMp3Audio));
+
+    /// <summary>MPEG-4 movie</summary>
+    public static string FileKindMpeg4Movie => Catalog.Get(nameof(FileKindMpeg4Movie));
+
+    /// <summary>Object file</summary>
+    public static string FileKindObjectFile => Catalog.Get(nameof(FileKindObjectFile));
+
+    /// <summary>Objective-C source</summary>
+    public static string FileKindObjectiveCSource => Catalog.Get(nameof(FileKindObjectiveCSource));
+
+    /// <summary>Ogg audio</summary>
+    public static string FileKindOggAudio => Catalog.Get(nameof(FileKindOggAudio));
+
+    /// <summary>OpenDocument spreadsheet</summary>
+    public static string FileKindOpenDocumentSpreadsheet => Catalog.Get(nameof(FileKindOpenDocumentSpreadsheet));
+
+    /// <summary>OpenDocument text</summary>
+    public static string FileKindOpenDocumentText => Catalog.Get(nameof(FileKindOpenDocumentText));
+
+    /// <summary>OpenType font</summary>
+    public static string FileKindOpenTypeFont => Catalog.Get(nameof(FileKindOpenTypeFont));
+
+    /// <summary>PDF document</summary>
+    public static string FileKindPdfDocument => Catalog.Get(nameof(FileKindPdfDocument));
+
+    /// <summary>Photoshop document</summary>
+    public static string FileKindPhotoshopDocument => Catalog.Get(nameof(FileKindPhotoshopDocument));
+
+    /// <summary>Plain text document</summary>
+    public static string FileKindPlainTextDocument => Catalog.Get(nameof(FileKindPlainTextDocument));
+
+    /// <summary>PNG image</summary>
+    public static string FileKindPngImage => Catalog.Get(nameof(FileKindPngImage));
+
+    /// <summary>PowerPoint presentation</summary>
+    public static string FileKindPowerPointPresentation => Catalog.Get(nameof(FileKindPowerPointPresentation));
+
+    /// <summary>Python script</summary>
+    public static string FileKindPythonScript => Catalog.Get(nameof(FileKindPythonScript));
+
+    /// <summary>QuickTime movie</summary>
+    public static string FileKindQuickTimeMovie => Catalog.Get(nameof(FileKindQuickTimeMovie));
+
+    /// <summary>RAR archive</summary>
+    public static string FileKindRarArchive => Catalog.Get(nameof(FileKindRarArchive));
+
+    /// <summary>Rich text document</summary>
+    public static string FileKindRichTextDocument => Catalog.Get(nameof(FileKindRichTextDocument));
+
+    /// <summary>Rust source</summary>
+    public static string FileKindRustSource => Catalog.Get(nameof(FileKindRustSource));
+
+    /// <summary>SQLite database</summary>
+    public static string FileKindSQLiteDatabase => Catalog.Get(nameof(FileKindSQLiteDatabase));
+
+    /// <summary>7-Zip archive</summary>
+    public static string FileKindSevenZipArchive => Catalog.Get(nameof(FileKindSevenZipArchive));
+
+    /// <summary>Shell script</summary>
+    public static string FileKindShellScript => Catalog.Get(nameof(FileKindShellScript));
+
+    /// <summary>Sketch document</summary>
+    public static string FileKindSketchDocument => Catalog.Get(nameof(FileKindSketchDocument));
+
+    /// <summary>SQL file</summary>
+    public static string FileKindSqlFile => Catalog.Get(nameof(FileKindSqlFile));
+
+    /// <summary>Static library</summary>
+    public static string FileKindStaticLibrary => Catalog.Get(nameof(FileKindStaticLibrary));
+
+    /// <summary>SVG image</summary>
+    public static string FileKindSvgImage => Catalog.Get(nameof(FileKindSvgImage));
+
+    /// <summary>Swift source</summary>
+    public static string FileKindSwiftSource => Catalog.Get(nameof(FileKindSwiftSource));
+
+    /// <summary>Tar archive</summary>
+    public static string FileKindTarArchive => Catalog.Get(nameof(FileKindTarArchive));
+
+    /// <summary>TIFF image</summary>
+    public static string FileKindTiffImage => Catalog.Get(nameof(FileKindTiffImage));
+
+    /// <summary>TOML document</summary>
+    public static string FileKindTomlDocument => Catalog.Get(nameof(FileKindTomlDocument));
+
+    /// <summary>TrueType font</summary>
+    public static string FileKindTrueTypeFont => Catalog.Get(nameof(FileKindTrueTypeFont));
+
+    /// <summary>TSV document</summary>
+    public static string FileKindTsvDocument => Catalog.Get(nameof(FileKindTsvDocument));
+
+    /// <summary>TypeScript</summary>
+    public static string FileKindTypeScript => Catalog.Get(nameof(FileKindTypeScript));
+
+    /// <summary>WAV audio</summary>
+    public static string FileKindWavAudio => Catalog.Get(nameof(FileKindWavAudio));
+
+    /// <summary>WebAssembly module</summary>
+    public static string FileKindWebAssemblyModule => Catalog.Get(nameof(FileKindWebAssemblyModule));
+
+    /// <summary>Web font</summary>
+    public static string FileKindWebFont => Catalog.Get(nameof(FileKindWebFont));
+
+    /// <summary>WebM video</summary>
+    public static string FileKindWebMVideo => Catalog.Get(nameof(FileKindWebMVideo));
+
+    /// <summary>WebP image</summary>
+    public static string FileKindWebPImage => Catalog.Get(nameof(FileKindWebPImage));
+
+    /// <summary>Windows Media video</summary>
+    public static string FileKindWindowsMediaVideo => Catalog.Get(nameof(FileKindWindowsMediaVideo));
+
+    /// <summary>Word document</summary>
+    public static string FileKindWordDocument => Catalog.Get(nameof(FileKindWordDocument));
+
+    /// <summary>XML document</summary>
+    public static string FileKindXmlDocument => Catalog.Get(nameof(FileKindXmlDocument));
+
+    /// <summary>XZ archive</summary>
+    public static string FileKindXzArchive => Catalog.Get(nameof(FileKindXzArchive));
+
+    /// <summary>YAML document</summary>
+    public static string FileKindYamlDocument => Catalog.Get(nameof(FileKindYamlDocument));
+
+    /// <summary>ZIP archive</summary>
+    public static string FileKindZipArchive => Catalog.Get(nameof(FileKindZipArchive));
+
+    /// <summary>The file provider repeated a continuation token while traversing the location.</summary>
+    public static string FileListContinuationRepeated => Catalog.Get(nameof(FileListContinuationRepeated));
+
+    /// <summary>This connection does not support this file mutation.</summary>
+    public static string FileMutationUnsupported => Catalog.Get(nameof(FileMutationUnsupported));
+
+    /// <summary>The location checks the name before anything changes.</summary>
+    public static string FileNameDialogSubtitle => Catalog.Get(nameof(FileNameDialogSubtitle));
+
+    /// <summary>File operation failed</summary>
+    public static string FileOperationFailedTitle => Catalog.Get(nameof(FileOperationFailedTitle));
+
+    /// <summary>Binary file</summary>
+    public static string FilePreviewBinaryFile => Catalog.Get(nameof(FilePreviewBinaryFile));
+
+    /// <summary>First {size} of the file</summary>
+    public static string FilePreviewHexFirstPart(string size) => Catalog.Format(nameof(FilePreviewHexFirstPart), MessageArgument.Of(size));
+
+    /// <summary>No preview for this kind of file</summary>
+    public static string FilePreviewNoPreview => Catalog.Get(nameof(FilePreviewNoPreview));
+
+    /// <summary>Filter this folder</summary>
+    public static string FilterFolderName => Catalog.Get(nameof(FilterFolderName));
+
+    /// <summary>Filter</summary>
+    public static string FilterWatermark => Catalog.Get(nameof(FilterWatermark));
+
+    /// <summary>A folder can't be copied or moved into itself. Choose another destination.</summary>
+    public static string FolderIntoItself => Catalog.Get(nameof(FolderIntoItself));
+
+    /// <summary>FTP host is required.</summary>
+    public static string FtpHostRequired => Catalog.Get(nameof(FtpHostRequired));
+
+    /// <summary>The FTP adapter failed.</summary>
+    public static string FtpSessionAdapterFailed => Catalog.Get(nameof(FtpSessionAdapterFailed));
+
+    /// <summary>The FTP server ambiguously rejected the file operation.</summary>
+    public static string FtpSessionAmbiguousRejection => Catalog.Get(nameof(FtpSessionAmbiguousRejection));
+
+    /// <summary>FTP authentication failed.</summary>
+    public static string FtpSessionAuthenticationFailed => Catalog.Get(nameof(FtpSessionAuthenticationFailed));
+
+    /// <summary>The FTP server rejected authentication.</summary>
+    public static string FtpSessionAuthenticationRejected => Catalog.Get(nameof(FtpSessionAuthenticationRejected));
+
+    /// <summary>The FTPS certificate was rejected.</summary>
+    public static string FtpSessionCertificateRejected => Catalog.Get(nameof(FtpSessionCertificateRejected));
+
+    /// <summary>The FTP folder could not be created.</summary>
+    public static string FtpSessionCreateFolderFailed => Catalog.Get(nameof(FtpSessionCreateFolderFailed));
+
+    /// <summary>The FTP credential is incompatible with the configured control-channel encoding.</summary>
+    public static string FtpSessionCredentialEncoding => Catalog.Get(nameof(FtpSessionCredentialEncoding));
+
+    /// <summary>The FTP credential could not be resolved.</summary>
+    public static string FtpSessionCredentialUnresolved => Catalog.Get(nameof(FtpSessionCredentialUnresolved));
+
+    /// <summary>The FTPS handshake failed.</summary>
+    public static string FtpSessionHandshakeFailed => Catalog.Get(nameof(FtpSessionHandshakeFailed));
+
+    /// <summary>The FTP network connection failed.</summary>
+    public static string FtpSessionNetworkFailed => Catalog.Get(nameof(FtpSessionNetworkFailed));
+
+    /// <summary>The FTP server did not establish the required TLS transport.</summary>
+    public static string FtpSessionNoTls => Catalog.Get(nameof(FtpSessionNoTls));
+
+    /// <summary>The FTP path was not found.</summary>
+    public static string FtpSessionPathNotFound => Catalog.Get(nameof(FtpSessionPathNotFound));
+
+    /// <summary>The FTP server cannot efficiently satisfy the requested range offset.</summary>
+    public static string FtpSessionRangeOffset => Catalog.Get(nameof(FtpSessionRangeOffset));
+
+    /// <summary>The FTP server rejected the operation.</summary>
+    public static string FtpSessionRejected => Catalog.Get(nameof(FtpSessionRejected));
+
+    /// <summary>The FTP server refused to remove the empty folder.</summary>
+    public static string FtpSessionRemoveFolderRefused => Catalog.Get(nameof(FtpSessionRemoveFolderRefused));
+
+    /// <summary>The FTP folder exceeds the bounded metadata-scan limit.</summary>
+    public static string FtpSessionScanLimit => Catalog.Get(nameof(FtpSessionScanLimit));
+
+    /// <summary>The FTP stream failed.</summary>
+    public static string FtpSessionStreamFailed => Catalog.Get(nameof(FtpSessionStreamFailed));
+
+    /// <summary>The FTP server temporarily rejected the operation.</summary>
+    public static string FtpSessionTemporaryRejection => Catalog.Get(nameof(FtpSessionTemporaryRejection));
+
+    /// <summary>The FTP operation timed out.</summary>
+    public static string FtpSessionTimedOut => Catalog.Get(nameof(FtpSessionTimedOut));
+
+    /// <summary>The FTP server does not support the required TLS mode.</summary>
+    public static string FtpSessionTlsModeUnsupported => Catalog.Get(nameof(FtpSessionTlsModeUnsupported));
+
+    /// <summary>The FTP server does not support the operation.</summary>
+    public static string FtpSessionUnsupported => Catalog.Get(nameof(FtpSessionUnsupported));
+
+    /// <summary>File bytes</summary>
+    public static string HexBytesListName => Catalog.Get(nameof(HexBytesListName));
+
+    /// <summary>This location doesn’t support that action.</summary>
+    public static string HostActionUnsupported => Catalog.Get(nameof(HostActionUnsupported));
+
+    /// <summary>The file operation was canceled.</summary>
+    public static string HostCanceled => Catalog.Get(nameof(HostCanceled));
+
+    /// <summary>The connection to these files closed.</summary>
+    public static string HostConnectionClosed => Catalog.Get(nameof(HostConnectionClosed));
+
+    /// <summary>Asura couldn’t finish working with the files.</summary>
+    public static string HostFailed => Catalog.Get(nameof(HostFailed));
+
+    /// <summary>The files changed while Asura was working with them.</summary>
+    public static string HostFilesChanged => Catalog.Get(nameof(HostFilesChanged));
+
+    /// <summary>Asura can’t open that location on this connection.</summary>
+    public static string HostInvalidLocation => Catalog.Get(nameof(HostInvalidLocation));
+
+    /// <summary>SSH host key changed</summary>
+    public static string HostKeyChangedTitle => Catalog.Get(nameof(HostKeyChangedTitle));
+
+    /// <summary>{detail} Asura couldn’t check the server’s host key. {reason}</summary>
+    public static string HostKeyCheckFailed(string detail, string reason) => Catalog.Format(nameof(HostKeyCheckFailed), MessageArgument.Of(detail), MessageArgument.Of(reason));
+
+    /// <summary>The host key wasn’t trusted because the review was canceled.</summary>
+    public static string HostKeyReviewCanceled => Catalog.Get(nameof(HostKeyReviewCanceled));
+
+    /// <summary>SSH host-key review</summary>
+    public static string HostKeyReviewTitle => Catalog.Get(nameof(HostKeyReviewTitle));
+
+    /// <summary>Asura can't trust the host key until the provider's settings are complete. Check each value, then try again.</summary>
+    public static string HostKeyTrustRefused => Catalog.Get(nameof(HostKeyTrustRefused));
+
+    /// <summary>Host key trusted</summary>
+    public static string HostKeyTrusted => Catalog.Get(nameof(HostKeyTrusted));
+
+    /// <summary>The server’s host key is trusted. Testing the file location again…</summary>
+    public static string HostKeyTrustedDetail => Catalog.Get(nameof(HostKeyTrustedDetail));
+
+    /// <summary>Unknown SSH host key</summary>
+    public static string HostKeyUnknownTitle => Catalog.Get(nameof(HostKeyUnknownTitle));
+
+    /// <summary>Asura isn’t allowed to change these files right now.</summary>
+    public static string HostNotAllowed => Catalog.Get(nameof(HostNotAllowed));
+
+    /// <summary>The file operation didn’t finish in time.</summary>
+    public static string HostTimedOut => Catalog.Get(nameof(HostTimedOut));
+
+    /// <summary>Asura couldn't open the image. Try again.</summary>
+    public static string ImageOpenFailed => Catalog.Get(nameof(ImageOpenFailed));
+
+    /// <summary>Image previews aren't available for this location.</summary>
+    public static string ImagePreviewUnavailable => Catalog.Get(nameof(ImagePreviewUnavailable));
+
+    /// <summary>Asura couldn't show this image. It may be damaged or in a format Asura doesn't support.</summary>
+    public static string ImageUnreadable => Catalog.Get(nameof(ImageUnreadable));
+
+    /// <summary>Destination already exists</summary>
+    public static string IssueAlreadyExists => Catalog.Get(nameof(IssueAlreadyExists));
+
+    /// <summary>Choose Skip, Replace, or Keep Both, then try again.</summary>
+    public static string IssueAlreadyExistsAction => Catalog.Get(nameof(IssueAlreadyExistsAction));
+
+    /// <summary>Authentication failed</summary>
+    public static string IssueAuthenticationFailed => Catalog.Get(nameof(IssueAuthenticationFailed));
+
+    /// <summary>Check how this connection signs in, then try again.</summary>
+    public static string IssueAuthenticationFailedAction => Catalog.Get(nameof(IssueAuthenticationFailedAction));
+
+    /// <summary>Try again when you're ready.</summary>
+    public static string IssueCanceledAction => Catalog.Get(nameof(IssueCanceledAction));
+
+    /// <summary>Item changed</summary>
+    public static string IssueChanged => Catalog.Get(nameof(IssueChanged));
+
+    /// <summary>Refresh, then try again.</summary>
+    public static string IssueChangedAction => Catalog.Get(nameof(IssueChangedAction));
+
+    /// <summary>File location unavailable</summary>
+    public static string IssueConfiguration => Catalog.Get(nameof(IssueConfiguration));
+
+    /// <summary>Choose a file location, or set one up in Settings.</summary>
+    public static string IssueConfigurationAction => Catalog.Get(nameof(IssueConfigurationAction));
+
+    /// <summary>File conflict</summary>
+    public static string IssueConflict => Catalog.Get(nameof(IssueConflict));
+
+    /// <summary>Refresh, then choose whether to replace, rename, or skip.</summary>
+    public static string IssueConflictAction => Catalog.Get(nameof(IssueConflictAction));
+
+    /// <summary>Folder isn't empty</summary>
+    public static string IssueFolderNotEmpty => Catalog.Get(nameof(IssueFolderNotEmpty));
+
+    /// <summary>Remove what's in the folder first, or choose a recursive delete that removes its contents too.</summary>
+    public static string IssueFolderNotEmptyAction => Catalog.Get(nameof(IssueFolderNotEmptyAction));
+
+    /// <summary>File is in use</summary>
+    public static string IssueInUse => Catalog.Get(nameof(IssueInUse));
+
+    /// <summary>Quit the app or stop the process that's using the item, then try again.</summary>
+    public static string IssueInUseAction => Catalog.Get(nameof(IssueInUseAction));
+
+    /// <summary>Location not available</summary>
+    public static string IssueInvalidLocation => Catalog.Get(nameof(IssueInvalidLocation));
+
+    /// <summary>Check the path, or go up to the enclosing folder and choose the item there.</summary>
+    public static string IssueInvalidLocationAction => Catalog.Get(nameof(IssueInvalidLocationAction));
+
+    /// <summary>Name not allowed</summary>
+    public static string IssueInvalidName => Catalog.Get(nameof(IssueInvalidName));
+
+    /// <summary>Choose a shorter name without slashes or characters this location doesn't accept.</summary>
+    public static string IssueInvalidNameAction => Catalog.Get(nameof(IssueInvalidNameAction));
+
+    /// <summary>Item not found</summary>
+    public static string IssueNotFound => Catalog.Get(nameof(IssueNotFound));
+
+    /// <summary>It may have been moved or deleted. Refresh to see what's in the folder now.</summary>
+    public static string IssueNotFoundAction => Catalog.Get(nameof(IssueNotFoundAction));
+
+    /// <summary>Connection offline</summary>
+    public static string IssueOffline => Catalog.Get(nameof(IssueOffline));
+
+    /// <summary>Check the connection, then try again.</summary>
+    public static string IssueOfflineAction => Catalog.Get(nameof(IssueOfflineAction));
+
+    /// <summary>Outside this connection</summary>
+    public static string IssueOutsideRoot => Catalog.Get(nameof(IssueOutsideRoot));
+
+    /// <summary>Choose a location inside the connection's root folder, or edit the connection's root.</summary>
+    public static string IssueOutsideRootAction => Catalog.Get(nameof(IssueOutsideRootAction));
+
+    /// <summary>Not finished</summary>
+    public static string IssuePartial => Catalog.Get(nameof(IssuePartial));
+
+    /// <summary>Try again, then check the destination before you continue.</summary>
+    public static string IssuePartialAction => Catalog.Get(nameof(IssuePartialAction));
+
+    /// <summary>Permission denied</summary>
+    public static string IssuePermissionDenied => Catalog.Get(nameof(IssuePermissionDenied));
+
+    /// <summary>Check the item's permissions, or choose another location.</summary>
+    public static string IssuePermissionDeniedAction => Catalog.Get(nameof(IssuePermissionDeniedAction));
+
+    /// <summary>Storage limit reached</summary>
+    public static string IssueQuotaExceeded => Catalog.Get(nameof(IssueQuotaExceeded));
+
+    /// <summary>Free up space, or choose another destination.</summary>
+    public static string IssueQuotaExceededAction => Catalog.Get(nameof(IssueQuotaExceededAction));
+
+    /// <summary>Too large</summary>
+    public static string IssueTooLarge => Catalog.Get(nameof(IssueTooLarge));
+
+    /// <summary>Choose fewer or smaller items, then try again.</summary>
+    public static string IssueTooLargeAction => Catalog.Get(nameof(IssueTooLargeAction));
+
+    /// <summary>Trust required</summary>
+    public static string IssueTrustRequired => Catalog.Get(nameof(IssueTrustRequired));
+
+    /// <summary>Review the connection's certificate or host key, then try again.</summary>
+    public static string IssueTrustRequiredAction => Catalog.Get(nameof(IssueTrustRequiredAction));
+
+    /// <summary>Check the connection in Settings, then try again.</summary>
+    public static string IssueUnexpectedAction => Catalog.Get(nameof(IssueUnexpectedAction));
+
+    /// <summary>Try again. If it keeps failing, check the connection in Settings.</summary>
+    public static string IssueUnexpectedRetryAction => Catalog.Get(nameof(IssueUnexpectedRetryAction));
+
+    /// <summary>File location not found</summary>
+    public static string IssueUnknownProfile => Catalog.Get(nameof(IssueUnknownProfile));
+
+    /// <summary>Choose another file location, or set one up in Settings.</summary>
+    public static string IssueUnknownProfileAction => Catalog.Get(nameof(IssueUnknownProfileAction));
+
+    /// <summary>Not supported here</summary>
+    public static string IssueUnsupported => Catalog.Get(nameof(IssueUnsupported));
+
+    /// <summary>Try another action or location.</summary>
+    public static string IssueUnsupportedAction => Catalog.Get(nameof(IssueUnsupportedAction));
+
+    /// <summary>Check the file details</summary>
+    public static string IssueValidation => Catalog.Get(nameof(IssueValidation));
+
+    /// <summary>Correct the highlighted value, then try again.</summary>
+    public static string IssueValidationAction => Catalog.Get(nameof(IssueValidationAction));
+
+    /// <summary>The item is already in this destination.</summary>
+    public static string ItemAlreadyInDestination => Catalog.Get(nameof(ItemAlreadyInDestination));
+
     /// <summary>{count, plural, other {#+ items}}</summary>
     public static string ItemCountAtLeast(long count) => Catalog.Format(nameof(ItemCountAtLeast), MessageArgument.Of(count));
+
+    /// <summary>Files item count</summary>
+    public static string ItemCountName => Catalog.Get(nameof(ItemCountName));
+
+    /// <summary>{count, plural, one {# item loaded…} other {# items loaded…}}</summary>
+    public static string ItemsLoaded(long count) => Catalog.Format(nameof(ItemsLoaded), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, one {# item loaded} other {# items loaded}}</summary>
+    public static string ItemsLoadedSoFar(long count) => Catalog.Format(nameof(ItemsLoadedSoFar), MessageArgument.Of(count));
+
+    /// <summary>Alias</summary>
+    public static string KindAlias => Catalog.Get(nameof(KindAlias));
+
+    /// <summary>Layout</summary>
+    public static string LayoutLabel => Catalog.Get(nameof(LayoutLabel));
+
+    /// <summary>The file provider failed unexpectedly while listing this location.</summary>
+    public static string ListingFailed => Catalog.Get(nameof(ListingFailed));
+
+    /// <summary>Reading this location from the selected provider.</summary>
+    public static string LoadingFilesBody => Catalog.Get(nameof(LoadingFilesBody));
+
+    /// <summary>Loading files</summary>
+    public static string LoadingFilesHeading => Catalog.Get(nameof(LoadingFilesHeading));
+
+    /// <summary>Loading folder…</summary>
+    public static string LoadingFolder => Catalog.Get(nameof(LoadingFolder));
+
+    /// <summary>Files loading folder</summary>
+    public static string LoadingFolderName => Catalog.Get(nameof(LoadingFolderName));
+
+    /// <summary>Files loading</summary>
+    public static string LoadingName => Catalog.Get(nameof(LoadingName));
+
+    /// <summary>You don't have permission to do that with this item.</summary>
+    public static string LocalProviderAccessDenied => Catalog.Get(nameof(LocalProviderAccessDenied));
+
+    /// <summary>Atomic folder replacement is not supported.</summary>
+    public static string LocalProviderAtomicFolderReplace => Catalog.Get(nameof(LocalProviderAtomicFolderReplace));
+
+    /// <summary>The requested buffer exceeds the provider limit.</summary>
+    public static string LocalProviderBufferTooLarge => Catalog.Get(nameof(LocalProviderBufferTooLarge));
+
+    /// <summary>The file operation was canceled.</summary>
+    public static string LocalProviderCanceled => Catalog.Get(nameof(LocalProviderCanceled));
+
+    /// <summary>Couldn't change the permissions.</summary>
+    public static string LocalProviderChangePermissionsFailed => Catalog.Get(nameof(LocalProviderChangePermissionsFailed));
+
+    /// <summary>The list continuation token is invalid.</summary>
+    public static string LocalProviderContinuationInvalid => Catalog.Get(nameof(LocalProviderContinuationInvalid));
+
+    /// <summary>Couldn't create the folder.</summary>
+    public static string LocalProviderCreateFolderFailed => Catalog.Get(nameof(LocalProviderCreateFolderFailed));
+
+    /// <summary>Couldn't delete the item.</summary>
+    public static string LocalProviderDeleteFailed => Catalog.Get(nameof(LocalProviderDeleteFailed));
+
+    /// <summary>The destination already exists.</summary>
+    public static string LocalProviderDestinationExists => Catalog.Get(nameof(LocalProviderDestinationExists));
+
+    /// <summary>The destination does not exist.</summary>
+    public static string LocalProviderDestinationMissing => Catalog.Get(nameof(LocalProviderDestinationMissing));
+
+    /// <summary>The destination version cannot match because the destination does not exist.</summary>
+    public static string LocalProviderDestinationVersionMissing => Catalog.Get(nameof(LocalProviderDestinationVersionMissing));
+
+    /// <summary>The destination version is stale.</summary>
+    public static string LocalProviderDestinationVersionStale => Catalog.Get(nameof(LocalProviderDestinationVersionStale));
+
+    /// <summary>There isn't enough free space.</summary>
+    public static string LocalProviderDiskFull => Catalog.Get(nameof(LocalProviderDiskFull));
+
+    /// <summary>The folder no longer exists. It may have been moved or deleted.</summary>
+    public static string LocalProviderFolderGone => Catalog.Get(nameof(LocalProviderFolderGone));
+
+    /// <summary>The folder isn't empty.</summary>
+    public static string LocalProviderFolderNotEmpty => Catalog.Get(nameof(LocalProviderFolderNotEmpty));
+
+    /// <summary>A folder cannot replace a link or reparse point.</summary>
+    public static string LocalProviderFolderOverLink => Catalog.Get(nameof(LocalProviderFolderOverLink));
+
+    /// <summary>A folder cannot be replaced with a file.</summary>
+    public static string LocalProviderFolderReplaceFile => Catalog.Get(nameof(LocalProviderFolderReplaceFile));
+
+    /// <summary>Asura couldn't finish working with the item.</summary>
+    public static string LocalProviderIoFailed => Catalog.Get(nameof(LocalProviderIoFailed));
+
+    /// <summary>The item no longer exists. It may have been moved or deleted.</summary>
+    public static string LocalProviderItemGone => Catalog.Get(nameof(LocalProviderItemGone));
+
+    /// <summary>Following symbolic links or reparse points is not allowed by this provider.</summary>
+    public static string LocalProviderLinksNotFollowed => Catalog.Get(nameof(LocalProviderLinksNotFollowed));
+
+    /// <summary>Only folders can be listed.</summary>
+    public static string LocalProviderListFoldersOnly => Catalog.Get(nameof(LocalProviderListFoldersOnly));
+
+    /// <summary>The items were copied to the destination, but removing the originals was canceled. Delete the originals yourself if you no longer need them.</summary>
+    public static string LocalProviderMoveDeleteCanceled => Catalog.Get(nameof(LocalProviderMoveDeleteCanceled));
+
+    /// <summary>The items were copied to the destination, but you don't have permission to remove the originals.</summary>
+    public static string LocalProviderMoveDeleteDenied => Catalog.Get(nameof(LocalProviderMoveDeleteDenied));
+
+    /// <summary>The items were copied to the destination, but Asura couldn't remove the originals. Check that they aren't open in another app, then delete them.</summary>
+    public static string LocalProviderMoveDeleteFailed => Catalog.Get(nameof(LocalProviderMoveDeleteFailed));
+
+    /// <summary>An item with that name already exists.</summary>
+    public static string LocalProviderNameExists => Catalog.Get(nameof(LocalProviderNameExists));
+
+    /// <summary>An item that isn't a folder already exists at the destination.</summary>
+    public static string LocalProviderNonFolderExists => Catalog.Get(nameof(LocalProviderNonFolderExists));
+
+    /// <summary>Couldn't open the enclosing folder.</summary>
+    public static string LocalProviderOpenParentFailed => Catalog.Get(nameof(LocalProviderOpenParentFailed));
+
+    /// <summary>Couldn't open the location's root folder.</summary>
+    public static string LocalProviderOpenRootFailed => Catalog.Get(nameof(LocalProviderOpenRootFailed));
+
+    /// <summary>The location belongs to a different file-provider profile or authority.</summary>
+    public static string LocalProviderOtherProfile => Catalog.Get(nameof(LocalProviderOtherProfile));
+
+    /// <summary>The resolved location is outside the configured provider root.</summary>
+    public static string LocalProviderOutsideRoot => Catalog.Get(nameof(LocalProviderOutsideRoot));
+
+    /// <summary>The requested page size exceeds the provider limit.</summary>
+    public static string LocalProviderPageTooLarge => Catalog.Get(nameof(LocalProviderPageTooLarge));
+
+    /// <summary>The destination parent is not a folder.</summary>
+    public static string LocalProviderParentNotFolder => Catalog.Get(nameof(LocalProviderParentNotFolder));
+
+    /// <summary>The local file provider requires a hierarchical path location.</summary>
+    public static string LocalProviderPathRequired => Catalog.Get(nameof(LocalProviderPathRequired));
+
+    /// <summary>The path is too long. Use a shorter name or a folder nearer the top.</summary>
+    public static string LocalProviderPathTooLong => Catalog.Get(nameof(LocalProviderPathTooLong));
+
+    /// <summary>A local filesystem is described by its permission bits, not by a list of grants.</summary>
+    public static string LocalProviderPermissionBitsOnly => Catalog.Get(nameof(LocalProviderPermissionBitsOnly));
+
+    /// <summary>This account is not allowed to change this item's permissions.</summary>
+    public static string LocalProviderPermissionsDenied => Catalog.Get(nameof(LocalProviderPermissionsDenied));
+
+    /// <summary>The file system refused to read or change this item's permissions.</summary>
+    public static string LocalProviderPermissionsFailed => Catalog.Get(nameof(LocalProviderPermissionsFailed));
+
+    /// <summary>This item is no longer there.</summary>
+    public static string LocalProviderPermissionsItemGone => Catalog.Get(nameof(LocalProviderPermissionsItemGone));
+
+    /// <summary>This file system doesn't keep permissions.</summary>
+    public static string LocalProviderPermissionsUnsupported => Catalog.Get(nameof(LocalProviderPermissionsUnsupported));
+
+    /// <summary>A folder cannot be read as a file.</summary>
+    public static string LocalProviderReadFolder => Catalog.Get(nameof(LocalProviderReadFolder));
+
+    /// <summary>The requested read offset is beyond the end of the file.</summary>
+    public static string LocalProviderReadOffset => Catalog.Get(nameof(LocalProviderReadOffset));
+
+    /// <summary>Links and special files cannot be opened by this provider.</summary>
+    public static string LocalProviderReadSpecial => Catalog.Get(nameof(LocalProviderReadSpecial));
+
+    /// <summary>The requested read exceeds the provider's read or buffer limit.</summary>
+    public static string LocalProviderReadTooLarge => Catalog.Get(nameof(LocalProviderReadTooLarge));
+
+    /// <summary>A folder cannot be renamed into one of its descendants.</summary>
+    public static string LocalProviderRenameIntoDescendant => Catalog.Get(nameof(LocalProviderRenameIntoDescendant));
+
+    /// <summary>A rename cannot replace a link or reparse point.</summary>
+    public static string LocalProviderRenameOverLink => Catalog.Get(nameof(LocalProviderRenameOverLink));
+
+    /// <summary>The rename source and destination are the same location.</summary>
+    public static string LocalProviderRenameSame => Catalog.Get(nameof(LocalProviderRenameSame));
+
+    /// <summary>The provider root cannot be created or replaced.</summary>
+    public static string LocalProviderRootCreate => Catalog.Get(nameof(LocalProviderRootCreate));
+
+    /// <summary>The configured provider root cannot be deleted.</summary>
+    public static string LocalProviderRootDelete => Catalog.Get(nameof(LocalProviderRootDelete));
+
+    /// <summary>The provider root cannot be renamed or replaced.</summary>
+    public static string LocalProviderRootRename => Catalog.Get(nameof(LocalProviderRootRename));
+
+    /// <summary>The provider root cannot be replaced with a file.</summary>
+    public static string LocalProviderRootReplaceFile => Catalog.Get(nameof(LocalProviderRootReplaceFile));
+
+    /// <summary>The root folder of this location can't be changed.</summary>
+    public static string LocalProviderRootUnchangeable => Catalog.Get(nameof(LocalProviderRootUnchangeable));
+
+    /// <summary>Another app is using the item.</summary>
+    public static string LocalProviderSharingViolation => Catalog.Get(nameof(LocalProviderSharingViolation));
+
+    /// <summary>The source changed while it was being read.</summary>
+    public static string LocalProviderSourceChanged => Catalog.Get(nameof(LocalProviderSourceChanged));
+
+    /// <summary>The source ended before its declared content length.</summary>
+    public static string LocalProviderSourceEnded => Catalog.Get(nameof(LocalProviderSourceEnded));
+
+    /// <summary>A folder containing a link or reparse point cannot be transferred.</summary>
+    public static string LocalProviderTransferFolderWithLink => Catalog.Get(nameof(LocalProviderTransferFolderWithLink));
+
+    /// <summary>A folder cannot be transferred into one of its descendants.</summary>
+    public static string LocalProviderTransferIntoDescendant => Catalog.Get(nameof(LocalProviderTransferIntoDescendant));
+
+    /// <summary>A file transfer cannot replace a folder.</summary>
+    public static string LocalProviderTransferOverFolder => Catalog.Get(nameof(LocalProviderTransferOverFolder));
+
+    /// <summary>A transfer cannot replace a link or reparse point.</summary>
+    public static string LocalProviderTransferOverLink => Catalog.Get(nameof(LocalProviderTransferOverLink));
+
+    /// <summary>A transfer cannot move or replace the configured provider root.</summary>
+    public static string LocalProviderTransferRoot => Catalog.Get(nameof(LocalProviderTransferRoot));
+
+    /// <summary>The transfer source and destination are the same location.</summary>
+    public static string LocalProviderTransferSame => Catalog.Get(nameof(LocalProviderTransferSame));
+
+    /// <summary>The source changed size while it was being transferred.</summary>
+    public static string LocalProviderTransferSizeChanged => Catalog.Get(nameof(LocalProviderTransferSizeChanged));
+
+    /// <summary>The transfer source changed before the destination could be committed.</summary>
+    public static string LocalProviderTransferSourceChanged => Catalog.Get(nameof(LocalProviderTransferSourceChanged));
+
+    /// <summary>Links, reparse points, and special files cannot be transferred.</summary>
+    public static string LocalProviderTransferSpecial => Catalog.Get(nameof(LocalProviderTransferSpecial));
+
+    /// <summary>The requested location version is stale.</summary>
+    public static string LocalProviderVersionStale => Catalog.Get(nameof(LocalProviderVersionStale));
+
+    /// <summary>A versioned destination requires the same version-match precondition.</summary>
+    public static string LocalProviderVersionedDestination => Catalog.Get(nameof(LocalProviderVersionedDestination));
+
+    /// <summary>The location contains a name that is invalid on Windows.</summary>
+    public static string LocalProviderWindowsInvalidName => Catalog.Get(nameof(LocalProviderWindowsInvalidName));
+
+    /// <summary>A link or reparse point cannot be replaced through a write operation.</summary>
+    public static string LocalProviderWriteOverLink => Catalog.Get(nameof(LocalProviderWriteOverLink));
+
+    /// <summary>The destination is a special file that this provider cannot replace.</summary>
+    public static string LocalProviderWriteOverSpecial => Catalog.Get(nameof(LocalProviderWriteOverSpecial));
+
+    /// <summary>Local root is required.</summary>
+    public static string LocalRootRequired => Catalog.Get(nameof(LocalRootRequired));
+
+    /// <summary>File location connected</summary>
+    public static string LocationConnected => Catalog.Get(nameof(LocationConnected));
+
+    /// <summary>This location is empty</summary>
+    public static string LocationEmpty => Catalog.Get(nameof(LocationEmpty));
+
+    /// <summary>Locations for this provider can’t be typed. Choose a folder in the list instead.</summary>
+    public static string LocationNotTypeable => Catalog.Get(nameof(LocationNotTypeable));
+
+    /// <summary>Asura can’t open that location. A folder in it can’t be named “.” or “..” or contain a null character. Check the location, then try again.</summary>
+    public static string LocationRefused => Catalog.Get(nameof(LocationRefused));
+
+    /// <summary>Use Retry to read this location again.</summary>
+    public static string LocationUnavailableBody => Catalog.Get(nameof(LocationUnavailableBody));
+
+    /// <summary>Location unavailable</summary>
+    public static string LocationUnavailableHeading => Catalog.Get(nameof(LocationUnavailableHeading));
+
+    /// <summary>Location unavailable</summary>
+    public static string LocationUnavailableStatus => Catalog.Get(nameof(LocationUnavailableStatus));
+
+    /// <summary>Copy All Markdown</summary>
+    public static string MarkdownCopyAll => Catalog.Get(nameof(MarkdownCopyAll));
+
+    /// <summary>Markdown document, scroll to read all blocks</summary>
+    public static string MarkdownDocumentName => Catalog.Get(nameof(MarkdownDocumentName));
+
+    /// <summary>Large block shown as scrollable source. All text is retained.</summary>
+    public static string MarkdownLargeBlock => Catalog.Get(nameof(MarkdownLargeBlock));
+
+    /// <summary>Next Columns</summary>
+    public static string MarkdownNextColumns => Catalog.Get(nameof(MarkdownNextColumns));
+
+    /// <summary>Next Rows</summary>
+    public static string MarkdownNextRows => Catalog.Get(nameof(MarkdownNextRows));
+
+    /// <summary>Message shown as plain text</summary>
+    public static string MarkdownPlainTextName => Catalog.Get(nameof(MarkdownPlainTextName));
+
+    /// <summary>Previous Columns</summary>
+    public static string MarkdownPreviousColumns => Catalog.Get(nameof(MarkdownPreviousColumns));
+
+    /// <summary>Previous Rows</summary>
+    public static string MarkdownPreviousRows => Catalog.Get(nameof(MarkdownPreviousRows));
+
+    /// <summary>Rendering message…</summary>
+    public static string MarkdownRendering => Catalog.Get(nameof(MarkdownRendering));
+
+    /// <summary>Rendering Markdown message</summary>
+    public static string MarkdownRenderingName => Catalog.Get(nameof(MarkdownRenderingName));
+
+    /// <summary>Scroll horizontally to read every table column.</summary>
+    public static string MarkdownTableHelp => Catalog.Get(nameof(MarkdownTableHelp));
+
+    /// <summary>Scrollable Markdown table</summary>
+    public static string MarkdownTableName => Catalog.Get(nameof(MarkdownTableName));
+
+    /// <summary>Table rows {firstRow, number}–{lastRow, number} of {rowCount, number}; columns {firstColumn, number}–{lastColumn, number} of {columnCount, number}.</summary>
+    public static string MarkdownTableRange(long firstRow, long lastRow, long rowCount, long firstColumn, long lastColumn, long columnCount) => Catalog.Format(nameof(MarkdownTableRange), MessageArgument.Of(firstRow), MessageArgument.Of(lastRow), MessageArgument.Of(rowCount), MessageArgument.Of(firstColumn), MessageArgument.Of(lastColumn), MessageArgument.Of(columnCount));
+
+    /// <summary>Rendered Mermaid diagram</summary>
+    public static string MermaidDiagramName => Catalog.Get(nameof(MermaidDiagramName));
+
+    /// <summary>The provider failed unexpectedly while reading item metadata.</summary>
+    public static string MetadataFailed => Catalog.Get(nameof(MetadataFailed));
+
+    /// <summary>Missing credential</summary>
+    public static string MissingCredential => Catalog.Get(nameof(MissingCredential));
+
+    /// <summary>Missing · {reference}</summary>
+    public static string MissingReference(string reference) => Catalog.Format(nameof(MissingReference), MessageArgument.Of(reference));
+
+    /// <summary>More file actions</summary>
+    public static string MoreActionsTooltip => Catalog.Get(nameof(MoreActionsTooltip));
+
+    /// <summary>“{name}” couldn't be moved to the Trash because you don't have permission to change it.</summary>
+    public static string MoveToTrashDenied(string name) => Catalog.Format(nameof(MoveToTrashDenied), MessageArgument.Of(name));
+
+    /// <summary>“{name}” couldn't be moved to the Trash. Check that it isn't open in another app, then try again.</summary>
+    public static string MoveToTrashFailed(string name) => Catalog.Format(nameof(MoveToTrashFailed), MessageArgument.Of(name));
+
+    /// <summary>Check that you can change this folder, then try again.</summary>
+    public static string MoveToTrashFailedAction => Catalog.Get(nameof(MoveToTrashFailedAction));
+
+    /// <summary>Couldn’t move to the Trash</summary>
+    public static string MoveToTrashFailedTitle => Catalog.Get(nameof(MoveToTrashFailedTitle));
+
+    /// <summary>This Files panel must bind its exact saved startup location before navigating elsewhere.</summary>
+    public static string MustBindStartupLocation => Catalog.Get(nameof(MustBindStartupLocation));
+
+    /// <summary>That name can’t be used. A name can’t be “.” or “..” or contain “/” or a null character. Choose another name.</summary>
+    public static string NameRefused => Catalog.Get(nameof(NameRefused));
+
+    /// <summary>New File Connection</summary>
+    public static string NewConnectionTitle => Catalog.Get(nameof(NewConnectionTitle));
+
+    /// <summary>Create</summary>
+    public static string NewFolderButton => Catalog.Get(nameof(NewFolderButton));
+
+    /// <summary>New Folder</summary>
+    public static string NewFolderTitle => Catalog.Get(nameof(NewFolderTitle));
+
+    /// <summary>Next archive page</summary>
+    public static string NextArchivePageName => Catalog.Get(nameof(NextArchivePageName));
+
+    /// <summary>Next Page</summary>
+    public static string NextPage => Catalog.Get(nameof(NextPage));
+
+    /// <summary>Next page</summary>
+    public static string NextPageTooltip => Catalog.Get(nameof(NextPageTooltip));
+
+    /// <summary>Next PDF page</summary>
+    public static string NextPdfPageName => Catalog.Get(nameof(NextPdfPageName));
+
+    /// <summary>No hosted file-provider session is available for this panel.</summary>
+    public static string NoHostedSession => Catalog.Get(nameof(NoHostedSession));
+
+    /// <summary>No items</summary>
+    public static string NoItems => Catalog.Get(nameof(NoItems));
+
+    /// <summary>This session has no local provider to download into.</summary>
+    public static string NoLocalProviderForDownload => Catalog.Get(nameof(NoLocalProviderForDownload));
+
+    /// <summary>“{name}” is no longer in the Trash.</summary>
+    public static string NoLongerInTrash(string name) => Catalog.Format(nameof(NoLongerInTrash), MessageArgument.Of(name));
+
+    /// <summary>No files or folders match “{filter}”.</summary>
+    public static string NoMatchesForFilter(string filter) => Catalog.Format(nameof(NoMatchesForFilter), MessageArgument.Of(filter));
+
+    /// <summary>No matching items</summary>
+    public static string NoMatchingItems => Catalog.Get(nameof(NoMatchingItems));
+
+    /// <summary>No file providers configured</summary>
+    public static string NoProvidersConfigured => Catalog.Get(nameof(NoProvidersConfigured));
+
+    /// <summary>Files search has no results</summary>
+    public static string NoSearchResultsName => Catalog.Get(nameof(NoSearchResultsName));
+
+    /// <summary>No stored credential</summary>
+    public static string NoStoredCredential => Catalog.Get(nameof(NoStoredCredential));
+
+    /// <summary>Only regular files and folders can be transferred.</summary>
+    public static string OnlyRegularItemsTransfer => Catalog.Get(nameof(OnlyRegularItemsTransfer));
+
+    /// <summary>The file couldn’t be opened with its default app.</summary>
+    public static string OpenExternallyFailed => Catalog.Get(nameof(OpenExternallyFailed));
+
+    /// <summary>Open more file actions</summary>
+    public static string OpenMoreActionsName => Catalog.Get(nameof(OpenMoreActionsName));
+
+    /// <summary>Open file sort and view options</summary>
+    public static string OpenSortAndViewOptionsName => Catalog.Get(nameof(OpenSortAndViewOptionsName));
+
+    /// <summary>{detail} Open the referenced SSH connection to review its host key.</summary>
+    public static string OpenSshConnectionToReview(string detail) => Catalog.Format(nameof(OpenSshConnectionToReview), MessageArgument.Of(detail));
+
+    /// <summary>Opening the saved connection…</summary>
+    public static string OpeningSavedConnection => Catalog.Get(nameof(OpeningSavedConnection));
+
+    /// <summary>Files panel access required</summary>
+    public static string PanelAccessRequiredName => Catalog.Get(nameof(PanelAccessRequiredName));
+
+    /// <summary>Container root</summary>
+    public static string PanelClientContainerRoot => Catalog.Get(nameof(PanelClientContainerRoot));
+
+    /// <summary>This file is {size} bytes; opening it here is limited to {limit} bytes.</summary>
+    public static string PanelClientFileTooLargeToOpen(string size, string limit) => Catalog.Format(nameof(PanelClientFileTooLargeToOpen), MessageArgument.Of(size), MessageArgument.Of(limit));
+
+    /// <summary>Item</summary>
+    public static string PanelClientItem => Catalog.Get(nameof(PanelClientItem));
+
+    /// <summary>That file location no longer exists.</summary>
+    public static string PanelClientLocationGone => Catalog.Get(nameof(PanelClientLocationGone));
+
+    /// <summary>Asura can't open that location on this connection.</summary>
+    public static string PanelClientLocationUnavailable => Catalog.Get(nameof(PanelClientLocationUnavailable));
+
+    /// <summary>Asura lost its place in the folder's list of items.</summary>
+    public static string PanelClientLostPlace => Catalog.Get(nameof(PanelClientLostPlace));
+
+    /// <summary>Opening this file here is limited to {limit} bytes.</summary>
+    public static string PanelClientOpenLimit(string limit) => Catalog.Format(nameof(PanelClientOpenLimit), MessageArgument.Of(limit));
+
+    /// <summary>The requested page size exceeds this provider's limit.</summary>
+    public static string PanelClientPageTooLarge => Catalog.Get(nameof(PanelClientPageTooLarge));
+
+    /// <summary>The file could not be kept in the preview cache.</summary>
+    public static string PanelClientPreviewCacheFailed => Catalog.Get(nameof(PanelClientPreviewCacheFailed));
+
+    /// <summary>The preview is larger than this location allows.</summary>
+    public static string PanelClientPreviewTooLarge => Catalog.Get(nameof(PanelClientPreviewTooLarge));
+
+    /// <summary>The location returned a preview Asura couldn't confirm.</summary>
+    public static string PanelClientPreviewUnconfirmed => Catalog.Get(nameof(PanelClientPreviewUnconfirmed));
+
+    /// <summary>An item can be renamed only within its own location.</summary>
+    public static string PanelClientRenameSameLocation => Catalog.Get(nameof(PanelClientRenameSameLocation));
+
+    /// <summary>Asura couldn't tell which version of the item to change.</summary>
+    public static string PanelClientVersionUnknown => Catalog.Get(nameof(PanelClientVersionUnknown));
+
+    /// <summary>Files panel contents</summary>
+    public static string PanelContentsName => Catalog.Get(nameof(PanelContentsName));
+
+    /// <summary>Files panel empty location</summary>
+    public static string PanelEmptyLocationName => Catalog.Get(nameof(PanelEmptyLocationName));
+
+    /// <summary>Files panel loading</summary>
+    public static string PanelLoadingName => Catalog.Get(nameof(PanelLoadingName));
+
+    /// <summary>Files panel search has no results</summary>
+    public static string PanelNoSearchResultsName => Catalog.Get(nameof(PanelNoSearchResultsName));
+
+    /// <summary>Files panel recoverable error</summary>
+    public static string PanelRecoverableErrorName => Catalog.Get(nameof(PanelRecoverableErrorName));
+
+    /// <summary>The file panel session is closed.</summary>
+    public static string PanelSessionClosed => Catalog.Get(nameof(PanelSessionClosed));
+
+    /// <summary>The transfer does not belong to this file panel session.</summary>
+    public static string PanelSessionTransferNotOwned => Catalog.Get(nameof(PanelSessionTransferNotOwned));
+
+    /// <summary>Files panel unavailable</summary>
+    public static string PanelUnavailableName => Catalog.Get(nameof(PanelUnavailableName));
+
+    /// <summary>Files panel location unsupported</summary>
+    public static string PanelUnsupportedName => Catalog.Get(nameof(PanelUnsupportedName));
+
+    /// <summary>Parent folder</summary>
+    public static string ParentFolder => Catalog.Get(nameof(ParentFolder));
+
+    /// <summary>{parties} on {connection}</summary>
+    public static string PartiesOn(string parties, string connection) => Catalog.Format(nameof(PartiesOn), MessageArgument.Of(parties), MessageArgument.Of(connection));
+
+    /// <summary>Authenticated users</summary>
+    public static string PartyAuthenticatedUsers => Catalog.Get(nameof(PartyAuthenticatedUsers));
+
+    /// <summary>Everyone</summary>
+    public static string PartyEveryone => Catalog.Get(nameof(PartyEveryone));
+
+    /// <summary>Group</summary>
+    public static string PartyGroup => Catalog.Get(nameof(PartyGroup));
+
+    /// <summary>Log delivery</summary>
+    public static string PartyLogDelivery => Catalog.Get(nameof(PartyLogDelivery));
+
+    /// <summary>Owner</summary>
+    public static string PartyOwner => Catalog.Get(nameof(PartyOwner));
+
+    /// <summary>Copy or cut a file or folder first.</summary>
+    public static string PasteNothing => Catalog.Get(nameof(PasteNothing));
+
+    /// <summary>Asura couldn't open the PDF. Try again.</summary>
+    public static string PdfOpenFailed => Catalog.Get(nameof(PdfOpenFailed));
+
+    /// <summary>Asura couldn't show that page. Try another page.</summary>
+    public static string PdfPageFailed => Catalog.Get(nameof(PdfPageFailed));
+
+    /// <summary>Page {page, number} of {count, number}</summary>
+    public static string PdfPageStatus(long page, long count) => Catalog.Format(nameof(PdfPageStatus), MessageArgument.Of(page), MessageArgument.Of(count));
+
+    /// <summary>PDF previews aren't available in this version of Asura.</summary>
+    public static string PdfPreviewUnavailable => Catalog.Get(nameof(PdfPreviewUnavailable));
+
+    /// <summary>Asura couldn't open this PDF. It may be damaged or password-protected.</summary>
+    public static string PdfUnreadable => Catalog.Get(nameof(PdfUnreadable));
+
+    /// <summary>Permission bits</summary>
+    public static string PermissionBitsName => Catalog.Get(nameof(PermissionBitsName));
+
+    /// <summary>Permission bits on {connection}</summary>
+    public static string PermissionBitsOn(string connection) => Catalog.Format(nameof(PermissionBitsOn), MessageArgument.Of(connection));
+
+    /// <summary>Permissions for “{name}”</summary>
+    public static string PermissionsTitle(string name) => Catalog.Format(nameof(PermissionsTitle), MessageArgument.Of(name));
+
+    /// <summary>Preparing preview</summary>
+    public static string PreparingPreviewName => Catalog.Get(nameof(PreparingPreviewName));
+
+    /// <summary>Preparing file provider</summary>
+    public static string PreparingProvider => Catalog.Get(nameof(PreparingProvider));
+
+    /// <summary>Press Space to preview</summary>
+    public static string PressSpaceToPreview => Catalog.Get(nameof(PressSpaceToPreview));
+
+    /// <summary>{size} on disk right now.</summary>
+    public static string PreviewCacheOnDisk(string size) => Catalog.Format(nameof(PreviewCacheOnDisk), MessageArgument.Of(size));
+
+    /// <summary>Preview will download this file to a temporary location.</summary>
+    public static string PreviewDownloadFile => Catalog.Get(nameof(PreviewDownloadFile));
+
+    /// <summary>Preview will download {size} to a temporary location.</summary>
+    public static string PreviewDownloadSize(string size) => Catalog.Format(nameof(PreviewDownloadSize), MessageArgument.Of(size));
+
+    /// <summary>Preview failed unexpectedly.</summary>
+    public static string PreviewFailed => Catalog.Get(nameof(PreviewFailed));
+
+    /// <summary>Preview hidden</summary>
+    public static string PreviewHidden => Catalog.Get(nameof(PreviewHidden));
+
+    /// <summary>Show preview or hex</summary>
+    public static string PreviewOrHexName => Catalog.Get(nameof(PreviewOrHexName));
+
+    /// <summary>Show preview or {label}</summary>
+    public static string PreviewOrOtherName(string label) => Catalog.Format(nameof(PreviewOrOtherName), MessageArgument.Of(label));
+
+    /// <summary>Show preview or source</summary>
+    public static string PreviewOrSourceName => Catalog.Get(nameof(PreviewOrSourceName));
+
+    /// <summary>Preview</summary>
+    public static string PreviewSegment => Catalog.Get(nameof(PreviewSegment));
+
+    /// <summary>Hex</summary>
+    public static string PreviewSegmentHex => Catalog.Get(nameof(PreviewSegmentHex));
+
+    /// <summary>Source</summary>
+    public static string PreviewSegmentSource => Catalog.Get(nameof(PreviewSegmentSource));
+
+    /// <summary>Column {number, number}</summary>
+    public static string PreviewTableColumn(long number) => Catalog.Format(nameof(PreviewTableColumn), MessageArgument.Of(number));
+
+    /// <summary>Rows</summary>
+    public static string PreviewTableRowsName => Catalog.Get(nameof(PreviewTableRowsName));
+
+    /// <summary>Preview</summary>
+    public static string PreviewTitle => Catalog.Get(nameof(PreviewTitle));
+
+    /// <summary>Preview visible</summary>
+    public static string PreviewVisible => Catalog.Get(nameof(PreviewVisible));
+
+    /// <summary>Previews aren’t cached.</summary>
+    public static string PreviewsNotCached => Catalog.Get(nameof(PreviewsNotCached));
+
+    /// <summary>Previous archive page</summary>
+    public static string PreviousArchivePageName => Catalog.Get(nameof(PreviousArchivePageName));
+
+    /// <summary>Previous Page</summary>
+    public static string PreviousPage => Catalog.Get(nameof(PreviousPage));
+
+    /// <summary>Previous page</summary>
+    public static string PreviousPageTooltip => Catalog.Get(nameof(PreviousPageTooltip));
+
+    /// <summary>Previous PDF page</summary>
+    public static string PreviousPdfPageName => Catalog.Get(nameof(PreviousPdfPageName));
+
+    /// <summary>Full control</summary>
+    public static string PrivilegeFullControl => Catalog.Get(nameof(PrivilegeFullControl));
+
+    /// <summary>No access</summary>
+    public static string PrivilegeNone => Catalog.Get(nameof(PrivilegeNone));
+
+    /// <summary>What {name} is allowed</summary>
+    public static string PrivilegeOfParty(string name) => Catalog.Format(nameof(PrivilegeOfParty), MessageArgument.Of(name));
+
+    /// <summary>Read only</summary>
+    public static string PrivilegeReadOnly => Catalog.Get(nameof(PrivilegeReadOnly));
+
+    /// <summary>Read &amp; Write</summary>
+    public static string PrivilegeReadWrite => Catalog.Get(nameof(PrivilegeReadWrite));
+
+    /// <summary>Write only</summary>
+    public static string PrivilegeWriteOnly => Catalog.Get(nameof(PrivilegeWriteOnly));
+
+    /// <summary>This connection does not describe who can read or change its files.</summary>
+    public static string ProviderAccessControlUnsupported => Catalog.Get(nameof(ProviderAccessControlUnsupported));
+
+    /// <summary>The provider credential must contain valid UTF-8 text.</summary>
+    public static string ProviderConfigCredentialEncoding => Catalog.Get(nameof(ProviderConfigCredentialEncoding));
+
+    /// <summary>Asura couldn't read the provider's credential from {store}. Check that it is unlocked, then try again.</summary>
+    public static string ProviderConfigCredentialReadFailed(string store) => Catalog.Format(nameof(ProviderConfigCredentialReadFailed), MessageArgument.Of(store));
+
+    /// <summary>The FTP data-connection mode is invalid.</summary>
+    public static string ProviderConfigFtpDataMode => Catalog.Get(nameof(ProviderConfigFtpDataMode));
+
+    /// <summary>The FTP transport-security mode is invalid.</summary>
+    public static string ProviderConfigFtpSecurity => Catalog.Get(nameof(ProviderConfigFtpSecurity));
+
+    /// <summary>The file-provider kind is not supported.</summary>
+    public static string ProviderConfigKindUnsupported => Catalog.Get(nameof(ProviderConfigKindUnsupported));
+
+    /// <summary>The local provider root must be an absolute path.</summary>
+    public static string ProviderConfigLocalRootAbsolute => Catalog.Get(nameof(ProviderConfigLocalRootAbsolute));
+
+    /// <summary>The S3 credential is missing ''{property}''.</summary>
+    public static string ProviderConfigS3CredentialMissing(string property) => Catalog.Format(nameof(ProviderConfigS3CredentialMissing), MessageArgument.Of(property));
+
+    /// <summary>The S3 credential must be a JSON object containing accessKeyId and secretAccessKey.</summary>
+    public static string ProviderConfigS3CredentialShape => Catalog.Get(nameof(ProviderConfigS3CredentialShape));
+
+    /// <summary>An S3 initial prefix cannot contain empty hierarchical segments.</summary>
+    public static string ProviderConfigS3PrefixEmptySegment => Catalog.Get(nameof(ProviderConfigS3PrefixEmptySegment));
+
+    /// <summary>An S3 initial prefix cannot start with '/'; exact leading-slash keys are not hierarchical browser roots.</summary>
+    public static string ProviderConfigS3PrefixSlash => Catalog.Get(nameof(ProviderConfigS3PrefixSlash));
+
+    /// <summary>The SFTP provider references an unavailable or non-SSH connection profile.</summary>
+    public static string ProviderConfigSftpConnection => Catalog.Get(nameof(ProviderConfigSftpConnection));
+
+    /// <summary>The SMB authentication mode is invalid.</summary>
+    public static string ProviderConfigSmbAuthentication => Catalog.Get(nameof(ProviderConfigSmbAuthentication));
+
+    /// <summary>The provider operation was canceled.</summary>
+    public static string ProviderDeferredCanceled => Catalog.Get(nameof(ProviderDeferredCanceled));
+
+    /// <summary>The provider could not be initialized. Review its endpoint and credentials.</summary>
+    public static string ProviderDeferredInitFailed => Catalog.Get(nameof(ProviderDeferredInitFailed));
+
+    /// <summary>The provider could not be initialized or reached.</summary>
+    public static string ProviderDeferredUnreachable => Catalog.Get(nameof(ProviderDeferredUnreachable));
+
+    /// <summary>Provider name is required.</summary>
+    public static string ProviderNameRequired => Catalog.Get(nameof(ProviderNameRequired));
+
+    /// <summary>The selected file-provider profile no longer exists.</summary>
+    public static string ProviderProfileMissing => Catalog.Get(nameof(ProviderProfileMissing));
+
+    /// <summary>The file provider repeated a continuation token.</summary>
+    public static string ProviderRepeatedToken => Catalog.Get(nameof(ProviderRepeatedToken));
+
+    /// <summary>FTP credentials and file contents are transmitted without TLS.</summary>
+    public static string ProviderRuntimeFtpPlaintext => Catalog.Get(nameof(ProviderRuntimeFtpPlaintext));
+
+    /// <summary>The profile ID 'builtin.files.home' is reserved for the built-in Home provider.</summary>
+    public static string ProviderRuntimeIdReserved => Catalog.Get(nameof(ProviderRuntimeIdReserved));
+
+    /// <summary>Asura couldn't open this file location. Check its settings, then try again.</summary>
+    public static string ProviderRuntimeOpenFailed => Catalog.Get(nameof(ProviderRuntimeOpenFailed));
+
+    /// <summary>Asura couldn't reload the saved file locations, so it's still using the ones it loaded before.</summary>
+    public static string ProviderRuntimeReloadFailed => Catalog.Get(nameof(ProviderRuntimeReloadFailed));
+
+    /// <summary>Asura doesn't have permission to open the location's root folder. Check its permissions, or choose another folder.</summary>
+    public static string ProviderRuntimeRootDenied => Catalog.Get(nameof(ProviderRuntimeRootDenied));
+
+    /// <summary>The location's root folder doesn't exist. Choose another folder in Settings.</summary>
+    public static string ProviderRuntimeRootMissing => Catalog.Get(nameof(ProviderRuntimeRootMissing));
+
+    /// <summary>The S3 root prefix selects the initial browser location; bucket-level access is governed by the credential policy.</summary>
+    public static string ProviderRuntimeS3Prefix => Catalog.Get(nameof(ProviderRuntimeS3Prefix));
+
+    /// <summary>Some of this file location's settings aren't complete or aren't valid. Check them, then try again.</summary>
+    public static string ProviderRuntimeSettingsInvalid => Catalog.Get(nameof(ProviderRuntimeSettingsInvalid));
+
+    /// <summary>The test was canceled.</summary>
+    public static string ProviderRuntimeTestCanceled => Catalog.Get(nameof(ProviderRuntimeTestCanceled));
+
+    /// <summary>Connected to {location} and listed its configured root.</summary>
+    public static string ProviderRuntimeTestSucceeded(string location) => Catalog.Format(nameof(ProviderRuntimeTestSucceeded), MessageArgument.Of(location));
+
+    /// <summary>Asura couldn't reach this file location. Check its address and sign-in details, then test again.</summary>
+    public static string ProviderRuntimeUnreachable => Catalog.Get(nameof(ProviderRuntimeUnreachable));
+
+    /// <summary>The provider test was canceled.</summary>
+    public static string ProviderTestCanceled => Catalog.Get(nameof(ProviderTestCanceled));
+
+    /// <summary>Asura couldn't finish testing the file provider. Try again.</summary>
+    public static string ProviderTestFailed => Catalog.Get(nameof(ProviderTestFailed));
+
+    /// <summary>You can save without testing.</summary>
+    public static string ProviderTestHint => Catalog.Get(nameof(ProviderTestHint));
+
+    /// <summary>Asura can't test the file provider with these settings. Check each value, then test again.</summary>
+    public static string ProviderTestRefused => Catalog.Get(nameof(ProviderTestRefused));
+
+    /// <summary>Use Put Back in the Trash, or move the item back by hand.</summary>
+    public static string PutBackByHandAction => Catalog.Get(nameof(PutBackByHandAction));
+
+    /// <summary>“{name}” couldn't be put back because you don't have permission to change the folder it came from. Check the folder's permissions, then choose Undo again.</summary>
+    public static string PutBackDenied(string name) => Catalog.Format(nameof(PutBackDenied), MessageArgument.Of(name));
+
+    /// <summary>“{name}” couldn't be put back from the Trash. Choose Undo again, or open the Trash and put it back from there.</summary>
+    public static string PutBackFailed(string name) => Catalog.Format(nameof(PutBackFailed), MessageArgument.Of(name));
+
+    /// <summary>Couldn’t put back from the Trash</summary>
+    public static string PutBackFailedTitle => Catalog.Get(nameof(PutBackFailedTitle));
+
+    /// <summary>“{name}” couldn't be put back because an item with that name is already in the folder it came from. Rename or move that item, then choose Undo again.</summary>
+    public static string PutBackNameTaken(string name) => Catalog.Format(nameof(PutBackNameTaken), MessageArgument.Of(name));
+
+    /// <summary>“{name}” couldn't be put back because it's no longer in the Trash. Refresh the folder to see whether it's already back.</summary>
+    public static string PutBackNotInTrash(string name) => Catalog.Format(nameof(PutBackNotInTrash), MessageArgument.Of(name));
+
+    /// <summary>Choose Undo again to put back the rest, or use Put Back in the Trash.</summary>
+    public static string PutBackRestAction => Catalog.Get(nameof(PutBackRestAction));
+
+    /// <summary>Queue Transfer</summary>
+    public static string QueueTransfer => Catalog.Get(nameof(QueueTransfer));
+
+    /// <summary>Reading preview…</summary>
+    public static string ReadingPreviewHeading => Catalog.Get(nameof(ReadingPreviewHeading));
+
+    /// <summary>Refresh files</summary>
+    public static string RefreshFilesName => Catalog.Get(nameof(RefreshFilesName));
+
+    /// <summary>Refresh location</summary>
+    public static string RefreshLocationTooltip => Catalog.Get(nameof(RefreshLocationTooltip));
+
+    /// <summary>Previews of database files on other computers aren't available in this version of Asura.</summary>
+    public static string RemoteDatabasePreviewUnavailable => Catalog.Get(nameof(RemoteDatabasePreviewUnavailable));
+
+    /// <summary>The requested buffer exceeds the provider limit of {limit} bytes.</summary>
+    public static string RemoteProviderBufferLimit(string limit) => Catalog.Format(nameof(RemoteProviderBufferLimit), MessageArgument.Of(limit));
+
+    /// <summary>The {protocol} operation was canceled.</summary>
+    public static string RemoteProviderCanceled(string protocol) => Catalog.Format(nameof(RemoteProviderCanceled), MessageArgument.Of(protocol));
+
+    /// <summary>The remote server did not expose the committed file.</summary>
+    public static string RemoteProviderCommittedFileMissing => Catalog.Get(nameof(RemoteProviderCommittedFileMissing));
+
+    /// <summary>A remote path component is a symbolic link.</summary>
+    public static string RemoteProviderComponentLink => Catalog.Get(nameof(RemoteProviderComponentLink));
+
+    /// <summary>A remote path component was not found.</summary>
+    public static string RemoteProviderComponentMissing => Catalog.Get(nameof(RemoteProviderComponentMissing));
+
+    /// <summary>A remote path component is not a folder.</summary>
+    public static string RemoteProviderComponentNotFolder => Catalog.Get(nameof(RemoteProviderComponentNotFolder));
+
+    /// <summary>The {protocol} continuation token is invalid for this folder.</summary>
+    public static string RemoteProviderContinuationInvalid(string protocol) => Catalog.Format(nameof(RemoteProviderContinuationInvalid), MessageArgument.Of(protocol));
+
+    /// <summary>Symbolic links cannot be copied through the file-provider boundary.</summary>
+    public static string RemoteProviderCopyLink => Catalog.Get(nameof(RemoteProviderCopyLink));
+
+    /// <summary>Special remote entries cannot be copied through the file-provider boundary.</summary>
+    public static string RemoteProviderCopySpecial => Catalog.Get(nameof(RemoteProviderCopySpecial));
+
+    /// <summary>The remote server did not expose the created folder.</summary>
+    public static string RemoteProviderCreatedFolderMissing => Catalog.Get(nameof(RemoteProviderCreatedFolderMissing));
+
+    /// <summary>Symbolic-link deletion is not supported by this provider.</summary>
+    public static string RemoteProviderDeleteLink => Catalog.Get(nameof(RemoteProviderDeleteLink));
+
+    /// <summary>Special remote entry deletion is not supported by this provider.</summary>
+    public static string RemoteProviderDeleteSpecial => Catalog.Get(nameof(RemoteProviderDeleteSpecial));
+
+    /// <summary>The remote destination already exists.</summary>
+    public static string RemoteProviderDestinationExists => Catalog.Get(nameof(RemoteProviderDestinationExists));
+
+    /// <summary>The destination is a folder.</summary>
+    public static string RemoteProviderDestinationFolder => Catalog.Get(nameof(RemoteProviderDestinationFolder));
+
+    /// <summary>The remote destination does not exist.</summary>
+    public static string RemoteProviderDestinationMissing => Catalog.Get(nameof(RemoteProviderDestinationMissing));
+
+    /// <summary>The destination stream is not writable.</summary>
+    public static string RemoteProviderDestinationNotWritable => Catalog.Get(nameof(RemoteProviderDestinationNotWritable));
+
+    /// <summary>The remote destination version is stale.</summary>
+    public static string RemoteProviderDestinationVersionStale => Catalog.Get(nameof(RemoteProviderDestinationVersionStale));
+
+    /// <summary>The remote entry was not found.</summary>
+    public static string RemoteProviderEntryNotFound => Catalog.Get(nameof(RemoteProviderEntryNotFound));
+
+    /// <summary>The remote file changed or ended during the bounded read.</summary>
+    public static string RemoteProviderFileChanged => Catalog.Get(nameof(RemoteProviderFileChanged));
+
+    /// <summary>The remote file was not found.</summary>
+    public static string RemoteProviderFileNotFound => Catalog.Get(nameof(RemoteProviderFileNotFound));
+
+    /// <summary>The remote filesystem root is a symbolic link.</summary>
+    public static string RemoteProviderFilesystemRootLink => Catalog.Get(nameof(RemoteProviderFilesystemRootLink));
+
+    /// <summary>The remote filesystem root was not found.</summary>
+    public static string RemoteProviderFilesystemRootMissing => Catalog.Get(nameof(RemoteProviderFilesystemRootMissing));
+
+    /// <summary>The remote filesystem root is not a folder.</summary>
+    public static string RemoteProviderFilesystemRootNotFolder => Catalog.Get(nameof(RemoteProviderFilesystemRootNotFolder));
+
+    /// <summary>The remote folder is not empty.</summary>
+    public static string RemoteProviderFolderNotEmpty => Catalog.Get(nameof(RemoteProviderFolderNotEmpty));
+
+    /// <summary>The remote folder was not found.</summary>
+    public static string RemoteProviderFolderNotFound => Catalog.Get(nameof(RemoteProviderFolderNotFound));
+
+    /// <summary>Folder transfer is not supported by this provider.</summary>
+    public static string RemoteProviderFolderTransfer => Catalog.Get(nameof(RemoteProviderFolderTransfer));
+
+    /// <summary>The {protocol} server returned an invalid metadata revision.</summary>
+    public static string RemoteProviderInvalidRevision(string protocol) => Catalog.Format(nameof(RemoteProviderInvalidRevision), MessageArgument.Of(protocol));
+
+    /// <summary>The remote location is a folder.</summary>
+    public static string RemoteProviderLocationIsFolder => Catalog.Get(nameof(RemoteProviderLocationIsFolder));
+
+    /// <summary>The destination committed, but deleting the remote source was canceled.</summary>
+    public static string RemoteProviderMoveDeleteCanceled => Catalog.Get(nameof(RemoteProviderMoveDeleteCanceled));
+
+    /// <summary>The destination committed, but the remote source could not be deleted.</summary>
+    public static string RemoteProviderMoveDeleteFailed => Catalog.Get(nameof(RemoteProviderMoveDeleteFailed));
+
+    /// <summary>The {protocol} server did not report a bounded file size.</summary>
+    public static string RemoteProviderNoFileSize(string protocol) => Catalog.Format(nameof(RemoteProviderNoFileSize), MessageArgument.Of(protocol));
+
+    /// <summary>The {protocol} server did not report permissions for this item.</summary>
+    public static string RemoteProviderNoPermissions(string protocol) => Catalog.Format(nameof(RemoteProviderNoPermissions), MessageArgument.Of(protocol));
+
+    /// <summary>The {protocol} server did not report a bounded source size.</summary>
+    public static string RemoteProviderNoSourceSize(string protocol) => Catalog.Format(nameof(RemoteProviderNoSourceSize), MessageArgument.Of(protocol));
+
+    /// <summary>An item that isn't a folder already exists at the destination.</summary>
+    public static string RemoteProviderNonFolderExists => Catalog.Get(nameof(RemoteProviderNonFolderExists));
+
+    /// <summary>The remote location is not a folder.</summary>
+    public static string RemoteProviderNotFolder => Catalog.Get(nameof(RemoteProviderNotFolder));
+
+    /// <summary>The requested offset is beyond the remote file.</summary>
+    public static string RemoteProviderOffsetBeyondEnd => Catalog.Get(nameof(RemoteProviderOffsetBeyondEnd));
+
+    /// <summary>The location does not belong to this {protocol} provider.</summary>
+    public static string RemoteProviderOtherLocation(string protocol) => Catalog.Format(nameof(RemoteProviderOtherLocation), MessageArgument.Of(protocol));
+
+    /// <summary>The requested {protocol} list page is too large.</summary>
+    public static string RemoteProviderPageTooLarge(string protocol) => Catalog.Format(nameof(RemoteProviderPageTooLarge), MessageArgument.Of(protocol));
+
+    /// <summary>A {protocol} filesystem is described by its permission bits, not by a list of grants.</summary>
+    public static string RemoteProviderPermissionBitsOnly(string protocol) => Catalog.Format(nameof(RemoteProviderPermissionBitsOnly), MessageArgument.Of(protocol));
+
+    /// <summary>Symbolic links cannot be read through the file-provider boundary.</summary>
+    public static string RemoteProviderReadLink => Catalog.Get(nameof(RemoteProviderReadLink));
+
+    /// <summary>Special remote entries cannot be read through the file-provider boundary.</summary>
+    public static string RemoteProviderReadSpecial => Catalog.Get(nameof(RemoteProviderReadSpecial));
+
+    /// <summary>The requested read exceeds the provider's bounded-read limit.</summary>
+    public static string RemoteProviderReadTooLarge => Catalog.Get(nameof(RemoteProviderReadTooLarge));
+
+    /// <summary>Recursive deletion stopped at a symbolic link.</summary>
+    public static string RemoteProviderRecursiveLink => Catalog.Get(nameof(RemoteProviderRecursiveLink));
+
+    /// <summary>Recursive deletion stopped at a special remote entry.</summary>
+    public static string RemoteProviderRecursiveSpecial => Catalog.Get(nameof(RemoteProviderRecursiveSpecial));
+
+    /// <summary>The remote server returned an unsafe recursive-delete name.</summary>
+    public static string RemoteProviderRecursiveUnsafeName => Catalog.Get(nameof(RemoteProviderRecursiveUnsafeName));
+
+    /// <summary>A remote entry cannot be renamed into its own descendant.</summary>
+    public static string RemoteProviderRenameIntoDescendant => Catalog.Get(nameof(RemoteProviderRenameIntoDescendant));
+
+    /// <summary>A symbolic link cannot be renamed through this provider.</summary>
+    public static string RemoteProviderRenameLink => Catalog.Get(nameof(RemoteProviderRenameLink));
+
+    /// <summary>A remote folder cannot be replaced by rename.</summary>
+    public static string RemoteProviderRenameOverFolder => Catalog.Get(nameof(RemoteProviderRenameOverFolder));
+
+    /// <summary>A symbolic link cannot be replaced by rename.</summary>
+    public static string RemoteProviderRenameOverLink => Catalog.Get(nameof(RemoteProviderRenameOverLink));
+
+    /// <summary>A special remote entry cannot be replaced by rename.</summary>
+    public static string RemoteProviderRenameOverSpecial => Catalog.Get(nameof(RemoteProviderRenameOverSpecial));
+
+    /// <summary>The remote rename source and destination may identify the same entry.</summary>
+    public static string RemoteProviderRenameSame => Catalog.Get(nameof(RemoteProviderRenameSame));
+
+    /// <summary>A special remote entry cannot be renamed through this provider.</summary>
+    public static string RemoteProviderRenameSpecial => Catalog.Get(nameof(RemoteProviderRenameSpecial));
+
+    /// <summary>The remote server did not expose the renamed entry.</summary>
+    public static string RemoteProviderRenamedEntryMissing => Catalog.Get(nameof(RemoteProviderRenamedEntryMissing));
+
+    /// <summary>The configured remote root cannot be created or replaced.</summary>
+    public static string RemoteProviderRootCreate => Catalog.Get(nameof(RemoteProviderRootCreate));
+
+    /// <summary>The configured remote root cannot be deleted.</summary>
+    public static string RemoteProviderRootDelete => Catalog.Get(nameof(RemoteProviderRootDelete));
+
+    /// <summary>The configured remote root was not found.</summary>
+    public static string RemoteProviderRootMissing => Catalog.Get(nameof(RemoteProviderRootMissing));
+
+    /// <summary>The configured remote root cannot be renamed or replaced.</summary>
+    public static string RemoteProviderRootRename => Catalog.Get(nameof(RemoteProviderRootRename));
+
+    /// <summary>The configured remote root cannot be replaced with a file.</summary>
+    public static string RemoteProviderRootReplaceFile => Catalog.Get(nameof(RemoteProviderRootReplaceFile));
+
+    /// <summary>The remote folder exceeds the bounded snapshot limit of {entries} entries or {bytes} UTF-8 name bytes.</summary>
+    public static string RemoteProviderSnapshotLimit(string entries, string bytes) => Catalog.Format(nameof(RemoteProviderSnapshotLimit), MessageArgument.Of(entries), MessageArgument.Of(bytes));
+
+    /// <summary>The remote source changed before the destination could be committed.</summary>
+    public static string RemoteProviderSourceChanged => Catalog.Get(nameof(RemoteProviderSourceChanged));
+
+    /// <summary>The remote source was not found.</summary>
+    public static string RemoteProviderSourceNotFound => Catalog.Get(nameof(RemoteProviderSourceNotFound));
+
+    /// <summary>The source stream is not readable.</summary>
+    public static string RemoteProviderSourceNotReadable => Catalog.Get(nameof(RemoteProviderSourceNotReadable));
+
+    /// <summary>The {protocol} stream ended before the declared byte count.</summary>
+    public static string RemoteProviderStreamEnded(string protocol) => Catalog.Format(nameof(RemoteProviderStreamEnded), MessageArgument.Of(protocol));
+
+    /// <summary>A symbolic link cannot be replaced by transfer.</summary>
+    public static string RemoteProviderTransferOverLink => Catalog.Get(nameof(RemoteProviderTransferOverLink));
+
+    /// <summary>A symbolic link cannot be replaced by a transfer.</summary>
+    public static string RemoteProviderTransferOverLinkStream => Catalog.Get(nameof(RemoteProviderTransferOverLinkStream));
+
+    /// <summary>A special remote entry cannot be replaced by transfer.</summary>
+    public static string RemoteProviderTransferOverSpecial => Catalog.Get(nameof(RemoteProviderTransferOverSpecial));
+
+    /// <summary>A special remote entry cannot be replaced by a transfer.</summary>
+    public static string RemoteProviderTransferOverSpecialStream => Catalog.Get(nameof(RemoteProviderTransferOverSpecialStream));
+
+    /// <summary>The configured remote root cannot be transferred or replaced.</summary>
+    public static string RemoteProviderTransferRoot => Catalog.Get(nameof(RemoteProviderTransferRoot));
+
+    /// <summary>The remote transfer source and destination must be different paths.</summary>
+    public static string RemoteProviderTransferSame => Catalog.Get(nameof(RemoteProviderTransferSame));
+
+    /// <summary>The {protocol} transport failed.</summary>
+    public static string RemoteProviderTransportFailed(string protocol) => Catalog.Format(nameof(RemoteProviderTransportFailed), MessageArgument.Of(protocol));
+
+    /// <summary>The {protocol} server returned an unrepresentable file name.</summary>
+    public static string RemoteProviderUnrepresentableName(string protocol) => Catalog.Format(nameof(RemoteProviderUnrepresentableName), MessageArgument.Of(protocol));
+
+    /// <summary>The {protocol} server returned an unsafe file name.</summary>
+    public static string RemoteProviderUnsafeName(string protocol) => Catalog.Format(nameof(RemoteProviderUnsafeName), MessageArgument.Of(protocol));
+
+    /// <summary>The path contains a name unsupported by this {protocol} provider.</summary>
+    public static string RemoteProviderUnsupportedName(string protocol) => Catalog.Format(nameof(RemoteProviderUnsupportedName), MessageArgument.Of(protocol));
+
+    /// <summary>The remote location version is stale.</summary>
+    public static string RemoteProviderVersionStale => Catalog.Get(nameof(RemoteProviderVersionStale));
+
+    /// <summary>A versioned destination requires the same version-match precondition.</summary>
+    public static string RemoteProviderVersionedDestination => Catalog.Get(nameof(RemoteProviderVersionedDestination));
+
+    /// <summary>A symbolic link cannot be replaced through a write.</summary>
+    public static string RemoteProviderWriteOverLink => Catalog.Get(nameof(RemoteProviderWriteOverLink));
+
+    /// <summary>A special remote entry cannot be replaced through a write.</summary>
+    public static string RemoteProviderWriteOverSpecial => Catalog.Get(nameof(RemoteProviderWriteOverSpecial));
+
+    /// <summary>Remote root is required.</summary>
+    public static string RemoteRootRequired => Catalog.Get(nameof(RemoteRootRequired));
+
+    /// <summary>{service, select, s3 {The S3 service didn't accept this location or request.} other {The WebDAV server didn't accept this location or request.}}</summary>
+    public static string RemoteServiceBadRequest(string service) => Catalog.Format(nameof(RemoteServiceBadRequest), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service is busy and asked Asura to wait.} other {The WebDAV server is busy and asked Asura to wait.}}</summary>
+    public static string RemoteServiceBusy(string service) => Catalog.Format(nameof(RemoteServiceBusy), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The connection to the S3 service closed before the transfer finished.} other {The connection to the WebDAV server closed before the transfer finished.}}</summary>
+    public static string RemoteServiceClosedEarly(string service) => Catalog.Format(nameof(RemoteServiceClosedEarly), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service couldn't make the change because something else changed at the same time, or a parent folder is missing.} other {The WebDAV server couldn't make the change because something else changed at the same time, or a parent folder is missing.}}</summary>
+    public static string RemoteServiceConflict(string service) => Catalog.Format(nameof(RemoteServiceConflict), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service couldn't complete the request.} other {The WebDAV server couldn't complete the request.}}</summary>
+    public static string RemoteServiceFailed(string service) => Catalog.Format(nameof(RemoteServiceFailed), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service doesn't allow this action for this account.} other {The WebDAV server doesn't allow this action for this account.}}</summary>
+    public static string RemoteServiceForbidden(string service) => Catalog.Format(nameof(RemoteServiceForbidden), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The connection to the S3 service was interrupted.} other {The connection to the WebDAV server was interrupted.}}</summary>
+    public static string RemoteServiceInterrupted(string service) => Catalog.Format(nameof(RemoteServiceInterrupted), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The item changed on the S3 service after Asura last read it.} other {The item changed on the WebDAV server after Asura last read it.}}</summary>
+    public static string RemoteServiceItemChanged(string service) => Catalog.Format(nameof(RemoteServiceItemChanged), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The item isn't on the S3 service anymore.} other {The item isn't on the WebDAV server anymore.}}</summary>
+    public static string RemoteServiceItemGone(string service) => Catalog.Format(nameof(RemoteServiceItemGone), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The item is locked on the S3 service.} other {The item is locked on the WebDAV server.}}</summary>
+    public static string RemoteServiceItemLocked(string service) => Catalog.Format(nameof(RemoteServiceItemLocked), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {An item with that name already exists on the S3 service.} other {An item with that name already exists on the WebDAV server.}}</summary>
+    public static string RemoteServiceNameExists(string service) => Catalog.Format(nameof(RemoteServiceNameExists), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service finished only part of the change.} other {The WebDAV server finished only part of the change.}}</summary>
+    public static string RemoteServicePartial(string service) => Catalog.Format(nameof(RemoteServicePartial), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service couldn't return that part of the file.} other {The WebDAV server couldn't return that part of the file.}}</summary>
+    public static string RemoteServiceRangeUnavailable(string service) => Catalog.Format(nameof(RemoteServiceRangeUnavailable), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service had a problem and couldn't complete the request.} other {The WebDAV server had a problem and couldn't complete the request.}}</summary>
+    public static string RemoteServiceServerError(string service) => Catalog.Format(nameof(RemoteServiceServerError), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service didn't accept the sign-in details.} other {The WebDAV server didn't accept the sign-in details.}}</summary>
+    public static string RemoteServiceSignInRejected(string service) => Catalog.Format(nameof(RemoteServiceSignInRejected), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service is out of storage space.} other {The WebDAV server is out of storage space.}}</summary>
+    public static string RemoteServiceStorageFull(string service) => Catalog.Format(nameof(RemoteServiceStorageFull), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service didn't respond in time.} other {The WebDAV server didn't respond in time.}}</summary>
+    public static string RemoteServiceTimedOut(string service) => Catalog.Format(nameof(RemoteServiceTimedOut), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {Asura couldn't reach the S3 service.} other {Asura couldn't reach the WebDAV server.}}</summary>
+    public static string RemoteServiceUnreachable(string service) => Catalog.Format(nameof(RemoteServiceUnreachable), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service sent a reply Asura couldn't read.} other {The WebDAV server sent a reply Asura couldn't read.}}</summary>
+    public static string RemoteServiceUnreadableReply(string service) => Catalog.Format(nameof(RemoteServiceUnreadableReply), MessageArgument.Of(service));
+
+    /// <summary>{service, select, s3 {The S3 service doesn't support this action.} other {The WebDAV server doesn't support this action.}}</summary>
+    public static string RemoteServiceUnsupported(string service) => Catalog.Format(nameof(RemoteServiceUnsupported), MessageArgument.Of(service));
+
+    /// <summary>Rename Item</summary>
+    public static string RenameTitle => Catalog.Get(nameof(RenameTitle));
+
+    /// <summary>Replace Trusted Key…</summary>
+    public static string ReplaceTrustedKey => Catalog.Get(nameof(ReplaceTrustedKey));
+
+    /// <summary>Replacing the exact reviewed host key…</summary>
+    public static string ReplacingHostKey => Catalog.Get(nameof(ReplacingHostKey));
+
+    /// <summary>Resize file name and size columns</summary>
+    public static string ResizeNameSizeColumnsName => Catalog.Get(nameof(ResizeNameSizeColumnsName));
+
+    /// <summary>Resize file preview</summary>
+    public static string ResizePreviewName => Catalog.Get(nameof(ResizePreviewName));
+
+    /// <summary>Resize file size and modified columns</summary>
+    public static string ResizeSizeModifiedColumnsName => Catalog.Get(nameof(ResizeSizeModifiedColumnsName));
+
+    /// <summary>An item named “{name}” is already in that folder.</summary>
+    public static string RestoreNameTaken(string name) => Catalog.Format(nameof(RestoreNameTaken), MessageArgument.Of(name));
 
     /// <summary>{count, plural, one {# result} other {# results}}</summary>
     public static string ResultCount(long count) => Catalog.Format(nameof(ResultCount), MessageArgument.Of(count));
@@ -52,14 +1951,512 @@ public static partial class FilesText
     /// <summary>{count, plural, other {#+ results}}</summary>
     public static string ResultCountAtLeast(long count) => Catalog.Format(nameof(ResultCountAtLeast), MessageArgument.Of(count));
 
+    /// <summary>Retry reading this location</summary>
+    public static string RetryLocationName => Catalog.Get(nameof(RetryLocationName));
+
+    /// <summary>The S3 bucket root is not an object.</summary>
+    public static string S3ProviderBucketRoot => Catalog.Get(nameof(S3ProviderBucketRoot));
+
+    /// <summary>The S3 operation was canceled.</summary>
+    public static string S3ProviderCanceled => Catalog.Get(nameof(S3ProviderCanceled));
+
+    /// <summary>The S3 continuation token is invalid for this prefix.</summary>
+    public static string S3ProviderContinuationInvalid => Catalog.Get(nameof(S3ProviderContinuationInvalid));
+
+    /// <summary>The S3 copy source and destination are the same object key.</summary>
+    public static string S3ProviderCopySame => Catalog.Get(nameof(S3ProviderCopySame));
+
+    /// <summary>The S3 object exists but the delete required it not to exist.</summary>
+    public static string S3ProviderDeleteExists => Catalog.Get(nameof(S3ProviderDeleteExists));
+
+    /// <summary>An object store is described by who is granted what, not by permission bits.</summary>
+    public static string S3ProviderGrantsOnly => Catalog.Get(nameof(S3ProviderGrantsOnly));
+
+    /// <summary>The S3 service returned an invalid or missing ETag.</summary>
+    public static string S3ProviderInvalidETag => Catalog.Get(nameof(S3ProviderInvalidETag));
+
+    /// <summary>An S3 object key must be valid Unicode text with an exact UTF-8 representation.</summary>
+    public static string S3ProviderKeyEncoding => Catalog.Get(nameof(S3ProviderKeyEncoding));
+
+    /// <summary>An S3 object key must contain between 1 and 1,024 UTF-8 bytes.</summary>
+    public static string S3ProviderKeyLength => Catalog.Get(nameof(S3ProviderKeyLength));
+
+    /// <summary>An exact S3 object key is not a navigable prefix.</summary>
+    public static string S3ProviderKeyNotPrefix => Catalog.Get(nameof(S3ProviderKeyNotPrefix));
+
+    /// <summary>S3 buckets don't support creating folders.</summary>
+    public static string S3ProviderNoFolders => Catalog.Get(nameof(S3ProviderNoFolders));
+
+    /// <summary>S3 move is not claimed because copy-then-delete can commit only one side.</summary>
+    public static string S3ProviderNoMove => Catalog.Get(nameof(S3ProviderNoMove));
+
+    /// <summary>S3 prefix copies are not supported by the object transfer contract.</summary>
+    public static string S3ProviderNoPrefixCopy => Catalog.Get(nameof(S3ProviderNoPrefixCopy));
+
+    /// <summary>Deleting an S3 prefix would require an unbounded multi-object operation.</summary>
+    public static string S3ProviderNoPrefixDelete => Catalog.Get(nameof(S3ProviderNoPrefixDelete));
+
+    /// <summary>Portable S3 rename semantics are not available across S3-compatible services.</summary>
+    public static string S3ProviderNoRename => Catalog.Get(nameof(S3ProviderNoRename));
+
+    /// <summary>The S3 object changed before its requested range was read.</summary>
+    public static string S3ProviderObjectChanged => Catalog.Get(nameof(S3ProviderObjectChanged));
+
+    /// <summary>The location belongs to another S3 profile or bucket authority.</summary>
+    public static string S3ProviderOtherLocation => Catalog.Get(nameof(S3ProviderOtherLocation));
+
+    /// <summary>The requested S3 list page is too large.</summary>
+    public static string S3ProviderPageTooLarge => Catalog.Get(nameof(S3ProviderPageTooLarge));
+
+    /// <summary>The S3 prefix does not contain any objects.</summary>
+    public static string S3ProviderPrefixEmpty => Catalog.Get(nameof(S3ProviderPrefixEmpty));
+
+    /// <summary>The S3 prefix location version is invalid.</summary>
+    public static string S3ProviderPrefixVersionInvalid => Catalog.Get(nameof(S3ProviderPrefixVersionInvalid));
+
+    /// <summary>The S3 range response ended before all declared bytes were received.</summary>
+    public static string S3ProviderRangeEnded => Catalog.Get(nameof(S3ProviderRangeEnded));
+
+    /// <summary>The requested read offset is beyond the end of the S3 object.</summary>
+    public static string S3ProviderReadOffset => Catalog.Get(nameof(S3ProviderReadOffset));
+
+    /// <summary>An S3 prefix cannot be read as an object.</summary>
+    public static string S3ProviderReadPrefix => Catalog.Get(nameof(S3ProviderReadPrefix));
+
+    /// <summary>The requested read exceeds the provider's bounded-read limit.</summary>
+    public static string S3ProviderReadTooLarge => Catalog.Get(nameof(S3ProviderReadTooLarge));
+
+    /// <summary>The S3 service repeated a continuation token while listing this prefix.</summary>
+    public static string S3ProviderRepeatedToken => Catalog.Get(nameof(S3ProviderRepeatedToken));
+
+    /// <summary>The S3 service didn't accept the request because the item is too large or the request goes past a service limit.</summary>
+    public static string S3ProviderTooLarge => Catalog.Get(nameof(S3ProviderTooLarge));
+
+    /// <summary>The S3 service returned more entries than requested.</summary>
+    public static string S3ProviderTooManyEntries => Catalog.Get(nameof(S3ProviderTooManyEntries));
+
+    /// <summary>The S3 service truncated a list response without a continuation token.</summary>
+    public static string S3ProviderTruncatedList => Catalog.Get(nameof(S3ProviderTruncatedList));
+
+    /// <summary>The S3 transport did not consume the declared object content.</summary>
+    public static string S3ProviderUploadIncomplete => Catalog.Get(nameof(S3ProviderUploadIncomplete));
+
+    /// <summary>The requested S3 object version is stale.</summary>
+    public static string S3ProviderVersionStale => Catalog.Get(nameof(S3ProviderVersionStale));
+
+    /// <summary>This panel's file provider isn't available right now.</summary>
+    public static string SavedProviderNotAvailableNow => Catalog.Get(nameof(SavedProviderNotAvailableNow));
+
+    /// <summary>Saved file provider unavailable</summary>
+    public static string SavedProviderUnavailable => Catalog.Get(nameof(SavedProviderUnavailable));
+
+    /// <summary>This panel's file provider isn't available. Choose another file provider for the saved screen in Settings, or check the file provider's settings.</summary>
+    public static string SavedProviderUnavailableDetail => Catalog.Get(nameof(SavedProviderUnavailableDetail));
+
+    /// <summary>Saved startup location invalid</summary>
+    public static string SavedStartupLocationInvalid => Catalog.Get(nameof(SavedStartupLocationInvalid));
+
+    /// <summary>This panel's starting folder doesn't exist on its file provider. Choose another starting folder for the saved screen in Settings, then open it again.</summary>
+    public static string SavedStartupLocationInvalidDetail => Catalog.Get(nameof(SavedStartupLocationInvalidDetail));
+
+    /// <summary>The file provider failed unexpectedly while searching this location.</summary>
+    public static string SearchFailed => Catalog.Get(nameof(SearchFailed));
+
+    /// <summary>Search this location</summary>
+    public static string SearchLocationName => Catalog.Get(nameof(SearchLocationName));
+
     /// <summary>{count, plural, one {# search result} other {# search results}}</summary>
     public static string SearchResultCount(long count) => Catalog.Format(nameof(SearchResultCount), MessageArgument.Of(count));
+
+    /// <summary>{count, plural, one {# search result found…} other {# search results found…}}</summary>
+    public static string SearchResultsFound(long count) => Catalog.Format(nameof(SearchResultsFound), MessageArgument.Of(count));
+
+    /// <summary>Search</summary>
+    public static string SearchWatermark => Catalog.Get(nameof(SearchWatermark));
+
+    /// <summary>Select a file to preview it.</summary>
+    public static string SelectFileToPreview => Catalog.Get(nameof(SelectFileToPreview));
+
+    /// <summary>Select a file or folder to download.</summary>
+    public static string SelectItemToDownload => Catalog.Get(nameof(SelectItemToDownload));
+
+    /// <summary>The selected file no longer exists. Choose it again.</summary>
+    public static string SelectedFileGone => Catalog.Get(nameof(SelectedFileGone));
+
+    /// <summary>The selection includes an item outside this computer's files.</summary>
+    public static string SelectionOutsideComputer => Catalog.Get(nameof(SelectionOutsideComputer));
+
+    /// <summary>Service URI must be an absolute URI.</summary>
+    public static string ServiceUriAbsolute => Catalog.Get(nameof(ServiceUriAbsolute));
+
+    /// <summary>Service URI is required.</summary>
+    public static string ServiceUriRequired => Catalog.Get(nameof(ServiceUriRequired));
+
+    /// <summary>SSH connection {connection} · {root}</summary>
+    public static string SftpEndpoint(string connection, string root) => Catalog.Format(nameof(SftpEndpoint), MessageArgument.Of(connection), MessageArgument.Of(root));
+
+    /// <summary>The SFTP adapter failed.</summary>
+    public static string SftpSessionAdapterFailed => Catalog.Get(nameof(SftpSessionAdapterFailed));
+
+    /// <summary>SFTP authentication failed.</summary>
+    public static string SftpSessionAuthenticationFailed => Catalog.Get(nameof(SftpSessionAuthenticationFailed));
+
+    /// <summary>The SFTP connection failed.</summary>
+    public static string SftpSessionConnectionFailed => Catalog.Get(nameof(SftpSessionConnectionFailed));
+
+    /// <summary>The SFTP credential could not be resolved.</summary>
+    public static string SftpSessionCredentialUnresolved => Catalog.Get(nameof(SftpSessionCredentialUnresolved));
+
+    /// <summary>The SFTP server denied the operation.</summary>
+    public static string SftpSessionDenied => Catalog.Get(nameof(SftpSessionDenied));
+
+    /// <summary>The SFTP server host key changed. Review the SFTP provider before reconnecting.</summary>
+    public static string SftpSessionHostKeyChanged => Catalog.Get(nameof(SftpSessionHostKeyChanged));
+
+    /// <summary>The trusted SSH host-key store is unavailable or malformed.</summary>
+    public static string SftpSessionHostKeyStoreInvalid => Catalog.Get(nameof(SftpSessionHostKeyStoreInvalid));
+
+    /// <summary>The SFTP server host key is not trusted. Review the SFTP provider before reconnecting.</summary>
+    public static string SftpSessionHostKeyUntrusted => Catalog.Get(nameof(SftpSessionHostKeyUntrusted));
+
+    /// <summary>That item is a folder.</summary>
+    public static string SftpSessionIsFolder => Catalog.Get(nameof(SftpSessionIsFolder));
+
+    /// <summary>The SFTP network connection failed.</summary>
+    public static string SftpSessionNetworkFailed => Catalog.Get(nameof(SftpSessionNetworkFailed));
+
+    /// <summary>No SSH identity is available to the shared connection transport.</summary>
+    public static string SftpSessionNoIdentity => Catalog.Get(nameof(SftpSessionNoIdentity));
+
+    /// <summary>That item isn't a folder.</summary>
+    public static string SftpSessionNotFolder => Catalog.Get(nameof(SftpSessionNotFolder));
+
+    /// <summary>The SFTP path was not found.</summary>
+    public static string SftpSessionPathNotFound => Catalog.Get(nameof(SftpSessionPathNotFound));
+
+    /// <summary>The SFTP server rejected the operation.</summary>
+    public static string SftpSessionRejected => Catalog.Get(nameof(SftpSessionRejected));
+
+    /// <summary>The SFTP stream failed.</summary>
+    public static string SftpSessionStreamFailed => Catalog.Get(nameof(SftpSessionStreamFailed));
+
+    /// <summary>The SFTP operation timed out.</summary>
+    public static string SftpSessionTimedOut => Catalog.Get(nameof(SftpSessionTimedOut));
+
+    /// <summary>The folder has too many items for Asura to check.</summary>
+    public static string SftpSessionTooManyItems => Catalog.Get(nameof(SftpSessionTooManyItems));
+
+    /// <summary>The SFTP server does not support the operation.</summary>
+    public static string SftpSessionUnsupported => Catalog.Get(nameof(SftpSessionUnsupported));
+
+    /// <summary>The SSH profile requires an explicit username for SFTP.</summary>
+    public static string SftpSessionUsernameRequired => Catalog.Get(nameof(SftpSessionUsernameRequired));
+
+    /// <summary>Show hidden files</summary>
+    public static string ShowHiddenFiles => Catalog.Get(nameof(ShowHiddenFiles));
+
+    /// <summary>{shown, number} of {total}</summary>
+    public static string ShownOfTotal(long shown, string total) => Catalog.Format(nameof(ShownOfTotal), MessageArgument.Of(shown), MessageArgument.Of(total));
+
+    /// <summary>SMB server is required.</summary>
+    public static string SmbServerRequired => Catalog.Get(nameof(SmbServerRequired));
+
+    /// <summary>The SMB adapter failed.</summary>
+    public static string SmbSessionAdapterFailed => Catalog.Get(nameof(SmbSessionAdapterFailed));
+
+    /// <summary>The SMB server rejected authentication.</summary>
+    public static string SmbSessionAuthenticationRejected => Catalog.Get(nameof(SmbSessionAuthenticationRejected));
+
+    /// <summary>Asura couldn't get the sign-in details for this SMB connection.</summary>
+    public static string SmbSessionCredentialUnavailable => Catalog.Get(nameof(SmbSessionCredentialUnavailable));
+
+    /// <summary>The SMB server returned more bytes than requested.</summary>
+    public static string SmbSessionExtraBytes => Catalog.Get(nameof(SmbSessionExtraBytes));
+
+    /// <summary>The SMB server negotiated an invalid transfer size.</summary>
+    public static string SmbSessionInvalidTransferSize => Catalog.Get(nameof(SmbSessionInvalidTransferSize));
+
+    /// <summary>The SMB server reported an invalid write length.</summary>
+    public static string SmbSessionInvalidWriteLength => Catalog.Get(nameof(SmbSessionInvalidWriteLength));
+
+    /// <summary>The SMB network connection failed.</summary>
+    public static string SmbSessionNetworkFailed => Catalog.Get(nameof(SmbSessionNetworkFailed));
+
+    /// <summary>The SMB adapter failed to open a session.</summary>
+    public static string SmbSessionOpenFailed => Catalog.Get(nameof(SmbSessionOpenFailed));
+
+    /// <summary>The SMB password must be stored as valid UTF-8 text.</summary>
+    public static string SmbSessionPasswordEncoding => Catalog.Get(nameof(SmbSessionPasswordEncoding));
+
+    /// <summary>The SMB path is invalid.</summary>
+    public static string SmbSessionPathInvalid => Catalog.Get(nameof(SmbSessionPathInvalid));
+
+    /// <summary>The SMB path exceeds the supported length.</summary>
+    public static string SmbSessionPathTooLong => Catalog.Get(nameof(SmbSessionPathTooLong));
+
+    /// <summary>The SMB transport failed.</summary>
+    public static string SmbSessionTransportFailed => Catalog.Get(nameof(SmbSessionTransportFailed));
+
+    /// <summary>The SMB connection is no longer available.</summary>
+    public static string SmbSessionUnavailable => Catalog.Get(nameof(SmbSessionUnavailable));
+
+    /// <summary>Asura couldn't reach the SMB server.</summary>
+    public static string SmbSessionUnreachable => Catalog.Get(nameof(SmbSessionUnreachable));
+
+    /// <summary>The SMB server returned an unsupported entry identity.</summary>
+    public static string SmbSessionUnsupportedIdentity => Catalog.Get(nameof(SmbSessionUnsupportedIdentity));
+
+    /// <summary>The SMB server returned unsupported metadata.</summary>
+    public static string SmbSessionUnsupportedMetadata => Catalog.Get(nameof(SmbSessionUnsupportedMetadata));
+
+    /// <summary>The SMB path contains a name unsupported by the portable provider boundary.</summary>
+    public static string SmbSessionUnsupportedName => Catalog.Get(nameof(SmbSessionUnsupportedName));
+
+    /// <summary>SMB share is required.</summary>
+    public static string SmbShareRequired => Catalog.Get(nameof(SmbShareRequired));
+
+    /// <summary>SMB username is required.</summary>
+    public static string SmbUsernameRequired => Catalog.Get(nameof(SmbUsernameRequired));
+
+    /// <summary>Sort and view options</summary>
+    public static string SortAndViewOptionsTooltip => Catalog.Get(nameof(SortAndViewOptionsTooltip));
+
+    /// <summary>Sort by</summary>
+    public static string SortByLabel => Catalog.Get(nameof(SortByLabel));
+
+    /// <summary>Sort files by modified date</summary>
+    public static string SortByModifiedName => Catalog.Get(nameof(SortByModifiedName));
+
+    /// <summary>Sort files by name</summary>
+    public static string SortByNameName => Catalog.Get(nameof(SortByNameName));
+
+    /// <summary>Sort files by size</summary>
+    public static string SortBySizeName => Catalog.Get(nameof(SortBySizeName));
+
+    /// <summary>File sort direction</summary>
+    public static string SortDirectionName => Catalog.Get(nameof(SortDirectionName));
+
+    /// <summary>File sort field</summary>
+    public static string SortFieldName => Catalog.Get(nameof(SortFieldName));
+
+    /// <summary>Order</summary>
+    public static string SortOrderLabel => Catalog.Get(nameof(SortOrderLabel));
+
+    /// <summary>Sorted ascending</summary>
+    public static string SortedAscending => Catalog.Get(nameof(SortedAscending));
+
+    /// <summary>Sorted descending</summary>
+    public static string SortedDescending => Catalog.Get(nameof(SortedDescending));
+
+    /// <summary>The system SSH agent is unavailable.</summary>
+    public static string SshAgentUnavailable => Catalog.Get(nameof(SshAgentUnavailable));
+
+    /// <summary>The shared connection transport could not authenticate this SSH connection.</summary>
+    public static string SshBridgeAuthenticationFailed => Catalog.Get(nameof(SshBridgeAuthenticationFailed));
+
+    /// <summary>The SSH server host key changed.</summary>
+    public static string SshBridgeHostKeyChanged => Catalog.Get(nameof(SshBridgeHostKeyChanged));
+
+    /// <summary>The SSH server host key is not trusted.</summary>
+    public static string SshBridgeHostKeyUntrusted => Catalog.Get(nameof(SshBridgeHostKeyUntrusted));
+
+    /// <summary>The shared SSH connection transport is unavailable.</summary>
+    public static string SshBridgeUnavailable => Catalog.Get(nameof(SshBridgeUnavailable));
+
+    /// <summary>The shared connection transport could not reach the SSH server.</summary>
+    public static string SshBridgeUnreachable => Catalog.Get(nameof(SshBridgeUnreachable));
+
+    /// <summary>Testing file location</summary>
+    public static string TestingLocation => Catalog.Get(nameof(TestingLocation));
+
+    /// <summary>Connecting and listing the starting folder…</summary>
+    public static string TestingLocationDetail => Catalog.Get(nameof(TestingLocationDetail));
+
+    /// <summary>Show or hide file preview</summary>
+    public static string TogglePreviewName => Catalog.Get(nameof(TogglePreviewName));
+
+    /// <summary>Show or hide preview</summary>
+    public static string TogglePreviewTooltip => Catalog.Get(nameof(TogglePreviewTooltip));
 
     /// <summary>{count, plural, =0 {No tracked files} one {# tracked file} other {# tracked files}}</summary>
     public static string TrackedFileCountOrNone(long count) => Catalog.Format(nameof(TrackedFileCountOrNone), MessageArgument.Of(count));
 
+    /// <summary>File Transfer Completed</summary>
+    public static string TransferCompletedNotification => Catalog.Get(nameof(TransferCompletedNotification));
+
+    /// <summary>When destination exists</summary>
+    public static string TransferConflictLabel => Catalog.Get(nameof(TransferConflictLabel));
+
     /// <summary>{count, plural, one {# transfer} other {# transfers}}</summary>
     public static string TransferCount(long count) => Catalog.Format(nameof(TransferCount), MessageArgument.Of(count));
+
+    /// <summary>Asura reads this as a location on the destination, never as part of a command.</summary>
+    public static string TransferDestinationLocationHint => Catalog.Get(nameof(TransferDestinationLocationHint));
+
+    /// <summary>Destination location</summary>
+    public static string TransferDestinationLocationLabel => Catalog.Get(nameof(TransferDestinationLocationLabel));
+
+    /// <summary>Destination provider</summary>
+    public static string TransferDestinationProviderLabel => Catalog.Get(nameof(TransferDestinationProviderLabel));
+
+    /// <summary>Review and manage file transfers.</summary>
+    public static string TransferDialogSubtitle => Catalog.Get(nameof(TransferDialogSubtitle));
+
+    /// <summary>Queue File Transfer</summary>
+    public static string TransferDialogTitle => Catalog.Get(nameof(TransferDialogTitle));
+
+    /// <summary>File transfer drop target</summary>
+    public static string TransferDropTargetName => Catalog.Get(nameof(TransferDropTargetName));
+
+    /// <summary>File Transfer Failed</summary>
+    public static string TransferFailedNotification => Catalog.Get(nameof(TransferFailedNotification));
+
+    /// <summary>Transfer in progress</summary>
+    public static string TransferInProgress => Catalog.Get(nameof(TransferInProgress));
+
+    /// <summary>Copy</summary>
+    public static string TransferOperationCopy => Catalog.Get(nameof(TransferOperationCopy));
+
+    /// <summary>Operation</summary>
+    public static string TransferOperationLabel => Catalog.Get(nameof(TransferOperationLabel));
+
+    /// <summary>Move</summary>
+    public static string TransferOperationMove => Catalog.Get(nameof(TransferOperationMove));
+
+    /// <summary>Transfer · {percent}</summary>
+    public static string TransferProgress(string percent) => Catalog.Format(nameof(TransferProgress), MessageArgument.Of(percent));
+
+    /// <summary>This transfer has already reached a terminal state.</summary>
+    public static string TransferQueueAlreadyFinished => Catalog.Get(nameof(TransferQueueAlreadyFinished));
+
+    /// <summary>The transfer was canceled.</summary>
+    public static string TransferQueueCanceled => Catalog.Get(nameof(TransferQueueCanceled));
+
+    /// <summary>The destination stream failed before the transfer completed.</summary>
+    public static string TransferQueueDestinationFailed => Catalog.Get(nameof(TransferQueueDestinationFailed));
+
+    /// <summary>The folder contains too many entries for one queued transfer.</summary>
+    public static string TransferQueueFolderTooLarge => Catalog.Get(nameof(TransferQueueFolderTooLarge));
+
+    /// <summary>Folder transfer requires listing and reading at the source, plus folder creation and streaming writes at the destination.</summary>
+    public static string TransferQueueFolderUnsupported => Catalog.Get(nameof(TransferQueueFolderUnsupported));
+
+    /// <summary>Asura can't transfer files between these two locations.</summary>
+    public static string TransferQueueIncompatible => Catalog.Get(nameof(TransferQueueIncompatible));
+
+    /// <summary>A folder cannot be transferred into one of its descendants.</summary>
+    public static string TransferQueueIntoDescendant => Catalog.Get(nameof(TransferQueueIntoDescendant));
+
+    /// <summary>No available keep-both name could be reserved.</summary>
+    public static string TransferQueueKeepBothExhausted => Catalog.Get(nameof(TransferQueueKeepBothExhausted));
+
+    /// <summary>This destination shape cannot generate a safe keep-both name.</summary>
+    public static string TransferQueueKeepBothUnavailable => Catalog.Get(nameof(TransferQueueKeepBothUnavailable));
+
+    /// <summary>A listed child does not expose a transferable name.</summary>
+    public static string TransferQueueNameless => Catalog.Get(nameof(TransferQueueNameless));
+
+    /// <summary>The requested transfer is no longer active.</summary>
+    public static string TransferQueueNoLongerActive => Catalog.Get(nameof(TransferQueueNoLongerActive));
+
+    /// <summary>The requested transfer is no longer in the queue.</summary>
+    public static string TransferQueueNotInQueue => Catalog.Get(nameof(TransferQueueNotInQueue));
+
+    /// <summary>Only failed or canceled transfers can be retried.</summary>
+    public static string TransferQueueNotRetryable => Catalog.Get(nameof(TransferQueueNotRetryable));
+
+    /// <summary>The file operation was canceled.</summary>
+    public static string TransferQueueOperationCanceled => Catalog.Get(nameof(TransferQueueOperationCanceled));
+
+    /// <summary>The source location didn't report the file's size, so Asura can't transfer it.</summary>
+    public static string TransferQueueSizeMissing => Catalog.Get(nameof(TransferQueueSizeMissing));
+
+    /// <summary>Between these locations, Asura can transfer only files whose size is known.</summary>
+    public static string TransferQueueSizeRequired => Catalog.Get(nameof(TransferQueueSizeRequired));
+
+    /// <summary>The source stream ended before the reported file size.</summary>
+    public static string TransferQueueSourceEnded => Catalog.Get(nameof(TransferQueueSourceEnded));
+
+    /// <summary>The source stream failed before the transfer completed.</summary>
+    public static string TransferQueueSourceFailed => Catalog.Get(nameof(TransferQueueSourceFailed));
+
+    /// <summary>The destination was written, but the source folder could not be deleted safely.</summary>
+    public static string TransferQueueSourceFolderNotDeleted => Catalog.Get(nameof(TransferQueueSourceFolderNotDeleted));
+
+    /// <summary>The destination was written, but the source could not be deleted safely.</summary>
+    public static string TransferQueueSourceNotDeleted => Catalog.Get(nameof(TransferQueueSourceNotDeleted));
+
+    /// <summary>Folder transfer supports regular files and folders only.</summary>
+    public static string TransferQueueSpecialEntries => Catalog.Get(nameof(TransferQueueSpecialEntries));
+
+    /// <summary>The transfer queue is unavailable.</summary>
+    public static string TransferQueueUnavailable => Catalog.Get(nameof(TransferQueueUnavailable));
+
+    /// <summary>The transfer stopped because of an unexpected problem.</summary>
+    public static string TransferQueueUnexpected => Catalog.Get(nameof(TransferQueueUnexpected));
+
+    /// <summary>This location doesn't support that transfer.</summary>
+    public static string TransferQueueUnsupported => Catalog.Get(nameof(TransferQueueUnsupported));
+
+    /// <summary>Transfer queued</summary>
+    public static string TransferQueued => Catalog.Get(nameof(TransferQueued));
+
+    /// <summary>Transfer skipped because the destination exists</summary>
+    public static string TransferSkippedExists => Catalog.Get(nameof(TransferSkippedExists));
+
+    /// <summary>Source</summary>
+    public static string TransferSourceHeading => Catalog.Get(nameof(TransferSourceHeading));
+
+    /// <summary>Canceled</summary>
+    public static string TransferStageCanceled => Catalog.Get(nameof(TransferStageCanceled));
+
+    /// <summary>Canceling</summary>
+    public static string TransferStageCanceling => Catalog.Get(nameof(TransferStageCanceling));
+
+    /// <summary>Completed</summary>
+    public static string TransferStageCompleted => Catalog.Get(nameof(TransferStageCompleted));
+
+    /// <summary>Creating folders</summary>
+    public static string TransferStageCreatingFolders => Catalog.Get(nameof(TransferStageCreatingFolders));
+
+    /// <summary>Deleting source</summary>
+    public static string TransferStageDeletingSource => Catalog.Get(nameof(TransferStageDeletingSource));
+
+    /// <summary>Failed</summary>
+    public static string TransferStageFailed => Catalog.Get(nameof(TransferStageFailed));
+
+    /// <summary>Finishing</summary>
+    public static string TransferStageFinishing => Catalog.Get(nameof(TransferStageFinishing));
+
+    /// <summary>Preparing transfer</summary>
+    public static string TransferStagePreparing => Catalog.Get(nameof(TransferStagePreparing));
+
+    /// <summary>Queued</summary>
+    public static string TransferStageQueued => Catalog.Get(nameof(TransferStageQueued));
+
+    /// <summary>Reading source</summary>
+    public static string TransferStageReading => Catalog.Get(nameof(TransferStageReading));
+
+    /// <summary>Skipped existing destination</summary>
+    public static string TransferStageSkipped => Catalog.Get(nameof(TransferStageSkipped));
+
+    /// <summary>Writing destination</summary>
+    public static string TransferStageWriting => Catalog.Get(nameof(TransferStageWriting));
+
+    /// <summary>Done</summary>
+    public static string TransferStateDone => Catalog.Get(nameof(TransferStateDone));
+
+    /// <summary>Failed</summary>
+    public static string TransferStateFailed => Catalog.Get(nameof(TransferStateFailed));
+
+    /// <summary>Queued</summary>
+    public static string TransferStateQueued => Catalog.Get(nameof(TransferStateQueued));
+
+    /// <summary>In progress</summary>
+    public static string TransferStateRunning => Catalog.Get(nameof(TransferStateRunning));
+
+    /// <summary>Skipped</summary>
+    public static string TransferStateSkipped => Catalog.Get(nameof(TransferStateSkipped));
 
     /// <summary>{transferred, plural, other {# bytes}}</summary>
     public static string TransferredBytes(long transferred) => Catalog.Format(nameof(TransferredBytes), MessageArgument.Of(transferred));
@@ -69,4 +2466,223 @@ public static partial class FilesText
 
     /// <summary>{count, plural, one {# file transfer is active.} other {# file transfers are active.}}</summary>
     public static string TransfersActive(long count) => Catalog.Format(nameof(TransfersActive), MessageArgument.Of(count));
+
+    /// <summary>Transfers complete</summary>
+    public static string TransfersComplete => Catalog.Get(nameof(TransfersComplete));
+
+    /// <summary>{count, plural, one {# transfer failed} other {# transfers failed}}</summary>
+    public static string TransfersFailed(long count) => Catalog.Format(nameof(TransfersFailed), MessageArgument.Of(count));
+
+    /// <summary>Make the Trash folder yours and private to you, then try again. It is usually in .local/share in your home folder.</summary>
+    public static string TrashFolderAction => Catalog.Get(nameof(TrashFolderAction));
+
+    /// <summary>The Trash didn't say where “{name}” went.</summary>
+    public static string TrashLostItem(string name) => Catalog.Format(nameof(TrashLostItem), MessageArgument.Of(name));
+
+    /// <summary>“{name}” couldn't be moved to the Trash. Try again.</summary>
+    public static string TrashMoveFailed(string name) => Catalog.Format(nameof(TrashMoveFailed), MessageArgument.Of(name));
+
+    /// <summary>The Trash has no free name for “{name}”.</summary>
+    public static string TrashNoFreeName(string name) => Catalog.Format(nameof(TrashNoFreeName), MessageArgument.Of(name));
+
+    /// <summary>“{name}” is on a different disk than the Trash, so it wasn't moved. Delete it instead.</summary>
+    public static string TrashOtherDisk(string name) => Catalog.Format(nameof(TrashOtherDisk), MessageArgument.Of(name));
+
+    /// <summary>The Trash belongs to another user, so nothing was moved to it.</summary>
+    public static string TrashOwnedByOther => Catalog.Get(nameof(TrashOwnedByOther));
+
+    /// <summary>“{name}” couldn't be moved to the Trash. Check its permissions, then try again.</summary>
+    public static string TrashPermissionDenied(string name) => Catalog.Format(nameof(TrashPermissionDenied), MessageArgument.Of(name));
+
+    /// <summary>The Trash refused “{name}”.</summary>
+    public static string TrashRefused(string name) => Catalog.Format(nameof(TrashRefused), MessageArgument.Of(name));
+
+    /// <summary>Other people on this computer can change the Trash, so nothing was moved to it.</summary>
+    public static string TrashWritableByOthers => Catalog.Get(nameof(TrashWritableByOthers));
+
+    /// <summary>Trust This Key…</summary>
+    public static string TrustThisKey => Catalog.Get(nameof(TrustThisKey));
+
+    /// <summary>Trusting the exact reviewed host key…</summary>
+    public static string TrustingHostKey => Catalog.Get(nameof(TrustingHostKey));
+
+    /// <summary>Unsupported provider</summary>
+    public static string UnsupportedProvider => Catalog.Get(nameof(UnsupportedProvider));
+
+    /// <summary>Upload File</summary>
+    public static string UploadPickerTitle => Catalog.Get(nameof(UploadPickerTitle));
+
+    /// <summary>Version</summary>
+    public static string VersionHeader => Catalog.Get(nameof(VersionHeader));
+
+    /// <summary>File view mode</summary>
+    public static string ViewModeName => Catalog.Get(nameof(ViewModeName));
+
+    /// <summary>View options</summary>
+    public static string ViewOptionsHeading => Catalog.Get(nameof(ViewOptionsHeading));
+
+    /// <summary>Wait for the destination folder to finish loading.</summary>
+    public static string WaitForDestinationLoad => Catalog.Get(nameof(WaitForDestinationLoad));
+
+    /// <summary>Waiting for saved file provider</summary>
+    public static string WaitingForSavedProvider => Catalog.Get(nameof(WaitingForSavedProvider));
+
+    /// <summary>This Files panel is still waiting for its saved file provider. It won't switch to another file provider while it waits.</summary>
+    public static string WaitingForSavedProviderDetail => Catalog.Get(nameof(WaitingForSavedProviderDetail));
+
+    /// <summary>Automatic file updates stopped unexpectedly. Refresh the location to retry.</summary>
+    public static string WatchStopped => Catalog.Get(nameof(WatchStopped));
+
+    /// <summary>The WebDAV operation was canceled.</summary>
+    public static string WebDavProviderCanceled => Catalog.Get(nameof(WebDavProviderCanceled));
+
+    /// <summary>The WebDAV collection required by the precondition does not exist.</summary>
+    public static string WebDavProviderCollectionMissing => Catalog.Get(nameof(WebDavProviderCollectionMissing));
+
+    /// <summary>The existing WebDAV collection does not match the requested version.</summary>
+    public static string WebDavProviderCollectionVersionMismatch => Catalog.Get(nameof(WebDavProviderCollectionVersionMismatch));
+
+    /// <summary>The WebDAV collection version cannot match because it does not exist.</summary>
+    public static string WebDavProviderCollectionVersionMissing => Catalog.Get(nameof(WebDavProviderCollectionVersionMissing));
+
+    /// <summary>The requested WebDAV collection version is stale.</summary>
+    public static string WebDavProviderCollectionVersionStale => Catalog.Get(nameof(WebDavProviderCollectionVersionStale));
+
+    /// <summary>The WebDAV continuation token is invalid for this collection.</summary>
+    public static string WebDavProviderContinuationInvalid => Catalog.Get(nameof(WebDavProviderContinuationInvalid));
+
+    /// <summary>The WebDAV resource exists but the delete required it not to exist.</summary>
+    public static string WebDavProviderDeleteExists => Catalog.Get(nameof(WebDavProviderDeleteExists));
+
+    /// <summary>A WebDAV response href escaped the configured base path.</summary>
+    public static string WebDavProviderHrefBasePath => Catalog.Get(nameof(WebDavProviderHrefBasePath));
+
+    /// <summary>A WebDAV response href escaped the configured origin.</summary>
+    public static string WebDavProviderHrefOrigin => Catalog.Get(nameof(WebDavProviderHrefOrigin));
+
+    /// <summary>A WebDAV file returned an invalid content length.</summary>
+    public static string WebDavProviderInvalidLength => Catalog.Get(nameof(WebDavProviderInvalidLength));
+
+    /// <summary>A WebDAV property response omitted its href.</summary>
+    public static string WebDavProviderNoHref => Catalog.Get(nameof(WebDavProviderNoHref));
+
+    /// <summary>WebDAV transfer does not claim recursive collection COPY or MOVE.</summary>
+    public static string WebDavProviderNoRecursiveTransfer => Catalog.Get(nameof(WebDavProviderNoRecursiveTransfer));
+
+    /// <summary>The WebDAV collection did not describe itself.</summary>
+    public static string WebDavProviderNoSelfDescription => Catalog.Get(nameof(WebDavProviderNoSelfDescription));
+
+    /// <summary>RFC 4918 DELETE is recursive for collections; a race-free shallow delete is unavailable.</summary>
+    public static string WebDavProviderNoShallowDelete => Catalog.Get(nameof(WebDavProviderNoShallowDelete));
+
+    /// <summary>The WebDAV resource did not provide a strong ETag required for safe mutations.</summary>
+    public static string WebDavProviderNoStrongETag => Catalog.Get(nameof(WebDavProviderNoStrongETag));
+
+    /// <summary>A non-collection resource already exists at the WebDAV destination.</summary>
+    public static string WebDavProviderNonCollectionExists => Catalog.Get(nameof(WebDavProviderNonCollectionExists));
+
+    /// <summary>The WebDAV location is not a collection.</summary>
+    public static string WebDavProviderNotCollection => Catalog.Get(nameof(WebDavProviderNotCollection));
+
+    /// <summary>The location belongs to another WebDAV profile or authority.</summary>
+    public static string WebDavProviderOtherLocation => Catalog.Get(nameof(WebDavProviderOtherLocation));
+
+    /// <summary>The requested WebDAV list page is too large.</summary>
+    public static string WebDavProviderPageTooLarge => Catalog.Get(nameof(WebDavProviderPageTooLarge));
+
+    /// <summary>WebDAV requires a hierarchical location address.</summary>
+    public static string WebDavProviderPathRequired => Catalog.Get(nameof(WebDavProviderPathRequired));
+
+    /// <summary>The WebDAV server ignored a nonzero byte range; consuming the full prefix would violate the read bound.</summary>
+    public static string WebDavProviderRangeIgnored => Catalog.Get(nameof(WebDavProviderRangeIgnored));
+
+    /// <summary>The WebDAV server returned a partial response for a different byte range.</summary>
+    public static string WebDavProviderRangeMismatch => Catalog.Get(nameof(WebDavProviderRangeMismatch));
+
+    /// <summary>A WebDAV collection cannot be read as a file.</summary>
+    public static string WebDavProviderReadCollection => Catalog.Get(nameof(WebDavProviderReadCollection));
+
+    /// <summary>The requested offset is beyond the end of the WebDAV resource.</summary>
+    public static string WebDavProviderReadOffset => Catalog.Get(nameof(WebDavProviderReadOffset));
+
+    /// <summary>The requested read exceeds the provider's bounded-read limit.</summary>
+    public static string WebDavProviderReadTooLarge => Catalog.Get(nameof(WebDavProviderReadTooLarge));
+
+    /// <summary>The WebDAV request was redirected outside its configured base path.</summary>
+    public static string WebDavProviderRedirectBasePath => Catalog.Get(nameof(WebDavProviderRedirectBasePath));
+
+    /// <summary>The WebDAV request was redirected outside its configured origin.</summary>
+    public static string WebDavProviderRedirectOrigin => Catalog.Get(nameof(WebDavProviderRedirectOrigin));
+
+    /// <summary>The WebDAV rename source and destination are identical.</summary>
+    public static string WebDavProviderRenameSame => Catalog.Get(nameof(WebDavProviderRenameSame));
+
+    /// <summary>The WebDAV resource changed before its requested range was read.</summary>
+    public static string WebDavProviderResourceChanged => Catalog.Get(nameof(WebDavProviderResourceChanged));
+
+    /// <summary>The WebDAV resource was not found in its property response.</summary>
+    public static string WebDavProviderResourceMissing => Catalog.Get(nameof(WebDavProviderResourceMissing));
+
+    /// <summary>The requested WebDAV resource version is stale.</summary>
+    public static string WebDavProviderResourceVersionStale => Catalog.Get(nameof(WebDavProviderResourceVersionStale));
+
+    /// <summary>The WebDAV response ended before all requested bytes were received.</summary>
+    public static string WebDavProviderResponseEnded => Catalog.Get(nameof(WebDavProviderResponseEnded));
+
+    /// <summary>The WebDAV property response exceeds the configured bound.</summary>
+    public static string WebDavProviderResponseTooLarge => Catalog.Get(nameof(WebDavProviderResponseTooLarge));
+
+    /// <summary>The WebDAV property response contains too many entries.</summary>
+    public static string WebDavProviderResponseTooManyEntries => Catalog.Get(nameof(WebDavProviderResponseTooManyEntries));
+
+    /// <summary>The WebDAV provider root cannot be created or replaced.</summary>
+    public static string WebDavProviderRootCreate => Catalog.Get(nameof(WebDavProviderRootCreate));
+
+    /// <summary>The WebDAV provider root cannot be deleted.</summary>
+    public static string WebDavProviderRootDelete => Catalog.Get(nameof(WebDavProviderRootDelete));
+
+    /// <summary>The WebDAV provider root cannot be renamed or replaced.</summary>
+    public static string WebDavProviderRootRename => Catalog.Get(nameof(WebDavProviderRootRename));
+
+    /// <summary>The WebDAV provider root cannot be replaced with a file.</summary>
+    public static string WebDavProviderRootReplaceFile => Catalog.Get(nameof(WebDavProviderRootReplaceFile));
+
+    /// <summary>The WebDAV provider root cannot be transferred or replaced.</summary>
+    public static string WebDavProviderRootTransfer => Catalog.Get(nameof(WebDavProviderRootTransfer));
+
+    /// <summary>The WebDAV collection contains more than {count} bounded entries.</summary>
+    public static string WebDavProviderTooManyEntries(string count) => Catalog.Format(nameof(WebDavProviderTooManyEntries), MessageArgument.Of(count));
+
+    /// <summary>The WebDAV transfer source and destination are identical.</summary>
+    public static string WebDavProviderTransferSame => Catalog.Get(nameof(WebDavProviderTransferSame));
+
+    /// <summary>The WebDAV path contains text that cannot be encoded as a URI segment.</summary>
+    public static string WebDavProviderUnencodablePath => Catalog.Get(nameof(WebDavProviderUnencodablePath));
+
+    /// <summary>The WebDAV server sent a version tag Asura couldn't read. Refresh, then try again.</summary>
+    public static string WebDavProviderUnreadableVersion => Catalog.Get(nameof(WebDavProviderUnreadableVersion));
+
+    /// <summary>A WebDAV href contains a name that cannot be represented safely.</summary>
+    public static string WebDavProviderUnsafeName => Catalog.Get(nameof(WebDavProviderUnsafeName));
+
+    /// <summary>The WebDAV transport did not consume the declared upload content.</summary>
+    public static string WebDavProviderUploadIncomplete => Catalog.Get(nameof(WebDavProviderUploadIncomplete));
+
+    /// <summary>WebDAV base URI must be an absolute URI.</summary>
+    public static string WebDavUriAbsolute => Catalog.Get(nameof(WebDavUriAbsolute));
+
+    /// <summary>WebDAV base URI is required.</summary>
+    public static string WebDavUriRequired => Catalog.Get(nameof(WebDavUriRequired));
+
+    /// <summary>Asura couldn't open the web page. Try again.</summary>
+    public static string WebPageOpenFailed => Catalog.Get(nameof(WebPageOpenFailed));
+
+    /// <summary>Web page previews aren't available for this location.</summary>
+    public static string WebPagePreviewUnavailable => Catalog.Get(nameof(WebPagePreviewUnavailable));
+
+    /// <summary>Web pages can’t be previewed on this computer.</summary>
+    public static string WebPreviewUnavailable => Catalog.Get(nameof(WebPreviewUnavailable));
+
+    /// <summary>Whole files can't be opened from this location.</summary>
+    public static string WholeFileUnsupported => Catalog.Get(nameof(WholeFileUnsupported));
 }

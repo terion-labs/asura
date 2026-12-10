@@ -148,7 +148,7 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
         // read-only cell-size cap. Full streamed export remains available.
         if (content.Length > int.MaxValue || content.Length > Math.Max(0, availableMemoryBytes - reserve) / 6)
         {
-            throw FailureReason.Readable(new IOException("There isn't enough memory to open this complete value in the text editor. Export the full value to a file, or free some memory and try again."));
+            throw FailureReason.Readable(new IOException(DatabaseText.ValueTooLargeForEditor));
         }
 
         await using var source = content.OpenRead();
@@ -293,7 +293,7 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
             _editText = value is null ? string.Empty : FormatValue(value.Value);
             _displayText = BoundDisplay(value is null ? "NULL" : _editText);
             ValidationError = value is null && Column.IsNullable == false
-                ? $"{Column.Name} doesn't allow NULL."
+                ? DatabaseText.ColumnNotNullable(Column.Name)
                 : null;
             RaiseValueStateChanged();
         }
@@ -372,7 +372,7 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
         _currentValue = null;
         _booleanValue = null;
         ValidationError = Column.IsNullable == false
-            ? $"{Column.Name} doesn't allow NULL."
+            ? DatabaseText.ColumnNotNullable(Column.Name)
             : null;
         RaiseValueStateChanged();
     }
@@ -490,7 +490,7 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
         if (_state == DatabaseEditValueState.Null)
         {
             ValidationError = Column.IsNullable == false
-                ? $"{Column.Name} doesn't allow NULL."
+                ? DatabaseText.ColumnNotNullable(Column.Name)
                 : null;
             return;
         }
@@ -499,25 +499,25 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
         {
             ValidationError = _canUseDefault
                 ? null
-                : $"{Column.Name} requires a value.";
+                : DatabaseText.ColumnRequiresValue(Column.Name);
             return;
         }
 
         if (UsesBooleanEditor && _currentValue is null)
         {
-            ValidationError = $"{Column.Name} requires true or false.";
+            ValidationError = DatabaseText.ColumnRequiresBoolean(Column.Name);
             return;
         }
 
         if (CanSetBinary && _currentValue is null)
         {
-            ValidationError = $"{Column.Name} requires a file value.";
+            ValidationError = DatabaseText.ColumnRequiresFile(Column.Name);
             return;
         }
 
         if (!IsEditable && _currentValue is null)
         {
-            ValidationError = $"{Column.Name} needs a value that can't be edited safely here. Edit it with SQL instead.";
+            ValidationError = DatabaseText.ColumnNotEditable(Column.Name);
             return;
         }
 
@@ -617,7 +617,7 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
         };
         error = success
             ? null
-            : $"“{DescribeInvalidValue(text)}” isn't {ExpectedValue(kind)}.";
+            : InvalidValue(kind, DescribeInvalidValue(text));
         return success;
 
         object? Failed()
@@ -628,20 +628,20 @@ public sealed class DatabaseResultCellViewModel : ObservableObject
     }
 
     // Names what the column expects, in words rather than the enum name.
-    private static string ExpectedValue(DatabaseValueKind kind) => kind switch
+    private static string InvalidValue(DatabaseValueKind kind, string value) => kind switch
     {
-        DatabaseValueKind.Json => "valid JSON",
-        DatabaseValueKind.Boolean => "true or false",
-        DatabaseValueKind.SignedInteger => "a whole number",
-        DatabaseValueKind.UnsignedInteger => "a whole number of 0 or more",
-        DatabaseValueKind.Decimal or DatabaseValueKind.FloatingPoint => "a number",
-        DatabaseValueKind.Date => "a date, such as 2026-10-08",
-        DatabaseValueKind.Time => "a time, such as 14:30:00",
-        DatabaseValueKind.Timestamp => "a date and time, such as 2026-10-08 14:30:00",
-        DatabaseValueKind.TimestampWithZone => "a date and time with a time zone, such as 2026-10-08 14:30:00+02:00",
-        DatabaseValueKind.Duration => "a duration, such as 01:30:00",
-        DatabaseValueKind.Guid => "a UUID",
-        _ => "a value this column accepts",
+        DatabaseValueKind.Json => DatabaseText.InvalidValueJson(value),
+        DatabaseValueKind.Boolean => DatabaseText.InvalidValueBoolean(value),
+        DatabaseValueKind.SignedInteger => DatabaseText.InvalidValueInteger(value),
+        DatabaseValueKind.UnsignedInteger => DatabaseText.InvalidValueUnsignedInteger(value),
+        DatabaseValueKind.Decimal or DatabaseValueKind.FloatingPoint => DatabaseText.InvalidValueNumber(value),
+        DatabaseValueKind.Date => DatabaseText.InvalidValueDate(value),
+        DatabaseValueKind.Time => DatabaseText.InvalidValueTime(value),
+        DatabaseValueKind.Timestamp => DatabaseText.InvalidValueTimestamp(value),
+        DatabaseValueKind.TimestampWithZone => DatabaseText.InvalidValueTimestampWithZone(value),
+        DatabaseValueKind.Duration => DatabaseText.InvalidValueDuration(value),
+        DatabaseValueKind.Guid => DatabaseText.InvalidValueGuid(value),
+        _ => DatabaseText.InvalidValueOther(value),
     };
 
     private static string DescribeInvalidValue(string text)

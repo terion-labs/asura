@@ -25,28 +25,28 @@ public sealed record KubernetesResourceDetails(
     IReadOnlyList<KubernetesDetailContainer> Containers,
     string Status)
 {
-    public static KubernetesResourceDetails Empty { get; } = new([], [], [], [], [], "Select a resource to inspect its properties.");
+    public static KubernetesResourceDetails Empty { get; } = new([], [], [], [], [], KubernetesText.DetailsSelectPrompt);
 
     public static KubernetesResourceDetails Project(KubernetesResourceDocument resource, DateTimeOffset now,
         IReadOnlyList<KubernetesApiResource> discovered)
     {
         ArgumentNullException.ThrowIfNull(resource);
         ArgumentNullException.ThrowIfNull(discovered);
-        List<KubernetesDetailProperty> properties = [new("Name", resource.Reference.Name), new("Kind", resource.Kind)];
+        List<KubernetesDetailProperty> properties = [new(CommonText.Name, resource.Reference.Name), new(CommonText.Kind, resource.Kind)];
         if (resource.Reference.Namespace is { Length: > 0 } ns)
-        { properties.Add(new("Namespace", ns, new("", "v1", "namespaces", null, ns, "", ""))); }
+        { properties.Add(new(CommonText.Namespace, ns, new("", "v1", "namespaces", null, ns, "", ""))); }
         if (resource.Json.Length > 2 * 1024 * 1024)
-        { return new(properties, [], [], [], [], "Resource is too large for the properties view."); }
+        { return new(properties, [], [], [], [], KubernetesText.DetailsTooLarge); }
         try
         {
             using var document = JsonDocument.Parse(resource.Json, new JsonDocumentOptions { MaxDepth = 64 });
             var root = document.RootElement;
             if (root.ValueKind != JsonValueKind.Object) { throw new JsonException(); }
             var metadata = At(root, "metadata");
-            Add(properties, "Created", Timestamp(At(metadata, "creationTimestamp"), now));
-            Add(properties, "Status", Text(At(root, "status", "phase")) is { Length: > 0 } phase ? phase : resource.Summary);
+            Add(properties, KubernetesText.PropertyCreated, Timestamp(At(metadata, "creationTimestamp"), now));
+            Add(properties, KubernetesText.PropertyStatus, Text(At(root, "status", "phase")) is { Length: > 0 } phase ? phase : resource.Summary);
             Add(properties, "UID", resource.Reference.Uid);
-            Add(properties, "Resource version", resource.Reference.ResourceVersion);
+            Add(properties, KubernetesText.PropertyResourceVersion, resource.Reference.ResourceVersion);
             foreach (var owner in Items(At(metadata, "ownerReferences")))
             {
                 var ownerKind = Text(At(owner, "kind"));
@@ -59,7 +59,7 @@ public sealed record KubernetesResourceDetails(
                     ?? discovered.FirstOrDefault(item => string.Equals(item.Kind, ownerKind, StringComparison.Ordinal) && string.Equals(item.Group, group, StringComparison.Ordinal));
                 var target = api is null ? null : new KubernetesResourceReference(api.Group, api.Version, api.Resource,
                     api.Namespaced ? resource.Reference.Namespace : null, ownerName, Text(At(owner, "uid")), "");
-                properties.Add(new(Boolean(At(owner, "controller")) == true ? "Controlled by" : "Owner", $"{ownerKind} {ownerName}", target));
+                properties.Add(new(Boolean(At(owner, "controller")) == true ? KubernetesText.PropertyControlledBy : KubernetesText.PropertyOwner, $"{ownerKind} {ownerName}", target));
             }
             var spec = At(root, "spec");
             var status = At(root, "status");
@@ -78,10 +78,10 @@ public sealed record KubernetesResourceDetails(
                 Text(At(condition, "message")), Timestamp(At(condition, "lastTransitionTime"), now))).ToArray();
             var secret = resource.Reference.Group.Length == 0 && resource.Reference.Resource is "secrets";
             return new(properties, Pairs(At(metadata, "labels")), secret ? [] : Pairs(At(metadata, "annotations"), annotations: true),
-                conditions, secret ? [] : ProjectContainers(spec, status), secret ? "Secret values are hidden." : string.Empty);
+                conditions, secret ? [] : ProjectContainers(spec, status), secret ? KubernetesText.DetailsSecretHidden : string.Empty);
         }
         catch (JsonException)
-        { return new(properties, [], [], [], [], "Structured properties are unavailable for this resource."); }
+        { return new(properties, [], [], [], [], KubernetesText.DetailsUnavailable); }
     }
 
     public static KubernetesDetailEvent? ProjectEvent(KubernetesResourceDocument resource, string expectedUid, DateTimeOffset now)
@@ -102,7 +102,7 @@ public sealed record KubernetesResourceDetails(
             var message = Text(At(root, "message"));
             if (message.Length == 0) { message = Text(At(root, "note")); }
             return new(Text(At(root, "type")), Text(At(root, "reason")), message, count.Length == 0 ? "—" : count,
-                Timestamp(last, now) is { Length: > 0 } lastSeen ? lastSeen : "Not reported",
+                Timestamp(last, now) is { Length: > 0 } lastSeen ? lastSeen : KubernetesText.NotReported,
                 DateTimeOffset.TryParse(Text(last), CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal, out var observed) ? observed : null);
         }
         catch (JsonException) { return null; }
@@ -111,65 +111,67 @@ public sealed record KubernetesResourceDetails(
     private static void Pod(List<KubernetesDetailProperty> properties, JsonElement spec, JsonElement status, string? ns)
     {
         var node = Text(At(spec, "nodeName"));
-        if (node.Length > 0) { properties.Add(new("Node", node, new("", "v1", "nodes", null, node, "", ""))); }
+        if (node.Length > 0) { properties.Add(new(KubernetesText.PropertyNode, node, new("", "v1", "nodes", null, node, "", ""))); }
         var account = Text(At(spec, "serviceAccountName"));
-        if (account.Length > 0) { properties.Add(new("Service account", account, new("", "v1", "serviceaccounts", ns, account, "", ""))); }
-        Add(properties, "Pod IP", Text(At(status, "podIP")));
-        Add(properties, "Pod IPs", string.Join(", ", Items(At(status, "podIPs")).Select(item => Text(At(item, "ip")))));
+        if (account.Length > 0) { properties.Add(new(KubernetesText.PropertyServiceAccount, account, new("", "v1", "serviceaccounts", ns, account, "", ""))); }
+        Add(properties, KubernetesText.PropertyPodIP, Text(At(status, "podIP")));
+        Add(properties, KubernetesText.PropertyPodIPs, string.Join(", ", Items(At(status, "podIPs")).Select(item => Text(At(item, "ip")))));
         var ready = Items(At(status, "conditions")).FirstOrDefault(item => Text(At(item, "type")) is "Ready");
-        Add(properties, "Ready", Text(At(ready, "status")) is { Length: > 0 } readiness ? readiness : "Unknown");
-        Add(properties, "Host IP", Text(At(status, "hostIP")));
-        Add(properties, "QoS class", Text(At(status, "qosClass")));
-        Add(properties, "Priority", Text(At(spec, "priority")));
-        Add(properties, "Restart policy", Text(At(spec, "restartPolicy")));
-        Add(properties, "Node selector", JoinPairs(At(spec, "nodeSelector")));
+        Add(properties, KubernetesText.PropertyReady, Text(At(ready, "status")) is { Length: > 0 } readiness ? readiness : CommonText.Unknown);
+        Add(properties, KubernetesText.PropertyHostIP, Text(At(status, "hostIP")));
+        Add(properties, KubernetesText.PropertyQoSClass, Text(At(status, "qosClass")));
+        Add(properties, KubernetesText.PropertyPriority, Text(At(spec, "priority")));
+        Add(properties, KubernetesText.PropertyRestartPolicy, Text(At(spec, "restartPolicy")));
+        Add(properties, KubernetesText.PropertyNodeSelector, JoinPairs(At(spec, "nodeSelector")));
         var tolerations = Items(At(spec, "tolerations")).ToArray();
-        if (tolerations.Length > 0) { Add(properties, "Tolerations", tolerations.Length.ToString(CultureInfo.InvariantCulture)); }
+        if (tolerations.Length > 0) { Add(properties, KubernetesText.PropertyTolerations, tolerations.Length.ToString(CultureInfo.InvariantCulture)); }
     }
 
     private static void Node(List<KubernetesDetailProperty> properties, JsonElement spec, JsonElement status)
     {
-        Add(properties, "Scheduling", Boolean(At(spec, "unschedulable")) == true ? "Cordoned" : "Schedulable");
+        Add(properties, KubernetesText.PropertyScheduling, Boolean(At(spec, "unschedulable")) == true ? KubernetesText.NodeCordoned : KubernetesText.NodeSchedulable);
         var ready = Items(At(status, "conditions")).FirstOrDefault(item => Text(At(item, "type")) is "Ready");
-        Add(properties, "Ready", Text(At(ready, "status")) is { Length: > 0 } readiness ? readiness : "Unknown");
+        Add(properties, KubernetesText.PropertyReady, Text(At(ready, "status")) is { Length: > 0 } readiness ? readiness : CommonText.Unknown);
         foreach (var address in Items(At(status, "addresses")))
         { Add(properties, Text(At(address, "type")), Text(At(address, "address"))); }
-        foreach (var (label, key) in new[] { ("Kubelet", "kubeletVersion"), ("Operating system", "osImage"), ("Kernel", "kernelVersion"), ("Container runtime", "containerRuntimeVersion"), ("Architecture", "architecture") })
+        foreach (var (label, key) in new[] { ("Kubelet", "kubeletVersion"), (KubernetesText.PropertyOperatingSystem, "osImage"), (KubernetesText.PropertyKernel, "kernelVersion"), (KubernetesText.PropertyContainerRuntime, "containerRuntimeVersion"), (KubernetesText.PropertyArchitecture, "architecture") })
         { Add(properties, label, Text(At(status, "nodeInfo", key))); }
         foreach (var key in new[] { "cpu", "memory", "pods", "ephemeral-storage" })
         {
-            Add(properties, $"Capacity · {key}", Text(At(status, "capacity", key)));
-            Add(properties, $"Allocatable · {key}", Text(At(status, "allocatable", key)));
+            Add(properties, KubernetesText.NodeCapacity(key), Text(At(status, "capacity", key)));
+            Add(properties, KubernetesText.NodeAllocatable(key), Text(At(status, "allocatable", key)));
         }
-        Add(properties, "Pod CIDR", Text(At(spec, "podCIDR")));
+        Add(properties, KubernetesText.PropertyPodCIDR, Text(At(spec, "podCIDR")));
         var taints = Items(At(spec, "taints")).Select(taint => $"{Text(At(taint, "key"))}={Text(At(taint, "value"))}:{Text(At(taint, "effect"))}");
-        Add(properties, "Taints", string.Join(", ", taints));
+        Add(properties, KubernetesText.PropertyTaints, string.Join(", ", taints));
     }
 
     private static void Workload(List<KubernetesDetailProperty> properties, JsonElement spec, JsonElement status)
     {
-        Add(properties, "Desired replicas", Text(At(spec, "replicas")));
-        Add(properties, "Ready replicas", Text(At(status, "readyReplicas")));
-        Add(properties, "Available replicas", Text(At(status, "availableReplicas")));
-        Add(properties, "Updated replicas", Text(At(status, "updatedReplicas")));
-        Add(properties, "Desired scheduled", Text(At(status, "desiredNumberScheduled")));
-        Add(properties, "Ready", Text(At(status, "numberReady")));
-        Add(properties, "Strategy", Text(At(spec, "strategy", "type")));
-        Add(properties, "Selector", JoinPairs(At(spec, "selector", "matchLabels")));
+        Add(properties, KubernetesText.PropertyDesiredReplicas, Text(At(spec, "replicas")));
+        Add(properties, KubernetesText.PropertyReadyReplicas, Text(At(status, "readyReplicas")));
+        Add(properties, KubernetesText.PropertyAvailableReplicas, Text(At(status, "availableReplicas")));
+        Add(properties, KubernetesText.PropertyUpdatedReplicas, Text(At(status, "updatedReplicas")));
+        Add(properties, KubernetesText.PropertyDesiredScheduled, Text(At(status, "desiredNumberScheduled")));
+        Add(properties, KubernetesText.PropertyReady, Text(At(status, "numberReady")));
+        Add(properties, KubernetesText.PropertyStrategy, Text(At(spec, "strategy", "type")));
+        Add(properties, KubernetesText.PropertySelector, JoinPairs(At(spec, "selector", "matchLabels")));
     }
 
     private static void Service(List<KubernetesDetailProperty> properties, JsonElement spec, JsonElement status)
     {
-        Add(properties, "Type", Text(At(spec, "type")));
-        Add(properties, "Cluster IP", Text(At(spec, "clusterIP")));
-        Add(properties, "External IPs", string.Join(", ", Items(At(spec, "externalIPs")).Select(Text)));
-        Add(properties, "External name", Text(At(spec, "externalName")));
-        Add(properties, "Selector", JoinPairs(At(spec, "selector")));
-        Add(properties, "Session affinity", Text(At(spec, "sessionAffinity")));
-        Add(properties, "External traffic policy", Text(At(spec, "externalTrafficPolicy")));
-        Add(properties, "Ports", string.Join(", ", Items(At(spec, "ports")).Select(port =>
-            $"{Text(At(port, "port"))} → {Text(At(port, "targetPort"))}/{Text(At(port, "protocol"))}{(Text(At(port, "nodePort")) is { Length: > 0 } nodePort ? $" · Node {nodePort}" : "")}")));
-        Add(properties, "Load balancer", string.Join(", ", Items(At(status, "loadBalancer", "ingress"))
+        Add(properties, CommonText.Type, Text(At(spec, "type")));
+        Add(properties, KubernetesText.PropertyClusterIP, Text(At(spec, "clusterIP")));
+        Add(properties, KubernetesText.PropertyExternalIPs, string.Join(", ", Items(At(spec, "externalIPs")).Select(Text)));
+        Add(properties, KubernetesText.PropertyExternalName, Text(At(spec, "externalName")));
+        Add(properties, KubernetesText.PropertySelector, JoinPairs(At(spec, "selector")));
+        Add(properties, KubernetesText.PropertySessionAffinity, Text(At(spec, "sessionAffinity")));
+        Add(properties, KubernetesText.PropertyExternalTrafficPolicy, Text(At(spec, "externalTrafficPolicy")));
+        Add(properties, KubernetesText.PropertyPorts, string.Join(", ", Items(At(spec, "ports")).Select(port =>
+            Text(At(port, "nodePort")) is { Length: > 0 } nodePort
+                ? KubernetesText.ServicePortWithNodePort(Text(At(port, "port")), Text(At(port, "targetPort")), Text(At(port, "protocol")), nodePort)
+                : $"{Text(At(port, "port"))} → {Text(At(port, "targetPort"))}/{Text(At(port, "protocol"))}")));
+        Add(properties, KubernetesText.PropertyLoadBalancer, string.Join(", ", Items(At(status, "loadBalancer", "ingress"))
             .Select(item => Text(At(item, "ip")) is { Length: > 0 } ip ? ip : Text(At(item, "hostname")))));
     }
 
@@ -178,7 +180,7 @@ public sealed record KubernetesResourceDetails(
         var containerSpec = At(spec, "template", "spec");
         if (containerSpec.ValueKind != JsonValueKind.Object) { containerSpec = spec; }
         List<KubernetesDetailContainer> result = [];
-        foreach (var (field, statusField, category) in new[] { ("containers", "containerStatuses", ""), ("initContainers", "initContainerStatuses", "Init · "), ("ephemeralContainers", "ephemeralContainerStatuses", "Ephemeral · ") })
+        foreach (var (field, statusField, category) in new[] { ("containers", "containerStatuses", ""), ("initContainers", "initContainerStatuses", "init"), ("ephemeralContainers", "ephemeralContainerStatuses", "ephemeral") })
         {
             var states = Items(At(status, statusField)).ToArray();
             foreach (var container in Items(At(containerSpec, field)))
@@ -186,23 +188,30 @@ public sealed record KubernetesResourceDetails(
                 var name = Text(At(container, "name"));
                 var state = states.FirstOrDefault(item => string.Equals(Text(At(item, "name")), name, StringComparison.Ordinal));
                 var current = At(state, "state");
-                var stateName = "Not reported";
+                var stateName = KubernetesText.NotReported;
                 foreach (var key in new[] { "waiting", "running", "terminated" })
                 {
                     if (At(current, key).ValueKind != JsonValueKind.Object) { continue; }
                     var reason = Text(At(current, key, "reason"));
                     stateName = reason.Length > 0 ? reason : char.ToUpperInvariant(key[0]) + key[1..];
                     if (key is "terminated" && Text(At(current, key, "exitCode")) is { Length: > 0 } exitCode)
-                    { stateName += $" · Exit {exitCode}"; }
+                    { stateName = KubernetesText.ContainerStateExit(stateName, exitCode); }
                     break;
                 }
-                result.Add(new(category + name, Text(At(container, "image")), Boolean(At(state, "ready")) switch { true => "Ready", false => "Not ready", _ => "Not reported" },
+                result.Add(new(ContainerTitle(category, name), Text(At(container, "image")), Boolean(At(state, "ready")) switch { true => KubernetesText.ContainerReady, false => KubernetesText.ContainerNotReady, _ => KubernetesText.NotReported },
                     Text(At(state, "restartCount")) is { Length: > 0 } restarts ? restarts : "—", stateName,
                     string.Join(", ", Items(At(container, "ports")).Select(port => $"{Text(At(port, "containerPort"))}/{Text(At(port, "protocol"))}"))));
             }
         }
         return result;
     }
+
+    private static string ContainerTitle(string category, string name) => category switch
+    {
+        "init" => KubernetesText.InitContainerName(name),
+        "ephemeral" => KubernetesText.EphemeralContainerName(name),
+        _ => name,
+    };
 
     private static IReadOnlyList<KubernetesDetailProperty> Pairs(JsonElement value, bool annotations = false) =>
         value.ValueKind != JsonValueKind.Object ? [] : [.. value.EnumerateObject()
@@ -221,8 +230,8 @@ public sealed record KubernetesResourceDetails(
     }
     private static string Text(JsonElement value)
     {
-        var text = value.ValueKind switch { JsonValueKind.String => value.GetString() ?? "", JsonValueKind.Number => value.ToString(), JsonValueKind.True => "Yes", JsonValueKind.False => "No", _ => "" };
-        if (AgentLiteralSecretValidator.ContainsLikelyLiteralSecret(text)) { return "[redacted]"; }
+        var text = value.ValueKind switch { JsonValueKind.String => value.GetString() ?? "", JsonValueKind.Number => value.ToString(), JsonValueKind.True => CommonText.Yes, JsonValueKind.False => CommonText.No, _ => "" };
+        if (AgentLiteralSecretValidator.ContainsLikelyLiteralSecret(text)) { return KubernetesText.RedactedValue; }
         return text.Length > 1024 ? text[..1024] + "…" : text;
     }
     private static string Timestamp(JsonElement value, DateTimeOffset now)

@@ -21,14 +21,14 @@ public sealed partial class DefinitionImportPreflightDialog : DialogWindow
         FileName = Path.GetFileName(plan.Path);
         Directory = Path.GetDirectoryName(plan.Path) ?? plan.Path;
         ModeLabel = plan.Mode == DefinitionImportMode.ReplaceExisting
-            ? "Replace matching items"
-            : "Stop on conflicts";
+            ? ShellText.DefinitionImportReplaceMatching
+            : ShellText.DefinitionImportStopOnConflicts;
         Summary = $"{CommonText.ItemCount(plan.DefinitionCount)} · {CommonText.ConflictCountOrNone(plan.Conflicts.Count)} · {CommonText.BlockingIssueCountOrNone(plan.Issues.Count(issue => issue.IsBlocking))}";
         CommitHint = plan.CanApply
             ? plan.Mode == DefinitionImportMode.ReplaceExisting
-                ? "Matching items are replaced all at once. Imports never include secret values: AI credentials are left unassigned, and AI providers and MCP servers stay off until you review them."
-                : "Everything is imported at once, and items you already have stay as they are. AI credentials are left unassigned, and AI providers and MCP servers stay off until you review them."
-            : "Fix the blocking issues or choose a different file. This file can’t be imported.";
+                ? ShellText.DefinitionImportReplaceHint
+                : ShellText.DefinitionImportStopHint
+            : ShellText.DefinitionImportBlockedHint;
         _canCommit = plan.CanApply;
         ExecutionReview = plan.ExecutionReview;
         Issues = [.. plan.Issues.Select(DefinitionImportIssueItem.From)];
@@ -38,7 +38,7 @@ public sealed partial class DefinitionImportPreflightDialog : DialogWindow
         DataContext = this;
     }
 
-    public string FileName { get; } = "Asura setup";
+    public string FileName { get; } = ShellText.DefinitionImportDefaultFileName;
 
     public string Directory { get; } = string.Empty;
 
@@ -86,23 +86,23 @@ public sealed partial class DefinitionImportPreflightDialog : DialogWindow
 public sealed record DefinitionImportIssueItem(string Label, string Heading, string Message)
 {
     public static DefinitionImportIssueItem From(DefinitionImportIssue issue) => new(
-        issue.IsBlocking ? "Blocking" : "Notice",
+        issue.IsBlocking ? ShellText.DefinitionIssueBlocking : ShellText.DefinitionIssueNotice,
         Humanize(issue.Code),
         issue.Message);
 
     private static string Humanize(DefinitionImportIssueCode code) => code switch
     {
-        DefinitionImportIssueCode.ExistingIdentity => "Already exists",
-        DefinitionImportIssueCode.MissingDependency => "Missing dependency",
-        DefinitionImportIssueCode.UnsupportedKind => "Unsupported item type",
-        DefinitionImportIssueCode.UnsupportedSchema => "Unsupported file version",
-        DefinitionImportIssueCode.UnsafePayload => "Unsafe content rejected",
-        DefinitionImportIssueCode.DuplicateIdentity => "Duplicate item",
-        DefinitionImportIssueCode.InvalidPayload => "Damaged item",
+        DefinitionImportIssueCode.ExistingIdentity => ShellText.DefinitionIssueExistingIdentity,
+        DefinitionImportIssueCode.MissingDependency => ShellText.DefinitionIssueMissingDependency,
+        DefinitionImportIssueCode.UnsupportedKind => ShellText.DefinitionIssueUnsupportedKind,
+        DefinitionImportIssueCode.UnsupportedSchema => ShellText.DefinitionIssueUnsupportedSchema,
+        DefinitionImportIssueCode.UnsafePayload => ShellText.DefinitionIssueUnsafePayload,
+        DefinitionImportIssueCode.DuplicateIdentity => ShellText.DefinitionIssueDuplicateIdentity,
+        DefinitionImportIssueCode.InvalidPayload => ShellText.DefinitionIssueInvalidPayload,
         DefinitionImportIssueCode.ImportedMcpProfileDisabled =>
-            "MCP server disabled for review",
+            ShellText.DefinitionIssueMcpDisabled,
         DefinitionImportIssueCode.ImportedAiProviderProfileDisabled =>
-            "AI provider disabled for review",
-        _ => "Damaged file",
+            ShellText.DefinitionIssueAiProviderDisabled,
+        _ => ShellText.DefinitionIssueDamagedFile,
     };
 }

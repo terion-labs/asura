@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -16,8 +17,8 @@ internal sealed partial class ShellNotificationCenter
             new PanelNotificationEvent(
                 0,
                 PanelNotificationKind.Notification,
-                "Background Work Finished",
-                $"Work in “{workspace.Name}” finished.",
+                SettingsText.NotificationsBackgroundWorkTitle,
+                SettingsText.NotificationsBackgroundWorkBody(workspace.Name),
                 DateTimeOffset.UtcNow));
     }
 

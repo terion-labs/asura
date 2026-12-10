@@ -1,4 +1,5 @@
 using System.Xml.Linq;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.Architecture.Tests;
@@ -12,7 +13,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_files_embed_the_file_viewer_instead_of_declaring_another_browser()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var sharedViewer = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "FileRuntimePanelView", StringComparison.Ordinal));
@@ -40,7 +41,7 @@ public sealed class RuntimePanelViewContractTests
     public void Statistics_cards_take_the_card_padding_and_space_their_lines()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("StatisticsRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("StatisticsRuntimePanelView", ".axaml")).Root);
         var cards = root.Descendants()
             .Where(element => string.Equals(element.Name.LocalName, "SurfaceCard", StringComparison.Ordinal))
             .ToArray();
@@ -59,7 +60,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_json_uses_the_shared_highlighted_code_preview()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var preview = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "CodePreviewView"
@@ -77,7 +78,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_image_navigation_uses_archive_icons()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var imageButtons = root.Descendants()
             .Where(element => element.Name.LocalName is "ListBoxItem" or "RadioButton")
             .Where(element =>
@@ -99,7 +100,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_logs_use_a_virtualized_paged_surface_with_remote_controls()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var logList = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "ListBox"
@@ -139,7 +140,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_container_actions_use_accessible_icons_and_name_the_terminal_action_shell()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var actions = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "StackPanel"
@@ -262,7 +263,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_volume_size_loading_is_visible_and_accessible()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var indicator = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "ProgressBar"
@@ -291,7 +292,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_detail_views_are_a_stable_segmented_control_with_a_checked_pop_up()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var segments = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "SegmentedControl"
@@ -393,7 +394,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_family_rail_is_wide_and_aligns_count_chips_to_its_right_edge()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var railStyle = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "Style"
@@ -451,7 +452,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_typography_uses_scaled_line_heights_and_inspection_values_wrap()
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
 
         var explicitlySizedText = root.Descendants()
             .Where(element => string.Equals(element.Name.LocalName, "TextBlock", StringComparison.Ordinal))
@@ -489,7 +490,7 @@ public sealed class RuntimePanelViewContractTests
     public void Docker_vertical_collections_use_adaptive_full_width_item_containers()
     {
         var docker = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath("DockerRuntimePanelView", ".axaml")).Root);
         var verticalCollections = docker.Descendants()
             .Where(element => string.Equals(element.Name.LocalName, "ItemsControl", StringComparison.Ordinal))
             .Where(element => AttributeValue(element, "ItemsSource") is
@@ -586,16 +587,39 @@ public sealed class RuntimePanelViewContractTests
         Assert.Equal(5, stackActions.Length);
         Assert.Equal(
             [
-                "{Binding Name, StringFormat='Start {0}'}",
-                "{Binding Name, StringFormat='Stop {0}'}",
-                "{Binding Name, StringFormat='Restart {0}'}",
-                "{Binding Name, StringFormat='Pause {0}'}",
-                "{Binding Name, StringFormat='Resume {0}'}",
+                "{Binding Name, Converter={x:Static conv:DockerTextConverters.StartStackName}}",
+                "{Binding Name, Converter={x:Static conv:DockerTextConverters.StopStackName}}",
+                "{Binding Name, Converter={x:Static conv:DockerTextConverters.RestartStackName}}",
+                "{Binding Name, Converter={x:Static conv:DockerTextConverters.PauseStackName}}",
+                "{Binding Name, Converter={x:Static conv:DockerTextConverters.ResumeStackName}}",
             ],
             stackActions.Select(button => AttributeValue(button, "AutomationProperties.Name")), StringComparer.Ordinal);
+        string[] stackActionNames =
+        [
+            DockerText.StartStackName("web"),
+            DockerText.StopStackName("web"),
+            DockerText.RestartStackName("web"),
+            DockerText.PauseStackName("web"),
+            DockerText.ResumeStackName("web"),
+        ];
+        Assert.Equal(["Start web", "Stop web", "Restart web", "Pause web", "Resume web"], stackActionNames);
+        string[] stackActionTooltips =
+        [
+            DockerText.StartStackTooltip("web"),
+            DockerText.StopStackTooltip("web"),
+            DockerText.RestartStackTooltip("web"),
+            DockerText.PauseStackTooltip("web"),
+            DockerText.ResumeStackTooltip("web"),
+        ];
+        Assert.All(
+            stackActionTooltips,
+            tooltip => Assert.EndsWith(" web", tooltip, StringComparison.Ordinal));
         Assert.All(stackActions, button =>
         {
-            Assert.StartsWith("{Binding Name, StringFormat=", AttributeValue(button, "ToolTip.Tip"), StringComparison.Ordinal);
+            Assert.StartsWith(
+                "{Binding Name, Converter={x:Static conv:DockerTextConverters.",
+                AttributeValue(button, "ToolTip.Tip"),
+                StringComparison.Ordinal);
             Assert.True(HasClass(button, "IconButton"));
             Assert.False(HasClass(button, "Compact"));
         });
@@ -656,7 +680,7 @@ public sealed class RuntimePanelViewContractTests
 , StringComparison.Ordinal) && string.Equals(AttributeValue(element, "Value"), "Stretch", StringComparison.Ordinal));
 
         var designSystem = Assert.IsType<XElement>(
-            XDocument.Load(Path.Combine(
+            XamlVocabulary.Load(Path.Combine(
                 ApplicationViews.RepositoryRoot,
                 "src",
                 "Asura.App",
@@ -678,7 +702,7 @@ public sealed class RuntimePanelViewContractTests
     public void List_selection_surfaces_keep_one_consistent_side_gutter()
     {
         var theme = Assert.IsType<XElement>(
-            XDocument.Load(Path.Combine(
+            XamlVocabulary.Load(Path.Combine(
                 ApplicationViews.RepositoryRoot,
                 "src",
                 "Asura.App",
@@ -727,7 +751,7 @@ public sealed class RuntimePanelViewContractTests
         string viewName)
     {
         var root = Assert.IsType<XElement>(
-            XDocument.Load(RuntimePanelPath(viewName, ".axaml")).Root);
+            XamlVocabulary.Load(RuntimePanelPath(viewName, ".axaml")).Root);
         var chrome = Assert.Single(
             root.Elements(),
             element => string.Equals(element.Name.LocalName, "PanelChrome", StringComparison.Ordinal));
@@ -873,7 +897,7 @@ public sealed class RuntimePanelViewContractTests
 , StringComparison.Ordinal) && HasClass(element, "PanelFooter"));
         Assert.Equal("{TemplateBinding IsFooterVisible}", AttributeValue(footer, "IsVisible"));
 
-        var browser = XDocument.Load(RuntimePanelPath("BrowserRuntimePanelView", ".axaml"));
+        var browser = XamlVocabulary.Load(RuntimePanelPath("BrowserRuntimePanelView", ".axaml"));
         Assert.Contains(
             browser.Descendants(),
             element => string.Equals(element.Name.LocalName, "PanelChrome.Footer", StringComparison.Ordinal));
@@ -1427,7 +1451,7 @@ public sealed class RuntimePanelViewContractTests
             "Views",
             "Components",
             "PanelConnectionSelectorView.axaml");
-        var root = Assert.IsType<XElement>(XDocument.Load(path).Root);
+        var root = Assert.IsType<XElement>(XamlVocabulary.Load(path).Root);
         var filter = FindUniqueAccessibleElement(root, "Filter saved connections");
         Assert.Equal("OnFilterTextChanged", AttributeValue(filter, "TextChanged"));
         Assert.Equal("Filter connections", AttributeValue(filter, "PlaceholderText"));
@@ -1950,7 +1974,7 @@ public sealed class RuntimePanelViewContractTests
 , StringComparison.Ordinal) && AttributeValue(element, "Property") is
                     "BorderBrush" or "BorderThickness");
 
-        var application = XDocument.Load(Path.Combine(
+        var application = XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -2452,7 +2476,7 @@ public sealed class RuntimePanelViewContractTests
     }
 
     private static XDocument DesignSystem() =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -2460,7 +2484,7 @@ public sealed class RuntimePanelViewContractTests
             "DesignSystem.axaml"));
 
     private static XDocument LoadView(string view) =>
-        XDocument.Load(Path.Combine(
+        XamlVocabulary.Load(Path.Combine(
             ApplicationViews.RepositoryRoot,
             "src",
             "Asura.App",
@@ -2468,7 +2492,7 @@ public sealed class RuntimePanelViewContractTests
             $"{view}.axaml"));
 
     private static XDocument LoadRuntimePanelView(string panelView) =>
-        XDocument.Load(RuntimePanelPath(panelView, ".axaml"));
+        XamlVocabulary.Load(RuntimePanelPath(panelView, ".axaml"));
 
     private static string RuntimePanelPath(string panelView, string extension) =>
         Path.Combine(

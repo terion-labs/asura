@@ -7,6 +7,7 @@ using System.Text.Json;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -613,7 +614,7 @@ public sealed partial class GovernedAgentRuntime :
             ObjectDisposedException.ThrowIf(_disposed, this);
             if (_externalRun && _session is not null)
             {
-                return Failure("agent_run_requires_clear", "Clear the external MCP run before starting the internal agent.");
+                return Failure("agent_run_requires_clear", AgentText.RuntimeClearExternalRunFirst);
             }
         }
 
@@ -622,7 +623,7 @@ public sealed partial class GovernedAgentRuntime :
         {
             return Failure(
                 "agent_workspace_mismatch",
-                "The agent conversation belongs to a different workspace.");
+                AgentText.RuntimeConversationOtherWorkspace);
         }
 
         IAgentProviderBinding providerBinding;
@@ -635,14 +636,14 @@ public sealed partial class GovernedAgentRuntime :
         {
             return Failure(
                 "agent_provider_unavailable",
-                "Choose an enabled AI-provider profile.");
+                AgentText.RuntimeChooseProvider);
         }
 
         if (providerBinding.ProfileId != request.ProviderId)
         {
             return Failure(
                 "agent_provider_changed",
-                "The resolved AI-provider profile does not match the selected profile.");
+                AgentText.RuntimeProviderMismatch);
         }
 
         AgentPolicy requestedPolicy;
@@ -654,7 +655,7 @@ public sealed partial class GovernedAgentRuntime :
         {
             return Failure(
                 "agent_policy_endpoint_invalid",
-                "The trusted agent policy does not match an available provider profile and model.");
+                AgentText.RuntimePolicyProviderMismatch);
         }
 
         var selectedModel = request.Model;
@@ -668,21 +669,21 @@ public sealed partial class GovernedAgentRuntime :
             {
                 return Failure(
                     "agent_busy",
-                    "Wait for the current provider, panel action, or policy change to finish.");
+                    AgentText.RuntimeWaitForCurrentWork);
             }
 
             if (!TryResumeStoppedConversationUnsafe())
             {
                 return Failure(
                     "agent_run_stopped",
-                    "The stopped conversation could not be resumed safely.");
+                    AgentText.RuntimeStoppedNotResumable);
             }
 
             if (_snapshot.State == GovernedAgentState.Failed)
             {
                 return Failure(
                     "agent_run_requires_clear",
-                    "Clear the failed run before starting another one.");
+                    AgentText.RuntimeClearFailedRunFirst);
             }
 
             var compatibilityError = ValidateExistingRun(request, requestedPolicy);
@@ -715,8 +716,8 @@ public sealed partial class GovernedAgentRuntime :
                 ProvisionalAssistantText = string.Empty,
                 ProvisionalReasoningSummary = string.Empty,
                 Status = _session is null
-                    ? "Resolving the selected panel scope…"
-                    : "Thinking…",
+                    ? AgentText.RuntimeResolvingScope
+                    : AgentText.ThinkingEllipsis,
                 PendingApproval = null,
                 PendingQuestion = null,
                 PendingCapabilityRequest = null,
@@ -759,8 +760,8 @@ public sealed partial class GovernedAgentRuntime :
                 }
 
                 const string code = "agent_target_unavailable";
-                const string message =
-                    "The selected workspace context is temporarily unavailable. Retry.";
+                var message =
+                    AgentText.RuntimeContextUnavailableRetry;
                 return !HasEstablishedRun() || SupportsLiveTopology(request.Target)
                     ? FinishRecoverableSetupFailure(
                         turnCancellation,
@@ -830,7 +831,7 @@ public sealed partial class GovernedAgentRuntime :
                         turnCancellation,
                         baseMessages,
                         StableCode(registrationError.Code),
-                        "The governed agent run could not be registered.");
+                        AgentText.RuntimeRunNotRegistered);
                 }
             }
 
@@ -855,7 +856,7 @@ public sealed partial class GovernedAgentRuntime :
                     turnCancellation,
                     baseMessages,
                     mcpError.StableCode,
-                    "The configured MCP tool manifest could not be frozen safely.");
+                    AgentText.RuntimeManifestNotFrozen);
             }
 
             setupStage = "tool_catalog";
@@ -876,7 +877,7 @@ public sealed partial class GovernedAgentRuntime :
                     turnCancellation,
                     baseMessages,
                     "agent_provider_configuration_changed",
-                    "The AI-provider profile changed while preparing the request. Send again.");
+                    AgentText.RuntimeProviderChangedSendAgain);
             }
 
             var disclosedDraftCount = 0;
@@ -893,7 +894,7 @@ public sealed partial class GovernedAgentRuntime :
                     turnCancellation,
                     baseMessages,
                     "agent_provider_unavailable",
-                    "The selected AI provider or model could not be prepared. Check the selection and send again.");
+                    AgentText.RuntimeProviderNotPrepared);
             }
 
             if (_chatSecrets is not null)
@@ -903,7 +904,7 @@ public sealed partial class GovernedAgentRuntime :
                     || request.DiscloseHiddenMessageIds.Length > 4096 || request.DiscloseHiddenReferences.Length > 4096)
                 {
                     return FinishRecoverableSetupFailure(turnCancellation, baseMessages,
-                        "agent_hidden_selection_invalid", "Choose hidden content from this workspace conversation before sending it.");
+                        "agent_hidden_selection_invalid", AgentText.RuntimeHiddenContentOtherConversation);
                 }
                 var selectedMessages = Snapshot.Messages.Where(message => message.ChatMessageId is not null
                     && request.DiscloseHiddenMessageIds.Contains(message.ChatMessageId, StringComparer.Ordinal)).ToArray();
@@ -914,14 +915,14 @@ public sealed partial class GovernedAgentRuntime :
                     || request.DiscloseHiddenReferences.Any(reference => !known.Contains(reference)))
                 {
                     return FinishRecoverableSetupFailure(turnCancellation, baseMessages,
-                        "agent_hidden_selection_invalid", "Choose hidden content from this workspace conversation before sending it.");
+                        "agent_hidden_selection_invalid", AgentText.RuntimeHiddenContentOtherConversation);
                 }
                 foreach (var reference in request.DiscloseHiddenReferences.Distinct())
                 {
                     if (!await _chatSecrets.CanResolveAsync(reference, turnCancellation.Token).ConfigureAwait(false))
                     {
                         return FinishRecoverableSetupFailure(turnCancellation, baseMessages,
-                            "agent_hidden_content_unavailable", $"The selected hidden content isn't available. Unlock {PlatformTerms.SecretStore}, or send without the originals.");
+                            "agent_hidden_content_unavailable", AgentText.RuntimeHiddenContentUnlock(PlatformTerms.SecretStore));
                     }
                 }
                 disclosedDraftCount = request.DiscloseDraftSecrets
@@ -938,7 +939,7 @@ public sealed partial class GovernedAgentRuntime :
                     turnCancellation,
                     baseMessages,
                     "agent_conversation_route_unavailable",
-                    "The conversation route could not be updated safely.");
+                    AgentText.RuntimeRouteNotUpdated);
             }
 
             setupStage = "conversation_compaction";
@@ -1027,7 +1028,7 @@ public sealed partial class GovernedAgentRuntime :
                 turnCancellation,
                 ProjectMessages(session!),
                 "agent_turn_orchestration_failed",
-                "Something inside Asura stopped the agent's turn. Try sending the message again.");
+                AgentText.RuntimeTurnStoppedInternally);
         }
         finally
         {
@@ -1052,7 +1053,7 @@ public sealed partial class GovernedAgentRuntime :
                 return new GovernedAgentDecisionResult(
                     false,
                     "approval_not_found",
-                    "That approval is no longer pending.");
+                    AgentText.RuntimeApprovalNotPending);
             }
 
             if (awaiter.DecisionStarted)
@@ -1060,7 +1061,7 @@ public sealed partial class GovernedAgentRuntime :
                 return new GovernedAgentDecisionResult(
                     false,
                     "approval_decision_pending",
-                    "An approval decision is already being applied.");
+                    AgentText.RuntimeApprovalInProgress);
             }
 
             awaiter.DecisionStarted = true;
@@ -1088,7 +1089,7 @@ public sealed partial class GovernedAgentRuntime :
             return new GovernedAgentDecisionResult(
                 false,
                 "approval_decision_cancelled",
-                "The approval decision was canceled.");
+                AgentText.RuntimeApprovalCanceled);
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
@@ -1104,7 +1105,7 @@ public sealed partial class GovernedAgentRuntime :
             return new GovernedAgentDecisionResult(
                 false,
                 "approval_unavailable",
-                "The approval service is temporarily unavailable.");
+                AgentText.RuntimeApprovalServiceUnavailable);
         }
 
         CompleteApproval(awaiter, result, approved);
@@ -1126,7 +1127,7 @@ public sealed partial class GovernedAgentRuntime :
                 return new GovernedAgentActionCancellationResult(
                     false,
                     "agent_action_not_running",
-                    "There is no agent action to cancel.");
+                    AgentText.RuntimeNoActionToCancel);
             }
 
             if (activeAction.CancellationRequested)
@@ -1134,7 +1135,7 @@ public sealed partial class GovernedAgentRuntime :
                 return new GovernedAgentActionCancellationResult(
                     false,
                     "agent_action_cancel_already_requested",
-                    "Cancellation was already requested for this agent action.");
+                    AgentText.RuntimeCancelAlreadyRequested);
             }
 
             cancellation = activeAction.RequestCancellation();
@@ -1144,7 +1145,7 @@ public sealed partial class GovernedAgentRuntime :
                 {
                     CancellationRequested = true,
                 },
-                Status = "Canceling this action…",
+                Status = AgentText.RuntimeCancelingAction,
             };
         }
 
@@ -1167,7 +1168,7 @@ public sealed partial class GovernedAgentRuntime :
         return new GovernedAgentActionCancellationResult(
             true,
             "agent_action_cancel_requested",
-            "Cancellation was requested for this agent action.");
+            AgentText.RuntimeCancelRequested);
     }
 
     public async ValueTask<GovernedAgentStopResult> StopAsync(
@@ -1187,7 +1188,7 @@ public sealed partial class GovernedAgentRuntime :
                 return new GovernedAgentStopResult(
                     false,
                     "agent_clear_in_progress",
-                    "The agent run is already being cleared.");
+                    AgentText.RuntimeAlreadyClearing);
             }
 
             hadRun = _session is not null || _turnCancellation is not null;
@@ -1196,7 +1197,7 @@ public sealed partial class GovernedAgentRuntime :
                 return new GovernedAgentStopResult(
                     false,
                     "agent_not_running",
-                    "There is no agent run to stop.");
+                    AgentText.RuntimeNoRunToStop);
             }
 
             turnCancellation = _turnCancellation;
@@ -1220,7 +1221,7 @@ public sealed partial class GovernedAgentRuntime :
                 CurrentProgress = null,
                 SteeringAvailable = false,
                 SteeringGeneration = null,
-                Status = "Stopping the agent and revoking its authority…",
+                Status = AgentText.RuntimeStopping,
             };
         }
 
@@ -1231,14 +1232,14 @@ public sealed partial class GovernedAgentRuntime :
         CancelDetachedQuestionAwaiter(
             question,
             "question_cancelled",
-            "The agent question was canceled.");
+            AgentText.RuntimeQuestionCanceled);
         await AuditDetachedCapabilityRequestCancellationAsync(
                 capabilityRequest)
             .ConfigureAwait(false);
         CancelDetachedCapabilityRequestAwaiter(
             capabilityRequest,
             "capability_request_cancelled",
-            "The capability request was canceled.");
+            AgentText.RuntimeCapabilityRequestCanceled);
 
         var cancellationError = await CancelRegisteredRunBestEffortAsync(
                 "user_stop",
@@ -1273,8 +1274,8 @@ public sealed partial class GovernedAgentRuntime :
                     PolicyGeneration = _policyGeneration,
                     YoloAuthority = null,
                     Status = cancellationError is null
-                        ? "Agent stopped. Its panel authority was revoked."
-                        : "Agent stopped locally; authority revocation could not be confirmed.",
+                        ? AgentText.RuntimeStoppedRevoked
+                        : AgentText.RuntimeStoppedRevocationUnconfirmed,
                 };
             }
         }
@@ -1286,8 +1287,8 @@ public sealed partial class GovernedAgentRuntime :
                 ? "agent_stopped"
                 : StableCode(cancellationError.Code),
             cancellationError is null
-                ? "The agent was stopped."
-                : "The agent stopped, but authority revocation could not be confirmed.");
+                ? AgentText.RuntimeStopped
+                : AgentText.RuntimeStoppedRevocationUnconfirmedResult);
     }
 
     public async ValueTask<GovernedAgentPolicyResult> EnableYoloAsync(
@@ -1326,7 +1327,7 @@ public sealed partial class GovernedAgentRuntime :
             {
                 return PolicyFailure(
                     "agent_busy",
-                    "Another agent lifecycle or policy change is already in progress.");
+                    AgentText.RuntimePolicyChangeInProgress);
             }
 
             if (!_runRegistered
@@ -1335,14 +1336,14 @@ public sealed partial class GovernedAgentRuntime :
             {
                 return PolicyFailure(
                     "agent_run_not_bound",
-                    "There is no live run to update; the composer applies its selected mode to the next prompt.");
+                    AgentText.RuntimeNoLiveRun);
             }
 
             if (_snapshot.YoloAuthority is not null)
             {
                 return PolicyFailure(
                     "yolo_already_enabled",
-                    "Full access is already enabled for this run.");
+                    AgentText.RuntimeFullAccessAlreadyOn);
             }
 
             var now = _timeProvider.GetUtcNow().ToUniversalTime();
@@ -1399,7 +1400,7 @@ public sealed partial class GovernedAgentRuntime :
             return PausePolicyChangeForRetry(
                 update,
                 error,
-                "Full access could not be confirmed. Retry the mode change.");
+                AgentText.RuntimeFullAccessRetry);
         }
 
         await CloseMcpRunIfOpenBestEffortAsync(update.RunId)
@@ -1417,7 +1418,7 @@ public sealed partial class GovernedAgentRuntime :
                 DisposeYoloExpiryTimerUnsafe();
                 return PolicyFailure(
                     "agent_run_stopped",
-                    "The run stopped before YOLO could become active.");
+                    AgentText.RuntimeStoppedBeforeYolo);
             }
 
             _effectivePolicy = update.Policy;
@@ -1443,8 +1444,7 @@ public sealed partial class GovernedAgentRuntime :
                     ? _snapshot.PendingApproval
                     : null,
                 Status =
-                    "Full access enabled for agent actions in this run. "
-                    + "Disable it at any time or stop the run.",
+                    AgentText.RuntimeFullAccessEnabledStatus,
             };
             _policyChangeInFlight = false;
             _pendingPolicyUpdate = null;
@@ -1465,7 +1465,7 @@ public sealed partial class GovernedAgentRuntime :
         return new GovernedAgentPolicyResult(
             true,
             "yolo_enabled",
-            "Full access is enabled for agent actions in this run.");
+            AgentText.RuntimeFullAccessEnabled);
     }
 
     public ValueTask<GovernedAgentPolicyResult> DisableYoloAsync(
@@ -1655,8 +1655,8 @@ public sealed partial class GovernedAgentRuntime :
                 PolicyGeneration = _policyGeneration,
                 YoloAuthority = null,
                 Status = _session is null
-                    ? "Agent runtime disposed."
-                    : "Agent runtime disposed; run-local authority was discarded.",
+                    ? AgentText.RuntimeDisposed
+                    : AgentText.RuntimeDisposedAuthorityDiscarded,
             };
         }
 
@@ -1666,14 +1666,14 @@ public sealed partial class GovernedAgentRuntime :
         CancelDetachedQuestionAwaiter(
             question,
             "question_cancelled",
-            "The agent question was canceled.");
+            AgentText.RuntimeQuestionCanceled);
         await AuditDetachedCapabilityRequestCancellationAsync(
                 capabilityRequest)
             .ConfigureAwait(false);
         CancelDetachedCapabilityRequestAwaiter(
             capabilityRequest,
             "capability_request_cancelled",
-            "The capability request was canceled.");
+            AgentText.RuntimeCapabilityRequestCanceled);
         var revocationError = await CancelRegisteredRunBestEffortAsync(
                 "runtime_disposed",
                 CancellationToken.None)
@@ -1703,7 +1703,7 @@ public sealed partial class GovernedAgentRuntime :
             {
                 return PolicyFailure(
                     "policy_change_in_progress",
-                    "Another agent policy change is already in progress.");
+                    AgentText.RuntimePolicyAlreadyChanging);
             }
 
             if (!_runRegistered
@@ -1713,7 +1713,7 @@ public sealed partial class GovernedAgentRuntime :
             {
                 return PolicyFailure(
                     "yolo_not_enabled",
-                    "YOLO is not enabled for this run.");
+                    AgentText.RuntimeYoloNotEnabled);
             }
 
             if (reason == YoloEndReason.Expired)
@@ -1726,7 +1726,7 @@ public sealed partial class GovernedAgentRuntime :
                     ReplaceYoloExpiryTimerUnsafe(remaining);
                     return PolicyFailure(
                         "yolo_not_expired",
-                        "The YOLO window has not expired.");
+                        AgentText.RuntimeYoloNotExpired);
                 }
             }
 
@@ -1758,8 +1758,8 @@ public sealed partial class GovernedAgentRuntime :
                 update,
                 error,
                 reason == YoloEndReason.Expired
-                    ? "Full access expired, but the policy change could not be confirmed. Retry."
-                    : "The approval mode change could not be confirmed. Retry.");
+                    ? AgentText.RuntimeFullAccessExpiredRetry
+                    : AgentText.RuntimeApprovalModeRetry);
         }
 
         lock (_gate)
@@ -1779,8 +1779,8 @@ public sealed partial class GovernedAgentRuntime :
                 PolicyGeneration = _policyGeneration,
                 YoloAuthority = null,
                 Status = reason == YoloEndReason.Expired
-                    ? "YOLO expired. Per-action terminal policy is active again."
-                    : "YOLO disabled. Per-action terminal policy is active again.",
+                    ? AgentText.RuntimeYoloExpiredStatus
+                    : AgentText.RuntimeYoloDisabledStatus,
             };
         }
 
@@ -1791,8 +1791,8 @@ public sealed partial class GovernedAgentRuntime :
                 ? "yolo_expired"
                 : "yolo_disabled",
             reason == YoloEndReason.Expired
-                ? "The YOLO window expired."
-                : "YOLO was disabled.");
+                ? AgentText.RuntimeYoloExpired
+                : AgentText.RuntimeYoloDisabled);
     }
 
     private async ValueTask<AgentAuthorizationError?>
@@ -2068,7 +2068,7 @@ public sealed partial class GovernedAgentRuntime :
                         : StableCode(revocationError.Code),
                     revocationError is null
                         ? toolRefresh.Message
-                        : "The workspace topology could not be refreshed, and agent authority revocation could not be confirmed.");
+                        : AgentText.RuntimeTopologyRefreshFailed);
             }
 
             var continuationTools = toolRefresh.Tools;
@@ -2079,10 +2079,10 @@ public sealed partial class GovernedAgentRuntime :
             }
 
             SetStreamingStatus(steering is not null
-                ? "Applying queued steering…"
+                ? AgentText.RuntimeApplyingQueuedSteering
                 : toolResults.Length == 1
-                    ? "Returning the governed tool result to the provider…"
-                    : "Returning the governed tool results to the provider…");
+                    ? AgentText.RuntimeReturningToolResult
+                    : AgentText.RuntimeReturningToolResults);
             result = await RunProviderOperationRecoveringOverflowAsync(
                     session,
                     steering is null
@@ -2174,7 +2174,7 @@ public sealed partial class GovernedAgentRuntime :
                             : StableCode(revocationError.Code),
                         revocationError is null
                             ? toolRefresh.Message
-                            : "The queued follow-up target could not be refreshed, and agent authority revocation could not be confirmed.");
+                            : AgentText.RuntimeFollowUpTargetRefreshFailed);
                 }
 
                 return await RunProviderAndToolsAsync(
@@ -2192,7 +2192,7 @@ public sealed partial class GovernedAgentRuntime :
             return new GovernedAgentSendResult(
                 true,
                 "agent_turn_completed",
-                "The governed agent turn completed.",
+                AgentText.RuntimeTurnCompleted,
                 InitialPromptCommitted: transition.IsCompleted);
         }
 
@@ -2212,7 +2212,7 @@ public sealed partial class GovernedAgentRuntime :
         var failureCode = result.ProviderFailure?.StableCode
             ?? StableCode(result.ErrorCode ?? AgentTurnErrorCode.ProviderFailure);
         var failureMessage = result.ProviderFailure?.Message
-            ?? "The provider request failed before a response was completed.";
+            ?? AgentText.RuntimeProviderRequestFailed;
         // The failed request left the conversation as it was. A failed run
         // waits for Clear, which deleted the conversation, so every error
         // ended the chat until the app restarted and reloaded it. The run
@@ -2228,7 +2228,7 @@ public sealed partial class GovernedAgentRuntime :
             failureCode,
             failedRunRevocation is null
                 ? failureMessage
-                : failureMessage + " Agent authority revocation could not be confirmed.");
+                : AgentText.RuntimeFailureRevocationUnconfirmed(failureMessage));
     }
 
     private async ValueTask<ConversationCompactionOutcome>
@@ -2250,7 +2250,7 @@ public sealed partial class GovernedAgentRuntime :
             selection = _effectivePolicy.CompactionModel;
         }
 
-        SetStreamingStatus("Compacting the conversation…");
+        SetStreamingStatus(AgentText.RuntimeCompactingStatus);
         var compactor = new ProviderConversationCompactor(
             _providerResolver,
             selection,
@@ -2280,9 +2280,9 @@ public sealed partial class GovernedAgentRuntime :
                 return ConversationCompactionOutcome.Failure(
                     code,
                     CompactionFailureMessage(
-                        "The conversation could not be compacted before the next provider request.",
                         compactor,
-                        "Retry."));
+                        AgentText.RuntimeCompactionBeforeRequestReasonRetry,
+                        AgentText.RuntimeCompactionBeforeRequestRetry));
             }
 
             lock (_gate)
@@ -2304,7 +2304,7 @@ public sealed partial class GovernedAgentRuntime :
                 exception);
             return ConversationCompactionOutcome.Failure(
                 "agent_compaction_failed",
-                "The conversation could not be compacted before the next provider request. Retry.");
+                AgentText.RuntimeCompactionBeforeRequestRetry);
         }
     }
 
@@ -2332,7 +2332,7 @@ public sealed partial class GovernedAgentRuntime :
             code,
             message.Length <= MaximumFailureMessageLength
                 ? message
-                : "The conversation could not be compacted to fit the model. Start a new chat.")
+                : AgentText.RuntimeCompactionToFitStartNew)
     {
         private const int MaximumFailureMessageLength = 512;
     }
@@ -2383,7 +2383,7 @@ public sealed partial class GovernedAgentRuntime :
             _titleCancellation = titleCancellation;
         }
 
-        SetStreamingStatus("Naming the conversation…");
+        SetStreamingStatus(AgentText.RuntimeNamingConversation);
         try
         {
             var generator = new ProviderConversationTitleGenerator(
@@ -2452,9 +2452,7 @@ public sealed partial class GovernedAgentRuntime :
                 turnCancellation,
                 ProjectMessages(session),
                 AgentActionFailureCodes.CompletionAuditUnavailable,
-                "The action may have completed, but its audit outcome "
-                + "is unresolved. The run was quarantined and must be cleared "
-                + "before reuse.");
+                AgentText.RuntimeAuditOutcomeUnresolved);
         }
 
         if (string.Equals(
@@ -2548,12 +2546,12 @@ public sealed partial class GovernedAgentRuntime :
     /// a refusal — so it never reads as an unexplained dead end.
     /// </summary>
     internal static string CompactionFailureMessage(
-        string failure,
         ProviderConversationCompactor compactor,
-        string advice) =>
+        Func<string, string> withReason,
+        string withoutReason) =>
         compactor.FailureReason is { Length: > 0 } reason
-            ? $"{failure} {reason} {advice}"
-            : $"{failure} {advice}";
+            ? withReason(reason)
+            : withoutReason;
 
     /// <summary>
     /// Compacts after the provider refused the conversation as too long, then
@@ -2569,7 +2567,7 @@ public sealed partial class GovernedAgentRuntime :
             selection = _effectivePolicy.CompactionModel;
         }
 
-        SetStreamingStatus("The conversation outgrew the model’s context. Compacting older messages…");
+        SetStreamingStatus(AgentText.RuntimeContextOverflowCompacting);
         var compactor = new ProviderConversationCompactor(_providerResolver, selection, _chatSecrets);
         AgentCompactionResult result;
         try
@@ -2583,9 +2581,9 @@ public sealed partial class GovernedAgentRuntime :
             return ConversationCompactionOutcome.Failure(
                 "agent_compaction_failed",
                 CompactionFailureMessage(
-                    "The conversation could not be compacted to fit the model.",
                     compactor,
-                    "Start a new chat."));
+                    AgentText.RuntimeCompactionToFitReasonStartNew,
+                    AgentText.RuntimeCompactionToFitStartNew));
         }
 
         if (!result.Succeeded)
@@ -2596,9 +2594,9 @@ public sealed partial class GovernedAgentRuntime :
             return ConversationCompactionOutcome.Failure(
                 result.ErrorCode is { } code ? StableCompactionCode(code) : "agent_compaction_failed",
                 CompactionFailureMessage(
-                    "The conversation could not be compacted to fit the model.",
                     compactor,
-                    "Start a new chat."));
+                    AgentText.RuntimeCompactionToFitReasonStartNew,
+                    AgentText.RuntimeCompactionToFitStartNew));
         }
 
         lock (_gate)
@@ -2670,7 +2668,7 @@ public sealed partial class GovernedAgentRuntime :
         CancellationTokenSource turnCancellation,
         bool allowSteering = false)
     {
-        SetStreamingStatus("Thinking…", clearProvisional: true);
+        SetStreamingStatus(AgentText.ThinkingEllipsis, clearProvisional: true);
         var afterSequence = session.Snapshot().LastSequence;
         var pendingOperation = operation();
         var generation = new ProviderGeneration(session.Snapshot().Generation);
@@ -2971,7 +2969,7 @@ public sealed partial class GovernedAgentRuntime :
                 PendingQuestion = null,
                 PendingCapabilityRequest = null,
                 ActiveTool = null,
-                Status = "Waiting for your one-action approval…",
+                Status = AgentText.RuntimeWaitingForApproval,
             };
         }
 
@@ -3066,13 +3064,13 @@ public sealed partial class GovernedAgentRuntime :
                 Status = result switch
                 {
                     AgentAuthorizationResult.Authorized =>
-                        "Approval accepted; preparing the exact action…",
+                        AgentText.RuntimeApprovalAcceptedPreparing,
                     AgentAuthorizationResult.Denied
                     {
                         Error.Code: AgentAuthorizationErrorCode.ApprovalExpired,
-                    } => "Approval expired; preparing a fresh request…",
-                    _ when approved => "Approval could not be applied.",
-                    _ => "Action denied; returning that result to the provider…",
+                    } => AgentText.RuntimeApprovalExpiredPreparing,
+                    _ when approved => AgentText.RuntimeApprovalNotApplied,
+                    _ => AgentText.RuntimeActionDeniedReturning,
                 },
             };
         }
@@ -3603,7 +3601,7 @@ public sealed partial class GovernedAgentRuntime :
                     {
                         error = Failure(
                             "agent_restored_conversation_invalid",
-                            "The saved conversation could not be resumed safely.");
+                            AgentText.RuntimeSavedNotResumable);
                         return false;
                     }
 
@@ -3616,7 +3614,7 @@ public sealed partial class GovernedAgentRuntime :
                         {
                             error = Failure(
                                 "agent_restored_conversation_invalid",
-                                "The saved conversation system context could not be refreshed safely.");
+                                AgentText.RuntimeSavedContextNotRefreshed);
                             return false;
                         }
                     }
@@ -3660,7 +3658,7 @@ public sealed partial class GovernedAgentRuntime :
             {
                 error = Failure(
                     "agent_target_changed",
-                    "The workspace identity of this run changed. Clear it before continuing.");
+                    AgentText.RuntimeWorkspaceIdentityChanged);
                 return false;
             }
 
@@ -3674,7 +3672,7 @@ public sealed partial class GovernedAgentRuntime :
             {
                 error = Failure(
                     "agent_target_changed",
-                    "The exact panel membership of this run changed. Clear it before continuing.");
+                    AgentText.RuntimePanelMembershipChanged);
                 return false;
             }
 
@@ -3812,14 +3810,14 @@ public sealed partial class GovernedAgentRuntime :
         {
             return Failure(
                 "agent_target_changed",
-                "Clear the current run before changing its panel scope.");
+                AgentText.RuntimeClearBeforeScopeChange);
         }
 
         if (!PolicyPermissionsEqual(_baselinePolicy, requestedPolicy))
         {
             return Failure(
                 "agent_policy_changed",
-                "Clear the current run before changing its trusted policy.");
+                AgentText.RuntimeClearBeforePolicyChange);
         }
 
         return null;
@@ -3860,7 +3858,7 @@ public sealed partial class GovernedAgentRuntime :
                 CapabilityNotice = CapabilityNotice(
                     terminals.Length,
                     mutationPanels),
-                Status = "Thinking…",
+                Status = AgentText.ThinkingEllipsis,
             };
         }
 
@@ -4730,7 +4728,7 @@ public sealed partial class GovernedAgentRuntime :
         SharedContextSummary(
             [.. panels.Where(panel => panel.Kind == PanelKind.Terminal)],
             panel => panel.ConnectionBoundary,
-            "terminal connections");
+            AgentText.RuntimeContextTerminalConnections);
 
     private static string? WorkingDirectorySummary(
         IReadOnlyList<AgentContextPanel> panels) =>
@@ -4738,12 +4736,12 @@ public sealed partial class GovernedAgentRuntime :
             [.. panels.Where(panel => panel.Kind == PanelKind.Terminal)],
             panel => panel.CurrentWorkingDirectory
                 ?? panel.InitialWorkingDirectory,
-            "working directories");
+            AgentText.RuntimeContextWorkingDirectories);
 
     private static string? SharedContextSummary(
         IReadOnlyList<AgentContextPanel> panels,
         Func<AgentContextPanel, string?> selector,
-        string pluralLabel)
+        Func<long, string> countLabel)
     {
         if (panels.Count == 0)
         {
@@ -4763,7 +4761,7 @@ public sealed partial class GovernedAgentRuntime :
 
         return panels.Count == 1 && values.Length == 0
             ? null
-            : $"{panels.Count} {pluralLabel}";
+            : countLabel(panels.Count);
     }
 
     private static string? CapabilityNotice(
@@ -4777,15 +4775,10 @@ public sealed partial class GovernedAgentRuntime :
 
         if (mutationTerminalCount == 0)
         {
-            return terminalCount == 1
-                ? "This terminal renderer currently supports governed reads and waits only. "
-                  + "Agent input remains disabled until physical human input can preempt it safely."
-                : $"All {terminalCount} terminals currently support governed reads and waits only. "
-                  + "Agent input remains disabled until physical human input can preempt it safely.";
+            return AgentText.RuntimeTerminalsReadOnly(terminalCount);
         }
 
-        return $"Governed input is available in {mutationTerminalCount} of "
-            + $"{terminalCount} terminals; the rest remain read/wait-only.";
+        return AgentText.RuntimeTerminalsPartlyWritable(mutationTerminalCount, terminalCount);
     }
 
     private ActiveActionCancellation BeginToolActivity(
@@ -4821,7 +4814,7 @@ public sealed partial class GovernedAgentRuntime :
                 PendingCapabilityRequest = null,
                 ActiveTool = activity,
                 PanelActivity = activity,
-                Status = $"Running {descriptor.Title}…",
+                Status = AgentText.RuntimeRunningTool(descriptor.Title),
             };
         }
 
@@ -5064,16 +5057,16 @@ public sealed partial class GovernedAgentRuntime :
         stage switch
         {
             "workspace_context" or "panel_capabilities" =>
-                "The selected workspace context is temporarily unavailable. Retry.",
+                AgentText.RuntimeContextUnavailableRetry,
             "run_registration" =>
-                "The agent could not register this run. Retry.",
+                AgentText.RuntimeSetupRegisterRetry,
             "mcp_manifest" =>
-                "The agent could not initialize its tool manifest. Retry.",
+                AgentText.RuntimeSetupManifestRetry,
             "provider_binding" =>
-                "The selected AI provider could not be initialized. Retry.",
+                AgentText.RuntimeSetupProviderRetry,
             "conversation_checkpoint" =>
-                "The conversation could not be prepared for this turn. Retry.",
-            _ => "The agent could not start this turn. Retry.",
+                AgentText.RuntimeSetupConversationRetry,
+            _ => AgentText.RuntimeSetupTurnRetry,
         };
 
     private GovernedAgentSendResult FinishCancelled(
@@ -5113,8 +5106,8 @@ public sealed partial class GovernedAgentRuntime :
                     PolicyGeneration = _policyGeneration,
                     YoloAuthority = null,
                     Status = authorityRevoked
-                        ? "Agent stopped. Its panel authority was revoked."
-                        : "Agent stopped locally; authority revocation could not be confirmed.",
+                        ? AgentText.RuntimeStoppedRevoked
+                        : AgentText.RuntimeStoppedRevocationUnconfirmed,
                 };
             }
         }
@@ -5123,7 +5116,7 @@ public sealed partial class GovernedAgentRuntime :
         return new GovernedAgentSendResult(
             false,
             "agent_cancelled",
-            "The governed agent turn was canceled.",
+            AgentText.RuntimeTurnCanceled,
             initialPromptCommitted);
     }
 
@@ -5239,11 +5232,11 @@ public sealed partial class GovernedAgentRuntime :
         CancelDetachedQuestionAwaiter(
             question,
             "question_cancelled",
-            "The agent question was canceled.");
+            AgentText.RuntimeQuestionCanceled);
         CancelDetachedCapabilityRequestAwaiter(
             capabilityRequest,
             "capability_request_cancelled",
-            "The capability request was canceled.");
+            AgentText.RuntimeCapabilityRequestCanceled);
         turnCancellation.Dispose();
         if (releaseHistory)
         {
@@ -5289,7 +5282,7 @@ public sealed partial class GovernedAgentRuntime :
             State = GovernedAgentState.Ready,
             RunId = null,
             SelectedConversationRunId = _restoredSession.RunId,
-            Status = "Resuming the conversation…",
+            Status = AgentText.RuntimeResumingConversation,
         };
 
         return true;
@@ -5740,7 +5733,7 @@ public sealed partial class GovernedAgentRuntime :
             AgentAuthorizationResult.Authorized => new GovernedAgentDecisionResult(
                 true,
                 "approval_accepted",
-                "The exact action was approved once."),
+                AgentText.RuntimeActionApprovedOnce),
             AgentAuthorizationResult.Denied denied
                 when !approved
                      && denied.Error.Code
@@ -5748,21 +5741,21 @@ public sealed partial class GovernedAgentRuntime :
                 new GovernedAgentDecisionResult(
                     true,
                     "approval_denied",
-                    "The exact action was denied."),
+                    AgentText.RuntimeActionDenied),
             AgentAuthorizationResult.Denied denied =>
                 new GovernedAgentDecisionResult(
                     false,
                     StableCode(denied.Error.Code),
-                    "The approval could not be applied."),
+                    AgentText.RuntimeApprovalCouldNotApply),
             AgentAuthorizationResult.ApprovalRequired =>
                 new GovernedAgentDecisionResult(
                     false,
                     "approval_still_required",
-                    "The action still requires approval."),
+                    AgentText.RuntimeActionStillNeedsApproval),
             _ => new GovernedAgentDecisionResult(
                 false,
                 "approval_failed",
-                "The approval could not be applied."),
+                AgentText.RuntimeApprovalCouldNotApply),
         };
 
     private static string TargetTitle(AgentContextSnapshot context)
@@ -5885,7 +5878,7 @@ public sealed partial class GovernedAgentRuntime :
             Messages: [],
             EffectivePolicy: policy,
             ProvisionalAssistantText: string.Empty,
-            Status: "Choose an AI provider and an active terminal.",
+            Status: AgentText.RuntimeChooseProviderAndTerminal,
             TerminalMutationPermission:
                 policy.GetPermission(AgentCapability.RunCommands),
             BaselinePolicy: policy,

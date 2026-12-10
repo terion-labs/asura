@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Desktop;
 
@@ -114,7 +115,7 @@ internal sealed class IsolatedPosixFilePanelClient : IFilePanelClient
 
         var entry = TryParseEntry(location.Parent, result.Value!.TrimEnd('\n'));
         return entry is null
-            ? Failure<FilePanelEntry>("file_stat_invalid", "The environment returned invalid file metadata.")
+            ? Failure<FilePanelEntry>("file_stat_invalid", FilesText.EnvironmentInvalidMetadata)
             : FilePanelResult<FilePanelEntry>.Success(entry);
     }
 
@@ -139,7 +140,7 @@ internal sealed class IsolatedPosixFilePanelClient : IFilePanelClient
             .ConfigureAwait(false);
         if (result.Outcome != ConnectionCommandOutcome.Exited || result.ExitCode != 0)
         {
-            return Failure<FilePanelPreview>("file_preview_failed", "The file could not be read from the workspace environment.");
+            return Failure<FilePanelPreview>("file_preview_failed", FilesText.EnvironmentPreviewFailed);
         }
 
         var (kind, mediaType) = FilePanelPreviewClassifier.Classify(
@@ -323,13 +324,13 @@ internal sealed class IsolatedPosixFilePanelClient : IFilePanelClient
             return FilePanelResult<string>.Failure(new FilePanelError(
                 FilePanelErrorCode.Cancelled,
                 "file_operation_cancelled",
-                "The file operation was canceled.",
+                FilesText.HostCanceled,
                 Retryable: true));
         }
 
         return result.Outcome == ConnectionCommandOutcome.Exited && result.ExitCode == 0
             ? FilePanelResult<string>.Success(result.StandardOutput)
-            : Failure<string>("file_environment_command_failed", "The workspace environment could not complete the file operation.");
+            : Failure<string>("file_environment_command_failed", FilesText.EnvironmentCommandFailed);
     }
 
     private static FilePanelEntry? TryParseEntry(FilePanelLocation parent, string line)
@@ -392,7 +393,7 @@ internal sealed class IsolatedPosixFilePanelClient : IFilePanelClient
             error = new FilePanelError(
                 FilePanelErrorCode.InvalidLocation,
                 "file_environment_location_invalid",
-                "This location does not belong to the workspace environment.",
+                FilesText.EnvironmentOutsideLocation,
                 Retryable: false);
             return false;
         }
@@ -489,14 +490,14 @@ internal sealed class IsolatedPosixFilePanelClient : IFilePanelClient
     private static FilePanelError InvalidLocationError() => new(
         FilePanelErrorCode.InvalidLocation,
         "file_environment_location_invalid",
-        "This location does not belong to the workspace environment.",
+        FilesText.EnvironmentOutsideLocation,
         Retryable: false);
 
     private static FilePanelResult<T> RootMutationFailure<T>() =>
         FilePanelResult<T>.Failure(new FilePanelError(
             FilePanelErrorCode.RootMutationNotAllowed,
             "file_root_mutation_not_allowed",
-            "The workspace environment root cannot be changed.",
+            FilesText.EnvironmentRootFixed,
             Retryable: false));
 
     private static string DisplayName(byte[] bytes)

@@ -6,6 +6,7 @@ using System.Text;
 using System.Text.Json;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Infrastructure;
 
@@ -125,7 +126,7 @@ public sealed partial class WorkspaceSdkIsolationProvider : IWorkspaceConnection
                 if (!string.Equals(state.Image, image, StringComparison.Ordinal)
                     || !state.Mounts.SequenceEqual(request.Mounts))
                 {
-                    return Failure("Stop the workspace before changing its image or mounts.");
+                    return Failure(WorkspacesText.IsolationRefusalImageChangeWhileRunning);
                 }
 
                 return WorkspaceIsolationResult<WorkspaceIsolationBinding>.Succeed(Acquire(request, state));
@@ -156,16 +157,14 @@ public sealed partial class WorkspaceSdkIsolationProvider : IWorkspaceConnection
                 }
                 if (!string.Equals(savedImage, image, StringComparison.Ordinal))
                 {
-                    return Failure("This workspace environment was made from another image. "
-                        + "To change its image, choose Recreate Environment in the workspace's settings.");
+                    return Failure(WorkspacesText.IsolationRefusalMadeFromAnotherImage);
                 }
             }
             else
             {
                 if (File.Exists(rootfs) || File.Exists(Path.Combine(directory, "preparing.ext4")))
                 {
-                    return Failure("The workspace disk has no verified image identity. "
-                        + "Choose Recreate Environment in the workspace's settings to start with a fresh disk.");
+                    return Failure(WorkspacesText.IsolationRefusalDiskWithoutImageIdentity);
                 }
 
                 // Commit identity before unpacking starts. An interrupted image download
@@ -183,7 +182,7 @@ public sealed partial class WorkspaceSdkIsolationProvider : IWorkspaceConnection
                 {
                     return Failure(MissingDisk);
                 }
-                progress?.Report(new WorkspaceIsolationProgress("Preparing the SDK workspace disk…"));
+                progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressPreparingSdkDisk));
                 await PrepareDiskAsync(request, rootfs, image, progress, cancellationToken).ConfigureAwait(false);
             }
             if (!File.Exists(readyMarker))
@@ -199,7 +198,7 @@ public sealed partial class WorkspaceSdkIsolationProvider : IWorkspaceConnection
                 ResourceName(request.WorkspaceId), "100.64.0.1", "100.64.0.0/30",
                 hostAttachment: new WorkspaceHostNetworkAttachment(
                     Path.Combine(socketDirectory, $"c-{generation}.sock"), Path.Combine(socketDirectory, $"p-{generation}.sock")));
-            progress?.Report(new WorkspaceIsolationProgress("Starting the SDK workspace…"));
+            progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressStartingSdk));
             var configuration = Configuration(request, rootfs, state.Network.HostAttachment!.ControlSocketPath, ["/sbin/init"]);
             state.Process = await StartRuntimeAsync(configuration, directory, cancellationToken).ConfigureAwait(false);
             state.Groups = await ProvisionUserAsync(state.Network.HostAttachment.ControlSocketPath, cancellationToken).ConfigureAwait(false);
@@ -238,7 +237,7 @@ public sealed partial class WorkspaceSdkIsolationProvider : IWorkspaceConnection
                 catch (Exception cleanupFailure) when (cleanupFailure is IOException or UnauthorizedAccessException)
                 {
                     SecretSafeDiagnosticProjection.WriteTrace("workspace.service.prepare-cleanup.failed", cleanupFailure);
-                    return Failure("The connection service couldn't start, and Asura couldn't remove its private files. Restart Asura, then try again.");
+                    return Failure(WorkspacesText.IsolationRefusalServiceCleanupFailed);
                 }
             }
             if (exception is OperationCanceledException && cancellationToken.IsCancellationRequested)
@@ -424,7 +423,7 @@ public sealed partial class WorkspaceSdkIsolationProvider : IWorkspaceConnection
                 // archive instead of making guest-only files impossible to recover.
                 var archive = $"{directory}.retired-{Guid.NewGuid():N}";
                 Directory.Move(directory, archive);
-                progress?.Report(new WorkspaceIsolationProgress($"Previous workspace disk retained at {archive}"));
+                progress?.Report(new WorkspaceIsolationProgress(WorkspacesText.IsolationProgressPreviousDiskRetained(archive)));
             }
 
             CreatePrivateDirectory(directory);

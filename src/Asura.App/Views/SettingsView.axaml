@@ -2,6 +2,8 @@
     x:Class="Asura.App.Views.SettingsView"
     x:DataType="vm:MainWindowViewModel"
     xmlns="https://github.com/avaloniaui"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:converters="using:Asura.App.Converters"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:core="using:Asura.Core"
@@ -102,10 +104,10 @@
             Grid.Row="1"
             Classes="SettingsSearch"
             Margin="{DynamicResource ShellSettingsSidebarSearchInset}"
-            PlaceholderText="Search"
+            PlaceholderText="{x:Static v:CommonText.Search}"
             TextChanged="OnSettingsSearchTextChanged"
             KeyDown="OnSettingsSearchKeyDown"
-            AutomationProperties.Name="Search settings" />
+            AutomationProperties.Name="{x:Static v:SettingsText.NavSearchSettingsAccessibleName}" />
         <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
           <!-- Up and Down move through the pages and show each, as the
                host's sidebar does; Tab leaves for the page. -->
@@ -113,7 +115,7 @@
               x:Name="SettingsNavigation"
               Margin="{DynamicResource ShellSettingsSidebarInset}"
               KeyDown="OnSettingsNavigationKeyDown"
-              AutomationProperties.Name="Settings pages">
+              AutomationProperties.Name="{x:Static v:SettingsText.NavSettingsPagesAccessibleName}">
             <!-- The pages stand in named groups. The second is what every
                  workspace draws on: saved connections, routes and AI
                  providers are kept once, and a workspace's own settings
@@ -121,106 +123,106 @@
             <TextBlock
                 x:Name="GeneralNavigationHeader"
                 Classes="SidebarGroupHeader First"
-                Text="General"
+                Text="{x:Static v:SettingsText.NavGeneralText}"
                 AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="AppearanceNavigationItem"
-                AutomationName="Appearance"
+                AutomationName="{x:Static v:SettingsText.NavAppearanceLabel}"
                 Click="OnAppearanceSettingsClick"
                 Icon="DarkTheme"
                 TileBrush="{DynamicResource ShellSettingsTileGraphiteBrush}"
                 IsActive="{Binding IsAppearanceSettingsVisible}"
-                Label="Appearance" />
+                Label="{x:Static v:SettingsText.NavAppearanceLabel}" />
             <components:ShellNavigationItem
                 x:Name="WorkspacesNavigationItem"
-                AutomationName="Workspaces &amp; Screens"
+                AutomationName="{x:Static v:SettingsText.NavWorkspacesScreensLabel}"
                 Click="OnWorkspaceSettingsClick"
                 Icon="Window"
                 TileBrush="{DynamicResource ShellSettingsTileGreenBrush}"
                 IsActive="{Binding IsWorkspaceSettingsVisible}"
-                Label="Workspaces &amp; Screens" />
+                Label="{x:Static v:SettingsText.NavWorkspacesScreensLabel}" />
             <components:ShellNavigationItem
                 x:Name="KeybindingsNavigationItem"
-                AutomationName="Keyboard Shortcuts"
+                AutomationName="{x:Static v:SettingsText.NavKeyboardShortcutsLabel}"
                 Click="OnKeybindingSettingsClick"
                 Icon="Keyboard"
                 TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
                 IsActive="{Binding IsKeybindingSettingsVisible}"
-                Label="Keyboard Shortcuts" />
+                Label="{x:Static v:SettingsText.NavKeyboardShortcutsLabel}" />
             <components:ShellNavigationItem
                 x:Name="NotificationsNavigationItem"
-                AutomationName="Notifications"
+                AutomationName="{x:Static v:SettingsText.NavNotificationsLabel}"
                 Click="OnNotificationSettingsClick"
                 Icon="Alert"
                 TileBrush="{DynamicResource ShellSettingsTileRedBrush}"
                 IsActive="{Binding IsNotificationSettingsVisible}"
-                Label="Notifications" />
+                Label="{x:Static v:SettingsText.NavNotificationsLabel}" />
             <TextBlock
                 x:Name="SharedNavigationHeader"
                 Classes="SidebarGroupHeader"
-                Text="Shared by All Workspaces"
+                Text="{x:Static v:SettingsText.NavSharedAllWorkspacesText}"
                 AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="ConnectionsNavigationItem"
-                AutomationName="Connections"
+                AutomationName="{x:Static v:SettingsText.NavConnectionsLabel}"
                 Click="OnConnectionSettingsClick"
                 Icon="Server"
                 TileBrush="{DynamicResource ShellSettingsTileSkyBrush}"
                 IsActive="{Binding IsConnectionSettingsVisible}"
-                Label="Connections" />
+                Label="{x:Static v:SettingsText.NavConnectionsLabel}" />
             <components:ShellNavigationItem
                 x:Name="NetworkingNavigationItem"
-                AutomationName="Networking"
+                AutomationName="{x:Static v:SettingsText.NavNetworkingLabel}"
                 Click="OnNetworkingSettingsClick"
                 Icon="Globe"
                 TileBrush="{DynamicResource ShellSettingsTileBlueBrush}"
                 IsActive="{Binding IsNetworkingSettingsVisible}"
-                Label="Networking" />
+                Label="{x:Static v:SettingsText.NavNetworkingLabel}" />
             <components:ShellNavigationItem
                 x:Name="AgentNavigationItem"
-                AutomationName="AI"
+                AutomationName="{x:Static v:SettingsText.NavAILabel}"
                 Click="OnAgentSettingsClick"
                 Icon="Bot"
                 TileBrush="{DynamicResource ShellSettingsTilePurpleBrush}"
                 IsActive="{Binding IsAgentSettingsVisible}"
-                Label="AI" />
+                Label="{x:Static v:SettingsText.NavAILabel}" />
             <TextBlock
                 x:Name="PanelsNavigationHeader"
                 Classes="SidebarGroupHeader"
-                Text="Panels"
+                Text="{x:Static v:SettingsText.NavPanelsText}"
                 AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="FilesNavigationItem"
-                AutomationName="Files &amp; Transfers"
+                AutomationName="{x:Static v:SettingsText.NavFilesTransfersLabel}"
                 Click="OnFilesSettingsClick"
                 Icon="Folder"
                 TileBrush="{DynamicResource ShellSettingsTileSkyBrush}"
                 IsActive="{Binding IsFilesSettingsVisible}"
-                Label="Files &amp; Transfers" />
+                Label="{x:Static v:SettingsText.NavFilesTransfersLabel}" />
             <components:ShellNavigationItem
                 x:Name="BrowserNavigationItem"
-                AutomationName="Browser"
+                AutomationName="{x:Static v:SettingsText.NavBrowserLabel}"
                 Click="OnBrowserSettingsClick"
                 Icon="CompassNorthwest"
                 TileBrush="{DynamicResource ShellSettingsTileBlueBrush}"
                 IsActive="{Binding IsBrowserSettingsVisible}"
-                Label="Browser" />
+                Label="{x:Static v:SettingsText.NavBrowserLabel}" />
             <components:ShellNavigationItem
                 x:Name="TerminalNavigationItem"
-                AutomationName="Terminal"
+                AutomationName="{x:Static v:SettingsText.NavTerminalLabel}"
                 Click="OnTerminalSettingsClick"
                 Icon="WindowConsole"
                 TileBrush="{DynamicResource ShellSettingsTileDarkGrayBrush}"
                 IsActive="{Binding IsTerminalSettingsVisible}"
-                Label="Terminal" />
+                Label="{x:Static v:SettingsText.NavTerminalLabel}" />
             <components:ShellNavigationItem
                 x:Name="QuickTerminalNavigationItem"
-                AutomationName="Quick Terminal"
+                AutomationName="{x:Static v:SettingsText.NavQuickTerminalLabel}"
                 Click="OnQuickTerminalSettingsClick"
                 Icon="PanelTopExpand"
                 TileBrush="{DynamicResource ShellSettingsTileDarkGrayBrush}"
                 IsActive="{Binding IsQuickTerminalSettingsVisible}"
-                Label="Quick Terminal" />
+                Label="{x:Static v:SettingsText.NavQuickTerminalLabel}" />
             <components:ShellNavigationItem
                 x:Name="GitNavigationItem"
                 AutomationName="Git"
@@ -236,34 +238,34 @@
                 AutomationProperties.HeadingLevel="2" />
             <components:ShellNavigationItem
                 x:Name="SecretsNavigationItem"
-                AutomationName="Security &amp; Secrets"
+                AutomationName="{x:Static v:SettingsText.NavSecuritySecretsLabel}"
                 Click="OnSecretsSettingsClick"
                 Icon="LockClosed"
                 TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
                 IsActive="{Binding IsSecretsSettingsVisible}"
-                Label="Security &amp; Secrets" />
+                Label="{x:Static v:SettingsText.NavSecuritySecretsLabel}" />
             <components:ShellNavigationItem
                 x:Name="DiagnosticsNavigationItem"
-                AutomationName="Data &amp; Diagnostics"
+                AutomationName="{x:Static v:SettingsText.NavDataDiagnosticsLabel}"
                 Click="OnDiagnosticsSettingsClick"
                 Icon="DataPie"
                 TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
                 IsActive="{Binding IsDiagnosticsSettingsVisible}"
-                Label="Data &amp; Diagnostics" />
+                Label="{x:Static v:SettingsText.NavDataDiagnosticsLabel}" />
             <components:ShellNavigationItem
                 x:Name="AboutNavigationItem"
-                AutomationName="About"
+                AutomationName="{x:Static v:SettingsText.NavAboutLabel}"
                 Click="OnAboutSettingsClick"
                 Icon="Info"
                 TileBrush="{DynamicResource ShellSettingsTileGrayBrush}"
                 IsActive="{Binding IsAboutSettingsVisible}"
-                Label="About" />
+                Label="{x:Static v:SettingsText.NavAboutLabel}" />
             <TextBlock
                 x:Name="SettingsSearchNoResults"
                 Margin="{DynamicResource ShellSettingsSidebarItemPadding}"
                 Classes="Muted"
                 IsVisible="False"
-                Text="No Results"
+                Text="{x:Static v:SettingsText.NavNoResultsText}"
                 AutomationProperties.LiveSetting="Polite" />
           </StackPanel>
         </ScrollViewer>
@@ -297,8 +299,8 @@
                   Classes="SettingsHistoryButton"
                   Click="OnSettingsBackClick"
                   IsEnabled="False"
-                  ToolTip.Tip="Back (⌘[)"
-                  AutomationProperties.Name="Back">
+                  ToolTip.Tip="{x:Static v:SettingsText.NavBackTooltip}"
+                  AutomationProperties.Name="{x:Static v:CommonText.Back}">
                 <icons:SymbolIcon Symbol="ChevronLeft" />
               </Button>
               <Border Classes="SettingsHistoryDivider" />
@@ -307,8 +309,8 @@
                   Classes="SettingsHistoryButton"
                   Click="OnSettingsForwardClick"
                   IsEnabled="False"
-                  ToolTip.Tip="Forward (⌘])"
-                  AutomationProperties.Name="Forward">
+                  ToolTip.Tip="{x:Static v:SettingsText.NavForwardTooltip}"
+                  AutomationProperties.Name="{x:Static v:SettingsText.NavForwardAccessibleName}">
                 <icons:SymbolIcon Symbol="ChevronRight" />
               </Button>
             </StackPanel>
@@ -361,7 +363,7 @@
               VerticalAlignment="Top"
               Classes="Muted"
               IsVisible="False"
-              Text="No Results on This Page"
+              Text="{x:Static v:SettingsText.NavNoResultsOnPageText}"
               AutomationProperties.LiveSetting="Polite" />
             <settingsPages:AppearanceSettingsPageView
                 x:Name="AppearanceSettingsPage"
@@ -386,14 +388,14 @@
 
             <StackPanel x:Name="WorkspacesSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsWorkspaceSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Workspaces &amp; Screens"
-                  Description="Manage saved workspaces, the screens they open, and launch layouts." />
-              <controls:SettingsGroup Heading="Startup">
+                  Heading="{x:Static v:SettingsText.NavWorkspacesScreensLabel}"
+                  Description="{x:Static v:SettingsText.WorkspacesManageSavedWorkspacesScreensDescription}" />
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.WorkspacesStartupHeading}">
                 <controls:SettingRow
-                    Label="Restore sessions on start"
-                    Description="Reopen the tabs, panels, connections, and locations from the previous session.">
+                    Label="{x:Static v:SettingsText.WorkspacesRestoreSessionsOnStartLabel}"
+                    Description="{x:Static v:SettingsText.WorkspacesReopenTabsPanelsConnectionsDescription}">
                   <ToggleSwitch
-                      AutomationProperties.Name="Restore sessions on start"
+                      AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesRestoreSessionsOnStartLabel}"
                       IsChecked="{Binding RestoreSessionsOnStart, Mode=OneWay}"
                       IsCheckedChanged="OnRestoreSessionsOnStartChanged"
                       IsEnabled="{Binding CanChangeRestoreSessionsOnStart}" />
@@ -402,15 +404,15 @@
               <controls:Callout
                   Tone="Notice"
                   Glyph="Box"
-                  Title="Install Apple container to enable workspace isolation"
-                  Text="Asura uses Apple container on this Mac to run each isolated workspace in its own persistent environment. Install and start Apple container, then restart Asura."
+                  Title="{x:Static v:SettingsText.WorkspacesInstallAppleContainerEnableTitle}"
+                  Text="{x:Static v:SettingsText.WorkspacesAsuraUsesAppleContainerText}"
                   IsVisible="{Binding CanInstallWorkspaceIsolationRuntime}">
                 <controls:Callout.Action>
                   <Button
                       Classes="SecondaryButton"
                       Click="OnInstallWorkspaceIsolationRuntimeClick"
-                      Content="Install Apple container…"
-                      AutomationProperties.Name="Install Apple container runtime" />
+                      Content="{x:Static v:SettingsText.WorkspacesInstallAppleContainerButton}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesInstallAppleContainerRuntimeAccessibleName}" />
                 </controls:Callout.Action>
               </controls:Callout>
               <controls:SurfaceCard Tone="Notice" Padding="{DynamicResource ShellSettingsRowPadding}"
@@ -418,7 +420,7 @@
                   IsVisible="{Binding SavedScreenDeleteUndo.HasPending}"
                   AutomationProperties.LiveSetting="Polite"
                   AutomationProperties.Name="{Binding SavedScreenDeleteUndo.Status}"
-                  AutomationProperties.HelpText="Undo brings back the saved screen exactly as it was. Tabs that already show it are not changed.">
+                  AutomationProperties.HelpText="{x:Static v:SettingsText.WorkspacesUndoBringsBackSavedHelpText}">
                 <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <TextBlock
                       VerticalAlignment="Center"
@@ -429,23 +431,23 @@
                       Grid.Column="1"
                       Classes="SecondaryButton"
                       Click="OnUndoDeletedSavedScreenClick"
-                      Content="Undo"
+                      Content="{x:Static v:SettingsText.WorkspacesUndoButton}"
                       IsEnabled="{Binding SavedScreenDeleteUndo.CanUndo}"
-                      AutomationProperties.Name="Undo deleted saved screen"
-                      AutomationProperties.HelpText="Restore the saved screen you just deleted." />
+                      AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesUndoDeletedSavedScreenAccessibleName}"
+                      AutomationProperties.HelpText="{x:Static v:SettingsText.WorkspacesRestoreSavedScreenJustDeletedHelpText}" />
                   <Button
                       Grid.Column="2"
                       Classes="TextButton"
                       Click="OnDismissSavedScreenDeleteUndoClick"
-                      Content="Dismiss"
+                      Content="{x:Static v:SettingsText.WorkspacesDismissButton}"
                       IsEnabled="{Binding SavedScreenDeleteUndo.CanUndo}"
-                      AutomationProperties.Name="Dismiss saved screen delete notice" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesDismissSavedScreenDeleteNoticeAccessibleName}" />
                 </Grid>
               </controls:SurfaceCard>
               <!-- The Mac list pattern: select a row, then – below the list or
                    the row's context menu removes it. Edit… stays on the row,
                    and nothing red sits on every line. -->
-              <controls:SettingsGroup Heading="Workspaces">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.WorkspacesWorkspacesHeading}">
                 <StackPanel>
                   <ListBox
                       x:Name="WorkspaceList"
@@ -453,15 +455,15 @@
                       ItemsSource="{Binding Workspaces}"
                       SelectionChanged="OnWorkspaceListSelectionChanged"
                       KeyDown="OnWorkspaceListKeyDown"
-                      AutomationProperties.Name="Workspaces">
+                      AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesWorkspacesHeading}">
                     <ListBox.ItemTemplate>
                       <DataTemplate x:DataType="vm:LauncherWorkspaceViewModel">
                         <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Description}">
                           <controls:ListItem.ContextMenu>
                             <ContextMenu>
-                              <MenuItem Header="Edit…" Click="OnEditWorkspaceClick" />
+                              <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditWorkspaceClick" />
                               <Separator />
-                              <MenuItem Header="Delete" Click="OnDeleteWorkspaceClick" IsEnabled="{Binding CanDelete}" />
+                              <MenuItem Header="{x:Static v:CommonText.Delete}" Click="OnDeleteWorkspaceClick" IsEnabled="{Binding CanDelete}" />
                             </ContextMenu>
                           </controls:ListItem.ContextMenu>
                           <controls:ListItem.Leading>
@@ -476,12 +478,12 @@
                               <controls:StatusChip
                                   Shape="Rounded"
                                   Tone="Default"
-                                  ToolTip.Tip="Runs in its own persistent environment"
+                                  ToolTip.Tip="{x:Static v:SettingsText.WorkspacesRunsOwnPersistentEnvironmentTooltip}"
                                   IsVisible="{Binding IsIsolated}"
-                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} is isolated}">
+                                  AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.IsolatedWorkspace}}">
                                 <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
                                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="Box" FontSize="{DynamicResource ShellFontSize10}" />
-                                  <TextBlock VerticalAlignment="Center" Text="Isolated" />
+                                  <TextBlock VerticalAlignment="Center" Text="{x:Static v:SettingsText.WorkspacesIsolatedText}" />
                                 </StackPanel>
                               </controls:StatusChip>
                               <!-- What it does not take from the app's
@@ -490,18 +492,18 @@
                               <controls:StatusChip
                                   Shape="Rounded"
                                   Tone="Default"
-                                  Content="Custom network"
-                                  ToolTip.Tip="Has network settings of its own instead of the app default"
+                                  Content="{x:Static v:SettingsText.WorkspacesCustomNetworkButton}"
+                                  ToolTip.Tip="{x:Static v:SettingsText.WorkspacesHasNetworkSettingsOwnTooltip}"
                                   IsVisible="{Binding HasOwnNetworkSettings}"
-                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} has its own network settings}" />
+                                  AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.OwnNetworkWorkspace}}" />
                               <controls:StatusChip
                                   Shape="Rounded"
                                   Tone="Default"
-                                  Content="Custom AI"
-                                  ToolTip.Tip="Has AI settings of its own instead of the app default"
+                                  Content="{x:Static v:SettingsText.WorkspacesCustomAIButton}"
+                                  ToolTip.Tip="{x:Static v:SettingsText.WorkspacesHasAISettingsOwnTooltip}"
                                   IsVisible="{Binding HasOwnAiSettings}"
-                                  AutomationProperties.Name="{Binding Name, StringFormat={}{0} has its own AI settings}" />
-                              <Button Classes="SecondaryButton" Click="OnEditWorkspaceClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit workspace {0}}" />
+                                  AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.OwnAiWorkspace}}" />
+                              <Button Classes="SecondaryButton" Click="OnEditWorkspaceClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditWorkspace}}" />
                             </StackPanel>
                           </controls:ListItem.Trailing>
                         </controls:ListItem>
@@ -513,8 +515,8 @@
                       <Button
                           Classes="IconButton"
                           Click="OnCreateWorkspaceClick"
-                          ToolTip.Tip="New workspace…"
-                          AutomationProperties.Name="New Workspace…">
+                          ToolTip.Tip="{x:Static v:SettingsText.WorkspacesNewWorkspaceTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesNewWorkspaceAccessibleName}">
                         <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                       <!-- Deletes at once and leaves Undo, so no "…". -->
@@ -523,15 +525,15 @@
                           Classes="IconButton"
                           Click="OnDeleteWorkspaceClick"
                           IsEnabled="False"
-                          ToolTip.Tip="Delete workspace"
-                          AutomationProperties.Name="Delete selected workspace">
+                          ToolTip.Tip="{x:Static v:SettingsText.WorkspacesDeleteWorkspaceTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesDeleteSelectedWorkspaceAccessibleName}">
                         <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </StackPanel>
                   </Border>
                 </StackPanel>
               </controls:SettingsGroup>
-              <controls:SettingsGroup Heading="Saved screens">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.WorkspacesSavedScreensHeading}">
                 <StackPanel>
                   <ListBox
                       x:Name="ScreenList"
@@ -539,15 +541,15 @@
                       ItemsSource="{Binding Screens}"
                       SelectionChanged="OnScreenListSelectionChanged"
                       KeyDown="OnScreenListKeyDown"
-                      AutomationProperties.Name="Saved screens">
+                      AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesSavedScreensHeading}">
                     <ListBox.ItemTemplate>
                       <DataTemplate x:DataType="vm:LauncherScreenViewModel">
                         <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Title="{Binding Name}" Detail="{Binding Description}">
                           <controls:ListItem.ContextMenu>
                             <ContextMenu>
-                              <MenuItem Header="Edit…" Click="OnEditScreenClick" />
+                              <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditScreenClick" />
                               <Separator />
-                              <MenuItem Header="Delete" Click="OnDeleteScreenClick" />
+                              <MenuItem Header="{x:Static v:CommonText.Delete}" Click="OnDeleteScreenClick" />
                             </ContextMenu>
                           </controls:ListItem.ContextMenu>
                           <controls:ListItem.Leading>
@@ -556,7 +558,7 @@
                           <controls:ListItem.Trailing>
                             <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                               <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding Layout}" />
-                              <Button Classes="SecondaryButton" Click="OnEditScreenClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit saved screen {0}}" />
+                              <Button Classes="SecondaryButton" Click="OnEditScreenClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditScreen}}" />
                             </StackPanel>
                           </controls:ListItem.Trailing>
                         </controls:ListItem>
@@ -568,8 +570,8 @@
                       <Button
                           Classes="IconButton"
                           Click="OnCreateScreenClick"
-                          ToolTip.Tip="New saved screen…"
-                          AutomationProperties.Name="New Saved Screen…">
+                          ToolTip.Tip="{x:Static v:SettingsText.WorkspacesNewSavedScreenTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesNewSavedScreenAccessibleName}">
                         <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                       <Button
@@ -577,8 +579,8 @@
                           Classes="IconButton"
                           Click="OnDeleteScreenClick"
                           IsEnabled="False"
-                          ToolTip.Tip="Delete saved screen"
-                          AutomationProperties.Name="Delete selected saved screen">
+                          ToolTip.Tip="{x:Static v:SettingsText.WorkspacesDeleteSavedScreenTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesDeleteSelectedSavedScreenAccessibleName}">
                         <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </StackPanel>
@@ -587,14 +589,14 @@
               </controls:SettingsGroup>
               <!-- Layouts are made in the Layout Designer, which the plate's
                    bottom bar opens, where another list keeps its + and –. -->
-              <controls:SettingsGroup Heading="Layouts">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.WorkspacesLayoutsHeading}">
                 <StackPanel>
                   <Panel>
                     <controls:StateOverlay
                         Margin="{controls:Inset Xl}"
                         Kind="Empty"
-                        Heading="No layouts"
-                        Body="Open the Layout Designer to make one."
+                        Heading="{x:Static v:SettingsText.WorkspacesNoLayoutsHeading}"
+                        Body="{x:Static v:SettingsText.WorkspacesOpenLayoutDesignerMakeOneDescription}"
                         IsVisible="{Binding !Layouts.Count}" />
                     <ItemsControl Classes="Separated StretchItems" ItemsSource="{Binding Layouts}">
                       <ItemsControl.ItemTemplate>
@@ -615,7 +617,7 @@
                             <controls:ListItem.Trailing>
                               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                                 <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding SlotCount, Converter={x:Static views:CountLabel.Slots}}" />
-                                <Button Classes="SecondaryButton" Click="OnEditLayoutClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit layout {0}}" />
+                                <Button Classes="SecondaryButton" Click="OnEditLayoutClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditLayout}}" />
                               </StackPanel>
                             </controls:ListItem.Trailing>
                           </controls:ListItem>
@@ -624,17 +626,17 @@
                     </ItemsControl>
                   </Panel>
                   <Border Classes="ListActionBar ListActionBarRule">
-                    <Button HorizontalAlignment="Right" Classes="SecondaryButton" Click="OnShowLayoutDesignerClick" Content="Layout Designer…" />
+                    <Button HorizontalAlignment="Right" Classes="SecondaryButton" Click="OnShowLayoutDesignerClick" Content="{x:Static v:SettingsText.WorkspacesLayoutDesignerButton}" />
                   </Border>
                 </StackPanel>
               </controls:SettingsGroup>
-              <controls:SettingsGroup Heading="Export and import">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.WorkspacesExportImportHeading}">
                 <controls:SettingRow
-                    Label="Move your Asura setup"
-                    Description="Export or import connections, screens, layouts, profiles, themes, and keyboard shortcuts as one JSON file.">
+                    Label="{x:Static v:SettingsText.WorkspacesMoveAsuraSetupLabel}"
+                    Description="{x:Static v:SettingsText.WorkspacesExportImportConnectionsScreensDescription}">
                   <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                    <Button Classes="SecondaryButton" Click="OnExportDefinitionsClick" Content="Export…" AutomationProperties.Name="Export your Asura setup" />
-                    <Button Classes="SecondaryButton" Click="OnImportDefinitionsClick" Content="Import…" AutomationProperties.Name="Import an Asura setup" />
+                    <Button Classes="SecondaryButton" Click="OnExportDefinitionsClick" Content="{x:Static v:SettingsText.WorkspacesExportButton}" AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesExportAsuraSetupAccessibleName}" />
+                    <Button Classes="SecondaryButton" Click="OnImportDefinitionsClick" Content="{x:Static v:SettingsText.WorkspacesImportButton}" AutomationProperties.Name="{x:Static v:SettingsText.WorkspacesImportAsuraSetupAccessibleName}" />
                   </StackPanel>
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
@@ -644,35 +646,35 @@
             </StackPanel>
             <StackPanel x:Name="ConnectionsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsConnectionSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Connections"
-                  Description="Manage your saved terminal, file, database, and Kubernetes connections." />
+                  Heading="{x:Static v:SettingsText.NavConnectionsLabel}"
+                  Description="{x:Static v:SettingsText.ConnectionsManageSavedTerminalFileDescription}" />
               <!-- The Mac list pattern, as Workspaces: select a row, then –
                    below the list, its context menu, or Delete removes it,
                    with Undo. Edit… stays on the row, and a double-click
                    edits too. The filter narrows the list in place. -->
               <controls:SettingsGroup
-                  Heading="Saved connections"
-                  Description="Shared by all workspaces: any workspace can open one in a tab or a panel.">
+                  Heading="{x:Static v:SettingsText.ConnectionsSavedConnectionsHeading}"
+                  Description="{x:Static v:SettingsText.ConnectionsSharedAllWorkspacesAnyDescription}">
                 <StackPanel>
                   <controls:SearchField
                       x:Name="ConnectionFilter"
                       Margin="{DynamicResource ShellSettingsRowPadding}"
                       Text="{Binding Launcher.ConnectionSearchQuery}"
-                      PlaceholderText="Filter connections"
+                      PlaceholderText="{x:Static v:SettingsText.ConnectionsFilterConnectionsWatermark}"
                       IsVisible="{Binding Launcher.HasSharedConnections}"
-                      AutomationProperties.Name="Filter saved connections" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.ConnectionsFilterSavedConnectionsAccessibleName}" />
                   <Panel>
                     <controls:StateOverlay
                         Margin="{controls:Inset Xl}"
                         Kind="Empty"
-                        Heading="No saved connections"
-                        Body="Add a connection to reach a server, a cluster, a database, or remote files."
+                        Heading="{x:Static v:SettingsText.ConnectionsNoSavedConnectionsHeading}"
+                        Body="{x:Static v:SettingsText.ConnectionsAddConnectionReachServerDescription}"
                         IsVisible="{Binding Launcher.HasNoSharedConnections}" />
                     <controls:StateOverlay
                         Margin="{controls:Inset Xl}"
                         Kind="Empty"
-                        Heading="No matches"
-                        Body="No saved connection matches the filter."
+                        Heading="{x:Static v:SettingsText.ConnectionsNoMatchesHeading}"
+                        Body="{x:Static v:SettingsText.ConnectionsNoSavedConnectionMatchesFilterDescription}"
                         IsVisible="{Binding Launcher.HasNoMatchingConnections}" />
                     <ListBox
                         x:Name="ConnectionList"
@@ -680,7 +682,7 @@
                         ItemsSource="{Binding Launcher.FilteredConnections}"
                         IsVisible="{Binding !Launcher.HasNoFilteredConnections}"
                         DoubleTapped="OnConnectionListDoubleTapped"
-                        AutomationProperties.Name="Saved connections">
+                        AutomationProperties.Name="{x:Static v:SettingsText.ConnectionsSavedConnectionsHeading}">
                       <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
                           <controls:ListItem ContentPadding="{DynamicResource ShellListRowPadding}" Classes="MiddleTruncatedDetail" Title="{Binding Name}" Detail="{Binding AvailabilityDetail}">
@@ -688,10 +690,10 @@
                               <!-- Move to Workspace lists the workspaces as
                                    they are when the menu opens. -->
                               <ContextMenu Opening="OnConnectionMenuOpening">
-                                <MenuItem Header="Edit…" Click="OnEditConnectionClick" />
-                                <MenuItem Header="Move to Workspace" Tag="MoveToWorkspace" />
+                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditConnectionClick" />
+                                <MenuItem Header="{x:Static v:SettingsText.ConnectionsMoveWorkspaceMenuItem}" Tag="MoveToWorkspace" />
                                 <Separator />
-                                <MenuItem Header="Delete" Click="OnDeleteConnectionClick" />
+                                <MenuItem Header="{x:Static v:CommonText.Delete}" Click="OnDeleteConnectionClick" />
                               </ContextMenu>
                             </controls:ListItem.ContextMenu>
                             <controls:ListItem.Leading>
@@ -700,7 +702,7 @@
                             <controls:ListItem.Trailing>
                               <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
                                 <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
-                                <Button Classes="SecondaryButton" Click="OnEditConnectionClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit connection {0}}" />
+                                <Button Classes="SecondaryButton" Click="OnEditConnectionClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditConnection}}" />
                               </StackPanel>
                             </controls:ListItem.Trailing>
                           </controls:ListItem>
@@ -714,8 +716,8 @@
                           x:Name="AddConnectionButton"
                           Classes="IconButton"
                           Click="OnAddConnectionClick"
-                          ToolTip.Tip="Add connection…"
-                          AutomationProperties.Name="Add Connection…">
+                          ToolTip.Tip="{x:Static v:SettingsText.ConnectionsAddConnectionTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.ConnectionsAddConnectionAccessibleName}">
                         <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                       <!-- Deletes at once and leaves Undo, so no "…". -->
@@ -724,8 +726,8 @@
                           Classes="IconButton"
                           Click="OnDeleteConnectionClick"
                           IsEnabled="False"
-                          ToolTip.Tip="Delete connection"
-                          AutomationProperties.Name="Delete selected connection">
+                          ToolTip.Tip="{x:Static v:SettingsText.ConnectionsDeleteConnectionTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.ConnectionsDeleteSelectedConnectionAccessibleName}">
                         <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </StackPanel>
@@ -736,15 +738,15 @@
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
                       TextWrapping="Wrap"
-                      Text="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Credentials for saved connections stay in {0}.'}" />
+                      Text="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:SettingsTextConverters.ConnectionCredentialsStayIn}}" />
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
               <!-- Where the connections this list leaves out are: each name
                    leads to that workspace's Connections tab. -->
               <controls:SettingsGroup IsVisible="{Binding HasWorkspacesWithOwnConnections}">
                 <controls:SettingRow
-                    Label="Workspaces with their own connections"
-                    Description="These keep connections only they list. Open a workspace’s settings to see them.">
+                    Label="{x:Static v:SettingsText.ConnectionsWorkspacesTheirOwnConnectionsLabel}"
+                    Description="{x:Static v:SettingsText.ConnectionsTheseKeepConnectionsOnlyDescription}">
                   <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnConnections}">
                     <ItemsControl.ItemsPanel>
                       <ItemsPanelTemplate>
@@ -765,25 +767,25 @@
             </StackPanel>
             <StackPanel x:Name="KeybindingsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsKeybindingSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Keyboard Shortcuts"
-                  Description="Record, unbind, reset, and check application and terminal shortcuts. Shortcuts with blocking conflicts can’t be saved." />
+                  Heading="{x:Static v:SettingsText.NavKeyboardShortcutsLabel}"
+                  Description="{x:Static v:SettingsText.ShortcutsRecordUnbindResetCheckDescription}" />
 
               <!-- The profile is chosen in a row of its own, with Clone Preset
                    beside the pop-up; which profile is active is said under
                    its name, and how one becomes active closes the plate. -->
               <controls:SettingsGroup
-                  Heading="Profile"
-                  Description="Shortcuts with blocking conflicts can’t be saved.">
+                  Heading="{x:Static v:SettingsText.ShortcutsProfileHeading}"
+                  Description="{x:Static v:SettingsText.ShortcutsShortcutsBlockingConflictsCantSavedDescription}">
                 <controls:SettingRow
-                    Label="Shortcut profile"
-                    Description="{Binding ActiveApplicationKeymapName, StringFormat={}Active application profile · {0}}">
+                    Label="{x:Static v:SettingsText.ShortcutsShortcutProfileLabel}"
+                    Description="{Binding ActiveApplicationKeymapName, Converter={x:Static converters:SettingsTextConverters.ActiveApplicationProfile}}">
                   <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                     <ComboBox
                         VerticalAlignment="Center"
                         ItemsSource="{Binding KeybindingProfiles}"
                         SelectedItem="{Binding SelectedKeybindingProfile, Mode=OneWay}"
                         SelectionChanged="OnKeybindingProfileSelectionChanged"
-                        AutomationProperties.Name="Keyboard shortcut profile">
+                        AutomationProperties.Name="{x:Static v:SettingsText.ShortcutsKeyboardShortcutProfileAccessibleName}">
                       <!-- The button shows the value alone, as a pop-up button
                            does; the menu says which layer each one is. -->
                       <ComboBox.SelectionBoxItemTemplate>
@@ -800,11 +802,11 @@
                         </DataTemplate>
                       </ComboBox.ItemTemplate>
                     </ComboBox>
-                    <Button VerticalAlignment="Center" Classes="SecondaryButton" Click="OnCloneKeybindingPresetClick" Content="Clone Preset" IsEnabled="{Binding CanCloneSelectedKeybindingProfile}" />
+                    <Button VerticalAlignment="Center" Classes="SecondaryButton" Click="OnCloneKeybindingPresetClick" Content="{x:Static v:SettingsText.ShortcutsClonePresetButton}" IsEnabled="{Binding CanCloneSelectedKeybindingProfile}" />
                   </StackPanel>
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
-                  <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap" Text="Your newest custom application profile is the active one. To use the tmux-like prefix, choose its preset and clone it." />
+                  <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap" Text="{x:Static v:SettingsText.ShortcutsNewestCustomApplicationProfileText}" />
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
 
@@ -824,13 +826,13 @@
 
               <controls:StateOverlay
                   Kind="Conflict"
-                  Heading="Shortcut conflicts block saving"
-                  Body="Your unsaved shortcuts remain in the editor. Resolve the marked conflicts, then save the same draft."
+                  Heading="{x:Static v:SettingsText.ShortcutsShortcutConflictsBlockSavingHeading}"
+                  Body="{x:Static v:SettingsText.ShortcutsUnsavedShortcutsRemainEditorDescription}"
                   IsVisible="{Binding KeybindingEditorSession.HasConflicts}" />
 
               <!-- Shown for a profile that has a prefix, or one that can be
                    given one; a preset with no prefix has nothing to show. -->
-              <controls:SettingsGroup Heading="Application prefix" ControlWidth="360">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.ShortcutsApplicationPrefixHeading}" ControlWidth="360">
                 <controls:SettingsGroup.IsVisible>
                   <MultiBinding Converter="{x:Static BoolConverters.Or}">
                     <Binding Path="KeybindingEditorSession.HasPrefix" FallbackValue="False" />
@@ -838,31 +840,31 @@
                   </MultiBinding>
                 </controls:SettingsGroup.IsVisible>
                 <controls:SettingRow
-                    Label="Application prefix"
+                    Label="{x:Static v:SettingsText.ShortcutsApplicationPrefixHeading}"
                     Description="{Binding KeybindingEditorSession.PrefixShortcut}">
                   <StackPanel
                       HorizontalAlignment="Right"
                       Orientation="Horizontal"
                       Spacing="{DynamicResource ShellSpaceSm}">
-                    <Button Classes="SecondaryButton" Click="OnRecordKeybindingPrefixClick" Content="Record Prefix…" IsEnabled="{Binding KeybindingEditorSession.CanEditPrefix}" />
+                    <Button Classes="SecondaryButton" Click="OnRecordKeybindingPrefixClick" Content="{x:Static v:SettingsText.ShortcutsRecordPrefixButton}" IsEnabled="{Binding KeybindingEditorSession.CanEditPrefix}" />
                     <!-- A draft edit like a row's Reset, and styled like it:
                          Record is the bordered action and the edit beside it
                          is a text button, as in each shortcut row. Nothing is
                          lost until Save Shortcuts, so neither is destructive. -->
-                    <Button Classes="TextButton" Click="OnClearKeybindingPrefixClick" Content="Clear" IsEnabled="{Binding KeybindingEditorSession.CanEditPrefix}" AutomationProperties.Name="Clear application prefix" />
+                    <Button Classes="TextButton" Click="OnClearKeybindingPrefixClick" Content="{x:Static v:CommonText.Clear}" IsEnabled="{Binding KeybindingEditorSession.CanEditPrefix}" AutomationProperties.Name="{x:Static v:SettingsText.ShortcutsClearApplicationPrefixAccessibleName}" />
                   </StackPanel>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Repeatable"
-                    Description="Until the timeout passes, further shortcuts work without pressing the prefix again.">
+                    Label="{x:Static v:SettingsText.ShortcutsRepeatableLabel}"
+                    Description="{x:Static v:SettingsText.ShortcutsUntilTimeoutPassesFurtherDescription}">
                   <ToggleSwitch
                       x:Name="KeybindingPrefixRepeatable"
                       IsChecked="{Binding KeybindingEditorSession.PrefixRepeatable}"
                       IsCheckedChanged="OnKeybindingPrefixOptionsChanged"
                       IsEnabled="{Binding KeybindingEditorSession.CanEditPrefix}"
-                      AutomationProperties.Name="Repeatable prefix" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.ShortcutsRepeatablePrefixAccessibleName}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Timeout">
+                <controls:SettingRow Label="{x:Static v:SettingsText.ShortcutsTimeoutLabel}">
                   <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                     <NumericUpDown
                         x:Name="KeybindingPrefixTimeout"
@@ -875,11 +877,11 @@
                         Value="{Binding KeybindingEditorSession.PrefixTimeoutMilliseconds}"
                         IsEnabled="{Binding KeybindingEditorSession.CanEditPrefix}"
                         ValueChanged="OnKeybindingPrefixOptionsChanged"
-                        AutomationProperties.Name="Prefix timeout in milliseconds" />
-                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="ms" />
+                        AutomationProperties.Name="{x:Static v:SettingsText.ShortcutsPrefixTimeoutMillisecondsAccessibleName}" />
+                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:SettingsText.ShortcutsMsText}" />
                   </StackPanel>
                 </controls:SettingRow>
-                <controls:SettingRow Label="On unknown sequence">
+                <controls:SettingRow Label="{x:Static v:SettingsText.ShortcutsOnUnknownSequenceLabel}">
                   <ComboBox
                       x:Name="KeybindingPrefixFailure"
                       ItemsSource="{Binding KeybindingEditorSession.FailedSequenceBehaviors}"
@@ -895,11 +897,11 @@
                    is left and never less than its minimum, so it can't
                    collapse to nothing. -->
               <StackPanel Classes="SettingsSection">
-                <TextBlock Classes="SectionHeading" Text="Shortcuts" AutomationProperties.HeadingLevel="2" />
+                <TextBlock Classes="SectionHeading" Text="{x:Static v:SettingsText.ShortcutsShortcutsText}" AutomationProperties.HeadingLevel="2" />
                 <controls:SearchField
                     Text="{Binding KeybindingEditorSession.Query}"
-                    PlaceholderText="Filter commands or shortcuts"
-                    AutomationProperties.Name="Filter keyboard shortcuts" />
+                    PlaceholderText="{x:Static v:SettingsText.ShortcutsFilterCommandsShortcutsWatermark}"
+                    AutomationProperties.Name="{x:Static v:SettingsText.ShortcutsFilterKeyboardShortcutsAccessibleName}" />
                 <controls:SurfaceCard Padding="0">
                   <Grid RowDefinitions="34,*" Grid.IsSharedSizeScope="True">
                     <Grid Margin="{DynamicResource ShellSettingsSeparatorInset}" ColumnSpacing="{DynamicResource ShellSpaceSm}">
@@ -911,12 +913,12 @@
                         <ColumnDefinition Width="Auto" SharedSizeGroup="KeybindingStatus" />
                         <ColumnDefinition Width="Auto" SharedSizeGroup="KeybindingActions" />
                       </Grid.ColumnDefinitions>
-                      <TextBlock Classes="Eyebrow" VerticalAlignment="Center" Text="Category" />
-                      <TextBlock Grid.Column="1" Classes="Eyebrow" VerticalAlignment="Center" Text="Command" />
-                      <TextBlock Grid.Column="2" Classes="Eyebrow" VerticalAlignment="Center" Text="Shortcut" />
-                      <TextBlock Grid.Column="3" Classes="Eyebrow" VerticalAlignment="Center" Text="Context" />
-                      <TextBlock Grid.Column="4" Classes="Eyebrow" VerticalAlignment="Center" Text="Status" />
-                      <TextBlock Grid.Column="5" Classes="Eyebrow" VerticalAlignment="Center" Text="Actions" />
+                      <TextBlock Classes="Eyebrow" VerticalAlignment="Center" Text="{x:Static v:SettingsText.ShortcutsCategoryText}" />
+                      <TextBlock Grid.Column="1" Classes="Eyebrow" VerticalAlignment="Center" Text="{x:Static v:SettingsText.ShortcutsCommandText}" />
+                      <TextBlock Grid.Column="2" Classes="Eyebrow" VerticalAlignment="Center" Text="{x:Static v:SettingsText.ShortcutsShortcutText}" />
+                      <TextBlock Grid.Column="3" Classes="Eyebrow" VerticalAlignment="Center" Text="{x:Static v:SettingsText.ShortcutsContextText}" />
+                      <TextBlock Grid.Column="4" Classes="Eyebrow" VerticalAlignment="Center" Text="{x:Static v:SettingsText.ShortcutsStatusText}" />
+                      <TextBlock Grid.Column="5" Classes="Eyebrow" VerticalAlignment="Center" Text="{x:Static v:SettingsText.ShortcutsActionsText}" />
                     </Grid>
                     <ItemsControl Grid.Row="1" ItemsSource="{Binding KeybindingEditorSession.Rows}">
                       <ItemsControl.ItemTemplate>
@@ -954,9 +956,9 @@
                                 <TextBlock Grid.Column="3" VerticalAlignment="Center" MaxWidth="140" Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Contexts}" />
                                 <TextBlock Grid.Column="4" VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Status}" />
                                 <StackPanel Grid.Column="5" VerticalAlignment="Center" Classes="KeybindingRowActions" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding ShowsActions}">
-                                  <Button Classes="SecondaryButton" Click="OnRecordKeybindingClick" Content="Record…" IsEnabled="{Binding CanEdit}" AutomationProperties.Name="{Binding Title, StringFormat={}Record a shortcut for {0}}" />
-                                  <Button Classes="TextButton" Click="OnUnbindKeybindingClick" Content="Unbind" IsEnabled="{Binding CanUnbind}" />
-                                  <Button Classes="TextButton" Click="OnResetKeybindingClick" Content="Reset" IsEnabled="{Binding CanResetShortcut}" />
+                                  <Button Classes="SecondaryButton" Click="OnRecordKeybindingClick" Content="{x:Static v:SettingsText.ShortcutsRecordButton}" IsEnabled="{Binding CanEdit}" AutomationProperties.Name="{Binding Title, Converter={x:Static converters:SettingsTextConverters.RecordShortcutFor}}" />
+                                  <Button Classes="TextButton" Click="OnUnbindKeybindingClick" Content="{x:Static v:SettingsText.ShortcutsUnbindButton}" IsEnabled="{Binding CanUnbind}" />
+                                  <Button Classes="TextButton" Click="OnResetKeybindingClick" Content="{x:Static v:SettingsText.ShortcutsResetButton}" IsEnabled="{Binding CanResetShortcut}" />
                                 </StackPanel>
                               </Grid>
                             </StackPanel>
@@ -966,8 +968,8 @@
                     </ItemsControl>
                     <controls:StateOverlay Grid.Row="1" Margin="{controls:Inset Xl}" IsVisible="{Binding KeybindingEditorSession.HasNoResults}"
                         Kind="NoResults"
-                        Heading="No matching shortcuts"
-                        Body="Change the search query or choose another profile." />
+                        Heading="{x:Static v:SettingsText.ShortcutsNoMatchingShortcutsHeading}"
+                        Body="{x:Static v:SettingsText.ShortcutsChangeSearchQueryChooseDescription}" />
                   </Grid>
                 </controls:SurfaceCard>
               </StackPanel>
@@ -976,70 +978,70 @@
                    a sheet's buttons sit: the default action at the trailing
                    edge. -->
               <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                <TextBlock Margin="{DynamicResource ShellSettingsSeparatorInset}" VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap" Text="Shortcuts for commands this version doesn’t know are kept, so an older version never erases them." />
-                <Button Grid.Column="1" VerticalAlignment="Center" Classes="DestructiveButton" Click="OnResetAllKeybindingsClick" Content="Reset Profile" IsEnabled="{Binding KeybindingEditorSession.CanEditRows}" />
-                <Button Grid.Column="2" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveKeybindingsClick" Content="Save Shortcuts" IsEnabled="{Binding KeybindingEditorSession.CanSave}" />
+                <TextBlock Margin="{DynamicResource ShellSettingsSeparatorInset}" VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap" Text="{x:Static v:SettingsText.ShortcutsShortcutsCommandsVersionDoesntText}" />
+                <Button Grid.Column="1" VerticalAlignment="Center" Classes="DestructiveButton" Click="OnResetAllKeybindingsClick" Content="{x:Static v:SettingsText.ShortcutsResetProfileButton}" IsEnabled="{Binding KeybindingEditorSession.CanEditRows}" />
+                <Button Grid.Column="2" VerticalAlignment="Center" Classes="PrimaryButton" Click="OnSaveKeybindingsClick" Content="{x:Static v:SettingsText.ShortcutsSaveShortcutsButton}" IsEnabled="{Binding KeybindingEditorSession.CanSave}" />
               </Grid>
             </StackPanel>
             <StackPanel x:Name="FilesSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsFilesSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Files &amp; Transfers"
-                  Description="Choose how remote files are previewed and cached. File connections are on the Connections page." />
-              <controls:SettingsGroup Heading="Remote previews">
+                  Heading="{x:Static v:SettingsText.NavFilesTransfersLabel}"
+                  Description="{x:Static v:SettingsText.FilesChooseHowRemoteFilesDescription}" />
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.FilesRemotePreviewsHeading}">
                 <controls:SettingRow
-                    Label="Auto-load previews up to"
-                    Description="Selecting a remote file downloads it for preview. Files up to this size are fetched the moment they are selected; larger ones show a download action instead, so scrolling a listing never spends bandwidth you didn't ask to spend. Local files are unaffected — nothing is downloaded for them.">
+                    Label="{x:Static v:SettingsText.FilesAutoLoadPreviewsUpLabel}"
+                    Description="{x:Static v:SettingsText.FilesSelectingRemoteFileDownloadsDescription}">
                   <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
                     <NumericUpDown Minimum="1" Maximum="256" Increment="1" Width="{controls:TextScaled 110}" FormatString="0"
                         Value="{Binding FilePreviewSettingsEditor.AutoLoadThresholdMegabytes}"
-                        AutomationProperties.Name="Auto-load preview threshold in megabytes" />
-                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="MB" />
+                        AutomationProperties.Name="{x:Static v:SettingsText.FilesAutoLoadPreviewThresholdMegabytesAccessibleName}" />
+                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:SettingsText.FilesMBText}" />
                   </StackPanel>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Keep downloaded previews between runs"
-                    Description="When on, downloaded files stay on disk so opening one again is instant, even after a restart. When off, previews are kept only while Asura runs, in memory or in an encrypted file, and are deleted when you quit. A copy left behind if Asura quits unexpectedly can't be read.">
+                    Label="{x:Static v:SettingsText.FilesKeepDownloadedPreviewsBetweenRunsLabel}"
+                    Description="{x:Static v:SettingsText.FilesWhenOnDownloadedFilesDescription}">
                   <ToggleSwitch
                       IsChecked="{Binding FilePreviewSettingsEditor.KeepPreviewsBetweenRuns}"
-                      AutomationProperties.Name="Keep downloaded previews between runs" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.FilesKeepDownloadedPreviewsBetweenRunsLabel}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Preview cache size limit"
-                    Description="The most disk the preview cache may hold. When it fills, the copies you haven't looked at longest are removed first. This bounds the cache; it never fails a preview.">
+                    Label="{x:Static v:SettingsText.FilesPreviewCacheSizeLimitLabel}"
+                    Description="{x:Static v:SettingsText.FilesMostDiskPreviewCacheDescription}">
                   <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
                     <NumericUpDown Minimum="16" Maximum="16384" Increment="128" Width="{controls:TextScaled 110}" FormatString="0"
                         Value="{Binding FilePreviewSettingsEditor.CacheBudgetMegabytes}"
-                        AutomationProperties.Name="Preview cache size limit in megabytes" />
-                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="MB" />
+                        AutomationProperties.Name="{x:Static v:SettingsText.FilesPreviewCacheSizeLimitMegabytesAccessibleName}" />
+                    <TextBlock VerticalAlignment="Center" Classes="Muted" Text="{x:Static v:SettingsText.FilesMBText}" />
                   </StackPanel>
                 </controls:SettingRow>
                 <!-- What the cache holds now, and the button that empties it,
                      as the last row of the plate it is bounded by. -->
                 <controls:SettingRow
-                    Label="Preview cache"
+                    Label="{x:Static v:SettingsText.FilesPreviewCacheLabel}"
                     Description="{Binding FilePreviewSettingsEditor.CacheUsageText}">
                   <Button Classes="DestructiveButton"
                       Command="{Binding FilePreviewSettingsEditor.ClearCacheCommand}"
-                      Content="Clear Cache" AutomationProperties.Name="Clear preview cache" />
+                      Content="{x:Static v:SettingsText.FilesClearCacheButton}" AutomationProperties.Name="{x:Static v:SettingsText.FilesClearPreviewCacheAccessibleName}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
             </StackPanel>
             <StackPanel x:Name="BrowserSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsBrowserSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Browser"
-                  Description="Manage browser profiles. Persistent profiles keep cookies, site storage, cache, and history in encrypted storage between runs. Permission requests and downloads are blocked." />
+                  Heading="{x:Static v:SettingsText.NavBrowserLabel}"
+                  Description="{x:Static v:SettingsText.BrowserManageBrowserProfilesPersistentDescription}" />
               <controls:SettingsGroup
-                  Heading="Defaults"
-                  Description="Persistent profiles keep cookies, site storage, cache, and history in encrypted storage between runs. Permission requests and downloads are blocked.">
+                  Heading="{x:Static v:SettingsText.BrowserDefaultsHeading}"
+                  Description="{x:Static v:SettingsText.BrowserPersistentProfilesKeepCookiesDescription}">
                 <controls:SettingRow
-                    Label="Default named profile"
-                    Description="Used by new browser panels. If it’s turned off or missing, the panel says so instead of using another profile.">
+                    Label="{x:Static v:SettingsText.BrowserDefaultNamedProfileLabel}"
+                    Description="{x:Static v:SettingsText.BrowserUsedNewBrowserPanelsDescription}">
                   <!-- The button shows the profile's name alone, as a pop-up
                        button does; the menu says what each profile keeps. -->
                   <ComboBox
                       ItemsSource="{Binding BrowserProfileSettingsEditor.Profiles}"
                       SelectedItem="{Binding BrowserProfileSettingsEditor.SelectedDefaultProfile, Mode=TwoWay}"
-                      AutomationProperties.Name="Default named browser profile">
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserDefaultNamedBrowserProfileAccessibleName}">
                     <ComboBox.SelectionBoxItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
@@ -1056,13 +1058,13 @@
                   </ComboBox>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Default profile sharing"
-                    Description="Whether browser panels that use the built-in Default profile share one session across workspaces or keep one for each workspace."
+                    Label="{x:Static v:SettingsText.BrowserDefaultProfileSharingLabel}"
+                    Description="{x:Static v:SettingsText.BrowserWhetherBrowserPanelsUseDescription}"
                     IsLast="True">
                   <ComboBox
                       ItemsSource="{Binding BrowserProfileSettingsEditor.SharingOptions}"
                       SelectedItem="{Binding BrowserProfileSettingsEditor.SelectedSharing, Mode=TwoWay}"
-                      AutomationProperties.Name="Default browser profile sharing">
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserDefaultBrowserProfileSharingAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding DisplayName}" />
@@ -1076,8 +1078,8 @@
                    list pattern: – below the list, the row's context menu, or
                    Delete removes the selected profile. -->
               <controls:SettingsGroup
-                  Heading="Named profiles"
-                  Description="Persistent profiles are encrypted when Asura quits and restored the next time it opens. Private profiles are discarded when their panel closes. Select a profile to manage its authentication and saved data below.">
+                  Heading="{x:Static v:SettingsText.BrowserNamedProfilesHeading}"
+                  Description="{x:Static v:SettingsText.BrowserPersistentProfilesEncryptedWhenDescription}">
                 <StackPanel>
                   <ListBox
                       Classes="Rows Separated"
@@ -1085,7 +1087,7 @@
                       x:Name="BrowserProfileList"
                       ItemsSource="{Binding BrowserProfileSettingsEditor.Profiles}"
                       SelectedItem="{Binding BrowserProfileSettingsEditor.SelectedProfile, Mode=TwoWay}"
-                      AutomationProperties.Name="Named browser profiles">
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserNamedBrowserProfilesAccessibleName}">
                     <ListBox.ItemTemplate>
                       <DataTemplate x:DataType="vm:BrowserProfileItemViewModel">
                         <controls:ListItem
@@ -1094,7 +1096,7 @@
                             Detail="{Binding PersistenceLabel}">
                           <controls:ListItem.ContextMenu>
                             <ContextMenu>
-                              <MenuItem Header="Delete…" Click="OnDeleteBrowserProfileClick" IsEnabled="{Binding !IsBuiltIn}" />
+                              <MenuItem Header="{x:Static v:SettingsText.BrowserDeleteMenuItem}" Click="OnDeleteBrowserProfileClick" IsEnabled="{Binding !IsBuiltIn}" />
                             </ContextMenu>
                           </controls:ListItem.ContextMenu>
                           <controls:ListItem.Leading>
@@ -1113,7 +1115,7 @@
                                 VerticalAlignment="Center"
                                 IsChecked="{Binding IsEnabled, Mode=OneWay}"
                                 IsCheckedChanged="OnBrowserProfileEnabledChanged"
-                                AutomationProperties.Name="{Binding Name, StringFormat=Enable browser profile {0}}" />
+                                AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EnableBrowserProfile}}" />
                           </controls:ListItem.Trailing>
                         </controls:ListItem>
                       </DataTemplate>
@@ -1128,8 +1130,8 @@
                       <Button
                           x:Name="AddBrowserProfileButton"
                           Classes="IconButton"
-                          ToolTip.Tip="Add profile…"
-                          AutomationProperties.Name="Add browser profile">
+                          ToolTip.Tip="{x:Static v:SettingsText.BrowserAddProfileTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.BrowserAddBrowserProfileAccessibleName}">
                         <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                         <Button.Flyout>
                           <Flyout Placement="BottomEdgeAlignedLeft">
@@ -1141,11 +1143,11 @@
                                 DataContext="{Binding BrowserProfileSettingsEditor}"
                                 Width="{controls:TextScaled 300}"
                                 Spacing="{DynamicResource ShellSpaceMd}">
-                              <controls:LabeledField Label="Profile name">
+                              <controls:LabeledField Label="{x:Static v:SettingsText.BrowserProfileNameLabel}">
                                 <TextBox
                                     Text="{Binding NewProfileName, Mode=TwoWay}"
-                                    PlaceholderText="New profile name"
-                                    AutomationProperties.Name="New browser profile name" />
+                                    PlaceholderText="{x:Static v:SettingsText.BrowserNewProfileNameWatermark}"
+                                    AutomationProperties.Name="{x:Static v:SettingsText.BrowserNewBrowserProfileNameAccessibleName}" />
                               </controls:LabeledField>
                               <!-- A refused name is said here, beside the field
                                    it is about, and the popover stays open on it. -->
@@ -1164,17 +1166,17 @@
                                     x:Name="AddPrivateBrowserProfileButton"
                                     Classes="SecondaryButton"
                                     Command="{Binding CreatePrivateCommand}"
-                                    Content="Add Private"
-                                    ToolTip.Tip="Discarded when its panel closes"
-                                    AutomationProperties.Name="Add private-session browser profile" />
+                                    Content="{x:Static v:SettingsText.BrowserAddPrivateButton}"
+                                    ToolTip.Tip="{x:Static v:SettingsText.BrowserDiscardedWhenPanelClosesTooltip}"
+                                    AutomationProperties.Name="{x:Static v:SettingsText.BrowserAddPrivateSessionBrowserProfileAccessibleName}" />
                                 <Button
                                     x:Name="AddPersistentBrowserProfileButton"
                                     Classes="PrimaryButton"
                                     Command="{Binding CreateDurableCommand}"
-                                    Content="Add Persistent"
+                                    Content="{x:Static v:SettingsText.BrowserAddPersistentButton}"
                                     IsDefault="True"
-                                    ToolTip.Tip="Kept between runs, encrypted when Asura quits"
-                                    AutomationProperties.Name="Add persistent browser profile" />
+                                    ToolTip.Tip="{x:Static v:SettingsText.BrowserKeptBetweenRunsEncryptedTooltip}"
+                                    AutomationProperties.Name="{x:Static v:SettingsText.BrowserAddPersistentBrowserProfileAccessibleName}" />
                               </StackPanel>
                             </StackPanel>
                           </Flyout>
@@ -1186,8 +1188,8 @@
                           Classes="IconButton"
                           Click="OnDeleteBrowserProfileClick"
                           IsEnabled="False"
-                          ToolTip.Tip="Delete profile…"
-                          AutomationProperties.Name="Delete selected browser profile">
+                          ToolTip.Tip="{x:Static v:SettingsText.BrowserDeleteProfileTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.BrowserDeleteSelectedBrowserProfileAccessibleName}">
                         <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </StackPanel>
@@ -1199,17 +1201,17 @@
                    field is a row of the form, its name leading and the field
                    trailing. -->
               <controls:SettingsGroup
-                  Heading="HTTP authentication"
-                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat='Answers Basic or Digest sign-in requests from one site, reached one way, for the selected profile. The password stays in {0}.'}">
-                <controls:LabeledField Classes="FormRow" Label="Protocol">
+                  Heading="{x:Static v:SettingsText.BrowserHTTPAuthenticationHeading}"
+                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:SettingsTextConverters.BrowserHttpAuthentication}}">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:SettingsText.BrowserProtocolLabel}">
                   <ComboBox ItemsSource="{Binding BrowserProfileSettingsEditor.AuthenticationOriginSchemes}"
                             SelectedItem="{Binding BrowserProfileSettingsEditor.AuthenticationOriginScheme, Mode=TwoWay}"
-                            AutomationProperties.Name="Browser HTTP authentication protocol" />
+                            AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationProtocolAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Connect through">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:SettingsText.BrowserConnectThroughLabel}">
                   <ComboBox ItemsSource="{Binding BrowserProfileSettingsEditor.AuthenticationRoutes}"
                             SelectedItem="{Binding BrowserProfileSettingsEditor.AuthenticationRoute, Mode=TwoWay}"
-                            AutomationProperties.Name="Browser HTTP authentication network route">
+                            AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate x:DataType="vm:BrowserAuthenticationRouteOption">
                         <TextBlock Text="{Binding DisplayName}" />
@@ -1217,45 +1219,45 @@
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Host">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Host}">
                   <TextBox
                       Text="{Binding BrowserProfileSettingsEditor.AuthenticationHost, Mode=TwoWay}"
                       PlaceholderText="internal.example.com"
-                      AutomationProperties.Name="Browser HTTP authentication host" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationHostAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Port">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Port}">
                   <TextBox
                       Width="{controls:TextScaled 110}"
                       HorizontalAlignment="Right"
                       Text="{Binding BrowserProfileSettingsEditor.AuthenticationPort, Mode=TwoWay}"
                       PlaceholderText="{Binding BrowserProfileSettingsEditor.AuthenticationDefaultPort}"
-                      AutomationProperties.Name="Browser HTTP authentication port" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationPortAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Scheme">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:SettingsText.BrowserSchemeLabel}">
                   <ComboBox
                       ItemsSource="{Binding BrowserProfileSettingsEditor.AuthenticationSchemes}"
                       SelectedItem="{Binding BrowserProfileSettingsEditor.AuthenticationScheme, Mode=TwoWay}"
-                      AutomationProperties.Name="Browser HTTP authentication scheme" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationSchemeAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Realm (optional)">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:SettingsText.BrowserRealmOptionalLabel}">
                   <TextBox
                       Text="{Binding BrowserProfileSettingsEditor.AuthenticationRealm, Mode=TwoWay}"
-                      PlaceholderText="Operations"
-                      AutomationProperties.Name="Browser HTTP authentication realm" />
+                      PlaceholderText="{x:Static v:SettingsText.BrowserOperationsWatermark}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationRealmAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Username">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Username}">
                   <TextBox
                       Text="{Binding BrowserProfileSettingsEditor.AuthenticationUsername, Mode=TwoWay}"
                       PlaceholderText="operator"
-                      AutomationProperties.Name="Browser HTTP authentication username" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationUsernameAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Password">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Password}">
                   <TextBox
                       PasswordChar="●"
                       Text="{Binding BrowserProfileSettingsEditor.AuthenticationPassword, Mode=TwoWay}"
-                      PlaceholderText="Required when attaching"
-                      AutomationProperties.Name="Browser HTTP authentication password"
-                      AutomationProperties.HelpText="Required when attaching; leave empty to keep the stored password." />
+                      PlaceholderText="{x:Static v:SettingsText.BrowserRequiredWhenAttachingWatermark}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserBrowserHTTPAuthenticationPasswordAccessibleName}"
+                      AutomationProperties.HelpText="{x:Static v:SettingsText.BrowserRequiredWhenAttachingLeaveHelpText}" />
                 </controls:LabeledField>
                 <!-- A status with an action is the plate's last row, not a footnote. -->
                 <Grid Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
@@ -1263,50 +1265,50 @@
                       VerticalAlignment="Center"
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="Leave the password empty to keep the stored one. The built-in profile can’t store authentication. Open browser panels keep the profile settings they started with until they close."
+                      Text="{x:Static v:SettingsText.BrowserLeavePasswordEmptyKeepText}"
                       TextWrapping="Wrap" />
                   <Button
                       Grid.Column="1"
                       VerticalAlignment="Center"
                       Classes="SecondaryButton"
                       Command="{Binding BrowserProfileSettingsEditor.DetachAuthenticationCommand}"
-                      Content="Detach"
-                      AutomationProperties.Name="Detach selected browser profile HTTP authentication" />
+                      Content="{x:Static v:SettingsText.BrowserDetachButton}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserDetachSelectedBrowserProfileAccessibleName}" />
                   <Button
                       Grid.Column="2"
                       VerticalAlignment="Center"
                       Classes="PrimaryButton"
                       Command="{Binding BrowserProfileSettingsEditor.SaveAuthenticationCommand}"
-                      Content="Save Authentication"
-                      AutomationProperties.Name="Save selected browser profile HTTP authentication" />
+                      Content="{x:Static v:SettingsText.BrowserSaveAuthenticationButton}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.BrowserSaveSelectedBrowserProfileAccessibleName}" />
                 </Grid>
               </controls:SettingsGroup>
               <controls:SettingsGroup
-                  Heading="Browsing data"
-                  Description="Clear cookies or HTTP authentication for the selected profile on their own. To reset all of its data, first close every browser panel that uses it. Downloads are blocked, and clearing never touches your own files.">
+                  Heading="{x:Static v:SettingsText.BrowserBrowsingDataHeading}"
+                  Description="{x:Static v:SettingsText.BrowserClearCookiesHTTPAuthenticationDescription}">
                 <controls:SettingRow
-                    Label="Saved data"
+                    Label="{x:Static v:SettingsText.BrowserSavedDataLabel}"
                     Description="{Binding BrowserProfileSettingsEditor.StateText}"
                     IsStacked="True">
                   <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
                     <WrapPanel Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceSm}">
                       <Button Classes="DestructiveButton"
                           Command="{Binding BrowserProfileSettingsEditor.ClearCookiesCommand}"
-                          Content="Clear Cookies"
-                          AutomationProperties.Name="Clear cookies for the selected browser profile" />
+                          Content="{x:Static v:SettingsText.BrowserClearCookiesButton}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.BrowserClearCookiesSelectedBrowserProfileAccessibleName}" />
                       <Button Classes="DestructiveButton"
                           Command="{Binding BrowserProfileSettingsEditor.ClearAuthenticationCommand}"
-                          Content="Clear HTTP Authentication"
-                          AutomationProperties.Name="Clear HTTP authentication for the selected browser profile" />
+                          Content="{x:Static v:SettingsText.BrowserClearHTTPAuthenticationButton}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.BrowserClearHTTPAuthenticationSelectedAccessibleName}" />
                       <Button Classes="DestructiveButton"
                           Command="{Binding BrowserProfileSettingsEditor.ResetEphemeralContentCommand}"
-                          Content="Reset All Data"
-                          AutomationProperties.Name="Reset all data for the selected browser profile" />
+                          Content="{x:Static v:SettingsText.BrowserResetAllDataButton}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.BrowserResetAllDataSelectedAccessibleName}" />
                       <Button Classes="SecondaryButton"
                           Command="{Binding BrowserProfileSettingsEditor.CancelClearCommand}"
-                          Content="Cancel"
+                          Content="{x:Static v:CommonText.Cancel}"
                           IsVisible="{Binding BrowserProfileSettingsEditor.IsClearing}"
-                          AutomationProperties.Name="Cancel browser profile clearing" />
+                          AutomationProperties.Name="{x:Static v:SettingsText.BrowserCancelBrowserProfileClearingAccessibleName}" />
                     </WrapPanel>
                     <controls:Callout
                         Tone="Notice"
@@ -1320,27 +1322,27 @@
             <StackPanel x:Name="TerminalSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsTerminalSettingsVisible}">
               <!-- Applied as each setting changes, to new sessions. -->
               <components:SettingsPageHeader
-                  Heading="Terminal"
-                  Description="Customize terminal behavior and appearance. Changes apply to new sessions." />
+                  Heading="{x:Static v:SettingsText.NavTerminalLabel}"
+                  Description="{x:Static v:SettingsText.TerminalCustomizeTerminalBehaviorAppearanceDescription}" />
 
               <!-- One section treatment for the whole page: each section is a
                    settings group with its heading, and each setting a row. -->
-              <controls:SettingsGroup Heading="Continuity" Description="Terminal settings apply to new sessions.">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.TerminalContinuityHeading}" Description="{x:Static v:SettingsText.TerminalTerminalSettingsApplyNewSessionsDescription}">
                 <controls:SettingRow
-                    Label="Multiplex SSH terminals"
-                    Description="New SSH terminals use an app-managed tmux session, with GNU Screen as a fallback. Disconnecting or closing Asura preserves it; explicitly closing the panel, tab, or workspace ends it."
+                    Label="{x:Static v:SettingsText.TerminalMultiplexSSHTerminalsLabel}"
+                    Description="{x:Static v:SettingsText.TerminalNewSSHTerminalsUseDescription}"
                     IsLast="True">
                   <ToggleSwitch
                       IsChecked="{Binding UseTerminalMultiplexingForSshTerminals, Mode=OneWay}"
                       IsEnabled="{Binding CanChangeTerminalMultiplexing}"
                       IsCheckedChanged="OnTerminalMultiplexingChanged"
-                      AutomationProperties.Name="Multiplex SSH terminals" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.TerminalMultiplexSSHTerminalsLabel}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
 
               <controls:SettingsGroup
-                  Heading="Managed remote sessions"
-                  Description="Sessions created by Asura remain here until they are ended or deliberately forgotten.">
+                  Heading="{x:Static v:SettingsText.TerminalManagedRemoteSessionsHeading}"
+                  Description="{x:Static v:SettingsText.TerminalSessionsCreatedAsuraRemainDescription}">
                 <!-- One row per session in the plate, as a grouped list;
                      with none, the plate says so in a row of its own. -->
                 <StackPanel>
@@ -1348,7 +1350,7 @@
                     <TextBlock
                         VerticalAlignment="Center"
                         Classes="Muted"
-                        Text="No managed remote sessions" />
+                        Text="{x:Static v:SettingsText.TerminalNoManagedRemoteSessionsText}" />
                   </Border>
                   <ItemsControl Classes="Separated StretchItems" ItemsSource="{Binding ManagedRemoteSessions}">
                     <ItemsControl.ItemTemplate>
@@ -1368,13 +1370,13 @@
                               <Button
                                   Classes="DestructiveButton"
                                   Click="OnTerminateManagedRemoteSessionClick"
-                                  Content="End Session"
-                                  AutomationProperties.Name="End managed remote session" />
+                                  Content="{x:Static v:SettingsText.TerminalEndSessionButton}"
+                                  AutomationProperties.Name="{x:Static v:SettingsText.TerminalEndManagedRemoteSessionAccessibleName}" />
                               <Button
                                   Classes="DestructiveButton"
                                   Click="OnForgetManagedRemoteSessionClick"
-                                  Content="Forget"
-                                  AutomationProperties.Name="Forget managed remote session record" />
+                                  Content="{x:Static v:SettingsText.TerminalForgetButton}"
+                                  AutomationProperties.Name="{x:Static v:SettingsText.TerminalForgetManagedRemoteSessionRecordAccessibleName}" />
                             </StackPanel>
                           </Grid>
                         </Border>
@@ -1387,62 +1389,62 @@
               <!-- The cursor's settings live here only; the Appearance page
                    keeps the palette and the font. -->
               <controls:SettingsGroup
-                  Heading="Cursor &amp; buffer"
-                  Description="How the caret is drawn and how much history each session keeps."
+                  Heading="{x:Static v:SettingsText.TerminalCursorBufferHeading}"
+                  Description="{x:Static v:SettingsText.TerminalHowCaretDrawnHowDescription}"
                   ControlWidth="240">
-                <controls:SettingRow Label="Cursor shape">
-                  <ComboBox ItemsSource="{Binding TerminalSettingsEditor.CursorStyles}" SelectedItem="{Binding TerminalSettingsEditor.CursorStyle}" AutomationProperties.Name="Cursor shape" />
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalCursorShapeLabel}">
+                  <ComboBox ItemsSource="{Binding TerminalSettingsEditor.CursorStyles}" SelectedItem="{Binding TerminalSettingsEditor.CursorStyle}" AutomationProperties.Name="{x:Static v:SettingsText.TerminalCursorShapeLabel}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Blink cursor">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalBlinkCursorLabel}">
                   <ToggleSwitch
                       IsChecked="{Binding TerminalSettingsEditor.CursorBlink}"
-                      AutomationProperties.Name="Blink cursor" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.TerminalBlinkCursorLabel}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Scrollback lines" IsLast="True">
-                  <NumericUpDown Width="{controls:TextScaled 140}" HorizontalAlignment="Right" Minimum="0" Maximum="10000000" Increment="1000" FormatString="N0" NumberFormat="{x:Static globalization:NumberFormatInfo.InvariantInfo}" Value="{Binding TerminalSettingsEditor.ScrollbackLines}" AutomationProperties.Name="Scrollback lines" />
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalScrollbackLinesLabel}" IsLast="True">
+                  <NumericUpDown Width="{controls:TextScaled 140}" HorizontalAlignment="Right" Minimum="0" Maximum="10000000" Increment="1000" FormatString="N0" NumberFormat="{x:Static globalization:NumberFormatInfo.InvariantInfo}" Value="{Binding TerminalSettingsEditor.ScrollbackLines}" AutomationProperties.Name="{x:Static v:SettingsText.TerminalScrollbackLinesLabel}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
 
-              <controls:SettingsGroup Heading="Input &amp; safety" ControlWidth="240">
-                <controls:SettingRow Label="Clipboard read">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.TerminalInputSafetyHeading}" ControlWidth="240">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalClipboardReadLabel}">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.ClipboardAccessOptions}" SelectedItem="{Binding TerminalSettingsEditor.ClipboardRead}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Clipboard write">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalClipboardWriteLabel}">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.ClipboardAccessOptions}" SelectedItem="{Binding TerminalSettingsEditor.ClipboardWrite}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Terminal keymap">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalTerminalKeymapLabel}">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.TerminalKeymaps}" SelectedItem="{Binding TerminalSettingsEditor.SelectedKeymap}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Open terminal links">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalOpenTerminalLinksLabel}">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.LinkPolicies}" SelectedItem="{Binding TerminalSettingsEditor.LinkPolicy}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Enable IME input">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalEnableIMEInputLabel}">
                   <ToggleSwitch
                       IsChecked="{Binding TerminalSettingsEditor.ImeEnabled}" />
                 </controls:SettingRow>
                 <!-- Turns back on what "Don't ask again" in a close or quit
                      alert turned off. -->
-                <controls:SettingRow Label="Ask before closing running sessions" IsLast="True">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalAskBeforeClosingRunningSessionsLabel}" IsLast="True">
                   <ToggleSwitch
                       IsChecked="{Binding TerminalSettingsEditor.AskBeforeClosing}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
 
-              <controls:SettingsGroup Heading="Integration &amp; compatibility" ControlWidth="240">
-                <controls:SettingRow Label="Shell integration">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.TerminalIntegrationCompatibilityHeading}" ControlWidth="240">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalShellIntegrationLabel}">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.ShellIntegrationModes}" SelectedItem="{Binding TerminalSettingsEditor.ShellIntegration}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Bell">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalBellLabel}">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.BellModes}" SelectedItem="{Binding TerminalSettingsEditor.BellMode}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Compatibility" IsLast="True">
+                <controls:SettingRow Label="{x:Static v:SettingsText.TerminalCompatibilityLabel}" IsLast="True">
                   <ComboBox ItemsSource="{Binding TerminalSettingsEditor.CompatibilityProfiles}" SelectedItem="{Binding TerminalSettingsEditor.Compatibility}" />
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
                   <TextBlock
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="Connection startup settings live with each saved connection or saved-screen panel; this profile only controls terminal behavior and rendering."
+                      Text="{x:Static v:SettingsText.TerminalConnectionStartupSettingsLiveText}"
                       TextWrapping="Wrap" />
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
@@ -1462,16 +1464,16 @@
 
             <StackPanel x:Name="SecretsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsSecretsSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Security &amp; Secrets"
-                  Description="Manage app encryption and saved credentials." />
-              <controls:SettingsGroup Heading="Application security">
+                  Heading="{x:Static v:SettingsText.NavSecuritySecretsLabel}"
+                  Description="{x:Static v:SettingsText.SecurityManageAppEncryptionSavedCredentialsDescription}" />
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.SecurityApplicationSecurityHeading}">
                 <controls:SettingRow
-                    Label="Enable app encryption"
-                    Description="Encrypts the configuration database, preview cache, and saved browser sessions. Turning encryption off removes saved browser sessions.">
+                    Label="{x:Static v:SettingsText.SecurityEnableAppEncryptionLabel}"
+                    Description="{x:Static v:SettingsText.SecurityEncryptsConfigurationDatabasePreviewDescription}">
                   <ToggleSwitch VerticalAlignment="Center"
                       IsChecked="{Binding ApplicationSecurityEditor.IsEncryptionEnabled}"
                       IsEnabled="{Binding ApplicationSecurityEditor.CanChangeEncryption}"
-                      AutomationProperties.Name="Enable app encryption" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.SecurityEnableAppEncryptionLabel}" />
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
@@ -1484,63 +1486,63 @@
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
               <controls:SettingsGroup
-                  Heading="Startup protection"
-                  Description="Locks Asura on startup and after the selected idle timeout."
+                  Heading="{x:Static v:SettingsText.SecurityStartupProtectionHeading}"
+                  Description="{x:Static v:SettingsText.SecurityLocksAsuraOnStartupDescription}"
                   ControlWidth="300">
                 <controls:SettingRow
-                    Label="Choose a PIN"
-                    Description="Enter it twice to turn startup protection on."
+                    Label="{x:Static v:SettingsText.SecurityChoosePINLabel}"
+                    Description="{x:Static v:SettingsText.SecurityEnterTwiceTurnStartupDescription}"
                     IsStacked="True"
                     IsVisible="{Binding ApplicationSecurityEditor.ShowProtectionSetup}">
                   <Grid ColumnDefinitions="*,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <TextBox PasswordChar="●" PlaceholderText="Choose a PIN"
+                    <TextBox PasswordChar="●" PlaceholderText="{x:Static v:SettingsText.SecurityChoosePINLabel}"
                         Text="{Binding ApplicationSecurityEditor.NewPin}"
-                        AutomationProperties.Name="New startup PIN" />
-                    <TextBox Grid.Column="1" PasswordChar="●" PlaceholderText="Repeat the PIN"
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityNewStartupPINAccessibleName}" />
+                    <TextBox Grid.Column="1" PasswordChar="●" PlaceholderText="{x:Static v:SettingsText.SecurityRepeatPINWatermark}"
                         Text="{Binding ApplicationSecurityEditor.NewPinConfirmation}"
-                        AutomationProperties.Name="Repeat startup PIN" />
-                    <Button Grid.Column="2" Classes="PrimaryButton" Content="Turn On"
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityRepeatStartupPINAccessibleName}" />
+                    <Button Grid.Column="2" Classes="PrimaryButton" Content="{x:Static v:SettingsText.SecurityTurnOnButton}"
                         Click="OnEnableStartupProtectionClick"
-                        AutomationProperties.Name="Turn on startup protection" />
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityTurnOnStartupProtectionAccessibleName}" />
                   </Grid>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Lock timeout"
-                    Description="How long the app may sit idle before it locks itself. Any key or pointer input counts as activity."
+                    Label="{x:Static v:SettingsText.SecurityLockTimeoutLabel}"
+                    Description="{x:Static v:SettingsText.SecurityHowLongAppMayDescription}"
                     IsVisible="{Binding ApplicationSecurityEditor.ShowProtectionControls}">
                   <ComboBox
                       ItemsSource="{Binding ApplicationSecurityEditor.LockTimeoutOptions}"
                       SelectedItem="{Binding ApplicationSecurityEditor.SelectedLockTimeout}"
-                      AutomationProperties.Name="Lock timeout" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.SecurityLockTimeoutLabel}" />
                 </controls:SettingRow>
-                <controls:SettingRow Label="Local vault" IsVisible="{Binding ApplicationSecurityEditor.UsesLocalVault}">
-                  <Button Classes="SecondaryButton" Content="Lock Now" Click="OnLockNowClick"
-                      AutomationProperties.Name="Lock local vault" />
+                <controls:SettingRow Label="{x:Static v:SettingsText.SecurityLocalVaultLabel}" IsVisible="{Binding ApplicationSecurityEditor.UsesLocalVault}">
+                  <Button Classes="SecondaryButton" Content="{x:Static v:SettingsText.SecurityLockNowButton}" Click="OnLockNowClick"
+                      AutomationProperties.Name="{x:Static v:SettingsText.SecurityLockLocalVaultAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Current PIN"
-                    Description="Confirm it to lock the app now or to turn protection off."
+                    Label="{x:Static v:SettingsText.SecurityCurrentPINLabel}"
+                    Description="{x:Static v:SettingsText.SecurityConfirmLockAppNowDescription}"
                     IsStacked="True"
                     IsVisible="{Binding ApplicationSecurityEditor.CanDisableProtection}">
                   <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-                    <TextBox PasswordChar="●" PlaceholderText="Current PIN"
+                    <TextBox PasswordChar="●" PlaceholderText="{x:Static v:SettingsText.SecurityCurrentPINLabel}"
                         Text="{Binding ApplicationSecurityEditor.CurrentPin}"
-                        AutomationProperties.Name="Current startup PIN" />
-                    <Button Grid.Column="1" Classes="SecondaryButton" Content="Lock Now"
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityCurrentStartupPINAccessibleName}" />
+                    <Button Grid.Column="1" Classes="SecondaryButton" Content="{x:Static v:SettingsText.SecurityLockNowButton}"
                         Click="OnLockNowClick"
-                        AutomationProperties.Name="Lock Asura now" />
-                    <Button Grid.Column="2" Classes="SecondaryButton" Content="Turn Off"
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityLockAsuraNowAccessibleName}" />
+                    <Button Grid.Column="2" Classes="SecondaryButton" Content="{x:Static v:SettingsText.SecurityTurnOffButton}"
                         Click="OnDisableStartupProtectionClick"
-                        AutomationProperties.Name="Turn off startup protection" />
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityTurnOffStartupProtectionAccessibleName}" />
                   </Grid>
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                     <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap"
-                        Text="Startup protection isn’t available in this version of Asura."
+                        Text="{x:Static v:SettingsText.SecurityStartupProtectionIsntAvailableText}"
                         IsVisible="{Binding !ApplicationSecurityEditor.IsProtectionAvailable}" />
                     <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap"
-                        Text="Startup protection is on."
+                        Text="{x:Static v:SettingsText.SecurityStartupProtectionOnText}"
                         IsVisible="{Binding ApplicationSecurityEditor.ShowProtectionControls}" />
                     <TextBlock Foreground="{DynamicResource ShellWarningBrush}" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap"
                         Text="{Binding ApplicationSecurityEditor.ProtectionStatus}"
@@ -1554,24 +1556,24 @@
               <StackPanel Spacing="{DynamicResource ShellSettingsGroupGap}">
                 <controls:StateOverlay
                     Kind="Loading"
-                    Heading="Loading session history…"
-                    Body="History settings become available once the saved setting loads."
+                    Heading="{x:Static v:SettingsText.SecurityLoadingSessionHistoryHeading}"
+                    Body="{x:Static v:SettingsText.SecurityHistorySettingsBecomeAvailableDescription}"
                     IsVisible="{Binding IsHistoryLoading}" />
                 <controls:StateOverlay
                     Kind="Retry"
-                    Heading="Session history unavailable"
+                    Heading="{x:Static v:SettingsText.SecuritySessionHistoryUnavailableHeading}"
                     Body="{Binding RecentSessionStatus}"
-                    ActionLabel="Retry"
+                    ActionLabel="{x:Static v:CommonText.Retry}"
                     ActionRequested="OnRetryRecentSessionHistoryClick"
                     FocusTarget="PrimaryAction"
                     IsVisible="{Binding HasRecentSessionFailure}" />
                 <controls:SettingsGroup
-                    Heading="Session history"
-                    Description="Off unless you turn it on. When on, the launcher remembers what you opened: names and locations only, never commands, output, environment values, or credentials."
+                    Heading="{x:Static v:SettingsText.SecuritySessionHistoryHeading}"
+                    Description="{x:Static v:SettingsText.SecurityOffUnlessTurnOnDescription}"
                     ControlWidth="380">
                   <controls:SettingRow
-                      Label="Keep session history"
-                      Description="How long the launcher keeps a record of what was opened.">
+                      Label="{x:Static v:SettingsText.SecurityKeepSessionHistoryLabel}"
+                      Description="{x:Static v:SettingsText.SecurityHowLongLauncherKeepsDescription}">
                     <!-- Applies on choice; shortening it asks first, because
                          that removes history. -->
                     <ComboBox
@@ -1579,9 +1581,9 @@
                         ItemsSource="{Binding HistoryRetentionOptions}"
                         SelectedItem="{Binding SelectedHistoryRetentionOption, Mode=TwoWay}"
                         IsEnabled="{Binding CanManageHistoryRetention}"
-                        PlaceholderText="Loading…"
+                        PlaceholderText="{x:Static v:CommonText.LoadingEllipsis}"
                         SelectionChanged="OnHistoryRetentionSelectionChanged"
-                        AutomationProperties.Name="Session history retention">
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecuritySessionHistoryRetentionAccessibleName}">
                       <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate></ComboBox.ItemTemplate>
                     </ComboBox>
                   </controls:SettingRow>
@@ -1591,26 +1593,26 @@
                       <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap"
                           Text="{Binding HistoryRetentionStatus}"
                           AutomationProperties.LiveSetting="Polite"
-                          AutomationProperties.Name="History retention status" />
+                          AutomationProperties.Name="{x:Static v:SettingsText.SecurityHistoryRetentionStatusAccessibleName}" />
                       <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextWrapping="Wrap"
                           Text="{Binding HistoryExportStatus}"
                           IsVisible="{Binding HistoryExportStatus, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
                           AutomationProperties.LiveSetting="Polite"
-                          AutomationProperties.Name="History export status" />
+                          AutomationProperties.Name="{x:Static v:SettingsText.SecurityHistoryExportStatusAccessibleName}" />
                     </StackPanel>
                     <WrapPanel Grid.Column="1" HorizontalAlignment="Right" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}">
-                      <Button Classes="SecondaryButton" Click="OnExportAllHistoryClick" Content="Export All…" IsEnabled="{Binding CanExportAllHistory}" AutomationProperties.Name="Export all session history" />
-                      <Button Classes="SecondaryButton" Click="OnCancelHistoryExportClick" Content="Cancel Export" IsVisible="{Binding IsHistoryExporting}" AutomationProperties.Name="Cancel session history export" />
-                      <Button Classes="DestructiveButton" Click="OnClearRecentSessionsClick" Content="Clear History…" IsEnabled="{Binding CanClearRecentSessionHistory}" AutomationProperties.Name="Clear session history" />
-                      <Button Classes="DestructiveButton" Click="OnResetRecentSessionHistoryClick" Content="Reset Unreadable History…" IsEnabled="{Binding CanResetRecentSessionHistory}" IsVisible="{Binding HasUnreadableRecentSessionHistory}" AutomationProperties.Name="Reset unreadable session history" />
+                      <Button Classes="SecondaryButton" Click="OnExportAllHistoryClick" Content="{x:Static v:SettingsText.SecurityExportAllButton}" IsEnabled="{Binding CanExportAllHistory}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityExportAllSessionHistoryAccessibleName}" />
+                      <Button Classes="SecondaryButton" Click="OnCancelHistoryExportClick" Content="{x:Static v:SettingsText.SecurityCancelExportButton}" IsVisible="{Binding IsHistoryExporting}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityCancelSessionHistoryExportAccessibleName}" />
+                      <Button Classes="DestructiveButton" Click="OnClearRecentSessionsClick" Content="{x:Static v:SettingsText.SecurityClearHistoryButton}" IsEnabled="{Binding CanClearRecentSessionHistory}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityClearSessionHistoryAccessibleName}" />
+                      <Button Classes="DestructiveButton" Click="OnResetRecentSessionHistoryClick" Content="{x:Static v:SettingsText.SecurityResetUnreadableHistoryButton}" IsEnabled="{Binding CanResetRecentSessionHistory}" IsVisible="{Binding HasUnreadableRecentSessionHistory}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityResetUnreadableSessionHistoryAccessibleName}" />
                     </WrapPanel>
                   </Grid>
                 </controls:SettingsGroup>
               </StackPanel>
               <controls:Callout Glyph="Shield" Text="{Binding SecretVaultStatus}" />
-              <controls:SettingsGroup Heading="New connection credential">
-                <controls:LabeledField x:Name="SecretConnectionField" Classes="FormRow" Label="Connection">
-                  <ComboBox x:Name="SecretConnectionPicker" ItemsSource="{Binding SharedTerminalConnections}" PlaceholderText="Choose a connection">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.SecurityNewConnectionCredentialHeading}">
+                <controls:LabeledField x:Name="SecretConnectionField" Classes="FormRow" Label="{x:Static v:CommonText.Connection}">
+                  <ComboBox x:Name="SecretConnectionPicker" ItemsSource="{Binding SharedTerminalConnections}" PlaceholderText="{x:Static v:SettingsText.SecurityChooseConnectionWatermark}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
@@ -1618,24 +1620,24 @@
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:LabeledField>
-                <controls:LabeledField x:Name="SecretKindField" Classes="FormRow" Label="Kind">
+                <controls:LabeledField x:Name="SecretKindField" Classes="FormRow" Label="{x:Static v:CommonText.Kind}">
                   <ComboBox x:Name="SecretKindPicker" ItemsSource="{Binding SecretKinds}" SelectedIndex="0" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Label">
-                  <TextBox x:Name="SecretLabelInput" PlaceholderText="Production password" />
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Label}">
+                  <TextBox x:Name="SecretLabelInput" PlaceholderText="{x:Static v:SettingsText.SecurityProductionPasswordWatermark}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Value">
-                  <TextBox x:Name="SecretValueInput" PasswordChar="●" PlaceholderText="Never displayed again" />
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Value}">
+                  <TextBox x:Name="SecretValueInput" PasswordChar="●" PlaceholderText="{x:Static v:SettingsText.SecurityNeverDisplayedAgainWatermark}" />
                 </controls:LabeledField>
                 <!-- A status with an action is the plate's last row, not a footnote. -->
                 <Grid Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                  <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Use this credential when editing a connection." TextWrapping="Wrap" />
-                  <Button Grid.Column="1" Classes="SecondaryButton" Click="OnCreateConnectionSecretClick" Content="Store Credential" AutomationProperties.Name="Store connection credential" />
+                  <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:SettingsText.SecurityUseCredentialWhenEditingConnectionText}" TextWrapping="Wrap" />
+                  <Button Grid.Column="1" Classes="SecondaryButton" Click="OnCreateConnectionSecretClick" Content="{x:Static v:SettingsText.SecurityStoreCredentialButton}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityStoreConnectionCredentialAccessibleName}" />
                 </Grid>
               </controls:SettingsGroup>
-              <controls:SettingsGroup Heading="New file-provider credential">
-                <controls:LabeledField x:Name="SecretFileProviderField" Classes="FormRow" Label="File provider">
-                  <ComboBox x:Name="SecretFileProviderPicker" ItemsSource="{Binding SharedFileProviderDefinitions}" PlaceholderText="Choose a file provider">
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.SecurityNewFileProviderCredentialHeading}">
+                <controls:LabeledField x:Name="SecretFileProviderField" Classes="FormRow" Label="{x:Static v:SettingsText.SecurityFileProviderLabel}">
+                  <ComboBox x:Name="SecretFileProviderPicker" ItemsSource="{Binding SharedFileProviderDefinitions}" PlaceholderText="{x:Static v:SettingsText.SecurityChooseFileProviderWatermark}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
@@ -1643,19 +1645,19 @@
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:LabeledField>
-                <controls:LabeledField x:Name="FileProviderSecretKindField" Classes="FormRow" Label="Kind">
+                <controls:LabeledField x:Name="FileProviderSecretKindField" Classes="FormRow" Label="{x:Static v:CommonText.Kind}">
                   <ComboBox x:Name="FileProviderSecretKindPicker" ItemsSource="{Binding SecretKinds}" SelectedIndex="0" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Label">
-                  <TextBox x:Name="FileProviderSecretLabelInput" PlaceholderText="Production provider credential" />
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Label}">
+                  <TextBox x:Name="FileProviderSecretLabelInput" PlaceholderText="{x:Static v:SettingsText.SecurityProductionProviderCredentialWatermark}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Value">
-                  <TextBox x:Name="FileProviderSecretValueInput" PasswordChar="●" PlaceholderText="Never displayed again" />
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Value}">
+                  <TextBox x:Name="FileProviderSecretValueInput" PasswordChar="●" PlaceholderText="{x:Static v:SettingsText.SecurityNeverDisplayedAgainWatermark}" />
                 </controls:LabeledField>
                 <!-- A status with an action is the plate's last row, not a footnote. -->
                 <Grid Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                  <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="Save the provider first, then store and select its credential." TextWrapping="Wrap" />
-                  <Button Grid.Column="1" Classes="SecondaryButton" Click="OnCreateFileProviderSecretClick" Content="Store Credential" AutomationProperties.Name="Store file-provider credential" />
+                  <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:SettingsText.SecuritySaveProviderFirstThenText}" TextWrapping="Wrap" />
+                  <Button Grid.Column="1" Classes="SecondaryButton" Click="OnCreateFileProviderSecretClick" Content="{x:Static v:SettingsText.SecurityStoreCredentialButton}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityStoreFileProviderCredentialAccessibleName}" />
                 </Grid>
               </controls:SettingsGroup>
               <!-- Credentials are stored from the forms above; – removes the
@@ -1664,23 +1666,23 @@
                    workspace's own connection or route is listed in that
                    workspace's settings, named in the group below. -->
               <controls:SettingsGroup
-                  Heading="Saved credentials"
-                  Description="For the connections, routes and providers every workspace shares.">
+                  Heading="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}"
+                  Description="{x:Static v:SettingsText.SecurityConnectionsRoutesProvidersEveryDescription}">
                 <Panel>
                   <StackPanel IsVisible="{Binding !HasNoSharedSecrets}">
                     <ListBox
                         x:Name="SecretList"
                         Classes="Rows Separated"
                         ItemsSource="{Binding SharedSecrets}"
-                        AutomationProperties.Name="Stored credentials">
+                        AutomationProperties.Name="{x:Static v:SettingsText.SecurityStoredCredentialsAccessibleName}">
                       <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:SecretMetadataViewModel">
                           <Grid Margin="{DynamicResource ShellListRowPadding}" Background="Transparent" ColumnDefinitions="Auto,*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
                             <Grid.ContextMenu>
                               <ContextMenu>
-                                <MenuItem Header="Edit…" Click="OnEditSecretClick" />
+                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditSecretClick" />
                                 <Separator />
-                                <MenuItem Header="Delete…" Click="OnDeleteSecretClick" />
+                                <MenuItem Header="{x:Static v:SettingsText.BrowserDeleteMenuItem}" Click="OnDeleteSecretClick" />
                               </ContextMenu>
                             </Grid.ContextMenu>
                             <controls:IdentityTile VerticalAlignment="Center" TileSize="Small" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="Key" />
@@ -1688,10 +1690,10 @@
                               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}"><TextBlock Text="{Binding Label}" /><TextBlock Classes="Eyebrow" Text="{Binding Kind}" /></StackPanel>
                               <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Scope}" />
                               <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Dependencies}" />
-                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding LastUsed, StringFormat={}Last used: {0}}" />
+                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding LastUsed, Converter={x:Static converters:SettingsTextConverters.CredentialLastUsed}}" />
                             </StackPanel>
-                            <TextBox Grid.Column="2" Width="{controls:TextScaled 200}" VerticalAlignment="Center" FontFamily="{DynamicResource ShellDataFontFamily}" FontSize="{DynamicResource ShellSecondaryFontSize}" IsReadOnly="True" Text="{Binding Reference.Value}" AutomationProperties.Name="Credential ID" />
-                            <Button Grid.Column="3" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnEditSecretClick" Content="Edit…" AutomationProperties.Name="{Binding Label, StringFormat={}Edit credential {0}}" />
+                            <TextBox Grid.Column="2" Width="{controls:TextScaled 200}" VerticalAlignment="Center" FontFamily="{DynamicResource ShellDataFontFamily}" FontSize="{DynamicResource ShellSecondaryFontSize}" IsReadOnly="True" Text="{Binding Reference.Value}" AutomationProperties.Name="{x:Static v:SettingsText.SecurityCredentialIDAccessibleName}" />
+                            <Button Grid.Column="3" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnEditSecretClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Label, Converter={x:Static converters:SettingsTextConverters.EditCredential}}" />
                           </Grid>
                         </DataTemplate>
                       </ListBox.ItemTemplate>
@@ -1703,8 +1705,8 @@
                           Classes="IconButton"
                           Click="OnDeleteSecretClick"
                           IsEnabled="False"
-                          ToolTip.Tip="Delete credential…"
-                          AutomationProperties.Name="Delete selected credential">
+                          ToolTip.Tip="{x:Static v:SettingsText.SecurityDeleteCredentialTooltip}"
+                          AutomationProperties.Name="{x:Static v:SettingsText.SecurityDeleteSelectedCredentialAccessibleName}">
                         <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Button>
                     </StackPanel>
@@ -1714,16 +1716,16 @@
                       Margin="{controls:Inset Xl}"
                       IsVisible="{Binding HasNoSharedSecrets}"
                       Kind="Empty"
-                      Heading="No stored credentials"
-                      Body="Saved credentials appear here." />
+                      Heading="{x:Static v:SettingsText.SecurityNoStoredCredentialsHeading}"
+                      Body="{x:Static v:SettingsText.SecuritySavedCredentialsAppearHereDescription}" />
                 </Panel>
               </controls:SettingsGroup>
               <!-- Where the credentials this list leaves out are: each name
                    leads to that workspace's Connections tab. -->
               <controls:SettingsGroup IsVisible="{Binding HasWorkspacesWithOwnSecrets}">
                 <controls:SettingRow
-                    Label="Workspaces with their own credentials"
-                    Description="Credentials for a workspace’s own connections and routes are listed in its settings.">
+                    Label="{x:Static v:SettingsText.SecurityWorkspacesTheirOwnCredentialsLabel}"
+                    Description="{x:Static v:SettingsText.SecurityCredentialsWorkspacesOwnConnectionsDescription}">
                   <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnSecrets}">
                     <ItemsControl.ItemsPanel>
                       <ItemsPanelTemplate>
@@ -1745,12 +1747,12 @@
 
             <StackPanel x:Name="AiSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsAgentSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="AI"
-                  Description="Choose agent defaults, connect model providers, and manage MCP servers. Workspaces and saved screens can override agent defaults." />
+                  Heading="{x:Static v:SettingsText.NavAILabel}"
+                  Description="{x:Static v:SettingsText.AiChooseAgentDefaultsConnectDescription}" />
 
               <controls:SettingsGroup
-                  Heading="System prompt"
-                  Description="Base instructions added to every new agent conversation. A workspace or saved screen can override them.">
+                  Heading="{x:Static v:SettingsText.AiSystemPromptHeading}"
+                  Description="{x:Static v:SettingsText.AiBaseInstructionsAddedEveryDescription}">
                 <StackPanel Margin="{DynamicResource ShellSettingsGroupContentPadding}" Spacing="{DynamicResource ShellSpaceSm}">
                   <TextBox
                       MinHeight="160"
@@ -1759,8 +1761,8 @@
                       TextWrapping="Wrap"
                       VerticalContentAlignment="Top"
                       Text="{Binding DefaultAgentPolicy.SystemPrompt, Mode=TwoWay}"
-                      PlaceholderText="Add instructions for how the agent should work…"
-                      AutomationProperties.Name="Default agent system prompt" />
+                      PlaceholderText="{x:Static v:SettingsText.AiAddInstructionsHowAgentWatermark}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiDefaultAgentSystemPromptAccessibleName}" />
                   <TextBlock
                       HorizontalAlignment="Right"
                       Classes="Muted"
@@ -1774,19 +1776,19 @@
                    own housekeeping. A choice with one option says it as the
                    row's value rather than offering a menu of one. -->
               <controls:SettingsGroup
-                  Heading="Default agent configuration"
-                  Description="The default for every workspace. The agent uses it unless the current workspace or saved screen has its own AI settings.">
+                  Heading="{x:Static v:SettingsText.AiDefaultAgentConfigurationHeading}"
+                  Description="{x:Static v:SettingsText.AiDefaultEveryWorkspaceAgentDescription}">
                 <controls:Callout
                     Glyph="Bot"
-                    Text="Add a provider below, then choose the default provider and model here."
+                    Text="{x:Static v:SettingsText.AiAddProviderBelowThenText}"
                     IsVisible="{Binding HasNoAiProviders}" />
-                <controls:SettingRow Label="Provider profile" IsVisible="{Binding HasAiProviders}">
+                <controls:SettingRow Label="{x:Static v:SettingsText.AiProviderProfileLabel}" IsVisible="{Binding HasAiProviders}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
                         IsVisible="{Binding DefaultAgentPolicy.HasMultipleProviderOptions}"
                         ItemsSource="{Binding DefaultAgentPolicy.ProviderOptions}"
                         SelectedItem="{Binding DefaultAgentPolicy.SelectedProvider, Mode=TwoWay}"
-                        AutomationProperties.Name="Default AI provider profile">
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiDefaultAIProviderProfileAccessibleName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                       </ComboBox.ItemTemplate>
@@ -1798,13 +1800,13 @@
                         Text="{Binding DefaultAgentPolicy.SelectedProvider.DisplayName}" />
                   </Panel>
                 </controls:SettingRow>
-                <controls:SettingRow Label="Default model" IsVisible="{Binding HasAiProviders}">
+                <controls:SettingRow Label="{x:Static v:SettingsText.AiDefaultModelLabel}" IsVisible="{Binding HasAiProviders}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
                         IsVisible="{Binding DefaultAgentPolicy.HasMultipleModelOptions}"
                         ItemsSource="{Binding DefaultAgentPolicy.ModelOptions}"
                         SelectedItem="{Binding DefaultAgentPolicy.SelectedModel, Mode=TwoWay}"
-                        AutomationProperties.Name="Default AI model">
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiDefaultAIModelAccessibleName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                       </ComboBox.ItemTemplate>
@@ -1817,28 +1819,28 @@
                   </Panel>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Compaction model"
-                    Description="Long conversations compact automatically before the provider context limit."
+                    Label="{x:Static v:SettingsText.AiCompactionModelLabel}"
+                    Description="{x:Static v:SettingsText.AiLongConversationsCompactAutomaticallyDescription}"
                     IsVisible="{Binding HasAiProviders}">
                   <ComboBox
                       ItemsSource="{Binding DefaultAgentPolicy.AgentTaskModelOptions}"
                       SelectedItem="{Binding DefaultAgentPolicy.SelectedCompactionModel, Mode=TwoWay}"
-                      AutomationProperties.Name="Model used to compact long AI conversations">
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiModelUsedCompactLongAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Title model"
-                    Description="When configured, title generation runs once after the first completed response."
+                    Label="{x:Static v:SettingsText.AiTitleModelLabel}"
+                    Description="{x:Static v:SettingsText.AiWhenConfiguredTitleGenerationDescription}"
                     IsVisible="{Binding HasAiProviders}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
                         IsVisible="{Binding DefaultAgentPolicy.HasMultipleTitleModelOptions}"
                         ItemsSource="{Binding DefaultAgentPolicy.TitleModelOptions}"
                         SelectedItem="{Binding DefaultAgentPolicy.SelectedTitleModel, Mode=TwoWay}"
-                        AutomationProperties.Name="Model used to generate AI conversation titles">
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiModelUsedGenerateAIAccessibleName}">
                       <ComboBox.ItemTemplate>
                         <DataTemplate><TextBlock Text="{Binding DisplayName}" /></DataTemplate>
                       </ComboBox.ItemTemplate>
@@ -1853,10 +1855,10 @@
                 <!-- The permissions are a list of their own, folded until
                      asked for: each capability's Off, Ask, and Auto. -->
                 <Expander
-                    Header="Tool permissions"
+                    Header="{x:Static v:SettingsText.AiToolPermissionsMenuItem}"
                     IsExpanded="False"
-                    AutomationProperties.Name="Default agent tool permissions"
-                    AutomationProperties.HelpText="Expand to edit the Off, Ask, and Auto permissions for each capability.">
+                    AutomationProperties.Name="{x:Static v:SettingsText.AiDefaultAgentToolPermissionsAccessibleName}"
+                    AutomationProperties.HelpText="{x:Static v:SettingsText.AiExpandEditOffAskHelpText}">
                   <ItemsControl ItemsSource="{Binding DefaultAgentPolicy.Capabilities}">
                     <ItemsControl.ItemTemplate>
                       <DataTemplate>
@@ -1869,12 +1871,12 @@
                               Grid.Column="1"
                               MinWidth="{controls:TextScaled 180}"
                               SelectedIndex="{Binding SelectedOptionIndex, Mode=TwoWay}"
-                              AutomationProperties.Name="{Binding DisplayName, StringFormat={}{0} permission}">
-                            <RadioButton Content="Off" />
-                            <RadioButton Content="Ask" />
+                              AutomationProperties.Name="{Binding DisplayName, Converter={x:Static converters:SettingsTextConverters.CapabilityPermission}}">
+                            <RadioButton Content="{x:Static v:CommonText.Off}" />
+                            <RadioButton Content="{x:Static v:SettingsText.AiAskButton}" />
                             <!-- Disabled, not removed, for a capability that always needs
                                  approval, so the segments of every row line up. -->
-                            <RadioButton Content="Auto" IsEnabled="{Binding OffersAuto}" />
+                            <RadioButton Content="{x:Static v:CommonText.Auto}" IsEnabled="{Binding OffersAuto}" />
                           </controls:SegmentedControl>
                         </Grid>
                       </DataTemplate>
@@ -1890,7 +1892,7 @@
                     Margin="{DynamicResource ShellSettingsGroupContentPadding}"
                     Foreground="{DynamicResource ShellDangerBrush}"
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
-                    Text="Choose an available provider and a valid model. The default is saved once it is complete."
+                    Text="{x:Static v:SettingsText.AiChooseAvailableProviderValidText}"
                     TextWrapping="Wrap">
                   <TextBlock.IsVisible>
                     <MultiBinding Converter="{x:Static BoolConverters.And}">
@@ -1903,8 +1905,8 @@
                      workspace's own settings. The plate's last row, so the links are
                      reached in the rows' order. -->
                 <controls:SettingRow
-                    Label="Workspaces with their own settings"
-                    Description="These keep AI settings of their own, so changes here don’t reach them."
+                    Label="{x:Static v:SettingsText.AiWorkspacesTheirOwnSettingsLabel}"
+                    Description="{x:Static v:SettingsText.AiTheseKeepAISettingsDescription}"
                     IsVisible="{Binding HasWorkspacesWithOwnAiSettings}">
                   <ItemsControl HorizontalAlignment="Right" ItemsSource="{Binding WorkspacesWithOwnAiSettings}">
                     <ItemsControl.ItemsPanel>
@@ -1931,10 +1933,10 @@
                   x:Name="AgentDesktopAccessGroup"
                   x:DataType="vm:AgentDesktopAccessSettingsViewModel"
                   DataContext="{Binding AgentDesktopAccess}"
-                  Heading="Desktop automation"
-                  Description="The agent can read and operate other apps through accessibility once the system allows it and you turn on the desktop app permissions.">
+                  Heading="{x:Static v:SettingsText.AiDesktopAutomationHeading}"
+                  Description="{x:Static v:SettingsText.AiAgentCanReadOperateDescription}">
                 <controls:SettingRow
-                    Label="Status"
+                    Label="{x:Static v:SettingsText.ShortcutsStatusText}"
                     Description="{Binding StateDetail}">
                   <StackPanel
                       HorizontalAlignment="Right"
@@ -1954,7 +1956,7 @@
                         x:Name="OpenAccessibilitySystemSettingsButton"
                         Classes="SecondaryButton"
                         Click="OnOpenAccessibilitySystemSettingsClick"
-                        Content="Open System Settings…"
+                        Content="{x:Static v:SettingsText.AiOpenSystemSettingsButton}"
                         IsVisible="{Binding OffersSystemSettings}"
                         AutomationProperties.Name="{Binding OpenSystemSettingsName}" />
                   </StackPanel>
@@ -1962,16 +1964,16 @@
               </controls:SettingsGroup>
 
               <controls:SettingsGroup
-                  Heading="Agent history"
-                  Description="Choose how much agent history to keep, or export a record of past runs."
+                  Heading="{x:Static v:SettingsText.AiAgentHistoryHeading}"
+                  Description="{x:Static v:SettingsText.AiChooseHowMuchAgentDescription}"
                   IsVisible="{Binding AgentHistoryOwner, Converter={x:Static ObjectConverters.IsNotNull}}">
-                <controls:SettingRow Label="Keep history" Description="{Binding AgentHistoryOwner.HistoryRetentionEffect}">
+                <controls:SettingRow Label="{x:Static v:SettingsText.AiKeepHistoryLabel}" Description="{Binding AgentHistoryOwner.HistoryRetentionEffect}">
                   <ComboBox
                       ItemsSource="{Binding AgentHistoryOwner.HistoryRetentionOptions}"
                       SelectedItem="{Binding AgentHistoryOwner.SelectedHistoryRetentionOption, Mode=TwoWay}"
                       IsEnabled="{Binding !AgentHistoryOwner.IsHistoryRetentionLoading}"
                       SelectionChanged="OnAgentHistoryRetentionSelectionChanged"
-                      AutomationProperties.Name="Agent history retention">
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiAgentHistoryRetentionAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate x:DataType="vm:AgentHistoryRetentionOption">
                         <TextBlock Text="{Binding Description}" TextWrapping="Wrap" />
@@ -1979,37 +1981,37 @@
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:SettingRow>
-                <controls:SettingRow Label="Export history" Description="A record of past runs, as one file.">
-                  <Button Classes="SecondaryButton" Click="OnExportAgentHistoryClick" Content="Export…"
+                <controls:SettingRow Label="{x:Static v:SettingsText.AiExportHistoryLabel}" Description="{x:Static v:SettingsText.AiRecordPastRunsOneFileDescription}">
+                  <Button Classes="SecondaryButton" Click="OnExportAgentHistoryClick" Content="{x:Static v:SettingsText.WorkspacesExportButton}"
                       IsEnabled="{Binding AgentHistoryOwner.CanExportHistory}"
-                      AutomationProperties.Name="Export agent history" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiExportAgentHistoryAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
                   <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding AgentHistoryOwner.AgentHistoryStatus}" TextWrapping="Wrap"
-                      AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="Agent history status" />
+                      AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="{x:Static v:SettingsText.AiAgentHistoryStatusAccessibleName}" />
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
 
               <!-- The Mac list pattern: select a provider, then – below the
                    list, its context menu, or Delete removes it. -->
               <controls:SettingsGroup
-                  Heading="Providers"
-                  Description="Model providers, shared by all workspaces.">
+                  Heading="{x:Static v:SettingsText.AiProvidersHeading}"
+                  Description="{x:Static v:SettingsText.AiModelProvidersSharedAllWorkspacesDescription}">
                 <Panel>
                   <StackPanel IsVisible="{Binding HasAiProviders}">
                     <ListBox
                         x:Name="AiProviderList"
                         Classes="Rows Separated"
                         ItemsSource="{Binding AiProviderDefinitions}"
-                        AutomationProperties.Name="AI providers">
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiAIProvidersAccessibleName}">
                       <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:AiProviderProfileItemViewModel">
                           <Grid Margin="{DynamicResource ShellListRowPadding}" Background="Transparent" ColumnDefinitions="Auto,2*,2*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
                             <Grid.ContextMenu>
                               <ContextMenu>
-                                <MenuItem Header="Edit…" Click="OnEditAiProviderClick" />
+                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditAiProviderClick" />
                                 <Separator />
-                                <MenuItem Header="Delete…" Click="OnDeleteAiProviderClick" />
+                                <MenuItem Header="{x:Static v:SettingsText.BrowserDeleteMenuItem}" Click="OnDeleteAiProviderClick" />
                               </ContextMenu>
                             </Grid.ContextMenu>
                             <controls:IdentityTile VerticalAlignment="Center" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="Bot" />
@@ -2019,16 +2021,16 @@
                                 <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
                               </StackPanel>
                               <TextBlock Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Endpoint}" />
-                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding DefaultModel, StringFormat={}Default model: {0}}" />
+                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding DefaultModel, Converter={x:Static converters:SettingsTextConverters.ProviderDefaultModel}}" />
                             </StackPanel>
                             <StackPanel Grid.Column="2" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
                               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                                 <TextBlock Text="{Binding Status}" />
-                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Order, StringFormat={}Order {0}}" />
+                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Order, Converter={x:Static converters:SettingsTextConverters.ProviderOrder}}" />
                               </StackPanel>
                               <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding StatusDetail}" TextWrapping="Wrap" />
                             </StackPanel>
-                            <Button Grid.Column="3" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnEditAiProviderClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit AI provider {0}}" />
+                            <Button Grid.Column="3" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnEditAiProviderClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditAiProvider}}" />
                           </Grid>
                         </DataTemplate>
                       </ListBox.ItemTemplate>
@@ -2038,8 +2040,8 @@
                         <Button
                             Classes="IconButton"
                             Click="OnAddAiProviderClick"
-                            ToolTip.Tip="Add provider…"
-                            AutomationProperties.Name="Add AI provider">
+                            ToolTip.Tip="{x:Static v:SettingsText.AiAddProviderTooltip}"
+                            AutomationProperties.Name="{x:Static v:SettingsText.AiAddAIProviderAccessibleName}">
                           <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                         </Button>
                         <Button
@@ -2047,8 +2049,8 @@
                             Classes="IconButton"
                             Click="OnDeleteAiProviderClick"
                             IsEnabled="False"
-                            ToolTip.Tip="Delete provider…"
-                            AutomationProperties.Name="Delete selected AI provider">
+                            ToolTip.Tip="{x:Static v:SettingsText.AiDeleteProviderTooltip}"
+                            AutomationProperties.Name="{x:Static v:SettingsText.AiDeleteSelectedAIProviderAccessibleName}">
                           <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                         </Button>
                       </StackPanel>
@@ -2057,9 +2059,9 @@
                   <controls:StateOverlay Margin="{controls:Inset Xl}"
                       IsVisible="{Binding HasNoAiProviders}"
                       Kind="Empty"
-                      Heading="No provider configured"
-                      Body="Add a provider to start using the AI agent.">
-                    <Button HorizontalAlignment="Center" Classes="SecondaryButton" Click="OnAddAiProviderClick" Content="Add Provider…" AutomationProperties.Name="Add first AI provider" />
+                      Heading="{x:Static v:SettingsText.AiNoProviderConfiguredHeading}"
+                      Body="{x:Static v:SettingsText.AiAddProviderStartUsingDescription}">
+                    <Button HorizontalAlignment="Center" Classes="SecondaryButton" Click="OnAddAiProviderClick" Content="{x:Static v:SettingsText.AiAddProviderButton}" AutomationProperties.Name="{x:Static v:SettingsText.AiAddFirstAIProviderAccessibleName}" />
                   </controls:StateOverlay>
                 </Panel>
               </controls:SettingsGroup>
@@ -2069,11 +2071,11 @@
                    explain the order, and its controls stay inert rather than
                    inviting a keystroke that cannot go anywhere. -->
               <controls:SettingsGroup
-                  Heading="Provider API key"
-                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}Store an API key for a saved provider. Keys stay in {0}.}"
+                  Heading="{x:Static v:SettingsText.AiProviderAPIKeyHeading}"
+                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:SettingsTextConverters.ProviderApiKey}}"
                   IsEnabled="{Binding HasAiProviders}">
-                <controls:LabeledField x:Name="AiProviderSecretProfileField" Classes="FormRow" Label="Provider">
-                  <ComboBox x:Name="AiProviderSecretProfilePicker" ItemsSource="{Binding AiProviderDefinitions}" SelectedIndex="0" PlaceholderText="Choose a provider">
+                <controls:LabeledField x:Name="AiProviderSecretProfileField" Classes="FormRow" Label="{x:Static v:SettingsText.AiProviderLabel}">
+                  <ComboBox x:Name="AiProviderSecretProfilePicker" ItemsSource="{Binding AiProviderDefinitions}" SelectedIndex="0" PlaceholderText="{x:Static v:SettingsText.AiChooseProviderWatermark}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
@@ -2081,14 +2083,14 @@
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Label">
-                  <TextBox x:Name="AiProviderSecretLabelInput" PlaceholderText="Provider API key" />
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Label}">
+                  <TextBox x:Name="AiProviderSecretLabelInput" PlaceholderText="{x:Static v:SettingsText.AiProviderAPIKeyHeading}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="API key">
-                  <TextBox x:Name="AiProviderSecretValueInput" PasswordChar="●" PlaceholderText="Never displayed again" AutomationProperties.Name="API key" />
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:SettingsText.AiAPIKeyLabel}">
+                  <TextBox x:Name="AiProviderSecretValueInput" PasswordChar="●" PlaceholderText="{x:Static v:SettingsText.SecurityNeverDisplayedAgainWatermark}" AutomationProperties.Name="{x:Static v:SettingsText.AiAPIKeyLabel}" />
                 </controls:LabeledField>
                 <!-- A status with an action is the plate's last row, not a footnote. -->
-                <Button Margin="{DynamicResource ShellSettingsRowPadding}" HorizontalAlignment="Right" Classes="SecondaryButton" Click="OnCreateAiProviderSecretClick" Content="Store Credential" AutomationProperties.Name="Store AI provider credential" />
+                <Button Margin="{DynamicResource ShellSettingsRowPadding}" HorizontalAlignment="Right" Classes="SecondaryButton" Click="OnCreateAiProviderSecretClick" Content="{x:Static v:SettingsText.SecurityStoreCredentialButton}" AutomationProperties.Name="{x:Static v:SettingsText.AiStoreAIProviderCredentialAccessibleName}" />
               </controls:SettingsGroup>
 
               <!-- A section of the AI page under its own heading: the window's
@@ -2101,7 +2103,7 @@
                 <TextBlock
                     Classes="Muted"
                     FontSize="{DynamicResource ShellSecondaryFontSize}"
-                    Text="Connect local or remote MCP servers and choose which tools they provide, or let another agent on this computer use Asura's tools."
+                    Text="{x:Static v:SettingsText.AiConnectLocalRemoteMCPText}"
                     TextWrapping="Wrap" />
               </StackPanel>
 
@@ -2112,8 +2114,8 @@
                    the list stays when the list is empty, so the servers'
                    diagnostic history can be cleared with none left. -->
               <controls:SettingsGroup
-                  Heading="Connected servers"
-                  Description="Servers the agent can call. Each one lists the tools it offers; enable only the ones you want.">
+                  Heading="{x:Static v:SettingsText.AiConnectedServersHeading}"
+                  Description="{x:Static v:SettingsText.AiServersAgentCanCallDescription}">
                 <StackPanel>
                   <Panel>
                     <ListBox
@@ -2121,17 +2123,17 @@
                         Classes="Rows Separated"
                         IsVisible="{Binding HasMcpServers}"
                         ItemsSource="{Binding McpServerDefinitions}"
-                        AutomationProperties.Name="Connected MCP servers">
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiConnectedMCPServersAccessibleName}">
                       <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:McpServerProfileItemViewModel">
                           <Grid Margin="{DynamicResource ShellListRowPadding}" Background="Transparent"
                               ColumnDefinitions="Auto,2*,2*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}"
-                              AutomationProperties.Name="{Binding Name, StringFormat={}MCP server {0}}">
+                              AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.McpServer}}">
                             <Grid.ContextMenu>
                               <ContextMenu>
-                                <MenuItem Header="Edit…" Click="OnEditMcpServerClick" />
+                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditMcpServerClick" />
                                 <Separator />
-                                <MenuItem Header="Delete…" Click="OnDeleteMcpServerClick" />
+                                <MenuItem Header="{x:Static v:SettingsText.BrowserDeleteMenuItem}" Click="OnDeleteMcpServerClick" />
                               </ContextMenu>
                             </Grid.ContextMenu>
                             <controls:IdentityTile VerticalAlignment="Center" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="Code" />
@@ -2153,7 +2155,7 @@
                               <controls:LiveRegionTextBlock
                                   Text="{Binding Status}"
                                   AutomationProperties.LiveSetting="Polite"
-                                  AutomationProperties.Name="{Binding Status, StringFormat={}MCP server status · {0}}" />
+                                  AutomationProperties.Name="{Binding Status, Converter={x:Static converters:SettingsTextConverters.McpServerStatus}}" />
                               <TextBlock
                                   Classes="Muted"
                                   FontSize="{DynamicResource ShellSecondaryFontSize}"
@@ -2167,14 +2169,14 @@
                                 Click="OnTestMcpServerClick"
                                 Content="{Binding TestActionLabel}"
                                 IsEnabled="{Binding CanTest}"
-                                AutomationProperties.Name="{Binding Name, StringFormat={}Test MCP server {0}}" />
+                                AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.TestMcpServer}}" />
                             <Button
                                 Grid.Column="4"
                                 VerticalAlignment="Center"
                                 Classes="SecondaryButton"
                                 Click="OnEditMcpServerClick"
-                                Content="Edit…"
-                                AutomationProperties.Name="{Binding Name, StringFormat={}Edit MCP server {0}}" />
+                                Content="{x:Static v:CommonText.EditEllipsis}"
+                                AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditMcpServer}}" />
                           </Grid>
                         </DataTemplate>
                       </ListBox.ItemTemplate>
@@ -2182,8 +2184,8 @@
                     <controls:StateOverlay Margin="{controls:Inset Xl}"
                         IsVisible="{Binding HasNoMcpServers}"
                         Kind="Empty"
-                        Heading="No MCP server configured"
-                        Body="Add a local or remote MCP server to make its selected tools available to the agent." />
+                        Heading="{x:Static v:SettingsText.AiNoMCPServerConfiguredHeading}"
+                        Body="{x:Static v:SettingsText.AiAddLocalRemoteMCPDescription}" />
                   </Panel>
                   <Border Classes="ListActionBar">
                     <Grid ColumnDefinitions="Auto,*,Auto">
@@ -2191,8 +2193,8 @@
                         <Button
                             Classes="IconButton"
                             Click="OnAddMcpServerClick"
-                            ToolTip.Tip="Add server…"
-                            AutomationProperties.Name="Add MCP server">
+                            ToolTip.Tip="{x:Static v:SettingsText.AiAddServerTooltip}"
+                            AutomationProperties.Name="{x:Static v:SettingsText.AiAddMCPServerAccessibleName}">
                           <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
                         </Button>
                         <Button
@@ -2200,8 +2202,8 @@
                             Classes="IconButton"
                             Click="OnDeleteMcpServerClick"
                             IsEnabled="False"
-                            ToolTip.Tip="Delete server…"
-                            AutomationProperties.Name="Delete selected MCP server">
+                            ToolTip.Tip="{x:Static v:SettingsText.AiDeleteServerTooltip}"
+                            AutomationProperties.Name="{x:Static v:SettingsText.AiDeleteSelectedMCPServerAccessibleName}">
                           <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
                         </Button>
                       </StackPanel>
@@ -2209,24 +2211,24 @@
                           Grid.Column="2"
                           Classes="DestructiveButton"
                           Click="OnClearMcpServerDiagnosticHistoryClick"
-                          Content="Clear History"
+                          Content="{x:Static v:SettingsText.AiClearHistoryButton}"
                           IsVisible="{Binding HasMcpDiagnosticHistory}"
-                          AutomationProperties.Name="Clear MCP diagnostic history" />
+                          AutomationProperties.Name="{x:Static v:SettingsText.AiClearMCPDiagnosticHistoryAccessibleName}" />
                     </Grid>
                   </Border>
                 </StackPanel>
               </controls:SettingsGroup>
 
               <controls:SettingsGroup
-                  Heading="Store MCP credential"
-                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, StringFormat={}Store a credential for a saved MCP server. Values stay in {0}.}">
-                <controls:LabeledField x:Name="McpServerSecretTargetField" Classes="FormRow" Label="Credential binding">
+                  Heading="{x:Static v:SettingsText.AiStoreMCPCredentialHeading}"
+                  Description="{Binding Source={x:Static core:PlatformTerms.SecretStore}, Converter={x:Static converters:SettingsTextConverters.McpCredential}}">
+                <controls:LabeledField x:Name="McpServerSecretTargetField" Classes="FormRow" Label="{x:Static v:SettingsText.AiCredentialBindingLabel}">
                   <ComboBox
                       x:Name="McpServerSecretTargetPicker"
                       ItemsSource="{Binding McpServerSecretTargets}"
                       SelectedIndex="0"
-                      PlaceholderText="Choose a server and setting"
-                      AutomationProperties.Name="MCP credential binding">
+                      PlaceholderText="{x:Static v:SettingsText.AiChooseServerSettingWatermark}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiMCPCredentialBindingAccessibleName}">
                     <ComboBox.ItemTemplate>
                       <DataTemplate>
                         <TextBlock Text="{Binding DisplayName}" TextTrimming="CharacterEllipsis" />
@@ -2234,25 +2236,25 @@
                     </ComboBox.ItemTemplate>
                   </ComboBox>
                 </controls:LabeledField>
-                <controls:LabeledField x:Name="McpServerSecretKindField" Classes="FormRow" Label="Kind">
+                <controls:LabeledField x:Name="McpServerSecretKindField" Classes="FormRow" Label="{x:Static v:CommonText.Kind}">
                   <ComboBox
                       x:Name="McpServerSecretKindPicker"
                       ItemsSource="{Binding SecretKinds}"
                       SelectedIndex="0"
-                      AutomationProperties.Name="MCP credential kind" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiMCPCredentialKindAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Label">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Label}">
                   <TextBox
                     x:Name="McpServerSecretLabelInput"
-                    PlaceholderText="Server token"
-                    AutomationProperties.Name="MCP credential label" />
+                    PlaceholderText="{x:Static v:SettingsText.AiServerTokenWatermark}"
+                    AutomationProperties.Name="{x:Static v:SettingsText.AiMCPCredentialLabelAccessibleName}" />
                 </controls:LabeledField>
-                <controls:LabeledField Classes="FormRow" Label="Value">
+                <controls:LabeledField Classes="FormRow" Label="{x:Static v:CommonText.Value}">
                   <TextBox
                       x:Name="McpServerSecretValueInput"
                     PasswordChar="●"
-                    PlaceholderText="Never displayed again"
-                    AutomationProperties.Name="MCP credential value" />
+                    PlaceholderText="{x:Static v:SettingsText.SecurityNeverDisplayedAgainWatermark}"
+                    AutomationProperties.Name="{x:Static v:SettingsText.AiMCPCredentialValueAccessibleName}" />
                 </controls:LabeledField>
                 <!-- A status with an action is the plate's last row, not a footnote. -->
                 <Grid Margin="{DynamicResource ShellSettingsRowPadding}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
@@ -2260,15 +2262,15 @@
                       VerticalAlignment="Center"
                       Classes="Muted"
                       FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="Choose a credential binding above."
+                      Text="{x:Static v:SettingsText.AiChooseCredentialBindingAboveText}"
                       TextWrapping="Wrap" />
                   <Button
                       Grid.Column="1"
                       Classes="SecondaryButton"
                       Click="OnCreateMcpServerSecretClick"
-                      Content="Store Credential"
+                      Content="{x:Static v:SettingsText.SecurityStoreCredentialButton}"
                       IsEnabled="{Binding HasMcpServerSecretTargets}"
-                      AutomationProperties.Name="Store MCP credential" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiStoreMCPCredentialHeading}" />
                 </Grid>
               </controls:SettingsGroup>
 
@@ -2276,19 +2278,19 @@
             </StackPanel>
             <StackPanel x:Name="DiagnosticsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsDiagnosticsSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Data &amp; Diagnostics"
-                  Description="Export support information without terminal content, commands, credentials, or environment values." />
-              <controls:SettingsGroup Heading="Setup &amp; privacy">
+                  Heading="{x:Static v:SettingsText.NavDataDiagnosticsLabel}"
+                  Description="{x:Static v:SettingsText.DataExportSupportInformationWithoutDescription}" />
+              <controls:SettingsGroup Heading="{x:Static v:SettingsText.DataSetupPrivacyHeading}">
                 <controls:SettingRow
-                    Label="Getting started &amp; local privacy"
-                    Description="Review setup, import or export settings, and manage session-history retention.">
+                    Label="{x:Static v:SettingsText.DataGettingStartedLocalPrivacyLabel}"
+                    Description="{x:Static v:SettingsText.DataReviewSetupImportExportDescription}">
                   <StackPanel VerticalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                    <Button Classes="SecondaryButton" Click="OnReviewOnboardingClick" Content="Review Setup…" AutomationProperties.Name="Review getting started setup" />
-                    <Button Classes="SecondaryButton" Click="OnReviewHistoryPrivacyClick" Content="Session History" AutomationProperties.Name="Open session history privacy controls" />
+                    <Button Classes="SecondaryButton" Click="OnReviewOnboardingClick" Content="{x:Static v:SettingsText.DataReviewSetupButton}" AutomationProperties.Name="{x:Static v:SettingsText.DataReviewGettingStartedSetupAccessibleName}" />
+                    <Button Classes="SecondaryButton" Click="OnReviewHistoryPrivacyClick" Content="{x:Static v:SettingsText.DataSessionHistoryButton}" AutomationProperties.Name="{x:Static v:SettingsText.DataOpenSessionHistoryPrivacyControlsAccessibleName}" />
                   </StackPanel>
                 </controls:SettingRow>
                 <controls:SettingsGroup.Footer>
-                  <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding HistoryRetentionStatus}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="Current session history privacy" />
+                  <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding HistoryRetentionStatus}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="{x:Static v:SettingsText.DataCurrentSessionHistoryPrivacyAccessibleName}" />
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
               <!-- Shown once their own view models are bound: before that they
@@ -2302,20 +2304,20 @@
                  disagree about the version or what is bundled. -->
             <StackPanel x:Name="AboutSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsAboutSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="About"
-                  Description="Version, updates, and the open-source components Asura bundles." />
+                  Heading="{x:Static v:SettingsText.NavAboutLabel}"
+                  Description="{x:Static v:SettingsText.AboutVersionUpdatesOpenSourceDescription}" />
               <components:AboutAsuraView ShowsComponents="True" />
             </StackPanel>
 
             <StackPanel x:Name="NotificationsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsNotificationSettingsVisible}">
               <components:SettingsPageHeader
-                  Heading="Notifications"
-                  Description="Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner." />
+                  Heading="{x:Static v:SettingsText.NavNotificationsLabel}"
+                  Description="{x:Static v:SettingsText.NotificationsChooseWhatAsuraPostsDescription}" />
               <controls:SettingsGroup
-                  Heading="System permission"
-                  Description="Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.">
+                  Heading="{x:Static v:SettingsText.NotificationsSystemPermissionHeading}"
+                  Description="{x:Static v:SettingsText.NotificationsAsuraPostsSystemsNotificationDescription}">
                 <controls:SettingRow
-                    Label="Notifications for Asura"
+                    Label="{x:Static v:SettingsText.NotificationsNotificationsAsuraLabel}"
                     Description="{Binding NotificationSettings.AuthorizationDetail}">
                   <StackPanel
                       HorizontalAlignment="Right"
@@ -2333,36 +2335,36 @@
                     <Button
                         Classes="SecondaryButton"
                         Click="OnOpenNotificationSystemSettingsClick"
-                        Content="Open System Settings…"
+                        Content="{x:Static v:SettingsText.AiOpenSystemSettingsButton}"
                         IsVisible="{Binding NotificationSettings.OffersSystemSettings}"
-                        AutomationProperties.Name="Open notification settings for Asura in System Settings" />
+                        AutomationProperties.Name="{x:Static v:SettingsText.NotificationsOpenNotificationSettingsAsuraAccessibleName}" />
                   </StackPanel>
                 </controls:SettingRow>
               </controls:SettingsGroup>
               <controls:SettingsGroup
-                  Heading="Sources"
-                  Description="Each source posts on its own. Turning one off stops its banners; its attention marks inside Asura stay."
+                  Heading="{x:Static v:SettingsText.NotificationsSourcesHeading}"
+                  Description="{x:Static v:SettingsText.NotificationsEachSourcePostsOnDescription}"
                   IsEnabled="{Binding NotificationSettings.IsAvailable}">
                 <controls:SettingRow
-                    Label="Terminal"
-                    Description="Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a workspace behind the one on show.">
+                    Label="{x:Static v:SettingsText.NavTerminalLabel}"
+                    Description="{x:Static v:SettingsText.NotificationsNotificationsProgramsSendTerminalDescription}">
                   <ToggleSwitch
                       IsChecked="{Binding NotificationSettings.ShowsTerminal}"
-                      AutomationProperties.Name="Terminal notifications" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.NotificationsTerminalNotificationsAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="Agent runs"
-                    Description="An agent run that finishes or fails while its panel is out of sight.">
+                    Label="{x:Static v:SettingsText.NotificationsAgentRunsLabel}"
+                    Description="{x:Static v:SettingsText.NotificationsAgentRunFinishesFailsDescription}">
                   <ToggleSwitch
                       IsChecked="{Binding NotificationSettings.ShowsAgent}"
-                      AutomationProperties.Name="Agent run notifications" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.NotificationsAgentRunNotificationsAccessibleName}" />
                 </controls:SettingRow>
                 <controls:SettingRow
-                    Label="File transfers"
-                    Description="A file transfer that finishes or fails.">
+                    Label="{x:Static v:SettingsText.NotificationsFileTransfersLabel}"
+                    Description="{x:Static v:SettingsText.NotificationsFileTransferFinishesFailsDescription}">
                   <ToggleSwitch
                       IsChecked="{Binding NotificationSettings.ShowsFileTransfers}"
-                      AutomationProperties.Name="File transfer notifications" />
+                      AutomationProperties.Name="{x:Static v:SettingsText.NotificationsFileTransferNotificationsAccessibleName}" />
                 </controls:SettingRow>
               </controls:SettingsGroup>
             </StackPanel>

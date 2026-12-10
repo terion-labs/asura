@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Runtime;
 
@@ -310,10 +311,8 @@ public sealed partial class GovernedAgentRuntime
             ProjectMessages(session),
             AgentDesktopStableCodes.AdapterFaulted,
             revocationError is null
-                ? "Desktop automation failed internally. The run was stopped and its authority revoked; "
-                    + "check the other application before continuing."
-                : "Desktop automation failed internally. The run was stopped, but agent authority "
-                    + "revocation could not be confirmed.");
+                ? AgentText.RuntimeDesktopFaultedRevoked
+                : AgentText.RuntimeDesktopFaultedRevocationUnconfirmed);
     }
 
     /// <summary>

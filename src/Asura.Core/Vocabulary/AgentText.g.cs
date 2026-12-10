@@ -10,6 +10,45 @@ public static partial class AgentText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Agent", typeof(AgentText).Assembly);
 
+    /// <summary>Tool: {tool}</summary>
+    public static string ActiveToolName(string tool) => Catalog.Format(nameof(ActiveToolName), MessageArgument.Of(tool));
+
+    /// <summary>Running in {target}</summary>
+    public static string ActiveToolRunningIn(string target) => Catalog.Format(nameof(ActiveToolRunningIn), MessageArgument.Of(target));
+
+    /// <summary>Target: {target}</summary>
+    public static string ActiveToolTarget(string target) => Catalog.Format(nameof(ActiveToolTarget), MessageArgument.Of(target));
+
+    /// <summary>AI agent activity</summary>
+    public static string AgentActivityName => Catalog.Get(nameof(AgentActivityName));
+
+    /// <summary>Loading agent history controls…</summary>
+    public static string AgentHistoryLoading => Catalog.Get(nameof(AgentHistoryLoading));
+
+    /// <summary>AI Agent</summary>
+    public static string AgentPanelTitle => Catalog.Get(nameof(AgentPanelTitle));
+
+    /// <summary>Agent progress</summary>
+    public static string AgentProgressHeading => Catalog.Get(nameof(AgentProgressHeading));
+
+    /// <summary>Live status from the AI model</summary>
+    public static string AgentProgressHelp => Catalog.Get(nameof(AgentProgressHelp));
+
+    /// <summary>AI agent progress</summary>
+    public static string AgentProgressName => Catalog.Get(nameof(AgentProgressName));
+
+    /// <summary>AI agent state</summary>
+    public static string AgentStateChipName => Catalog.Get(nameof(AgentStateChipName));
+
+    /// <summary>AI agent status</summary>
+    public static string AgentStatusName => Catalog.Get(nameof(AgentStatusName));
+
+    /// <summary>AI agent working</summary>
+    public static string AgentWorkingName => Catalog.Get(nameof(AgentWorkingName));
+
+    /// <summary>AI agent working status</summary>
+    public static string AgentWorkingStatusName => Catalog.Get(nameof(AgentWorkingStatusName));
+
     /// <summary>Anthropic</summary>
     public static string AiProviderKindAnthropic => Catalog.Get(nameof(AiProviderKindAnthropic));
 
@@ -61,30 +100,3414 @@ public static partial class AgentText
     /// <summary>OpenAI Responses API</summary>
     public static string AiProviderProtocolOpenAiResponses => Catalog.Get(nameof(AiProviderProtocolOpenAiResponses));
 
+    /// <summary>AI Settings…</summary>
+    public static string AiSettingsButton => Catalog.Get(nameof(AiSettingsButton));
+
+    /// <summary>Approval required: {tool} in {target}</summary>
+    public static string AnnounceApproval(string tool, string target) => Catalog.Format(nameof(AnnounceApproval), MessageArgument.Of(tool), MessageArgument.Of(target));
+
+    /// <summary>Permission requested: {title}</summary>
+    public static string AnnouncePermission(string title) => Catalog.Format(nameof(AnnouncePermission), MessageArgument.Of(title));
+
+    /// <summary>The agent asks: {question}</summary>
+    public static string AnnounceQuestion(string question) => Catalog.Format(nameof(AnnounceQuestion), MessageArgument.Of(question));
+
+    /// <summary>Response complete</summary>
+    public static string AnnounceResponseComplete => Catalog.Get(nameof(AnnounceResponseComplete));
+
+    /// <summary>Agent run started</summary>
+    public static string AnnounceRunStarted => Catalog.Get(nameof(AnnounceRunStarted));
+
+    /// <summary>Run stopped</summary>
+    public static string AnnounceRunStopped => Catalog.Get(nameof(AnnounceRunStopped));
+
+    /// <summary>Approve Once</summary>
+    public static string ApprovalApproveOnceButton => Catalog.Get(nameof(ApprovalApproveOnceButton));
+
+    /// <summary>Approve AI agent action once</summary>
+    public static string ApprovalApproveOnceName => Catalog.Get(nameof(ApprovalApproveOnceName));
+
+    /// <summary>Destination</summary>
+    public static string ApprovalArgumentDestination => Catalog.Get(nameof(ApprovalArgumentDestination));
+
+    /// <summary>Panel</summary>
+    public static string ApprovalArgumentPanel => Catalog.Get(nameof(ApprovalArgumentPanel));
+
+    /// <summary>Reviewed change (JSON)</summary>
+    public static string ApprovalArgumentReviewedJson => Catalog.Get(nameof(ApprovalArgumentReviewedJson));
+
+    /// <summary>Session</summary>
+    public static string ApprovalArgumentSession => Catalog.Get(nameof(ApprovalArgumentSession));
+
+    /// <summary>Split</summary>
+    public static string ApprovalArgumentSplit => Catalog.Get(nameof(ApprovalArgumentSplit));
+
+    /// <summary>Starting at</summary>
+    public static string ApprovalArgumentStartingAt => Catalog.Get(nameof(ApprovalArgumentStartingAt));
+
+    /// <summary>Tab</summary>
+    public static string ApprovalArgumentTab => Catalog.Get(nameof(ApprovalArgumentTab));
+
+    /// <summary>URL pattern</summary>
+    public static string ApprovalArgumentUrlPattern => Catalog.Get(nameof(ApprovalArgumentUrlPattern));
+
+    /// <summary>Window</summary>
+    public static string ApprovalArgumentWindow => Catalog.Get(nameof(ApprovalArgumentWindow));
+
+    /// <summary>Approval required</summary>
+    public static string ApprovalCardHeading => Catalog.Get(nameof(ApprovalCardHeading));
+
+    /// <summary>Review the action, where it runs, and its arguments before choosing. Exact identifiers are under Technical Details. Approval applies once to this exact action.</summary>
+    public static string ApprovalCardHelp => Catalog.Get(nameof(ApprovalCardHelp));
+
+    /// <summary>Approval required · {tool} · in {target} · {risk}</summary>
+    public static string ApprovalCardName(string tool, string target, string risk) => Catalog.Format(nameof(ApprovalCardName), MessageArgument.Of(tool), MessageArgument.Of(target), MessageArgument.Of(risk));
+
+    /// <summary>Deny</summary>
+    public static string ApprovalDenyButton => Catalog.Get(nameof(ApprovalDenyButton));
+
+    /// <summary>Deny AI agent action</summary>
+    public static string ApprovalDenyName => Catalog.Get(nameof(ApprovalDenyName));
+
+    /// <summary>Exact target</summary>
+    public static string ApprovalExactTargetLabel => Catalog.Get(nameof(ApprovalExactTargetLabel));
+
+    /// <summary>Expires</summary>
+    public static string ApprovalExpiresLabel => Catalog.Get(nameof(ApprovalExpiresLabel));
+
+    /// <summary>Ask for Approval</summary>
+    public static string ApprovalModeAskMenu => Catalog.Get(nameof(ApprovalModeAskMenu));
+
+    /// <summary>Ask before each agent action that changes something</summary>
+    public static string ApprovalModeAskTooltip => Catalog.Get(nameof(ApprovalModeAskTooltip));
+
+    /// <summary>Choose how AI actions are approved</summary>
+    public static string ApprovalModeButtonName => Catalog.Get(nameof(ApprovalModeButtonName));
+
+    /// <summary>Full Access</summary>
+    public static string ApprovalModeFullAccessMenu => Catalog.Get(nameof(ApprovalModeFullAccessMenu));
+
+    /// <summary>Let the agent act without asking for the rest of this run</summary>
+    public static string ApprovalModeFullAccessTooltip => Catalog.Get(nameof(ApprovalModeFullAccessTooltip));
+
+    /// <summary>Permission</summary>
+    public static string ApprovalPermissionLabel => Catalog.Get(nameof(ApprovalPermissionLabel));
+
+    /// <summary>Risk</summary>
+    public static string ApprovalRiskLabel => Catalog.Get(nameof(ApprovalRiskLabel));
+
+    /// <summary>Runtime target</summary>
+    public static string ApprovalRuntimeTargetLabel => Catalog.Get(nameof(ApprovalRuntimeTargetLabel));
+
+    /// <summary>Approval applies to this action only.</summary>
+    public static string ApprovalScopeNote => Catalog.Get(nameof(ApprovalScopeNote));
+
+    /// <summary>Target</summary>
+    public static string ApprovalTargetFact => Catalog.Get(nameof(ApprovalTargetFact));
+
+    /// <summary>In {target}</summary>
+    public static string ApprovalTargetIn(string target) => Catalog.Format(nameof(ApprovalTargetIn), MessageArgument.Of(target));
+
+    /// <summary>Technical Details</summary>
+    public static string ApprovalTechnicalDetails => Catalog.Get(nameof(ApprovalTechnicalDetails));
+
+    /// <summary>Tool ID</summary>
+    public static string ApprovalToolIdLabel => Catalog.Get(nameof(ApprovalToolIdLabel));
+
     /// <summary>{count, plural, one {# argument} other {# arguments}}</summary>
     public static string ArgumentCount(long count) => Catalog.Format(nameof(ArgumentCount), MessageArgument.Of(count));
+
+    /// <summary>Attach a file to the AI agent prompt</summary>
+    public static string AttachFileName => Catalog.Get(nameof(AttachFileName));
+
+    /// <summary>Attach file</summary>
+    public static string AttachFileTooltip => Catalog.Get(nameof(AttachFileTooltip));
+
+    /// <summary>Attach Files</summary>
+    public static string AttachFilesTitle => Catalog.Get(nameof(AttachFilesTitle));
+
+    /// <summary>Files attached to the next message</summary>
+    public static string AttachedFilesName => Catalog.Get(nameof(AttachedFilesName));
+
+    /// <summary>Images attached to the next message</summary>
+    public static string AttachedImagesName => Catalog.Get(nameof(AttachedImagesName));
+
+    /// <summary>One of the files can’t be attached because of its name. Rename it to a plain name of up to 255 characters, then attach it again.</summary>
+    public static string AttachmentBadName => Catalog.Get(nameof(AttachmentBadName));
+
+    /// <summary>The clipboard didn’t respond in time. Copy the items again, then paste.</summary>
+    public static string AttachmentClipboardTimeout => Catalog.Get(nameof(AttachmentClipboardTimeout));
+
+    /// <summary>The composer changed while importing files. Attach them again.</summary>
+    public static string AttachmentComposerChanged => Catalog.Get(nameof(AttachmentComposerChanged));
+
+    /// <summary>Asura couldn’t attach the files. Try again.</summary>
+    public static string AttachmentFailed => Catalog.Get(nameof(AttachmentFailed));
+
+    /// <summary>One of the files is no longer there. Choose it again.</summary>
+    public static string AttachmentFileGone => Catalog.Get(nameof(AttachmentFileGone));
+
+    /// <summary>Choose files, not folders.</summary>
+    public static string AttachmentFilesNotFolders => Catalog.Get(nameof(AttachmentFilesNotFolders));
+
+    /// <summary>At most four images totaling 8 MiB can be attached to one prompt.</summary>
+    public static string AttachmentImageLimit => Catalog.Get(nameof(AttachmentImageLimit));
+
+    /// <summary>Couldn’t read or save one of the files. Check that it still exists and that the disk has free space, then attach it again.</summary>
+    public static string AttachmentIoFailed => Catalog.Get(nameof(AttachmentIoFailed));
+
+    /// <summary>At most eight attachments can be added to one prompt.</summary>
+    public static string AttachmentLimit => Catalog.Get(nameof(AttachmentLimit));
+
+    /// <summary>Asura doesn’t have permission to read one of the files. Check its permissions, then attach it again.</summary>
+    public static string AttachmentNoPermission => Catalog.Get(nameof(AttachmentNoPermission));
+
+    /// <summary>The selected provider does not support images. Choose an image-capable provider.</summary>
+    public static string AttachmentProviderNoImages => Catalog.Get(nameof(AttachmentProviderNoImages));
+
+    /// <summary>This workspace’s agent conversations have used all 1 GiB of attachment storage. Delete older conversations from the conversation history, then attach the files again.</summary>
+    public static string AttachmentStorageFull => Catalog.Get(nameof(AttachmentStorageFull));
+
+    /// <summary>An attachment can’t be larger than 50 MiB.</summary>
+    public static string AttachmentTooLarge => Catalog.Get(nameof(AttachmentTooLarge));
+
+    /// <summary>Attachments together can’t be larger than 200 MiB. Remove some, then try again.</summary>
+    public static string AttachmentTotalTooLarge => Catalog.Get(nameof(AttachmentTotalTooLarge));
+
+    /// <summary>Wait for the current run to finish before attaching files.</summary>
+    public static string AttachmentWaitForRun => Catalog.Get(nameof(AttachmentWaitForRun));
+
+    /// <summary>Wait for the current run to finish or stop it before attaching images.</summary>
+    public static string AttachmentWaitForRunImages => Catalog.Get(nameof(AttachmentWaitForRunImages));
+
+    /// <summary>Access ends {time}</summary>
+    public static string AuditAccessEnds(string time) => Catalog.Format(nameof(AuditAccessEnds), MessageArgument.Of(time));
+
+    /// <summary>Recorded actions changed. Refresh to see the latest.</summary>
+    public static string AuditChanged => Catalog.Get(nameof(AuditChanged));
+
+    /// <summary>No recorded actions in this conversation yet.</summary>
+    public static string AuditEmpty => Catalog.Get(nameof(AuditEmpty));
 
     /// <summary>{count, plural, =0 {No actions} one {# entry} other {# entries}}</summary>
     public static string AuditEntryCount(long count) => Catalog.Format(nameof(AuditEntryCount), MessageArgument.Of(count));
 
+    /// <summary>Details for {entry}</summary>
+    public static string AuditEntryDetailsName(string entry) => Catalog.Format(nameof(AuditEntryDetailsName), MessageArgument.Of(entry));
+
+    /// <summary>Error code</summary>
+    public static string AuditErrorCode => Catalog.Get(nameof(AuditErrorCode));
+
+    /// <summary>Expand to load recorded actions for this conversation.</summary>
+    public static string AuditExpandToLoad => Catalog.Get(nameof(AuditExpandToLoad));
+
+    /// <summary>Show recorded actions for this conversation</summary>
+    public static string AuditExpanderHelp => Catalog.Get(nameof(AuditExpanderHelp));
+
+    /// <summary>Review AI agent activity</summary>
+    public static string AuditExpanderName => Catalog.Get(nameof(AuditExpanderName));
+
+    /// <summary>Recorded actions</summary>
+    public static string AuditHeading => Catalog.Get(nameof(AuditHeading));
+
+    /// <summary>Action</summary>
+    public static string AuditKindAction => Catalog.Get(nameof(AuditKindAction));
+
+    /// <summary>Permissions</summary>
+    public static string AuditKindPermissions => Catalog.Get(nameof(AuditKindPermissions));
+
+    /// <summary>Loading recorded actions was canceled.</summary>
+    public static string AuditLoadCanceled => Catalog.Get(nameof(AuditLoadCanceled));
+
+    /// <summary>Load Older</summary>
+    public static string AuditLoadOlderButton => Catalog.Get(nameof(AuditLoadOlderButton));
+
+    /// <summary>Load older recorded agent actions</summary>
+    public static string AuditLoadOlderName => Catalog.Get(nameof(AuditLoadOlderName));
+
+    /// <summary>Loading recorded actions…</summary>
+    public static string AuditLoading => Catalog.Get(nameof(AuditLoading));
+
+    /// <summary>Loading agent activity</summary>
+    public static string AuditLoadingName => Catalog.Get(nameof(AuditLoadingName));
+
+    /// <summary>Loading older actions…</summary>
+    public static string AuditLoadingOlder => Catalog.Get(nameof(AuditLoadingOlder));
+
+    /// <summary>Not run · {reason}</summary>
+    public static string AuditNotRun(string reason) => Catalog.Format(nameof(AuditNotRun), MessageArgument.Of(reason));
+
+    /// <summary>Approved</summary>
+    public static string AuditOutcomeApproved => Catalog.Get(nameof(AuditOutcomeApproved));
+
+    /// <summary>Denied</summary>
+    public static string AuditOutcomeDenied => Catalog.Get(nameof(AuditOutcomeDenied));
+
+    /// <summary>Failed</summary>
+    public static string AuditOutcomeFailed => Catalog.Get(nameof(AuditOutcomeFailed));
+
+    /// <summary>Requested</summary>
+    public static string AuditOutcomeRequested => Catalog.Get(nameof(AuditOutcomeRequested));
+
+    /// <summary>Started</summary>
+    public static string AuditOutcomeStarted => Catalog.Get(nameof(AuditOutcomeStarted));
+
+    /// <summary>Succeeded</summary>
+    public static string AuditOutcomeSucceeded => Catalog.Get(nameof(AuditOutcomeSucceeded));
+
+    /// <summary>Policy generation</summary>
+    public static string AuditPolicyGeneration => Catalog.Get(nameof(AuditPolicyGeneration));
+
+    /// <summary>Only the actions are recorded. Sensitive content isn’t shown.</summary>
+    public static string AuditPrivacyNote => Catalog.Get(nameof(AuditPrivacyNote));
+
+    /// <summary>Asura couldn't read this run's recorded actions, so they're hidden.</summary>
+    public static string AuditReadFailed => Catalog.Get(nameof(AuditReadFailed));
+
+    /// <summary>Refresh recorded agent actions</summary>
+    public static string AuditRefreshName => Catalog.Get(nameof(AuditRefreshName));
+
+    /// <summary>Result code</summary>
+    public static string AuditResultCode => Catalog.Get(nameof(AuditResultCode));
+
+    /// <summary>Result unknown · Asura quit before the action finished</summary>
+    public static string AuditResultUnknown => Catalog.Get(nameof(AuditResultUnknown));
+
+    /// <summary>Send a message to record agent actions.</summary>
+    public static string AuditSendToRecord => Catalog.Get(nameof(AuditSendToRecord));
+
+    /// <summary>Showing all recorded actions.</summary>
+    public static string AuditShowingAll => Catalog.Get(nameof(AuditShowingAll));
+
+    /// <summary>Showing the newest actions. Older entries are available.</summary>
+    public static string AuditShowingNewest => Catalog.Get(nameof(AuditShowingNewest));
+
+    /// <summary>Recorded agent actions status</summary>
+    public static string AuditStatusName => Catalog.Get(nameof(AuditStatusName));
+
+    /// <summary>Took {duration}</summary>
+    public static string AuditTook(string duration) => Catalog.Format(nameof(AuditTook), MessageArgument.Of(duration));
+
+    /// <summary>Recorded actions are temporarily unavailable.</summary>
+    public static string AuditUnavailable => Catalog.Get(nameof(AuditUnavailable));
+
+    /// <summary>Verified target</summary>
+    public static string AuditVerifiedTarget => Catalog.Get(nameof(AuditVerifiedTarget));
+
+    /// <summary>You</summary>
+    public static string AuthorYou => Catalog.Get(nameof(AuthorYou));
+
+    /// <summary>It repeated an action that had already finished</summary>
+    public static string AuthorizationErrorAlreadyCompleted => Catalog.Get(nameof(AuthorizationErrorAlreadyCompleted));
+
+    /// <summary>The answer came from outside this conversation</summary>
+    public static string AuthorizationErrorApprovalActorMismatch => Catalog.Get(nameof(AuthorizationErrorApprovalActorMismatch));
+
+    /// <summary>You denied it</summary>
+    public static string AuthorizationErrorApprovalDenied => Catalog.Get(nameof(AuthorizationErrorApprovalDenied));
+
+    /// <summary>The approval expired</summary>
+    public static string AuthorizationErrorApprovalExpired => Catalog.Get(nameof(AuthorizationErrorApprovalExpired));
+
+    /// <summary>The approval was no longer waiting</summary>
+    public static string AuthorizationErrorApprovalNotFound => Catalog.Get(nameof(AuthorizationErrorApprovalNotFound));
+
+    /// <summary>Asura couldn't record it</summary>
+    public static string AuthorizationErrorAuditUnavailable => Catalog.Get(nameof(AuthorizationErrorAuditUnavailable));
+
+    /// <summary>Its permission expired</summary>
+    public static string AuthorizationErrorAuthorizationExpired => Catalog.Get(nameof(AuthorizationErrorAuthorizationExpired));
+
+    /// <summary>The action changed after it was allowed</summary>
+    public static string AuthorizationErrorAuthorizationMismatch => Catalog.Get(nameof(AuthorizationErrorAuthorizationMismatch));
+
+    /// <summary>Its permission was no longer available</summary>
+    public static string AuthorizationErrorAuthorizationNotFound => Catalog.Get(nameof(AuthorizationErrorAuthorizationNotFound));
+
+    /// <summary>It was canceled</summary>
+    public static string AuthorizationErrorCancelled => Catalog.Get(nameof(AuthorizationErrorCancelled));
+
+    /// <summary>Too many actions were waiting</summary>
+    public static string AuthorizationErrorCapacityExceeded => Catalog.Get(nameof(AuthorizationErrorCapacityExceeded));
+
+    /// <summary>The same action was already requested</summary>
+    public static string AuthorizationErrorDuplicateAction => Catalog.Get(nameof(AuthorizationErrorDuplicateAction));
+
+    /// <summary>The request couldn't be read</summary>
+    public static string AuthorizationErrorInvalidRequest => Catalog.Get(nameof(AuthorizationErrorInvalidRequest));
+
+    /// <summary>The agent's permissions changed before it ran</summary>
+    public static string AuthorizationErrorPolicyChanged => Catalog.Get(nameof(AuthorizationErrorPolicyChanged));
+
+    /// <summary>The agent's permissions don't allow it</summary>
+    public static string AuthorizationErrorPolicyDenied => Catalog.Get(nameof(AuthorizationErrorPolicyDenied));
+
+    /// <summary>The request came from another conversation</summary>
+    public static string AuthorizationErrorRunActorMismatch => Catalog.Get(nameof(AuthorizationErrorRunActorMismatch));
+
+    /// <summary>The conversation was started twice</summary>
+    public static string AuthorizationErrorRunAlreadyRegistered => Catalog.Get(nameof(AuthorizationErrorRunAlreadyRegistered));
+
+    /// <summary>The conversation was stopped</summary>
+    public static string AuthorizationErrorRunCancelled => Catalog.Get(nameof(AuthorizationErrorRunCancelled));
+
+    /// <summary>The conversation had ended</summary>
+    public static string AuthorizationErrorRunNotFound => Catalog.Get(nameof(AuthorizationErrorRunNotFound));
+
+    /// <summary>The conversation was paused</summary>
+    public static string AuthorizationErrorRunSuspended => Catalog.Get(nameof(AuthorizationErrorRunSuspended));
+
+    /// <summary>It was outside what the agent can use</summary>
+    public static string AuthorizationErrorTargetOutsideRunScope => Catalog.Get(nameof(AuthorizationErrorTargetOutsideRunScope));
+
+    /// <summary>The agent asked for a tool Asura doesn't have</summary>
+    public static string AuthorizationErrorUnknownTool => Catalog.Get(nameof(AuthorizationErrorUnknownTool));
+
+    /// <summary>Full access wasn't confirmed</summary>
+    public static string AuthorizationErrorYoloConfirmationRequired => Catalog.Get(nameof(AuthorizationErrorYoloConfirmationRequired));
+
+    /// <summary>Allowed automatically</summary>
+    public static string AuthorizedByAutoPolicy => Catalog.Get(nameof(AuthorizedByAutoPolicy));
+
+    /// <summary>Approved by you</summary>
+    public static string AuthorizedByHumanApproval => Catalog.Get(nameof(AuthorizedByHumanApproval));
+
+    /// <summary>Allowed by full access</summary>
+    public static string AuthorizedByYoloPolicy => Catalog.Get(nameof(AuthorizedByYoloPolicy));
+
+    /// <summary>Browser tools are available.</summary>
+    public static string BrowserToolsAvailableNotice => Catalog.Get(nameof(BrowserToolsAvailableNotice));
+
+    /// <summary>Cancel Action</summary>
+    public static string CancelAction => Catalog.Get(nameof(CancelAction));
+
+    /// <summary>AI agent · {action}</summary>
+    public static string CancelActionName(string action) => Catalog.Format(nameof(CancelActionName), MessageArgument.Of(action));
+
+    /// <summary>Cancel the current terminal action</summary>
+    public static string CancelTerminalActionHelp => Catalog.Get(nameof(CancelTerminalActionHelp));
+
+    /// <summary>Canceling Action…</summary>
+    public static string CancelingAction => Catalog.Get(nameof(CancelingAction));
+
+    /// <summary>Artifact transfer</summary>
+    public static string CapabilityArtifactTransfer => Catalog.Get(nameof(CapabilityArtifactTransfer));
+
+    /// <summary>Browser data</summary>
+    public static string CapabilityBrowserData => Catalog.Get(nameof(CapabilityBrowserData));
+
+    /// <summary>Browser diagnostics</summary>
+    public static string CapabilityBrowserDiagnostics => Catalog.Get(nameof(CapabilityBrowserDiagnostics));
+
+    /// <summary>Browser interaction</summary>
+    public static string CapabilityBrowserInteraction => Catalog.Get(nameof(CapabilityBrowserInteraction));
+
+    /// <summary>Browser navigation</summary>
+    public static string CapabilityBrowserNavigation => Catalog.Get(nameof(CapabilityBrowserNavigation));
+
+    /// <summary>Browser scripting</summary>
+    public static string CapabilityBrowserScripting => Catalog.Get(nameof(CapabilityBrowserScripting));
+
+    /// <summary>Capability check</summary>
+    public static string CapabilityCheck => Catalog.Get(nameof(CapabilityCheck));
+
+    /// <summary>Database read</summary>
+    public static string CapabilityDatabaseRead => Catalog.Get(nameof(CapabilityDatabaseRead));
+
+    /// <summary>Database write</summary>
+    public static string CapabilityDatabaseWrite => Catalog.Get(nameof(CapabilityDatabaseWrite));
+
+    /// <summary>Transfer approved browser and cross-panel artifacts.</summary>
+    public static string CapabilityDescriptionArtifactTransfer => Catalog.Get(nameof(CapabilityDescriptionArtifactTransfer));
+
+    /// <summary>Read browser page state.</summary>
+    public static string CapabilityDescriptionBrowserData => Catalog.Get(nameof(CapabilityDescriptionBrowserData));
+
+    /// <summary>Use browser console, network, and approved DevTools diagnostics.</summary>
+    public static string CapabilityDescriptionBrowserDiagnostics => Catalog.Get(nameof(CapabilityDescriptionBrowserDiagnostics));
+
+    /// <summary>Interact with page controls.</summary>
+    public static string CapabilityDescriptionBrowserInteraction => Catalog.Get(nameof(CapabilityDescriptionBrowserInteraction));
+
+    /// <summary>Navigate browser panels.</summary>
+    public static string CapabilityDescriptionBrowserNavigation => Catalog.Get(nameof(CapabilityDescriptionBrowserNavigation));
+
+    /// <summary>Evaluate JavaScript in an exact browser document.</summary>
+    public static string CapabilityDescriptionBrowserScripting => Catalog.Get(nameof(CapabilityDescriptionBrowserScripting));
+
+    /// <summary>Read bounded relational database and Redis data.</summary>
+    public static string CapabilityDescriptionDatabaseRead => Catalog.Get(nameof(CapabilityDescriptionDatabaseRead));
+
+    /// <summary>Modify relational database and Redis data.</summary>
+    public static string CapabilityDescriptionDatabaseWrite => Catalog.Get(nameof(CapabilityDescriptionDatabaseWrite));
+
+    /// <summary>Press keys in, focus, open, and quit other apps.</summary>
+    public static string CapabilityDescriptionDesktopControl => Catalog.Get(nameof(CapabilityDescriptionDesktopControl));
+
+    /// <summary>Read the controls of other apps on this computer through accessibility.</summary>
+    public static string CapabilityDescriptionDesktopData => Catalog.Get(nameof(CapabilityDescriptionDesktopData));
+
+    /// <summary>Click, type into, and scroll controls in other apps without moving your pointer.</summary>
+    public static string CapabilityDescriptionDesktopInteraction => Catalog.Get(nameof(CapabilityDescriptionDesktopInteraction));
+
+    /// <summary>Run terminal actions classified as destructive.</summary>
+    public static string CapabilityDescriptionDestructiveTerminalActions => Catalog.Get(nameof(CapabilityDescriptionDestructiveTerminalActions));
+
+    /// <summary>Manage Docker workload lifecycle.</summary>
+    public static string CapabilityDescriptionDocker => Catalog.Get(nameof(CapabilityDescriptionDocker));
+
+    /// <summary>Inspect Docker workloads without lifecycle control.</summary>
+    public static string CapabilityDescriptionDockerData => Catalog.Get(nameof(CapabilityDescriptionDockerData));
+
+    /// <summary>Create, modify, and delete files.</summary>
+    public static string CapabilityDescriptionEditFiles => Catalog.Get(nameof(CapabilityDescriptionEditFiles));
+
+    /// <summary>Change Git repositories.</summary>
+    public static string CapabilityDescriptionGit => Catalog.Get(nameof(CapabilityDescriptionGit));
+
+    /// <summary>Inspect Git repositories without changing them.</summary>
+    public static string CapabilityDescriptionGitData => Catalog.Get(nameof(CapabilityDescriptionGitData));
+
+    /// <summary>Dry run and commit reviewed resource changes.</summary>
+    public static string CapabilityDescriptionKubernetesControl => Catalog.Get(nameof(CapabilityDescriptionKubernetesControl));
+
+    /// <summary>Read Kubernetes resources and bounded logs without changing the cluster.</summary>
+    public static string CapabilityDescriptionKubernetesData => Catalog.Get(nameof(CapabilityDescriptionKubernetesData));
+
+    /// <summary>Send input to explicitly opened pod terminals.</summary>
+    public static string CapabilityDescriptionKubernetesExec => Catalog.Get(nameof(CapabilityDescriptionKubernetesExec));
+
+    /// <summary>Use tools exposed by configured MCP servers.</summary>
+    public static string CapabilityDescriptionMcpTools => Catalog.Get(nameof(CapabilityDescriptionMcpTools));
+
+    /// <summary>Control local processes when mutation tools are available.</summary>
+    public static string CapabilityDescriptionProcessControl => Catalog.Get(nameof(CapabilityDescriptionProcessControl));
+
+    /// <summary>Read bounded local process information.</summary>
+    public static string CapabilityDescriptionProcessData => Catalog.Get(nameof(CapabilityDescriptionProcessData));
+
+    /// <summary>Read files and list folders.</summary>
+    public static string CapabilityDescriptionReadFiles => Catalog.Get(nameof(CapabilityDescriptionReadFiles));
+
+    /// <summary>Send commands to terminal sessions.</summary>
+    public static string CapabilityDescriptionRunCommands => Catalog.Get(nameof(CapabilityDescriptionRunCommands));
+
+    /// <summary>Search file contents and paths.</summary>
+    public static string CapabilityDescriptionSearch => Catalog.Get(nameof(CapabilityDescriptionSearch));
+
+    /// <summary>Resolve approved secret references for tools.</summary>
+    public static string CapabilityDescriptionSecretUse => Catalog.Get(nameof(CapabilityDescriptionSecretUse));
+
+    /// <summary>Read aggregate local system statistics.</summary>
+    public static string CapabilityDescriptionSystemData => Catalog.Get(nameof(CapabilityDescriptionSystemData));
+
+    /// <summary>Read visible terminal output.</summary>
+    public static string CapabilityDescriptionTerminalRead => Catalog.Get(nameof(CapabilityDescriptionTerminalRead));
+
+    /// <summary>Search and fetch internet resources.</summary>
+    public static string CapabilityDescriptionWebFetch => Catalog.Get(nameof(CapabilityDescriptionWebFetch));
+
+    /// <summary>Create, split, and close tabs and panels in this workspace.</summary>
+    public static string CapabilityDescriptionWorkspaceLayout => Catalog.Get(nameof(CapabilityDescriptionWorkspaceLayout));
+
+    /// <summary>Desktop app control</summary>
+    public static string CapabilityDesktopControl => Catalog.Get(nameof(CapabilityDesktopControl));
+
+    /// <summary>Desktop app data</summary>
+    public static string CapabilityDesktopData => Catalog.Get(nameof(CapabilityDesktopData));
+
+    /// <summary>Desktop app interaction</summary>
+    public static string CapabilityDesktopInteraction => Catalog.Get(nameof(CapabilityDesktopInteraction));
+
+    /// <summary>Destructive terminal actions</summary>
+    public static string CapabilityDestructiveTerminalActions => Catalog.Get(nameof(CapabilityDestructiveTerminalActions));
+
+    /// <summary>Docker data</summary>
+    public static string CapabilityDockerData => Catalog.Get(nameof(CapabilityDockerData));
+
+    /// <summary>Edit files</summary>
+    public static string CapabilityEditFiles => Catalog.Get(nameof(CapabilityEditFiles));
+
+    /// <summary>Enable Ask for This Run</summary>
+    public static string CapabilityEnableAskButton => Catalog.Get(nameof(CapabilityEnableAskButton));
+
+    /// <summary>Changes this one capability from Off to Ask for the current run; it approves no action</summary>
+    public static string CapabilityEnableAskHelp => Catalog.Get(nameof(CapabilityEnableAskHelp));
+
+    /// <summary>Enable Ask for this capability for this run</summary>
+    public static string CapabilityEnableAskName => Catalog.Get(nameof(CapabilityEnableAskName));
+
+    /// <summary>Git data</summary>
+    public static string CapabilityGitData => Catalog.Get(nameof(CapabilityGitData));
+
+    /// <summary>Enabling Ask grants no action. Every later terminal, file, browser, or process operation still needs its ordinary exact approval.</summary>
+    public static string CapabilityGrantWarning => Catalog.Get(nameof(CapabilityGrantWarning));
+
+    /// <summary>Keep Off</summary>
+    public static string CapabilityKeepOffButton => Catalog.Get(nameof(CapabilityKeepOffButton));
+
+    /// <summary>Decline this request</summary>
+    public static string CapabilityKeepOffHelp => Catalog.Get(nameof(CapabilityKeepOffHelp));
+
+    /// <summary>Keep this AI agent capability Off</summary>
+    public static string CapabilityKeepOffName => Catalog.Get(nameof(CapabilityKeepOffName));
+
+    /// <summary>Kubernetes changes</summary>
+    public static string CapabilityKubernetesControl => Catalog.Get(nameof(CapabilityKubernetesControl));
+
+    /// <summary>Kubernetes data</summary>
+    public static string CapabilityKubernetesData => Catalog.Get(nameof(CapabilityKubernetesData));
+
+    /// <summary>Kubernetes pod commands</summary>
+    public static string CapabilityKubernetesExec => Catalog.Get(nameof(CapabilityKubernetesExec));
+
+    /// <summary>MCP tools</summary>
+    public static string CapabilityMcpTools => Catalog.Get(nameof(CapabilityMcpTools));
+
+    /// <summary>Process control</summary>
+    public static string CapabilityProcessControl => Catalog.Get(nameof(CapabilityProcessControl));
+
+    /// <summary>Process data</summary>
+    public static string CapabilityProcessData => Catalog.Get(nameof(CapabilityProcessData));
+
+    /// <summary>Read files</summary>
+    public static string CapabilityReadFiles => Catalog.Get(nameof(CapabilityReadFiles));
+
+    /// <summary>Allows asking to:</summary>
+    public static string CapabilityRequestAllowsLabel => Catalog.Get(nameof(CapabilityRequestAllowsLabel));
+
+    /// <summary>Off → Ask</summary>
+    public static string CapabilityRequestChange => Catalog.Get(nameof(CapabilityRequestChange));
+
+    /// <summary>Request details</summary>
+    public static string CapabilityRequestDetailsName => Catalog.Get(nameof(CapabilityRequestDetailsName));
+
+    /// <summary>Expires {time}</summary>
+    public static string CapabilityRequestExpires(string time) => Catalog.Format(nameof(CapabilityRequestExpires), MessageArgument.Of(time));
+
+    /// <summary>Permission request</summary>
+    public static string CapabilityRequestHeading => Catalog.Get(nameof(CapabilityRequestHeading));
+
+    /// <summary>AI agent capability request · {title} · Off to Ask for this run · target {target} · expires {time}</summary>
+    public static string CapabilityRequestName(string title, string target, string time) => Catalog.Format(nameof(CapabilityRequestName), MessageArgument.Of(title), MessageArgument.Of(target), MessageArgument.Of(time));
+
+    /// <summary>Run commands</summary>
+    public static string CapabilityRunCommands => Catalog.Get(nameof(CapabilityRunCommands));
+
+    /// <summary>Search</summary>
+    public static string CapabilitySearch => Catalog.Get(nameof(CapabilitySearch));
+
+    /// <summary>Secret use</summary>
+    public static string CapabilitySecretUse => Catalog.Get(nameof(CapabilitySecretUse));
+
+    /// <summary>System data</summary>
+    public static string CapabilitySystemData => Catalog.Get(nameof(CapabilitySystemData));
+
+    /// <summary>Terminal access</summary>
+    public static string CapabilityTerminalAccess => Catalog.Get(nameof(CapabilityTerminalAccess));
+
+    /// <summary>Terminal read</summary>
+    public static string CapabilityTerminalRead => Catalog.Get(nameof(CapabilityTerminalRead));
+
+    /// <summary>Web search and fetch</summary>
+    public static string CapabilityWebFetch => Catalog.Get(nameof(CapabilityWebFetch));
+
+    /// <summary>Workspace layout</summary>
+    public static string CapabilityWorkspaceLayout => Catalog.Get(nameof(CapabilityWorkspaceLayout));
+
+    /// <summary>The agent settings need an AI provider that exists and is turned on.</summary>
+    public static string CatalogPolicyProviderMissing => Catalog.Get(nameof(CatalogPolicyProviderMissing));
+
+    /// <summary>A saved screen or workspace uses this AI provider for its agent, so it can't be deleted.</summary>
+    public static string CatalogProviderInUseDelete => Catalog.Get(nameof(CatalogProviderInUseDelete));
+
+    /// <summary>A saved screen or workspace uses this AI provider for its agent, so it can't be turned off.</summary>
+    public static string CatalogProviderInUseDisable => Catalog.Get(nameof(CatalogProviderInUseDisable));
+
+    /// <summary>Each AI provider needs its own place in the list.</summary>
+    public static string CatalogProviderOrderTaken => Catalog.Get(nameof(CatalogProviderOrderTaken));
+
+    /// <summary>&lt;secret&gt;</summary>
+    public static string ChatSecretPlaceholder => Catalog.Get(nameof(ChatSecretPlaceholder));
+
+    /// <summary>Choose a provider</summary>
+    public static string ChooseProviderStatus => Catalog.Get(nameof(ChooseProviderStatus));
+
+    /// <summary>Clear Agent Session</summary>
+    public static string ClearAgentSessionButton => Catalog.Get(nameof(ClearAgentSessionButton));
+
+    /// <summary>Clear agent session</summary>
+    public static string ClearAgentSessionName => Catalog.Get(nameof(ClearAgentSessionName));
+
+    /// <summary>Clear Failed Run</summary>
+    public static string ClearFailedRunButton => Catalog.Get(nameof(ClearFailedRunButton));
+
+    /// <summary>Discards this run so you can send the message again.</summary>
+    public static string ClearFailedRunHelp => Catalog.Get(nameof(ClearFailedRunHelp));
+
+    /// <summary>Clear the failed AI agent run</summary>
+    public static string ClearFailedRunName => Catalog.Get(nameof(ClearFailedRunName));
+
+    /// <summary>The agent run can't be cleared while the agent is working. Stop it first.</summary>
+    public static string ClearWhileWorking => Catalog.Get(nameof(ClearWhileWorking));
+
+    /// <summary>Close image preview</summary>
+    public static string CloseImagePreview => Catalog.Get(nameof(CloseImagePreview));
+
+    /// <summary>Compact conversation context now</summary>
+    public static string CompactContextName => Catalog.Get(nameof(CompactContextName));
+
+    /// <summary>Summarize older context while preserving the latest turn and your chat history</summary>
+    public static string CompactContextTooltip => Catalog.Get(nameof(CompactContextTooltip));
+
+    /// <summary>Compact Now</summary>
+    public static string CompactNowLabel => Catalog.Get(nameof(CompactNowLabel));
+
+    /// <summary>You can compact once the agent finishes this run.</summary>
+    public static string CompactUnavailableBusy => Catalog.Get(nameof(CompactUnavailableBusy));
+
+    /// <summary>There isn't enough conversation to compact yet.</summary>
+    public static string CompactUnavailableTooShort => Catalog.Get(nameof(CompactUnavailableTooShort));
+
+    /// <summary>Compacting…</summary>
+    public static string CompactingLabel => Catalog.Get(nameof(CompactingLabel));
+
+    /// <summary>Compaction canceled.</summary>
+    public static string CompactionCanceled => Catalog.Get(nameof(CompactionCanceled));
+
+    /// <summary>Asura couldn't shorten the conversation. Try again.</summary>
+    public static string CompactionFailed => Catalog.Get(nameof(CompactionFailed));
+
+    /// <summary>Summarizing older context. Your chat history stays available.</summary>
+    public static string CompactionSummarizing => Catalog.Get(nameof(CompactionSummarizing));
+
+    /// <summary>Add a model provider to start using the AI agent.</summary>
+    public static string ConnectProviderBody => Catalog.Get(nameof(ConnectProviderBody));
+
+    /// <summary>Connect an AI provider</summary>
+    public static string ConnectProviderHeading => Catalog.Get(nameof(ConnectProviderHeading));
+
+    /// <summary>active work</summary>
+    public static string ContextActiveWork => Catalog.Get(nameof(ContextActiveWork));
+
+    /// <summary>Browser tools are available</summary>
+    public static string ContextBrowserAvailable => Catalog.Get(nameof(ContextBrowserAvailable));
+
+    /// <summary>{profile} · trusted root {root}</summary>
+    public static string ContextFilesRoot(string profile, string root) => Catalog.Format(nameof(ContextFilesRoot), MessageArgument.Of(profile), MessageArgument.Of(root));
+
+    /// <summary>Inspect agent context · {summary}</summary>
+    public static string ContextInspectorName(string summary) => Catalog.Format(nameof(ContextInspectorName), MessageArgument.Of(summary));
+
+    /// <summary>{title}; tab {tab}; {state}; exact identity {identity}; context {context}; operations {operations}</summary>
+    public static string ContextItemName(string title, string tab, string state, string identity, string context, string operations) => Catalog.Format(nameof(ContextItemName), MessageArgument.Of(title), MessageArgument.Of(tab), MessageArgument.Of(state), MessageArgument.Of(identity), MessageArgument.Of(context), MessageArgument.Of(operations));
+
+    /// <summary>No Files panel is available</summary>
+    public static string ContextNoFiles => Catalog.Get(nameof(ContextNoFiles));
+
+    /// <summary>No {kind} panel operations</summary>
+    public static string ContextNoOperations(string kind) => Catalog.Format(nameof(ContextNoOperations), MessageArgument.Of(kind));
+
+    /// <summary>Connection and working directory not reported</summary>
+    public static string ContextNotReported => Catalog.Get(nameof(ContextNotReported));
+
+    /// <summary>{used} tokens used. The working budget is {budget}.</summary>
+    public static string ContextOverBudget(string used, string budget) => Catalog.Format(nameof(ContextOverBudget), MessageArgument.Of(used), MessageArgument.Of(budget));
+
+    /// <summary>Local processes are available</summary>
+    public static string ContextProcessesAvailable => Catalog.Get(nameof(ContextProcessesAvailable));
+
+    /// <summary>Local resource statistics are available</summary>
+    public static string ContextStatisticsAvailable => Catalog.Get(nameof(ContextStatisticsAvailable));
+
+    /// <summary>{used} / {budget} tokens used. Older context compacts automatically.</summary>
+    public static string ContextUsage(string used, string budget) => Catalog.Format(nameof(ContextUsage), MessageArgument.Of(used), MessageArgument.Of(budget));
+
+    /// <summary>{used} / {budget} tokens used · Local working budget; model limit unavailable. Older context compacts automatically.</summary>
+    public static string ContextUsageLocalBudget(string used, string budget) => Catalog.Format(nameof(ContextUsageLocalBudget), MessageArgument.Of(used), MessageArgument.Of(budget));
+
+    /// <summary>Context window</summary>
+    public static string ContextWindowLabel => Catalog.Get(nameof(ContextWindowLabel));
+
+    /// <summary>Context: {percent} used</summary>
+    public static string ContextWindowName(string percent) => Catalog.Format(nameof(ContextWindowName), MessageArgument.Of(percent));
+
+    /// <summary>Damaged — can't open or export · {updated}</summary>
+    public static string ConversationDamaged(string updated) => Catalog.Format(nameof(ConversationDamaged), MessageArgument.Of(updated));
+
+    /// <summary>Press Delete to delete this conversation.</summary>
+    public static string ConversationDeleteHelp => Catalog.Get(nameof(ConversationDeleteHelp));
+
+    /// <summary>Conversation and its retained audit history were deleted.</summary>
+    public static string ConversationDeleted => Catalog.Get(nameof(ConversationDeleted));
+
+    /// <summary>Filter saved AI conversations</summary>
+    public static string ConversationFilterName => Catalog.Get(nameof(ConversationFilterName));
+
+    /// <summary>Filter conversations</summary>
+    public static string ConversationFilterWatermark => Catalog.Get(nameof(ConversationFilterWatermark));
+
+    /// <summary>Partial metadata · {updated}</summary>
+    public static string ConversationPartial(string updated) => Catalog.Format(nameof(ConversationPartial), MessageArgument.Of(updated));
+
+    /// <summary>This conversation's provider is no longer enabled. Choose another provider to continue.</summary>
+    public static string ConversationProviderDisabled => Catalog.Get(nameof(ConversationProviderDisabled));
+
+    /// <summary>Temporarily unavailable · {updated}</summary>
+    public static string ConversationTemporarilyUnavailable(string updated) => Catalog.Format(nameof(ConversationTemporarilyUnavailable), MessageArgument.Of(updated));
+
+    /// <summary>Unavailable · {updated}</summary>
+    public static string ConversationUnavailable(string updated) => Catalog.Format(nameof(ConversationUnavailable), MessageArgument.Of(updated));
+
+    /// <summary>Open saved AI conversations</summary>
+    public static string ConversationsButtonName => Catalog.Get(nameof(ConversationsButtonName));
+
+    /// <summary>No saved conversations yet</summary>
+    public static string ConversationsEmpty => Catalog.Get(nameof(ConversationsEmpty));
+
+    /// <summary>No matching conversations</summary>
+    public static string ConversationsNoMatches => Catalog.Get(nameof(ConversationsNoMatches));
+
+    /// <summary>Conversations</summary>
+    public static string ConversationsTooltip => Catalog.Get(nameof(ConversationsTooltip));
+
+    /// <summary>Asura couldn't copy the conversation. Try again.</summary>
+    public static string CopyConversationFailed => Catalog.Get(nameof(CopyConversationFailed));
+
+    /// <summary>Copy this message</summary>
+    public static string CopyMessageName => Catalog.Get(nameof(CopyMessageName));
+
+    /// <summary>Copy message</summary>
+    public static string CopyMessageTooltip => Catalog.Get(nameof(CopyMessageTooltip));
+
+    /// <summary>Copy Question</summary>
+    public static string CopyQuestionName => Catalog.Get(nameof(CopyQuestionName));
+
+    /// <summary>Copy Revealed Content</summary>
+    public static string CopyRevealedContent => Catalog.Get(nameof(CopyRevealedContent));
+
+    /// <summary>Copy Your answer</summary>
+    public static string CopyYourAnswerName => Catalog.Get(nameof(CopyYourAnswerName));
+
+    /// <summary>Current model</summary>
+    public static string CurrentModelStatus => Catalog.Get(nameof(CurrentModelStatus));
+
+    /// <summary>The default AI settings can't be turned off. Choose another default first.</summary>
+    public static string DefaultPolicyCannotTurnOff => Catalog.Get(nameof(DefaultPolicyCannotTurnOff));
+
+    /// <summary>Asura couldn’t read the default AI settings because its settings storage is busy, so agent capabilities are off. Restart Asura, or review the settings and save them to turn agent capabilities back on.</summary>
+    public static string DefaultPolicyLoadBusy => Catalog.Get(nameof(DefaultPolicyLoadBusy));
+
+    /// <summary>Asura couldn’t read the saved default AI settings, so agent capabilities are off. Review the settings and save them to turn agent capabilities back on.</summary>
+    public static string DefaultPolicyLoadFailed => Catalog.Get(nameof(DefaultPolicyLoadFailed));
+
+    /// <summary>Asura couldn’t save the default AI settings because its settings storage is busy. Try again in a moment.</summary>
+    public static string DefaultPolicySaveBusy => Catalog.Get(nameof(DefaultPolicySaveBusy));
+
+    /// <summary>Saving the default AI settings was canceled. Your changes are still here; save again to keep them.</summary>
+    public static string DefaultPolicySaveCanceled => Catalog.Get(nameof(DefaultPolicySaveCanceled));
+
+    /// <summary>Asura couldn’t save the default AI settings. Try again.</summary>
+    public static string DefaultPolicySaveFailed => Catalog.Get(nameof(DefaultPolicySaveFailed));
+
+    /// <summary>Choose an available AI provider and enter a model, then save again.</summary>
+    public static string DefaultPolicySaveRefused => Catalog.Get(nameof(DefaultPolicySaveRefused));
+
+    /// <summary>Default AI configuration storage is unavailable.</summary>
+    public static string DefaultPolicyStorageUnavailable => Catalog.Get(nameof(DefaultPolicyStorageUnavailable));
+
+    /// <summary>Delete Conversation…</summary>
+    public static string DeleteConversationButton => Catalog.Get(nameof(DeleteConversationButton));
+
+    /// <summary>Asura couldn't delete the saved conversation. Try again.</summary>
+    public static string DeleteConversationFailed => Catalog.Get(nameof(DeleteConversationFailed));
+
+    /// <summary>Deletes the saved conversation with its failed run, after you confirm.</summary>
+    public static string DeleteConversationHelp => Catalog.Get(nameof(DeleteConversationHelp));
+
+    /// <summary>Delete the conversation “{title}” with its failed run</summary>
+    public static string DeleteConversationWithFailedRunName(string title) => Catalog.Format(nameof(DeleteConversationWithFailedRunName), MessageArgument.Of(title));
+
+    /// <summary>Access not granted</summary>
+    public static string DesktopAccessAccessNotGranted => Catalog.Get(nameof(DesktopAccessAccessNotGranted));
+
+    /// <summary>Checking…</summary>
+    public static string DesktopAccessChecking => Catalog.Get(nameof(DesktopAccessChecking));
+
+    /// <summary>Asura is reading the system’s accessibility setting.</summary>
+    public static string DesktopAccessCheckingDetail => Catalog.Get(nameof(DesktopAccessCheckingDetail));
+
+    /// <summary>The system lets Asura operate other apps. The agent also needs the desktop app permissions under Tool permissions.</summary>
+    public static string DesktopAccessGrantedDetail => Catalog.Get(nameof(DesktopAccessGrantedDetail));
+
+    /// <summary>System permission</summary>
+    public static string DesktopAccessHeading => Catalog.Get(nameof(DesktopAccessHeading));
+
+    /// <summary>The agent needs to use another app. Turn on Asura in System Settings › Privacy &amp; Security › {list}. The agent goes on as soon as it’s on.</summary>
+    public static string DesktopAccessInstructionsMac(string list) => Catalog.Format(nameof(DesktopAccessInstructionsMac), MessageArgument.Of(list));
+
+    /// <summary>The agent needs to use another app, but the system doesn’t let Asura operate other apps yet. Turn on your desktop’s accessibility support, and the agent goes on as soon as it’s available.</summary>
+    public static string DesktopAccessInstructionsOther => Catalog.Get(nameof(DesktopAccessInstructionsOther));
+
+    /// <summary>The system hasn’t given Asura accessibility access yet. The agent asks you for it when it needs another app.</summary>
+    public static string DesktopAccessNotGrantedDetail => Catalog.Get(nameof(DesktopAccessNotGrantedDetail));
+
+    /// <summary>Not Now</summary>
+    public static string DesktopAccessNotNowButton => Catalog.Get(nameof(DesktopAccessNotNowButton));
+
+    /// <summary>Stops waiting; the agent is told access wasn't granted</summary>
+    public static string DesktopAccessNotNowHelp => Catalog.Get(nameof(DesktopAccessNotNowHelp));
+
+    /// <summary>Don't let Asura operate other apps now</summary>
+    public static string DesktopAccessNotNowName => Catalog.Get(nameof(DesktopAccessNotNowName));
+
+    /// <summary>Open {list} in System Settings</summary>
+    public static string DesktopAccessOpenListName(string list) => Catalog.Format(nameof(DesktopAccessOpenListName), MessageArgument.Of(list));
+
+    /// <summary>Open System Settings</summary>
+    public static string DesktopAccessOpenSettingsButton => Catalog.Get(nameof(DesktopAccessOpenSettingsButton));
+
+    /// <summary>Opens the list in System Settings where Asura is turned on</summary>
+    public static string DesktopAccessOpenSettingsHelp => Catalog.Get(nameof(DesktopAccessOpenSettingsHelp));
+
+    /// <summary>This lets Asura see and use other apps. The agent still asks before each action that changes anything.</summary>
+    public static string DesktopAccessReassurance => Catalog.Get(nameof(DesktopAccessReassurance));
+
+    /// <summary>System Settings didn’t open. Open it yourself and go to Privacy &amp; Security.</summary>
+    public static string DesktopAccessSettingsDidNotOpen => Catalog.Get(nameof(DesktopAccessSettingsDidNotOpen));
+
+    /// <summary>Asura couldn’t open System Settings. Open it, go to Privacy &amp; Security › {list}, and turn on Asura.</summary>
+    public static string DesktopAccessSettingsFailedDetail(string list) => Catalog.Format(nameof(DesktopAccessSettingsFailedDetail), MessageArgument.Of(list));
+
+    /// <summary>Let Asura operate other apps</summary>
+    public static string DesktopAccessTitle => Catalog.Get(nameof(DesktopAccessTitle));
+
+    /// <summary>Turn on Asura in Privacy &amp; Security › {list} in System Settings. Until then, the agent asks you for it when it needs another app.</summary>
+    public static string DesktopAccessTurnOnDetail(string list) => Catalog.Format(nameof(DesktopAccessTurnOnDetail), MessageArgument.Of(list));
+
+    /// <summary>This copy of Asura can’t operate other apps on this computer, so the agent isn’t offered the desktop app tools.</summary>
+    public static string DesktopAccessUnavailableDetail => Catalog.Get(nameof(DesktopAccessUnavailableDetail));
+
+    /// <summary>Waiting</summary>
+    public static string DesktopAccessWaitingChip => Catalog.Get(nameof(DesktopAccessWaitingChip));
+
     /// <summary>{count, plural, =0 {No enabled tools} one {# enabled tool} other {# enabled tools}}</summary>
     public static string EnabledToolCount(long count) => Catalog.Format(nameof(EnabledToolCount), MessageArgument.Of(count));
+
+    /// <summary>Export Agent History</summary>
+    public static string ExportHistoryTitle => Catalog.Get(nameof(ExportHistoryTitle));
+
+    /// <summary>The response failed</summary>
+    public static string FailureHeadingGeneric => Catalog.Get(nameof(FailureHeadingGeneric));
+
+    /// <summary>{model} couldn't respond</summary>
+    public static string FailureHeadingModel(string model) => Catalog.Format(nameof(FailureHeadingModel), MessageArgument.Of(model));
+
+    /// <summary>Add {model} to favorite models</summary>
+    public static string FavoriteAddName(string model) => Catalog.Format(nameof(FavoriteAddName), MessageArgument.Of(model));
+
+    /// <summary>Remove {model} from favorite models</summary>
+    public static string FavoriteRemoveName(string model) => Catalog.Format(nameof(FavoriteRemoveName), MessageArgument.Of(model));
+
+    /// <summary>Asura couldn't save the favorite model. Try again.</summary>
+    public static string FavoriteSaveFailed => Catalog.Get(nameof(FavoriteSaveFailed));
+
+    /// <summary>File attachments are unavailable in this workspace.</summary>
+    public static string FileAttachmentsUnavailable => Catalog.Get(nameof(FileAttachmentsUnavailable));
+
+    /// <summary>File tools can reach only the folder open in the selected Files panel.</summary>
+    public static string FileToolsScopeNotice => Catalog.Get(nameof(FileToolsScopeNotice));
+
+    /// <summary>Fork conversation from this message</summary>
+    public static string ForkConversationName => Catalog.Get(nameof(ForkConversationName));
+
+    /// <summary>Fork conversation here</summary>
+    public static string ForkConversationTooltip => Catalog.Get(nameof(ForkConversationTooltip));
+
+    /// <summary>Hide revealed content</summary>
+    public static string HideRevealedContentName => Catalog.Get(nameof(HideRevealedContentName));
+
+    /// <summary>Agent history controls are unavailable because retained metadata is corrupt.</summary>
+    public static string HistoryControlsCorrupt => Catalog.Get(nameof(HistoryControlsCorrupt));
+
+    /// <summary>Agent history controls are temporarily unavailable.</summary>
+    public static string HistoryControlsUnavailable => Catalog.Get(nameof(HistoryControlsUnavailable));
+
+    /// <summary>Agent history export was canceled.</summary>
+    public static string HistoryExportCanceled => Catalog.Get(nameof(HistoryExportCanceled));
+
+    /// <summary>Choose a folder for the export.</summary>
+    public static string HistoryExportChooseFolder => Catalog.Get(nameof(HistoryExportChooseFolder));
+
+    /// <summary>Asura couldn't export the agent history, and couldn't remove its temporary file. Try again.</summary>
+    public static string HistoryExportCleanupFailed => Catalog.Get(nameof(HistoryExportCleanupFailed));
+
+    /// <summary>Agent history export failed; no destination file was published.</summary>
+    public static string HistoryExportFailedNoFile => Catalog.Get(nameof(HistoryExportFailedNoFile));
+
+    /// <summary>Agent history export failed; the existing destination was preserved.</summary>
+    public static string HistoryExportFailedPreserved => Catalog.Get(nameof(HistoryExportFailedPreserved));
+
+    /// <summary>Asura couldn't save the agent history file. Choose another location, then try again.</summary>
+    public static string HistoryExportSaveFailed => Catalog.Get(nameof(HistoryExportSaveFailed));
+
+    /// <summary>Export stopped: a retained audit trail is incomplete or corrupt.</summary>
+    public static string HistoryExportStoppedCorrupt => Catalog.Get(nameof(HistoryExportStoppedCorrupt));
+
+    /// <summary>{count, plural, other {Exported # metadata-only agent runs.}}</summary>
+    public static string HistoryExported(long count) => Catalog.Format(nameof(HistoryExported), MessageArgument.Of(count));
+
+    /// <summary>Asura Agent History</summary>
+    public static string HistoryFileType => Catalog.Get(nameof(HistoryFileType));
+
+    /// <summary>Another agent history operation is active.</summary>
+    public static string HistoryOperationActive => Catalog.Get(nameof(HistoryOperationActive));
+
+    /// <summary>Retention applied and older runs removed.</summary>
+    public static string HistoryRetentionApplied => Catalog.Get(nameof(HistoryRetentionApplied));
+
+    /// <summary>Balanced</summary>
+    public static string HistoryRetentionBalanced => Catalog.Get(nameof(HistoryRetentionBalanced));
+
+    /// <summary>Compact</summary>
+    public static string HistoryRetentionCompact => Catalog.Get(nameof(HistoryRetentionCompact));
+
+    /// <summary>Agent history retention changed elsewhere. Reload and try again.</summary>
+    public static string HistoryRetentionConflict => Catalog.Get(nameof(HistoryRetentionConflict));
+
+    /// <summary>Agent history retention is corrupt and wasn't changed.</summary>
+    public static string HistoryRetentionCorrupt => Catalog.Get(nameof(HistoryRetentionCorrupt));
+
+    /// <summary>{runs, plural, other {# runs}} · {days, plural, other {# days}}</summary>
+    public static string HistoryRetentionDescription(long runs, long days) => Catalog.Format(nameof(HistoryRetentionDescription), MessageArgument.Of(runs), MessageArgument.Of(days));
+
+    /// <summary>Applying this setting immediately removes older saved conversations outside {runs, plural, other {# runs}} or {days, plural, other {# days}}. The current active run is protected.</summary>
+    public static string HistoryRetentionEffect(long runs, long days) => Catalog.Format(nameof(HistoryRetentionEffect), MessageArgument.Of(runs), MessageArgument.Of(days));
+
+    /// <summary>Extended</summary>
+    public static string HistoryRetentionExtended => Catalog.Get(nameof(HistoryRetentionExtended));
+
+    /// <summary>Asura couldn't change how long agent history is kept. Try again.</summary>
+    public static string HistoryRetentionFailed => Catalog.Get(nameof(HistoryRetentionFailed));
+
+    /// <summary>Keeping up to {runs, plural, other {# runs}} for {days, plural, other {# days}}.</summary>
+    public static string HistoryRetentionKeeping(long runs, long days) => Catalog.Format(nameof(HistoryRetentionKeeping), MessageArgument.Of(runs), MessageArgument.Of(days));
+
+    /// <summary>Image</summary>
+    public static string ImageDefaultName => Catalog.Get(nameof(ImageDefaultName));
+
+    /// <summary>Image · {name}</summary>
+    public static string ImageFallback(string name) => Catalog.Format(nameof(ImageFallback), MessageArgument.Of(name));
+
+    /// <summary>At most four images can be attached to one prompt.</summary>
+    public static string ImageLimit => Catalog.Get(nameof(ImageLimit));
+
+    /// <summary>Loading image…</summary>
+    public static string ImageLoading => Catalog.Get(nameof(ImageLoading));
+
+    /// <summary>Image preview unavailable</summary>
+    public static string ImagePreviewUnavailable => Catalog.Get(nameof(ImagePreviewUnavailable));
+
+    /// <summary>Image preview unavailable · {name}</summary>
+    public static string ImagePreviewUnavailableNamed(string name) => Catalog.Format(nameof(ImagePreviewUnavailableNamed), MessageArgument.Of(name));
+
+    /// <summary>The images attached to one prompt exceed the 8 MiB limit.</summary>
+    public static string ImageSizeLimit => Catalog.Get(nameof(ImageSizeLimit));
+
+    /// <summary>Approving temporarily yields terminal input to the agent for this one action. Your next physical input preempts it.</summary>
+    public static string InputYieldWarning => Catalog.Get(nameof(InputYieldWarning));
+
+    /// <summary>Accepting connections from agents on this computer.</summary>
+    public static string LocalMcpAccepting => Catalog.Get(nameof(LocalMcpAccepting));
+
+    /// <summary>Asura couldn't finish that. Try again.</summary>
+    public static string LocalMcpActionFailed => Catalog.Get(nameof(LocalMcpActionFailed));
+
+    /// <summary>Apply Asura MCP server port or retry</summary>
+    public static string LocalMcpApplyPortName => Catalog.Get(nameof(LocalMcpApplyPortName));
+
+    /// <summary>Applying MCP settings…</summary>
+    public static string LocalMcpApplying => Catalog.Get(nameof(LocalMcpApplying));
+
+    /// <summary>Applying the settings…</summary>
+    public static string LocalMcpApplyingDetail => Catalog.Get(nameof(LocalMcpApplyingDetail));
+
+    /// <summary>Copy Token</summary>
+    public static string LocalMcpCopyTokenButton => Catalog.Get(nameof(LocalMcpCopyTokenButton));
+
+    /// <summary>Copy Asura MCP authentication token</summary>
+    public static string LocalMcpCopyTokenName => Catalog.Get(nameof(LocalMcpCopyTokenName));
+
+    /// <summary>Copy Asura MCP server URL</summary>
+    public static string LocalMcpCopyUrlName => Catalog.Get(nameof(LocalMcpCopyUrlName));
+
+    /// <summary>Copy server URL</summary>
+    public static string LocalMcpCopyUrlTooltip => Catalog.Get(nameof(LocalMcpCopyUrlTooltip));
+
+    /// <summary>Let an agent on this computer call Asura's tools over MCP. Workspace permissions and approval prompts still apply.</summary>
+    public static string LocalMcpDescription => Catalog.Get(nameof(LocalMcpDescription));
+
+    /// <summary>MCP server error</summary>
+    public static string LocalMcpErrorTitle => Catalog.Get(nameof(LocalMcpErrorTitle));
+
+    /// <summary>Use Asura from another agent</summary>
+    public static string LocalMcpHeading => Catalog.Get(nameof(LocalMcpHeading));
+
+    /// <summary>MCP server could not start. The port may be in use or its token may be unreadable. Choose another port or replace the token, then retry.</summary>
+    public static string LocalMcpListenFailed => Catalog.Get(nameof(LocalMcpListenFailed));
+
+    /// <summary>Asura MCP server message</summary>
+    public static string LocalMcpMessageName => Catalog.Get(nameof(LocalMcpMessageName));
+
+    /// <summary>Not listening. Turn it on to let an agent on this computer call Asura's tools.</summary>
+    public static string LocalMcpNotListening => Catalog.Get(nameof(LocalMcpNotListening));
+
+    /// <summary>Listens on this computer only. Changing the port restarts the server.</summary>
+    public static string LocalMcpPortDescription => Catalog.Get(nameof(LocalMcpPortDescription));
+
+    /// <summary>Enter a port from 1024 to 65535.</summary>
+    public static string LocalMcpPortInvalid => Catalog.Get(nameof(LocalMcpPortInvalid));
+
+    /// <summary>Asura MCP server port</summary>
+    public static string LocalMcpPortName => Catalog.Get(nameof(LocalMcpPortName));
+
+    /// <summary>Replace Token</summary>
+    public static string LocalMcpReplaceTokenButton => Catalog.Get(nameof(LocalMcpReplaceTokenButton));
+
+    /// <summary>Replace Asura MCP authentication token</summary>
+    public static string LocalMcpReplaceTokenName => Catalog.Get(nameof(LocalMcpReplaceTokenName));
+
+    /// <summary>Running · accepts connections on this computer</summary>
+    public static string LocalMcpRunningStatus => Catalog.Get(nameof(LocalMcpRunningStatus));
+
+    /// <summary>MCP server</summary>
+    public static string LocalMcpServerLabel => Catalog.Get(nameof(LocalMcpServerLabel));
+
+    /// <summary>MCP settings could not be applied. Check the port and try again.</summary>
+    public static string LocalMcpSettingsNotApplied => Catalog.Get(nameof(LocalMcpSettingsNotApplied));
+
+    /// <summary>MCP server could not start. Check its settings and try again.</summary>
+    public static string LocalMcpStartFailed => Catalog.Get(nameof(LocalMcpStartFailed));
+
+    /// <summary>Applying</summary>
+    public static string LocalMcpStateApplying => Catalog.Get(nameof(LocalMcpStateApplying));
+
+    /// <summary>Running</summary>
+    public static string LocalMcpStateRunning => Catalog.Get(nameof(LocalMcpStateRunning));
+
+    /// <summary>Asura MCP server status</summary>
+    public static string LocalMcpStatusName => Catalog.Get(nameof(LocalMcpStatusName));
+
+    /// <summary>Enable Asura MCP server</summary>
+    public static string LocalMcpToggleName => Catalog.Get(nameof(LocalMcpToggleName));
+
+    /// <summary>Token copied. Paste it into your agent's MCP authentication settings.</summary>
+    public static string LocalMcpTokenCopied => Catalog.Get(nameof(LocalMcpTokenCopied));
+
+    /// <summary>Sent with each request as a bearer token. Replacing it disconnects every connected agent until it uses the new one.</summary>
+    public static string LocalMcpTokenDescription => Catalog.Get(nameof(LocalMcpTokenDescription));
+
+    /// <summary>Access token</summary>
+    public static string LocalMcpTokenLabel => Catalog.Get(nameof(LocalMcpTokenLabel));
+
+    /// <summary>The MCP token could not be replaced. Try again.</summary>
+    public static string LocalMcpTokenNotReplaced => Catalog.Get(nameof(LocalMcpTokenNotReplaced));
+
+    /// <summary>Token replaced. Copy the new token to reconnect your agents.</summary>
+    public static string LocalMcpTokenReplaced => Catalog.Get(nameof(LocalMcpTokenReplaced));
+
+    /// <summary>The MCP server isn’t available.</summary>
+    public static string LocalMcpUnavailable => Catalog.Get(nameof(LocalMcpUnavailable));
+
+    /// <summary>Server URL copied.</summary>
+    public static string LocalMcpUrlCopied => Catalog.Get(nameof(LocalMcpUrlCopied));
+
+    /// <summary>In the agent's MCP settings choose Streamable HTTP and paste this address.</summary>
+    public static string LocalMcpUrlDescription => Catalog.Get(nameof(LocalMcpUrlDescription));
+
+    /// <summary>Server URL</summary>
+    public static string LocalMcpUrlLabel => Catalog.Get(nameof(LocalMcpUrlLabel));
+
+    /// <summary>Asura MCP server URL</summary>
+    public static string LocalMcpUrlName => Catalog.Get(nameof(LocalMcpUrlName));
+
+    /// <summary>Accessibility</summary>
+    public static string MacAccessibilityListName => Catalog.Get(nameof(MacAccessibilityListName));
+
+    /// <summary>Device Control and Data Access</summary>
+    public static string MacDeviceControlListName => Catalog.Get(nameof(MacDeviceControlListName));
+
+    /// <summary>Add Argument</summary>
+    public static string McpAddArgumentButton => Catalog.Get(nameof(McpAddArgumentButton));
+
+    /// <summary>Add MCP server argument</summary>
+    public static string McpAddArgumentName => Catalog.Get(nameof(McpAddArgumentName));
+
+    /// <summary>Add Binding</summary>
+    public static string McpAddBindingButton => Catalog.Get(nameof(McpAddBindingButton));
+
+    /// <summary>Add MCP environment binding</summary>
+    public static string McpAddBindingName => Catalog.Get(nameof(McpAddBindingName));
+
+    /// <summary>Add Header</summary>
+    public static string McpAddHeaderButton => Catalog.Get(nameof(McpAddHeaderButton));
+
+    /// <summary>Add MCP HTTP header binding</summary>
+    public static string McpAddHeaderName => Catalog.Get(nameof(McpAddHeaderName));
+
+    /// <summary>Add Tool</summary>
+    public static string McpAddToolButton => Catalog.Get(nameof(McpAddToolButton));
+
+    /// <summary>Add enabled MCP tool</summary>
+    public static string McpAddToolName => Catalog.Get(nameof(McpAddToolName));
+
+    /// <summary>{maximum, plural, other {An MCP server can't have more than # arguments. Remove one before adding another.}}</summary>
+    public static string McpArgumentLimit(long maximum) => Catalog.Format(nameof(McpArgumentLimit), MessageArgument.Of(maximum));
+
+    /// <summary>Argument {position, number}</summary>
+    public static string McpArgumentName(long position) => Catalog.Format(nameof(McpArgumentName), MessageArgument.Of(position));
+
+    /// <summary>One argument</summary>
+    public static string McpArgumentWatermark => Catalog.Get(nameof(McpArgumentWatermark));
+
+    /// <summary>Ordered arguments</summary>
+    public static string McpArgumentsHeading => Catalog.Get(nameof(McpArgumentsHeading));
+
+    /// <summary>The server rejected a tool's arguments.</summary>
+    public static string McpArgumentsInvalid => Catalog.Get(nameof(McpArgumentsInvalid));
+
+    /// <summary>Each row is passed to the server as one argument, exactly as written. Rows are never joined into a shell command.</summary>
+    public static string McpArgumentsNote => Catalog.Get(nameof(McpArgumentsNote));
+
+    /// <summary>Add a new local MCP server process</summary>
+    public static string McpChangeAddLocal => Catalog.Get(nameof(McpChangeAddLocal));
+
+    /// <summary>Add a new remote Streamable HTTP MCP server</summary>
+    public static string McpChangeAddRemote => Catalog.Get(nameof(McpChangeAddRemote));
+
+    /// <summary>Change the ordered argument list</summary>
+    public static string McpChangeArguments => Catalog.Get(nameof(McpChangeArguments));
+
+    /// <summary>Enable this server</summary>
+    public static string McpChangeEnable => Catalog.Get(nameof(McpChangeEnable));
+
+    /// <summary>Enable MCP tool “{tool}”</summary>
+    public static string McpChangeEnableTool(string tool) => Catalog.Format(nameof(McpChangeEnableTool), MessageArgument.Of(tool));
+
+    /// <summary>{count, plural, other {Enable # additional MCP tools}}</summary>
+    public static string McpChangeEnableTools(long count) => Catalog.Format(nameof(McpChangeEnableTools), MessageArgument.Of(count));
+
+    /// <summary>Change the remote endpoint</summary>
+    public static string McpChangeEndpoint => Catalog.Get(nameof(McpChangeEndpoint));
+
+    /// <summary>Change environment variables that use stored credentials</summary>
+    public static string McpChangeEnvironment => Catalog.Get(nameof(McpChangeEnvironment));
+
+    /// <summary>Change the executable</summary>
+    public static string McpChangeExecutable => Catalog.Get(nameof(McpChangeExecutable));
+
+    /// <summary>Change HTTP headers that use stored credentials</summary>
+    public static string McpChangeHeaders => Catalog.Get(nameof(McpChangeHeaders));
+
+    /// <summary>Asura couldn't make that change to the MCP server. Try again.</summary>
+    public static string McpChangeRefused => Catalog.Get(nameof(McpChangeRefused));
+
+    /// <summary>Change the MCP server transport</summary>
+    public static string McpChangeTransport => Catalog.Get(nameof(McpChangeTransport));
+
+    /// <summary>Trust this imported server</summary>
+    public static string McpChangeTrustImported => Catalog.Get(nameof(McpChangeTrustImported));
+
+    /// <summary>Change the working directory</summary>
+    public static string McpChangeWorkingDirectory => Catalog.Get(nameof(McpChangeWorkingDirectory));
+
+    /// <summary>Asura couldn't confirm the server's process ended. Restart Asura before trying again.</summary>
+    public static string McpCleanupUncertain => Catalog.Get(nameof(McpCleanupUncertain));
+
+    /// <summary>Confirm the trusted MCP transport details before saving this profile.</summary>
+    public static string McpConfirmTrustBeforeSaving => Catalog.Get(nameof(McpConfirmTrustBeforeSaving));
+
+    /// <summary>Connected and loaded its tools.</summary>
+    public static string McpConnectedLoadedTools => Catalog.Get(nameof(McpConnectedLoadedTools));
+
+    /// <summary>{binding} stored credential: {metadata}; {state}</summary>
+    public static string McpCredentialAutomationName(string binding, string metadata, string state) => Catalog.Format(nameof(McpCredentialAutomationName), MessageArgument.Of(binding), MessageArgument.Of(metadata), MessageArgument.Of(state));
+
+    /// <summary>Available to this MCP server profile</summary>
+    public static string McpCredentialAvailable => Catalog.Get(nameof(McpCredentialAvailable));
+
+    /// <summary>Saved credential ID</summary>
+    public static string McpCredentialIdWatermark => Catalog.Get(nameof(McpCredentialIdWatermark));
+
+    /// <summary>Credential metadata not found</summary>
+    public static string McpCredentialMetadataNotFound => Catalog.Get(nameof(McpCredentialMetadataNotFound));
+
+    /// <summary>Missing credential</summary>
+    public static string McpCredentialMissing => Catalog.Get(nameof(McpCredentialMissing));
+
+    /// <summary>Not found</summary>
+    public static string McpCredentialNotFound => Catalog.Get(nameof(McpCredentialNotFound));
+
+    /// <summary>Wrong scope · unavailable to this MCP server profile</summary>
+    public static string McpCredentialWrongScope => Catalog.Get(nameof(McpCredentialWrongScope));
+
+    /// <summary>A tool call failed. The server is still running.</summary>
+    public static string McpDegraded => Catalog.Get(nameof(McpDegraded));
+
+    /// <summary>The server failed while starting or loading its tools.</summary>
+    public static string McpDiscoveryFailed => Catalog.Get(nameof(McpDiscoveryFailed));
+
+    /// <summary>Edit MCP Server</summary>
+    public static string McpEditTitle => Catalog.Get(nameof(McpEditTitle));
+
+    /// <summary>Cancel MCP-server changes</summary>
+    public static string McpEditorCancelName => Catalog.Get(nameof(McpEditorCancelName));
+
+    /// <summary>MCP server validation errors</summary>
+    public static string McpEditorErrorsName => Catalog.Get(nameof(McpEditorErrorsName));
+
+    /// <summary>Server settings and saved credentials are managed separately.</summary>
+    public static string McpEditorFooterHint => Catalog.Get(nameof(McpEditorFooterHint));
+
+    /// <summary>Review and Save…</summary>
+    public static string McpEditorReviewAndSaveButton => Catalog.Get(nameof(McpEditorReviewAndSaveButton));
+
+    /// <summary>Review and save MCP server</summary>
+    public static string McpEditorReviewAndSaveName => Catalog.Get(nameof(McpEditorReviewAndSaveName));
+
+    /// <summary>(empty argument)</summary>
+    public static string McpEmptyArgument => Catalog.Get(nameof(McpEmptyArgument));
+
+    /// <summary>Enable this server</summary>
+    public static string McpEnableCheckBox => Catalog.Get(nameof(McpEnableCheckBox));
+
+    /// <summary>Enabled tools</summary>
+    public static string McpEnabledToolsHeading => Catalog.Get(nameof(McpEnabledToolsHeading));
 
     /// <summary>{count, plural, =0 {No enabled tools matched.} one {# enabled tool matched.} other {# enabled tools matched.}}</summary>
     public static string McpEnabledToolsMatched(long count) => Catalog.Format(nameof(McpEnabledToolsMatched), MessageArgument.Of(count));
 
+    /// <summary>The agent is offered only tools named here, spelled exactly and with matching case.</summary>
+    public static string McpEnabledToolsNote => Catalog.Get(nameof(McpEnabledToolsNote));
+
+    /// <summary>MCP Streamable HTTP endpoint</summary>
+    public static string McpEndpointFieldName => Catalog.Get(nameof(McpEndpointFieldName));
+
+    /// <summary>Use HTTPS. Plaintext HTTP is accepted only for localhost or an exact loopback IP address.</summary>
+    public static string McpEndpointHint => Catalog.Get(nameof(McpEndpointHint));
+
+    /// <summary>Streamable HTTP endpoint</summary>
+    public static string McpEndpointLabel => Catalog.Get(nameof(McpEndpointLabel));
+
+    /// <summary>Streamable HTTP endpoint must be an absolute HTTPS URI.</summary>
+    public static string McpEndpointNotAbsolute => Catalog.Get(nameof(McpEndpointNotAbsolute));
+
+    /// <summary>Streamable HTTP endpoint must use HTTPS; plaintext HTTP is allowed only for an exact loopback host.</summary>
+    public static string McpEndpointNotHttps => Catalog.Get(nameof(McpEndpointNotHttps));
+
+    /// <summary>Streamable HTTP endpoint is required.</summary>
+    public static string McpEndpointRequired => Catalog.Get(nameof(McpEndpointRequired));
+
+    /// <summary>Select a saved credential; do not enter the secret value.</summary>
+    public static string McpEnvironmentCredentialHelp => Catalog.Get(nameof(McpEnvironmentCredentialHelp));
+
+    /// <summary>Environment bindings</summary>
+    public static string McpEnvironmentHeading => Catalog.Get(nameof(McpEnvironmentHeading));
+
+    /// <summary>{maximum, plural, other {An MCP server can't have more than # environment bindings. Remove one before adding another.}}</summary>
+    public static string McpEnvironmentLimit(long maximum) => Catalog.Format(nameof(McpEnvironmentLimit), MessageArgument.Of(maximum));
+
+    /// <summary>Environment binding {position, number} variable name</summary>
+    public static string McpEnvironmentNameField(long position) => Catalog.Format(nameof(McpEnvironmentNameField), MessageArgument.Of(position));
+
+    /// <summary>Environment variable name is required.</summary>
+    public static string McpEnvironmentNameRequired => Catalog.Get(nameof(McpEnvironmentNameRequired));
+
+    /// <summary>Choose an environment variable name and the saved credential it should use.</summary>
+    public static string McpEnvironmentNote => Catalog.Get(nameof(McpEnvironmentNote));
+
+    /// <summary>Environment binding {position, number} secret reference</summary>
+    public static string McpEnvironmentReferenceField(long position) => Catalog.Format(nameof(McpEnvironmentReferenceField), MessageArgument.Of(position));
+
+    /// <summary>Environment secret reference is required.</summary>
+    public static string McpEnvironmentReferenceRequired => Catalog.Get(nameof(McpEnvironmentReferenceRequired));
+
+    /// <summary>Remove environment binding {position, number}</summary>
+    public static string McpEnvironmentRemove(long position) => Catalog.Format(nameof(McpEnvironmentRemove), MessageArgument.Of(position));
+
+    /// <summary>VARIABLE_NAME</summary>
+    public static string McpEnvironmentVariableNamePlaceholder => Catalog.Get(nameof(McpEnvironmentVariableNamePlaceholder));
+
+    /// <summary>MCP server executable path</summary>
+    public static string McpExecutableFieldName => Catalog.Get(nameof(McpExecutableFieldName));
+
+    /// <summary>Enter one fully qualified executable path. Asura launches it directly; this field is not a shell command.</summary>
+    public static string McpExecutableHint => Catalog.Get(nameof(McpExecutableHint));
+
+    /// <summary>Executable</summary>
+    public static string McpExecutableLabel => Catalog.Get(nameof(McpExecutableLabel));
+
+    /// <summary>Executable must be a fully qualified local path.</summary>
+    public static string McpExecutableNotFullPath => Catalog.Get(nameof(McpExecutableNotFullPath));
+
+    /// <summary>Executable is required.</summary>
+    public static string McpExecutableRequired => Catalog.Get(nameof(McpExecutableRequired));
+
+    /// <summary>/absolute/path/to/server</summary>
+    public static string McpExecutableWatermark => Catalog.Get(nameof(McpExecutableWatermark));
+
+    /// <summary>Select a saved credential; do not enter the HTTP header value.</summary>
+    public static string McpHeaderCredentialHelp => Catalog.Get(nameof(McpHeaderCredentialHelp));
+
+    /// <summary>{maximum, plural, other {An MCP server can't have more than # HTTP header bindings. Remove one before adding another.}}</summary>
+    public static string McpHeaderLimit(long maximum) => Catalog.Format(nameof(McpHeaderLimit), MessageArgument.Of(maximum));
+
+    /// <summary>HTTP header binding {position, number} name</summary>
+    public static string McpHeaderNameField(long position) => Catalog.Format(nameof(McpHeaderNameField), MessageArgument.Of(position));
+
+    /// <summary>HTTP header name is required.</summary>
+    public static string McpHeaderNameRequired => Catalog.Get(nameof(McpHeaderNameRequired));
+
+    /// <summary>HTTP header binding {position, number} secret reference</summary>
+    public static string McpHeaderReferenceField(long position) => Catalog.Format(nameof(McpHeaderReferenceField), MessageArgument.Of(position));
+
+    /// <summary>HTTP header secret reference is required.</summary>
+    public static string McpHeaderReferenceRequired => Catalog.Get(nameof(McpHeaderReferenceRequired));
+
+    /// <summary>Remove HTTP header binding {position, number}</summary>
+    public static string McpHeaderRemove(long position) => Catalog.Format(nameof(McpHeaderRemove), MessageArgument.Of(position));
+
+    /// <summary>Secret HTTP headers</summary>
+    public static string McpHeadersHeading => Catalog.Get(nameof(McpHeadersHeading));
+
+    /// <summary>Choose an HTTP header name and the saved credential it should use.</summary>
+    public static string McpHeadersNote => Catalog.Get(nameof(McpHeadersNote));
+
+    /// <summary>The server couldn't start. Check its command and arguments.</summary>
+    public static string McpLaunchFailed => Catalog.Get(nameof(McpLaunchFailed));
+
+    /// <summary>The server's command and working folder must be full paths.</summary>
+    public static string McpLaunchPathInvalid => Catalog.Get(nameof(McpLaunchPathInvalid));
+
+    /// <summary>The server went over a limit Asura sets for its replies.</summary>
+    public static string McpLimitExceeded => Catalog.Get(nameof(McpLimitExceeded));
+
+    /// <summary>The server sent a reply Asura couldn't read.</summary>
+    public static string McpMessageInvalid => Catalog.Get(nameof(McpMessageInvalid));
+
+    /// <summary>The server sent a reply larger than Asura accepts.</summary>
+    public static string McpMessageTooLarge => Catalog.Get(nameof(McpMessageTooLarge));
+
+    /// <summary>Move argument down</summary>
+    public static string McpMoveArgumentDownTooltip => Catalog.Get(nameof(McpMoveArgumentDownTooltip));
+
+    /// <summary>Move argument up</summary>
+    public static string McpMoveArgumentUpTooltip => Catalog.Get(nameof(McpMoveArgumentUpTooltip));
+
+    /// <summary>Move {row} down</summary>
+    public static string McpMoveRowDownName(string row) => Catalog.Format(nameof(McpMoveRowDownName), MessageArgument.Of(row));
+
+    /// <summary>Move {row} up</summary>
+    public static string McpMoveRowUpName(string row) => Catalog.Format(nameof(McpMoveRowUpName), MessageArgument.Of(row));
+
+    /// <summary>MCP server name</summary>
+    public static string McpNameFieldName => Catalog.Get(nameof(McpNameFieldName));
+
+    /// <summary>Server name is required.</summary>
+    public static string McpNameRequired => Catalog.Get(nameof(McpNameRequired));
+
+    /// <summary>Local tools</summary>
+    public static string McpNameWatermark => Catalog.Get(nameof(McpNameWatermark));
+
+    /// <summary>The workspace's network kill switch is blocking the server.</summary>
+    public static string McpNetworkKillSwitch => Catalog.Get(nameof(McpNetworkKillSwitch));
+
+    /// <summary>New MCP Server</summary>
+    public static string McpNewTitle => Catalog.Get(nameof(McpNewTitle));
+
+    /// <summary>This server was removed.</summary>
+    public static string McpProfileNotFound => Catalog.Get(nameof(McpProfileNotFound));
+
+    /// <summary>The server's settings changed during the test. Test it again.</summary>
+    public static string McpProfileRevisionMismatch => Catalog.Get(nameof(McpProfileRevisionMismatch));
+
+    /// <summary>The program's folder</summary>
+    public static string McpProgramFolder => Catalog.Get(nameof(McpProgramFolder));
+
+    /// <summary>The server uses a version of MCP that Asura doesn't support.</summary>
+    public static string McpProtocolUnsupported => Catalog.Get(nameof(McpProtocolUnsupported));
+
+    /// <summary>The server reported an error.</summary>
+    public static string McpRemoteError => Catalog.Get(nameof(McpRemoteError));
+
+    /// <summary>Remove argument</summary>
+    public static string McpRemoveArgumentTooltip => Catalog.Get(nameof(McpRemoveArgumentTooltip));
+
+    /// <summary>Remove environment binding</summary>
+    public static string McpRemoveBindingTooltip => Catalog.Get(nameof(McpRemoveBindingTooltip));
+
+    /// <summary>Remove HTTP header binding</summary>
+    public static string McpRemoveHeaderTooltip => Catalog.Get(nameof(McpRemoveHeaderTooltip));
+
+    /// <summary>Remove {row}</summary>
+    public static string McpRemoveRowName(string row) => Catalog.Format(nameof(McpRemoveRowName), MessageArgument.Of(row));
+
+    /// <summary>Remove enabled tool</summary>
+    public static string McpRemoveToolTooltip => Catalog.Get(nameof(McpRemoveToolTooltip));
+
+    /// <summary>The request was canceled.</summary>
+    public static string McpRequestCanceled => Catalog.Get(nameof(McpRequestCanceled));
+
+    /// <summary>Running for an agent run.</summary>
+    public static string McpRunningForAgentRun => Catalog.Get(nameof(McpRunningForAgentRun));
+
+    /// <summary>Asura can't save the MCP server with these settings. Check each value, then try again.</summary>
+    public static string McpSaveRefused => Catalog.Get(nameof(McpSaveRefused));
+
+    /// <summary>A credential this server uses isn't in a form it can send.</summary>
+    public static string McpSecretInvalid => Catalog.Get(nameof(McpSecretInvalid));
+
+    /// <summary>This server's credentials are too large to send.</summary>
+    public static string McpSecretLimitExceeded => Catalog.Get(nameof(McpSecretLimitExceeded));
+
+    /// <summary>A credential this server uses isn't available.</summary>
+    public static string McpSecretUnavailable => Catalog.Get(nameof(McpSecretUnavailable));
+
+    /// <summary>This server is turned off for agent runs.</summary>
+    public static string McpServerDisabled => Catalog.Get(nameof(McpServerDisabled));
+
+    /// <summary>The server quit unexpectedly.</summary>
+    public static string McpServerExited => Catalog.Get(nameof(McpServerExited));
+
+    /// <summary>The server stopped working. Test it again.</summary>
+    public static string McpServerFailed => Catalog.Get(nameof(McpServerFailed));
+
+    /// <summary>That MCP server no longer exists.</summary>
+    public static string McpServerNoLongerExists => Catalog.Get(nameof(McpServerNoLongerExists));
+
+    /// <summary>The server is still running.</summary>
+    public static string McpServerStillRunning => Catalog.Get(nameof(McpServerStillRunning));
+
+    /// <summary>The server stopped.</summary>
+    public static string McpServerStopped => Catalog.Get(nameof(McpServerStopped));
+
+    /// <summary>The server stopped after writing to its error output.</summary>
+    public static string McpServerStoppedWithErrors => Catalog.Get(nameof(McpServerStoppedWithErrors));
+
+    /// <summary>Starting the server for an agent run…</summary>
+    public static string McpStartingForAgentRun => Catalog.Get(nameof(McpStartingForAgentRun));
+
+    /// <summary>Starting the server…</summary>
+    public static string McpStartingServer => Catalog.Get(nameof(McpStartingServer));
+
+    /// <summary>The test was canceled.</summary>
+    public static string McpTestCanceled => Catalog.Get(nameof(McpTestCanceled));
+
+    /// <summary>The server didn't finish loading its tools in time.</summary>
+    public static string McpTestTimedOut => Catalog.Get(nameof(McpTestTimedOut));
+
+    /// <summary>The test didn't finish. Try again.</summary>
+    public static string McpTestUnfinished => Catalog.Get(nameof(McpTestUnfinished));
+
+    /// <summary>Testing the connection and loading its tools…</summary>
+    public static string McpTestingConnection => Catalog.Get(nameof(McpTestingConnection));
+
+    /// <summary>A tool call failed.</summary>
+    public static string McpToolCallFailed => Catalog.Get(nameof(McpToolCallFailed));
+
+    /// <summary>Too many tools are enabled for one run. Turn some off.</summary>
+    public static string McpToolCapacityExceeded => Catalog.Get(nameof(McpToolCapacityExceeded));
+
     /// <summary>{count, plural, =0 {No tools} one {# tool} other {# tools}}</summary>
     public static string McpToolCount(long count) => Catalog.Format(nameof(McpToolCount), MessageArgument.Of(count));
+
+    /// <summary>{maximum, plural, other {An MCP server can't have more than # enabled tools. Remove one before adding another.}}</summary>
+    public static string McpToolLimit(long maximum) => Catalog.Format(nameof(McpToolLimit), MessageArgument.Of(maximum));
+
+    /// <summary>Enabled MCP tool {position, number} name</summary>
+    public static string McpToolNameField(long position) => Catalog.Format(nameof(McpToolNameField), MessageArgument.Of(position));
+
+    /// <summary>exact.tool.name</summary>
+    public static string McpToolNamePlaceholder => Catalog.Get(nameof(McpToolNamePlaceholder));
+
+    /// <summary>Enabled tool name is required.</summary>
+    public static string McpToolNameRequired => Catalog.Get(nameof(McpToolNameRequired));
+
+    /// <summary>Asura couldn't confirm whether the last tool call finished.</summary>
+    public static string McpToolOutcomeUnknown => Catalog.Get(nameof(McpToolOutcomeUnknown));
+
+    /// <summary>Remove enabled MCP tool {position, number}</summary>
+    public static string McpToolRemove(long position) => Catalog.Format(nameof(McpToolRemove), MessageArgument.Of(position));
+
+    /// <summary>The server's tools changed. Test the server again to review them.</summary>
+    public static string McpToolsChanged => Catalog.Get(nameof(McpToolsChanged));
+
+    /// <summary>The server doesn't offer any tools.</summary>
+    public static string McpToolsUnsupported => Catalog.Get(nameof(McpToolsUnsupported));
+
+    /// <summary>The connection to the server was lost.</summary>
+    public static string McpTransportClosed => Catalog.Get(nameof(McpTransportClosed));
+
+    /// <summary>MCP server transport</summary>
+    public static string McpTransportComboName => Catalog.Get(nameof(McpTransportComboName));
+
+    /// <summary>Choose a directly launched local process or one remote Streamable HTTP endpoint.</summary>
+    public static string McpTransportHint => Catalog.Get(nameof(McpTransportHint));
+
+    /// <summary>Remote server (Streamable HTTP)</summary>
+    public static string McpTransportHttp => Catalog.Get(nameof(McpTransportHttp));
+
+    /// <summary>Connect to one HTTPS endpoint; plaintext is limited to loopback.</summary>
+    public static string McpTransportHttpDetail => Catalog.Get(nameof(McpTransportHttpDetail));
+
+    /// <summary>Transport</summary>
+    public static string McpTransportLabel => Catalog.Get(nameof(McpTransportLabel));
+
+    /// <summary>Local process</summary>
+    public static string McpTransportSecurityLocal => Catalog.Get(nameof(McpTransportSecurityLocal));
+
+    /// <summary>Plaintext loopback · explicitly acknowledged</summary>
+    public static string McpTransportSecurityPlaintext => Catalog.Get(nameof(McpTransportSecurityPlaintext));
+
+    /// <summary>HTTPS · TLS required</summary>
+    public static string McpTransportSecurityTls => Catalog.Get(nameof(McpTransportSecurityTls));
+
+    /// <summary>Local process (stdio)</summary>
+    public static string McpTransportStdio => Catalog.Get(nameof(McpTransportStdio));
+
+    /// <summary>Launch one fully qualified executable directly.</summary>
+    public static string McpTransportStdioDetail => Catalog.Get(nameof(McpTransportStdioDetail));
+
+    /// <summary>Asura can't connect to this kind of server.</summary>
+    public static string McpTransportUnsupported => Catalog.Get(nameof(McpTransportUnsupported));
+
+    /// <summary>Required before saving these MCP server changes</summary>
+    public static string McpTrustAcknowledgeHelp => Catalog.Get(nameof(McpTrustAcknowledgeHelp));
+
+    /// <summary>I reviewed this MCP server, its credentials, and enabled tools</summary>
+    public static string McpTrustAcknowledgeName => Catalog.Get(nameof(McpTrustAcknowledgeName));
+
+    /// <summary>I reviewed this server, its credentials, and enabled tools.</summary>
+    public static string McpTrustAcknowledgeText => Catalog.Get(nameof(McpTrustAcknowledgeText));
+
+    /// <summary>Trust this server before testing it.</summary>
+    public static string McpTrustBeforeTesting => Catalog.Get(nameof(McpTrustBeforeTesting));
+
+    /// <summary>Trust this server before using it.</summary>
+    public static string McpTrustBeforeUsing => Catalog.Get(nameof(McpTrustBeforeUsing));
+
+    /// <summary>Cancel MCP trust confirmation</summary>
+    public static string McpTrustCancelName => Catalog.Get(nameof(McpTrustCancelName));
+
+    /// <summary>Changes</summary>
+    public static string McpTrustChangesHeading => Catalog.Get(nameof(McpTrustChangesHeading));
+
+    /// <summary>Credential · {reference}</summary>
+    public static string McpTrustCredentialReference(string reference) => Catalog.Format(nameof(McpTrustCredentialReference), MessageArgument.Of(reference));
+
+    /// <summary>Credential values are never shown.</summary>
+    public static string McpTrustCredentialValuesHidden => Catalog.Get(nameof(McpTrustCredentialValuesHidden));
+
+    /// <summary>Direct launch</summary>
+    public static string McpTrustDirectLaunch => Catalog.Get(nameof(McpTrustDirectLaunch));
+
+    /// <summary>Endpoint</summary>
+    public static string McpTrustEndpointLabel => Catalog.Get(nameof(McpTrustEndpointLabel));
+
+    /// <summary>Trusted MCP Streamable HTTP endpoint</summary>
+    public static string McpTrustEndpointName => Catalog.Get(nameof(McpTrustEndpointName));
+
+    /// <summary>Environment credentials</summary>
+    public static string McpTrustEnvironmentCredentials => Catalog.Get(nameof(McpTrustEnvironmentCredentials));
+
+    /// <summary>Trusted MCP executable</summary>
+    public static string McpTrustExecutableName => Catalog.Get(nameof(McpTrustExecutableName));
+
+    /// <summary>HTTP header credentials</summary>
+    public static string McpTrustHeaderCredentials => Catalog.Get(nameof(McpTrustHeaderCredentials));
+
+    /// <summary>Header values are never shown.</summary>
+    public static string McpTrustHeaderValuesHidden => Catalog.Get(nameof(McpTrustHeaderValuesHidden));
+
+    /// <summary>Review the executable, arguments, and variable names before allowing it.</summary>
+    public static string McpTrustLocalFootnote => Catalog.Get(nameof(McpTrustLocalFootnote));
+
+    /// <summary>Asura will run this executable and pass the selected environment variables.</summary>
+    public static string McpTrustLocalText => Catalog.Get(nameof(McpTrustLocalText));
+
+    /// <summary>Run a local server</summary>
+    public static string McpTrustLocalTitle => Catalog.Get(nameof(McpTrustLocalTitle));
+
+    /// <summary>No arguments</summary>
+    public static string McpTrustNoArguments => Catalog.Get(nameof(McpTrustNoArguments));
+
+    /// <summary>No environment bindings</summary>
+    public static string McpTrustNoEnvironmentBindings => Catalog.Get(nameof(McpTrustNoEnvironmentBindings));
+
+    /// <summary>No secret HTTP headers</summary>
+    public static string McpTrustNoHeaders => Catalog.Get(nameof(McpTrustNoHeaders));
+
+    /// <summary>No tools enabled</summary>
+    public static string McpTrustNoToolsEnabled => Catalog.Get(nameof(McpTrustNoToolsEnabled));
+
+    /// <summary>Remote endpoint</summary>
+    public static string McpTrustRemoteEndpoint => Catalog.Get(nameof(McpTrustRemoteEndpoint));
+
+    /// <summary>Review the address and header names before allowing it.</summary>
+    public static string McpTrustRemoteFootnote => Catalog.Get(nameof(McpTrustRemoteFootnote));
+
+    /// <summary>Asura will connect to this address and send the selected HTTP headers.</summary>
+    public static string McpTrustRemoteText => Catalog.Get(nameof(McpTrustRemoteText));
+
+    /// <summary>Connect to a remote server</summary>
+    public static string McpTrustRemoteTitle => Catalog.Get(nameof(McpTrustRemoteTitle));
+
+    /// <summary>Trust and Save</summary>
+    public static string McpTrustSaveButton => Catalog.Get(nameof(McpTrustSaveButton));
+
+    /// <summary>Trust and save MCP server changes</summary>
+    public static string McpTrustSaveName => Catalog.Get(nameof(McpTrustSaveName));
+
+    /// <summary>Review the changes to “{server}” before saving.</summary>
+    public static string McpTrustSubtitle(string server) => Catalog.Format(nameof(McpTrustSubtitle), MessageArgument.Of(server));
+
+    /// <summary>Trust These MCP Server Changes?</summary>
+    public static string McpTrustTitle => Catalog.Get(nameof(McpTrustTitle));
+
+    /// <summary>Transport security</summary>
+    public static string McpTrustTransportSecurityLabel => Catalog.Get(nameof(McpTrustTransportSecurityLabel));
+
+    /// <summary>Trusted MCP transport security</summary>
+    public static string McpTrustTransportSecurityName => Catalog.Get(nameof(McpTrustTransportSecurityName));
+
+    /// <summary>Trusted MCP working directory</summary>
+    public static string McpTrustWorkingDirectoryName => Catalog.Get(nameof(McpTrustWorkingDirectoryName));
+
+    /// <summary>MCP server working directory</summary>
+    public static string McpWorkingDirectoryFieldName => Catalog.Get(nameof(McpWorkingDirectoryFieldName));
+
+    /// <summary>Working directory</summary>
+    public static string McpWorkingDirectoryLabel => Catalog.Get(nameof(McpWorkingDirectoryLabel));
+
+    /// <summary>Enter the working directory as a full path on this computer.</summary>
+    public static string McpWorkingDirectoryNotFullPath => Catalog.Get(nameof(McpWorkingDirectoryNotFullPath));
+
+    /// <summary>Working directory is required.</summary>
+    public static string McpWorkingDirectoryRequired => Catalog.Get(nameof(McpWorkingDirectoryRequired));
+
+    /// <summary>Optional absolute path</summary>
+    public static string McpWorkingDirectoryWatermark => Catalog.Get(nameof(McpWorkingDirectoryWatermark));
+
+    /// <summary>The server couldn't reach the workspace environment.</summary>
+    public static string McpWorkspaceRouteUnavailable => Catalog.Get(nameof(McpWorkspaceRouteUnavailable));
+
+    /// <summary>Files · {files}</summary>
+    public static string MessageFiles(string files) => Catalog.Format(nameof(MessageFiles), MessageArgument.Of(files));
+
+    /// <summary>Filter available AI models</summary>
+    public static string ModelFilterName => Catalog.Get(nameof(ModelFilterName));
+
+    /// <summary>Filter models</summary>
+    public static string ModelFilterWatermark => Catalog.Get(nameof(ModelFilterWatermark));
+
+    /// <summary>Models</summary>
+    public static string ModelListName => Catalog.Get(nameof(ModelListName));
+
+    /// <summary>Choose AI provider and model</summary>
+    public static string ModelPickerButtonName => Catalog.Get(nameof(ModelPickerButtonName));
+
+    /// <summary>{model}, {provider}, current model</summary>
+    public static string ModelRowCurrentName(string model, string provider) => Catalog.Format(nameof(ModelRowCurrentName), MessageArgument.Of(model), MessageArgument.Of(provider));
+
+    /// <summary>Model unavailable</summary>
+    public static string ModelUnavailable => Catalog.Get(nameof(ModelUnavailable));
 
     /// <summary>{count, plural, one {# model is available.} other {# models are available.}}</summary>
     public static string ModelsAvailable(long count) => Catalog.Format(nameof(ModelsAvailable), MessageArgument.Of(count));
 
+    /// <summary>No matching models</summary>
+    public static string ModelsNoMatches => Catalog.Get(nameof(ModelsNoMatches));
+
+    /// <summary>New Conversation</summary>
+    public static string NewConversationButton => Catalog.Get(nameof(NewConversationButton));
+
+    /// <summary>Start a new AI conversation</summary>
+    public static string NewConversationButtonName => Catalog.Get(nameof(NewConversationButtonName));
+
+    /// <summary>A new conversation can't start while the agent is working. Stop it first.</summary>
+    public static string NewConversationWhileWorking => Catalog.Get(nameof(NewConversationWhileWorking));
+
+    /// <summary>No model</summary>
+    public static string NoModel => Catalog.Get(nameof(NoModel));
+
+    /// <summary>No panel selected</summary>
+    public static string NoPanelSelected => Catalog.Get(nameof(NoPanelSelected));
+
+    /// <summary>Not reported</summary>
+    public static string NotReported => Catalog.Get(nameof(NotReported));
+
+    /// <summary>Asura couldn't open the saved conversation. Try again.</summary>
+    public static string OpenConversationFailed => Catalog.Get(nameof(OpenConversationFailed));
+
+    /// <summary>Open conversation {title}</summary>
+    public static string OpenConversationName(string title) => Catalog.Format(nameof(OpenConversationName), MessageArgument.Of(title));
+
+    /// <summary>Open image preview {name}</summary>
+    public static string OpenImagePreviewName(string name) => Catalog.Format(nameof(OpenImagePreviewName), MessageArgument.Of(name));
+
+    /// <summary>The pasted image exceeds 4 MiB. Resize it or attach it as a file.</summary>
+    public static string PastedImageTooBig => Catalog.Get(nameof(PastedImageTooBig));
+
+    /// <summary>The pasted image is too large. Resize it before pasting again.</summary>
+    public static string PastedImageTooLarge => Catalog.Get(nameof(PastedImageTooLarge));
+
+    /// <summary>Capabilities are verified against the selected panel scope when you send.</summary>
+    public static string PendingCapabilityNotice => Catalog.Get(nameof(PendingCapabilityNotice));
+
+    /// <summary>{count, plural, other {# images attached}}</summary>
+    public static string PendingImagesCount(long count) => Catalog.Format(nameof(PendingImagesCount), MessageArgument.Of(count));
+
+    /// <summary>Ask</summary>
+    public static string PermissionAsk => Catalog.Get(nameof(PermissionAsk));
+
+    /// <summary>Auto</summary>
+    public static string PermissionAuto => Catalog.Get(nameof(PermissionAuto));
+
+    /// <summary>Off</summary>
+    public static string PermissionOff => Catalog.Get(nameof(PermissionOff));
+
+    /// <summary>Conversation not saved</summary>
+    public static string PersistenceConversationNotSaved => Catalog.Get(nameof(PersistenceConversationNotSaved));
+
+    /// <summary>Hidden content not saved</summary>
+    public static string PersistenceHiddenNotSaved => Catalog.Get(nameof(PersistenceHiddenNotSaved));
+
+    /// <summary>Pin or unpin the AI agent panel</summary>
+    public static string PinAgentPanelName => Catalog.Get(nameof(PinAgentPanelName));
+
+    /// <summary>Another window</summary>
+    public static string PlaceAnotherWindow => Catalog.Get(nameof(PlaceAnotherWindow));
+
+    /// <summary>Panel</summary>
+    public static string PlacePanel => Catalog.Get(nameof(PlacePanel));
+
+    /// <summary>Panels</summary>
+    public static string PlacePanels => Catalog.Get(nameof(PlacePanels));
+
+    /// <summary>Tab</summary>
+    public static string PlaceTab => Catalog.Get(nameof(PlaceTab));
+
+    /// <summary>This window</summary>
+    public static string PlaceThisWindow => Catalog.Get(nameof(PlaceThisWindow));
+
+    /// <summary>Untitled panel</summary>
+    public static string PlaceUntitledPanel => Catalog.Get(nameof(PlaceUntitledPanel));
+
+    /// <summary>Window</summary>
+    public static string PlaceWindow => Catalog.Get(nameof(PlaceWindow));
+
+    /// <summary>App default: {permission}</summary>
+    public static string PolicyAppDefault(string permission) => Catalog.Format(nameof(PolicyAppDefault), MessageArgument.Of(permission));
+
+    /// <summary>{capability} · baseline {baseline} · run {run} · effective {effective}</summary>
+    public static string PolicyComparisonName(string capability, string baseline, string run, string effective) => Catalog.Format(nameof(PolicyComparisonName), MessageArgument.Of(capability), MessageArgument.Of(baseline), MessageArgument.Of(run), MessageArgument.Of(effective));
+
+    /// <summary>Baseline → run → effective · generation {generation}</summary>
+    public static string PolicyComparisonSummary(string generation) => Catalog.Format(nameof(PolicyComparisonSummary), MessageArgument.Of(generation));
+
+    /// <summary>Full access</summary>
+    public static string PolicyModeFullAccess => Catalog.Get(nameof(PolicyModeFullAccess));
+
+    /// <summary>{count, plural, =0 {Every permission matches the app default.} one {# permission differs from the app default, marked with a dot.} other {# permissions differ from the app default, marked with a dot.}}</summary>
+    public static string PolicyPermissionsDiffer(long count) => Catalog.Format(nameof(PolicyPermissionsDiffer), MessageArgument.Of(count));
+
+    /// <summary>Disabled · {name}</summary>
+    public static string PolicyProviderDisabled(string name) => Catalog.Format(nameof(PolicyProviderDisabled), MessageArgument.Of(name));
+
+    /// <summary>Unavailable · {id}</summary>
+    public static string PolicyProviderUnavailable(string id) => Catalog.Format(nameof(PolicyProviderUnavailable), MessageArgument.Of(id));
+
+    /// <summary>Permissions changed</summary>
+    public static string PolicyTransitionUpdated => Catalog.Get(nameof(PolicyTransitionUpdated));
+
+    /// <summary>Full access turned off</summary>
+    public static string PolicyTransitionYoloDisabled => Catalog.Get(nameof(PolicyTransitionYoloDisabled));
+
+    /// <summary>Full access turned on</summary>
+    public static string PolicyTransitionYoloEnabled => Catalog.Get(nameof(PolicyTransitionYoloEnabled));
+
+    /// <summary>Full access ended</summary>
+    public static string PolicyTransitionYoloExpired => Catalog.Get(nameof(PolicyTransitionYoloExpired));
+
+    /// <summary>Background</summary>
+    public static string PresenceBackground => Catalog.Get(nameof(PresenceBackground));
+
+    /// <summary>Focused</summary>
+    public static string PresenceFocused => Catalog.Get(nameof(PresenceFocused));
+
+    /// <summary>Visible</summary>
+    public static string PresenceVisible => Catalog.Get(nameof(PresenceVisible));
+
+    /// <summary>Local process information is available.</summary>
+    public static string ProcessAvailableNotice => Catalog.Get(nameof(ProcessAvailableNotice));
+
+    /// <summary>Process tools are disabled in this workspace.</summary>
+    public static string ProcessDisabledNotice => Catalog.Get(nameof(ProcessDisabledNotice));
+
+    /// <summary>AI agent progress · {message} · in progress</summary>
+    public static string ProgressNameInProgress(string message) => Catalog.Format(nameof(ProgressNameInProgress), MessageArgument.Of(message));
+
+    /// <summary>AI agent progress · {message} · {percent}</summary>
+    public static string ProgressNamePercent(string message, string percent) => Catalog.Format(nameof(ProgressNamePercent), MessageArgument.Of(message), MessageArgument.Of(percent));
+
+    /// <summary>AI agent prompt</summary>
+    public static string PromptBoxName => Catalog.Get(nameof(PromptBoxName));
+
+    /// <summary>Ask Asura…</summary>
+    public static string PromptPlaceholder => Catalog.Get(nameof(PromptPlaceholder));
+
+    /// <summary>Clear the failed run to write a new message</summary>
+    public static string PromptPlaceholderFailed => Catalog.Get(nameof(PromptPlaceholderFailed));
+
+    /// <summary>The AI provider denied access to this operation.</summary>
+    public static string ProviderAccessDenied => Catalog.Get(nameof(ProviderAccessDenied));
+
+    /// <summary>Add an API key below</summary>
+    public static string ProviderAddApiKeyBelow => Catalog.Get(nameof(ProviderAddApiKeyBelow));
+
+    /// <summary>Add a new API key below</summary>
+    public static string ProviderAddNewApiKeyBelow => Catalog.Get(nameof(ProviderAddNewApiKeyBelow));
+
+    /// <summary>Paste an API key</summary>
+    public static string ProviderApiKeyWatermark => Catalog.Get(nameof(ProviderApiKeyWatermark));
+
+    /// <summary>API key</summary>
+    public static string ProviderAuthApiKey => Catalog.Get(nameof(ProviderAuthApiKey));
+
+    /// <summary>Use an API key stored in {store}.</summary>
+    public static string ProviderAuthApiKeyDetail(string store) => Catalog.Format(nameof(ProviderAuthApiKeyDetail), MessageArgument.Of(store));
+
+    /// <summary>AWS credential chain</summary>
+    public static string ProviderAuthAws => Catalog.Get(nameof(ProviderAuthAws));
+
+    /// <summary>Typed configuration only; Bedrock requests fail closed until SigV4 is available.</summary>
+    public static string ProviderAuthAwsDetail => Catalog.Get(nameof(ProviderAuthAwsDetail));
+
+    /// <summary>Browser OAuth</summary>
+    public static string ProviderAuthBrowser => Catalog.Get(nameof(ProviderAuthBrowser));
+
+    /// <summary>Sign in through your browser. Asura keeps the session in {store}.</summary>
+    public static string ProviderAuthBrowserDetail(string store) => Catalog.Format(nameof(ProviderAuthBrowserDetail), MessageArgument.Of(store));
+
+    /// <summary>Device authorization</summary>
+    public static string ProviderAuthDevice => Catalog.Get(nameof(ProviderAuthDevice));
+
+    /// <summary>Enter a short code in the provider browser flow.</summary>
+    public static string ProviderAuthDeviceDetail => Catalog.Get(nameof(ProviderAuthDeviceDetail));
+
+    /// <summary>No authentication</summary>
+    public static string ProviderAuthNone => Catalog.Get(nameof(ProviderAuthNone));
+
+    /// <summary>Allowed only for exact loopback endpoints.</summary>
+    public static string ProviderAuthNoneDetail => Catalog.Get(nameof(ProviderAuthNoneDetail));
+
+    /// <summary>Authentication was canceled.</summary>
+    public static string ProviderAuthenticationCanceled => Catalog.Get(nameof(ProviderAuthenticationCanceled));
+
+    /// <summary>Authentication was denied.</summary>
+    public static string ProviderAuthenticationDenied => Catalog.Get(nameof(ProviderAuthenticationDenied));
+
+    /// <summary>Authentication failed.</summary>
+    public static string ProviderAuthenticationFailed => Catalog.Get(nameof(ProviderAuthenticationFailed));
+
+    /// <summary>This provider does not support the selected authentication flow.</summary>
+    public static string ProviderAuthenticationFlowUnsupported => Catalog.Get(nameof(ProviderAuthenticationFlowUnsupported));
+
+    /// <summary>Authentication</summary>
+    public static string ProviderAuthenticationLabel => Catalog.Get(nameof(ProviderAuthenticationLabel));
+
+    /// <summary>Choose how Asura authenticates this provider.</summary>
+    public static string ProviderAuthenticationPrompt => Catalog.Get(nameof(ProviderAuthenticationPrompt));
+
+    /// <summary>This provider is available.</summary>
+    public static string ProviderAvailable => Catalog.Get(nameof(ProviderAvailable));
+
+    /// <summary>Direct</summary>
+    public static string ProviderCategoryDirect => Catalog.Get(nameof(ProviderCategoryDirect));
+
+    /// <summary>Gateway</summary>
+    public static string ProviderCategoryGateway => Catalog.Get(nameof(ProviderCategoryGateway));
+
+    /// <summary>Local</summary>
+    public static string ProviderCategoryLocal => Catalog.Get(nameof(ProviderCategoryLocal));
+
+    /// <summary>The native agent is already processing a response.</summary>
+    public static string ProviderChatAlreadyRunning => Catalog.Get(nameof(ProviderChatAlreadyRunning));
+
+    /// <summary>Wait for the current response or cancel it.</summary>
+    public static string ProviderChatBusy => Catalog.Get(nameof(ProviderChatBusy));
+
+    /// <summary>Response canceled.</summary>
+    public static string ProviderChatCanceledStatus => Catalog.Get(nameof(ProviderChatCanceledStatus));
+
+    /// <summary>Canceling response…</summary>
+    public static string ProviderChatCancelingStatus => Catalog.Get(nameof(ProviderChatCancelingStatus));
+
+    /// <summary>Choose a provider to start a chat-only session.</summary>
+    public static string ProviderChatChooseProvider => Catalog.Get(nameof(ProviderChatChooseProvider));
+
+    /// <summary>Clear the current chat before switching providers.</summary>
+    public static string ProviderChatClearBeforeSwitching => Catalog.Get(nameof(ProviderChatClearBeforeSwitching));
+
+    /// <summary>The provider returned an invalid streaming response.</summary>
+    public static string ProviderChatInvalidStream => Catalog.Get(nameof(ProviderChatInvalidStream));
+
+    /// <summary>The response exceeded the native agent safety limits.</summary>
+    public static string ProviderChatLimitExceeded => Catalog.Get(nameof(ProviderChatLimitExceeded));
+
+    /// <summary>The native chat response could not be completed.</summary>
+    public static string ProviderChatNotCompleted => Catalog.Get(nameof(ProviderChatNotCompleted));
+
+    /// <summary>The prompt exceeds the chat input limit.</summary>
+    public static string ProviderChatPromptTooLarge => Catalog.Get(nameof(ProviderChatPromptTooLarge));
+
+    /// <summary>Ready · {name}</summary>
+    public static string ProviderChatReady(string name) => Catalog.Format(nameof(ProviderChatReady), MessageArgument.Of(name));
+
+    /// <summary>The provider request failed. Review its endpoint and credential.</summary>
+    public static string ProviderChatRequestFailed => Catalog.Get(nameof(ProviderChatRequestFailed));
+
+    /// <summary>The chat response was canceled.</summary>
+    public static string ProviderChatResponseCanceled => Catalog.Get(nameof(ProviderChatResponseCanceled));
+
+    /// <summary>The response completed.</summary>
+    public static string ProviderChatResponseCompleted => Catalog.Get(nameof(ProviderChatResponseCompleted));
+
+    /// <summary>Waiting for {name}…</summary>
+    public static string ProviderChatWaiting(string name) => Catalog.Format(nameof(ProviderChatWaiting), MessageArgument.Of(name));
+
+    /// <summary>Choose an authentication method.</summary>
+    public static string ProviderChooseAuthentication => Catalog.Get(nameof(ProviderChooseAuthentication));
+
+    /// <summary>Could not read the installed Codex version. Install Codex and make it available on PATH, then retry.</summary>
+    public static string ProviderCodexVersionUnavailable => Catalog.Get(nameof(ProviderCodexVersionUnavailable));
+
+    /// <summary>AI provider</summary>
+    public static string ProviderComboName => Catalog.Get(nameof(ProviderComboName));
+
+    /// <summary>{category} · Coming soon</summary>
+    public static string ProviderComingSoon(string category) => Catalog.Format(nameof(ProviderComingSoon), MessageArgument.Of(category));
+
+    /// <summary>Complete authentication in the browser.</summary>
+    public static string ProviderCompleteInBrowser => Catalog.Get(nameof(ProviderCompleteInBrowser));
+
+    /// <summary>The AI-provider configuration is invalid.</summary>
+    public static string ProviderConfigurationInvalid => Catalog.Get(nameof(ProviderConfigurationInvalid));
+
+    /// <summary>Configuration valid</summary>
+    public static string ProviderConfigurationValid => Catalog.Get(nameof(ProviderConfigurationValid));
+
+    /// <summary>Connect this provider before saving its OAuth authentication method.</summary>
+    public static string ProviderConnectBeforeSaving => Catalog.Get(nameof(ProviderConnectBeforeSaving));
+
+    /// <summary>Connect in Browser</summary>
+    public static string ProviderConnectInBrowser => Catalog.Get(nameof(ProviderConnectInBrowser));
+
+    /// <summary>Connect with Device Code</summary>
+    public static string ProviderConnectWithDeviceCode => Catalog.Get(nameof(ProviderConnectWithDeviceCode));
+
+    /// <summary>Provider connected</summary>
+    public static string ProviderConnected => Catalog.Get(nameof(ProviderConnected));
+
+    /// <summary>Connected to {name}. {count, plural, one {# model is available.} other {# models are available.}}</summary>
+    public static string ProviderConnectedModels(string name, long count) => Catalog.Format(nameof(ProviderConnectedModels), MessageArgument.Of(name), MessageArgument.Of(count));
+
+    /// <summary>The connection to the AI provider dropped before the response finished. Send the message again.</summary>
+    public static string ProviderConnectionDropped => Catalog.Get(nameof(ProviderConnectionDropped));
+
+    /// <summary>Credential</summary>
+    public static string ProviderCredentialLabel => Catalog.Get(nameof(ProviderCredentialLabel));
+
+    /// <summary>Missing · {reference}</summary>
+    public static string ProviderCredentialMissing(string reference) => Catalog.Format(nameof(ProviderCredentialMissing), MessageArgument.Of(reference));
+
+    /// <summary>Credential missing</summary>
+    public static string ProviderCredentialMissingStatus => Catalog.Get(nameof(ProviderCredentialMissingStatus));
+
+    /// <summary>The AI provider rejected its credential.</summary>
+    public static string ProviderCredentialRejected => Catalog.Get(nameof(ProviderCredentialRejected));
+
+    /// <summary>The AI-provider credential is unavailable.</summary>
+    public static string ProviderCredentialUnavailable => Catalog.Get(nameof(ProviderCredentialUnavailable));
+
+    /// <summary>Default model</summary>
+    public static string ProviderDefaultModelLabel => Catalog.Get(nameof(ProviderDefaultModelLabel));
+
+    /// <summary>The endpoint is reachable, but the configured default model was not returned.</summary>
+    public static string ProviderDefaultModelNotReturned => Catalog.Get(nameof(ProviderDefaultModelNotReturned));
+
+    /// <summary>Default model is required.</summary>
+    public static string ProviderDefaultModelRequired => Catalog.Get(nameof(ProviderDefaultModelRequired));
+
+    /// <summary>Run Test to discover models, or enter a model ID</summary>
+    public static string ProviderDefaultModelWatermark => Catalog.Get(nameof(ProviderDefaultModelWatermark));
+
+    /// <summary>The device code expired.</summary>
+    public static string ProviderDeviceCodeExpired => Catalog.Get(nameof(ProviderDeviceCodeExpired));
+
+    /// <summary>Device code</summary>
+    public static string ProviderDeviceCodeLabel => Catalog.Get(nameof(ProviderDeviceCodeLabel));
+
+    /// <summary>This provider is disabled.</summary>
+    public static string ProviderDisabledDetail => Catalog.Get(nameof(ProviderDisabledDetail));
+
+    /// <summary>Display order</summary>
+    public static string ProviderDisplayOrderLabel => Catalog.Get(nameof(ProviderDisplayOrderLabel));
+
+    /// <summary>Edit AI Provider</summary>
+    public static string ProviderEditTitle => Catalog.Get(nameof(ProviderEditTitle));
+
+    /// <summary>Tests load the provider's model list.</summary>
+    public static string ProviderEditorFooterHint => Catalog.Get(nameof(ProviderEditorFooterHint));
+
+    /// <summary>Enable this provider for future agent selection</summary>
+    public static string ProviderEnableCheckBox => Catalog.Get(nameof(ProviderEnableCheckBox));
+
+    /// <summary>The AI provider ended the response with an error and gave no reason. Send the message again.</summary>
+    public static string ProviderEndedWithoutReason => Catalog.Get(nameof(ProviderEndedWithoutReason));
+
+    /// <summary>Endpoint must be an absolute HTTP(S) URI.</summary>
+    public static string ProviderEndpointInvalid => Catalog.Get(nameof(ProviderEndpointInvalid));
+
+    /// <summary>API base endpoint</summary>
+    public static string ProviderEndpointLabel => Catalog.Get(nameof(ProviderEndpointLabel));
+
+    /// <summary>HTTPS is required except for an exact loopback endpoint. Redirects, embedded credentials, queries, and fragments are rejected.</summary>
+    public static string ProviderEndpointPolicy => Catalog.Get(nameof(ProviderEndpointPolicy));
+
+    /// <summary>OAuth request destinations are pinned to the provider's official endpoint.</summary>
+    public static string ProviderEndpointPolicyOAuth => Catalog.Get(nameof(ProviderEndpointPolicyOAuth));
+
+    /// <summary>Endpoint is required.</summary>
+    public static string ProviderEndpointRequired => Catalog.Get(nameof(ProviderEndpointRequired));
+
+    /// <summary>Enter an API key before storing it.</summary>
+    public static string ProviderEnterApiKeyFirst => Catalog.Get(nameof(ProviderEnterApiKeyFirst));
+
+    /// <summary>Enter the device code in the browser, then return here.</summary>
+    public static string ProviderEnterDeviceCode => Catalog.Get(nameof(ProviderEnterDeviceCode));
+
+    /// <summary>Provider</summary>
+    public static string ProviderFieldLabel => Catalog.Get(nameof(ProviderFieldLabel));
+
+    /// <summary>Interactive authentication is unavailable in this build.</summary>
+    public static string ProviderInteractiveUnavailableBuild => Catalog.Get(nameof(ProviderInteractiveUnavailableBuild));
+
+    /// <summary>The AI provider returned an unsupported or invalid response.</summary>
+    public static string ProviderInvalidResponse => Catalog.Get(nameof(ProviderInvalidResponse));
+
+    /// <summary>The API key is stored in {store} and selected for this provider.</summary>
+    public static string ProviderKeyStored(string store) => Catalog.Format(nameof(ProviderKeyStored), MessageArgument.Of(store));
+
+    /// <summary>Last discovered models</summary>
+    public static string ProviderLastModelsLabel => Catalog.Get(nameof(ProviderLastModelsLabel));
+
+    /// <summary>Asura can’t add more AI providers. Delete one you don’t use, then add the new one.</summary>
+    public static string ProviderLimitReached => Catalog.Get(nameof(ProviderLimitReached));
+
+    /// <summary>Loading the provider's model list…</summary>
+    public static string ProviderLoadingModels => Catalog.Get(nameof(ProviderLoadingModels));
+
+    /// <summary>The AI provider returned a response Asura couldn’t read ({site}).</summary>
+    public static string ProviderMalformedResponse(string site) => Catalog.Format(nameof(ProviderMalformedResponse), MessageArgument.Of(site));
+
+    /// <summary>Missing credential</summary>
+    public static string ProviderMissingCredential => Catalog.Get(nameof(ProviderMissingCredential));
+
+    /// <summary>The configured AI model is unavailable.</summary>
+    public static string ProviderModelUnavailable => Catalog.Get(nameof(ProviderModelUnavailable));
+
+    /// <summary>Models could not be loaded from this provider.</summary>
+    public static string ProviderModelsNotLoaded => Catalog.Get(nameof(ProviderModelsNotLoaded));
+
+    /// <summary>Provider name is required.</summary>
+    public static string ProviderNameRequired => Catalog.Get(nameof(ProviderNameRequired));
+
+    /// <summary>Production OpenAI</summary>
+    public static string ProviderNameWatermark => Catalog.Get(nameof(ProviderNameWatermark));
+
+    /// <summary>New API key</summary>
+    public static string ProviderNewApiKeyLabel => Catalog.Get(nameof(ProviderNewApiKeyLabel));
+
+    /// <summary>New provider API key</summary>
+    public static string ProviderNewApiKeyName => Catalog.Get(nameof(ProviderNewApiKeyName));
+
+    /// <summary>New AI Provider</summary>
+    public static string ProviderNewTitle => Catalog.Get(nameof(ProviderNewTitle));
+
+    /// <summary>Only an OpenAI-compatible provider running on this computer can work without authentication. Choose an authentication method.</summary>
+    public static string ProviderNoAuthenticationNotAllowed => Catalog.Get(nameof(ProviderNoAuthenticationNotAllowed));
+
+    /// <summary>The selected AI provider doesn't support image input.</summary>
+    public static string ProviderNoImageInput => Catalog.Get(nameof(ProviderNoImageInput));
+
+    /// <summary>That AI provider no longer exists.</summary>
+    public static string ProviderNoLongerExists => Catalog.Get(nameof(ProviderNoLongerExists));
+
+    /// <summary>Asura doesn't support this AI provider yet, so you can't save or test it.</summary>
+    public static string ProviderNotSupported => Catalog.Get(nameof(ProviderNotSupported));
+
+    /// <summary>OpenAI rejected the OAuth token exchange. Start authentication again.</summary>
+    public static string ProviderOAuthExchangeRejected => Catalog.Get(nameof(ProviderOAuthExchangeRejected));
+
+    /// <summary>OpenAI's OAuth token exchange is temporarily unavailable.</summary>
+    public static string ProviderOAuthExchangeUnavailable => Catalog.Get(nameof(ProviderOAuthExchangeUnavailable));
+
+    /// <summary>OpenAI's OAuth response included an invalid token expiry.</summary>
+    public static string ProviderOAuthInvalidExpiry => Catalog.Get(nameof(ProviderOAuthInvalidExpiry));
+
+    /// <summary>OpenAI returned an invalid OAuth token response.</summary>
+    public static string ProviderOAuthInvalidResponse => Catalog.Get(nameof(ProviderOAuthInvalidResponse));
+
+    /// <summary>OpenAI's OAuth response didn't include a valid access token.</summary>
+    public static string ProviderOAuthMissingAccessToken => Catalog.Get(nameof(ProviderOAuthMissingAccessToken));
+
+    /// <summary>OpenAI's OAuth response didn't include a refresh token.</summary>
+    public static string ProviderOAuthMissingRefreshToken => Catalog.Get(nameof(ProviderOAuthMissingRefreshToken));
+
+    /// <summary>Authentication complete. Return to Asura.</summary>
+    public static string ProviderOAuthPageComplete => Catalog.Get(nameof(ProviderOAuthPageComplete));
+
+    /// <summary>{reason} Return to Asura.</summary>
+    public static string ProviderOAuthPageFailed(string reason) => Catalog.Format(nameof(ProviderOAuthPageFailed), MessageArgument.Of(reason));
+
+    /// <summary>OpenAI's OAuth response did not include a valid access token.</summary>
+    public static string ProviderOAuthResponseMissingAccessToken => Catalog.Get(nameof(ProviderOAuthResponseMissingAccessToken));
+
+    /// <summary>OpenAI's OAuth response did not include a refresh token.</summary>
+    public static string ProviderOAuthResponseMissingRefreshToken => Catalog.Get(nameof(ProviderOAuthResponseMissingRefreshToken));
+
+    /// <summary>The OAuth session is stored in {store}.</summary>
+    public static string ProviderOAuthSessionStored(string store) => Catalog.Format(nameof(ProviderOAuthSessionStored), MessageArgument.Of(store));
+
+    /// <summary>Asura couldn't store the OAuth session in {store}. Check that it is unlocked, then try again.</summary>
+    public static string ProviderOAuthStoreFailed(string store) => Catalog.Format(nameof(ProviderOAuthStoreFailed), MessageArgument.Of(store));
+
+    /// <summary>This AI-provider profile is disabled and will not be selected.</summary>
+    public static string ProviderProfileDisabledNotSelected => Catalog.Get(nameof(ProviderProfileDisabledNotSelected));
+
+    /// <summary>This AI-provider protocol is not implemented and will not be selected.</summary>
+    public static string ProviderProtocolNotImplemented => Catalog.Get(nameof(ProviderProtocolNotImplemented));
+
+    /// <summary>The AI-provider account has no available quota.</summary>
+    public static string ProviderQuotaExceeded => Catalog.Get(nameof(ProviderQuotaExceeded));
+
+    /// <summary>The AI provider temporarily rate-limited the request.</summary>
+    public static string ProviderRateLimited => Catalog.Get(nameof(ProviderRateLimited));
+
+    /// <summary>Ready.</summary>
+    public static string ProviderReadyDetail => Catalog.Get(nameof(ProviderReadyDetail));
+
+    /// <summary>Ready to start interactive authentication.</summary>
+    public static string ProviderReadyToAuthenticate => Catalog.Get(nameof(ProviderReadyToAuthenticate));
+
+    /// <summary>The AI provider rejected the request ({code}).</summary>
+    public static string ProviderRejectedWithCode(string code) => Catalog.Format(nameof(ProviderRejectedWithCode), MessageArgument.Of(code));
+
+    /// <summary>The AI-provider request was canceled.</summary>
+    public static string ProviderRequestCanceled => Catalog.Get(nameof(ProviderRequestCanceled));
+
+    /// <summary>The AI provider rejected the request.</summary>
+    public static string ProviderRequestRejected => Catalog.Get(nameof(ProviderRequestRejected));
+
+    /// <summary>The AI-provider request timed out.</summary>
+    public static string ProviderRequestTimedOut => Catalog.Get(nameof(ProviderRequestTimedOut));
+
+    /// <summary>The conversation and attachments are too large to send. Start a new chat or use smaller attachments.</summary>
+    public static string ProviderRequestTooLarge => Catalog.Get(nameof(ProviderRequestTooLarge));
+
+    /// <summary>The AI-provider response exceeded its safety limit.</summary>
+    public static string ProviderResponseTooLarge => Catalog.Get(nameof(ProviderResponseTooLarge));
+
+    /// <summary>Save Provider</summary>
+    public static string ProviderSaveButton => Catalog.Get(nameof(ProviderSaveButton));
+
+    /// <summary>Asura can't save the provider with these settings. Check each value, then try again.</summary>
+    public static string ProviderSaveRefused => Catalog.Get(nameof(ProviderSaveRefused));
+
+    /// <summary>API key</summary>
+    public static string ProviderSecretKindApiKey => Catalog.Get(nameof(ProviderSecretKindApiKey));
+
+    /// <summary>The selected AI-provider profile is unavailable.</summary>
+    public static string ProviderSelectedProfileUnavailable => Catalog.Get(nameof(ProviderSelectedProfileUnavailable));
+
+    /// <summary>Couldn’t open the sign-in page. Try again.</summary>
+    public static string ProviderSignInPageFailed => Catalog.Get(nameof(ProviderSignInPageFailed));
+
+    /// <summary>Connected. The sign-in session is stored in {store}.</summary>
+    public static string ProviderSignInSessionStored(string store) => Catalog.Format(nameof(ProviderSignInSessionStored), MessageArgument.Of(store));
+
+    /// <summary>Asura couldn't start signing in. Try again.</summary>
+    public static string ProviderSignInStartFailed => Catalog.Get(nameof(ProviderSignInStartFailed));
+
+    /// <summary>Starting authentication…</summary>
+    public static string ProviderStartingAuthentication => Catalog.Get(nameof(ProviderStartingAuthentication));
+
+    /// <summary>Store API Key</summary>
+    public static string ProviderStoreApiKeyButton => Catalog.Get(nameof(ProviderStoreApiKeyButton));
+
+    /// <summary>Store the API key in {store}</summary>
+    public static string ProviderStoreApiKeyName(string store) => Catalog.Format(nameof(ProviderStoreApiKeyName), MessageArgument.Of(store));
+
+    /// <summary>Store, Test, or Save writes the entered key to {store} and selects it here. A stored key stays in {store} if you cancel; existing keys are not overwritten.</summary>
+    public static string ProviderStoreApiKeyNote(string store) => Catalog.Format(nameof(ProviderStoreApiKeyNote), MessageArgument.Of(store));
+
+    /// <summary>Store the entered API key before saving the provider.</summary>
+    public static string ProviderStoreKeyBeforeSaving => Catalog.Get(nameof(ProviderStoreKeyBeforeSaving));
+
+    /// <summary>Store the API key in {store} before testing.</summary>
+    public static string ProviderStoreKeyBeforeTesting(string store) => Catalog.Format(nameof(ProviderStoreKeyBeforeTesting), MessageArgument.Of(store));
+
+    /// <summary>Storing the API key was canceled.</summary>
+    public static string ProviderStoreKeyCanceled => Catalog.Get(nameof(ProviderStoreKeyCanceled));
+
+    /// <summary>Asura couldn't store the API key. Enter a provider name and key, then try again.</summary>
+    public static string ProviderStoreKeyFailed => Catalog.Get(nameof(ProviderStoreKeyFailed));
+
+    /// <summary>Asura couldn't store the API key. Check that {store} is unlocked, then try again.</summary>
+    public static string ProviderStoreKeyFailedLocked(string store) => Catalog.Format(nameof(ProviderStoreKeyFailedLocked), MessageArgument.Of(store));
+
+    /// <summary>Test</summary>
+    public static string ProviderTestButton => Catalog.Get(nameof(ProviderTestButton));
+
+    /// <summary>The provider test was canceled.</summary>
+    public static string ProviderTestCanceledDetail => Catalog.Get(nameof(ProviderTestCanceledDetail));
+
+    /// <summary>Test canceled</summary>
+    public static string ProviderTestCanceledStatus => Catalog.Get(nameof(ProviderTestCanceledStatus));
+
+    /// <summary>Asura can't test the provider with these settings. Check the endpoint and authentication, then test again.</summary>
+    public static string ProviderTestCannotStart => Catalog.Get(nameof(ProviderTestCannotStart));
+
+    /// <summary>Tests use the saved credential to load the provider's model list.</summary>
+    public static string ProviderTestDetailInitial => Catalog.Get(nameof(ProviderTestDetailInitial));
+
+    /// <summary>Test failed</summary>
+    public static string ProviderTestFailed => Catalog.Get(nameof(ProviderTestFailed));
+
+    /// <summary>Asura couldn't finish testing the AI provider. Try again.</summary>
+    public static string ProviderTestUnfinished => Catalog.Get(nameof(ProviderTestUnfinished));
+
+    /// <summary>Testing provider</summary>
+    public static string ProviderTesting => Catalog.Get(nameof(ProviderTesting));
+
+    /// <summary>The AI provider is unavailable.</summary>
+    public static string ProviderUnavailable => Catalog.Get(nameof(ProviderUnavailable));
+
+    /// <summary>Provider unavailable</summary>
+    public static string ProviderUnavailableName => Catalog.Get(nameof(ProviderUnavailableName));
+
+    /// <summary>The AI provider is unavailable. Choose an enabled provider in the model picker, then send again.</summary>
+    public static string ProviderUnavailableSend => Catalog.Get(nameof(ProviderUnavailableSend));
+
+    /// <summary>Provider unavailable</summary>
+    public static string ProviderUnavailableStatus => Catalog.Get(nameof(ProviderUnavailableStatus));
+
+    /// <summary>The AI provider is unavailable ({code}). Send the message again.</summary>
+    public static string ProviderUnavailableWithCode(string code) => Catalog.Format(nameof(ProviderUnavailableWithCode), MessageArgument.Of(code));
+
+    /// <summary>Asura couldn't reach the AI provider. Check the network connection, then send again.</summary>
+    public static string ProviderUnreachable => Catalog.Get(nameof(ProviderUnreachable));
+
+    /// <summary>{kind, select, output {The AI provider sent a kind of output Asura can’t read yet (“{identifier}”). Update Asura, or choose another model.} stop {The AI provider sent a reason for stopping early Asura can’t read yet (“{identifier}”). Update Asura, or choose another model.} other {The AI provider sent a response Asura can’t read yet (“{identifier}”). Update Asura, or choose another model.}}</summary>
+    public static string ProviderUnsupportedResponsePart(string kind, string identifier) => Catalog.Format(nameof(ProviderUnsupportedResponsePart), MessageArgument.Of(kind), MessageArgument.Of(identifier));
+
+    /// <summary>Uses the {protocol}.</summary>
+    public static string ProviderUsesProtocol(string protocol) => Catalog.Format(nameof(ProviderUsesProtocol), MessageArgument.Of(protocol));
+
+    /// <summary>AI providers aren’t available in this version of Asura.</summary>
+    public static string ProvidersUnavailable => Catalog.Get(nameof(ProvidersUnavailable));
+
+    /// <summary>Thought</summary>
+    public static string ProvisionalThought => Catalog.Get(nameof(ProvisionalThought));
+
+    /// <summary>Answer the AI agent question</summary>
+    public static string QuestionAnswerBoxName => Catalog.Get(nameof(QuestionAnswerBoxName));
+
+    /// <summary>Enter a printable single-line answer without passwords, tokens, private keys, or other credentials.</summary>
+    public static string QuestionAnswerInvalid => Catalog.Get(nameof(QuestionAnswerInvalid));
+
+    /// <summary>Your answer</summary>
+    public static string QuestionAnswerLabel => Catalog.Get(nameof(QuestionAnswerLabel));
+
+    /// <summary>Input needed</summary>
+    public static string QuestionCardHeading => Catalog.Get(nameof(QuestionCardHeading));
+
+    /// <summary>AI agent question · {question} · expires {time}</summary>
+    public static string QuestionCardName(string question, string time) => Catalog.Format(nameof(QuestionCardName), MessageArgument.Of(question), MessageArgument.Of(time));
+
+    /// <summary>Expires · {time}</summary>
+    public static string QuestionExpires(string time) => Catalog.Format(nameof(QuestionExpires), MessageArgument.Of(time));
+
+    /// <summary>Question</summary>
+    public static string QuestionLabel => Catalog.Get(nameof(QuestionLabel));
+
+    /// <summary>Send Answer</summary>
+    public static string QuestionSendButton => Catalog.Get(nameof(QuestionSendButton));
+
+    /// <summary>Send answer to the AI agent</summary>
+    public static string QuestionSendName => Catalog.Get(nameof(QuestionSendName));
+
+    /// <summary>Skip</summary>
+    public static string QuestionSkipButton => Catalog.Get(nameof(QuestionSkipButton));
+
+    /// <summary>Continue without answering</summary>
+    public static string QuestionSkipHelp => Catalog.Get(nameof(QuestionSkipHelp));
+
+    /// <summary>Skip the AI agent question</summary>
+    public static string QuestionSkipName => Catalog.Get(nameof(QuestionSkipName));
+
+    /// <summary>Lock message secrets and turn off Send raw secrets to queue, or wait for the agent to finish before sending.</summary>
+    public static string QueueBlockedBySecrets => Catalog.Get(nameof(QueueBlockedBySecrets));
+
+    /// <summary>Queue Message</summary>
+    public static string QueueMessageButton => Catalog.Get(nameof(QueueMessageButton));
+
+    /// <summary>Queue a message for the AI agent</summary>
+    public static string QueueMessageName => Catalog.Get(nameof(QueueMessageName));
+
+    /// <summary>{count, plural, one {# follow-up queued} other {# follow-ups queued}}</summary>
+    public static string QueuedFollowUps(long count) => Catalog.Format(nameof(QueuedFollowUps), MessageArgument.Of(count));
+
+    /// <summary>Delete queued agent message</summary>
+    public static string QueuedMessageDeleteName => Catalog.Get(nameof(QueuedMessageDeleteName));
+
+    /// <summary>Delete queued message</summary>
+    public static string QueuedMessageDeleteTooltip => Catalog.Get(nameof(QueuedMessageDeleteTooltip));
+
+    /// <summary>Drag queued agent message to reorder</summary>
+    public static string QueuedMessageDragName => Catalog.Get(nameof(QueuedMessageDragName));
+
+    /// <summary>Drag to reorder</summary>
+    public static string QueuedMessageDragTooltip => Catalog.Get(nameof(QueuedMessageDragTooltip));
+
+    /// <summary>Edit Message</summary>
+    public static string QueuedMessageEditMenu => Catalog.Get(nameof(QueuedMessageEditMenu));
+
+    /// <summary>Edit queued agent message</summary>
+    public static string QueuedMessageEditName => Catalog.Get(nameof(QueuedMessageEditName));
+
+    /// <summary>Queued agent message options</summary>
+    public static string QueuedMessageOptionsName => Catalog.Get(nameof(QueuedMessageOptionsName));
+
+    /// <summary>Queued message options</summary>
+    public static string QueuedMessageOptionsTooltip => Catalog.Get(nameof(QueuedMessageOptionsTooltip));
+
+    /// <summary>Send this queued message at the next safe boundary</summary>
+    public static string QueuedMessageSendNextName => Catalog.Get(nameof(QueuedMessageSendNextName));
+
+    /// <summary>Next</summary>
+    public static string QueuedNextLabel => Catalog.Get(nameof(QueuedNextLabel));
+
+    /// <summary>Steer</summary>
+    public static string QueuedSteerLabel => Catalog.Get(nameof(QueuedSteerLabel));
+
+    /// <summary>Reasoned · {effort}</summary>
+    public static string ReasonedEffort(string effort) => Catalog.Format(nameof(ReasonedEffort), MessageArgument.Of(effort));
+
+    /// <summary>Reasoned · {tokens} tokens</summary>
+    public static string ReasonedTokens(string tokens) => Catalog.Format(nameof(ReasonedTokens), MessageArgument.Of(tokens));
+
+    /// <summary>Automatic</summary>
+    public static string ReasoningEffortAutomatic => Catalog.Get(nameof(ReasoningEffortAutomatic));
+
+    /// <summary>Extra high</summary>
+    public static string ReasoningEffortExtraHigh => Catalog.Get(nameof(ReasoningEffortExtraHigh));
+
+    /// <summary>High</summary>
+    public static string ReasoningEffortHigh => Catalog.Get(nameof(ReasoningEffortHigh));
+
+    /// <summary>Low</summary>
+    public static string ReasoningEffortLow => Catalog.Get(nameof(ReasoningEffortLow));
+
+    /// <summary>Max</summary>
+    public static string ReasoningEffortMax => Catalog.Get(nameof(ReasoningEffortMax));
+
+    /// <summary>Medium</summary>
+    public static string ReasoningEffortMedium => Catalog.Get(nameof(ReasoningEffortMedium));
+
+    /// <summary>Minimal</summary>
+    public static string ReasoningEffortMinimal => Catalog.Get(nameof(ReasoningEffortMinimal));
+
+    /// <summary>AI reasoning effort</summary>
+    public static string ReasoningEffortName => Catalog.Get(nameof(ReasoningEffortName));
+
+    /// <summary>Extra High</summary>
+    public static string ReasoningEffortOptionExtraHigh => Catalog.Get(nameof(ReasoningEffortOptionExtraHigh));
+
+    /// <summary>Reasoning effort</summary>
+    public static string ReasoningEffortTooltip => Catalog.Get(nameof(ReasoningEffortTooltip));
+
+    /// <summary>Reasoning in progress</summary>
+    public static string ReasoningInProgressName => Catalog.Get(nameof(ReasoningInProgressName));
+
+    /// <summary>AI reasoning summary in progress</summary>
+    public static string ReasoningInProgressSummaryName => Catalog.Get(nameof(ReasoningInProgressSummaryName));
+
+    /// <summary>Show or hide reasoning in progress</summary>
+    public static string ReasoningInProgressToggleName => Catalog.Get(nameof(ReasoningInProgressToggleName));
+
+    /// <summary>Reasoning off</summary>
+    public static string ReasoningOff => Catalog.Get(nameof(ReasoningOff));
+
+    /// <summary>{effort, select, automatic {Automatic reasoning requested} minimal {Minimal reasoning requested} low {Low reasoning requested} medium {Medium reasoning requested} high {High reasoning requested} extraHigh {Extra high reasoning requested} max {Max reasoning requested} other {Reasoning requested}}</summary>
+    public static string ReasoningRequested(string effort) => Catalog.Format(nameof(ReasoningRequested), MessageArgument.Of(effort));
+
+    /// <summary>{effort, select, automatic {Automatic reasoning requested} minimal {Minimal reasoning requested} low {Low reasoning requested} medium {Medium reasoning requested} high {High reasoning requested} extraHigh {Extra high reasoning requested} max {Max reasoning requested} other {Reasoning requested}} · provider reported {tokens} reasoning tokens</summary>
+    public static string ReasoningRequestedReported(string effort, string tokens) => Catalog.Format(nameof(ReasoningRequestedReported), MessageArgument.Of(effort), MessageArgument.Of(tokens));
+
+    /// <summary>Reasoning status</summary>
+    public static string ReasoningStatusName => Catalog.Get(nameof(ReasoningStatusName));
+
+    /// <summary>AI reasoning summary</summary>
+    public static string ReasoningSummaryName => Catalog.Get(nameof(ReasoningSummaryName));
+
+    /// <summary>Show or hide AI reasoning summary</summary>
+    public static string ReasoningSummaryToggleName => Catalog.Get(nameof(ReasoningSummaryToggleName));
+
+    /// <summary>Reasoning</summary>
+    public static string ReasoningTitle => Catalog.Get(nameof(ReasoningTitle));
+
+    /// <summary>Refresh models from provider</summary>
+    public static string RefreshModelsTooltip => Catalog.Get(nameof(RefreshModelsTooltip));
+
+    /// <summary>Remove attached file {file}</summary>
+    public static string RemoveAttachedFileName(string file) => Catalog.Format(nameof(RemoveAttachedFileName), MessageArgument.Of(file));
+
+    /// <summary>Remove attached image {file}</summary>
+    public static string RemoveAttachedImageName(string file) => Catalog.Format(nameof(RemoveAttachedImageName), MessageArgument.Of(file));
+
+    /// <summary>Remove file</summary>
+    public static string RemoveFileTooltip => Catalog.Get(nameof(RemoveFileTooltip));
+
+    /// <summary>Remove image</summary>
+    public static string RemoveImageTooltip => Catalog.Get(nameof(RemoveImageTooltip));
+
+    /// <summary>Resize the floating agent panel height</summary>
+    public static string ResizeFloatingPanelHeightName => Catalog.Get(nameof(ResizeFloatingPanelHeightName));
+
+    /// <summary>Resize height</summary>
+    public static string ResizePanelHeightTooltip => Catalog.Get(nameof(ResizePanelHeightTooltip));
+
+    /// <summary>Resize the agent panel</summary>
+    public static string ResizePanelName => Catalog.Get(nameof(ResizePanelName));
+
+    /// <summary>Resize</summary>
+    public static string ResizePanelTooltip => Catalog.Get(nameof(ResizePanelTooltip));
+
+    /// <summary>AI response in progress</summary>
+    public static string ResponseInProgressName => Catalog.Get(nameof(ResponseInProgressName));
+
     /// <summary>{count, plural, one {# result} other {# results}}</summary>
     public static string ResultCount(long count) => Catalog.Format(nameof(ResultCount), MessageArgument.Of(count));
+
+    /// <summary>Reveal hidden content {reference}</summary>
+    public static string RevealHiddenContentName(string reference) => Catalog.Format(nameof(RevealHiddenContentName), MessageArgument.Of(reference));
+
+    /// <summary>Can delete data</summary>
+    public static string RiskDestructive => Catalog.Get(nameof(RiskDestructive));
+
+    /// <summary>Makes changes</summary>
+    public static string RiskMutation => Catalog.Get(nameof(RiskMutation));
+
+    /// <summary>Read only</summary>
+    public static string RiskObservation => Catalog.Get(nameof(RiskObservation));
+
+    /// <summary>Needs elevated access</summary>
+    public static string RiskPrivileged => Catalog.Get(nameof(RiskPrivileged));
+
+    /// <summary>Routine</summary>
+    public static string RiskRoutine => Catalog.Get(nameof(RiskRoutine));
+
+    /// <summary>The exact action was approved once.</summary>
+    public static string RuntimeActionApprovedOnce => Catalog.Get(nameof(RuntimeActionApprovedOnce));
+
+    /// <summary>The exact action was denied.</summary>
+    public static string RuntimeActionDenied => Catalog.Get(nameof(RuntimeActionDenied));
+
+    /// <summary>Action denied; returning that result to the provider…</summary>
+    public static string RuntimeActionDeniedReturning => Catalog.Get(nameof(RuntimeActionDeniedReturning));
+
+    /// <summary>The action still requires approval.</summary>
+    public static string RuntimeActionStillNeedsApproval => Catalog.Get(nameof(RuntimeActionStillNeedsApproval));
+
+    /// <summary>The agent run is already being cleared.</summary>
+    public static string RuntimeAlreadyClearing => Catalog.Get(nameof(RuntimeAlreadyClearing));
+
+    /// <summary>The answer was accepted; the agent is continuing.</summary>
+    public static string RuntimeAnswerAccepted => Catalog.Get(nameof(RuntimeAnswerAccepted));
+
+    /// <summary>Answer accepted; checking the run target…</summary>
+    public static string RuntimeAnswerAcceptedChecking => Catalog.Get(nameof(RuntimeAnswerAcceptedChecking));
+
+    /// <summary>Answer accepted; returning it to the provider…</summary>
+    public static string RuntimeAnswerAcceptedReturning => Catalog.Get(nameof(RuntimeAnswerAcceptedReturning));
+
+    /// <summary>Applying queued steering…</summary>
+    public static string RuntimeApplyingQueuedSteering => Catalog.Get(nameof(RuntimeApplyingQueuedSteering));
+
+    /// <summary>Applying steering…</summary>
+    public static string RuntimeApplyingSteering => Catalog.Get(nameof(RuntimeApplyingSteering));
+
+    /// <summary>Approval accepted; preparing the exact action…</summary>
+    public static string RuntimeApprovalAcceptedPreparing => Catalog.Get(nameof(RuntimeApprovalAcceptedPreparing));
+
+    /// <summary>The approval decision was canceled.</summary>
+    public static string RuntimeApprovalCanceled => Catalog.Get(nameof(RuntimeApprovalCanceled));
+
+    /// <summary>The approval could not be applied.</summary>
+    public static string RuntimeApprovalCouldNotApply => Catalog.Get(nameof(RuntimeApprovalCouldNotApply));
+
+    /// <summary>Approval expired; preparing a fresh request…</summary>
+    public static string RuntimeApprovalExpiredPreparing => Catalog.Get(nameof(RuntimeApprovalExpiredPreparing));
+
+    /// <summary>An approval decision is already being applied.</summary>
+    public static string RuntimeApprovalInProgress => Catalog.Get(nameof(RuntimeApprovalInProgress));
+
+    /// <summary>The approval mode change could not be confirmed. Retry.</summary>
+    public static string RuntimeApprovalModeRetry => Catalog.Get(nameof(RuntimeApprovalModeRetry));
+
+    /// <summary>Approval could not be applied.</summary>
+    public static string RuntimeApprovalNotApplied => Catalog.Get(nameof(RuntimeApprovalNotApplied));
+
+    /// <summary>That approval is no longer pending.</summary>
+    public static string RuntimeApprovalNotPending => Catalog.Get(nameof(RuntimeApprovalNotPending));
+
+    /// <summary>The approval service is temporarily unavailable.</summary>
+    public static string RuntimeApprovalServiceUnavailable => Catalog.Get(nameof(RuntimeApprovalServiceUnavailable));
+
+    /// <summary>The action may have completed, but its audit outcome is unresolved. The run was quarantined and must be cleared before reuse.</summary>
+    public static string RuntimeAuditOutcomeUnresolved => Catalog.Get(nameof(RuntimeAuditOutcomeUnresolved));
+
+    /// <summary>Cancellation was already requested for this agent action.</summary>
+    public static string RuntimeCancelAlreadyRequested => Catalog.Get(nameof(RuntimeCancelAlreadyRequested));
+
+    /// <summary>Cancellation was requested for this agent action.</summary>
+    public static string RuntimeCancelRequested => Catalog.Get(nameof(RuntimeCancelRequested));
+
+    /// <summary>Canceling this action…</summary>
+    public static string RuntimeCancelingAction => Catalog.Get(nameof(RuntimeCancelingAction));
+
+    /// <summary>Allowed for this run. Each action still asks first. Continuing…</summary>
+    public static string RuntimeCapabilityAllowedContinuing => Catalog.Get(nameof(RuntimeCapabilityAllowedContinuing));
+
+    /// <summary>Artifact transfers</summary>
+    public static string RuntimeCapabilityArtifactTransfer => Catalog.Get(nameof(RuntimeCapabilityArtifactTransfer));
+
+    /// <summary>The capability now uses ordinary per-action approval for this run.</summary>
+    public static string RuntimeCapabilityAskGranted => Catalog.Get(nameof(RuntimeCapabilityAskGranted));
+
+    /// <summary>The capability request audit could not be persisted.</summary>
+    public static string RuntimeCapabilityAuditNotPersisted => Catalog.Get(nameof(RuntimeCapabilityAuditNotPersisted));
+
+    /// <summary>The capability decision audit could not be confirmed.</summary>
+    public static string RuntimeCapabilityAuditUnconfirmed => Catalog.Get(nameof(RuntimeCapabilityAuditUnconfirmed));
+
+    /// <summary>Database reading</summary>
+    public static string RuntimeCapabilityDatabaseRead => Catalog.Get(nameof(RuntimeCapabilityDatabaseRead));
+
+    /// <summary>Database changes</summary>
+    public static string RuntimeCapabilityDatabaseWrite => Catalog.Get(nameof(RuntimeCapabilityDatabaseWrite));
+
+    /// <summary>Capability decision accepted; checking the run target and policy…</summary>
+    public static string RuntimeCapabilityDecisionChecking => Catalog.Get(nameof(RuntimeCapabilityDecisionChecking));
+
+    /// <summary>The run target changed; the capability decision was discarded.</summary>
+    public static string RuntimeCapabilityDecisionDiscarded => Catalog.Get(nameof(RuntimeCapabilityDecisionDiscarded));
+
+    /// <summary>A decision for that capability request is already being applied.</summary>
+    public static string RuntimeCapabilityDecisionInProgress => Catalog.Get(nameof(RuntimeCapabilityDecisionInProgress));
+
+    /// <summary>Docker control</summary>
+    public static string RuntimeCapabilityDocker => Catalog.Get(nameof(RuntimeCapabilityDocker));
+
+    /// <summary>Docker inspection</summary>
+    public static string RuntimeCapabilityDockerData => Catalog.Get(nameof(RuntimeCapabilityDockerData));
+
+    /// <summary>File changes</summary>
+    public static string RuntimeCapabilityEditFiles => Catalog.Get(nameof(RuntimeCapabilityEditFiles));
+
+    /// <summary>That capability request expired before the decision was accepted.</summary>
+    public static string RuntimeCapabilityExpiredBeforeDecision => Catalog.Get(nameof(RuntimeCapabilityExpiredBeforeDecision));
+
+    /// <summary>Capability request expired; returning that result to the provider…</summary>
+    public static string RuntimeCapabilityExpiredReturning => Catalog.Get(nameof(RuntimeCapabilityExpiredReturning));
+
+    /// <summary>Git changes</summary>
+    public static string RuntimeCapabilityGit => Catalog.Get(nameof(RuntimeCapabilityGit));
+
+    /// <summary>Capability kept off; continuing the provider turn…</summary>
+    public static string RuntimeCapabilityKeptOffContinuing => Catalog.Get(nameof(RuntimeCapabilityKeptOffContinuing));
+
+    /// <summary>Capability kept off; returning that result to the provider…</summary>
+    public static string RuntimeCapabilityKeptOffReturning => Catalog.Get(nameof(RuntimeCapabilityKeptOffReturning));
+
+    /// <summary>That capability is no longer available for this run.</summary>
+    public static string RuntimeCapabilityNoLongerAvailable => Catalog.Get(nameof(RuntimeCapabilityNoLongerAvailable));
+
+    /// <summary>The run policy changed before the decision could be applied.</summary>
+    public static string RuntimeCapabilityPolicyChanged => Catalog.Get(nameof(RuntimeCapabilityPolicyChanged));
+
+    /// <summary>The run policy changed; the capability decision was discarded.</summary>
+    public static string RuntimeCapabilityPolicyChangedDiscarded => Catalog.Get(nameof(RuntimeCapabilityPolicyChangedDiscarded));
+
+    /// <summary>Process inspection</summary>
+    public static string RuntimeCapabilityProcessData => Catalog.Get(nameof(RuntimeCapabilityProcessData));
+
+    /// <summary>The capability policy update failed closed. The run was quarantined and its authority was revoked.</summary>
+    public static string RuntimeCapabilityQuarantined => Catalog.Get(nameof(RuntimeCapabilityQuarantined));
+
+    /// <summary>The capability policy update failed closed. Clear the quarantined run before continuing.</summary>
+    public static string RuntimeCapabilityQuarantinedClear => Catalog.Get(nameof(RuntimeCapabilityQuarantinedClear));
+
+    /// <summary>File reading</summary>
+    public static string RuntimeCapabilityReadFiles => Catalog.Get(nameof(RuntimeCapabilityReadFiles));
+
+    /// <summary>The capability remains off.</summary>
+    public static string RuntimeCapabilityRemainsOff => Catalog.Get(nameof(RuntimeCapabilityRemainsOff));
+
+    /// <summary>The capability request was canceled.</summary>
+    public static string RuntimeCapabilityRequestCanceled => Catalog.Get(nameof(RuntimeCapabilityRequestCanceled));
+
+    /// <summary>That capability request expired.</summary>
+    public static string RuntimeCapabilityRequestExpired => Catalog.Get(nameof(RuntimeCapabilityRequestExpired));
+
+    /// <summary>That capability request is no longer pending.</summary>
+    public static string RuntimeCapabilityRequestNotPending => Catalog.Get(nameof(RuntimeCapabilityRequestNotPending));
+
+    /// <summary>Terminal commands</summary>
+    public static string RuntimeCapabilityRunCommands => Catalog.Get(nameof(RuntimeCapabilityRunCommands));
+
+    /// <summary>Workspace search</summary>
+    public static string RuntimeCapabilitySearch => Catalog.Get(nameof(RuntimeCapabilitySearch));
+
+    /// <summary>Capability set to Ask for this run; later actions still require approval.</summary>
+    public static string RuntimeCapabilitySetToAsk => Catalog.Get(nameof(RuntimeCapabilitySetToAsk));
+
+    /// <summary>System statistics</summary>
+    public static string RuntimeCapabilitySystemData => Catalog.Get(nameof(RuntimeCapabilitySystemData));
+
+    /// <summary>The run target changed before the decision could be applied.</summary>
+    public static string RuntimeCapabilityTargetChanged => Catalog.Get(nameof(RuntimeCapabilityTargetChanged));
+
+    /// <summary>Terminal reading</summary>
+    public static string RuntimeCapabilityTerminalRead => Catalog.Get(nameof(RuntimeCapabilityTerminalRead));
+
+    /// <summary>The capability is no longer available; the decision was discarded.</summary>
+    public static string RuntimeCapabilityUnavailableDiscarded => Catalog.Get(nameof(RuntimeCapabilityUnavailableDiscarded));
+
+    /// <summary>The capability update failed closed; the run was stopped.</summary>
+    public static string RuntimeCapabilityUpdateFailedClosed => Catalog.Get(nameof(RuntimeCapabilityUpdateFailedClosed));
+
+    /// <summary>The capability policy update could not be confirmed.</summary>
+    public static string RuntimeCapabilityUpdateUnconfirmed => Catalog.Get(nameof(RuntimeCapabilityUpdateUnconfirmed));
+
+    /// <summary>Web access</summary>
+    public static string RuntimeCapabilityWebFetch => Catalog.Get(nameof(RuntimeCapabilityWebFetch));
+
+    /// <summary>Choose an enabled AI-provider profile.</summary>
+    public static string RuntimeChooseProvider => Catalog.Get(nameof(RuntimeChooseProvider));
+
+    /// <summary>Choose an AI provider and an active terminal.</summary>
+    public static string RuntimeChooseProviderAndTerminal => Catalog.Get(nameof(RuntimeChooseProviderAndTerminal));
+
+    /// <summary>Clear the current run before changing its trusted policy.</summary>
+    public static string RuntimeClearBeforePolicyChange => Catalog.Get(nameof(RuntimeClearBeforePolicyChange));
+
+    /// <summary>Clear the current run before changing its panel scope.</summary>
+    public static string RuntimeClearBeforeScopeChange => Catalog.Get(nameof(RuntimeClearBeforeScopeChange));
+
+    /// <summary>Clear the external MCP run before starting the internal agent.</summary>
+    public static string RuntimeClearExternalRunFirst => Catalog.Get(nameof(RuntimeClearExternalRunFirst));
+
+    /// <summary>Clear the failed run before starting another one.</summary>
+    public static string RuntimeClearFailedRunFirst => Catalog.Get(nameof(RuntimeClearFailedRunFirst));
+
+    /// <summary>Compacting the conversation…</summary>
+    public static string RuntimeCompactingStatus => Catalog.Get(nameof(RuntimeCompactingStatus));
+
+    /// <summary>The conversation could not be compacted before the next provider request. {reason} Retry.</summary>
+    public static string RuntimeCompactionBeforeRequestReasonRetry(string reason) => Catalog.Format(nameof(RuntimeCompactionBeforeRequestReasonRetry), MessageArgument.Of(reason));
+
+    /// <summary>The conversation could not be compacted before the next provider request. Retry.</summary>
+    public static string RuntimeCompactionBeforeRequestRetry => Catalog.Get(nameof(RuntimeCompactionBeforeRequestRetry));
+
+    /// <summary>Compaction canceled. Your conversation is unchanged.</summary>
+    public static string RuntimeCompactionCanceledUnchanged => Catalog.Get(nameof(RuntimeCompactionCanceledUnchanged));
+
+    /// <summary>Context compacted. Your chat history is preserved.</summary>
+    public static string RuntimeCompactionCompleted => Catalog.Get(nameof(RuntimeCompactionCompleted));
+
+    /// <summary>The conversation could not be compacted. {reason} Your conversation is unchanged.</summary>
+    public static string RuntimeCompactionFailedReasonUnchanged(string reason) => Catalog.Format(nameof(RuntimeCompactionFailedReasonUnchanged), MessageArgument.Of(reason));
+
+    /// <summary>The conversation could not be compacted. Try again.</summary>
+    public static string RuntimeCompactionFailedTryAgain => Catalog.Get(nameof(RuntimeCompactionFailedTryAgain));
+
+    /// <summary>The conversation could not be compacted. Your conversation is unchanged.</summary>
+    public static string RuntimeCompactionFailedUnchanged => Catalog.Get(nameof(RuntimeCompactionFailedUnchanged));
+
+    /// <summary>Compaction needs an idle conversation with history to summarize.</summary>
+    public static string RuntimeCompactionNeedsIdle => Catalog.Get(nameof(RuntimeCompactionNeedsIdle));
+
+    /// <summary>Context compacted, but the updated conversation could not be saved.</summary>
+    public static string RuntimeCompactionSaveFailed => Catalog.Get(nameof(RuntimeCompactionSaveFailed));
+
+    /// <summary>The conversation could not be compacted to fit the model. {reason} Start a new chat.</summary>
+    public static string RuntimeCompactionToFitReasonStartNew(string reason) => Catalog.Format(nameof(RuntimeCompactionToFitReasonStartNew), MessageArgument.Of(reason));
+
+    /// <summary>The conversation could not be compacted to fit the model. Start a new chat.</summary>
+    public static string RuntimeCompactionToFitStartNew => Catalog.Get(nameof(RuntimeCompactionToFitStartNew));
+
+    /// <summary>The conversation outgrew the model’s context. Compacting older messages…</summary>
+    public static string RuntimeContextOverflowCompacting => Catalog.Get(nameof(RuntimeContextOverflowCompacting));
+
+    /// <summary>{count, plural, one {# terminal connection} other {# terminal connections}}</summary>
+    public static string RuntimeContextTerminalConnections(long count) => Catalog.Format(nameof(RuntimeContextTerminalConnections), MessageArgument.Of(count));
+
+    /// <summary>The selected workspace context is temporarily unavailable. Retry.</summary>
+    public static string RuntimeContextUnavailableRetry => Catalog.Get(nameof(RuntimeContextUnavailableRetry));
+
+    /// <summary>{count, plural, one {# working directory} other {# working directories}}</summary>
+    public static string RuntimeContextWorkingDirectories(long count) => Catalog.Format(nameof(RuntimeContextWorkingDirectories), MessageArgument.Of(count));
+
+    /// <summary>The agent conversation belongs to a different workspace.</summary>
+    public static string RuntimeConversationOtherWorkspace => Catalog.Get(nameof(RuntimeConversationOtherWorkspace));
+
+    /// <summary>Corrupt conversation</summary>
+    public static string RuntimeConversationTitleCorrupt => Catalog.Get(nameof(RuntimeConversationTitleCorrupt));
+
+    /// <summary>Corrupt conversation metadata</summary>
+    public static string RuntimeConversationTitleCorruptMetadata => Catalog.Get(nameof(RuntimeConversationTitleCorruptMetadata));
+
+    /// <summary>Image conversation</summary>
+    public static string RuntimeConversationTitleImage => Catalog.Get(nameof(RuntimeConversationTitleImage));
+
+    /// <summary>Unavailable conversation</summary>
+    public static string RuntimeConversationTitleUnavailable => Catalog.Get(nameof(RuntimeConversationTitleUnavailable));
+
+    /// <summary>Untitled conversation</summary>
+    public static string RuntimeConversationTitleUntitled => Catalog.Get(nameof(RuntimeConversationTitleUntitled));
+
+    /// <summary>Desktop automation failed internally. The run was stopped, but agent authority revocation could not be confirmed.</summary>
+    public static string RuntimeDesktopFaultedRevocationUnconfirmed => Catalog.Get(nameof(RuntimeDesktopFaultedRevocationUnconfirmed));
+
+    /// <summary>Desktop automation failed internally. The run was stopped and its authority revoked; check the other application before continuing.</summary>
+    public static string RuntimeDesktopFaultedRevoked => Catalog.Get(nameof(RuntimeDesktopFaultedRevoked));
+
+    /// <summary>Agent runtime disposed.</summary>
+    public static string RuntimeDisposed => Catalog.Get(nameof(RuntimeDisposed));
+
+    /// <summary>Agent runtime disposed; run-local authority was discarded.</summary>
+    public static string RuntimeDisposedAuthorityDiscarded => Catalog.Get(nameof(RuntimeDisposedAuthorityDiscarded));
+
+    /// <summary>External MCP action finished.</summary>
+    public static string RuntimeExternalActionFinished => Catalog.Get(nameof(RuntimeExternalActionFinished));
+
+    /// <summary>An external action has an uncertain outcome. Inspect the workspace and clear the run before continuing.</summary>
+    public static string RuntimeExternalOutcomeUncertain => Catalog.Get(nameof(RuntimeExternalOutcomeUncertain));
+
+    /// <summary>The external action policy could not be refreshed. Retry the action.</summary>
+    public static string RuntimeExternalPolicyRetry => Catalog.Get(nameof(RuntimeExternalPolicyRetry));
+
+    /// <summary>{message} Agent authority revocation could not be confirmed.</summary>
+    public static string RuntimeFailureRevocationUnconfirmed(string message) => Catalog.Format(nameof(RuntimeFailureRevocationUnconfirmed), MessageArgument.Of(message));
+
+    /// <summary>The edited message exceeds the bounded queue size.</summary>
+    public static string RuntimeFollowUpEditTooLarge => Catalog.Get(nameof(RuntimeFollowUpEditTooLarge));
+
+    /// <summary>The queued message was moved.</summary>
+    public static string RuntimeFollowUpMoved => Catalog.Get(nameof(RuntimeFollowUpMoved));
+
+    /// <summary>The queued message is no longer available.</summary>
+    public static string RuntimeFollowUpNotFound => Catalog.Get(nameof(RuntimeFollowUpNotFound));
+
+    /// <summary>The requested queue position is no longer available.</summary>
+    public static string RuntimeFollowUpPositionUnavailable => Catalog.Get(nameof(RuntimeFollowUpPositionUnavailable));
+
+    /// <summary>The bounded follow-up queue is full.</summary>
+    public static string RuntimeFollowUpQueueFull => Catalog.Get(nameof(RuntimeFollowUpQueueFull));
+
+    /// <summary>The follow-up will run when the agent would otherwise stop.</summary>
+    public static string RuntimeFollowUpQueued => Catalog.Get(nameof(RuntimeFollowUpQueued));
+
+    /// <summary>The queued message was removed.</summary>
+    public static string RuntimeFollowUpRemoved => Catalog.Get(nameof(RuntimeFollowUpRemoved));
+
+    /// <summary>Steering messages remain ahead of ordinary follow-ups.</summary>
+    public static string RuntimeFollowUpSteeringAhead => Catalog.Get(nameof(RuntimeFollowUpSteeringAhead));
+
+    /// <summary>The message will be sent at the next safe agent boundary.</summary>
+    public static string RuntimeFollowUpSteeringQueued => Catalog.Get(nameof(RuntimeFollowUpSteeringQueued));
+
+    /// <summary>The queued follow-up target could not be refreshed, and agent authority revocation could not be confirmed.</summary>
+    public static string RuntimeFollowUpTargetRefreshFailed => Catalog.Get(nameof(RuntimeFollowUpTargetRefreshFailed));
+
+    /// <summary>Messages can be queued only while a governed turn is active.</summary>
+    public static string RuntimeFollowUpUnavailable => Catalog.Get(nameof(RuntimeFollowUpUnavailable));
+
+    /// <summary>The queued message was updated.</summary>
+    public static string RuntimeFollowUpUpdated => Catalog.Get(nameof(RuntimeFollowUpUpdated));
+
+    /// <summary>Full access is already enabled for this run.</summary>
+    public static string RuntimeFullAccessAlreadyOn => Catalog.Get(nameof(RuntimeFullAccessAlreadyOn));
+
+    /// <summary>Full access is enabled for agent actions in this run.</summary>
+    public static string RuntimeFullAccessEnabled => Catalog.Get(nameof(RuntimeFullAccessEnabled));
+
+    /// <summary>Full access enabled for agent actions in this run. Disable it at any time or stop the run.</summary>
+    public static string RuntimeFullAccessEnabledStatus => Catalog.Get(nameof(RuntimeFullAccessEnabledStatus));
+
+    /// <summary>Full access expired, but the policy change could not be confirmed. Retry.</summary>
+    public static string RuntimeFullAccessExpiredRetry => Catalog.Get(nameof(RuntimeFullAccessExpiredRetry));
+
+    /// <summary>Full access could not be confirmed. Retry the mode change.</summary>
+    public static string RuntimeFullAccessRetry => Catalog.Get(nameof(RuntimeFullAccessRetry));
+
+    /// <summary>Choose hidden content from this workspace conversation before sending it.</summary>
+    public static string RuntimeHiddenContentOtherConversation => Catalog.Get(nameof(RuntimeHiddenContentOtherConversation));
+
+    /// <summary>The selected hidden content isn't available. Unlock {secretStore}, or send without the originals.</summary>
+    public static string RuntimeHiddenContentUnlock(string secretStore) => Catalog.Format(nameof(RuntimeHiddenContentUnlock), MessageArgument.Of(secretStore));
+
+    /// <summary>The conversation was saved with hidden content, but some originals couldn't be stored in {secretStore}. They won't be available after Asura restarts.</summary>
+    public static string RuntimeHiddenOriginalsNotStored(string secretStore) => Catalog.Format(nameof(RuntimeHiddenOriginalsNotStored), MessageArgument.Of(secretStore));
+
+    /// <summary>The configured MCP tool manifest could not be frozen safely.</summary>
+    public static string RuntimeManifestNotFrozen => Catalog.Get(nameof(RuntimeManifestNotFrozen));
+
+    /// <summary>The MCP manifest changed during the run. The MCP session was closed, and the run was quarantined until cleared.</summary>
+    public static string RuntimeMcpManifestChangedQuarantined => Catalog.Get(nameof(RuntimeMcpManifestChangedQuarantined));
+
+    /// <summary>The MCP manifest changed during the run. The MCP session was closed, but agent authority revocation could not be confirmed.</summary>
+    public static string RuntimeMcpManifestChangedRevocationUnconfirmed => Catalog.Get(nameof(RuntimeMcpManifestChangedRevocationUnconfirmed));
+
+    /// <summary>Naming the conversation…</summary>
+    public static string RuntimeNamingConversation => Catalog.Get(nameof(RuntimeNamingConversation));
+
+    /// <summary>There is no agent action to cancel.</summary>
+    public static string RuntimeNoActionToCancel => Catalog.Get(nameof(RuntimeNoActionToCancel));
+
+    /// <summary>There is no live run to update; the composer applies its selected mode to the next prompt.</summary>
+    public static string RuntimeNoLiveRun => Catalog.Get(nameof(RuntimeNoLiveRun));
+
+    /// <summary>There is no agent run to stop.</summary>
+    public static string RuntimeNoRunToStop => Catalog.Get(nameof(RuntimeNoRunToStop));
+
+    /// <summary>The exact panel membership of this run changed. Clear it before continuing.</summary>
+    public static string RuntimePanelMembershipChanged => Catalog.Get(nameof(RuntimePanelMembershipChanged));
+
+    /// <summary>Another agent policy change is already in progress.</summary>
+    public static string RuntimePolicyAlreadyChanging => Catalog.Get(nameof(RuntimePolicyAlreadyChanging));
+
+    /// <summary>Another agent lifecycle or policy change is already in progress.</summary>
+    public static string RuntimePolicyChangeInProgress => Catalog.Get(nameof(RuntimePolicyChangeInProgress));
+
+    /// <summary>The trusted agent policy does not match an available provider profile and model.</summary>
+    public static string RuntimePolicyProviderMismatch => Catalog.Get(nameof(RuntimePolicyProviderMismatch));
+
+    /// <summary>Preparing the queued follow-up…</summary>
+    public static string RuntimePreparingFollowUp => Catalog.Get(nameof(RuntimePreparingFollowUp));
+
+    /// <summary>The AI-provider profile changed while preparing the request. Send again.</summary>
+    public static string RuntimeProviderChangedSendAgain => Catalog.Get(nameof(RuntimeProviderChangedSendAgain));
+
+    /// <summary>The resolved AI-provider profile does not match the selected profile.</summary>
+    public static string RuntimeProviderMismatch => Catalog.Get(nameof(RuntimeProviderMismatch));
+
+    /// <summary>The selected AI provider or model could not be prepared. Check the selection and send again.</summary>
+    public static string RuntimeProviderNotPrepared => Catalog.Get(nameof(RuntimeProviderNotPrepared));
+
+    /// <summary>The provider request failed before a response was completed.</summary>
+    public static string RuntimeProviderRequestFailed => Catalog.Get(nameof(RuntimeProviderRequestFailed));
+
+    /// <summary>The agent question was canceled.</summary>
+    public static string RuntimeQuestionCanceled => Catalog.Get(nameof(RuntimeQuestionCanceled));
+
+    /// <summary>That agent question expired.</summary>
+    public static string RuntimeQuestionExpired => Catalog.Get(nameof(RuntimeQuestionExpired));
+
+    /// <summary>That question expired before the response was accepted.</summary>
+    public static string RuntimeQuestionExpiredBeforeResponse => Catalog.Get(nameof(RuntimeQuestionExpiredBeforeResponse));
+
+    /// <summary>Question expired; returning that result to the provider…</summary>
+    public static string RuntimeQuestionExpiredReturning => Catalog.Get(nameof(RuntimeQuestionExpiredReturning));
+
+    /// <summary>That agent question is no longer pending.</summary>
+    public static string RuntimeQuestionNotPending => Catalog.Get(nameof(RuntimeQuestionNotPending));
+
+    /// <summary>The run target changed; the response was discarded.</summary>
+    public static string RuntimeQuestionResponseDiscarded => Catalog.Get(nameof(RuntimeQuestionResponseDiscarded));
+
+    /// <summary>A response to that agent question is already being applied.</summary>
+    public static string RuntimeQuestionResponseInProgress => Catalog.Get(nameof(RuntimeQuestionResponseInProgress));
+
+    /// <summary>The question was skipped.</summary>
+    public static string RuntimeQuestionSkipped => Catalog.Get(nameof(RuntimeQuestionSkipped));
+
+    /// <summary>Question skipped; continuing the provider turn…</summary>
+    public static string RuntimeQuestionSkippedContinuing => Catalog.Get(nameof(RuntimeQuestionSkippedContinuing));
+
+    /// <summary>Question skipped; returning that result to the provider…</summary>
+    public static string RuntimeQuestionSkippedReturning => Catalog.Get(nameof(RuntimeQuestionSkippedReturning));
+
+    /// <summary>The run target changed before the response could be applied.</summary>
+    public static string RuntimeQuestionTargetChanged => Catalog.Get(nameof(RuntimeQuestionTargetChanged));
+
+    /// <summary>Recent messages could not be saved.</summary>
+    public static string RuntimeRecentMessagesNotSaved => Catalog.Get(nameof(RuntimeRecentMessagesNotSaved));
+
+    /// <summary>Resolving the selected panel scope…</summary>
+    public static string RuntimeResolvingScope => Catalog.Get(nameof(RuntimeResolvingScope));
+
+    /// <summary>Resuming the conversation…</summary>
+    public static string RuntimeResumingConversation => Catalog.Get(nameof(RuntimeResumingConversation));
+
+    /// <summary>Returning the governed tool result to the provider…</summary>
+    public static string RuntimeReturningToolResult => Catalog.Get(nameof(RuntimeReturningToolResult));
+
+    /// <summary>Returning the governed tool results to the provider…</summary>
+    public static string RuntimeReturningToolResults => Catalog.Get(nameof(RuntimeReturningToolResults));
+
+    /// <summary>The conversation route could not be updated safely.</summary>
+    public static string RuntimeRouteNotUpdated => Catalog.Get(nameof(RuntimeRouteNotUpdated));
+
+    /// <summary>The governed agent run could not be registered.</summary>
+    public static string RuntimeRunNotRegistered => Catalog.Get(nameof(RuntimeRunNotRegistered));
+
+    /// <summary>Running {tool}…</summary>
+    public static string RuntimeRunningTool(string tool) => Catalog.Format(nameof(RuntimeRunningTool), MessageArgument.Of(tool));
+
+    /// <summary>The credential filter blocked saving part of this conversation.</summary>
+    public static string RuntimeSaveBlockedByCredentialFilter => Catalog.Get(nameof(RuntimeSaveBlockedByCredentialFilter));
+
+    /// <summary>The local conversation data could not be validated.</summary>
+    public static string RuntimeSaveDataInvalid => Catalog.Get(nameof(RuntimeSaveDataInvalid));
+
+    /// <summary>The local database could not save this conversation.</summary>
+    public static string RuntimeSaveDatabaseFailed => Catalog.Get(nameof(RuntimeSaveDatabaseFailed));
+
+    /// <summary>{reason} Keep this workspace open and copy any messages you need before restarting.</summary>
+    public static string RuntimeSaveFailedKeepOpen(string reason) => Catalog.Format(nameof(RuntimeSaveFailedKeepOpen), MessageArgument.Of(reason));
+
+    /// <summary>This conversation could not be saved locally.</summary>
+    public static string RuntimeSaveFailedStatus => Catalog.Get(nameof(RuntimeSaveFailedStatus));
+
+    /// <summary>Saving the conversation was interrupted.</summary>
+    public static string RuntimeSaveInterrupted => Catalog.Get(nameof(RuntimeSaveInterrupted));
+
+    /// <summary>The conversation was not ready to be saved.</summary>
+    public static string RuntimeSaveNotReady => Catalog.Get(nameof(RuntimeSaveNotReady));
+
+    /// <summary>The conversation could not be prepared within the local save limits.</summary>
+    public static string RuntimeSaveOverLimits => Catalog.Get(nameof(RuntimeSaveOverLimits));
+
+    /// <summary>A conflicting saved version prevented this conversation from being updated.</summary>
+    public static string RuntimeSaveRevisionConflict => Catalog.Get(nameof(RuntimeSaveRevisionConflict));
+
+    /// <summary>The saved conversation system context could not be refreshed safely.</summary>
+    public static string RuntimeSavedContextNotRefreshed => Catalog.Get(nameof(RuntimeSavedContextNotRefreshed));
+
+    /// <summary>The saved conversation could not be resumed safely.</summary>
+    public static string RuntimeSavedNotResumable => Catalog.Get(nameof(RuntimeSavedNotResumable));
+
+    /// <summary>The conversation could not be prepared for this turn. Retry.</summary>
+    public static string RuntimeSetupConversationRetry => Catalog.Get(nameof(RuntimeSetupConversationRetry));
+
+    /// <summary>The agent could not initialize its tool manifest. Retry.</summary>
+    public static string RuntimeSetupManifestRetry => Catalog.Get(nameof(RuntimeSetupManifestRetry));
+
+    /// <summary>The selected AI provider could not be initialized. Retry.</summary>
+    public static string RuntimeSetupProviderRetry => Catalog.Get(nameof(RuntimeSetupProviderRetry));
+
+    /// <summary>The agent could not register this run. Retry.</summary>
+    public static string RuntimeSetupRegisterRetry => Catalog.Get(nameof(RuntimeSetupRegisterRetry));
+
+    /// <summary>The agent could not start this turn. Retry.</summary>
+    public static string RuntimeSetupTurnRetry => Catalog.Get(nameof(RuntimeSetupTurnRetry));
+
+    /// <summary>Another steering update is already being checked.</summary>
+    public static string RuntimeSteeringAlreadyChecking => Catalog.Get(nameof(RuntimeSteeringAlreadyChecking));
+
+    /// <summary>The steering update was applied to this provider response.</summary>
+    public static string RuntimeSteeringApplied => Catalog.Get(nameof(RuntimeSteeringApplied));
+
+    /// <summary>Steering applied · waiting for the revised provider response…</summary>
+    public static string RuntimeSteeringAppliedWaiting => Catalog.Get(nameof(RuntimeSteeringAppliedWaiting));
+
+    /// <summary>The steering update was canceled.</summary>
+    public static string RuntimeSteeringCanceled => Catalog.Get(nameof(RuntimeSteeringCanceled));
+
+    /// <summary>The provider cannot start the revised response.</summary>
+    public static string RuntimeSteeringCannotRestart => Catalog.Get(nameof(RuntimeSteeringCannotRestart));
+
+    /// <summary>Checking the steering update against the current run…</summary>
+    public static string RuntimeSteeringChecking => Catalog.Get(nameof(RuntimeSteeringChecking));
+
+    /// <summary>That steering update belongs to an earlier provider response.</summary>
+    public static string RuntimeSteeringEarlierResponse => Catalog.Get(nameof(RuntimeSteeringEarlierResponse));
+
+    /// <summary>The combined user input exceeds the provider-turn limit.</summary>
+    public static string RuntimeSteeringInputTooLarge => Catalog.Get(nameof(RuntimeSteeringInputTooLarge));
+
+    /// <summary>The run lifecycle changed before steering could be applied.</summary>
+    public static string RuntimeSteeringLifecycleChanged => Catalog.Get(nameof(RuntimeSteeringLifecycleChanged));
+
+    /// <summary>Steering is available only while the initial provider response is streaming.</summary>
+    public static string RuntimeSteeringOnlyWhileStreaming => Catalog.Get(nameof(RuntimeSteeringOnlyWhileStreaming));
+
+    /// <summary>The governed run policy changed before steering could be applied.</summary>
+    public static string RuntimeSteeringPolicyChanged => Catalog.Get(nameof(RuntimeSteeringPolicyChanged));
+
+    /// <summary>The pinned AI-provider profile changed before steering could be applied.</summary>
+    public static string RuntimeSteeringProviderChanged => Catalog.Get(nameof(RuntimeSteeringProviderChanged));
+
+    /// <summary>The initial provider response finished before steering could be applied.</summary>
+    public static string RuntimeSteeringResponseFinished => Catalog.Get(nameof(RuntimeSteeringResponseFinished));
+
+    /// <summary>That agent run is no longer active.</summary>
+    public static string RuntimeSteeringRunInactive => Catalog.Get(nameof(RuntimeSteeringRunInactive));
+
+    /// <summary>The agent target changed before steering could be applied.</summary>
+    public static string RuntimeSteeringTargetChanged => Catalog.Get(nameof(RuntimeSteeringTargetChanged));
+
+    /// <summary>The exact agent target could not be rechecked.</summary>
+    public static string RuntimeSteeringTargetNotRechecked => Catalog.Get(nameof(RuntimeSteeringTargetNotRechecked));
+
+    /// <summary>The exact agent target is no longer available.</summary>
+    public static string RuntimeSteeringTargetUnavailable => Catalog.Get(nameof(RuntimeSteeringTargetUnavailable));
+
+    /// <summary>The run transcript changed before steering could be applied.</summary>
+    public static string RuntimeSteeringTranscriptChanged => Catalog.Get(nameof(RuntimeSteeringTranscriptChanged));
+
+    /// <summary>The agent was stopped.</summary>
+    public static string RuntimeStopped => Catalog.Get(nameof(RuntimeStopped));
+
+    /// <summary>The run stopped before YOLO could become active.</summary>
+    public static string RuntimeStoppedBeforeYolo => Catalog.Get(nameof(RuntimeStoppedBeforeYolo));
+
+    /// <summary>The stopped conversation could not be resumed safely.</summary>
+    public static string RuntimeStoppedNotResumable => Catalog.Get(nameof(RuntimeStoppedNotResumable));
+
+    /// <summary>Agent stopped locally; authority revocation could not be confirmed.</summary>
+    public static string RuntimeStoppedRevocationUnconfirmed => Catalog.Get(nameof(RuntimeStoppedRevocationUnconfirmed));
+
+    /// <summary>The agent stopped, but authority revocation could not be confirmed.</summary>
+    public static string RuntimeStoppedRevocationUnconfirmedResult => Catalog.Get(nameof(RuntimeStoppedRevocationUnconfirmedResult));
+
+    /// <summary>Agent stopped. Its panel authority was revoked.</summary>
+    public static string RuntimeStoppedRevoked => Catalog.Get(nameof(RuntimeStoppedRevoked));
+
+    /// <summary>Stopping the agent and revoking its authority…</summary>
+    public static string RuntimeStopping => Catalog.Get(nameof(RuntimeStopping));
+
+    /// <summary>Governed input is available in {available, number} of {total, number} terminals; the rest remain read/wait-only.</summary>
+    public static string RuntimeTerminalsPartlyWritable(long available, long total) => Catalog.Format(nameof(RuntimeTerminalsPartlyWritable), MessageArgument.Of(available), MessageArgument.Of(total));
+
+    /// <summary>{count, plural, =1 {This terminal renderer currently supports governed reads and waits only. Agent input remains disabled until physical human input can preempt it safely.} other {All # terminals currently support governed reads and waits only. Agent input remains disabled until physical human input can preempt it safely.}}</summary>
+    public static string RuntimeTerminalsReadOnly(long count) => Catalog.Format(nameof(RuntimeTerminalsReadOnly), MessageArgument.Of(count));
+
+    /// <summary>The workspace topology could not be refreshed, and agent authority revocation could not be confirmed.</summary>
+    public static string RuntimeTopologyRefreshFailed => Catalog.Get(nameof(RuntimeTopologyRefreshFailed));
+
+    /// <summary>The governed agent turn was canceled.</summary>
+    public static string RuntimeTurnCanceled => Catalog.Get(nameof(RuntimeTurnCanceled));
+
+    /// <summary>The governed agent turn completed.</summary>
+    public static string RuntimeTurnCompleted => Catalog.Get(nameof(RuntimeTurnCompleted));
+
+    /// <summary>Something inside Asura stopped the agent's turn. Try sending the message again.</summary>
+    public static string RuntimeTurnStoppedInternally => Catalog.Get(nameof(RuntimeTurnStoppedInternally));
+
+    /// <summary>Wait for the current provider, panel action, or policy change to finish.</summary>
+    public static string RuntimeWaitForCurrentWork => Catalog.Get(nameof(RuntimeWaitForCurrentWork));
+
+    /// <summary>Waiting for your one-action approval…</summary>
+    public static string RuntimeWaitingForApproval => Catalog.Get(nameof(RuntimeWaitingForApproval));
+
+    /// <summary>Waiting for you to allow or keep off {title}…</summary>
+    public static string RuntimeWaitingForCapability(string title) => Catalog.Format(nameof(RuntimeWaitingForCapability), MessageArgument.Of(title));
+
+    /// <summary>Waiting for your non-sensitive clarification…</summary>
+    public static string RuntimeWaitingForClarification => Catalog.Get(nameof(RuntimeWaitingForClarification));
+
+    /// <summary>Waiting for you to let Asura operate other apps…</summary>
+    public static string RuntimeWaitingForDesktopAccess => Catalog.Get(nameof(RuntimeWaitingForDesktopAccess));
+
+    /// <summary>The workspace identity of this run changed. Clear it before continuing.</summary>
+    public static string RuntimeWorkspaceIdentityChanged => Catalog.Get(nameof(RuntimeWorkspaceIdentityChanged));
+
+    /// <summary>YOLO was disabled.</summary>
+    public static string RuntimeYoloDisabled => Catalog.Get(nameof(RuntimeYoloDisabled));
+
+    /// <summary>YOLO disabled. Per-action terminal policy is active again.</summary>
+    public static string RuntimeYoloDisabledStatus => Catalog.Get(nameof(RuntimeYoloDisabledStatus));
+
+    /// <summary>The YOLO window expired.</summary>
+    public static string RuntimeYoloExpired => Catalog.Get(nameof(RuntimeYoloExpired));
+
+    /// <summary>YOLO expired. Per-action terminal policy is active again.</summary>
+    public static string RuntimeYoloExpiredStatus => Catalog.Get(nameof(RuntimeYoloExpiredStatus));
+
+    /// <summary>YOLO is not enabled for this run.</summary>
+    public static string RuntimeYoloNotEnabled => Catalog.Get(nameof(RuntimeYoloNotEnabled));
+
+    /// <summary>The YOLO window has not expired.</summary>
+    public static string RuntimeYoloNotExpired => Catalog.Get(nameof(RuntimeYoloNotExpired));
+
+    /// <summary>acting in · {target}</summary>
+    public static string ScopeActingIn(string target) => Catalog.Format(nameof(ScopeActingIn), MessageArgument.Of(target));
+
+    /// <summary>Active panel</summary>
+    public static string ScopeActivePanel => Catalog.Get(nameof(ScopeActivePanel));
+
+    /// <summary>{maximum, plural, other {Choose between 1 and # live terminals from this workspace.}}</summary>
+    public static string ScopeChooseTerminals(long maximum) => Catalog.Format(nameof(ScopeChooseTerminals), MessageArgument.Of(maximum));
+
+    /// <summary>Current tab</summary>
+    public static string ScopeCurrentTab => Catalog.Get(nameof(ScopeCurrentTab));
+
+    /// <summary>No live terminal sessions are available in this workspace.</summary>
+    public static string ScopeNoLiveTerminals => Catalog.Get(nameof(ScopeNoLiveTerminals));
+
+    /// <summary>Open a Terminal, Browser, Files, Statistics, or Processes panel before sending a request to the agent.</summary>
+    public static string ScopeNoPanelOpen => Catalog.Get(nameof(ScopeNoPanelOpen));
+
+    /// <summary>Select at least one live terminal before sending.</summary>
+    public static string ScopeSelectAtLeastOne => Catalog.Get(nameof(ScopeSelectAtLeastOne));
+
+    /// <summary>Select a Terminal, Browser, Files, Statistics, or Processes panel, or choose a broader agent scope.</summary>
+    public static string ScopeSelectCapablePanel => Catalog.Get(nameof(ScopeSelectCapablePanel));
+
+    /// <summary>{maximum, plural, other {Select no more than # terminals.}}</summary>
+    public static string ScopeSelectNoMore(long maximum) => Catalog.Format(nameof(ScopeSelectNoMore), MessageArgument.Of(maximum));
+
+    /// <summary>Select an active panel</summary>
+    public static string ScopeSelectPanel => Catalog.Get(nameof(ScopeSelectPanel));
+
+    /// <summary>{count, plural, other {# selected}}</summary>
+    public static string ScopeSelectedCount(long count) => Catalog.Format(nameof(ScopeSelectedCount), MessageArgument.Of(count));
+
+    /// <summary>Selected terminals</summary>
+    public static string ScopeSelectedTerminals => Catalog.Get(nameof(ScopeSelectedTerminals));
+
+    /// <summary>A selected terminal is no longer live. Review the selected terminals before sending.</summary>
+    public static string ScopeTerminalNotLive => Catalog.Get(nameof(ScopeTerminalNotLive));
+
+    /// <summary>{count, plural, one {# terminal selected. The selection locks when the run starts.} other {# terminals selected. The selection locks when the run starts.}}</summary>
+    public static string ScopeTerminalsSelected(long count) => Catalog.Format(nameof(ScopeTerminalsSelected), MessageArgument.Of(count));
+
+    /// <summary>Previously sent raw secrets to {destination}.</summary>
+    public static string SecretsPreviouslySent(string destination) => Catalog.Format(nameof(SecretsPreviouslySent), MessageArgument.Of(destination));
+
+    /// <summary>This message's secrets will be sent to {destination} on the next request. Click to keep them hidden.</summary>
+    public static string SecretsWillBeSent(string destination) => Catalog.Format(nameof(SecretsWillBeSent), MessageArgument.Of(destination));
+
+    /// <summary>This message's secrets will stay hidden on the next request. Click to send them once.</summary>
+    public static string SecretsWillStayHidden => Catalog.Get(nameof(SecretsWillStayHidden));
+
+    /// <summary>the selected provider</summary>
+    public static string SelectedProviderFallback => Catalog.Get(nameof(SelectedProviderFallback));
+
+    /// <summary>Send</summary>
+    public static string SendButton => Catalog.Get(nameof(SendButton));
+
+    /// <summary>Asura couldn't send this message. Try again.</summary>
+    public static string SendFailed => Catalog.Get(nameof(SendFailed));
+
+    /// <summary>Send AI agent prompt</summary>
+    public static string SendPromptName => Catalog.Get(nameof(SendPromptName));
+
+    /// <summary>Send raw secrets</summary>
+    public static string SendRawSecretsCheckBox => Catalog.Get(nameof(SendRawSecretsCheckBox));
+
+    /// <summary>Send secrets in this new message to {provider} / {model}. Turns off after sending. Use a message's lock button to send its secrets on the next request. Revealing a secret only shows it locally.</summary>
+    public static string SendRawSecretsExplanation(string provider, string model) => Catalog.Format(nameof(SendRawSecretsExplanation), MessageArgument.Of(provider), MessageArgument.Of(model));
+
+    /// <summary>Secrets in this message stay hidden from the model.</summary>
+    public static string SendRawSecretsHelpOff => Catalog.Get(nameof(SendRawSecretsHelpOff));
+
+    /// <summary>Secrets in this message go to {provider} / {model}. Turns off after sending.</summary>
+    public static string SendRawSecretsHelpOn(string provider, string model) => Catalog.Format(nameof(SendRawSecretsHelpOn), MessageArgument.Of(provider), MessageArgument.Of(model));
+
+    /// <summary>AI service tier</summary>
+    public static string ServiceTierComboName => Catalog.Get(nameof(ServiceTierComboName));
+
+    /// <summary>Flex</summary>
+    public static string ServiceTierFlex => Catalog.Get(nameof(ServiceTierFlex));
+
+    /// <summary>Speed</summary>
+    public static string ServiceTierLabel => Catalog.Get(nameof(ServiceTierLabel));
+
+    /// <summary>Priority</summary>
+    public static string ServiceTierPriority => Catalog.Get(nameof(ServiceTierPriority));
+
+    /// <summary>Standard</summary>
+    public static string ServiceTierStandard => Catalog.Get(nameof(ServiceTierStandard));
+
+    /// <summary>Closed</summary>
+    public static string SessionClosed => Catalog.Get(nameof(SessionClosed));
+
+    /// <summary>Closing</summary>
+    public static string SessionClosing => Catalog.Get(nameof(SessionClosing));
+
+    /// <summary>Connecting</summary>
+    public static string SessionConnecting => Catalog.Get(nameof(SessionConnecting));
+
+    /// <summary>Degraded</summary>
+    public static string SessionDegraded => Catalog.Get(nameof(SessionDegraded));
+
+    /// <summary>Ended</summary>
+    public static string SessionEnded => Catalog.Get(nameof(SessionEnded));
+
+    /// <summary>Failed</summary>
+    public static string SessionFailed => Catalog.Get(nameof(SessionFailed));
+
+    /// <summary>Healthy</summary>
+    public static string SessionHealthy => Catalog.Get(nameof(SessionHealthy));
+
+    /// <summary>Not responding</summary>
+    public static string SessionNotResponding => Catalog.Get(nameof(SessionNotResponding));
+
+    /// <summary>Running</summary>
+    public static string SessionRunning => Catalog.Get(nameof(SessionRunning));
+
+    /// <summary>Starting</summary>
+    public static string SessionStarting => Catalog.Get(nameof(SessionStarting));
+
+    /// <summary>Choose agent defaults and connect AI providers. Credentials stay in {store}.</summary>
+    public static string SetupCredentialsHelp(string store) => Catalog.Format(nameof(SetupCredentialsHelp), MessageArgument.Of(store));
+
+    /// <summary>Choose the models the agent uses in AI Settings.</summary>
+    public static string SetupRequiredBody => Catalog.Get(nameof(SetupRequiredBody));
+
+    /// <summary>AI setup required</summary>
+    public static string SetupRequiredHeading => Catalog.Get(nameof(SetupRequiredHeading));
+
+    /// <summary>Approval</summary>
+    public static string StateApproval => Catalog.Get(nameof(StateApproval));
+
+    /// <summary>Capability request</summary>
+    public static string StateCapabilityRequest => Catalog.Get(nameof(StateCapabilityRequest));
+
+    /// <summary>Failed</summary>
+    public static string StateFailed => Catalog.Get(nameof(StateFailed));
+
+    /// <summary>Input needed</summary>
+    public static string StateInputNeeded => Catalog.Get(nameof(StateInputNeeded));
+
+    /// <summary>Stopped</summary>
+    public static string StateStopped => Catalog.Get(nameof(StateStopped));
+
+    /// <summary>Stopping</summary>
+    public static string StateStopping => Catalog.Get(nameof(StateStopping));
+
+    /// <summary>Thinking</summary>
+    public static string StateThinking => Catalog.Get(nameof(StateThinking));
+
+    /// <summary>Tool active</summary>
+    public static string StateToolActive => Catalog.Get(nameof(StateToolActive));
+
+    /// <summary>Local resource statistics are available.</summary>
+    public static string StatisticsAvailableNotice => Catalog.Get(nameof(StatisticsAvailableNotice));
+
+    /// <summary>Local resource statistics are disabled in this workspace.</summary>
+    public static string StatisticsDisabledNotice => Catalog.Get(nameof(StatisticsDisabledNotice));
+
+    /// <summary>Stop AI agent run</summary>
+    public static string StopRunName => Catalog.Get(nameof(StopRunName));
+
+    /// <summary>Stop this run to change the model or send a new message</summary>
+    public static string StopRunTooltip => Catalog.Get(nameof(StopRunTooltip));
 
     /// <summary>{count, plural, one {# stored credential} other {# stored credentials}}</summary>
     public static string StoredCredentialCount(long count) => Catalog.Format(nameof(StoredCredentialCount), MessageArgument.Of(count));
 
+    /// <summary>Database</summary>
+    public static string TargetNounDatabase => Catalog.Get(nameof(TargetNounDatabase));
+
+    /// <summary>Git repository</summary>
+    public static string TargetNounGitRepository => Catalog.Get(nameof(TargetNounGitRepository));
+
+    /// <summary>Web</summary>
+    public static string TargetNounWeb => Catalog.Get(nameof(TargetNounWeb));
+
+    /// <summary>selected panels</summary>
+    public static string TargetSelectedPanels => Catalog.Get(nameof(TargetSelectedPanels));
+
+    /// <summary>selected panels in {workspace}</summary>
+    public static string TargetSelectedPanelsIn(string workspace) => Catalog.Format(nameof(TargetSelectedPanelsIn), MessageArgument.Of(workspace));
+
+    /// <summary>this connection</summary>
+    public static string TargetThisConnection => Catalog.Get(nameof(TargetThisConnection));
+
+    /// <summary>this panel</summary>
+    public static string TargetThisPanel => Catalog.Get(nameof(TargetThisPanel));
+
+    /// <summary>this tab</summary>
+    public static string TargetThisTab => Catalog.Get(nameof(TargetThisTab));
+
+    /// <summary>this workspace</summary>
+    public static string TargetThisWorkspace => Catalog.Get(nameof(TargetThisWorkspace));
+
+    /// <summary>Terminal and tab labels are untrusted. Exact identity: {identity}.</summary>
+    public static string TerminalSelectionHelp(string identity) => Catalog.Format(nameof(TerminalSelectionHelp), MessageArgument.Of(identity));
+
+    /// <summary>Include terminal {panel} from tab {tab} in the AI agent scope</summary>
+    public static string TerminalSelectionName(string panel, string tab) => Catalog.Format(nameof(TerminalSelectionName), MessageArgument.Of(panel), MessageArgument.Of(tab));
+
+    /// <summary>Terminal tools are available.</summary>
+    public static string TerminalToolsAvailableNotice => Catalog.Get(nameof(TerminalToolsAvailableNotice));
+
+    /// <summary>Thinking…</summary>
+    public static string ThinkingEllipsis => Catalog.Get(nameof(ThinkingEllipsis));
+
     /// <summary>{count, plural, one {# token} other {# tokens}}</summary>
     public static string TokenCount(long count) => Catalog.Format(nameof(TokenCount), MessageArgument.Of(count));
+
+    /// <summary>AI token usage · {usage}</summary>
+    public static string TokenUsageName(string usage) => Catalog.Format(nameof(TokenUsageName), MessageArgument.Of(usage));
+
+    /// <summary>AI agent tool activity</summary>
+    public static string ToolActivityName => Catalog.Get(nameof(ToolActivityName));
+
+    /// <summary>Show AI agent tool details</summary>
+    public static string ToolDetailsExpanderName => Catalog.Get(nameof(ToolDetailsExpanderName));
+
+    /// <summary>Untitled {kind} Panel</summary>
+    public static string UntitledPanel(string kind) => Catalog.Format(nameof(UntitledPanel), MessageArgument.Of(kind));
+
+    /// <summary>Untitled Tab</summary>
+    public static string UntitledTab => Catalog.Get(nameof(UntitledTab));
+
+    /// <summary>{tokens} cached</summary>
+    public static string UsageCached(string tokens) => Catalog.Format(nameof(UsageCached), MessageArgument.Of(tokens));
+
+    /// <summary>{tokens} reasoning</summary>
+    public static string UsageReasoning(string tokens) => Catalog.Format(nameof(UsageReasoning), MessageArgument.Of(tokens));
+
+    /// <summary>{total} · {inputTokens} in / {outputTokens} out</summary>
+    public static string UsageTotals(string total, string inputTokens, string outputTokens) => Catalog.Format(nameof(UsageTotals), MessageArgument.Of(total), MessageArgument.Of(inputTokens), MessageArgument.Of(outputTokens));
+
+    /// <summary>{minutes} min window</summary>
+    public static string YoloMinutesWindow(string minutes) => Catalog.Format(nameof(YoloMinutesWindow), MessageArgument.Of(minutes));
+
+    /// <summary>Until changed or the run ends</summary>
+    public static string YoloUntilChanged => Catalog.Get(nameof(YoloUntilChanged));
+
+    /// <summary>Agent actions can run without per-action approval. The selected run scope, typed host guards, human preemption, stop, and audit remain active.</summary>
+    public static string YoloWarning => Catalog.Get(nameof(YoloWarning));
+
+    /// <summary>Your answer</summary>
+    public static string YourAnswerLabel => Catalog.Get(nameof(YourAnswerLabel));
 }

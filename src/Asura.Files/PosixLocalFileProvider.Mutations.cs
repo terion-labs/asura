@@ -1,4 +1,5 @@
 using System.Runtime.InteropServices;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Files;
 
@@ -27,7 +28,7 @@ public sealed partial class PosixLocalFileProvider
 
         return mkdirat(parent.Descriptor, parent.LeafName!, mode: 0x1FF) == 0
             ? null
-            : NativeError("create the folder");
+            : NativeError(FilesText.LocalProviderCreateFolderFailed);
     }
 
     private protected override FileProviderError? DeleteEntry(
@@ -55,7 +56,7 @@ public sealed partial class PosixLocalFileProvider
             : 0;
         return unlinkat(parent.Descriptor, parent.LeafName!, flags) == 0
             ? null
-            : NativeError("delete the item");
+            : NativeError(FilesText.LocalProviderDeleteFailed);
     }
 
     internal FileProviderError? SetModeNoFollow(FilePath path, uint mode)
@@ -73,14 +74,14 @@ public sealed partial class PosixLocalFileProvider
         return fchmodat(parent.Descriptor, parent.LeafName!, mode,
             OperatingSystem.IsMacOS() ? 0x20 : 0x100) == 0
             ? null
-            : NativeError("change the permissions");
+            : NativeError(FilesText.LocalProviderChangePermissionsFailed);
     }
 
     private ParentDirectoryHandle OpenRootForAccessControl()
     {
         var descriptor = open(RootPath, DirectoryOpenFlags());
         return descriptor < 0
-            ? ParentDirectoryHandle.Failed(NativeError("open the location's root folder"))
+            ? ParentDirectoryHandle.Failed(NativeError(FilesText.LocalProviderOpenRootFailed))
             : ParentDirectoryHandle.Opened(descriptor, ".");
     }
 
@@ -90,14 +91,14 @@ public sealed partial class PosixLocalFileProvider
         {
             return ParentDirectoryHandle.Failed(FileProviderError.Create(
                 FileProviderErrorCode.RootMutationNotAllowed,
-                "The root folder of this location can't be changed."));
+                FilesText.LocalProviderRootUnchangeable));
         }
 
         var descriptor = open(RootPath, DirectoryOpenFlags());
         if (descriptor < 0)
         {
             return ParentDirectoryHandle.Failed(
-                NativeError("open the location's root folder"));
+                NativeError(FilesText.LocalProviderOpenRootFailed));
         }
 
         for (var index = 0; index < path.Segments.Length - 1; index++)
@@ -108,7 +109,7 @@ public sealed partial class PosixLocalFileProvider
                 DirectoryOpenFlags());
             if (next < 0)
             {
-                var error = NativeError("open the enclosing folder");
+                var error = NativeError(FilesText.LocalProviderOpenParentFailed);
                 _ = close(descriptor);
                 return ParentDirectoryHandle.Failed(error);
             }
@@ -128,10 +129,9 @@ public sealed partial class PosixLocalFileProvider
         ? 0x4000_0000 | 0x0010_0000 | 0x0100_0000 | 0x0000_0100
         : 0x0020_0000 | 0x0001_0000 | 0x0008_0000 | 0x0002_0000;
 
-    private static FileProviderError NativeError(string operation)
+    private static FileProviderError NativeError(string message)
     {
         var error = Marshal.GetLastPInvokeError();
-        var message = $"Couldn't {operation}.";
         return error switch
         {
             ErrorNotFound => FileProviderError.Create(

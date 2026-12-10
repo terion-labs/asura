@@ -1,4 +1,4 @@
-<controls:DialogWindow x:Class="Asura.App.Views.GitFileHistoryDialog" x:DataType="vm:GitFileInvestigationViewModel" xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:vm="using:Asura.App.ViewModels" xmlns:converters="using:Asura.App.Converters" xmlns:git="using:Asura.Git" xmlns:components="using:Asura.App.Views.Components" xmlns:controls="using:Asura.App.Controls" Width="1100" Height="760" MinWidth="700" MinHeight="480" Presentation="Inspector">
+<controls:DialogWindow x:Class="Asura.App.Views.GitFileHistoryDialog" x:DataType="vm:GitFileInvestigationViewModel" xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:v="using:Asura.Core.Vocabulary" xmlns:vm="using:Asura.App.ViewModels" xmlns:converters="using:Asura.App.Converters" xmlns:git="using:Asura.Git" xmlns:components="using:Asura.App.Views.Components" xmlns:controls="using:Asura.App.Controls" Width="1100" Height="760" MinWidth="700" MinHeight="480" Presentation="Inspector">
   <!-- An inspector: consulted while working, so it opens beside the panel
        without blocking it and closes with ⌘W or Escape, like any window. -->
   <controls:DialogWindow.Styles>
@@ -9,24 +9,24 @@
       <Setter Property="Foreground" Value="{DynamicResource ShellAccentForegroundBrush}" />
     </Style>
   </controls:DialogWindow.Styles>
-  <controls:DialogShell Title="File History" Subtitle="Follow revisions, compare changes, and trace lines to their commits." Scrolls="False">
+  <controls:DialogShell Title="{x:Static v:GitText.FileHistoryFileHistoryTitle}" Subtitle="{x:Static v:GitText.FileHistorySubtitle}" Scrolls="False">
     <controls:DialogShell.Footer>
       <WrapPanel Orientation="Horizontal">
-        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" Content="Copy Patch" Click="OnCopyPatch" Classes="SecondaryButton" />
-        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" IsEnabled="{Binding IsFile}" Content="Save Revision…" Click="OnSaveRevision" Classes="SecondaryButton" />
-        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" IsEnabled="{Binding IsFile}" Content="History of Selected Lines…" Click="OnRangeHistory" Classes="SecondaryButton" />
-        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" Content="Show Commit in Panel" Click="OnOpenCommit" Classes="PrimaryButton" />
+        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" Content="{x:Static v:GitText.FileHistoryCopyPatchButton}" Click="OnCopyPatch" Classes="SecondaryButton" />
+        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" IsEnabled="{Binding IsFile}" Content="{x:Static v:GitText.FileHistorySaveRevisionButton}" Click="OnSaveRevision" Classes="SecondaryButton" />
+        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" IsEnabled="{Binding IsFile}" Content="{x:Static v:GitText.FileHistoryHistoryOfSelectedLinesButton}" Click="OnRangeHistory" Classes="SecondaryButton" />
+        <Button Margin="{controls:Inset Right=Xs, Bottom=Xs}" Content="{x:Static v:GitText.FileHistoryShowCommitInPanelButton}" Click="OnOpenCommit" Classes="PrimaryButton" />
       </WrapPanel>
     </controls:DialogShell.Footer>
     <Grid RowDefinitions="Auto,Auto,*,Auto" RowSpacing="{DynamicResource ShellSpaceSm}">
       <TextBlock Text="{Binding Path}" TextWrapping="Wrap" />
       <Grid Grid.Row="1" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-        <TextBox Text="{Binding Revision}" AutomationProperties.Name="File history starting revision" />
-        <Button Grid.Column="1" Content="Refresh" Click="OnRefresh" IsEnabled="{Binding !IsBusy}" />
+        <TextBox Text="{Binding Revision}" AutomationProperties.Name="{x:Static v:GitText.FileHistoryStartingRevisionName}" />
+        <Button Grid.Column="1" Content="{x:Static v:CommonText.Refresh}" Click="OnRefresh" IsEnabled="{Binding !IsBusy}" />
       </Grid>
       <Grid Grid.Row="2" ColumnDefinitions="300,Auto,*">
         <Grid RowDefinitions="*,Auto">
-          <ListBox x:Name="Revisions" ItemsSource="{Binding Commits}" SelectedItem="{Binding SelectedCommit}" SelectionChanged="OnRevisionChanged" AutomationProperties.Name="File revisions">
+          <ListBox x:Name="Revisions" ItemsSource="{Binding Commits}" SelectedItem="{Binding SelectedCommit}" SelectionChanged="OnRevisionChanged" AutomationProperties.Name="{x:Static v:GitText.FileHistoryFileRevisionsName}">
             <ListBox.ItemTemplate>
               <DataTemplate x:DataType="git:GitCommitItem">
                 <!-- The subject, then who and which revision on one secondary
@@ -43,7 +43,7 @@
               </DataTemplate>
             </ListBox.ItemTemplate>
           </ListBox>
-          <Button Grid.Row="1" Content="Load More Revisions" IsVisible="{Binding HasMore}" Click="OnLoadMore" IsEnabled="{Binding !IsBusy}" />
+          <Button Grid.Row="1" Content="{x:Static v:GitText.FileHistoryLoadMoreRevisionsButton}" IsVisible="{Binding HasMore}" Click="OnLoadMore" IsEnabled="{Binding !IsBusy}" />
         </Grid>
         <GridSplitter Grid.Column="1" Width="5" ResizeDirection="Columns" />
         <!-- Three fixed views of the selected revision: the shared segmented
@@ -52,25 +52,25 @@
           <controls:SegmentedControl
               x:Name="RevisionViewSegments"
               HorizontalAlignment="Center"
-              AutomationProperties.Name="Revision view">
-            <RadioButton Content="Changes" AutomationProperties.Name="Changes" />
-            <RadioButton Content="File" AutomationProperties.Name="File" />
-            <RadioButton Content="Blame" AutomationProperties.Name="Blame" />
+              AutomationProperties.Name="{x:Static v:GitText.FileHistoryRevisionViewName}">
+            <RadioButton Content="{x:Static v:GitText.FileHistoryChangesSegment}" AutomationProperties.Name="{x:Static v:GitText.FileHistoryChangesName}" />
+            <RadioButton Content="{x:Static v:GitText.FileHistoryFileSegment}" AutomationProperties.Name="{x:Static v:GitText.FileHistoryFileName}" />
+            <RadioButton Content="{x:Static v:GitText.FileHistoryBlameSegment}" AutomationProperties.Name="{x:Static v:GitText.FileHistoryBlameName}" />
           </controls:SegmentedControl>
           <TabControl
               x:Name="RevisionViews"
               Grid.Row="1"
               Classes="Headless"
               SelectedIndex="{Binding #RevisionViewSegments.SelectedIndex}">
-            <TabItem Header="Changes"><components:CodePreviewView Text="{Binding Diff}" FileName="changes.diff" WordWrap="False" /></TabItem>
-            <TabItem Header="File"><components:CodePreviewView x:Name="FileContent" Text="{Binding Content}" FileName="{Binding Path}" WordWrap="False" /></TabItem>
-            <TabItem Header="Blame">
-              <ListBox ItemsSource="{Binding Blame}" AutomationProperties.Name="Line attribution">
+            <TabItem Header="{x:Static v:GitText.FileHistoryChangesTab}"><components:CodePreviewView Text="{Binding Diff}" FileName="changes.diff" WordWrap="False" /></TabItem>
+            <TabItem Header="{x:Static v:GitText.FileHistoryFileTab}"><components:CodePreviewView x:Name="FileContent" Text="{Binding Content}" FileName="{Binding Path}" WordWrap="False" /></TabItem>
+            <TabItem Header="{x:Static v:GitText.FileHistoryBlameTab}">
+              <ListBox ItemsSource="{Binding Blame}" AutomationProperties.Name="{x:Static v:GitText.FileHistoryLineAttributionName}">
                 <ListBox.ItemTemplate>
                   <DataTemplate x:DataType="git:GitBlameLine">
                     <Grid ColumnDefinitions="45,90,140,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                       <TextBlock Text="{Binding LineNumber}" />
-                      <Button Grid.Column="1" Classes="TextButton" Content="{Binding CommitSha}" ToolTip.Tip="{Binding Summary}" Click="OnBlameCommit" AutomationProperties.Name="Open responsible commit" />
+                      <Button Grid.Column="1" Classes="TextButton" Content="{Binding CommitSha}" ToolTip.Tip="{Binding Summary}" Click="OnBlameCommit" AutomationProperties.Name="{x:Static v:GitText.FileHistoryOpenResponsibleCommitName}" />
                       <TextBlock Grid.Column="2" Text="{Binding Author}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding AuthoredAt, Converter={x:Static converters:DateTextConverter.DateAndTime}}" />
                       <TextBlock Grid.Column="3" Text="{Binding Text}" FontFamily="{DynamicResource ShellDataFontFamily}" TextWrapping="NoWrap" />
                     </Grid>

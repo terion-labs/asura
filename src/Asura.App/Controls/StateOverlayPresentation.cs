@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using FluentIcons.Common;
 
@@ -50,50 +51,50 @@ internal sealed record StateOverlayPresentation(
     {
         StateOverlayKind.Empty =>
             new(Symbol.Info, SurfaceTone.Default, StateOverlayLayout.Neutral,
-                AutomationLiveSetting.Polite, "Empty"),
+                AutomationLiveSetting.Polite, ShellText.StateEmpty),
         StateOverlayKind.NoResults =>
             new(Symbol.Search, SurfaceTone.Default, StateOverlayLayout.Neutral,
-                AutomationLiveSetting.Polite, "No results"),
+                AutomationLiveSetting.Polite, ShellText.StateNoResults),
         StateOverlayKind.Loading =>
             new(Symbol.ArrowSync, SurfaceTone.Default, StateOverlayLayout.Working,
-                AutomationLiveSetting.Polite, "Loading"),
+                AutomationLiveSetting.Polite, CommonText.Loading),
         StateOverlayKind.Offline =>
             new(Symbol.Globe, SurfaceTone.Notice, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Polite, "Offline"),
+                AutomationLiveSetting.Polite, ShellText.StateOffline),
         StateOverlayKind.PermissionRequired =>
             new(Symbol.Shield, SurfaceTone.Warning, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Assertive, "Permission required"),
+                AutomationLiveSetting.Assertive, ShellText.StatePermissionRequired),
         StateOverlayKind.Unsupported =>
             new(Symbol.Warning, SurfaceTone.Notice, StateOverlayLayout.Neutral,
-                AutomationLiveSetting.Polite, "Unsupported"),
+                AutomationLiveSetting.Polite, ShellText.StateUnsupported),
         StateOverlayKind.Stale =>
             new(Symbol.History, SurfaceTone.Notice, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Polite, "Stale"),
+                AutomationLiveSetting.Polite, ShellText.StateStale),
         StateOverlayKind.Partial =>
             new(Symbol.Info, SurfaceTone.Warning, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Polite, "Partially complete"),
+                AutomationLiveSetting.Polite, ShellText.StatePartial),
         StateOverlayKind.Conflict =>
             new(Symbol.Warning, SurfaceTone.Warning, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Assertive, "Conflict"),
+                AutomationLiveSetting.Assertive, ShellText.StateConflict),
         // Something failed and can be tried again: a failure first, so it
         // speaks in the warning tone behind the host's caution mark. It was
         // the information tone with a refresh arrow, which read as an offer
         // rather than as something having gone wrong.
         StateOverlayKind.Retry =>
             new(Symbol.Warning, SurfaceTone.Warning, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Polite, "Retry available"),
+                AutomationLiveSetting.Polite, ShellText.StateRetry),
         StateOverlayKind.TerminalError =>
             new(Symbol.ErrorCircle, SurfaceTone.Danger, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Assertive, "Failed"),
+                AutomationLiveSetting.Assertive, ShellText.StateFailed),
         StateOverlayKind.Cancelled =>
             new(Symbol.Dismiss, SurfaceTone.Default, StateOverlayLayout.Neutral,
-                AutomationLiveSetting.Polite, "Canceled"),
+                AutomationLiveSetting.Polite, CommonText.Canceled),
         // The host's caution mark, not a trash can: not every irreversible
         // action deletes something, and the alert that asks badges the app's
         // icon with this rather than replacing it.
         StateOverlayKind.DestructiveAction =>
             new(Symbol.Warning, SurfaceTone.Danger, StateOverlayLayout.Attention,
-                AutomationLiveSetting.Assertive, "Destructive action"),
+                AutomationLiveSetting.Assertive, ShellText.StateDestructive),
         _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
     };
 }
