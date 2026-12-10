@@ -7,6 +7,7 @@ using Asura.App.Controls;
 using Asura.Application;
 using Asura.Application.Previews;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Media.Imaging;
 
@@ -36,7 +37,7 @@ public sealed class FileEntryViewModel
         ? "Folder"
         : FormatSize(Entry.Size);
 
-    public string Modified => DisplayDates.Format(Entry.LastModifiedAt);
+    public string Modified => DateText.Format(Entry.LastModifiedAt, "Unknown");
 
     /// <summary>
     /// The modified date for a narrow column, as Finder shortens it: the time
@@ -81,18 +82,8 @@ public sealed class FileEntryViewModel
     /// <summary>Type-to-select reads an item's text, which for a file is its name.</summary>
     public override string ToString() => Name;
 
-    internal static string FormatCompactDate(DateTimeOffset? value, DateTimeOffset now)
-    {
-        if (value is not { } moment)
-        {
-            return "Unknown";
-        }
-
-        var local = moment.ToLocalTime();
-        return local.Date == now.ToLocalTime().Date
-            ? local.ToString("t", CultureInfo.CurrentCulture)
-            : local.ToString("d", CultureInfo.CurrentCulture);
-    }
+    internal static string FormatCompactDate(DateTimeOffset? value, DateTimeOffset now) =>
+        value is { } moment ? DateText.FormatDateOrTime(moment, now) : "Unknown";
 
     internal static string FormatSize(long? size)
     {
@@ -2608,7 +2599,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 _hasLoadedListing = true;
                 OnPropertyChanged(nameof(HasListingSummary));
                 ApplyFilter();
-                Status = $"{CountOf(_allEntries.Count, "item")} loaded…";
+                Status = $"{CommonText.ItemCountPlain(_allEntries.Count)} loaded…";
                 ShortStatus = $"{_allEntries.Count.ToString("N0", CultureInfo.CurrentCulture)}+ items";
                 OnPropertyChanged(nameof(HasMore));
 
@@ -3313,18 +3304,17 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         if (usesProviderSearch)
         {
             Status = IsSearchLoading
-                ? $"{CountOf(Entries.Count, "search result")} found…"
-                : CountOf(Entries.Count, "search result");
+                ? $"{FilesText.SearchResultCount(Entries.Count)} found…"
+                : FilesText.SearchResultCount(Entries.Count);
             ShortStatus = IsSearchLoading
-                ? $"{Entries.Count.ToString("N0", CultureInfo.CurrentCulture)}+ results"
-                : CountOf(Entries.Count, "result");
+                ? FilesText.ResultCountAtLeast(Entries.Count)
+                : FilesText.ResultCount(Entries.Count);
             return;
         }
 
-        var loadedCount = _allEntries.Count.ToString("N0", CultureInfo.CurrentCulture);
         var loadedLabel = HasMore
-            ? $"{CountOf(_allEntries.Count, "item")} loaded"
-            : CountOf(_allEntries.Count, "item");
+            ? $"{CommonText.ItemCountPlain(_allEntries.Count)} loaded"
+            : CommonText.ItemCountPlain(_allEntries.Count);
         var shownCount = Entries.Count.ToString("N0", CultureInfo.CurrentCulture);
         var unfiltered = string.IsNullOrWhiteSpace(Filter);
         Status = unfiltered
@@ -3333,18 +3323,11 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         // The noun stays, so the pill reads as a count of something rather
         // than a bare number beside a path. A "+" marks a listing that has not
         // been read to the end, so it does not claim exactly this many.
-        var loadedItems = HasMore ? $"{loadedCount}+ items" : CountOf(_allEntries.Count, "item");
+        var loadedItems = HasMore ? FilesText.ItemCountAtLeast(_allEntries.Count) : CommonText.ItemCountPlain(_allEntries.Count);
         ShortStatus = unfiltered
             ? loadedItems
             : $"{shownCount} of {loadedItems}";
     }
-
-    /// <summary>
-    /// A count with its noun in the right number: "1 item", "5 items". The
-    /// "item(s)" it replaces made every reader do the grammar.
-    /// </summary>
-    internal static string CountOf(int count, string noun) =>
-        CountText.Of(count, noun, noun + "s");
 
     private int CompareEntries(FilePanelEntry? left, FilePanelEntry? right)
     {
@@ -3384,7 +3367,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
 
         var primaryOrder = SortField switch
         {
-            FileEntrySortField.Name => StringComparer.OrdinalIgnoreCase.Compare(
+            FileEntrySortField.Name => DisplayOrder.Instance.Compare(
                 left.Name,
                 right.Name),
             FileEntrySortField.Kind => left.Kind.CompareTo(right.Kind),
@@ -3401,7 +3384,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
                 : -primaryOrder;
         }
 
-        return StringComparer.OrdinalIgnoreCase.Compare(left.Name, right.Name);
+        return DisplayOrder.Instance.Compare(left.Name, right.Name);
     }
 
     private static int CompareDirectoryGroup(FilePanelEntry left, FilePanelEntry right) =>
@@ -3601,7 +3584,7 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     {
         var files = entries.Count(entry => !entry.IsDirectory);
         var bytes = entries.Sum(entry => entry.Size ?? 0);
-        var counted = files == 1 ? "1 file" : $"{files} files";
+        var counted = FilesText.ArchiveFileCount(files);
         return bytes > 0
             ? $"{counted}, {PreviewTreeBuilder.FormatSize(bytes)} unpacked"
             : counted;

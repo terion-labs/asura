@@ -2,6 +2,7 @@ using System.Reflection;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -47,7 +48,7 @@ public sealed class SecretSettingsViewModelTests
         var secret = Assert.Single(viewModel.Secrets);
         var german = System.Globalization.CultureInfo.GetCultureInfo("de-DE");
         Assert.Equal(DateTimeOffset.UnixEpoch.ToLocalTime().ToString("g", german), secret.Updated);
-        Assert.Equal(DisplayDates.Format(DateTimeOffset.UnixEpoch), secret.Updated);
+        Assert.Equal(DateText.Format(DateTimeOffset.UnixEpoch), secret.Updated);
         Assert.Equal("Never", secret.LastUsed);
     }
 

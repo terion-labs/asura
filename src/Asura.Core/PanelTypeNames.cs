@@ -1,3 +1,6 @@
+using System.Globalization;
+using Asura.Core.Vocabulary;
+
 namespace Asura.Core;
 
 /// <summary>
@@ -66,11 +69,11 @@ public static class PanelTypeNames
     {
         if (kind == PanelKind.Placeholder)
         {
-            return CountText.Of(count, "panel", "panels");
+            return EnglishCount(count, "panel", "panels");
         }
 
         var noun = Name(kind);
-        return CountText.Of(count, $"{noun} panel", $"{noun} panels");
+        return EnglishCount(count, $"{noun} panel", $"{noun} panels");
     }
 
     /// <summary>
@@ -83,6 +86,27 @@ public static class PanelTypeNames
         var distinct = kinds.Distinct().Take(2).ToArray();
         return distinct.Length == 1
             ? Count(distinct[0], kinds.Count)
-            : CountText.Of(kinds.Count, "panel", "panels");
+            : EnglishCount(kinds.Count, "panel", "panels");
     }
+
+    /// <summary>
+    /// <see cref="Count(IReadOnlyCollection{PanelKind})"/> as a person reads
+    /// it, in the vocabulary of the UI language. The agent runtime keeps the
+    /// English form: the model reads it.
+    /// </summary>
+    public static string DisplayCount(IReadOnlyCollection<PanelKind> kinds)
+    {
+        ArgumentNullException.ThrowIfNull(kinds);
+        var distinct = kinds.Distinct().Take(2).ToArray();
+        return distinct.Length == 1 && distinct[0] != PanelKind.Placeholder
+            ? CommonText.PanelCountOfKind(distinct[0].ToString(), kinds.Count)
+            : CommonText.PanelCount(kinds.Count);
+    }
+
+    // English for the model, whatever the UI language: "1 Files panel",
+    // "1,204 panels".
+    private static string EnglishCount(long count, string singular, string plural) =>
+        count == 1
+            ? $"1 {singular}"
+            : string.Create(CultureInfo.InvariantCulture, $"{count:N0} {plural}");
 }

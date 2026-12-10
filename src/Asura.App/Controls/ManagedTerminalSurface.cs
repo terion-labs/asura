@@ -4,6 +4,7 @@ using System.Runtime.InteropServices;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Automation.Peers;
@@ -2610,7 +2611,7 @@ public sealed class ManagedTerminalSurface : Control
             }
         }
 
-        return string.Join(", ", parts);
+        return ListText.Join(parts);
     }
 
     /// <summary>

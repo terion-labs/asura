@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -357,7 +358,7 @@ public sealed partial class DatabaseMermaidDiagramView : UserControl
     {
         _zoom = Math.Clamp(_zoom * factor, MinimumZoom, MaximumZoom);
         ApplyDiagramTransform();
-        ZoomLevelText.Text = $"{Math.Round(_zoom * 100)}%";
+        ZoomLevelText.Text = PercentText.Format(Math.Round(_zoom * 100));
     }
 
     private void FitDiagram()

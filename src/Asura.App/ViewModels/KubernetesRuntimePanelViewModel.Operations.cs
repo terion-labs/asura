@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.Json.Nodes;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -61,8 +62,8 @@ public sealed partial class KubernetesRuntimePanelViewModel
         return ReviewOperationAsync(
             KubernetesMutationKind.JsonPatch,
             patch.ToJsonString(),
-            $"Scale to {CountText.Of(count, "replica", "replicas")}",
-            $"Scale to {CountText.Of(count, "Replica", "Replicas")}");
+            KubernetesText.ScaleToReplicas(count),
+            KubernetesText.ScaleToReplicasTitle(count));
     }
     public Task ReviewRestartAsync()
     {

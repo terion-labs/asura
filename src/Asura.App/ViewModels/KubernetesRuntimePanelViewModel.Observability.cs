@@ -2,6 +2,7 @@ using System.Globalization;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Data.Converters;
 
 namespace Asura.App.ViewModels;
@@ -94,7 +95,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             Usage = [.. snapshot.Entries.Select(entry => new KubernetesUsageRow(entry))];
             MetricsStatus = snapshot.Availability switch
             {
-                KubernetesDataAvailability.Available when snapshot.Entries.Count > 0 => $"{source} · {DisplayDates.FormatTime(snapshot.Entries.Max(entry => entry.Timestamp), "Time unknown")}",
+                KubernetesDataAvailability.Available when snapshot.Entries.Count > 0 => $"{source} · {DateText.FormatTime(snapshot.Entries.Max(entry => entry.Timestamp), "Time unknown")}",
                 KubernetesDataAvailability.Forbidden => "Metrics access denied. Resource browsing remains available.",
                 _ => nodes && provider is not null ? "Node usage unavailable. The metrics service needs node-exporter samples linked to Kubernetes nodes."
                     : "Current usage unavailable. " + (apiFailure ?? MetricsProviderStatus),
@@ -136,7 +137,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             _helmOffset = page.NextOffset;
             OnPropertyChanged(nameof(HasMoreHelm));
             HasLoadedHelm = true;
-            Status = CountText.OrNone(Releases.Count, "Helm release", "Helm releases");
+            Status = KubernetesText.HelmReleaseCount(Releases.Count);
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { }
         catch (KubernetesRequestException exception) { PresentError(exception, KubernetesActivity.Helm); }
@@ -165,7 +166,7 @@ public sealed record KubernetesUsageRow(KubernetesUsageEntry Entry)
 {
     public string Identity => $"{Entry.Namespace}/{Entry.Name}{(Entry.Container is null ? "" : $" · {Entry.Container}")}";
     public string Usage => $"CPU {Format(Entry.CpuCores)} · Memory {(Entry.MemoryBytes is { } bytes ? KubernetesResourceRow.FormatBytes(bytes) : "unavailable")}";
-    public string Sample => $"{DisplayDates.Format(Entry.Timestamp, "Timestamp unavailable")} · Window {Entry.Window}";
+    public string Sample => $"{DateText.Format(Entry.Timestamp, "Timestamp unavailable")} · Window {Entry.Window}";
     private static string Format(decimal? value) => value is { } cores ? TimeSeriesChart.Format((double)cores, TimeSeriesUnit.Cores) : "unavailable";
 }
 
@@ -240,7 +241,7 @@ public static class KubernetesHelmText
         }
 
         return DateTimeOffset.TryParse(text, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal, out var moment)
-            ? DisplayDates.Format(moment)
+            ? DateText.Format(moment)
             : value;
     }
 

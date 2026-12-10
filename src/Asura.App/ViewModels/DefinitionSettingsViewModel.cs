@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -427,7 +428,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
             Layouts,
             [.. snapshot.Layouts
                 .Where(item => !LayoutDefinition.IsAutoSaved(item.Value.Id))
-                .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+                .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
                 .Select(item => new LayoutCardViewModel(
                     item.Value.Id,
                     item.Revision,
@@ -446,7 +447,7 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
             : null;
         var profiles = snapshot.Keymaps
             .OrderBy(item => item.Value.Layer)
-            .ThenBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .ThenBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => new KeybindingProfileItemViewModel(
                 item.Value.Id,
                 item.Revision,
@@ -495,8 +496,8 @@ public sealed class DefinitionSettingsViewModel : ObservableObject, IDisposable
         ReplaceIfChanged(
             Keybindings,
             [.. rows
-                .OrderBy(item => item.Category, StringComparer.OrdinalIgnoreCase)
-                .ThenBy(item => item.Command, StringComparer.OrdinalIgnoreCase)],
+                .OrderBy(item => item.Category, DisplayOrder.Instance)
+                .ThenBy(item => item.Command, DisplayOrder.Instance)],
             static (left, right) => left == right);
         OnPropertyChanged(nameof(KeybindingConflictCount));
     }

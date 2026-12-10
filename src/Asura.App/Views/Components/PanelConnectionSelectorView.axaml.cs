@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.ObjectModel;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -112,7 +113,7 @@ public sealed partial class PanelConnectionSelectorView : UserControl
                 || connection.Name.Contains(normalized, StringComparison.OrdinalIgnoreCase)
                 || connection.Kind.Contains(normalized, StringComparison.OrdinalIgnoreCase)
                 || connection.Detail.Contains(normalized, StringComparison.OrdinalIgnoreCase))
-            .OrderBy(connection => connection.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(connection => connection.Name, DisplayOrder.Instance)
             .ToArray();
 
         FilteredOptions.Clear();

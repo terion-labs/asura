@@ -4,6 +4,7 @@ using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
+using Asura.Application.Localization;
 using Asura.Application.Previews;
 using Asura.Browser;
 using Asura.ConnectionBackend;
@@ -51,6 +52,14 @@ public static class DesktopComposition
                 new FileNotificationPreferencesStore(Path.Combine(
                     provider.GetRequiredService<AsuraDataPaths>().DataDirectory,
                     "notification-preferences.json"))));
+        // Language & Region: read at the start of the process from the same
+        // file (DesktopLocaleStartup); Settings writes it for the next start.
+        services.AddSingleton<ILocalePreferencesStore>(provider =>
+            FileLocalePreferencesStore.InDataDirectory(
+                provider.GetRequiredService<AsuraDataPaths>().DataDirectory));
+        services.AddSingleton(provider => new LocaleSettings(
+            provider.GetRequiredService<ILocalePreferencesStore>(),
+            ProcessLocale.Current ?? LocaleSettings.ForCurrentProcess().Startup));
         services.AddSingleton<IHostAccessibilityPreferencesSource>(_ =>
             HostAccessibilityPreferencesSourceSelector.CreateForCurrentPlatform());
         if (OperatingSystem.IsLinux())

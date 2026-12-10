@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.Json;
 using System.Windows.Input;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -69,7 +70,8 @@ public sealed record KubernetesResourceRow(KubernetesResourceDocument Document)
             row = row with
             {
                 DiskPercentValue = percent,
-                Disk = percent.ToString("0.#", CultureInfo.InvariantCulture) + "%",
+                // Rounded as decimal rounds, then written for the region.
+                Disk = PercentText.Format((double)decimal.Round(percent, 1, MidpointRounding.AwayFromZero), "0.#"),
                 DiskDetail = $"{FormatBytes(used)} / {FormatBytes(capacity)} used · Root filesystem (/)",
             };
         }

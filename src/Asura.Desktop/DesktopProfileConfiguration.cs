@@ -33,8 +33,8 @@ public sealed class DesktopProfileConfiguration
     internal static DesktopProfileConfiguration CreateRecovery(int number = 1, DesktopProfileConfiguration? throwaway = null)
     {
         ArgumentOutOfRangeException.ThrowIfLessThan(number, 1);
-        var suffix = number == 1 ? "" : "." + number.ToString(System.Globalization.CultureInfo.InvariantCulture);
-        var root = (throwaway?.Data.DataDirectory ?? AsuraDataPaths.CreateDefault().DataDirectory) + " Recovery" + suffix;
+        var suffix = RecoverySuffix(number);
+        var root = RecoveryRoot(number, throwaway?.Data.DataDirectory);
         var data = Path.Combine(root, "data");
         return new(new(data, Path.Combine(data, "asura.db")),
             new(Path.Combine(root, "cache"), Path.Combine(root, "logs"), durableDataDirectory: data),
@@ -184,9 +184,59 @@ public sealed class DesktopProfileConfiguration
         return [selection];
     }
 
+    /// <summary>
+    /// The data directory the command line selects, worked out without
+    /// creating, checking or claiming anything, so the very start of a
+    /// process can read the small preference files kept there. Anything
+    /// <see cref="FromCommandLine(string[], bool)"/> would reject reads as the
+    /// person's own profile; that run then stops before it shows anything.
+    /// </summary>
+    internal static string DataDirectoryFor(string[] arguments, bool productionBuild)
+    {
+        ArgumentNullException.ThrowIfNull(arguments);
+        var defaultDirectory = AsuraDataPaths.CreateDefault().DataDirectory;
+        string? throwawayData = null;
+        if (!productionBuild)
+        {
+            var index = Array.FindIndex(arguments, argument =>
+                string.Equals(argument, ResumeThrowawaySwitch, StringComparison.Ordinal)
+                || string.Equals(argument, ThrowawaySwitch, StringComparison.Ordinal));
+            if (index >= 0 && index + 1 < arguments.Length && Path.IsPathFullyQualified(arguments[index + 1]))
+            {
+                throwawayData = ThrowawayDataDirectory(Path.TrimEndingDirectorySeparator(Path.GetFullPath(arguments[index + 1])));
+            }
+        }
+
+        var recovery = arguments.FirstOrDefault(argument => argument.StartsWith(RecoverySwitch, StringComparison.Ordinal));
+        if (recovery is null)
+        {
+            return throwawayData ?? defaultDirectory;
+        }
+
+        var number = 1;
+        if (!string.Equals(recovery, RecoverySwitch, StringComparison.Ordinal)
+            && (!recovery.StartsWith(RecoverySwitch + "=", StringComparison.Ordinal)
+                || !int.TryParse(recovery[(RecoverySwitch.Length + 1)..],
+                    System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out number)
+                || number < 1 || number == int.MaxValue))
+        {
+            return defaultDirectory;
+        }
+
+        return Path.Combine(RecoveryRoot(number, throwawayData), "data");
+    }
+
+    private static string RecoverySuffix(int number) =>
+        number == 1 ? "" : "." + number.ToString(System.Globalization.CultureInfo.InvariantCulture);
+
+    private static string RecoveryRoot(int number, string? throwawayDataDirectory) =>
+        (throwawayDataDirectory ?? AsuraDataPaths.CreateDefault().DataDirectory) + " Recovery" + RecoverySuffix(number);
+
+    private static string ThrowawayDataDirectory(string root) => Path.Combine(root, "data");
+
     private static DesktopProfileConfiguration CreateThrowaway(string root, string service)
     {
-        var dataDirectory = Path.Combine(root, "data");
+        var dataDirectory = ThrowawayDataDirectory(root);
         return new(new(dataDirectory, Path.Combine(dataDirectory, "asura.db")),
             new(Path.Combine(root, "cache"), Path.Combine(root, "logs"), durableDataDirectory: dataDirectory),
             new(Path.Combine(dataDirectory, "browser", "state"), Path.Combine(root, "browser-runtime")), service, true);

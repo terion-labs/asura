@@ -4,6 +4,7 @@ using Asura.App.Views.Components;
 using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.Tests;

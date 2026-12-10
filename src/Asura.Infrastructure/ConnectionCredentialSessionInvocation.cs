@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Application.Localization;
 using Asura.Core;
 
 namespace Asura.Infrastructure;
@@ -38,11 +39,19 @@ internal sealed record ConnectionCredentialSessionInvocation(
             request.Launch.Executable!,
         ]);
         arguments.AddRange(request.Launch.Arguments);
+        // The helper applies Asura's cultures and removes the variable before
+        // it starts the program the person asked for.
+        var environment = new Dictionary<string, string>(request.Launch.Environment, StringComparer.Ordinal);
+        if (ProcessLocale.EnvironmentValue is { } locale)
+        {
+            environment[ProcessLocale.EnvironmentVariable] = locale;
+        }
+
         return new TerminalLaunchRequest(
             request.Launch.WorkingDirectory,
             selfReentry.Executable,
             arguments,
-            request.Launch.Environment,
+            environment,
             request.Launch.RenderProfile,
             request.Launch.Keymap,
             request.ConnectionId,

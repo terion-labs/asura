@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Asura.Vocabulary</AssemblyName>
+    <RootNamespace>Asura.Vocabulary</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The one message parser, compiled from Core's source rather than
+         referenced, so a stale generated file in Core can never stop this
+         tool from building and regenerating it. -->
+    <Compile Include="../../src/Asura.Core/Vocabulary/MessagePattern.cs" Link="MessagePattern.cs" />
+  </ItemGroup>
+
+</Project>

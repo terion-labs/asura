@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Data;
 using Avalonia.Headless;
@@ -26,7 +27,7 @@ public sealed class NetworkCredentialSelectorTests
             NetworkCredentialOptionState.Available);
         var undated = option with { UpdatedAt = null };
 
-        Assert.EndsWith($"Updated {DisplayDates.Format(moment)}", option.Detail, StringComparison.Ordinal);
+        Assert.EndsWith($"Updated {DateText.Format(moment)}", option.Detail, StringComparison.Ordinal);
         Assert.EndsWith("Updated unknown", undated.Detail, StringComparison.Ordinal);
     }
 

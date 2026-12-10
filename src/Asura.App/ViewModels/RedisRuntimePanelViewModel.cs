@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Text;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Threading;
 
 namespace Asura.App.ViewModels;
@@ -100,8 +101,6 @@ internal static class RedisCounts
 {
     public static string Format(long count) => count.ToString("N0", CultureInfo.CurrentCulture);
 
-    public static string Count(long count, string singular, string plural) =>
-        count == 1 ? $"1 {singular}" : $"{Format(count)} {plural}";
 }
 
 /// <summary>
@@ -272,7 +271,7 @@ public sealed record RedisValueEntryViewModel(RedisValueEntry Entry)
 public sealed record RedisPubSubMessageViewModel(RedisPubSubMessage Message)
 {
     /// <summary>When the message arrived, as the reader's clock writes a time.</summary>
-    public string Time => DisplayDates.FormatTime(Message.ReceivedAt);
+    public string Time => DateText.FormatTime(Message.ReceivedAt);
     public string Channel => Message.Channel;
     public string Payload => Message.Payload;
     public string Kind => Message.Subscription.Kind.ToString();
@@ -724,8 +723,8 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
     }
 
     public string ScanProgressText => ScanComplete
-        ? $"Scan complete · {RedisCounts.Count(Keys.Count, "key", "keys")} loaded"
-        : $"{RedisCounts.Count(Keys.Count, "key", "keys")} loaded · live SCAN";
+        ? $"Scan complete · {RedisText.KeyCount(Keys.Count)} loaded"
+        : $"{RedisText.KeyCount(Keys.Count)} loaded · live SCAN";
 
     public IReadOnlyList<string> NewKeyTypeOptions { get; } =
         ["string", "hash", "list", "set", "zset", "stream", "json", "timeseries"];
@@ -878,8 +877,8 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             _selectedSnapshot.Length is not { } length
                 ? "size unknown"
                 : string.Equals(_selectedSnapshot.Summary.Type, "string", StringComparison.Ordinal)
-                    ? RedisCounts.Count(length, "byte", "bytes")
-                    : RedisCounts.Count(length, "item", "items"),
+                    ? CommonText.ByteCount(length)
+                    : CommonText.ItemCountPlain(length),
             SelectedKey?.IsExpiring == true ? $"TTL {SelectedKey.Ttl}" : "persistent",
             SelectedKey?.Memory ?? "-");
 

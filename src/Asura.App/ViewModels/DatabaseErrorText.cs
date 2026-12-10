@@ -3,6 +3,7 @@ using System.Net.Sockets;
 using System.Security.Authentication;
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -124,8 +125,8 @@ internal static class DatabaseErrorText
         }
 
         var list = names.Count == refusal.Parameters.Count
-            ? string.Join(", ", names)
-            : string.Join(", ", names) + ", and others";
+            ? ListText.Join(names)
+            : ListText.Join(names) + ", and others";
         return names.Count == 1 && refusal.Parameters.Count == 1
             ? $"{refusal.Engine} can’t use the connection URL’s {list} parameter. Remove it from the URL, "
                 + "or write the connection as keyword=value pairs instead."
@@ -204,7 +205,7 @@ internal static class DatabaseErrorText
 
         if (location.Count > 0)
         {
-            return $"{reason.TrimEnd('.')} ({string.Join(", ", location)}).";
+            return $"{reason.TrimEnd('.')} ({ListText.Join(location)}).";
         }
 
         return reason[^1] is '.' or '!' or '?' or '…' ? reason : reason + ".";

@@ -1,4 +1,5 @@
 using Asura.Application.ApplicationUpdates;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -46,7 +47,7 @@ public sealed class ApplicationUpdateViewModel : ObservableObject, IDisposable
         ApplicationUpdateStage.Available =>
             $"Version {_snapshot.AvailableVersion} is available.",
         ApplicationUpdateStage.Downloading =>
-            $"Downloading version {_snapshot.AvailableVersion} · {_snapshot.DownloadProgress ?? 0}%",
+            $"Downloading version {_snapshot.AvailableVersion} · {PercentText.Format(_snapshot.DownloadProgress ?? 0)}",
         ApplicationUpdateStage.ReadyToRestart =>
             $"Version {_snapshot.AvailableVersion} is ready. Restart to apply it.",
         ApplicationUpdateStage.PreparingToRestart =>

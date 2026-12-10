@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using System.Globalization;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 
 namespace Asura.App.ViewModels;
@@ -387,7 +388,7 @@ public sealed class GitCommitItemViewModel(GitCommitItem commit)
 
     public bool HasRefs => Commit.RefNames.Count > 0;
 
-    public string AuthoredAtText => GitDateText.Format(Commit.AuthoredAt, CultureInfo.CurrentCulture);
+    public string AuthoredAtText => DateText.Format(Commit.AuthoredAt);
 
     public string AccessibleSummary => $"{Subject} by {AuthorName}, {AuthoredAtText}, {ShortSha}";
 }

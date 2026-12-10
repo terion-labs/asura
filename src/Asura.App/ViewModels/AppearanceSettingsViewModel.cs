@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -102,7 +103,7 @@ public sealed class AppearanceSettingsViewModel : ObservableObject, IDisposable
     };
 
     public string ThemeTextScale => ActiveTheme.TextScaleOverride is { } textScale
-        ? textScale.ToString("0.##%", System.Globalization.CultureInfo.InvariantCulture)
+        ? PercentText.Format(textScale * 100, "0.##")
         : "Follow host";
 
     public string ThemeAccent => ActiveTheme.Accent.Kind == AccentPreferenceKind.Custom

@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Automation.Peers;
@@ -207,12 +208,11 @@ public sealed class TimeSeriesChart : Control
     /// </summary>
     public static string Format(double value, TimeSeriesUnit unit) => unit switch
     {
-        TimeSeriesUnit.Percent =>
-            $"{value.ToString(value >= 10 ? "0" : "0.#", CultureInfo.InvariantCulture)}%",
+        TimeSeriesUnit.Percent => PercentText.Format(value, value >= 10 ? "0" : "0.#"),
         TimeSeriesUnit.Bytes => MonitorPanelPresentation.FormatBytes((long)Math.Round(value)),
         TimeSeriesUnit.BytesPerSecond => MonitorPanelPresentation.FormatBytesPerSecond(value),
         TimeSeriesUnit.Cores => FormatCores(value),
-        _ => value.ToString("0.##", CultureInfo.InvariantCulture),
+        _ => value.ToString("0.##", CultureInfo.CurrentCulture),
     };
 
     /// <summary>
@@ -221,8 +221,8 @@ public sealed class TimeSeriesChart : Control
     /// </summary>
     private static string FormatCores(double value)
     {
-        var text = value.ToString("0.###", CultureInfo.InvariantCulture);
-        return string.Equals(text, "1", StringComparison.Ordinal) ? "1 core" : $"{text} cores";
+        var text = value.ToString("0.###", CultureInfo.CurrentCulture);
+        return FormatsText.CpuCores(text, text);
     }
 
     /// <summary>
@@ -397,12 +397,8 @@ public sealed class TimeSeriesChart : Control
         var age = TimeSpan.FromTicks(SampleInterval.Ticks * (values.Count - 1 - index));
         return age <= TimeSpan.Zero
             ? $"{value} · now"
-            : $"{value} · {FormatAge(age)} ago";
+            : $"{value} · {DurationText.Ago(DurationText.MinutesSeconds(age))}";
     }
-
-    private static string FormatAge(TimeSpan age) => age.TotalSeconds < 60
-        ? $"{(int)age.TotalSeconds} s"
-        : $"{(int)age.TotalMinutes} min {age.Seconds} s";
 
     private void DrawGrid(DrawingContext context)
     {

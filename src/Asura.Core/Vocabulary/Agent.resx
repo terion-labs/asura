@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value Anthropic. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value Bedrock. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value DeepSeek. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value GitHubCopilot. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value Google. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value MoonshotAi. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value Ollama. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value OpenAi. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI-Compatible</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value OpenAiCompatible. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value OpenRouter. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+    <comment>An item of a pop-up menu: the AiProviderKind value XAi. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+    <comment>An item of a pop-up menu: the AiProviderProtocol value AmazonBedrockConverse. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+    <comment>An item of a pop-up menu: the AiProviderProtocol value AnthropicMessages. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+    <comment>An item of a pop-up menu: the AiProviderProtocol value GitHubCopilot. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+    <comment>An item of a pop-up menu: the AiProviderProtocol value GoogleGenerativeAi. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>Open AI Chat Completions</value>
+    <comment>An item of a pop-up menu: the AiProviderProtocol value OpenAiChatCompletions. Title case, as menu items are.</comment>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+    <comment>An item of a pop-up menu: the AiProviderProtocol value OpenAiResponses. Title case, as menu items are.</comment>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argument} other {# arguments}}</value>
+    <comment>How many command-line arguments an MCP server starts with. # is the number.</comment>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {No actions} one {# entry} other {# entries}}</value>
+    <comment>How many entries the agent's action record has. # is the number.</comment>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {No enabled tools} one {# enabled tool} other {# enabled tools}}</value>
+    <comment>How many of an MCP server's tools the agent may use. # is the number.</comment>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {No enabled tools matched.} one {# enabled tool matched.} other {# enabled tools matched.}}</value>
+    <comment>How many enabled tools a test of an MCP server found again. # is the number.</comment>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {No tools} one {# tool} other {# tools}}</value>
+    <comment>How many tools a test of an MCP server found. # is the number.</comment>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {# model is available.} other {# models are available.}}</value>
+    <comment>The result of listing an AI provider's models. # is the number.</comment>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# result} other {# results}}</value>
+    <comment>How many results an agent action returned. # is the number.</comment>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# stored credential} other {# stored credentials}}</value>
+    <comment>How many stored credentials an MCP server uses. # is the number.</comment>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# tokens}}</value>
+    <comment>How many tokens a reply used, before the input and output counts. # is the number.</comment>
+  </data>
+</root>

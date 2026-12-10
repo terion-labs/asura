@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, one {# artifact} other {# artifacts}}</value>
+    <comment>How many files a diagnostics export holds. # is the number.</comment>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, one {Cleared # snapshot.} other {Cleared # snapshots.}}</value>
+    <comment>Status after recovery snapshots are removed. # is the number.</comment>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</value>
+    <comment>How many shortcut conflicts the keyboard editor found. # is the number.</comment>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, one {Export Session History (# Session)} other {Export Session History (# Sessions)}}</value>
+    <comment>Title of the save panel that exports session history. # is how many sessions.</comment>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>Discard and Show Hint</value>
+    <comment>An item of a pop-up menu: the FailedSequenceBehavior value DiscardAndShowHint. Title case, as menu items are.</comment>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>Pass Through</value>
+    <comment>An item of a pop-up menu: the FailedSequenceBehavior value PassThrough. Title case, as menu items are.</comment>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, one {# file} other {# files}}</value>
+    <comment>How many files of Asura's caches and logs a cleanup reached. # is the number.</comment>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+    <comment>Sample under Language &amp; region in Settings › Appearance, showing formats in the region chosen. {date} is a short date, {time} a time of day, {number} a number with decimals, {size} a file size.</comment>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Format sample</value>
+    <comment>Accessibility name of the line that shows a date, a time, a number and a size in the chosen region's formats.</comment>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Language</value>
+    <comment>Label of the pop-up button that chooses the language of Asura's text.</comment>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>The language Asura's text is in, and the region its dates, times, and numbers follow.</value>
+    <comment>Description of the Language &amp; region group in Settings › Appearance.</comment>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Language &amp; region</value>
+    <comment>Heading of the group in Settings › Appearance that holds Language, Region and Time format. Sentence case.</comment>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, one {Its route is now shared by all workspaces.} other {Its # routes are now shared by all workspaces.}}} one {{routes, plural, =0 {Its connection is now shared by all workspaces.} one {Its connection and route are now shared by all workspaces.} other {Its connection and # routes are now shared by all workspaces.}}} other {{routes, plural, =0 {Its {connectionTotal, number} connections are now shared by all workspaces.} one {Its {connectionTotal, number} connections and route are now shared by all workspaces.} other {Its {connectionTotal, number} connections and # routes are now shared by all workspaces.}}}}</value>
+    <comment>After a workspace is deleted, what happens to the connections and routes it owned. {connections} and {routes} are how many; {connectionTotal} is the number of connections again, for the branches with several of both.</comment>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value Asura. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>Automatic</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value Automatic. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>Custom</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value Custom. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>Gnome</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value Gnome. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>Kde</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value Kde. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>Mac OS Classic</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value MacOsClassic. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>Mac OS Liquid Glass</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value MacOsLiquidGlass. Title case, as menu items are.</comment>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows11</value>
+    <comment>An item of a pop-up menu: the PlatformProfile value Windows11. Title case, as menu items are.</comment>
+  </data>
+  <data name="PreviousRunCount" xml:space="preserve">
+    <value>{count, plural, one {# previous run} other {# previous runs}}</value>
+    <comment>How many earlier runs of Asura left recovery data. # is the number.</comment>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Pseudolocalized English</value>
+    <comment>Pop-up item for the test language, shown only in development builds. It makes text longer and accented to find layout problems.</comment>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, one {Record one terminal stroke. Conflicts are checked before the profile can be saved.} other {Record up to # strokes. Conflicts are checked before the profile can be saved.}}</value>
+    <comment>Subtitle of the shortcut recorder. # is how many keystrokes the shortcut may have.</comment>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Region</value>
+    <comment>Label of the pop-up button that chooses the region whose date, time and number formats Asura uses.</comment>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, one {This imported shortcut has too many strokes. Remove # stroke to repair it.} other {This imported shortcut has too many strokes. Remove # strokes to repair it.}}</value>
+    <comment>Shown when an imported shortcut has more keystrokes than allowed. # is how many to remove.</comment>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Changes to language and region apply after Asura restarts.</value>
+    <comment>Note under Language &amp; region when the choice differs from what Asura is running with.</comment>
+  </data>
+  <data name="RetainedRecordCount" xml:space="preserve">
+    <value>{count, plural, one {# retained record} other {# retained records}}</value>
+    <comment>How many session history records a new privacy setting removed. # is the number.</comment>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>API Key</value>
+    <comment>An item of a pop-up menu: the SecretKind value ApiKey. Title case, as menu items are.</comment>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>Certificate</value>
+    <comment>An item of a pop-up menu: the SecretKind value Certificate. Title case, as menu items are.</comment>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>Other</value>
+    <comment>An item of a pop-up menu: the SecretKind value Other. Title case, as menu items are.</comment>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>Passphrase</value>
+    <comment>An item of a pop-up menu: the SecretKind value Passphrase. Title case, as menu items are.</comment>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>Password</value>
+    <comment>An item of a pop-up menu: the SecretKind value Password. Title case, as menu items are.</comment>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>Private Key</value>
+    <comment>An item of a pop-up menu: the SecretKind value PrivateKey. Title case, as menu items are.</comment>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>Token</value>
+    <comment>An item of a pop-up menu: the SecretKind value Token. Title case, as menu items are.</comment>
+  </data>
+  <data name="SessionHistoryRecordCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {no session history records} one {# session history record} other {# session history records}}</value>
+    <comment>How many session history records an export wrote, inside a sentence. # is the number.</comment>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No slots} one {# slot} other {# slots}}</value>
+    <comment>How many panel slots a layout has, in the layout list. # is the number.</comment>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, one {# snapshot} other {# snapshots}}</value>
+    <comment>How many recovery snapshots a run saved. # is the number.</comment>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, one {# file takes up {size} in all.} other {# files take up {size} in all.}}</value>
+    <comment>How much room Asura's caches and logs take. # is the number of files; {size} is their size, such as 1.5 MB.</comment>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} of {maximum, plural, one {# stroke} other {# strokes}}</value>
+    <comment>How many keystrokes of a shortcut are recorded, out of how many it may have.</comment>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>System Default</value>
+    <comment>First pop-up item for Time format: follow the operating system.</comment>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>System Default ({value})</value>
+    <comment>First pop-up item for Language and Region: follow the operating system. {value} is what that means today, such as English or German (Germany).</comment>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No tabs} one {# tab} other {# tabs}}</value>
+    <comment>How many tabs of a workspace miss something, inside “Choose a replacement for what’s missing in …”. # is the number.</comment>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Time format</value>
+    <comment>Label of the pop-up button that chooses a 12-hour or 24-hour clock.</comment>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12-Hour</value>
+    <comment>Pop-up item for Time format: show times on a 12-hour clock with AM and PM.</comment>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24-Hour</value>
+    <comment>Pop-up item for Time format: show times on a 24-hour clock.</comment>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {No warnings} one {# warning} other {# warnings}}</value>
+    <comment>How many shortcut warnings the keyboard editor found. # is the number.</comment>
+  </data>
+</root>

@@ -4,6 +4,7 @@ using System.Text;
 using Asura.Agent;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Agent.Providers;
 
@@ -225,7 +226,7 @@ public sealed class CatalogAiProviderRuntime :
             return new AiProviderModelDiscoveryResult(
                 true,
                 "ai_provider_models_discovered",
-                models.Count == 1 ? "1 model is available." : $"{models.Count:N0} models are available.",
+                AgentText.ModelsAvailable(models.Count),
                 models);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)

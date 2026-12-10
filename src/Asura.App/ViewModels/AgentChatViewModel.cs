@@ -4,6 +4,7 @@ using System.Globalization;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -145,13 +146,13 @@ public sealed record AgentChatMessageViewModel(
 
     public bool HasFiles => IsUser && Files is { Count: > 0 };
 
-    public string FilesLabel => Files is null ? string.Empty : "Files · " + string.Join(", ", Files);
+    public string FilesLabel => Files is null ? string.Empty : "Files · " + ListText.Join(Files);
 
     public bool HasImages => IsUser && Images is { Count: > 0 };
 
     public string UsageLabel => Usage is not { } usage
         ? string.Empty
-        : $"{CountText.Of(usage.TotalTokens, "token", "tokens")} · "
+        : $"{AgentText.TokenCount(usage.TotalTokens)} · "
             + $"{Tokens(usage.InputTokens)} in / "
             + $"{Tokens(usage.OutputTokens)} out"
             + (usage.CachedInputTokens > 0
@@ -461,12 +462,12 @@ public sealed record AgentProgressViewModel
     public double ProgressValue => Percent.GetValueOrDefault();
 
     public string PercentLabel => Percent is { } percent
-        ? $"{percent.ToString(CultureInfo.InvariantCulture)}%"
+        ? PercentText.Format(percent)
         : string.Empty;
 
     public string AccessibleName => Percent is { } percent
         ? $"AI agent progress · {Message} · "
-            + $"{percent.ToString(CultureInfo.InvariantCulture)} percent"
+            + PercentText.Spoken(percent)
         : $"AI agent progress · {Message} · in progress";
 }
 
@@ -481,7 +482,7 @@ public sealed record AgentQuestionCardViewModel
         ArgumentNullException.ThrowIfNull(question);
         Id = question.Id;
         Question = string.Concat(question.Question);
-        ExpiresAt = DisplayDates.Format(question.ExpiresAtUtc);
+        ExpiresAt = DateText.Format(question.ExpiresAtUtc);
         ContentOrigin = question.ContentOrigin;
     }
 
@@ -1143,7 +1144,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             100);
 
     public string ContextWindowPercentLabel =>
-        $"{ContextWindowPercent.ToString("0", CultureInfo.CurrentCulture)}%";
+        PercentText.Format(ContextWindowPercent);
 
     /// <summary>The context ring's name: "Context: 12% used".</summary>
     public string ContextWindowAccessibleName => $"Context: {ContextWindowPercentLabel} used";
@@ -1626,7 +1627,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     /// "2 Terminal panels" when they are all one type, "3 panels" otherwise.
     /// </summary>
     public string ContextInspectorSummary =>
-        PanelTypeNames.Count([.. ContextItems.Select(item => item.Kind)]);
+        PanelTypeNames.DisplayCount([.. ContextItems.Select(item => item.Kind)]);
 
     public string ContextInspectorAccessibleName =>
         $"Inspect agent context · {ContextInspectorSummary}";
@@ -1693,10 +1694,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public string AuditSummary => IsAuditLoading
         ? "Loading"
-        : AuditEntries.Count == 0
-            ? "No actions"
-            : $"{AuditEntries.Count.ToString(CultureInfo.InvariantCulture)} "
-              + (AuditEntries.Count == 1 ? "entry" : "entries");
+        : AgentText.AuditEntryCount(AuditEntries.Count);
 
     public bool CanRefreshAudit =>
         CanShowAudit && IsAuditExpanded && !IsAuditLoading;
@@ -3266,7 +3264,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             _profiles.Profiles
                 .Where(profile => profile.IsEnabled)
                 .OrderBy(profile => profile.Order)
-                .ThenBy(profile => profile.Name, StringComparer.OrdinalIgnoreCase));
+                .ThenBy(profile => profile.Name, DisplayOrder.Instance));
         if (hadProvider != HasProvider)
         {
             OnPropertyChanged(nameof(HasProvider));
@@ -3335,7 +3333,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                     item.RunId,
                     item.Title,
                     item.Model ?? "Model unavailable",
-                    DisplayDates.Format(item.UpdatedAt),
+                    DateText.Format(item.UpdatedAt),
                     item.RunId == (snapshot.SelectedConversationRunId
                         ?? snapshot.RunId)
                         || item.RunId == _runId && snapshot.HasMessages,
@@ -3776,7 +3774,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                 " → ",
                 action.Phases.Select(phase => AgentPolicyPresentation.OutcomeName(phase.Outcome))),
             AuditActionResult(action),
-            DisplayDates.FormatWithSeconds(action.OccurredAtUtc),
+            DateText.FormatWithSeconds(action.OccurredAtUtc),
             details);
     }
 
@@ -3784,7 +3782,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         AgentRunAuditPolicyEntry policy)
     {
         var result = policy.YoloExpiresAtUtc is { } expiry
-            ? $"Access ends {DisplayDates.Format(expiry)}"
+            ? $"Access ends {DateText.Format(expiry)}"
             : string.Empty;
         return new AgentAuditEntryViewModel(
             "Permissions",
@@ -3793,7 +3791,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             string.Empty,
             string.Empty,
             result,
-            DisplayDates.FormatWithSeconds(policy.OccurredAtUtc),
+            DateText.FormatWithSeconds(policy.OccurredAtUtc),
             [
                 new(
                     "Policy generation",
@@ -3827,21 +3825,16 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         var values = new List<string>(2);
         if (action.ExecutionDurationMilliseconds is { } duration)
         {
-            values.Add($"Took {FormatDuration(duration)}");
+            values.Add($"Took {DurationText.Elapsed(duration)}");
         }
 
         if (action.ResultCount is { } count)
         {
-            values.Add(CountText.Of(count, "result", "results"));
+            values.Add(AgentText.ResultCount(count));
         }
 
         return string.Join(" · ", values);
     }
-
-    private static string FormatDuration(long milliseconds) =>
-        milliseconds < 1_000
-            ? $"{milliseconds.ToString("N0", CultureInfo.CurrentCulture)} ms"
-            : $"{(milliseconds / 1_000d).ToString("0.#", CultureInfo.CurrentCulture)} s";
 
     private static string ShortDigest(AgentActionDigest digest) =>
         $"{digest.Value[..12]}…";
@@ -4051,7 +4044,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
                     argument.Name,
                     argument.DisplayValue,
                     argument.IsSensitive))],
-            DisplayDates.Format(approval.ExpiresAtUtc),
+            DateText.Format(approval.ExpiresAtUtc),
             approval.TemporarilyYieldsTerminalInput)
         {
             TargetDisplayTitle = displayTitle,
@@ -4074,7 +4067,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             request.TargetTitle,
             FormatTarget(request.Target),
             [.. request.AffectedToolTitles],
-            DisplayDates.Format(request.ExpiresAtUtc));
+            DateText.Format(request.ExpiresAtUtc));
     }
 
     private static AgentYoloAuthorityViewModel? CreateYoloAuthority(
@@ -4097,7 +4090,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         return new AgentYoloAuthorityViewModel(
             FormatTarget(authority.Target),
             $"{duration.TotalMinutes:0} min window",
-            DisplayDates.Format(authority.ExpiresAtUtc));
+            DateText.Format(authority.ExpiresAtUtc));
     }
 
     private static string FormatTarget(AgentTarget? target) =>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Password</value>
+    <comment>An item of a pop-up menu: the ConnectionAuthenticationChoice value Password. Title case, as menu items are.</comment>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Private Key</value>
+    <comment>An item of a pop-up menu: the ConnectionAuthenticationChoice value PrivateKey. Title case, as menu items are.</comment>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH Agent</value>
+    <comment>An item of a pop-up menu: the ConnectionAuthenticationChoice value SshAgent. Title case, as menu items are.</comment>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>System Configuration</value>
+    <comment>An item of a pop-up menu: the ConnectionAuthenticationChoice value SystemConfiguration. Title case, as menu items are.</comment>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Active</value>
+    <comment>An item of a pop-up menu: the FtpConnectionMode value Active. Title case, as menu items are.</comment>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Auto Passive</value>
+    <comment>An item of a pop-up menu: the FtpConnectionMode value AutoPassive. Title case, as menu items are.</comment>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Passive</value>
+    <comment>An item of a pop-up menu: the FtpConnectionMode value Passive. Title case, as menu items are.</comment>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Explicit TLS</value>
+    <comment>An item of a pop-up menu: the FtpSecurityMode value ExplicitTls. Title case, as menu items are.</comment>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Implicit TLS</value>
+    <comment>An item of a pop-up menu: the FtpSecurityMode value ImplicitTls. Title case, as menu items are.</comment>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Plaintext</value>
+    <comment>An item of a pop-up menu: the FtpSecurityMode value Plaintext. Title case, as menu items are.</comment>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Guest</value>
+    <comment>An item of a pop-up menu: the SmbCredentialMode value Guest. Title case, as menu items are.</comment>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Username Password</value>
+    <comment>An item of a pop-up menu: the SmbCredentialMode value UsernamePassword. Title case, as menu items are.</comment>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Accept New</value>
+    <comment>An item of a pop-up menu: the SshHostKeyPolicy value AcceptNew. Title case, as menu items are.</comment>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Insecure Ignore</value>
+    <comment>An item of a pop-up menu: the SshHostKeyPolicy value InsecureIgnore. Title case, as menu items are.</comment>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Not Applicable</value>
+    <comment>An item of a pop-up menu: the SshHostKeyPolicy value NotApplicable. Title case, as menu items are.</comment>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Strict</value>
+    <comment>An item of a pop-up menu: the SshHostKeyPolicy value Strict. Title case, as menu items are.</comment>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>This build's {engine} driver doesn't understand {names}. Remove {count, plural, one {it} other {them}} from the URL, or write the connection out as keyword=value pairs instead.</value>
+    <comment>Error when a database URL has parameters the driver can't use. {engine} is the database, such as PostgreSQL; {names} lists the parameters; {count} is how many.</comment>
+  </data>
+</root>

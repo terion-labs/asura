@@ -1,4 +1,5 @@
 using Asura.App.Controls;
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
@@ -31,7 +32,7 @@ public sealed partial class GitTagDeleteDialog : DialogWindow
         }
         else
         {
-            checkbox.Content = $"Also delete on remotes ({string.Join(", ", remoteNames)})";
+            checkbox.Content = $"Also delete on remotes ({ListText.Join(remoteNames)})";
         }
     }
 

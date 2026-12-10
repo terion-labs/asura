@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -148,7 +149,7 @@ public sealed class AiProviderSettingsViewModel : ObservableObject, IDisposable
             Definitions,
             [.. _snapshot.AiProviderProfiles
                 .OrderBy(item => item.Value.Order)
-                .ThenBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+                .ThenBy(item => item.Value.Name, DisplayOrder.Instance)
                 .Select(item => CreateDefinitionItem(item, descriptors, diagnostics, secrets))]);
         OnPropertyChanged(nameof(Definitions));
         OnPropertyChanged(nameof(Profiles));

@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -103,7 +104,7 @@ public sealed record NetworkCredentialOption(
         _ => "Storage unavailable",
     };
 
-    private string UpdatedLabel => DisplayDates.Format(UpdatedAt, "unknown");
+    private string UpdatedLabel => DateText.Format(UpdatedAt, "unknown");
 }
 
 /// <summary>
@@ -841,7 +842,7 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
             .Where(item => item.Kind == expectedKind || item.Reference == reference)
             .Concat(_pendingCredentials.Values.Where(item =>
                 item.PendingTarget == target || item.Reference == reference))
-            .OrderBy(item => item.Label, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Label, DisplayOrder.Instance)
             .ToList();
         if (reference is { } bound
             && options.All(item => item.Reference != bound))

@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Windows.Input;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -272,7 +273,7 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
     };
 
     public string CpuText => Snapshot?.ObservedCpuPercent is { } value
-        ? $"{value.ToString("0.0", CultureInfo.InvariantCulture)}%"
+        ? PercentText.Format(value, "0.0")
         : "Unavailable";
 
     public string MemoryText => MonitorPanelPresentation.FormatBytes(
@@ -295,15 +296,15 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
         : "Process details unavailable";
 
     public string UptimeText => Snapshot is { } snapshot
-        ? MonitorPanelPresentation.FormatDuration(snapshot.HostUptime)
+        ? DurationText.Compact(snapshot.HostUptime)
         : "Unavailable";
 
     public string ProcessorCountText => Snapshot is { } snapshot
-        ? snapshot.LogicalProcessorCount.ToString(CultureInfo.InvariantCulture)
+        ? snapshot.LogicalProcessorCount.ToString(CultureInfo.CurrentCulture)
         : "Unavailable";
 
     public string CapturedAtText => Snapshot is { } snapshot
-        ? $"Captured {DisplayDates.FormatTime(snapshot.CapturedAtUtc)}"
+        ? $"Captured {DateText.FormatTime(snapshot.CapturedAtUtc)}"
         : "No sample captured";
 
     /// <summary>
@@ -621,12 +622,12 @@ public sealed class ProcessMonitorEntryViewModel : ObservableObject
     public string Name => Entry.Name;
 
     public string Cpu => Entry.CpuPercent is { } value
-        ? $"{value.ToString("0.0", CultureInfo.InvariantCulture)}%"
+        ? PercentText.Format(value, "0.0")
         : "—";
 
     public string Memory => MonitorPanelPresentation.FormatBytes(Entry.WorkingSetBytes);
 
-    public string Started => DisplayDates.Format(Entry.StartedAtUtc);
+    public string Started => DateText.Format(Entry.StartedAtUtc, "Unknown");
 
     public string AccessibleSummary =>
         $"PID {ProcessId}, {Name}, CPU {MonitorPanelPresentation.AccessiblePercent(Entry.CpuPercent)}, "
@@ -984,7 +985,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     };
 
     public string CapturedAtText => Snapshot is { } snapshot
-        ? $"Captured {DisplayDates.FormatTime(snapshot.CapturedAtUtc)}"
+        ? $"Captured {DateText.FormatTime(snapshot.CapturedAtUtc)}"
         : "No sample captured";
 
     /// <summary>
@@ -995,7 +996,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     /// </summary>
     public string ShowingText => Snapshot is null
         ? string.Empty
-        : $"{Processes.Count:N0} process{(Processes.Count == 1 ? string.Empty : "es")}";
+        : MonitorText.ProcessCount(Processes.Count);
 
     public Task Start()
     {
@@ -1343,14 +1344,6 @@ internal static class MonitorPanelPresentation
     public static string FormatBytes(long? bytes) =>
         bytes is { } value ? ByteSize.Format(Math.Max(0, value)) : "Unavailable";
 
-    public static string FormatDuration(TimeSpan duration)
-    {
-        var bounded = duration < TimeSpan.Zero ? TimeSpan.Zero : duration;
-        return bounded.TotalDays >= 1
-            ? $"{(int)bounded.TotalDays}d {bounded.Hours}h {bounded.Minutes}m"
-            : $"{bounded.Hours}h {bounded.Minutes}m";
-    }
-
     public static string FormatBytesPerSecond(double? bytesPerSecond)
     {
         if (bytesPerSecond is not { } rate || !double.IsFinite(rate))
@@ -1359,10 +1352,10 @@ internal static class MonitorPanelPresentation
         }
 
         var bytes = (long)Math.Min(Math.Round(Math.Max(0, rate)), long.MaxValue);
-        return $"{ByteSize.Format(bytes)}/s";
+        return ByteSize.PerSecond(bytes);
     }
 
     public static string AccessiblePercent(double? value) => value is { } percent
-        ? $"{percent.ToString("0.0", CultureInfo.InvariantCulture)} percent"
+        ? PercentText.Spoken(percent, "0.0")
         : "unavailable";
 }

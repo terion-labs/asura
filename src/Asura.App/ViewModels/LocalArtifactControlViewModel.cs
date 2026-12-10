@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -26,10 +27,7 @@ public sealed record LocalArtifactItemViewModel
                 summary.Kind,
                 "The local artifact kind isn't supported."),
         };
-        FileCountLabel = summary.FileCount == 0
-            ? "No files"
-            : $"{summary.FileCount.ToString("N0", CultureInfo.InvariantCulture)} "
-                + $"file{(summary.FileCount == 1 ? string.Empty : "s")}";
+        FileCountLabel = FilesText.FileCountOrNone(summary.FileCount);
         SizeLabel = FormatBytes(summary.TotalBytes);
     }
 
@@ -51,21 +49,8 @@ public sealed record LocalArtifactItemViewModel
 
     public bool HasFiles => FileCount > 0;
 
-    internal static string FormatBytes(long bytes)
-    {
-        const long kibibyte = 1024;
-        const long mebibyte = kibibyte * 1024;
-        const long gibibyte = mebibyte * 1024;
-        return bytes switch
-        {
-            < kibibyte => $"{bytes.ToString("N0", CultureInfo.InvariantCulture)} B",
-            < mebibyte =>
-                $"{(bytes / (double)kibibyte).ToString("0.0", CultureInfo.InvariantCulture)} KiB",
-            < gibibyte =>
-                $"{(bytes / (double)mebibyte).ToString("0.0", CultureInfo.InvariantCulture)} MiB",
-            _ => $"{(bytes / (double)gibibyte).ToString("0.0", CultureInfo.InvariantCulture)} GiB",
-        };
-    }
+    /// <summary>Asura's own storage counts in binary units, the way the disk allocates it.</summary>
+    internal static string FormatBytes(long bytes) => ByteSize.FormatBinary(bytes);
 }
 
 /// <summary>
@@ -401,8 +386,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
         var bytes = inventory.Artifacts.Sum(static item => item.TotalBytes);
         return files == 0
             ? "No app-managed cache files or inactive persistent logs are stored."
-            : $"{FormatFileCount(files)} {(files == 1 ? "takes" : "take")} up "
-                + $"{LocalArtifactItemViewModel.FormatBytes(bytes)} in all.";
+            : SettingsText.StorageFilesTakeUp(files, LocalArtifactItemViewModel.FormatBytes(bytes));
     }
 
     private static string ClearStatus(LocalArtifactClearReceipt receipt) =>
@@ -411,9 +395,7 @@ public sealed class LocalArtifactControlViewModel : ObservableObject, IDisposabl
             : $"Cleared {FormatFileCount(receipt.FilesRemoved)} "
                 + $"({LocalArtifactItemViewModel.FormatBytes(receipt.BytesRemoved)}).";
 
-    private static string FormatFileCount(long count) =>
-        $"{count.ToString("N0", CultureInfo.InvariantCulture)} "
-        + $"file{(count == 1 ? string.Empty : "s")}";
+    private static string FormatFileCount(long count) => SettingsText.FileCount(count);
 
     private Task PublishAsync(Action action, CancellationToken cancellationToken)
     {

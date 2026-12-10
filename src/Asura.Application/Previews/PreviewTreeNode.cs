@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application.Previews;
 
@@ -95,7 +96,7 @@ public static class PreviewTreeBuilder
         }
 
         private static string Describe(int count) =>
-            CountText.OrNone(count, "item", "items");
+            CommonText.ItemCount(count);
     }
 
     /// <summary>

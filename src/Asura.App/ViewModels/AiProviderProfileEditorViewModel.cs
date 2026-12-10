@@ -3,6 +3,7 @@ using System.Text;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -1057,7 +1058,7 @@ public sealed class AiProviderProfileEditorViewModel : ObservableObject
         options.AddRange(secrets
             .Where(item => item.SecretScope.Kind == SecretScopeKind.AiProvider
                 && string.Equals(item.SecretScope.OwnerId, _id.Value, StringComparison.Ordinal))
-            .OrderBy(item => item.Label, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Label, DisplayOrder.Instance)
             .Select(item => new AiProviderSecretOption(
                 item.Reference,
                 item.Label,

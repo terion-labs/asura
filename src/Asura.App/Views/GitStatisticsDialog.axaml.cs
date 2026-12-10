@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.RegularExpressions;
 using Asura.App.Controls;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia;
 using Avalonia.Automation;
@@ -16,7 +17,7 @@ public sealed record GitContributorRow(int Commits, string Author)
 {
     public string CommitsText => Commits.ToString("N0", CultureInfo.CurrentCulture);
 
-    public string AccessibleName => $"{Author}, {CountLabel.InSentence(Commits, "commit")}";
+    public string AccessibleName => $"{Author}, {GitText.CommitCountInSentence(Commits)}";
 }
 
 public sealed partial class GitStatisticsDialog : DialogWindow
@@ -53,7 +54,7 @@ public sealed partial class GitStatisticsDialog : DialogWindow
 
     /// <summary>The line over the treemap: how many files, and their size in the units the rest of the app uses.</summary>
     internal static string SummaryText(GitRepositoryStatistics statistics) =>
-        $"{CountLabel.Format(statistics.Directories.Sum(directory => directory.Files), "tracked file")} · {ByteSize.Format(statistics.Directories.Sum(directory => directory.Bytes))}";
+        $"{FilesText.TrackedFileCountOrNone(statistics.Directories.Sum(directory => directory.Files))} · {ByteSize.Format(statistics.Directories.Sum(directory => directory.Bytes))}";
 
     /// <summary>
     /// The rows of <c>git shortlog -sne</c>: a count, a tab, and the author.
@@ -130,7 +131,7 @@ public sealed partial class GitStatisticsDialog : DialogWindow
             },
         };
         AutomationProperties.SetName(card, $"{item.Path}, {ByteSize.Format(item.Bytes)}");
-        ToolTip.SetTip(card, $"{item.Path}: {CountLabel.Format(item.Files, "file")}, {ByteSize.Format(item.Bytes)}");
+        ToolTip.SetTip(card, $"{item.Path}: {FilesText.FileCountOrNone(item.Files)}, {ByteSize.Format(item.Bytes)}");
         Canvas.SetLeft(card, rectangle.X); Canvas.SetTop(card, rectangle.Y);
         Treemap.Children.Add(card);
     }

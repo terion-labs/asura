@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 
@@ -32,7 +33,7 @@ public sealed class AvaloniaRecentSessionHistoryPathPicker(Func<Window> owner)
         cancellationToken.ThrowIfCancellationRequested();
         var selected = await _owner().StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
         {
-            Title = recordCount == 1 ? "Export Session History (1 Session)" : $"Export Session History ({recordCount:N0} Sessions)",
+            Title = SettingsText.ExportSessionHistoryTitle(recordCount),
             SuggestedFileName = suggestedFileName,
             DefaultExtension = "json",
             FileTypeChoices = [HistoryFileType],

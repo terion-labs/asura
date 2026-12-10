@@ -2,6 +2,7 @@ using System.ComponentModel;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -234,7 +235,7 @@ public sealed class TerminalSettingsViewModel : ObservableObject, IDisposable
     private void ApplyTerminalProfile(DefinitionCatalogSnapshot snapshot)
     {
         var terminal = snapshot.TerminalProfiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .FirstOrDefault();
         if (terminal is null)
         {

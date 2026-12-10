@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -165,7 +166,7 @@ public sealed class DatabaseWorkerDiagramView : UserControl
     private void ZoomBy(double factor)
     {
         _zoom = Math.Clamp(_zoom * factor, 0.1, 100);
-        _fit.Content = $"{Math.Round(_zoom * 100)}%";
+        _fit.Content = PercentText.Format(Math.Round(_zoom * 100));
         RequestViewport();
     }
 

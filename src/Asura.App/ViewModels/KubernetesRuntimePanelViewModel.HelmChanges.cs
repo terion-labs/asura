@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -112,7 +113,7 @@ internal static class KubernetesHelmChangeText
         return $"{Kind(review.Kind)}: {contextName} · {review.Namespace}/{review.Release} · revision {review.ExpectedRevision.ToString(CultureInfo.InvariantCulture)}.\n"
             + $"Chart: {review.PinnedChartReference ?? "unchanged"} · version {review.ChartVersion ?? "unchanged"}{rollback}\n"
             + $"Values SHA256: {review.ValuesSha256 ?? "none"}\n"
-            + $"{hooks} · {values} · Expires {DisplayDates.FormatTime(review.ExpiresAt)}. Helm checks the revision before dispatch; concurrent release changes can still race.";
+            + $"{hooks} · {values} · Expires {DateText.FormatTime(review.ExpiresAt)}. Helm checks the revision before dispatch; concurrent release changes can still race.";
     }
 
     public static string Outcome(KubernetesMutationOutcome outcome) => outcome switch

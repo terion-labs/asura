@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Media;
 
 namespace Asura.App.ViewModels;
@@ -137,7 +138,7 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
 
         return [.. installed
             .Distinct(StringComparer.OrdinalIgnoreCase)
-            .OrderBy(name => name, StringComparer.CurrentCultureIgnoreCase)];
+            .OrderBy(name => name, DisplayOrder.Instance)];
     }
 
     /// <summary>
@@ -582,7 +583,7 @@ public sealed class TerminalProfileEditorViewModel : ObservableObject
             .Where(keymap => keymap.Layer == KeymapLayer.Terminal)
             .GroupBy(keymap => keymap.Id)
             .Select(group => group.First())
-            .OrderBy(keymap => keymap.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(keymap => keymap.Name, DisplayOrder.Instance)
             .ThenBy(keymap => keymap.Id.Value, StringComparer.Ordinal)
             .Select(keymap => new TerminalKeymapOption(keymap.Id, keymap.Name, IsAvailable: true))
             .ToList();

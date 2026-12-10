@@ -2,6 +2,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using Avalonia;
 using Avalonia.Automation;

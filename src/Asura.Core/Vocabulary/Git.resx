@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {No changes} one {# change} other {# changes}}</value>
+    <comment>How many changes the working tree has, in the Git panel's status line. # is the number.</comment>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {no commits} one {# commit} other {# commits}}</value>
+    <comment>How many commits a contributor made, read aloud after their name. # is the number.</comment>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Discard Change} other {Discard Changes}}</value>
+    <comment>The confirming button of the discard dialog.</comment>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {“{path}” returns to its last staged or committed content; an untracked file is deleted.} other {“{path}” and {more, number} more return to their last staged or committed content; untracked files are deleted.}}</value>
+    <comment>Body of the discard dialog. {path} is the first file; {more} is how many other files are discarded with it.</comment>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Discard This Change?} other {Discard # Changes?}}</value>
+    <comment>Title of the dialog that confirms discarding working-tree changes. # is the number.</comment>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+    <comment>An item of a pop-up menu: the GitHostingProvider value GitHub. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+    <comment>An item of a pop-up menu: the GitHostingProvider value GitLab. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Drop</value>
+    <comment>An item of a pop-up menu: the GitRebaseAction value Drop. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>An item of a pop-up menu: the GitRebaseAction value Edit. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+    <comment>An item of a pop-up menu: the GitRebaseAction value Fixup. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Pick</value>
+    <comment>An item of a pop-up menu: the GitRebaseAction value Pick. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Reword</value>
+    <comment>An item of a pop-up menu: the GitRebaseAction value Reword. Title case, as menu items are.</comment>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+    <comment>An item of a pop-up menu: the GitRebaseAction value Squash. Title case, as menu items are.</comment>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {No repositories} one {# repository} other {# repositories}}</value>
+    <comment>How many repositories a hosting account lists. # is the number.</comment>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {No revisions} one {# revision} other {# revisions}}</value>
+    <comment>How many revisions of a file the history lists. # is the number.</comment>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {No unresolved files} one {# unresolved file} other {# unresolved files}}</value>
+    <comment>How many conflicted files a merge or rebase still has. # is the number.</comment>
+  </data>
+</root>

@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using FluentIcons.Common;
 
@@ -50,8 +51,8 @@ public sealed record DockerLogRowViewModel(
         ? moment.Ticks % TimeSpan.TicksPerSecond < TimeSpan.TicksPerMillisecond
             // A whole second carries no fraction: ",000" on every line of an
             // engine that writes whole seconds is noise, not precision.
-            ? DisplayDates.FormatTime(moment)
-            : DisplayDates.FormatPreciseTime(moment)
+            ? DateText.FormatTime(moment)
+            : DateText.FormatPreciseTime(moment)
         : Timestamp;
 
     /// <summary>
@@ -151,7 +152,7 @@ public sealed record DockerInspectionRow(string Name, string Value)
         if (DockerLogRowViewModel.ParseEngineTime(value) is { } moment)
         {
             // The engine writes "0001-01-01T00:00:00Z" for a time it never set.
-            value = moment.Year <= 1 ? "Never" : DisplayDates.Format(moment);
+            value = moment.Year <= 1 ? "Never" : DateText.Format(moment);
         }
         else if (property.Name.EndsWith("Size", StringComparison.Ordinal)
             && long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var bytes))

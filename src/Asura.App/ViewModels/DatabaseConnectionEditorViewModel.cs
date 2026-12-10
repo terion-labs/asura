@@ -3,6 +3,7 @@ using System.Runtime.CompilerServices;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -844,7 +845,7 @@ public sealed class DatabaseConnectionEditorViewModel : ObservableObject
         };
         options.AddRange(connections
             .Where(item => item.Endpoint is ConnectionEndpoint.Ssh)
-            .OrderBy(item => item.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Name, DisplayOrder.Instance)
             .Select(item => new DatabaseTunnelOption(item.Id, item.Name)));
         if (existing?.TunnelConnectionId is { } tunnelId
             && options.All(item => item.Id != tunnelId))

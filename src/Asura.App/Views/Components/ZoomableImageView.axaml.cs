@@ -1,4 +1,5 @@
 using System;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
@@ -287,7 +288,7 @@ public sealed partial class ZoomableImageView : UserControl
             * Matrix.CreateScale(_scale, _scale)
             * Matrix.CreateTranslation(_offset.X, _offset.Y));
 
-        ZoomLevelText.Text = $"{Math.Round(_scale * 100)}%";
+        ZoomLevelText.Text = PercentText.Format(Math.Round(_scale * 100));
         Toolbar.IsVisible = Source is not null;
     }
 }

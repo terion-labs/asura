@@ -1,6 +1,7 @@
 using System.Data.Common;
 using System.Diagnostics;
 using Asura.Application;
+using Asura.Application.Localization;
 using Asura.Databases;
 using Asura.Files;
 using Asura.Infrastructure;
@@ -311,6 +312,7 @@ internal sealed partial class DatabaseOperationWorker(
         var start = new ProcessStartInfo(launch.Executable);
         foreach (var prefix in launch.PrefixArguments) { start.ArgumentList.Add(prefix); }
         start.ArgumentList.Add(Marker);
+        ProcessLocale.AddTo(start.Environment);
         return start;
     }
 

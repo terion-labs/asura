@@ -2,6 +2,7 @@ using System.Globalization;
 using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -42,7 +43,7 @@ public sealed class KubernetesDatesTests
 
         var details = KubernetesResourceDetails.Project(pod, Now, []);
 
-        Assert.Equal($"30m ago · {DisplayDates.Format(changed)}", Assert.Single(details.Conditions).ChangedAt);
+        Assert.Equal($"30m ago · {DateText.Format(changed)}", Assert.Single(details.Conditions).ChangedAt);
     }
 
     [Fact]
@@ -52,7 +53,7 @@ public sealed class KubernetesDatesTests
         var sampled = new DateTimeOffset(2026, 9, 17, 11, 59, 30, TimeSpan.Zero);
         var usage = new KubernetesUsageRow(new("api", "team", "api", sampled, "30s", 0.25m, 1.5m * 1024 * 1024 * 1024));
 
-        Assert.Equal($"{DisplayDates.Format(sampled)} · Window 30s", usage.Sample);
+        Assert.Equal($"{DateText.Format(sampled)} · Window 30s", usage.Sample);
         Assert.Equal("CPU 0.25 cores · Memory 1.6 GB", usage.Usage);
         Assert.Equal(
             "Timestamp unavailable · Window 30s",
@@ -99,9 +100,9 @@ public sealed class KubernetesDatesTests
         var moment = new DateTimeOffset(2026, 9, 17, 14, 5, 9, TimeSpan.Zero);
         var german = CultureInfo.GetCultureInfo("de-DE");
 
-        Assert.Equal(moment.ToLocalTime().ToString("t", german), DisplayDates.FormatShortTime(moment));
-        Assert.Equal(moment.ToLocalTime().ToString("T", german), DisplayDates.FormatTime(moment, "Time unknown"));
-        Assert.Equal("Time unknown", DisplayDates.FormatTime(null, "Time unknown"));
+        Assert.Equal(moment.ToLocalTime().ToString("t", german), DateText.FormatShortTime(moment));
+        Assert.Equal(moment.ToLocalTime().ToString("T", german), DateText.FormatTime(moment, "Time unknown"));
+        Assert.Equal("Time unknown", DateText.FormatTime(null, "Time unknown"));
     }
 
     [Theory]
@@ -114,7 +115,7 @@ public sealed class KubernetesDatesTests
 
         var row = new KubernetesHelmRevisionRow(new(3, "deployed", "redis-19.0.1", "7.2", updated));
 
-        Assert.Equal(DisplayDates.Format(moment), row.Updated);
+        Assert.Equal(DateText.Format(moment), row.Updated);
         Assert.Equal(3, row.Number);
     }
 

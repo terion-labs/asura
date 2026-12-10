@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -128,7 +129,7 @@ public sealed class LayoutDesignerSlotViewModel : ObservableObject
     /// dock-based designer edits.
     /// </summary>
     public string SizeLabel =>
-        $"{Math.Round(WidthShare * 100)}% × {Math.Round(HeightShare * 100)}%";
+        $"{PercentText.Format(Math.Round(WidthShare * 100))} × {PercentText.Format(Math.Round(HeightShare * 100))}";
 
     public bool UsesOrangePalette => PaletteIndex == 0;
 

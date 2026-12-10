@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App;
 
@@ -56,25 +57,18 @@ public sealed record RunningSessionCensus(
                 : "Asura couldn't confirm that every session is idle. Quitting ends any that are still running.";
         }
 
-        var count = Sessions.Count == 1
-            ? "1 session"
-            : string.Create(CultureInfo.CurrentCulture, $"{Sessions.Count} sessions");
-        var windows = WindowCount == 1
-            ? "1 window"
-            : string.Create(CultureInfo.CurrentCulture, $"{WindowCount} windows");
         var place = (WindowCount > 0, IncludesQuickTerminal) switch
         {
-            (true, true) => $" in {windows} and Quick Terminal",
-            (true, false) => $" in {windows}",
-            (false, true) => " in Quick Terminal",
+            (true, true) => ShellText.RunningInWindowsAndQuickTerminal(WindowCount),
+            (true, false) => ShellText.RunningInWindows(WindowCount),
+            (false, true) => ShellText.RunningInQuickTerminal,
             _ => string.Empty,
         };
-        var verb = Sessions.Count == 1 ? "is" : "are";
         // With unchecked windows there may be more than the one counted.
         var pronoun = Sessions.Count == 1 && IsComplete ? "it" : "them";
         var unconfirmed = IsComplete
             ? string.Empty
             : " Others couldn't be checked.";
-        return $"{count}{place} {verb} still running.{unconfirmed} Quitting ends {pronoun}.";
+        return $"{ShellText.SessionsStillRunning(Sessions.Count, place)}{unconfirmed} Quitting ends {pronoun}.";
     }
 }

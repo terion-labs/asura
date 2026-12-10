@@ -614,7 +614,7 @@
                             </controls:ListItem.Leading>
                             <controls:ListItem.Trailing>
                               <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                                <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding SlotCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=slot}" />
+                                <controls:StatusChip Shape="Rounded" Tone="Default" Content="{Binding SlotCount, Converter={x:Static views:CountLabel.Slots}}" />
                                 <Button Classes="SecondaryButton" Click="OnEditLayoutClick" Content="Edit…" AutomationProperties.Name="{Binding Name, StringFormat={}Edit layout {0}}" />
                               </StackPanel>
                             </controls:ListItem.Trailing>
@@ -817,8 +817,8 @@
                     </StackPanel>
                     <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding KeybindingEditorSession.StateSummary}" />
                   </StackPanel>
-                  <controls:StatusChip Grid.Column="1" VerticalAlignment="Center" Content="{Binding KeybindingEditorSession.ConflictCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=conflict}" />
-                  <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Content="{Binding KeybindingEditorSession.WarningCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=warning}" />
+                  <controls:StatusChip Grid.Column="1" VerticalAlignment="Center" Content="{Binding KeybindingEditorSession.ConflictCount, Converter={x:Static views:CountLabel.Conflicts}}" />
+                  <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Content="{Binding KeybindingEditorSession.WarningCount, Converter={x:Static views:CountLabel.Warnings}}" />
                 </Grid>
               </controls:SurfaceCard>
 

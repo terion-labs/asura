@@ -12,8 +12,10 @@ using Asura.App;
 using Asura.App.Controls;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
+using Asura.Application.Localization;
 using Asura.Application.Previews;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 using Asura.Git;
 using FluentIcons.Common;
@@ -189,7 +191,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IBrowserStartupRecovery? browserStartupRecovery = null,
         IBrowserHistory? browserHistory = null,
         IKubernetesPanelSessionFactory? kubernetesPanelSessionFactory = null,
-        IAgentDesktopSessionHost? agentDesktopSessionHost = null)
+        IAgentDesktopSessionHost? agentDesktopSessionHost = null,
+        LocaleSettings? localeSettings = null)
     {
         SessionClient = sessionClient ?? throw new ArgumentNullException(nameof(sessionClient));
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy
@@ -205,6 +208,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             agentDesktopSessionHost,
             _uiThreadDispatcher);
         BrowserStartupRecovery = new(browserStartupRecovery, _uiThreadDispatcher);
+        LanguageRegion = new(localeSettings);
         _workspaceNetworkRuntime = workspaceNetworkRuntime;
         _inactiveWorkspaceNetwork = new WorkspaceNetworkControlViewModel(
             new WorkspaceNetworkPolicyUpdate(NetworkPolicy.Direct, []),
@@ -1026,6 +1030,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
 
     public ApplicationUpdateViewModel ApplicationUpdates { get; }
+
+    /// <summary>Settings › Appearance › Language &amp; region.</summary>
+    public LanguageRegionSettingsViewModel LanguageRegion { get; }
 
     public IReadOnlyList<ProductComponentViewModel> ProductComponents { get; }
 
@@ -2079,7 +2086,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             }
 
             AgentSavedScreenTargetStatus =
-                $"Opened “{tab.Title}” with {CountText.Of(tab.Panels.Count, "panel", "panels")}. Review the tab, then allow the agent to use it.";
+                $"Opened “{tab.Title}” with {CommonText.PanelCount(tab.Panels.Count)}. Review the tab, then allow the agent to use it.";
             NotifyAgentSavedScreenTargetChanged();
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
@@ -2113,7 +2120,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _agentSavedScreenLiveTarget = pending.Authorize();
         error = string.Empty;
         AgentSavedScreenTargetStatus =
-            $"The agent can use “{pending.TabName}” and its {CountText.Of(pending.PanelCount, "panel", "panels")}. Later changes to the saved screen don't change which tab the agent uses.";
+            $"The agent can use “{pending.TabName}” and its {CommonText.PanelCount(pending.PanelCount)}. Later changes to the saved screen don't change which tab the agent uses.";
         NotifyAgentSavedScreenTargetChanged();
         return true;
     }
@@ -5115,7 +5122,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 .FirstOrDefault(item => item.Value.Id == ThemePreference.Default.Id)
                 ?.Revision,
             snapshot.TerminalProfiles
-                .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+                .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
                 .FirstOrDefault()
                 ?.Revision);
         _appearancePreviewLease = acquisition.Lease;
@@ -9277,7 +9284,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _presentedCatalogSnapshot = snapshot;
         var workspaces = snapshot.Workspaces
             .OrderBy(item => item.Value.SortOrder)
-            .ThenBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .ThenBy(item => item.Value.Name, DisplayOrder.Instance)
             .ThenBy(item => item.Value.Id.Value, StringComparer.Ordinal)
             .Select(item => new LauncherWorkspaceViewModel(
                 item.Value.Id,
@@ -9310,7 +9317,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         // The launcher is handed every connection with its owner and shows
         // the ones the workspace in front may list.
         var connections = snapshot.Connections
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => ToConnectionItem(
                 ResolveForDisplay(snapshot, item.Value),
                 item.Revision) with
@@ -9319,14 +9326,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             })
             .ToArray();
         var fileConnections = snapshot.FileProviderProfiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => ToFileConnectionItem(item.Value, item.Revision) with
             {
                 Owner = snapshot.OwnerOf(item.Value),
             })
             .ToArray();
         var databaseConnections = snapshot.DatabaseConnections
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => ToDatabaseConnectionItem(item.Value, item.Revision) with
             {
                 Owner = snapshot.OwnerOf(item.Value),
@@ -9334,7 +9341,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .ToArray();
         var layoutsById = snapshot.Layouts.ToDictionary(item => item.Value.Id, item => item.Value);
         var screens = snapshot.Screens
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item =>
             {
                 layoutsById.TryGetValue(item.Value.LayoutId, out var layout);
@@ -9460,7 +9467,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var connectionItems = Connections.ToDictionary(item => item.Id);
         var visible = VisibleCatalog;
         var shortcuts = visible.Connections
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item =>
             {
                 connectionItems.TryGetValue(item.Value.Id, out var launchItem);
@@ -9478,7 +9485,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .Select(profile => profile.Id)
             .ToHashSet(StringComparer.Ordinal);
         shortcuts.AddRange(visible.FileProviderProfiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => CreateSavedConnectionShortcut(
                 new PanelConnectionOptionViewModel.Target.FileProvider(item.Value.Id),
                 item.Value.Name,
@@ -9490,8 +9497,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             new PanelConnectionOptionViewModel.Target.Kubernetes(item.Value.Id), item.Value.Name, "Kubernetes",
             item.Value.ContextName, item.Value.IsEnabled, item.Value.PanelLaunchCapabilities)));
         return [.. shortcuts
-            .OrderBy(shortcut => shortcut.Name, StringComparer.OrdinalIgnoreCase)
-            .ThenBy(shortcut => shortcut.Kind, StringComparer.OrdinalIgnoreCase)];
+            .OrderBy(shortcut => shortcut.Name, DisplayOrder.Instance)
+            .ThenBy(shortcut => shortcut.Kind, DisplayOrder.Instance)];
     }
 
     private static SavedConnectionShortcutViewModel CreateSavedConnectionShortcut(
@@ -9553,7 +9560,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             StringComparer.Ordinal);
         var catalog = _catalog.Snapshot;
         var options = visible.FileProviderProfiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => new PanelConnectionOptionViewModel(
                 new PanelConnectionOptionViewModel.Target.FileProvider(item.Value.Id),
                 item.Value.Name,
@@ -9578,8 +9585,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 FileProviderDetail(profile),
                 true)));
         return [.. options
-            .OrderBy(option => option.Name, StringComparer.OrdinalIgnoreCase)
-            .ThenBy(option => option.Kind, StringComparer.OrdinalIgnoreCase)];
+            .OrderBy(option => option.Name, DisplayOrder.Instance)
+            .ThenBy(option => option.Kind, DisplayOrder.Instance)];
     }
 
     /// <summary>
@@ -9607,7 +9614,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         PruneMcpServerTests(snapshot);
         var projectedProfiles = snapshot.McpServerProfiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => ProjectMcpServerProfile(
                 item,
                 Secrets,
@@ -9618,7 +9625,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .ToArray();
         ReconcileMcpServerDefinitions(projectedProfiles);
         Replace(McpServerSecretTargets, snapshot.McpServerProfiles
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .SelectMany(item => SecretDefinitionReferences
                 .EnumerateMcpServerCredentialBindings(item.Value)
                 .Where(binding => Secrets.All(secret =>
@@ -9969,19 +9976,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 "The test result didn't match the saved server settings.");
         }
 
-        var discovered = CountText.OrNone(report.DiscoveredToolCount, "tool", "tools");
-        var enabled = report.EnabledToolCount switch
-        {
-            0 => "No enabled tools matched.",
-            1 => "1 enabled tool matched.",
-            var count => $"{CountText.Of(count, "enabled tool", "enabled tools")} matched.",
-        };
+        var discovered = AgentText.McpToolCount(report.DiscoveredToolCount);
+        var enabled = AgentText.McpEnabledToolsMatched(report.EnabledToolCount);
         var eligibility = report.EnabledToolCount == 0
                 ? " No tools are enabled for agent runs."
                 : string.Empty;
         // In the reader's own time and date style, like every other date
         // the app shows.
-        var completed = DisplayDates.Format(report.CompletedAtUtc);
+        var completed = DateText.Format(report.CompletedAtUtc);
         return new McpServerTestPresentation(
             stored.Revision,
             McpServerTestPresentationState.Succeeded,
@@ -10162,7 +10164,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             Symbol.Grid,
             $"Saved Screen · {screen.Layout}",
             screen.Name,
-            JoinCaption(screen.Description, CountLabel(screen.PanelCount, "panel")),
+            JoinCaption(screen.Description, CommonText.PanelCount(screen.PanelCount)),
             string.Empty,
             IsAvailable: true,
             UnavailableReason: null,
@@ -10172,7 +10174,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             workspace.IconSymbol,
             "Workspace",
             workspace.Name,
-            JoinCaption(workspace.Description, CountLabel(workspace.ItemCount, "item")),
+            JoinCaption(workspace.Description, CommonText.ItemCountPlain(workspace.ItemCount)),
             string.Empty,
             IsAvailable: true,
             UnavailableReason: null,
@@ -10374,9 +10376,6 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         string.IsNullOrWhiteSpace(first)
             ? second
             : string.IsNullOrWhiteSpace(second) ? first : $"{first} · {second}";
-
-    private static string CountLabel(int count, string singular) =>
-        $"{count} {(count == 1 ? singular : $"{singular}s")}";
 
     /// <summary>
     /// Whether a palette row can run: the registry's contexts and facts, read
@@ -13080,7 +13079,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ScreenDefinition screen,
         DefinitionCatalogSnapshot snapshot)
     {
-        var panels = $"{screen.Panels.Count} {(screen.Panels.Count == 1 ? "panel" : "panels")}";
+        var panels = CommonText.PanelCount(screen.Panels.Count);
         var namesById = snapshot.Connections.ToDictionary(
             item => item.Value.Id,
             item => item.Value.Name);
@@ -13096,7 +13095,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return panels;
         }
 
-        var shown = string.Join(", ", connections.Take(ScreenSummaryConnectionLimit));
+        var shown = ListText.Join(connections.Take(ScreenSummaryConnectionLimit));
         var remaining = connections.Length - ScreenSummaryConnectionLimit;
         return remaining > 0
             ? $"{panels} · {shown} +{remaining}"

@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia.Data.Converters;
 
@@ -212,7 +213,7 @@ public sealed class GitHostingBrowserViewModel(IGitRepositoryClient client, Conn
             _page = page.Page;
             HasMore = page.HasMore;
             RaiseRepositoriesChanged();
-            Status = $"{CountText.OrNone(_repositories.Count, "repository", "repositories")}{(HasMore ? " · more available" : "")}";
+            Status = $"{GitText.RepositoryCount(_repositories.Count)}{(HasMore ? " · more available" : "")}";
         }
         catch (OperationCanceledException)
         {

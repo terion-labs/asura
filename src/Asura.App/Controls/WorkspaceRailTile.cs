@@ -1,3 +1,4 @@
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -255,7 +256,7 @@ internal sealed class WorkspaceRailTile : TemplatedControl
                 parts.Add("Isolated");
             }
 
-            return string.Join(", ", parts);
+            return ListText.Join(parts);
         }
     }
 

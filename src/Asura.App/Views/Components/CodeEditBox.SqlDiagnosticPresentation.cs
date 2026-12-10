@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Media;
@@ -64,9 +65,9 @@ public sealed partial class CodeEditBox
         var warnings = diagnostics.Count(item => item.Severity == SqlDiagnosticSeverity.Warning);
         var information = diagnostics.Count - errors - warnings;
         var parts = new List<string>(3);
-        AddDiagnosticCount(parts, errors, "error");
-        AddDiagnosticCount(parts, warnings, "warning");
-        AddDiagnosticCount(parts, information, "note");
+        AddDiagnosticCount(parts, errors, DatabaseText.SqlErrorCount);
+        AddDiagnosticCount(parts, warnings, DatabaseText.SqlWarningCount);
+        AddDiagnosticCount(parts, information, DatabaseText.SqlNoteCount);
         return string.Join(" · ", parts);
     }
 
@@ -104,11 +105,11 @@ public sealed partial class CodeEditBox
         return string.Join(Environment.NewLine, messages);
     }
 
-    private static void AddDiagnosticCount(List<string> parts, int count, string label)
+    private static void AddDiagnosticCount(List<string> parts, int count, Func<long, string> counted)
     {
         if (count > 0)
         {
-            parts.Add($"{count} {label}{(count == 1 ? string.Empty : "s")}");
+            parts.Add(counted(count));
         }
     }
 }

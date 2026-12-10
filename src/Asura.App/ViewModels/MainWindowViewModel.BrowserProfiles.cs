@@ -1,5 +1,6 @@
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -42,7 +43,7 @@ public sealed partial class MainWindowViewModel
         var previousId = SelectedBrowserPanelProfile?.Id;
         var options = snapshot.BrowserProfiles
             .Where(item => item.Value.IsEnabled)
-            .OrderBy(item => item.Value.Name, StringComparer.OrdinalIgnoreCase)
+            .OrderBy(item => item.Value.Name, DisplayOrder.Instance)
             .Select(item => new BrowserProfileLaunchOption(
                 item.Value.Id,
                 item.Value.Name,

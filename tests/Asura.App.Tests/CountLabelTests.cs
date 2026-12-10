@@ -1,5 +1,6 @@
 using System.Globalization;
 using Asura.App.Views;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -13,43 +14,46 @@ public sealed class CountLabelTests
     [InlineData(0, "No slots")]
     [InlineData(1, "1 slot")]
     [InlineData(3, "3 slots")]
-    public void A_count_takes_the_noun_in_its_number(long count, string expected) =>
-        Assert.Equal(expected, CountLabel.Format(count, "slot"));
+    public void A_count_takes_the_noun_in_its_number(long count, string expected)
+    {
+        using var culture = new CultureScope("en-US");
+        Assert.Equal(expected, SettingsText.SlotCountOrNone(count));
+    }
 
     [Theory]
-    [InlineData(0, "no slots")]
-    [InlineData(1, "1 slot")]
-    [InlineData(1204, "1,204 slots")]
+    [InlineData(0, "no items")]
+    [InlineData(1, "1 item")]
+    [InlineData(1204, "1,204 items")]
     public void A_count_inside_a_sentence_keeps_zero_lowercase(long count, string expected)
     {
-        var previous = CultureInfo.CurrentCulture;
-        CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("en-US");
-        try
-        {
-            Assert.Equal(expected, CountLabel.InSentence(count, "slot"));
-        }
-        finally
-        {
-            CultureInfo.CurrentCulture = previous;
-        }
+        using var culture = new CultureScope("en-US");
+        Assert.Equal(expected, CommonText.ItemCountInSentence(count));
     }
 
     [Fact]
-    public void An_irregular_plural_is_named_explicitly() =>
-        Assert.Equal(
-            ["No entries", "2 entries"],
-            [CountLabel.Format(0, "entry", "entries"), CountLabel.Format(2, "entry", "entries")]);
+    public void An_irregular_plural_is_its_own_message()
+    {
+        using var culture = new CultureScope("en-US");
+        Assert.Equal(["1 entry", "2 entries"], [AgentText.AuditEntryCount(1), AgentText.AuditEntryCount(2)]);
+    }
 
     [Theory]
-    [InlineData(0, "conflict", "No conflicts")]
-    [InlineData(1, "panel", "1 panel")]
-    [InlineData(4, "panel", "4 panels")]
-    [InlineData(1, "entry|entries", "1 entry")]
-    [InlineData(5, "entry|entries", "5 entries")]
-    public void The_converter_reads_the_noun_from_its_parameter(int count, string nouns, string expected) =>
-        Assert.Equal(
-            expected,
-            CountLabel.Converter.Convert(count, typeof(string), nouns, CultureInfo.InvariantCulture));
+    [InlineData(0, "No conflicts")]
+    [InlineData(1, "1 conflict")]
+    public void The_conflict_converter_writes_its_noun(int count, string expected)
+    {
+        using var culture = new CultureScope("en-US");
+        Assert.Equal(expected, CountLabel.Conflicts.Convert(count, typeof(string), null, CultureInfo.InvariantCulture));
+    }
+
+    [Theory]
+    [InlineData(1, "1 panel")]
+    [InlineData(4, "4 panels")]
+    public void The_panel_converter_writes_its_noun(int count, string expected)
+    {
+        using var culture = new CultureScope("en-US");
+        Assert.Equal(expected, CountLabel.Panels.Convert(count, typeof(string), null, CultureInfo.InvariantCulture));
+    }
 
     [Theory]
     [InlineData(2, 0, "Imported 2 new items")]

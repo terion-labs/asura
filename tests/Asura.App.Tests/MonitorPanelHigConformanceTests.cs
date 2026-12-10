@@ -5,6 +5,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Automation.Peers;
@@ -227,7 +228,7 @@ public sealed class MonitorPanelHigConformanceTests
         var text = ProcessMonitorRuntimePanelView.RowsText(rows);
 
         Assert.Equal(
-            $"42\tsshd\t1.5%\t2 KB\t{DisplayDates.Format(started)}\n7\tlaunchd\t—\tUnavailable\tUnknown\n",
+            $"42\tsshd\t1.5%\t2 KB\t{DateText.Format(started)}\n7\tlaunchd\t—\tUnavailable\tUnknown\n",
             text);
         Assert.Null(ProcessMonitorRuntimePanelView.RowsText([]));
     }

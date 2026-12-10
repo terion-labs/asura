@@ -3,6 +3,7 @@ using System.Xml.Linq;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Testing;
 
 namespace Asura.App.Tests;
@@ -887,7 +888,7 @@ public sealed class McpServerProfileEditorViewModelTests
         // The completion time reads in the reader's own date style, not as
         // an ISO stamp in UTC.
         Assert.Contains(
-            $"Tested {DisplayDates.Format(DateTimeOffset.UnixEpoch)}.",
+            $"Tested {DateText.Format(DateTimeOffset.UnixEpoch)}.",
             tested.StatusDetail,
             StringComparison.Ordinal);
         Assert.DoesNotContain("UTC", tested.StatusDetail, StringComparison.Ordinal);

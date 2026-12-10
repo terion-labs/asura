@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Globalization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -52,10 +53,10 @@ public sealed partial class KubernetesRuntimePanelViewModel
     public bool IsNamespaceScopeVisible => SelectedKind?.Namespaced == true;
     public string ResourceTitle => SelectedKind is { } kind ? KubernetesResourceNames.Title(kind) : "Resources";
     public string ResourceCountLabel => Filter.Length > 0
-        ? string.Create(CultureInfo.CurrentCulture, $"{Resources.Count:N0} of {CountText.Of(_allResources.Count, "resource", "resources")}")
+        ? KubernetesText.ResourceCountOf(Resources.Count, _allResources.Count)
         : HasMore
             ? string.Create(CultureInfo.CurrentCulture, $"{Resources.Count:N0}+ resources")
-            : CountText.OrNone(Resources.Count, "resource", "resources");
+            : KubernetesText.ResourceCount(Resources.Count);
     public string LabelSelector { get => _labelSelector; set { if (SetProperty(ref _labelSelector, value)) { OnPropertyChanged(nameof(Target)); } } }
     public string NamespaceSelection
     {
@@ -149,7 +150,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
         finally { _publishingRows = false; }
         NamespaceChoices = ["All Namespaces", .. NamespaceChoices.Where(value => value is not "All Namespaces")
             .Concat(_allResources.Select(item => item.Reference.Namespace).OfType<string>())
-            .Append(Namespace).Where(value => value.Length > 0).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal)];
+            .Append(Namespace).Where(value => value.Length > 0).Distinct(StringComparer.Ordinal).Order(DisplayOrder.Instance)];
     }
 
     // Preserve the DataGrid collection view (including user sort) while publishing one
@@ -189,7 +190,7 @@ public sealed partial class KubernetesRuntimePanelViewModel
             if (!_disposed)
             {
                 NamespaceChoices = ["All Namespaces", .. page.Items.Select(item => item.Reference.Name)
-                    .Concat(NamespaceChoices.Where(value => value is not "All Namespaces")).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal)];
+                    .Concat(NamespaceChoices.Where(value => value is not "All Namespaces")).Distinct(StringComparer.Ordinal).Order(DisplayOrder.Instance)];
             }
         }
         catch (KubernetesRequestException) { /* Keep configured and observed namespaces when namespace-list access is unavailable. */ }

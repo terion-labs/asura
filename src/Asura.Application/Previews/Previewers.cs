@@ -1,4 +1,5 @@
 using System.Text;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application.Previews;
 
@@ -170,7 +171,7 @@ public sealed class DelimitedTextPreviewer : IFilePreviewer
 
     private static string Summarize(int shown, int available, bool truncated)
     {
-        var rows = shown == 1 ? "1 row" : $"{shown} rows";
+        var rows = DatabaseText.RowCountPlain(shown);
         if (available > shown)
         {
             return $"{rows} of {available} read";

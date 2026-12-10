@@ -28,6 +28,11 @@
     <Compile
       Include="..\Asura.App.Tests\ApplicationViewCatalog.cs"
       Link="ApplicationViewCatalog.cs" />
+    <!-- The vocabulary check runs the generator's own code, so the gate and
+         tools/Asura.Vocabulary cannot disagree. -->
+    <Compile
+      Include="..\..\tools\Asura.Vocabulary\VocabularyGenerator.cs"
+      Link="Vocabulary\VocabularyGenerator.cs" />
   </ItemGroup>
 
   <ItemGroup>

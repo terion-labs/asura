@@ -496,7 +496,7 @@
               <controls:Callout
                   Tone="Notice"
                   Glyph="Warning"
-                  Text="{Binding MissingReferenceCount, Converter={x:Static views:CountLabel.Converter}, ConverterParameter=tab, StringFormat='Choose a replacement for what’s missing in {0}. Select each tab marked with a warning to fix it.'}"
+                  Text="{Binding MissingReferenceCount, Converter={x:Static views:CountLabel.Tabs}, StringFormat='Choose a replacement for what’s missing in {0}. Select each tab marked with a warning to fix it.'}"
                   IsVisible="{Binding HasMissingReferences}" />
 
               <TextBlock

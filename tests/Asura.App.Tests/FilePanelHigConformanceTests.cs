@@ -4,6 +4,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Avalonia.Input;
 using FluentIcons.Common;
 using KeyModifiers = Avalonia.Input.KeyModifiers;
@@ -27,7 +28,7 @@ public sealed class FilePanelHigConformanceTests
     {
         using var culture = new CultureScope("en-US");
 
-        Assert.Equal(expected, FileRuntimePanelViewModel.CountOf(count, "item"));
+        Assert.Equal(expected, CommonText.ItemCountPlain(count));
     }
 
     [Fact]
@@ -70,13 +71,13 @@ public sealed class FilePanelHigConformanceTests
         var moment = new DateTimeOffset(2026, 8, 2, 21, 14, 9, TimeSpan.Zero);
         using (new CultureScope("en-US"))
         {
-            Assert.Equal(moment.ToLocalTime().ToString("g", CultureInfo.GetCultureInfo("en-US")), DisplayDates.Format(moment));
-            Assert.Equal(moment.ToLocalTime().ToString("T", CultureInfo.GetCultureInfo("en-US")), DisplayDates.FormatTime(moment));
+            Assert.Equal(moment.ToLocalTime().ToString("g", CultureInfo.GetCultureInfo("en-US")), DateText.Format(moment));
+            Assert.Equal(moment.ToLocalTime().ToString("T", CultureInfo.GetCultureInfo("en-US")), DateText.FormatTime(moment));
         }
 
         using (new CultureScope("fr-FR"))
         {
-            Assert.Equal(moment.ToLocalTime().ToString("g", CultureInfo.GetCultureInfo("fr-FR")), DisplayDates.Format(moment));
+            Assert.Equal(moment.ToLocalTime().ToString("g", CultureInfo.GetCultureInfo("fr-FR")), DateText.Format(moment));
         }
     }
 

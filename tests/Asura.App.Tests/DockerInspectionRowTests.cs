@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core.Vocabulary;
 using Asura.Docker;
 
 namespace Asura.App.Tests;
@@ -46,7 +47,7 @@ public sealed class DockerInspectionRowTests
 
         var row = DockerInspectionRow.From(new DockerInspectionProperty("CreatedAt", "2026-08-08T14:20:00Z"));
 
-        Assert.Equal(DisplayDates.Format(moment), row.Value);
+        Assert.Equal(DateText.Format(moment), row.Value);
     }
 
     [Fact]
