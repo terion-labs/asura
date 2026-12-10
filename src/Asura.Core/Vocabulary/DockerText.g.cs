@@ -172,6 +172,9 @@ public static partial class DockerText
     /// <summary>Created</summary>
     public static string InspectCreated => Catalog.Get(nameof(InspectCreated));
 
+    /// <summary>Driver</summary>
+    public static string InspectDriver => Catalog.Get(nameof(InspectDriver));
+
     /// <summary>Entrypoint</summary>
     public static string InspectEntrypoint => Catalog.Get(nameof(InspectEntrypoint));
 
@@ -187,11 +190,20 @@ public static partial class DockerText
     /// <summary>Image</summary>
     public static string InspectImage => Catalog.Get(nameof(InspectImage));
 
+    /// <summary>Internal</summary>
+    public static string InspectInternal => Catalog.Get(nameof(InspectInternal));
+
     /// <summary>IP address</summary>
     public static string InspectIpAddress => Catalog.Get(nameof(InspectIpAddress));
 
+    /// <summary>Labels</summary>
+    public static string InspectLabels => Catalog.Get(nameof(InspectLabels));
+
     /// <summary>Mount point</summary>
     public static string InspectMountPoint => Catalog.Get(nameof(InspectMountPoint));
+
+    /// <summary>Name</summary>
+    public static string InspectName => Catalog.Get(nameof(InspectName));
 
     /// <summary>Network mode</summary>
     public static string InspectNetworkMode => Catalog.Get(nameof(InspectNetworkMode));
@@ -201,6 +213,9 @@ public static partial class DockerText
 
     /// <summary>Running</summary>
     public static string InspectRunning => Catalog.Get(nameof(InspectRunning));
+
+    /// <summary>Scope</summary>
+    public static string InspectScope => Catalog.Get(nameof(InspectScope));
 
     /// <summary>Started</summary>
     public static string InspectStarted => Catalog.Get(nameof(InspectStarted));

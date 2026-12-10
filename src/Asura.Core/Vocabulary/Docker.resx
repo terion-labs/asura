@@ -206,6 +206,10 @@
     <value>Created</value>
     <comment>Field label in the Info view of a Docker resource.</comment>
   </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Driver</value>
+    <comment>Row label in the details of a volume or network: the Docker driver that provides it.</comment>
+  </data>
   <data name="InspectEntrypoint" xml:space="preserve">
     <value>Entrypoint</value>
     <comment>Field label in the Info view of a Docker resource.</comment>
@@ -225,13 +229,25 @@
     <value>Image</value>
     <comment>Field label in the Info view of a Docker resource.</comment>
   </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Internal</value>
+    <comment>Row label in a network's details: whether the network is closed to the outside.</comment>
+  </data>
   <data name="InspectIpAddress" xml:space="preserve">
     <value>IP address</value>
     <comment>Field label in the Info view of a Docker resource.</comment>
   </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Labels</value>
+    <comment>Row label in the details of a volume or network: its Docker labels.</comment>
+  </data>
   <data name="InspectMountPoint" xml:space="preserve">
     <value>Mount point</value>
     <comment>Field label in the Info view of a Docker resource.</comment>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Name</value>
+    <comment>Row label in the details of a volume or network.</comment>
   </data>
   <data name="InspectNetworkMode" xml:space="preserve">
     <value>Network mode</value>
@@ -244,6 +260,10 @@
   <data name="InspectRunning" xml:space="preserve">
     <value>Running</value>
     <comment>Field label in the Info view of a Docker resource. Whether the container is running.</comment>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Scope</value>
+    <comment>Row label in the details of a volume or network: local or swarm.</comment>
   </data>
   <data name="InspectStarted" xml:space="preserve">
     <value>Started</value>

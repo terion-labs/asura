@@ -2161,6 +2161,36 @@ public static partial class SettingsText
     /// <summary>Settings</summary>
     public static string SettingsWindowTitle => Catalog.Get(nameof(SettingsWindowTitle));
 
+    /// <summary>Browser</summary>
+    public static string ShortcutContextBrowser => Catalog.Get(nameof(ShortcutContextBrowser));
+
+    /// <summary>Global</summary>
+    public static string ShortcutContextGlobal => Catalog.Get(nameof(ShortcutContextGlobal));
+
+    /// <summary>Modal</summary>
+    public static string ShortcutContextModal => Catalog.Get(nameof(ShortcutContextModal));
+
+    /// <summary>Panel</summary>
+    public static string ShortcutContextPanel => Catalog.Get(nameof(ShortcutContextPanel));
+
+    /// <summary>Quick Terminal</summary>
+    public static string ShortcutContextQuickTerminal => Catalog.Get(nameof(ShortcutContextQuickTerminal));
+
+    /// <summary>Tab</summary>
+    public static string ShortcutContextTab => Catalog.Get(nameof(ShortcutContextTab));
+
+    /// <summary>Terminal</summary>
+    public static string ShortcutContextTerminal => Catalog.Get(nameof(ShortcutContextTerminal));
+
+    /// <summary>Text Editing</summary>
+    public static string ShortcutContextTextEditing => Catalog.Get(nameof(ShortcutContextTextEditing));
+
+    /// <summary>Window</summary>
+    public static string ShortcutContextWindow => Catalog.Get(nameof(ShortcutContextWindow));
+
+    /// <summary>Workspace</summary>
+    public static string ShortcutContextWorkspace => Catalog.Get(nameof(ShortcutContextWorkspace));
+
     /// <summary>Application windows</summary>
     public static string ShortcutOwnerApplicationWindows => Catalog.Get(nameof(ShortcutOwnerApplicationWindows));
 

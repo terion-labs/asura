@@ -211,7 +211,7 @@
             Click="OnFindClick"
             IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
             ToolTip.Tip="{x:Static v:BrowserText.FindInPage}"
-            controls:PanelChrome.OverflowHeader="Find in Page…">
+            controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.OverflowFindInPage}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Search" />
         </Button>
         <Button
@@ -222,7 +222,7 @@
             Click="OnOpenInSystemBrowserClick"
             IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
             ToolTip.Tip="{x:Static v:BrowserText.OpenInSystemBrowserTooltip}"
-            controls:PanelChrome.OverflowHeader="Open in System Browser">
+            controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.OverflowOpenInSystemBrowser}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Open" />
         </Button>
         <Button
@@ -233,7 +233,7 @@
             Click="OnDeveloperToolsClick"
             IsEnabled="{Binding IsLive, ElementName=RuntimeBrowser}"
             ToolTip.Tip="{x:Static v:BrowserText.DevToolsTooltip}"
-            controls:PanelChrome.OverflowHeader="Developer Tools">
+            controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.ContextDeveloperTools}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Code" />
         </Button>
         <Button x:Name="BrowserOverflowButton" Grid.Column="7"

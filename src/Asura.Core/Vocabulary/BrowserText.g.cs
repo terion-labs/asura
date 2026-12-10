@@ -337,6 +337,12 @@ public static partial class BrowserText
     /// <summary>The browser operation was canceled.</summary>
     public static string OperationCanceled => Catalog.Get(nameof(OperationCanceled));
 
+    /// <summary>Find in Page…</summary>
+    public static string OverflowFindInPage => Catalog.Get(nameof(OverflowFindInPage));
+
+    /// <summary>Open in System Browser</summary>
+    public static string OverflowOpenInSystemBrowser => Catalog.Get(nameof(OverflowOpenInSystemBrowser));
+
     /// <summary>The page stopped unexpectedly and was restarted. Cookies and saved site data remain, but unsaved form input and other page state were lost.</summary>
     public static string PageRestartedBody => Catalog.Get(nameof(PageRestartedBody));
 

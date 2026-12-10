@@ -283,14 +283,23 @@ public static partial class RedisText
     /// <summary>Resize the Redis keys list</summary>
     public static string KeyListSplitterName => Catalog.Get(nameof(KeyListSplitterName));
 
+    /// <summary>persistent</summary>
+    public static string KeyPersistent => Catalog.Get(nameof(KeyPersistent));
+
     /// <summary>Redis key {name}</summary>
     public static string KeyRowName(string name) => Catalog.Format(nameof(KeyRowName), MessageArgument.Of(name));
+
+    /// <summary>size unknown</summary>
+    public static string KeySizeUnknown => Catalog.Get(nameof(KeySizeUnknown));
 
     /// <summary>The key no longer exists.</summary>
     public static string KeySnapshotGone => Catalog.Get(nameof(KeySnapshotGone));
 
     /// <summary>JSON preview is limited to {limit} characters.</summary>
     public static string KeySnapshotJsonLimit(string limit) => Catalog.Format(nameof(KeySnapshotJsonLimit), MessageArgument.Of(limit));
+
+    /// <summary>TTL {remaining}</summary>
+    public static string KeyTimeToLive(string remaining) => Catalog.Format(nameof(KeyTimeToLive), MessageArgument.Of(remaining));
 
     /// <summary>Redis key value</summary>
     public static string KeyValueName => Catalog.Get(nameof(KeyValueName));
@@ -624,6 +633,18 @@ public static partial class RedisText
 
     /// <summary>Asura connects to Redis over TCP only. Enter the server’s host and port.</summary>
     public static string TcpOnly => Catalog.Get(nameof(TcpOnly));
+
+    /// <summary>Cluster</summary>
+    public static string TopologyCluster => Catalog.Get(nameof(TopologyCluster));
+
+    /// <summary>Sentinel</summary>
+    public static string TopologySentinel => Catalog.Get(nameof(TopologySentinel));
+
+    /// <summary>Standalone</summary>
+    public static string TopologyStandalone => Catalog.Get(nameof(TopologyStandalone));
+
+    /// <summary>Unknown</summary>
+    public static string TopologyUnknown => Catalog.Get(nameof(TopologyUnknown));
 
     /// <summary>Redis time to live in seconds</summary>
     public static string TtlName => Catalog.Get(nameof(TtlName));

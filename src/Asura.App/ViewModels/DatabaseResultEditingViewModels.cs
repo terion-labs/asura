@@ -46,7 +46,7 @@ public sealed class DatabaseTableItemViewModel(DatabaseTableDescriptor table) : 
 
     public bool IsView { get; } = table.Kind == DatabaseTableKind.View;
 
-    public string KindLabel { get; } = table.Kind == DatabaseTableKind.View ? "View" : "Table";
+    public string KindLabel { get; } = table.Kind == DatabaseTableKind.View ? DatabaseText.ObjectKindView : DatabaseText.ObjectKindTable;
 
     /// <summary>The sidebar highlights the object the workspace is showing.</summary>
     public bool IsSelected

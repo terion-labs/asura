@@ -763,6 +763,12 @@ public static partial class DatabaseText
     /// <summary>Filter objects</summary>
     public static string ObjectFilterWatermark => Catalog.Get(nameof(ObjectFilterWatermark));
 
+    /// <summary>Table</summary>
+    public static string ObjectKindTable => Catalog.Get(nameof(ObjectKindTable));
+
+    /// <summary>View</summary>
+    public static string ObjectKindView => Catalog.Get(nameof(ObjectKindView));
+
     /// <summary>Resize the database objects list</summary>
     public static string ObjectListSplitterName => Catalog.Get(nameof(ObjectListSplitterName));
 

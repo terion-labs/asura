@@ -2554,6 +2554,9 @@ public static partial class ShellText
     /// <summary>Dimmed results can't be used right now.</summary>
     public static string PaletteDimmedResultsHint => Catalog.Get(nameof(PaletteDimmedResultsHint));
 
+    /// <summary>{choose} to choose · {open} to open · {close} to close</summary>
+    public static string PaletteKeyHint(string choose, string open, string close) => Catalog.Format(nameof(PaletteKeyHint), MessageArgument.Of(choose), MessageArgument.Of(open), MessageArgument.Of(close));
+
     /// <summary>Commands and launch targets</summary>
     public static string PaletteListName => Catalog.Get(nameof(PaletteListName));
 

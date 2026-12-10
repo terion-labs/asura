@@ -329,9 +329,17 @@
   <data name="KeyListSplitterName" xml:space="preserve">
     <value>Resize the Redis keys list</value>
   </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>persistent</value>
+    <comment>Shown in place of a time to live for a key that never expires. Lowercase: it sits in a list row and in a line of facts.</comment>
+  </data>
   <data name="KeyRowName" xml:space="preserve">
     <value>Redis key {name}</value>
     <comment>Accessibility name of a row in the key list. {name} is the key.</comment>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>size unknown</value>
+    <comment>Shown in the selected key's line of facts when Redis did not report its length.</comment>
   </data>
   <data name="KeySnapshotGone" xml:space="preserve">
     <value>The key no longer exists.</value>
@@ -340,6 +348,10 @@
   <data name="KeySnapshotJsonLimit" xml:space="preserve">
     <value>JSON preview is limited to {limit} characters.</value>
     <comment>limit: a whole number.</comment>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+    <comment>In the selected key's line of facts. TTL is the Redis term; {remaining} is the time left, such as 00:43:00.</comment>
   </data>
   <data name="KeyValueName" xml:space="preserve">
     <value>Redis key value</value>
@@ -720,6 +732,22 @@
   </data>
   <data name="TcpOnly" xml:space="preserve">
     <value>Asura connects to Redis over TCP only. Enter the server’s host and port.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+    <comment>Redis deployment kind in the panel's status line.</comment>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+    <comment>Redis deployment kind in the panel's status line. Sentinel is the Redis term.</comment>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+    <comment>Redis deployment kind in the panel's status line.</comment>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Unknown</value>
+    <comment>Redis deployment kind in the panel's status line, when the server did not say.</comment>
   </data>
   <data name="TtlName" xml:space="preserve">
     <value>Redis time to live in seconds</value>

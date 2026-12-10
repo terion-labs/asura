@@ -170,6 +170,7 @@ public sealed record DockerInspectionRow(string Name, string Value)
     /// </summary>
     internal static string Label(string path) => path switch
     {
+        "Name" => DockerText.InspectName,
         "Id" => DockerText.InspectId,
         "Created" or "CreatedAt" => DockerText.InspectCreated,
         "State.Status" => DockerText.InspectState,
@@ -185,6 +186,10 @@ public sealed record DockerInspectionRow(string Name, string Value)
         "Os" => DockerText.InspectOs,
         "Mountpoint" => DockerText.InspectMountPoint,
         "IPAM.Config" => DockerText.InspectSubnets,
+        "Driver" => DockerText.InspectDriver,
+        "Scope" => DockerText.InspectScope,
+        "Internal" => DockerText.InspectInternal,
+        "Labels" => DockerText.InspectLabels,
         _ => path,
     };
 }

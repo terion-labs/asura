@@ -19,8 +19,8 @@ the design.
    ```
 
    This writes `<Area>Text.g.cs` beside each `.resx`. Check both in.
-3. Use the member: `GitText.StashTitle` in C#,
-   `{x:Static v:GitText.StashTitle}` in XAML
+3. Use the member: `GitText.StashKeepStagedOption` in C#,
+   `{x:Static v:GitText.StashKeepStagedOption}` in XAML
    (`xmlns:v="using:Asura.Core.Vocabulary"`).
 
 A string shared on purpose ("Cancel") goes in `Common.resx`. Two strings that
@@ -69,12 +69,12 @@ placeholders, and further plurals or selects. `#` stands for the count only
 directly inside a plural branch, not inside a select nested in it.
 
 ```
-RowCount        {count, plural, =0 {No rows} one {# row} other {# rows}}
+ObjectCount     {count, plural, =0 {No objects} one {# object} other {# objects}}
 DeleteItemTitle {kind, select, file {Delete File} folder {Delete Folder} other {Delete Item}}
 ```
 
 The generated members take the placeholders in order of first appearance:
-`DatabaseText.RowCount(long count)`, `CommonText.DeleteItemTitle(string kind)`.
+`DatabaseText.ObjectCount(long count)`, `CommonText.DeleteItemTitle(string kind)`.
 
 Apostrophes: "didn't" needs nothing. To show a brace, quote it: `'{'` or
 `'{name}'`. `''` is always one apostrophe.

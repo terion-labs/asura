@@ -39,7 +39,7 @@ public sealed record KeybindingEditorRowItemViewModel(
         ? Row.Shortcut
         : KeySequenceDisplay.Format(Row.Sequence);
 
-    public string Contexts => Row.Contexts.ToString();
+    public string Contexts => CommandContextText.Describe(Row.Contexts);
 
     public bool IsBound => Row.IsBound;
 

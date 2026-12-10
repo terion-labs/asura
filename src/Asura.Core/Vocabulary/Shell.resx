@@ -2925,6 +2925,10 @@ Automatically runs:
   <data name="PaletteDimmedResultsHint" xml:space="preserve">
     <value>Dimmed results can't be used right now.</value>
   </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} to choose · {open} to open · {close} to close</value>
+    <comment>Footer of the command palette. Each placeholder is a key symbol: {choose} the up and down arrows, {open} Return, {close} Escape.</comment>
+  </data>
   <data name="PaletteListName" xml:space="preserve">
     <value>Commands and launch targets</value>
   </data>

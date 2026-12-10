@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using System.Globalization;
 using System.Text;
+using Asura.App.Converters;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -53,7 +54,7 @@ public sealed class RedisKeyItemViewModel : ObservableObject
         {
             if (_expiresAt is not { } deadline)
             {
-                return "persistent";
+                return RedisText.KeyPersistent;
             }
 
             var left = deadline - _time.GetUtcNow();
@@ -282,7 +283,7 @@ public sealed record RedisPubSubMessageViewModel(RedisPubSubMessage Message)
     public string Time => DateText.FormatTime(Message.ReceivedAt);
     public string Channel => Message.Channel;
     public string Payload => Message.Payload;
-    public string Kind => Message.Subscription.Kind.ToString();
+    public string Kind => EnumLabels.For(Message.Subscription.Kind) ?? Message.Subscription.Kind.ToString();
 }
 
 /// <summary>
@@ -563,7 +564,15 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
 
     public string ServerFactsText => Facts is null
         ? "Redis"
-        : RedisText.ServerFacts(Facts.Version ?? RedisText.UnknownVersion, Facts.Topology.ToString(), Facts.SelectedDatabase.ToString(CultureInfo.InvariantCulture));
+        : RedisText.ServerFacts(Facts.Version ?? RedisText.UnknownVersion, TopologyLabel(Facts.Topology), Facts.SelectedDatabase.ToString(CultureInfo.InvariantCulture));
+
+    private static string TopologyLabel(RedisTopologyKind topology) => topology switch
+    {
+        RedisTopologyKind.Standalone => RedisText.TopologyStandalone,
+        RedisTopologyKind.Sentinel => RedisText.TopologySentinel,
+        RedisTopologyKind.Cluster => RedisText.TopologyCluster,
+        _ => RedisText.TopologyUnknown,
+    };
 
     public bool SearchAvailable => Facts?.SearchAvailable == true;
 
@@ -883,11 +892,11 @@ public sealed class RedisRuntimePanelViewModel : RuntimePanelViewModel
             _selectedSnapshot.Summary.Type,
             // A string's length is its bytes; everything else counts members.
             _selectedSnapshot.Length is not { } length
-                ? "size unknown"
+                ? RedisText.KeySizeUnknown
                 : string.Equals(_selectedSnapshot.Summary.Type, "string", StringComparison.Ordinal)
                     ? CommonText.ByteCount(length)
                     : CommonText.ItemCountPlain(length),
-            SelectedKey?.IsExpiring == true ? $"TTL {SelectedKey.Ttl}" : "persistent",
+            SelectedKey?.IsExpiring == true ? RedisText.KeyTimeToLive(SelectedKey.Ttl) : RedisText.KeyPersistent,
             SelectedKey?.Memory ?? "-");
 
     public string? SelectedKeyLimitation => _selectedSnapshot?.Limitation;

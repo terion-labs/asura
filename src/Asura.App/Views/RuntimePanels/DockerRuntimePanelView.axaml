@@ -374,7 +374,7 @@
       <Grid Grid.Column="1" Classes="DockerResourceColumn" RowDefinitions="Auto,*">
         <Grid Margin="{controls:Inset Horizontal=Md, Vertical=Sm}" ColumnDefinitions="*,Auto">
           <StackPanel Classes="DockerSectionHeading" Spacing="{DynamicResource ShellSpaceXs}">
-            <TextBlock Classes="Headline" Text="{Binding Section}" />
+            <TextBlock Classes="Headline" Text="{Binding SectionTitle}" />
             <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" LineHeight="{DynamicResource ShellSecondaryLineHeight}" Text="{Binding ResourceSummary}" />
           </StackPanel>
           <controls:SegmentedControl

@@ -1,5 +1,6 @@
 using System.Runtime.CompilerServices;
 using Asura.App.Controls;
+using Asura.App.Converters;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -19,8 +20,11 @@ public sealed record FileProviderSecretOption(
     public string DisplayName => Reference is null
         ? Label
         : IsAvailable
-            ? $"{Label} · {Kind} · {Reference.Value.Value}"
+            ? $"{Label} · {KindLabel} · {Reference.Value.Value}"
             : FilesText.MissingReference(Reference.Value.Value);
+
+    /// <summary>The kind as a person reads it; <see cref="Kind"/> is the stored identifier.</summary>
+    private string KindLabel => Enum.TryParse<SecretKind>(Kind, out var kind) ? EnumLabels.For(kind) ?? Kind : Kind;
 }
 
 public sealed record FileProviderConnectionOption(

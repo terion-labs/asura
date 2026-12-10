@@ -211,11 +211,11 @@ public sealed partial class ProcessMonitorRuntimePanelView : UserControl, IEditT
 
     internal static string TitleFor(string? column) => column switch
     {
-        "ProcessId" => "PID",
-        "Name" => "Name",
-        "Cpu" => "CPU",
-        "Memory" => "Memory",
-        _ => "Started",
+        "ProcessId" => MonitorText.PidColumn,
+        "Name" => CommonText.Name,
+        "Cpu" => CommonText.Cpu,
+        "Memory" => CommonText.Memory,
+        _ => MonitorText.StartedColumn,
     };
 
     private static readonly FuncDataTemplate<ProcessColumnHeader> ColumnHeaderTemplate =

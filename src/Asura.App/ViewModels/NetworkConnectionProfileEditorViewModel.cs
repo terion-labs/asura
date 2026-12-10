@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using Asura.App.Controls;
+using Asura.App.Converters;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -93,7 +94,7 @@ public sealed record NetworkCredentialOption(
         SecretKind.PrivateKey => ConnectionsText.CredentialKindPrivateKey,
         SecretKind.Other => ConnectionsText.CredentialKindConfiguration,
         null => ConnectionsText.CredentialKindCredential,
-        _ => Kind.Value.ToString(),
+        _ => EnumLabels.For(Kind.Value) ?? Kind.Value.ToString(),
     };
 
     private string PersistenceLabel => Persistence switch

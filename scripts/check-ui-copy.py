@@ -455,7 +455,7 @@ XAML_ATTRIBUTES = {
     "Label", "Description", "Heading", "Body", "Hint", "Subtitle", "Detail", "Caption",
     "Message", "Placeholder", "Footnote", "FooterHint", "AutomationName", "ActionLabel",
     "CloseLabel", "ClearLabel", "ConfirmLabel", "CancelLabel", "OnLabel", "OffLabel",
-    "OnContent", "OffContent",
+    "OnContent", "OffContent", "PanelChrome.OverflowHeader",
 }
 XAML_TEXT_ELEMENTS = {
     "TextBlock", "SelectableTextBlock", "Run", "Span", "Bold", "Italic", "Underline",

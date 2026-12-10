@@ -186,6 +186,15 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         }
     }
 
+    /// <summary>The section's name, as the heading above its list.</summary>
+    public string SectionTitle => Section switch
+    {
+        DockerPanelSection.Containers => DockerText.ContainersSection,
+        DockerPanelSection.Images => DockerText.ImagesSection,
+        DockerPanelSection.Volumes => DockerText.VolumesSection,
+        _ => DockerText.NetworksSection,
+    };
+
     /// <summary>
     /// The section as a position in the section list and the narrow segmented
     /// control, both of which bind to it two-way.
@@ -1892,6 +1901,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         OnPropertyChanged(nameof(IsVolumesSection));
         OnPropertyChanged(nameof(IsNetworksSection));
         OnPropertyChanged(nameof(SectionIndex));
+        OnPropertyChanged(nameof(SectionTitle));
         OnPropertyChanged(nameof(ResourceSummary));
         OnPropertyChanged(nameof(ShowVolumeSizeLoading));
         OnPropertyChanged(nameof(ShowResourceProgress));

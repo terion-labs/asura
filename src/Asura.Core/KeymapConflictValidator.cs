@@ -187,7 +187,7 @@ public static class KeymapConflictValidator
                 KeymapIssueKind.ExactBinding,
                 leftIndex,
                 rightIndex,
-                SettingsText.KeymapIssueExactBinding(Format(left.Sequence, host), left.Contexts.ToString())));
+                SettingsText.KeymapIssueExactBinding(Format(left.Sequence, host), CommandContextText.Describe(left.Contexts))));
             return;
         }
 
