@@ -5,7 +5,9 @@ namespace Asura.App.Tests;
 
 public sealed class LanguageRegionSettingsViewModelTests
 {
-    private static readonly SystemLocale Ukraine = new(["en-US", "uk-UA"], "en-UA", ClockPreference.System);
+    // English in Germany: a region every platform's locale data has. Linux
+    // has no English (Ukraine), so a test built on it would pass only on macOS.
+    private static readonly SystemLocale Germany = new(["en-US", "de-DE"], "en-DE", ClockPreference.System);
 
     [Fact]
     public void System_default_names_what_it_resolves_to_and_comes_first()
@@ -13,7 +15,7 @@ public sealed class LanguageRegionSettingsViewModelTests
         var viewModel = new LanguageRegionSettingsViewModel(Settings(new MemoryStore(LocalePreferences.Default), productionBuild: true));
 
         Assert.Equal(["System Default (English)", "English"], viewModel.LanguageChoices.Select(choice => choice.DisplayName), StringComparer.Ordinal);
-        Assert.Equal("System Default (English (Ukraine))", viewModel.RegionChoices[0].DisplayName);
+        Assert.Equal("System Default (English (Germany))", viewModel.RegionChoices[0].DisplayName);
         Assert.Null(viewModel.RegionChoices[0].Value);
         Assert.Equal(["System Default", "12-Hour", "24-Hour"], viewModel.ClockChoices.Select(choice => choice.DisplayName), StringComparer.Ordinal);
         Assert.Same(viewModel.LanguageChoices[0], viewModel.SelectedLanguage);
@@ -119,9 +121,9 @@ public sealed class LanguageRegionSettingsViewModelTests
             store,
             new LocaleStartup(
                 LocalePreferences.Default,
-                Ukraine,
+                Germany,
                 shipped,
-                LocaleResolution.Resolve(LocalePreferences.Default, Ukraine, shipped)));
+                LocaleResolution.Resolve(LocalePreferences.Default, Germany, shipped)));
     }
 
     private sealed class MemoryStore(LocalePreferences preferences) : ILocalePreferencesStore

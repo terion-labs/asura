@@ -62,7 +62,7 @@ public sealed class PortablePtyEnvironmentTests
 
     [Theory]
     [InlineData("uk-UA", "uk_UA.UTF-8")]
-    [InlineData("en-UA", "en_US.UTF-8")]
+    [InlineData("en-DE", "en_US.UTF-8")]
     [InlineData("de-AT", "de_DE.UTF-8")]
     [InlineData("xx-YY", null)]
     [InlineData(null, null)]
