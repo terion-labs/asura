@@ -505,6 +505,9 @@ public static partial class DatabaseText
     /// <summary>Asura couldn’t save the changes.</summary>
     public static string FailedSaveChanges => Catalog.Get(nameof(FailedSaveChanges));
 
+    /// <summary>Database</summary>
+    public static string FieldDatabaseLabel => Catalog.Get(nameof(FieldDatabaseLabel));
+
     /// <summary>Database file path is required.</summary>
     public static string FilePathRequired => Catalog.Get(nameof(FilePathRequired));
 

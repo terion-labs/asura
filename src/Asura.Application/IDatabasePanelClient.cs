@@ -1,4 +1,5 @@
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
@@ -16,9 +17,13 @@ public sealed record DatabaseDriverDescriptor(
     string ConnectionStringHint,
     bool IsFileBased = false,
     int? DefaultPort = null,
-    string DatabaseLabel = "Database",
+    string? DatabaseLabel = null,
     bool CanListDatabases = false,
-    IReadOnlyList<string>? FileExtensions = null);
+    IReadOnlyList<string>? FileExtensions = null)
+{
+    /// <summary>What the engine calls a database; "Database" unless the driver names it.</summary>
+    public string DatabaseLabel { get; init; } = DatabaseLabel ?? DatabaseText.FieldDatabaseLabel;
+}
 
 /// <summary>
 /// Facts about an established session that only the server can answer. Every

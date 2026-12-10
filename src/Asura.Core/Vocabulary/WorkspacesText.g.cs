@@ -1570,6 +1570,54 @@ public static partial class WorkspacesText
     /// <summary>A layout name is required.</summary>
     public static string LayoutNameRequired => Catalog.Get(nameof(LayoutNameRequired));
 
+    /// <summary>Bottom</summary>
+    public static string LayoutPositionBottom => Catalog.Get(nameof(LayoutPositionBottom));
+
+    /// <summary>Bottom left</summary>
+    public static string LayoutPositionBottomLeft => Catalog.Get(nameof(LayoutPositionBottomLeft));
+
+    /// <summary>Bottom middle</summary>
+    public static string LayoutPositionBottomMiddle => Catalog.Get(nameof(LayoutPositionBottomMiddle));
+
+    /// <summary>Bottom right</summary>
+    public static string LayoutPositionBottomRight => Catalog.Get(nameof(LayoutPositionBottomRight));
+
+    /// <summary>Center</summary>
+    public static string LayoutPositionCenter => Catalog.Get(nameof(LayoutPositionCenter));
+
+    /// <summary>Left</summary>
+    public static string LayoutPositionLeft => Catalog.Get(nameof(LayoutPositionLeft));
+
+    /// <summary>Middle</summary>
+    public static string LayoutPositionMiddleColumn => Catalog.Get(nameof(LayoutPositionMiddleColumn));
+
+    /// <summary>Middle left</summary>
+    public static string LayoutPositionMiddleLeft => Catalog.Get(nameof(LayoutPositionMiddleLeft));
+
+    /// <summary>Middle right</summary>
+    public static string LayoutPositionMiddleRight => Catalog.Get(nameof(LayoutPositionMiddleRight));
+
+    /// <summary>Middle</summary>
+    public static string LayoutPositionMiddleRow => Catalog.Get(nameof(LayoutPositionMiddleRow));
+
+    /// <summary>Right</summary>
+    public static string LayoutPositionRight => Catalog.Get(nameof(LayoutPositionRight));
+
+    /// <summary>Top</summary>
+    public static string LayoutPositionTop => Catalog.Get(nameof(LayoutPositionTop));
+
+    /// <summary>Top left</summary>
+    public static string LayoutPositionTopLeft => Catalog.Get(nameof(LayoutPositionTopLeft));
+
+    /// <summary>Top middle</summary>
+    public static string LayoutPositionTopMiddle => Catalog.Get(nameof(LayoutPositionTopMiddle));
+
+    /// <summary>Top right</summary>
+    public static string LayoutPositionTopRight => Catalog.Get(nameof(LayoutPositionTopRight));
+
+    /// <summary>Whole screen</summary>
+    public static string LayoutPositionWholeScreen => Catalog.Get(nameof(LayoutPositionWholeScreen));
+
     /// <summary>Panel {number} · {slot}</summary>
     public static string LayoutSlotOption(string number, string slot) => Catalog.Format(nameof(LayoutSlotOption), MessageArgument.Of(number), MessageArgument.Of(slot));
 

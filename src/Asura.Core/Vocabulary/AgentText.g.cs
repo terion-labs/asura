@@ -127,11 +127,20 @@ public static partial class AgentText
     /// <summary>Approve AI agent action once</summary>
     public static string ApprovalApproveOnceName => Catalog.Get(nameof(ApprovalApproveOnceName));
 
+    /// <summary>Change</summary>
+    public static string ApprovalArgumentChange => Catalog.Get(nameof(ApprovalArgumentChange));
+
     /// <summary>Destination</summary>
     public static string ApprovalArgumentDestination => Catalog.Get(nameof(ApprovalArgumentDestination));
 
     /// <summary>Panel</summary>
     public static string ApprovalArgumentPanel => Catalog.Get(nameof(ApprovalArgumentPanel));
+
+    /// <summary>Preview</summary>
+    public static string ApprovalArgumentPreview => Catalog.Get(nameof(ApprovalArgumentPreview));
+
+    /// <summary>Resource</summary>
+    public static string ApprovalArgumentResource => Catalog.Get(nameof(ApprovalArgumentResource));
 
     /// <summary>Reviewed change (JSON)</summary>
     public static string ApprovalArgumentReviewedJson => Catalog.Get(nameof(ApprovalArgumentReviewedJson));
@@ -1585,6 +1594,9 @@ public static partial class AgentText
     /// <summary>That MCP server no longer exists.</summary>
     public static string McpServerNoLongerExists => Catalog.Get(nameof(McpServerNoLongerExists));
 
+    /// <summary>Choose MCP Server</summary>
+    public static string McpServerPickerTitle => Catalog.Get(nameof(McpServerPickerTitle));
+
     /// <summary>The server is still running.</summary>
     public static string McpServerStillRunning => Catalog.Get(nameof(McpServerStillRunning));
 
@@ -1791,6 +1803,9 @@ public static partial class AgentText
 
     /// <summary>Enter the working directory as a full path on this computer.</summary>
     public static string McpWorkingDirectoryNotFullPath => Catalog.Get(nameof(McpWorkingDirectoryNotFullPath));
+
+    /// <summary>Choose Working Directory</summary>
+    public static string McpWorkingDirectoryPickerTitle => Catalog.Get(nameof(McpWorkingDirectoryPickerTitle));
 
     /// <summary>Working directory is required.</summary>
     public static string McpWorkingDirectoryRequired => Catalog.Get(nameof(McpWorkingDirectoryRequired));

@@ -568,7 +568,7 @@
   </data>
   <data name="AppearanceEffectiveStatus" xml:space="preserve">
     <value>Effective: {profile} · {mode}</value>
-    <comment>{profile} is the platform profile in use, as an identifier such as MacOsClassic; {mode} is Light or Dark.</comment>
+    <comment>{profile} is the name of the platform profile in use, as the Platform profile menu writes it; {mode} is Light or Dark.</comment>
   </data>
   <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
     <value>Effective: {profile} · {mode} · High contrast</value>
@@ -641,8 +641,16 @@
   <data name="AppearanceLineHeightLabel" xml:space="preserve">
     <value>Line height</value>
   </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Loose</value>
+    <comment>Label at the high end of the terminal line height slider.</comment>
+  </data>
   <data name="AppearanceLineHeightRange" xml:space="preserve">
     <value>The line height must be from 0.8 to 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Tight</value>
+    <comment>Label at the low end of the terminal line height slider.</comment>
   </data>
   <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
     <value>Liquid Glass unavailable; using macOS Classic</value>
@@ -687,6 +695,14 @@
   </data>
   <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
     <value>Off leaves the material’s own translucency alone. On paints the window’s color over it: lower values let more of the desktop through; at full, it reads as a frame around the panels rather than as glass.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Clear</value>
+    <comment>Label at the low end of the terminal background opacity slider: fully see-through.</comment>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Opaque</value>
+    <comment>Label at the high end of the terminal background opacity slider.</comment>
   </data>
   <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
     <value>Override background opacity</value>

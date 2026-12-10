@@ -380,7 +380,7 @@
             AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTerminalFontSizeAccessibleName}" />
       </controls:SettingRow>
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceLineHeightLabel}" Value="{Binding TerminalSettingsEditor.LineHeightText}" IsStacked="True">
-        <controls:SliderEndLabels StartLabel="Tight" EndLabel="Loose">
+        <controls:SliderEndLabels StartLabel="{x:Static v:SettingsText.AppearanceLineHeightTight}" EndLabel="{x:Static v:SettingsText.AppearanceLineHeightLoose}">
           <Slider
               Minimum="1"
               Maximum="2"
@@ -463,7 +463,7 @@
           Label="{x:Static v:SettingsText.AppearanceBackgroundOpacityLabel}"
           Value="{Binding #BackdropOpacitySlider.Value, Converter={x:Static converters:PercentTextConverter.WholeNumber}}"
           IsStacked="True">
-        <controls:SliderEndLabels StartLabel="Clear" EndLabel="Opaque">
+        <controls:SliderEndLabels StartLabel="{x:Static v:SettingsText.AppearanceOpacityClear}" EndLabel="{x:Static v:SettingsText.AppearanceOpacityOpaque}">
           <Slider
               x:Name="BackdropOpacitySlider"
               IsEnabled="{Binding #OverrideOpacityToggle.IsChecked}"

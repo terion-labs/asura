@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
 using System.Runtime.CompilerServices;
 using Asura.App.Controls;
 using Asura.Application;
@@ -226,9 +227,9 @@ public sealed class ConnectionEditorViewModel : ObservableObject
             : EndpointSummary(Username.Trim(), Host.Trim(), Port);
 
     private static string EndpointSummary(string username, string host, int port) =>
-        username.Length > 0
-            ? $"{username}@{host} · port {port}"
-            : $"{host} · port {port}";
+        ConnectionsText.EditorEndpointSummary(
+            username.Length > 0 ? $"{username}@{host}" : host,
+            port.ToString(CultureInfo.InvariantCulture));
 
     public ObservableCollection<ConnectionDiagnosticItemViewModel> Diagnostics { get; } = [];
 

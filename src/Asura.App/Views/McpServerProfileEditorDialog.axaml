@@ -78,7 +78,7 @@
               <controls:PathField
                   Path="{Binding Executable}"
                   PlaceholderText="{x:Static v:AgentText.McpExecutableWatermark}"
-                  PickerTitle="Choose MCP Server"
+                  PickerTitle="{x:Static v:AgentText.McpServerPickerTitle}"
                   AutomationProperties.Name="{x:Static v:AgentText.McpExecutableFieldName}" />
             </controls:LabeledField>
             <controls:LabeledField Label="{x:Static v:AgentText.McpWorkingDirectoryLabel}" controls:FieldValidation.For="WorkingDirectory">
@@ -86,7 +86,7 @@
                   Kind="Folder"
                   Path="{Binding WorkingDirectory}"
                   PlaceholderText="{x:Static v:AgentText.McpWorkingDirectoryWatermark}"
-                  PickerTitle="Choose Working Directory"
+                  PickerTitle="{x:Static v:AgentText.McpWorkingDirectoryPickerTitle}"
                   AutomationProperties.Name="{x:Static v:AgentText.McpWorkingDirectoryFieldName}" />
             </controls:LabeledField>
           </StackPanel>

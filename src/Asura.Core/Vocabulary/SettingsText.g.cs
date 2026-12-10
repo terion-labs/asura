@@ -589,8 +589,14 @@ public static partial class SettingsText
     /// <summary>Line height</summary>
     public static string AppearanceLineHeightLabel => Catalog.Get(nameof(AppearanceLineHeightLabel));
 
+    /// <summary>Loose</summary>
+    public static string AppearanceLineHeightLoose => Catalog.Get(nameof(AppearanceLineHeightLoose));
+
     /// <summary>The line height must be from 0.8 to 3.</summary>
     public static string AppearanceLineHeightRange => Catalog.Get(nameof(AppearanceLineHeightRange));
+
+    /// <summary>Tight</summary>
+    public static string AppearanceLineHeightTight => Catalog.Get(nameof(AppearanceLineHeightTight));
 
     /// <summary>Liquid Glass unavailable; using macOS Classic</summary>
     public static string AppearanceLiquidGlassUnavailable => Catalog.Get(nameof(AppearanceLiquidGlassUnavailable));
@@ -630,6 +636,12 @@ public static partial class SettingsText
 
     /// <summary>Off leaves the material’s own translucency alone. On paints the window’s color over it: lower values let more of the desktop through; at full, it reads as a frame around the panels rather than as glass.</summary>
     public static string AppearanceOffLeavesMaterialsOwnDescription => Catalog.Get(nameof(AppearanceOffLeavesMaterialsOwnDescription));
+
+    /// <summary>Clear</summary>
+    public static string AppearanceOpacityClear => Catalog.Get(nameof(AppearanceOpacityClear));
+
+    /// <summary>Opaque</summary>
+    public static string AppearanceOpacityOpaque => Catalog.Get(nameof(AppearanceOpacityOpaque));
 
     /// <summary>Override background opacity</summary>
     public static string AppearanceOverrideBackgroundOpacityAccessibleName => Catalog.Get(nameof(AppearanceOverrideBackgroundOpacityAccessibleName));

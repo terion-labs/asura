@@ -375,8 +375,9 @@ move:
 
 - Names created on first run ("Default terminal", "Single panel") and
   conversation titles ("Untitled conversation") are saved, so they keep the
-  language they were created in. Built-in keymap and palette names ("macOS
-  Native", "Asura Dark", "Midnight") are stored and compared as written.
+  language they were created in. Built-in keymap, palette and browser
+  profile names ("macOS Native", "Asura Dark", "Default browser") are stored
+  and compared as written.
 - Text that both the model and a person read stays English: tool titles,
   the interrupted-turn notice, hidden-content markers, terminal boundary
   labels such as "Local: {name}", and the agent target titles the app
@@ -384,7 +385,10 @@ move:
 - A few values are still shown as their identifier: the Git operation in
   progress ("CherryPick"), Git and history error codes, route type names
   inside network messages, and the status words Kubernetes and Helm report
-  ("Running", "Available", "Deployed").
+  ("Running", "Available", "Deployed"). Kubernetes ages are written as
+  kubectl writes them ("75d").
+- An approval card labels an argument the app has no name for by tidying
+  the tool's own key ("maximum_matches" becomes "Maximum matches").
 - SMB failures are built from operation fragments in English.
 - Icon and command search keywords are matched in English only.
 - The failure details behind "Details" in the database connection test show
@@ -399,12 +403,23 @@ draws every message with accents and brackets, and anything still in plain
 English did not come from the vocabulary.
 
 That capture also shows where longer text does not fit yet. These are left
-for phase 3, when a real language shows the true lengths: the agent
-capability and approval buttons, the usage line under a reasoning block,
-the Docker section list beside its count chips and two inspect labels, the
-Kubernetes detail tabs and Age column at narrow widths, the Memory column
-in Processes, the layout designer's hint line, and the filter placeholders
-in Git and Kubernetes.
+for phase 3, when a real language shows the true lengths:
+
+- agent chat: the capability and approval buttons, the panel title beside
+  the capability badge, the "AI Settings…" button on a failed turn, the
+  usage line under a reasoning block
+- Docker: the section list beside its count chips, two inspect labels
+- Kubernetes: the detail tabs, the Age column and the metrics provider
+  placeholder at narrow widths
+- Database: "Rows per page" runs under Save in the one-row pager
+- Files: the Preview and Source toggle, the Size column and the Modified
+  header in a narrow pane
+- Processes: the Memory column; Git: the Commits header in Statistics
+- Settings: sidebar items at 200% and 250% scale, the workspace editor's
+  row of Add buttons and its delivery-failure picker, the credential picker
+  in the network editor, the keep-alive interval label
+- the layout designer's hint line, and the filter placeholders in Git and
+  Kubernetes
 
 **Phase 3. First language.** Translate, review in the app, ship the CEF
 locale file, `Info.plist`, `.desktop` and AppStream entries. Design QA

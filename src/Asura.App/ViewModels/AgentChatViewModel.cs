@@ -315,6 +315,9 @@ public sealed record AgentApprovalArgumentViewModel(
         "offset" => AgentText.ApprovalArgumentStartingAt,
         "reviewed_json" => AgentText.ApprovalArgumentReviewedJson,
         "url_pattern" => AgentText.ApprovalArgumentUrlPattern,
+        "resource" => AgentText.ApprovalArgumentResource,
+        "change" => AgentText.ApprovalArgumentChange,
+        "preview" => AgentText.ApprovalArgumentPreview,
         _ => Humanize(Name),
     };
 

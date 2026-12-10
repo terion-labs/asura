@@ -706,6 +706,9 @@ public static partial class ConnectionsText
     /// <summary>Edit Route</summary>
     public static string EditRouteTitle => Catalog.Get(nameof(EditRouteTitle));
 
+    /// <summary>{endpoint} · port {port}</summary>
+    public static string EditorEndpointSummary(string endpoint, string port) => Catalog.Format(nameof(EditorEndpointSummary), MessageArgument.Of(endpoint), MessageArgument.Of(port));
+
     /// <summary>Enter the exit node’s name or address.</summary>
     public static string ExitNodeRequired => Catalog.Get(nameof(ExitNodeRequired));
 

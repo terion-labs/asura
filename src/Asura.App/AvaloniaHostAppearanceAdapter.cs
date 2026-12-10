@@ -1,3 +1,4 @@
+using Asura.App.Converters;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -937,7 +938,7 @@ internal static class EffectiveAppearanceResourceMapper
             return SettingsText.AppearanceLiquidGlassUnavailable;
         }
 
-        var profile = theme.PlatformProfile.ToString();
+        var profile = EnumLabels.For(theme.PlatformProfile) ?? theme.PlatformProfile.ToString();
         var mode = isLight ? SettingsText.AppearanceLightText : SettingsText.AppearanceDarkText;
         return theme.HighContrast
             ? SettingsText.AppearanceEffectiveStatusHighContrast(profile, mode)

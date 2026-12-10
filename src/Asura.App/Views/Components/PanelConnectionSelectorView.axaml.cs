@@ -24,7 +24,7 @@ public sealed partial class PanelConnectionSelectorView : UserControl
     public static readonly StyledProperty<string> SelectedLabelProperty =
         AvaloniaProperty.Register<PanelConnectionSelectorView, string>(
             nameof(SelectedLabel),
-            "Local");
+            ShellText.KindBadgeLocal);
 
     public static readonly StyledProperty<bool> HasNoMatchesProperty =
         AvaloniaProperty.Register<PanelConnectionSelectorView, bool>(

@@ -155,6 +155,10 @@
   <data name="ApprovalApproveOnceName" xml:space="preserve">
     <value>Approve AI agent action once</value>
   </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Change</value>
+    <comment>Row label in an approval card: what the action changes.</comment>
+  </data>
   <data name="ApprovalArgumentDestination" xml:space="preserve">
     <value>Destination</value>
     <comment>Name of an action argument on an approval card.</comment>
@@ -162,6 +166,14 @@
   <data name="ApprovalArgumentPanel" xml:space="preserve">
     <value>Panel</value>
     <comment>Name of an action argument on an approval card.</comment>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Preview</value>
+    <comment>Row label in an approval card: a preview of the change.</comment>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Resource</value>
+    <comment>Row label in an approval card: the Kubernetes resource the action touches.</comment>
   </data>
   <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
     <value>Reviewed change (JSON)</value>
@@ -1853,6 +1865,10 @@
   <data name="McpServerNoLongerExists" xml:space="preserve">
     <value>That MCP server no longer exists.</value>
   </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>Choose MCP Server</value>
+    <comment>Title of the file picker for the program an MCP server runs.</comment>
+  </data>
   <data name="McpServerStillRunning" xml:space="preserve">
     <value>The server is still running.</value>
     <comment>Status of an MCP server.</comment>
@@ -2087,6 +2103,10 @@
   </data>
   <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
     <value>Enter the working directory as a full path on this computer.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Choose Working Directory</value>
+    <comment>Title of the folder picker for an MCP server's working directory.</comment>
   </data>
   <data name="McpWorkingDirectoryRequired" xml:space="preserve">
     <value>Working directory is required.</value>

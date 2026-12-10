@@ -782,6 +782,10 @@
   <data name="EditRouteTitle" xml:space="preserve">
     <value>Edit Route</value>
   </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+    <comment>Summary of where a connection goes. {endpoint} is a host, or user@host; {port} is the port number.</comment>
+  </data>
   <data name="ExitNodeRequired" xml:space="preserve">
     <value>Enter the exit node’s name or address.</value>
   </data>
